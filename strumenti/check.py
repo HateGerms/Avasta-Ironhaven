@@ -119,7 +119,7 @@ LINT = [
  (r"\bhow many hours\b|\bhow long\b", "richiesta di tempi", None),
  (r"\b(north|south|east|west|northeast|northwest|southeast|southwest)(ward|wards|ern)?\b", "parola di direzione (rischio cambio di zona)", "direction"),
  (r"\bit is yours\b|\bis yours\b", "pronome ambiguo in un discorso riportato", None),
- (r"\b(notes?|logbook|write down|draw|sketch a)\b", "appunti o disegni", "notes"),
+ (r"\b(notes?|logbook|write down|draw|sketch a)\b", "appunti o disegni", None),
  (r"\bgo (down|up|back)? ?(to|into) the (crater|basin)\b|\bbasin floor\b", "meta fuori zona: aggiungere staying in ...", None),
  (r"\bmy (king|lord|queen|brother)\b|\bbig brother\b", "voce che parla: niente appellativi (02c 16)", None),
  (r"\breport anything unusual\b|\bwake \w+ if\b|\bkeep the lookout\b|\bwarn(ing)? \w+ of any\b", "frase senza effetto visibile: vincolo generico (02c 16)", None),
@@ -136,7 +136,9 @@ LINT = [
  (r"\balien stones?\b|\bevery stone\b|\bthe stones\b", "'alien artifact, not stone' per le cose da trovare e prendere (02d 23)", None),
  (r"\bemitter bars?\b|\balien bars?\b", "mai 'bars': 'alien weapons' o 'Ray Gun' (02c 18)", None),
  (r"\b(discord|narrator|players?|prompts?|credits?)\b", "parola da fuori gioco: nei prompt solo azioni di gioco e nomi di personaggi", None),
- (r"\bRoger('s)?\b", "Roger nei prompt si chiama 'Drone 43' (Davide, 22 dic, 20:16); la lingua e' 'the alien tongue'", None),
+ # Partenza confermata da Davide. I vecchi nomi della stanza e degli oggetti restano validi.
+ (r"\b(?:Roger|Drone ?43)\b(?!'s (?:old |former )?(?:strong room|room|workbench|bench|charging station|lessons?|handbook|message|Ray Gun)\b)",
+  "Roger è assente, non assegnargli lavori né contare sulla sua presenza (stato.md §8)", None),
  (r"\b(on|along) (the|your) way\b|\bas you (go|travel|walk|pass)\b|\balong the road\b|\ben route\b|\bwhile (traveling|travelling|walking)\b",
   "raccolte o lavori lungo la strada: finiscono prima del cammino e il tempo non basta per il confine (2-3 dic). Prima fai qui, poi vai (02e 29)", None),
 ]
@@ -243,8 +245,6 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         low = re.sub(r"\b(go|goes|walk|ride) " + DIREZ + r" to (?=" + ZONE + ")", "go to ", low, flags=re.I)
         dorme = False
         for pat, msg, tag in LINT:
-            if tag == "notes" and re.search(r"\bRoger\b", t):
-                continue
             if tag == "nonpredawn":
                 m = re.search(pat, low, re.I)
                 dorme = dorme or bool(m)
@@ -473,9 +473,6 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         # 16 dic, 14:25 (Davide: la centrale aliena portatile ha un nome unico e corto, il Volt)
         if re.search(r"\bVolt\b", t) and not re.search(r"\bthe Volt, your portable alien power plant\b", t):
             probs.append("REGOLA: the Volt senza il suo nome intero: 'the Volt, your portable alien power plant' (02a, 16 dic 14:25)")
-        # 16 dic, 19:03 (lezione dell'Evening): chi lavora con Roger ha un traguardo scritto con until
-        if re.search(r"\bRoger\b", t) and not tn.startswith("pre") and not re.search(r"\buntil\b", low):
-            nota += " | NOTA: Roger nel blocco senza un traguardo con 'until': il salto si ottiene con un traguardo che si vede (02a, 16 dic 19:03)"
         # 16 dic, 19:12 (Davide: sapere quale forma dell'ordine usare e quando, come per le doti di razza): 02a, 'forme dell'ordine'
         if not tn.startswith("pre"):
             _ORA = r"\buntil (dawn|noon|dusk|nightfall|four|the shift ends|the end of the shift)\b"
@@ -487,7 +484,7 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
             if re.search(r"\bat least\b", low):
                 nota += " | NOTA: FORMA: 'at least N' solo per un minimo vero; per il massimo 'as many as you can' (02a, forme dell'ordine)"
             if (re.search(r"\b((?<!proof )test|tests|prove|proves|teach|teaches|learn from|show \w+ how|switch (it )?on|start (it )?up|drives?(?! (belt|shaft|wheel|pulley|gear|chain|train)))\b", low)
-                    and not re.search(r"\buntil\b", re.sub(_ORA, " ", low)) and not re.search(r"\bRoger\b", t)):
+                    and not re.search(r"\buntil\b", re.sub(_ORA, " ", low))):
                 nota += " | NOTA: FORMA: prova, lezione o prima accensione senza un traguardo: 'until [cio' che si vede]' (02a, forme dell'ordine)"
         # 15 dic (Iris e Lollino hanno acceso il carbone con 'forge hearth' nel blocco): direttiva del 7 dic
         if re.search(r"\bforge hearth\b|\bcharcoal\b|\bseasoned logs\b", t, re.I) and not re.search(r"\b(kiln|ash|cooling|anneal)\w*\b", t, re.I):
@@ -606,6 +603,9 @@ def autotest():
     _DA_AERYTH = "Give Iris one of your Frozen Embers to keep in her own pack. Then wire the second hotplate on the upper forge terrace, as many as you can."
     _A_IRIS = "Take the Frozen Ember Aeryth gives you to keep in your own pack. Then turn lathe tool blanks from chromium steel on the new metal lathe, as many as you can."
     casi = [
+        ({"Julia": "Ask Roger to check the workbench."}, dict(turno="Noon"), "Roger è assente"),
+        ({"Iris": "Ask Drone 43 to inspect the charging station."}, dict(turno="Noon"), "Roger è assente"),
+        ({"Vera": "Meet Drone43 at the gatehouse."}, dict(turno="Noon"), "Roger è assente"),
         ({"Nyx": "Go east to Bright Jungle, gathering shells on the way."}, dict(turno="Afternoon", dove={"Nyx": "Wild Shore"}), "lungo la strada"),
         ({"Nyx": "Go north to Bright Jungle."}, dict(turno="Evening", dove={"Nyx": "Wild Shore"}), "si va a east"),
         ({"Nyx": "Go east to Volcanic Mouth."}, dict(turno="Evening", dove={"Nyx": "Wild Shore"}), "non risulta un confine"),
@@ -615,7 +615,7 @@ def autotest():
         ({"Aeryth": "Staying in Inside Crashed UFO, hide in the green cloud of your Mist Stone."}, dict(turno="Noon"), "deve tornarci"),
         ({"Durin": "With your structural intuition read the lower deck and lead the team on."}, dict(turno="Noon", dove={"Durin": "Inside Crashed UFO"}), "Staying in Inside Crashed UFO"),
         ({"Varrik": "Forge three light steel shields for Kacia Binva, Arzazi and Aron."}, dict(turno="Afternoon"), "turno non pieno"),
-        ({"Aeryth": "Use your Light Glass plate from the gate apron on the strong room, telling Vera aloud whether Drone 43 is calm. Then wire alarm bells in Zone D to the contact switches of both gates, as many as you can."}, dict(turno="Evening"), "senza il suo effetto"),
+        ({"Aeryth": "Use your Light Glass plate from the gate apron on the strong room, telling Vera aloud whether the door is shut. Then wire alarm bells in Zone D to the contact switches of both gates, as many as you can."}, dict(turno="Evening"), "senza il suo effetto"),
         ({"Varrik": "Keeping your alien pieces in your pack, count every kind of salvage on the inner apron. Then forge for each of Kacia Binva, Arzazi and Aron a light round steel shield with a leather arm strap and a steel tipped spear. Then hang a caged electric lamp outside the bars of the strong room, as many as you can."}, dict(turno="Afternoon"), "col manico"),
         ({"Durin": "Ask Kacia Binva in Zone D to set out at dusk a tray of roast goat, fish, fruit, seeds and a pinch of salt for the strong room. Then with your structural intuition read the deep tubes for the pale bauxite and mark the richest seam with chalk for Drogath and Gromm. Then read the muscovite pegmatite intrusion where the fluorite and molybdenite lie and mark with chalk the cassiterite, the heavy black tin stone."}, dict(turno="Afternoon", dove={"Durin": CASA}), "nessun lavoro che produce"),
         ({"Drogath": "Staying in Inside Crashed UFO, load your Gatling gun with forty rounds."}, dict(turno="Noon"), "armor piercing"),
