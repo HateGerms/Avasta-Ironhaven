@@ -5,6 +5,7 @@ import io
 import unittest
 from unittest.mock import patch
 
+from supporto_scala import prepara_scala, letti
 from mandato import assegna, obiettivi as voci, raccogli
 
 from check import CASA, ORDINE
@@ -14,6 +15,7 @@ from strategie import indice, integra, prepara, valida
 
 class Strategie(unittest.TestCase):
     def setUp(self):
+        prepara_scala(self)
         self.documenti = ("**Priorità** · Riempire la dispensa",
                           "| Cosa | Quando |\n|---|---|\n| Mantelli | Dopo la concia |")
         documenti = patch("mandato._documenti", return_value=self.documenti)
@@ -40,13 +42,15 @@ class Strategie(unittest.TestCase):
                            "riscontro": "Segni separati per inviare il carro dopo la conferma",
                            "rilievo": {"luogo": "deep secondary tubes", "minerali": ["gold", "native platinum"],
                                        "estrattore": "Drogath"}}
+        for voce in self.s.values():
+            voce["progetti"] = {}
         self.b = dict(testi=self.testi, strategie=self.s)
 
     def piano(self, blocchi=None):
         lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
         with redirect_stdout(io.StringIO()):
             return crea(self.turno, self.orig, blocchi or [self.b], self.zone, lettura, deepcopy(lettura),
-                        mandato=self.mandato)
+                        mandato=self.mandato, riletti=letti())
 
     def test_fonti_prima_del_testo(self):
         fonti = prepara(self.s)
@@ -114,7 +118,7 @@ class Strategie(unittest.TestCase):
         self.testi["Drogath"] = ("With your great troll strength dig native platinum at the old chalk marks "
                                   "with your steel pick. Load your ore wagon and haul as much as you can "
                                   "to the upper forge terrace.")
-        self.s["Drogath"] = dict(attivita=["scavo"], scelta="Filone noto, carro disponibile",
+        self.s["Drogath"] = dict(progetti={}, attivita=["scavo"], scelta="Filone noto, carro disponibile",
                                  riscontro="Carico sulla terrazza", riferimento="old chalk marks",
                                  fonte="Segni già confermati nel turno simulato precedente")
         self.assertEqual(self.piano()["dopo"]["Drogath"][0], self.testi["Drogath"])
@@ -124,7 +128,7 @@ class Strategie(unittest.TestCase):
 
     def test_micrometro_criterio_omesso(self):
         prova = "three consecutive readings agree"
-        self.s["Iris"] = dict(attivita=["precisione", "misura"], scelta="Precisione elfica sulla stessa barra",
+        self.s["Iris"] = dict(progetti={}, attivita=["precisione", "misura"], scelta="Precisione elfica sulla stessa barra",
                               riscontro="Ripetibilità per confrontare i pezzi", prova=prova)
         self.testi["Iris"] = ("With your elven precision turn the thimble on the micrometer until "
                               "three consecutive readings agree on the same steel bar. Sort the finished gauges "
@@ -135,7 +139,7 @@ class Strategie(unittest.TestCase):
             self.piano()
 
     def test_attesa_con_alternativa(self):
-        self.s["Iris"] = dict(attivita=["attesa"], scelta="Il pezzo potrebbe ancora essere umido",
+        self.s["Iris"] = dict(progetti={}, attivita=["attesa"], scelta="Il pezzo potrebbe ancora essere umido",
                               riscontro="Tavola pronta oppure telai finiti", prova="check the board",
                               ripiego="sort the frames")
         self.testi["Iris"] = "Check the board. If dry fit it, otherwise sort the frames."
@@ -164,12 +168,13 @@ class Strategie(unittest.TestCase):
 
     def test_revisione_anche_per_la_riserva(self):
         self.turno = "2026-12-24_22"
+        prepara_scala(self, self.turno)
         pre = deepcopy(self.b)
         mattina = deepcopy(self.b)
         for n in ORDINE:
             k = mattina if n == "Nyx" else pre
             k["testi"][n] = "Fold your blanket. Then sleep until " + ("noon." if n == "Nyx" else "dawn.")
-            k["strategie"][n] = dict(attivita=["riposo"], scelta="Fase della razza", riscontro="Riposo")
+            k["strategie"][n] = dict(progetti={}, attivita=["riposo"], scelta="Fase della razza", riscontro="Riposo")
             mattina["strategie"][n]["attivita"].append("riserva")
         self.mandato = assegna(raccogli([], []), dict(self.decisioni, P=["Vera", 2, "baskets"]))
         p = self.piano([pre, mattina])
@@ -192,6 +197,7 @@ class Strategie(unittest.TestCase):
         del p["mandato"]
         with self.assertRaisesRegex(ValueError, "Mandato"):
             ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura)))
+        del p["scala"]
         p["versione"] = 2
         self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
         del p["strategie"]

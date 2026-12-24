@@ -7,6 +7,7 @@ import json
 import unittest
 from unittest.mock import patch
 
+from supporto_scala import prepara_scala, letti
 from mandato import assegna, raccogli
 
 from check import CASA, ORDINE, TURNI, check, espandi, stampa
@@ -16,6 +17,7 @@ from giro import (avanzamento, ricarica, DUBLINO, Conflitto, concluso, conferma,
 
 class TestAvasta(unittest.TestCase):
     def setUp(self):
+        prepara_scala(self)
         fonti = ("**Priorità** · Controllare le scorte di frutta",
                  "| Cosa | Quando |\n|---|---|\n| Legna | Al rientro |")
         documenti = patch("mandato._documenti", return_value=fonti)
@@ -50,20 +52,21 @@ class TestAvasta(unittest.TestCase):
             tipi = ["riposo"] if "sleep" in t else ["produzione"]
             if "Have " in t:
                 tipi.append("delega")
-            schede[n] = dict(attivita=tipi, scelta=f"{n} ha già gli oggetti per il compito",
+            schede[n] = dict(attivita=tipi, progetti={}, scelta=f"{n} ha già gli oggetti per il compito",
                              riscontro="Coperta riposta e riposo" if "sleep" in t else "Ceste in dispensa")
         return {"testi": testi, "strategie": schede}
 
     def piano(self):
         return crea(self.id, self.orig, [self.blocco(self.testi)], self.zone, *self.letture(self.id),
-                    mandato=self.mandato)
+                    mandato=self.mandato, riletti=letti())
 
     def notte(self):
+        prepara_scala(self, "2026-12-24_22")
         pre = {n: "Fold your blanket. Then sleep until dawn." for n in ORDINE}
         pre["Nyx"] = self.testi["Nyx"]
         morn = dict(self.testi, Nyx="Fold your blanket. Then sleep until noon.")
-        return crea("2026-12-23_22", self.orig, [self.blocco(pre), self.blocco(morn)], self.zone, *self.letture("2026-12-23_22"),
-                    mandato=assegna(raccogli([], []), dict(self.mandato["decisioni"], P=["Iris", 2, "fruit"])))
+        return crea("2026-12-24_22", self.orig, [self.blocco(pre), self.blocco(morn)], self.zone, *self.letture("2026-12-24_22"),
+                    riletti=letti(), mandato=assegna(raccogli([], []), dict(self.mandato["decisioni"], P=["Iris", 2, "fruit"])))
 
     def test_completo(self):
         self.assertTrue(self.controlla())
@@ -164,7 +167,7 @@ class TestAvasta(unittest.TestCase):
     def test_riserva(self):
         p = self.notte()
         self.assertEqual(sum(bool(t) for v in p["dopo"].values() for t in v), 22)
-        ora = datetime(2026, 12, 23, 23, tzinfo=DUBLINO)
+        ora = datetime(2026, 12, 24, 23, tzinfo=DUBLINO)
         t = p["dopo"]["Nyx"]
         self.assertEqual(prossima(p, "Nyx", [t[0], ""], p["turno"], ora=ora), (2, t[1]))
         with self.assertRaises(Conflitto):
@@ -172,15 +175,17 @@ class TestAvasta(unittest.TestCase):
 
     def test_riesame_delle_due(self):
         p = self.notte()
-        ora = datetime(2026, 12, 23, 23, tzinfo=DUBLINO)
+        ora = datetime(2026, 12, 24, 23, tzinfo=DUBLINO)
         mattina = {n: [v[1], ""] for n,v in p["dopo"].items()}
         testi = {n: v[0] for n,v in mattina.items()}
         testi["Durin"] = testi["Durin"].replace("fruit", "apples")
         def riesame():
-            return crea("2026-12-24_02", mattina, [self.blocco(testi)], self.zone, *self.letture("2026-12-24_02"), riserva=p,
-                        mandato=self.mandato)
+            prepara_scala(self, "2026-12-25_02")
+            return crea("2026-12-25_02", mattina, [self.blocco(testi)], self.zone, *self.letture("2026-12-25_02"), riserva=p,
+                        mandato=self.mandato, riletti=letti())
         with self.assertRaises(Conflitto):
             riesame()
+        prepara_scala(self, p["turno"])
         p = conferma(p, "Durin", p["dopo"]["Durin"], p["turno"], ora=ora)
         self.assertEqual(riesame()["dopo"]["Durin"][0], testi["Durin"])
         mattina["Durin"][0] = "Intervento di Davide"
@@ -261,7 +266,7 @@ class TestAvasta(unittest.TestCase):
         solo = ricarica(p, "1"*40, None, solo_archivio=True)
         with self.assertRaisesRegex(Conflitto, "storico"):
             prossima(solo, "Vera", ["", ""], p["turno"],
-                     ora=datetime(2026, 12, 23, 23, tzinfo=DUBLINO))
+                     ora=datetime(2026, 12, 24, 23, tzinfo=DUBLINO))
 
     def test_dati_incompleti(self):
         del self.orig["Nyx"]

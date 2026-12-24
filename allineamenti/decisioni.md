@@ -25,6 +25,10 @@ Davide ha chiesto di salvare subito su GitHub e verificare ogni decisione, prefe
 2. Riaprire dal ramo `main` ogni documento aggiornato. Confrontare contenuto, destinatari, condizioni e durata con la decisione originale. Solo a verifica riuscita confermare brevemente a Davide il salvataggio, con il riferimento GitHub. Se il salvataggio o la verifica falliscono, avvisarlo subito distinguendo ciò che è verificato da ciò che rimane in sospeso. Non procedere con ordini che dipendono da dati incerti.
 3. A ogni giro e ripresa controllare le direttive vigenti nei documenti aggiornati e gli eventuali nuovi messaggi di Davide disponibili nella chat. Per una decisione già salvata usare GitHub, anche se il messaggio originale non è più visibile. Prima del piano includere le direttive di gioco pertinenti nelle `richieste` di `mandato.raccogli`. Distinguere i vincoli dagli incarichi. Rispettare scadenze, revoche e correzioni anche quando si riscrive lo stato. Non riaprire decisioni già superate.
 
+## Progetti tecnologici e ritmo di Avasta
+
+**24 dicembre 2026 · Davide.** Per ogni nuovo progetto usare la [scheda obbligatoria e il controllo del piano](../strumenti/scala.md) con le colonne già utili nel passo 19 e una prova osservabile. Salvare e verificare prima del primo ordine. Aggiornare la [scala](scala.md) a ogni turno, anche senza novità. I tempi dipendono da Avasta. Riunire le lavorazioni compatibili e riconoscere più risultati nella stessa cronaca, senza imporre durate reali o un turno per pezzo. Restano esclusi gli esempi ipotetici.
+
 ## Altre direttive vigenti
 
 Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per quelle già registrate altrove fa fede il documento pertinente.

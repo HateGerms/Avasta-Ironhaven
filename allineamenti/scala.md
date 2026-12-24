@@ -2,9 +2,20 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_02](../registri/2026-12-24_02.md) · Legenda e obiettivi di riferimento in [07](../fonti/07.md). Un incarico rimane da verificare finché la cronaca non ne documenta il risultato.
+[Schede dei progetti](progetti.json) · [Metodo e controlli](../strumenti/scala.md) · [Scala di riferimento](../fonti/07.md)
 
-## Passi della scala
+## Stato per turno
+
+<!-- Inizio scala aggiornata -->
+**Ultimo turno verificato** · [2026-12-24_02](../registri/2026-12-24_02.md)
+
+Aggiornamenti del turno · passaggio iniziale
+
+<!-- Fine scala aggiornata -->
+
+## Base del Pre-dawn del 24 dicembre 2026
+
+Il [registro iniziale](../registri/2026-12-24_02.md) e le note seguenti conservano il punto di partenza. Per ogni passo prevale il risultato più recente sopra. Verificare sempre scorte e disponibilità. Un incarico rimane da verificare finché la cronaca non ne documenta il risultato.
 
 | Passo | Stato alla fine del Pre-dawn del 24 |
 |---|---|

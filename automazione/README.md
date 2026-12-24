@@ -6,6 +6,8 @@ Il file JSON conserva le istruzioni e le impostazioni del giro ChatGPT al moment
 
 Il giro segue la [procedura corrente](../operativa/giro.md) e consulta le [schede specialistiche](../specialistica/README.md) per attività. Prima di un ripristino verificare anche questi percorsi e l'[indice](../README.md). Il [testo precedente al riordino](../storico/riordino-2026-12-24/automazione/backup.json) resta per confronto.
 
+L'aggiornamento della [scala e delle schede](../strumenti/scala.md) si esegue a ogni turno risolto. Per i nuovi piani usare la versione 4 con i riferimenti alla coppia verificata su GitHub. Conservare queste istruzioni anche dopo un ripristino.
+
 ## Ripristino
 
 1. Cercare il compito di Davide **Avasta · Turni di Ironhaven** nella chat del progetto. Verificare che sia quello giusto, che sia unico e che Davide non ne abbia ordinato la sospensione. Se manca o il destinatario è incerto, non creare un doppione.

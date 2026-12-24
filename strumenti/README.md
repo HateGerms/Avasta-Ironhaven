@@ -10,6 +10,10 @@ Seguire la [procedura del turno](../operativa/giro.md) e l'[indice per attività
 
 Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../analisi/2026-12-24/README.md). Applicarlo a ogni blocco insieme ai sedici principi del [04](../fonti/04.md) e alle [deleghe del documento 11](../fonti/11.md). Il voto storico e le regole collaudate restano invariati.
 
+### Scala a ogni turno
+
+Seguire la [procedura della scala](scala.md) per preparare le schede, registrare i fatti in ordine e verificare i due file su GitHub prima di creare il piano. I passi del gioco possono progredire insieme. In tutte le strategie dichiarare `progetti` con l'ID del passo e la frase del lavoro o `{}` fuori progetto. Usare `avvio` al primo ordine del progetto. Anche una delega o una riserva richiedono la classificazione.
+
 ### Inventario e manutenzione
 
 Applicare la [procedura di Aron](manutenzione.md) dopo la lettura delle cronache e prima di raccogliere le fonti per il piano. Usare [inventario e mappa correnti](../allineamenti/inventario.md) insieme allo stato, ai registri e agli allineamenti più recenti. Il documento 05 è la fonte storica. L'aggiornamento della manutenzione si svolge nella copia locale verificata, con il registro fattuale del turno in preparazione. Per Aron applicare la proposta aggiornata nelle attese. Una postazione al giorno, solo macchinari interi e un esito per macchina. Alla Midnight registrare la copertura e il nuovo limite. Conservare le altre righe, compresi attrezzi e rapporto di Aron. Una proposta non dimostra una delega eseguita.
@@ -57,6 +61,7 @@ Esempio parziale e ipotetico di una voce di `strategie`, valido solo se entrambi
 {
   "Durin": {
     "attivita": ["rilievo"],
+    "progetti": {},
     "scelta": "E15 e rilievo del 16 novembre. Un solo nano con intuito strutturale lascia Baldrik libero in officina.",
     "riscontro": "Segni e campioni distinti per decidere quali filoni far scavare a Drogath.",
     "rilievo": {
@@ -103,7 +108,7 @@ import json
 from giro import leggi, crea, ricarica, prossima, conferma, avanzamento, concluso
 
 piano = crea(turno, prima, blocchi, dove, lettura, rilettura,
-             mandato=incarichi, riserva=riserva)
+             mandato=incarichi, riserva=riserva, riletti=riletti)
 testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
 ```
 
@@ -112,7 +117,11 @@ testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
 3. Per ciascun personaggio, controllare che il turno non sia in elaborazione e che la sua fase risolta e l'ora corrispondano. Riaprire le due caselle. Usare l'orologio reale, senza passare il parametro di prova `ora`.
 
 ```python
-p = ricarica(leggi(testo_riletto), sha_file_piano, stato_verifiche, letture=(lettura, rilettura))
+import scala
+originale = leggi(testo_riletto)
+if scala.rilettura(originale["turno"], riletti) != originale["scala"]:
+    raise ValueError("Ricontrollare scala e schede prima della ripresa")
+p = ricarica(originale, sha_file_piano, stato_verifiche, letture=(lettura, rilettura))
 azione = prossima(p, nome, caselle_lette, fase_sito)
 ```
 
@@ -132,7 +141,7 @@ Per riprendere il turno attuale acquisire due letture nuove e passarle a `ricari
 
 ## Chiusura
 
-Un solo file per turno in `registri/`. Verificare anche la chiave di manutenzione con `python3 strumenti/manutenzione.py --controlla` e includere i dati aggiornati di Aron e dell’inventario nel salvataggio di chiusura. Leggere le versioni correnti di registro, `stato.md` e `attese.md`. Aggiornare assieme i tre documenti, se possibile con un solo commit basato sull'ultima revisione di main e con controllo del commit atteso. In alternativa salvare prima il registro con le variazioni necessarie, poi allineare le due pagine. Controllare la rilettura. Il punteggio storico del Pre-dawn del 24 è già incluso. Non sommarlo di nuovo. Ogni turno successivo aggiunge undici esiti complessivi, con un voto per destinatario anche per un viaggio comune. Non attribuire un voto definitivo senza i resoconti necessari.
+Un solo file per turno in `registri/`. Completare il registro fattuale già salvato con la scala e dopo la rilettura finale eseguire `python3 strumenti/scala.py --chiusura AAAA-MM-GG_HH` con la chiave reale. Verificare anche la chiave di manutenzione con `python3 strumenti/manutenzione.py --controlla` e includere i dati aggiornati di Aron e dell’inventario nel salvataggio di chiusura. Leggere le versioni correnti di registro, `stato.md` e `attese.md`. Aggiornare assieme i tre documenti, se possibile con un solo commit basato sull'ultima revisione di main e con controllo del commit atteso. In alternativa salvare prima il registro con le variazioni necessarie, poi allineare le due pagine. Controllare la rilettura. Il punteggio storico del Pre-dawn del 24 è già incluso. Non sommarlo di nuovo. Ogni turno successivo aggiunge undici esiti complessivi, con un voto per destinatario anche per un viaggio comune. Non attribuire un voto definitivo senza i resoconti necessari.
 
 
 Per gli esiti e la revisione giornaliera seguire [la procedura del bilancio](bilancio.md).

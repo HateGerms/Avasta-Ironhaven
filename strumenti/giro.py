@@ -6,6 +6,7 @@ import re
 from zoneinfo import ZoneInfo
 
 import mandato as controllo_mandato
+import scala
 from strategie import valida
 from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
@@ -72,7 +73,7 @@ def _griglia(griglia):
 
 
 def _verifica(p, *, nuovo=False):
-    if p.get("versione") not in (1, 2, 3) or p["destinazioni"] != obiettivi(p["turno"]):
+    if p.get("versione") not in (1, 2, 3, 4) or p["destinazioni"] != obiettivi(p["turno"]):
         raise ValueError("Piano o destinazioni non validi")
     if p["versione"] >= 2:
         revisioni = p.get("strategie")
@@ -83,10 +84,14 @@ def _verifica(p, *, nuovo=False):
         raise ValueError("Versione del piano non coerente con le strategie")
     for chiave in ("prima", "dopo"):
         _griglia(p[chiave])
-    if p["versione"] == 3:
+    if p["versione"] >= 3:
         controllo_mandato.verifica(p, nuovo=nuovo)
     elif "mandato" in p:
         raise ValueError("Versione del piano non coerente con il mandato")
+    if p["versione"] == 4:
+        scala.verifica(p, corrente=nuovo)
+    elif "scala" in p or nuovo:
+        raise ValueError("Versione del piano non coerente con la scala")
     verificati = p["verificati"]
     if not isinstance(verificati, list) or len(set(verificati)) != len(verificati) or set(verificati) - set(ORDINE):
         raise ValueError("Elenco verifiche alterato")
@@ -104,7 +109,7 @@ def _verifica(p, *, nuovo=False):
                 raise Conflitto(f"{nome} ha già un ordine diverso")
 
 
-def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riserva=None):
+def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riserva=None, riletti=None):
     """Un elemento di blocchi per casella dovuta. riserva è il piano della Midnight."""
     destinazioni = obiettivi(turno)
     _griglia(prima)
@@ -134,7 +139,8 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riser
                         or riserva["prima"][n][1] != ""):
                     raise Conflitto(f"{n} casella {i+1}: ordine preesistente da preservare")
             dopo[n][i] = t
-    p = dict(versione=3, mandato=deepcopy(mandato), strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
+    p = dict(versione=4, scala=scala.rilettura(turno, riletti),
+             mandato=deepcopy(mandato), strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
              dopo=dopo, verificati=[], gear=impronte(gear))
     _verifica(p, nuovo=True)
     return p
@@ -168,6 +174,8 @@ def ricarica(originale, sha_piano, stato, *, letture=None, solo_archivio=False):
         if not isinstance(letture, (tuple, list)) or len(letture) != 2:
             raise ValueError("Per riprendere servono due letture Gear aggiornate")
         verifica_ripresa(originale, *letture)
+        if originale["versione"] == 4:
+            scala.verifica(originale, corrente=True)
     if base["verificati"]:
         raise Conflitto("Il piano iniziale deve avere verifiche vuote")
     if stato is None:
@@ -187,6 +195,9 @@ def prossima(p, nome, attuali, fase_sito, *, ora=None):
     if p.get("solo_archivio"):
         raise Conflitto("Il piano storico serve solo per il confronto con la riserva")
     _aperto(p["turno"], fase_sito, ora)
+    if p["versione"] != 4:
+        raise Conflitto("Il piano precedente alla verifica della scala è solo storico")
+    scala.verifica(p, corrente=True)
     _coppia(attuali)
     if nome not in ORDINE:
         raise ValueError("Personaggio non autorizzato")
