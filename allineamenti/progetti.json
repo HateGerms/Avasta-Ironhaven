@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-24_18",
+  "turno": "2026-12-24_22",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,18 +8,18 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Vera non trova marciume nella Drying House. Strisce recenti ancora umide al centro, girate e distanziate sul vapore. Nessuna nuova porzione confermata.",
-      "turno": "2026-12-24_18"
+      "fonte": "Kacia ha porzionato pemmican e seguito lo stufato secondo Vera. Nyx ha consumato parte della propria scorta. Nessun nuovo totale.",
+      "turno": "2026-12-24_22"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris, Durin e Baldrik concordano su 64 bossoli validi. Dodici sabot separati nella scatola, ripartizione discordante 10 e 2, 6 e 6, 12 e 0. Lotto sospeso per controllo.",
-      "turno": "2026-12-24_18"
+      "fonte": "Iris ha controllato due volte ciascuno dei dodici sabot col micrometro azzerato sul campione. Dieci conformi e due fuori misura separati nella scatola. Restano 64 bossoli validi dal turno precedente.",
+      "turno": "2026-12-24_22"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Drogath ha agganciato il Brak II sulla Central Promenade. Fonte spenta e cavi tesi. Volt e lampade contesi fra Gear e cronache. Nessuna consegna o accensione.",
-      "turno": "2026-12-24_18"
+      "fonte": "Baldrik conferma la scritta VOLT sul telaio e quattro lampade sul Brak II, separati dalla fonte primaria spenta. Il Gear li attribuisce a Varrik. Nessun passaggio.",
+      "turno": "2026-12-24_22"
     }
   },
   "schede": {
@@ -44,9 +44,9 @@
           "quando": "Da subito sugli esemplari liberi",
           "prova": "Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi",
           "esito": {
-            "stato": "in corso",
-            "fonte": "Baldrik e Lollino hanno riservato acciaio da utensili. Aron ha esaminato martelli, lime e chiavi. Mancano sette tipi di utensili e restano da accertare le prove e la consegna.",
-            "turno": "2026-12-24_14"
+            "stato": "pronto",
+            "fonte": "Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare.",
+            "turno": "2026-12-24_22"
           }
         },
         {
@@ -60,8 +60,8 @@
           "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione",
           "esito": {
             "stato": "in corso",
-            "fonte": "Baldrik e Lollino hanno finito le pinze sul banco della terrazza. Presa sul filo senza slittamento e apertura libera prima della tempra. Mancano consegna, cacciaviti e riga.",
-            "turno": "2026-12-24_18"
+            "fonte": "Baldrik ha consegnato le pinze ad Aron che le ha riposte in Zone D. Mancano cacciaviti e riga.",
+            "turno": "2026-12-24_22"
           }
         },
         {
@@ -105,19 +105,23 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Vera non trova marciume nella Drying House. Strisce recenti ancora umide al centro, girate e distanziate sul vapore. Nessuna nuova porzione confermata."
+      "Kacia ha porzionato pemmican e seguito lo stufato secondo Vera. Nyx ha consumato parte della propria scorta. Nessun nuovo totale."
     ],
     "19": [
       "in corso",
-      "Iris, Durin e Baldrik concordano su 64 bossoli validi. Dodici sabot separati nella scatola, ripartizione discordante 10 e 2, 6 e 6, 12 e 0. Lotto sospeso per controllo."
+      "Iris ha controllato due volte ciascuno dei dodici sabot col micrometro azzerato sul campione. Dieci conformi e due fuori misura separati nella scatola. Restano 64 bossoli validi dal turno precedente."
     ],
     "20": [
       "in corso",
-      "Drogath ha agganciato il Brak II sulla Central Promenade. Fonte spenta e cavi tesi. Volt e lampade contesi fra Gear e cronache. Nessuna consegna o accensione."
+      "Baldrik conferma la scritta VOLT sul telaio e quattro lampade sul Brak II, separati dalla fonte primaria spenta. Il Gear li attribuisce a Varrik. Nessun passaggio."
+    ],
+    "21.1": [
+      "pronto",
+      "Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare."
     ],
     "21.2": [
       "in corso",
-      "Baldrik e Lollino hanno finito le pinze sul banco della terrazza. Presa sul filo senza slittamento e apertura libera prima della tempra. Mancano consegna, cacciaviti e riga."
+      "Baldrik ha consegnato le pinze ad Aron che le ha riposte in Zone D. Mancano cacciaviti e riga."
     ]
   }
 }
