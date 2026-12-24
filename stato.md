@@ -6,7 +6,7 @@
 
 **Priorità** · Portare i sette a Ironhaven con Aeryth in testa, Gundren e i due carri. Sono al margine nord di Volcanic Mouth. Verificare arrivo, ricovero di Drone163 e stato di Varrik. Nyx è stanco a Cliffs Foot dopo la ricerca negativa di Reptile. Davide ha disposto il rientro di Nyx già in Afternoon al posto del sonno sul posto. Verificare l’arrivo e la fatica. Proseguire la linea in officina.
 
-**Prossimo turno** · Afternoon delle 14 di Dublino. Giro Noon chiuso alle 10:45 sul sito. [Piano](piani/2026-12-24_10.json) e [11 prime verificate](piani/2026-12-24_10.verifiche.json), seconde intatte. Al giro delle 14:35 leggere gli esiti prima di preparare Evening. [Decisioni su caselle e rettifiche](allineamenti/decisioni.md).
+**Prossimo turno** · Afternoon delle 14 di Dublino. Giro Noon chiuso alle 10:45 sul sito. [Piano iniziale](piani/2026-12-24_10.json) e [verifiche](piani/2026-12-24_10.verifiche.json). Per il bilancio fa fede la [rettifica del rientro di Nyx](piani/rettifiche/2026-12-24_10_rientro_nyx.json) con [11 prime verificate](piani/rettifiche/2026-12-24_10_rientro_nyx.verifiche.json), seconde intatte. Al giro delle 14:35 leggere gli esiti prima di preparare Evening. [Decisioni su caselle e rettifiche](allineamenti/decisioni.md).
 
 **Bilancio** · [Noon del 24](registri/2026-12-24_10.md) incluso una volta, 10 pieni e una ricerca fallita. **786 pieni su 885**. Doppia lettura concorde, 426 voci Gear invariate.
 
@@ -54,6 +54,6 @@ Le quantità e le diciture originali di Kacia sono nella [scheda storica delle s
 
 - **Davide, 24 dicembre 2026 · Missione di Nyx**. [Rettifica del Noon](piani/rettifiche/2026-12-24_06_nyx.json) eseguita. La ricerca a Cliffs Foot non ha localizzato Reptile. Solo in caso di incontro Nyx gli dirà che Varrik è ferito e gli chiederà di accompagnarlo a Ironhaven. Nessuna delega a Reptile assente.
 
-- **Davide, 24 dicembre 2026 · Rientro di Nyx**. «Facciamo.tornare casa Nyx». Rientro diretto da Cliffs Foot verso Ironhaven a partire dall’Afternoon delle 14, senza proseguire la ricerca. Da rettificare la sola prima casella di Nyx se ancora conforme. Controllare separatamente il confine e l’ingresso a casa.
+- **Davide, 24 dicembre 2026 · Rientro di Nyx**. «Facciamo.tornare casa Nyx». Rientro diretto da Cliffs Foot verso Ironhaven a partire dall’Afternoon delle 14, senza proseguire la ricerca. Rettifica confermata alle 11:37 di Dublino. Cambiata solo la prima casella di Nyx. Controllare separatamente il confine e l’ingresso a casa.
 
 Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore, con fonte e data. Le scadenze restano nelle [attese](attese.md). Il [registro](registri/) conserva la cronologia. Per le direttive precedenti al rientro consultare la [copia storica del 24 dicembre](storico/riordino-2026-12-24/README.md).

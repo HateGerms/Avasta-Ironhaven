@@ -16,7 +16,7 @@ Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Ri
 
 ## Noon del 24
 
-Sette al margine nord di Volcanic Mouth, Gundren con loro, entrambi i carri oltre il confine. Ustione di Varrik in guarigione, 32 ore residue. Nyx stanco sulle cenge di Cliffs Foot, ricerca di Reptile senza tracce. Nessun contatto. Riposo fino a sera ordinato, risultato atteso.
+Sette al margine nord di Volcanic Mouth, Gundren con loro, entrambi i carri oltre il confine. Ustione di Varrik in guarigione, 32 ore residue. Nyx stanco sulle cenge di Cliffs Foot, ricerca di Reptile senza tracce. Nessun contatto. Su richiesta di Davide il riposo è stato sostituito dal [rientro verso Ironhaven](../piani/rettifiche/2026-12-24_10_rientro_nyx.json) in Afternoon. Da verificare posizione e fatica.
 
 Iris ha affiancato Aron in officina. Tornio e fresatrice in ordine. Julia e Aron hanno verificato carenze di utensili e materiali per i mantelli in Zone D. Kacia ha salato la capra con Julia, Arzazi ha risposto dal gatehouse. Lollino e Fabbro hanno rivestito la vasca con Baldrik. Vedi [registro](../registri/2026-12-24_10.md).
 
