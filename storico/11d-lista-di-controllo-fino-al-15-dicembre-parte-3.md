@@ -1,0 +1,56 @@
+# Avasta – Doti di razza ed effetti degli artefatti (02a3): terza parte della lista di controllo, da rileggere con `02a` e `02a2` a ogni batch
+
+Staccata da `02a` il 15 dicembre 2026 alle 14:26 (orologio): la lista era arrivata a 60.760 caratteri e non si caricava piu intera nel progetto, come era gia successo a 59 mila il 12 dicembre (allora nacque `02a2`). Qui sta la **parte D** parola per parola. Le altre parti (A, B, C, E, F, G) restano in `02a`; E, H e I stanno in `02a2`. Niente e stato tolto.
+Legenda: ✅ confermato nei resoconti · 🗣 detto da Davide · ❓ da verificare · 💡 proposta di Claude · 📜 parole del narratore.
+
+## D. Doti di razza ed effetti degli artefatti: quando nominarli
+🗣 (11 dic, 11:11-11:19): una dote si scrive **solo se serve all'azione**, con le parole della scheda, mai come magia; per intero con un compito solo, corta con tre ordini. "L'udito in battaglia ci sta, e ci sta anche mentre si lavora, se serve l'udito"; "questo vale per tutte le razze". 🗣 (14 dic, 10:09) Anche i **tratti** del personaggio si usano così, solo quelli che servono all'azione e con le parole della scheda: l'empatia, la calma e la xenofilia di Vera con Drone 43 ("puoi abusare i tratti di Vera ... per manipolare il narratore un po'").
+
+| Razza | Parole della scheda | Quando si nomina | Forma corta | Adatta a; da evitare |
+|---|---|---|---|---|
+| Nano | "Structural intuition", "Exceptional endurance", "Natural navigation", "Hard to knock down", "Resilient", "Strong" | Leggere roccia, pareti, portelli e macchine; trovare minerali; scegliere dove tagliare, ancorare, costruire; guidare la strada | "with your structural intuition" | Costruire, forgia, fonderia, rilievo, muratura (con un attrezzo nuovo avvisa prima del danno); non come guida o messaggero |
+| Elfo | "Good hearing and night vision", "Naturally agile and precise", "Superior balance", "Intelligent" ("Weaker and less durable than humans": niente pesi) | **Udito**: esplorazione, guardia, battaglia, imboscata, e al lavoro quando un suono dice qualcosa (un cuscinetto che gratta, una perdita). **Vista al buio**: notte, gallerie, nave, guardia. **Precisione**: mira e lavori fini. **Vento, luce e tremolio**: tiri lunghi e aria calda. **Equilibrio**: muoversi in silenzio | "with elven precision, hearing and night vision" (battaglia, buio); "with your elven precision" (lavori fini) | Lavori fini, elettrico, chimica, cure, tiro, guida di notte, domare; niente pesi né scavo |
+| Troll | "Very large about 3 meters", "Very strong", "Low intelligence", "Slow moving", "Natural healing" | Alzare, portare, forzare, battere | "with your great troll strength" | Scavo, trasporto, maglio, laminatoio, pesi nel montaggio; mai lavoro nuovo da solo, di fino o pericoloso |
+| Orco | scheda ❓ | Carro e trasporti | — | Carro e troodonti, due viaggi lunghi a turno, aiuto nei montaggi; lavoro nuovo ❓ |
+| Umano | "Fast learner", "Decent at diplomacy and trading" (scheda di Julia, 12 dic) | Quando impara ("learn from her… as she does") | — | Affiancata impara in un turno; cure, diplomazia; mai al buio da sola |
+| Catfolk | "Night vision", "Small frame", "less cooperative", "Fast reflexes", "Directional sense of smell", "Sleeps during day", "Low empathy" (scheda di Nyx, 12 dic) | Fiuto in viaggio, a caccia e nelle raccolte; riflessi nei pericoli; vista al buio di notte | "with your directional sense of smell alert for danger"; di notte "your directional sense of smell and night vision" | Raccolta, lacci, lavoro di notte e da solo ("less cooperative"); niente pesi ("Small frame": il limite non si scrive); dorme al Morning |
+| Lizardfolk, goblin, halfling | non ne abbiamo; doti in `01` | — | — | — |
+
+🗣 **Il fiuto di Nyx nelle faccende di tutti i giorni** (15 dic, 14:20: "Nyx comunque puo usare il suo olfatto in tantissime situazioni… bisogna capire quando ogni abilita razziale puo essere usata e ha senso scriverla nelle faccende quotidiane"). "Directional sense of smell" non serve solo in viaggio e a caccia: dice **che cosa** e **da che parte**. Casi di casa, con la frase:
+- **Gas e aria cattiva**: sfiati, crepe nuove, gallerie ("sniffing every fresh rock fissure for sulfur or bad volcanic air", ✅ 13 dic).
+- **Magazzino e viveri**: il vaso andato a male prima di aprirlo, il mosto che fermenta bene o no ("smelling which of Kacia's must jars has turned").
+- **Conceria**: la pelle che si concia o che marcisce ("smelling which hides are curing and which are going rotten").
+- **Macchine**: isolante o grasso che brucia, prima che sia un incendio ("smelling for scorching insulation along the switchboard branches").
+- **Laboratorio**: cloro, zolfo o ammoniaca che escono da dove non devono ("smelling for chlorine escaping the cell").
+- **Colture di penicillina**: il piatto contaminato ha un odore sbagliato ("smelling which penicillin dishes have soured").
+- **Acqua**: una fonte guasta prima di berla.
+- **Animali**: dove bevono le capre (✅ 12 dic), un predatore vicino ai lacci.
+
+
+🗣 **L'udito elfico è l'unico accesso alla voce di Roger** (15 dic, 15:16-15:20). Metà dei suoni che fa stanno sopra l'udito umano: all'Afternoon del 15 Nymeris li ha chiamati a voce 📜 "whenever Vera's human ears missed them". Quindi alle lezioni un'elfa non è la scorta, è lo strumento, ed è **l'unica che può imparare a pronunciarli**: 🗣 "Nymeris può praticare la lingua aliena con Roger!". Le tre chiavi, una per persona:
+- **Vera** (umana, "Fast learner"): gli oggetti, lo scambio e il **Thirty Six Sided Cube**; tiene l'**Alien Language Handbook** (segni della mano e facce del cubo).
+- **Nymeris** (elfa, "Good hearing"): sente i click, i fischi e i pop, **li ripete finché lui non risponde** e li scrive nell'**Alien Sound Handbook**, il suo (cuoio e fibra, chiesto ad Aron): i suoni e come si fanno.
+- **Julia** (umana, "Fast learner"): gli insegna il linguaggio dei gesti, perché le mani ce le ha e la gola forse no.
+❗ **Due quaderni, due nomi distinti**, se no il narratore ne fa uno solo (🗣 15 dic, 15:17: "che dia un nome specifico al quaderno, che faccia capire al narratore di cosa si tratta"): in ogni blocco il nome intero, mai "the handbook".
+
+🗣 (15 dic, 14:16: "voglio che le abilità di razza siano utilizzate in ogni situazione dove hanno senso") **Dal 15 dicembre lo script controlla le doti**: per ogni personaggio guarda la razza e, se nel blocco c'è l'azione che chiede una dote (alzare o portare per un troll, leggere, tagliare o costruire per un nano, mirare, ascoltare o il buio per un'elfa, fiuto, buio e riflessi per Nyx, imparare o insegnare per un'umana) e la dote non è scritta, lo segnala con la frase giusta. È una NOTA, non una REGOLA: si legge e si decide.
+
+**Effetti degli artefatti**: frasi lunghe e corte in `13b` (sezione dell'11 dicembre, giorno) e nello script, che segnala l'artefatto senza la sua frase. Solo l'effetto visto da quel personaggio, mai gonfiato; niente numeri; solo quando l'artefatto lavora, non quando si porta o torna nello zaino. Per il Ray Gun solo se c'è spazio.
+
+**Light Glass** 🗣 (11 dic, 14:57-15:01):
+- Si ordina con verbo e scopo: **"Use your Light Glass plate to see…"**, e il calore è la cosa da vedere; mai come descrizione appesa a un'altra frase ("through your Light Glass plate showing…").
+- **Per le elfe solo il calore**: "le elfe vedono già al buio", il buio reso chiaro doppia la vista notturna e il narratore sceglie il doppione. Regola generale: l'effetto di un artefatto si scrive solo se dà qualcosa che la dote di razza non dà già, e un effetto solo per frase.
+- Usi: esseri vivi dietro i ripari ("the warm heat bloom of every alien"); in esplorazione e nelle ricerche, artefatti nascosti, fonti di calore e ciò che è sotto corrente ("each faint orange glow of hidden heat… where an alien artifact or live cable hides"). In officina solo per cercare un punto caldo.
+- 🗣 (15 dic, 14:18: "non solo come strumento da infermiera, ma puo essere utile anche per verificare problemi strutturali nelle cose che costruiamo… ci sono tantissime situazioni dove la light glass puo essere utilizzata") **La Light Glass e il nostro strumento di controllo termico**: ovunque un guasto si veda come calore, e **senza smontare niente**. E l'unico controllo non distruttivo che abbiamo, e fino al 15 dicembre e stato usato quasi solo per trovare alieni.
+  - **Perdita di vapore o di gas**: il pennacchio caldo a un giunto. ("use your Light Glass plate to see every hot plume of escaping steam at each valve flange and pipe joint")
+  - **Cavo o contatto sovraccarico**: il punto caldo sul ramo sbagliato. ("use your Light Glass plate to see every hot spot along the switchboard branches and their wires")
+  - **Cuscinetto o ingranaggio che scalda**: attrito dove non deve essercene. ("use your Light Glass plate to see every bearing and gear running hot on the lathe")
+  - **Parete di forno o di caldaia assottigliata, crepa**: il calore passa dove il muro e sottile. ("use your Light Glass plate to see where the furnace wall runs hot and thin")
+  - **Getto che raffredda male**: il pezzo che si raffredda a chiazze si creperà. ("use your Light Glass plate to see where the casting cools unevenly") ➜ lega con le cose in attesa (`10`).
+  - 🗣 **Una Light Glass a testa** (15 dic, 14:20: "tutti devono avere una light glass tranne i troll e tranne gli NPC o i personaggi degli altri giocatori. Se ce l'hanno gia, amen"): **tutti e nove i nostri non troll**. Niente ai troll (Drogath, Gromm), niente agli abitanti, niente ai personaggi di altri giocatori; **Gundren ne ha gia una sua e resta cosi**.
+  - Conto al 15 dicembre: ce l'hanno Varrik (6), Aeryth (elmo), Nymeris (elmo), Durin (2), Nyx (occhialoni); **mancano a Vera, Iris, Julia e Baldrik**. Varrik ne da quattro e gliene restano due. Nello zaino comune delle elfe ce ne sono altre cinque di riserva.
+  - Passaggio in **un turno solo**, col modello provato del Ray Gun a Nyx (Midnight del 12): chi da "give Iris one of your Light Glass plates to keep in her own pack", chi riceve "take the Light Glass plate Varrik gives you to keep in your own pack".
+- ✅ **Su un corpo vivo, per curare** (Nymeris su Roger, dall'Evening del 14 al Morning del 15): la lastra ha mostrato le piaghe rosse e vive sulla pelle bianca sotto la lampada, e da lì sono nate le medicazioni alla penicillina e il controllo giorno per giorno (📜 "His sores are cooling, clean, and healing without suppuration"). ➜ La Light Glass è anche uno strumento da infermiera: infiammazioni, ferite e febbre si vedono col calore. Frase: "use your Light Glass plate to see every hot swelling and raw sore on his skin".
+- La nebbia della Mist Stone la ferma (limite visto, mai nei prompt): durante una ricerca con la Light Glass la Mist Stone resta nello zaino.
+- Lo script segnala il buio reso chiaro scritto a un'elfa (REGOLA) e la Light Glass senza "Use your Light Glass plate to see" (NOTA).
+- ✅ 12 dic, Morning: nella ricerca il narratore ha scritto il calore tre volte (Aeryth: 📜 "spotting faint orange glows where heat hid beneath the damaged panels") e ogni volta c'era qualcosa dietro. Di guardia e alle porte scrive il buio chiaro (📜 "as bright as day without any lights or heat glow showing"): non è un difetto, vuol dire che non c'è niente di caldo.

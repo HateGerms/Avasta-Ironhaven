@@ -1,0 +1,62 @@
+# 07zzzr. Registro del giro delle 18:35 del 20 dicembre 2026 (resoconti dell'Evening, Midnight del 20 in casella)
+
+Scritto il 20 dicembre 2026 alle 18:45 (orologio). Registro precedente: `07zzzq`. Stato vivo riscritto: `23`.
+
+## 1. Il giro
+
+Compito delle 18:35 arrivato in questa chat (`send_later`). Undici resoconti dell'Evening sul sito alle 18:37, prima casella vuota per tutti e undici. Letto tutto da **Chrome**. Lista di controllo `02a`, `02a2` e `02a3` riletta per intero, più `19b` e `19`, perché si entra nella nave.
+
+## 2. Evening del 20: **11 pieni su 11**
+
+Totale dall'inizio: **568 pieni su 643** (`14`).
+
+1. **Vera** ✅ Roger l'ha portata in silenzio lungo il fianco del relitto, fuori vista dal disco, fino a 📜 "a peeled-back panel and a recessed service hatch on the lower mid-western wall"; ha ascoltato il metallo e 📜 "signing clearly to you that no active traps or drones waited in the area". Vera l'ha nominato alla squadra a bassa voce.
+2. **Durin** ✅ ha letto il portello da dietro la roccia: ❗ 📜 "The wall is solid superalloy right behind that panel, there is no hollow doorway there at all"; 📜 "The inner decks run concentrically inward from the central core, so we cannot cut through this flank." Nel resoconto di Vera: 📜 "the open top-middle hatch was the only way into the ship". ➜ **Il portello secondario è finto; l'unico ingresso è il portello centrale in cima**, quello da cui eravamo entrati il 4-5 dicembre (📜 allora "top central entrance hatch").
+3. **Aeryth** ✅ nessun emettitore acceso sullo scafo: 📜 "No active thermal emitters are firing or glowing on the outer seams or panels". Ha visto 📜 "thin sparks snap from the lower metal seams into the stone" (punte di tungsteno che fanno archi) e ha segnato col gesso di Durin le carcasse vuote. Mist Stone di nuovo nello zaino.
+4. **Nymeris** ✅ pendici libere, nessuna bestia grossa; scorpioni giganti sotto la crosta, qualche volatile in alto. 📜 "The slopes are clear, and the steam is venting hard to the southwest".
+5. **Varrik** ✅ campo in una tasca di basalto dietro un pilastro di roccia che nasconde il disco; **muro a secco** senza malta né scalpello (📜 "a sturdy, waist-high windbreak and a covered stone cache"); cavi, barelle, bozzelli e kit da recupero pronti al bordo della cassa.
+6. **Drogath** ✅ e **Gromm** ✅ carretti scaricati senza un rumore; muro di basalto fino alle spalle. Sulla cassa: razioni, pesce affumicato, giare d'acqua, stuoie di felce, cavi e attrezzi.
+7. **Nyx** ✅ **è alla UFO Crash Site**: Mist Stone accesa, una Megalania vista a duecento passi e aggirata, il passo nord chiuso e la salita sulle creste vetrificate (polvere magnetica nera sui sassi); ciondolo chiuso all'arrivo.
+8. **Baldrik** ✅ col Fabbro **ha tirato il filo di resistenza**: 📜 "a continuous, usable coil of fine nickel-chromium resistance wire". ⚠️ Sulla terrazza non c'era la forma di argilla: ha avvolto la resistenza su un mandrino d'acciaio e l'ha messa da parte (📜 i mattoni cotti e le boccole forate sono 📜 "still stacked over by the eastern kiln").
+9. **Iris** ✅ **altre due matrici**, tre in tutto, provate coi calibri. Kacia ha risposto al tubo e fonde il sego.
+10. **Julia** ✅ con Lollino **il banco di caricamento è finito**: misurino che cade sempre uguale, pressa a C, punzone e matrice di tungsteno per gli inneschi, tutto imbullonato e in bolla. ⚠️ Delega di Reptile: nel resoconto Julia dice agli abitanti 📜 "Keep watch at the gates, stay sharp on the hides": la caccia di Reptile non si vede.
+
+## 3. Missione: obiettivo di Davide (16:57-17:02, brainstorming)
+
+🗣 "non dobbiamo uscire da qua senza avere tutti gli artefatti, tutte le cose che ci servono… più parti per i motori… Il nucleo principale dell'energia e un sacco di alieni con noi"; "Salvataggio in sicurezza e recupero di tutti gli artefatti… Più anche le cose che ancora non sappiamo, perché ci saranno dei segreti"; "Possiamo usare tranquillamente Roger per chiedergli se ci sono scorciatoie, se ci sono segreti, armi più potenti dei ray gun… Dobbiamo prendere tutta la conoscenza, computer… AI già sviluppate da loro, dobbiamo veramente setacciare tutto"; "reclutiamo gli alieni… Ci aiutano a difendere, gli diamo le provviste… Chiamiamo altri alieni e praticamente gli svuotiamo la nave… costringiamo il narratore… usando Roger e le elfe… a farci rivelare… i segreti della nave"; **"Il big obiettivo è comunque quello di prendere la fonte primaria"**; "ci facciamo guidare da Roger o dagli altri alieni". Il posto per dormire degli alieni lo costruisce Gundren; la casa viene dopo. Piano in quattro tempi approvato (🗣 16:57 "come piano va bene"): Midnight si entra; Pre-dawn e Morning fermi nella prima stanza (`19b` `B8.4`); Noon il contatto; poi feriti fuori, artefatti, nucleo per ultimo e con il sì di Roger e dei suoi. A casa scorte di salgemma e salnitro 🗣 (16:59 "certo che bisogna recuperarli").
+
+## 4. Midnight del 20 (prima casella), la seconda vuota
+
+**Controllo del mondo**: Vera, Durin, Aeryth, Nymeris, Varrik, Drogath, Gromm alla UFO Crash Site, 📜 "behind the solid basalt and dry-stone camp wall on the southern perimeter", tutti sani, con Roger; carretti scarichi accanto alla cassa. Nyx alla UFO Crash Site, appena entrato da sud, due Ray Gun. Iris al precision assembly bench, Julia sulla upper forge terrace, Baldrik accanto al quadro della terrazza, tutti a Volcanic Mouth.
+
+**Sul sito, riletti dal server** (18:47):
+| Personaggio | Cosa | Caratteri/impronta |
+|---|---|---|
+| Nyx | trova la halfling **Calla** col fiuto e la vista al buio, le dà **uno dei suoi due Ray Gun** "to keep in her own pack", si presentano, la tiene al sicuro dietro la roccia; se non c'è nessuno, guardia alla cassa del campo | 476/210764058 |
+| Iris | il **primo penetratore di tungsteno** sottocalibro per i sabot da 14,50 mm, tornito col divisore e temprato alle forge ad arco, poi quanti più può; Kacia fa **razioni di minerali e acqua salata** per i compagni di Roger con il salgemma e il salnitro che ha, quante più può (rifatto alle 19:01 🗣 18:59: "Non serve. Vanno presi comunque. Nn perdiamo turni con cazzate": il conto di Kacia è caduto) | 480/297594068 |
+| Julia | con Lollino **gli inneschi di rame** sul banco nuovo, quanti più può; Aron porta su dal brick kiln i mattoni cotti e le boccole per il forno da ceramica; Arzazi ripara i lacci | 432/865262195 |
+| Baldrik | col Fabbro **la crosta di salnitro dei secondary tubes** in sacchi, per le razioni aliene e la polvere, Reptile porta i sacchi a Kacia; poi segna col gesso le vene di **zinco** nei deep tubes | 321/429806613 |
+
+**Squadra: si resta al campo** 🗣 (20:07): "Spendiamo questo turno per aspettare Nix e Calla, ok? E parliamo con Roger… Più che altro che ci dia lui un consiglio su come agire, come pensa che sia meglio." Salvati alle 20:09, riletti dal server:
+| Personaggio | Cosa | Caratteri/impronta |
+|---|---|---|
+| Vera | **ripassa con Roger la mappa della nave che lui ha disegnato il 19**: dal portello centrale in cima ai compartimenti nascosti dei suoi, segnando con lui la strada più sicura, **ogni trappola** e ogni porta che si apre su quella strada, "until Roger signs yes over the whole route"; poi la mostra alla squadra a bassa voce (rifatto alle 20:37) | 487/636300848 |
+| Aeryth | **sulla mappa con Vera e Roger**, segna con lui dove sono **la fonte di energia primaria**, le armi più forti, le macchine che pensano e la loro conoscenza, **ogni artefatto**, motori e celle di scorta, stanze nascoste, "until Roger signs yes over each mark" (🗣 20:29 "Iris" letto come Aeryth; rifatto alle 20:37 🗣 20:34: "Computer, fonte principale… artefatti, quelle cose lì dobbiamo parlare") | 445/788192727 |
+| Durin | legge il portello centrale in cima senza aprire; poi **si unisce a Vera e Roger sulla mappa, seguendo le parole di Roger sul Lexicon di Vera**: dove corrono i ponti e la strada più libera per scendere; Aegis per Roger (rifatto alle 20:39 🗣 20:37: "Durin può leggere dal Lexicon di Vera per seguire meglio la conversazione") | 462/454808666 |
+| Drogath | ricarica sul Brak II **tutto quello che aveva scaricato**: le due gomene di cavo d'acciaio, le barelle d'acciaio, i bozzelli, i ganci, i chiodi e le imbracature; poi **primo turno di guardia** con la Gatling, sveglia Varrik (🗣 20:26: "che sia specifico, che rimettiamo tutto dentro al brac") | 480/363232245 |
+| Nymeris | prepara le due sacche di medicine e i quattro kit per i feriti dei compagni di Roger, poi **dorme** | 341/440402542 |
+| Varrik | controlla che il kit da recupero sia intero nello zaino e che **al deposito non resti niente**, tutto legato sui due carretti; poi **dorme** | 481/913464360 |
+| Gromm | ricarica sul Brak **tutto quello che aveva scaricato**: i sacchi di razioni, le ceste di pesce affumicato, le giare d'acqua, le stuoie di felce; poi **dorme** | 411/400669602 |
+| Nyx | trova Calla, le dà un Ray Gun, si presentano e **la porta al campo**; poi **guardia d'allerta** sulle pendici con la Light Glass degli occhiali, nomina ogni calore a Durin e sveglia Varrik (rifatto alle 20:32) | 495/405824294 |
+- **Turni di sonno** 🗣 (20:13): "Qualcuno può dormire… Gli altri fanno la veglia e parlano con Roger… al turno dopo, che sarà quello del pre-down, dormono gli altri, così la mattina hanno dormito tutti… i troll, uno adesso veglia, uno dorme". Alla Midnight dormono Nymeris, Varrik e Gromm; svegli Vera, Aeryth e Durin con Roger sulla mappa; di guardia Drogath e, quando arriva con Calla, Nyx. **Al Pre-dawn dormono Roger, Vera, Aeryth, Durin e Drogath** (di guardia: alla Midnight Drogath e Nyx, al Pre-dawn Nymeris e Gromm) 🗣 (20:22: "Dopo il turno dopo Roger potrà dormire e questi che stanno parlando con lui anche"); svegli Nymeris (medica Roger prima che dorma, poi guardia d'allerta con la Mist Stone, la Light Glass e lo zoom), Varrik (la strada dei carretti fino al portello in cima e il controllo di scudi, lampade e barelle) e Gromm di guardia. Gli artefatti da mostrare a Roger (idea di Davide delle 20:11) vanno al Morning, se si entra al Noon.
+- **Quando si entra**: 🗣 "poi la mattina entriamo". Il Morning gira alle 6 mentre Davide dorme (`19b` `B8.4`: niente avanzate in un turno che non segue): domanda a Davide, Morning o Noon. Il controllo delle 21:30 è stato cancellato.
+
+- **Niente complicazioni nei prompt** 🗣 (20:32): "non nominare il terremoto, non nominare frane o complicazioni, tienile fuori dalla narrazione". Tolti "fallen in since" (Durin) e le porte sigillate (Vera). 🗣 20:34: "le trappole vanno bene nominarle, le porte sigillate un po' meno perché altrimenti ci bloccano l'uscita… non evitiamo complicazioni, più che altro va bene che sappiamo dove siano": le trappole tornano nel blocco di Vera. È il principio 5 di `02a` (il narratore fa accadere ciò che legge), non una regola nuova.
+- **Sonno:** eccezione decisa da Davide (20:13): Nymeris, Varrik e Gromm dormono alla Midnight, e al Pre-dawn dormono gli altri quattro della squadra.
+- **Deleghe**: Kacia (Iris), Lollino, Aron, Arzazi (Julia), Fabbro e Reptile (Baldrik). Tutti e sei.
+- **Script**: nessuna riga REGOLA. NOTE volute: Nyx (fast reflexes, non serve per trovare una persona), Iris e Durin (Roger nominato senza "until": nel blocco di Iris Roger non c'è, in quello di Durin il traguardo è nel blocco di Vera). Il blocco comune per entrare (versione A) resta in `mid20.json` per il Noon del 21: lì la riga REGOLA sul viaggio è voluta (lo script vuole una direzione, e per entrare nella nave non c'è).
+- **Calla**: seconda eccezione al principio 13 decisa da Davide (🗣 15:25-15:27), scritta in `02a`.
+
+## 5. Da controllare al giro delle 22:35
+
+Che consiglio ha dato Roger (come entrare, dove sono i suoi, come chiamarli) e che cosa c'è da prendere nella nave; che cosa ha visto Durin nel portello in cima; se Nyx ha portato Calla al campo; se il Ray Gun risulta passato (scheda di Nyx: un Ray Gun solo); quanti penetratori; quanti inneschi; quante razioni ha fatto Kacia; quanti sacchi di salnitro; dove sono le vene di zinco; se i mattoni del forno sono sulla terrazza. Poi Pre-dawn nella prima casella e Morning nella seconda: al Pre-dawn dormono Vera, Aeryth, Durin, Drogath; Nymeris medica Roger e gli mostra gli artefatti sconosciuti, Varrik legge la strada dei carretti, Gromm di guardia. Si entra al Morning o al Noon, come dice Davide. Il salgemma alla salina di giorno. In `05` vanno Megalania, Utahraptor e le creste vetrificate coi solchi di slitta.

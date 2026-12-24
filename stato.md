@@ -2,7 +2,7 @@
 
 **Ultimo turno verificato** · 2026-12-24_02 · Pre-dawn del 24 dicembre 2026 · Atlas
 
-[Registro del turno](registri/2026-12-24_02.md) · [Attese](attese.md) · [Stato precedente](fonti/02.md) · [Ultimo registro di Claude](fonti/03.md)
+[Registro del turno](registri/2026-12-24_02.md) · [Attese](attese.md) · [Stato precedente](fonti/02.md) · [Decisioni della Midnight](fonti/03.md) · [Ultimo registro di Claude](storico/registri/07zzzzzi-stato-24-dicembre-notte.md)
 
 **Priorità** · Rientrare con i due carri. Tutti gli otto sono al sito del relitto, fuori dalla nave. La fonte primaria è sul Brak II. Controllare sul Brak la posizione di Drone163, che i resoconti danno a bordo ma la voce Gear di Gromm colloca ancora dentro la nave. Nessun ritorno a cercare Drone137. Niente offerte di cibo o acqua, né tentativi di comunicare con Drone163. Ustione di Varrik medicata, 40 ore residue sul suo profilo. Nessun altro ferito fra gli undici.
 
@@ -26,9 +26,9 @@
 | **Afternoon del 23** | 11 | 0 | ✅✅ **fonte primaria intera sul Brak II**; console già svuotate; Drone163 muto; ❗ Gundren arrivato, Mirfak e Oziggies usciti col fumo; a casa la linea delle munizioni |
 | **Evening del 23** | 11 | 0 | ✅✅ **Drone163 preso vivo**, nessuno dei nostri ferito, Gundren l'ha disarmato e portato ai carretti; muto, non beve; galleria ovest già vuota; fonte all'ultima curva sotto l'atrio; niente fili tesi attivi; a casa la linea delle munizioni, pemmican, carne nella Drying House |
 | **Midnight del 23** | 4 | 6 | ❌ e 1 fallito (Durin): Drone137 spara dal portello nel soffitto, **Varrik ferito**, niente presa; est già vuoto; Drone163 non beve; ✅ micrometro, culla d'acciaio, chiavistello |
-| **Pre-dawn del 24** | 8 | 3 | Valutazione prudente. Otto fuori e due carri recuperati. Drone163 da riconfermare, nuova medicazione di Varrik. A casa micrometro verificato, carne girata, percorso del cavo segnato. |
+| **[Pre-dawn del 24](registri/2026-12-24_02.md)** | 11 | 0 | Otto fuori e due carri recuperati. Drone163 da riconfermare, nuova medicazione di Varrik. A casa micrometro verificato, carne girata, percorso del cavo segnato. |
 
-Totale provvisorio di 764 pieni su 863. Base precedente di 756 pieni su 852. Le tre verifiche aperte riguardano Nyx, Aeryth e Gromm.
+**767 pieni su 863** al Pre-dawn del 24, secondo il [registro di passaggio](storico/registri/07zzzzzi-stato-24-dicembre-notte.md) e i [criteri di valutazione](storico/14-punteggio-dei-turni.md). Le verifiche su Nyx, Aeryth e Gromm restano aperte nel registro.
 
 ## 2. Decisioni di Davide in vigore (le regole sono in `02a`)
 - **Linea delle munizioni di nuovo avanti dal Morning del 24** 🗣 (24 dic, circa 00:20: "Ok"): Iris ai sabot con la barra di lega leggera di Baldrik; Baldrik gru e vasca dello zinco. Morning rifatto per tutti e due (Iris 484/866370877, Baldrik 460/375447941): superano `07zzzzzh` §6. Lo strumento ad ago slitta. La linea non si ferma più senza dirlo a Davide.
@@ -67,40 +67,9 @@ Totale provvisorio di 764 pieni su 863. Base precedente di 756 pieni su 852. Le 
 - **Mist Stone** 🗣: accesa fuori e in combattimento, spenta davanti a chi si deve convincere. **Forno da ceramica** 🗣: i pezzi alla Great Magma Furnace. Impianti fissi, Ray Gun anche attrezzo: `02a` principi 13 e 14.
 - **Obiettivi** (16 dic): i primi sei di `25` più il 7. Obiettivo 1 ✅. Gli obiettivi 2 e 6 passavano da Roger: da rivedere con Davide (`00d`, punto 4).
 
-## 2b. Cose da tenere vive nella memoria del narratore 🗣 (22 dic, 20:38-20:40)
-Solo le cose che contano, soprattutto la conoscenza: **non a ogni turno e niente elenchi di attrezzature** 🗣. Si usano dentro un lavoro vero; se una tace da due o tre giorni diventa la cosa breve prima del sonno (`02a` principio 6).
-| Cosa | Chi | Ultima volta | Prossima |
-|---|---|---|---|
-| **the Thirty-Six-Sided Cube**: 📜 "It holds our knowledge" | Vera | Pre-dawn del 23 | a casa, prima del sonno, entro il 26 |
-| **il Lexicon** e la **lingua aliena** | Vera, le elfe | Lexicon: Evening del 22; lingua: **Midnight del 23** (Vera a Drone163) | a casa, non con Drone163 🗣; Lexicon entro il 26 |
-| **mappa della nave** | Vera | **Morning del 23** | quando si va in un posto nuovo |
-| **Le lezioni di Drone 43** su celle e motori, Alien Machine Handbook | Baldrik, Iris e Julia | Pre-dawn del 24, Baldrik ha ripassato la ricarica e tracciato il percorso del cavo | quando si lavora sulla fonte primaria |
-| **console di L.U.N.A.** ❗ su nessuna scheda | — | Pre-dawn del 23: 📜 "twenty-seven little electromagnetic clapper relays", tutti liberi | fra una settimana |
-| **Doghdba e Zippy** | Nymeris, ora via | **Morning del 23** (nutriti da Arzazi) | ogni due o tre giorni |
-| **Il Volt** | Quattro lampade del Brak II alimentate dal Volt, scheda di Drogath. Nelle fonti precedenti assegnato a Varrik | Pre-dawn del 24 | al rientro distinguere il Volt dalla fonte primaria |
-| **stazione di ricarica** | Baldrik | Noon del 22 | quando si carica una cella |
-| **centrale grande** | — | Afternoon del 19 | un controllo ogni tanto |
+## 2b e 3. Memoria e attese
 
-## 3. Attese con un tempo
-| Cosa | Dove | Quando si guarda |
-|---|---|---|
-| **Fonte primaria** spenta sul Brak II, distinta dal Volt. Culla pronta e percorso del cavo segnato a gesso. Verificare che il carico raggiunga Cliffs Foot con Drogath. | UFO Crash Site | Morning del 24 |
-| **Drone163** legato, guarito secondo Nymeris e il Gear di Gromm. I resoconti lo danno sul Brak ma la descrizione del Gear lo colloca ancora all’interno. Controllare all’arrivo. Nessuna offerta di cibo o acqua né parole. Stanza di Drone 43, legacci tolti solo a porta chiusa. Se ancora non beve, ricordare il rischio a Davide al rientro. | Con Gromm, posizione esatta da verificare | Morning del 24 |
-| **Drone137** ha sparato da est ed è stato respinto, secondo Gromm. Nessun nuovo tentativo di cattura. | Relitto | solo in caso di nuovo contatto |
-| **Mirfak e Oziggies**: usciti dal portello all'Afternoon del 23 col fumo, non più visti (né Evening né Midnight). Se tornano a mani vuote, Nymeris cura Mirfak 🗣 | fuori dalla nave ❓ | a ogni giro |
-| **Rientro**. Otto fuori, Gundren uscito secondo i resoconti. Controllare gruppo, carri, salute e stanchezza prima di puntare a Volcanic Mouth. Il rientro al Noon è una stima. | UFO Crash Site verso Cliffs Foot | Morning del 24 |
-| **Officina e stanza**. Micrometro provato con tre letture uguali. Campione e astuccio ancora da confermare. Culla e chiavistello esterno pronti. Verificare cavo e prova della gru, vasca dello zinco, controllo della stanza di Drone 43. Strumento ad ago rinviato. | Upper forge terrace e gatehouse | Morning del 24 |
-| **Officina**. Verificare la consegna della barra di lega di Baldrik a Iris e quanto concluso da Iris. Stato dei bossoli da verificare. | Upper forge terrace | Morning del 24 |
-| **Carbone**: la storta è vuota, il carbone è a casa (Fabbro, Afternoon), in parte macinato | casa | quando serve |
-| **Pelli di capra e volpe**: Midnight, Aron le lavora morbide, esito ❓; Morning: mantelli da neve col cappuccio | leather workshop | Morning del 24 |
-| **Viveri**: 📜 "dense pemmican and dried meat are severely depleted" (Morning del 23). Pemmican fatto all'Evening; alla Midnight strisce ancora umide e altra carne (capra, Megalania) appesa nella Drying House; Pre-dawn girate da Julia. Al Morning verificare pemmican e altra carne stesa. Senza Reptile non caccia nessuno | Zone D | ogni mattina |
-| **Bast** (fibra, corda, tela, bende) e cuoio: finiti. L'ibisco non c'è a Volcanic Mouth ❓: 💡 un giro di Nyx nella Dire Jungle al rientro (fibra, legna, calcare), missione che decide Davide | — | al rientro della squadra |
-| **Creste vetrificate**: solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro | fra Cliffs Foot e il relitto | `05` |
-| **Mech suit**: manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto | upper forge terrace | quando Davide decide |
-| **Silenziatore e fucile da cecchino di Nyx**: decisi il 12 dic 🗣, mai fatti | — | — |
-| **Ipoclorito**: finito al Noon; la cella è spenta finché Nymeris è via | laboratorio | al rientro |
-| Carica delle due celle attive | stazione | mai col big arc furnace acceso |
-| Vetro nel crogiolo col Ray Gun; stazione a quattro celle | — | rimandati 🗣 |
+[Attese, scadenze e richiami al narratore](attese.md) contiene le due tabelle aggiornate a ogni turno. Per gli obiettivi di lungo periodo vedi [09](fonti/09.md).
 
 ## 4. Scorte (📜 Kacia al Morning del 23, inventario dell'Afternoon del 20 e i resoconti dopo)
 - **Finite del tutto**: 📜 "Fresh pulverized charcoal", "cured hides, leather, usable bast cordage, bast cloth, and clean bast-cloth bandages" (Morning del 23; il carbone è di nuovo a casa dall'Afternoon, Fabbro); in più cappucci di pelliccia, fibra d'ibisco, tondini di ferro avanzati, bauxite fine, grafite, calcare e calcite, argento ❓, zinco in metallo; dal Noon del 23 ipoclorito e potassa.
@@ -154,13 +123,14 @@ Solo le cose che contano, soprattutto la conoscenza: **non a ogni turno e niente
 ## 10. Documenti: ultimo allineamento
 | Documento | Allineato a | Che cosa manca |
 |---|---|---|
-| `10` (riscritta; le righe uscite in `10f`), `12`, `13b`, `14`, `15` | **23 dicembre**, Morning | ❗ all'allineamento del 24: i turni dal Noon alla Midnight del 23 (`14` compreso) |
+| `10` (archivio in `10f`), `12`, `13b`, `15` | **23 dicembre**, Morning | Allineare dal Noon del 23 in avanti, tenendo conto dei cambi già in attese.md e qui |
+| `14` (punteggio) | Pre-dawn del 24 | [Raccordo con la serie storica](registri/2026-12-24_02.md#punteggio). Proseguire dal Morning del 24 |
 | `02a` | **23 dicembre** | — |
 | `02a2` | 22 dicembre | — |
 | `25` (obiettivi) | 19 dicembre | gli obiettivi 2 e 6 passavano da Roger: da rivedere con Davide (proposta in `00d`, punto 4) |
 | istruzioni del progetto | **22 dicembre alle 19:16**, incollate da Davide | correzioni 10-12 di `00d`, da dargli tutte insieme, senza fretta |
 | `22` (dormiente), `05` (alleati e minacce), `03`, `20` (sito), `00` (indice) | **23 dicembre** | — |
-| `09` (script) | `09g` intero (22 dic) con `09h` (23 dic) | — |
+| `09` (script) | [Controllo degli undici](strumenti/check.py) e [ripresa](strumenti/giro.py) del 24 dicembre | — |
 | `04` | 19 dicembre | i lavori dal 20 al 23, che stanno in `12` e `15` |
 | `02a3` | 17 dicembre; ricontrollata il 22 | — |
 | `00b`, `21b`, `02e`, `12b` | prima del 19 | `21b`: `V14`, `L12`, `L9`; `12b` ❓ |

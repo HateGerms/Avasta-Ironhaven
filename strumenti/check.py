@@ -3,7 +3,7 @@
 A ogni batch (i testi stanno in un file json, unica fonte dei testi):
     from check import check, stampa
     check(P, turno='Evening', dove={...}, sonno={...}, gear={...})   # P = {personaggio: testo}; dove = {personaggio: zona}; gear = voci delle schede
-    print(stampa(P, 'Evening'))                           # blocchi pronti da consegnare, nell'ordine dell'app
+    print(stampa(P, 'Evening', casella=1))                           # blocchi pronti da consegnare, nell'ordine dell'app
 Orari dei documenti: adesso() da' l'ora dell'orologio; controlla_orari(file) segnala gli orari nel futuro.
 La lista di controllo completa e' il documento 02a: lo script ne vede solo una parte (non vede il mondo).
 """
@@ -20,7 +20,7 @@ NOMI = {"Vera": "Vera Corvino", "Nyx": "Nyx", "Iris": "Iris Moonveil", "Julia": 
         "Drogath": "Drogath", "Nymeris": "Nymeris Moonveil", "Gromm": "Gromm", "Baldrik": "Baldrik Runeforg", "Durin": "Durin Ironcrown"}
 NOSTRI = list(ORDINE)
 ABITANTI = ["Kacia", "Arzazi", "Aron", "Lollino", "Reptile", "Fabbro"]  # Lollino a deleghe (14 dic 23:35); King e Krystil morti (15 dic 14:36); Reptile (17 dic) e Fabbro come abitanti
-ASSENTI = []                                        # abitanti fuori zona: nessuna delega finche' non tornano (da aggiornare)
+ASSENTI = ["Reptile"]  # partito il 23 dicembre, da verificare a ogni turno
 PARTITI = ["Gundren", "Bobo", "Labrador", "Midfinger", "King", "Krystil"]  # partiti, morti o da ignorare: mai nei blocchi (02d 24)
 ESECUTORI = ["Gromm", "Drogath"]                    # intelligenza bassa: troll, orchi
 ELFI = ["Iris", "Aeryth", "Nymeris"]   # vedono gia' al buio: per loro la Light Glass porta solo il calore (11 dic, 14:57)
@@ -53,7 +53,8 @@ SONNO_DI = {n: "Morning" for n in CATFOLK}
 PEZZI_ALIENI = []                                   # regola ritirata il 15 dic alle 20:45 (Davide)
 CASA = "Volcanic Mouth"
 PRODUCE = r"\b(distilling|harvesting|varnishing|assembling|dissolving|collecting|sharpening|dissolved|gathering|assembles|distiling|quenching|hammering|soldering|dissolves|annealing|varnishes|tempering|distilled|harvested|collected|varnished|repairing|chiseling|polishing|quarrying|sharpened|assembled|stitching|planting|pressing|quarries|sharpens|crafting|distiled|collects|training|twisting|teaching|spinning|harvests|dissolve|carrying|annealed|assemble|quenched|chiseled|polished|stitches|braiding|stacking|mounting|gathered|grinding|smelting|polishes|building|stitched|bottling|quarried|quenches|tempered|crushing|drilling|repaired|riveting|soldered|hammered|distills|distils|harvest|winding|hanging|bottled|shaping|pouring|turning|salting|lapping|glazing|gathers|hammers|rolling|planted|casting|trained|cutting|mounted|teaches|bolting|builded|growing|carried|anneals|twisted|smelted|hunting|crushes|stacked|cooking|carving|collect|teached|packing|hauling|melting|boiling|varnish|crushed|spinned|weaving|sharpen|tanning|milling|braided|smoking|riveted|fitting|forging|solders|running|carries|grinded|drilled|drawing|bottles|brewing|sorting|tempers|distill|carting|welding|repairs|fishing|presses|pressed|chisels|crafted|raising|loading|mending|digging|glazed|rolled|curing|fitted|cutted|raised|twists|sawing|fished|boiled|solder|raises|glazes|shaped|drills|lapped|rivets|drawed|smoked|firing|distil|hauled|sorted|crafts|ground|mended|mining|braids|taught|welded|polish|carved|stitch|digged|forges|brewed|casted|gather|repair|hammer|laying|chisel|builds|making|loaded|winded|cooked|weaves|forged|wiring|grinds|turned|hunted|filing|drying|bottle|carted|tanned|weaved|melted|bolted|carves|poured|smokes|milled|quarry|mixing|packed|temper|trains|plants|salted|growed|mounts|smelts|towing|stacks|hanged|fishes|runned|sewing|baking|quench|anneal|shapes|cures|casts|dries|fired|packs|filed|press|braid|cured|grind|pours|bolts|cooks|makes|twist|baked|wired|hangs|mixed|glaze|hunts|files|carts|towed|smelt|mixes|tying|forge|winds|layed|mends|drill|sewed|maked|build|rolls|built|train|teach|welds|plant|salts|drawn|fires|sawed|wound|crush|rivet|grows|carve|mount|weave|dried|boils|raise|mines|loads|brews|carry|wires|hauls|shape|mills|stack|smoke|sorts|turns|mined|draws|melts|craft|spins|bakes|melt|cook|drew|mend|wire|grow|fits|fish|hang|hunt|wind|tans|bolt|sewn|laid|lays|spin|load|fire|sawn|bake|haul|boil|mill|cast|draw|brew|make|cuts|cart|spun|mine|laps|saws|made|tows|runs|ties|hung|sews|sort|pack|weld|pour|tied|file|cure|digs|roll|salt|turn|sew|dig|ran|tan|lay|mix|lap|saw|run|fit|cut|tie|dug|dry|fed|tow)\b"
-CASELLE = {"pre-dawn": 1, "morning": 2, "noon": 3, "afternoon": 4, "evening": 5, "midnight": 6}
+TURNI = ("Pre-dawn", "Morning", "Noon", "Afternoon", "Evening", "Midnight")
+MARGINE = 495  # massimo del sito 500, tenere 5 caratteri liberi
 ZONE_NOMI = ("Inside Crashed UFO|Overlook Plateau|UFO Crash Site|Cliffs Foot|Volcanic Mouth|Dire Jungle|Bright Jungle|Wild Shore|"
              "Rocky Shore|Volcanic Foothills|Splintered Peaks|Salt Lake|Deep Forest|Central Marsh|Warm Waters|Dual Peak Island")
 ZONE = r"(the )?(" + ZONE_NOMI + r")\b"
@@ -145,7 +146,76 @@ def _frasi(t):
     return [x for x in re.split(r'(?<=[.!?])\s+', t.replace("L.U.N.A.", "LUNA").strip()) if x]
 
 
+def espandi(P):
+    """Una voce per destinatario anche se il testo di viaggio è comune."""
+    if not isinstance(P, dict):
+        raise ValueError("attesa una mappa di blocchi")
+    per_nome = {}
+    for gruppo, testo in P.items():
+        nomi = re.split(r"[+ ,/]+", gruppo.strip()) if isinstance(gruppo, str) else []
+        if not nomi or not isinstance(testo, str) or not re.search("[A-Za-z]", testo):
+            raise ValueError(f"blocco vuoto o non valido per {gruppo}")
+        for nome in nomi:
+            if nome not in ORDINE or nome in per_nome:
+                raise ValueError(f"nome sconosciuto o ripetuto: {nome}")
+            per_nome[nome] = testo
+    mancanti = [n for n in ORDINE if n not in per_nome]
+    if mancanti:
+        raise ValueError("PERSONAGGI senza blocco: " + ", ".join(mancanti))
+    return {n: per_nome[n] for n in ORDINE}
+
+
+def _schede(dove, gear):
+    if not isinstance(dove, dict) or not isinstance(gear, dict):
+        raise ValueError("posizioni e Gear obbligatori")
+    normalizzato = {}
+    for n in ORDINE:
+        zona, voci = dove.get(n), gear.get(n)
+        if not isinstance(zona, str) or not zona.strip():
+            raise ValueError(f"posizione mancante per {n}")
+        if isinstance(voci, list) and all(isinstance(v, str) and v.strip() for v in voci):
+            normalizzato[n] = "\n".join(voci)  # [] solo per un Gear verificato vuoto
+        elif isinstance(voci, str) and voci.strip():
+            normalizzato[n] = voci
+        else:
+            raise ValueError(f"Gear mancante o illeggibile per {n}")
+    return normalizzato
+
+
 def check(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=None):
+    """Controllo completo e bloccante. La verifica manuale del file 04 resta necessaria."""
+    try:
+        testi = espandi(P)
+        if turno not in TURNI:
+            raise ValueError(f"turno non riconosciuto: {turno}")
+        gear = _schede(dove, gear)
+        assenti = ASSENTI if assenti is None else assenti
+        if dormono is None:
+            dormono = list(ABITANTI) if turno == "Pre-dawn" else []
+        for gruppo in (assenti, dormono):
+            if not isinstance(gruppo, (list, tuple, set)) or any(n not in ABITANTI for n in gruppo):
+                raise ValueError("abitanti assenti o a riposo non validi")
+        if sonno is not None and (not isinstance(sonno, dict) or any(
+                n not in testi or not isinstance(m, str) or not m.strip() for n, m in sonno.items())):
+            raise ValueError("indicare le eccezioni al sonno per singolo personaggio con il motivo")
+    except ValueError as ex:
+        print("DA RIVEDERE:", ex)
+        return False
+
+    ok = _controlla_testi(testi, turno, sonno, dove, assenti, gear, dormono)
+    insieme = " ".join(testi.values())
+    senza = [n for n in ABITANTI if n not in assenti and n not in dormono
+             and not re.search(r"\b" + re.escape(n) + r"\b", insieme)]
+    if senza:
+        print("DELEGHE mancanti:", ", ".join(senza))
+        ok = False
+    else:
+        print("DELEGHE: verificare a mano incarico, presenza e luogo per ogni abitante sveglio.")
+    print("TUTTO OK" if ok else "DA RIVEDERE: non salvare gli ordini.")
+    return ok
+
+
+def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=None):
     """sonno = {personaggio: motivo} per le sole eccezioni al sonno GIA' DETTE A DAVIDE.
     dove = {personaggio: zona} dal controllo del mondo. assenti = abitanti fuori zona in questo batch (se non dato vale ASSENTI).
     gear = {personaggio: artefatti e oggetti col nome della sua scheda, letti dal sito (20)}: un oggetto ordinato come suo deve esserci.
@@ -163,7 +233,7 @@ def check(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=N
         bad = set(re.findall(r"[^A-Za-z0-9 .,'!?]", t))
         fr = _frasi(t)
         probs = []
-        if len(t) > 495: probs.append(f"lungo {len(t)}")
+        if len(t) > MARGINE: probs.append(f"lungo {len(t)}")
         if bad: probs.append(f"caratteri {bad}")
         if len(fr) > 3: probs.append(f"{len(fr)} frasi: al massimo 3 ordini (passa solo se due frasi sono un ordine solo)")
         if '  ' in t: probs.append("doppio spazio")
@@ -464,38 +534,27 @@ def check(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=N
                 nota += " | NOTA: fuori casa senza attenzione ai pericoli (11 dic, 12:02): zona conosciuta, bastano poche parole ('your senses keeping you clear of every danger')"
         ok &= not probs
         print(f"{k:8s} len={len(t):3d} frasi={len(fr)} {'OK' if not probs else ' | '.join(probs)}{nota}")
-    print("TUTTO OK" if ok else "DA RIVEDERE (le righe REGOLA vanno lette una per una con la regola: possono essere volute, e allora si dicono a Davide; un BLOCCO SONNO no)")
     if not tn.startswith("pre") or ecc:
         print("SONNO (riga da scrivere a Davide in cima al batch): " + ("NON CONSEGNARE, sonno fuori regola per " + ", ".join(bloc) if bloc else "eccezioni: " + "; ".join(ecc) if ecc else "regola rispettata, nessuno dorme fuori dal Pre-dawn"))
-    if len(P) >= 5:
-        nomi = set(n for k in P for n in re.split(r"[+ ,/]+", k))
-        manca = [n for n in NOSTRI if n not in nomi]
-        if manca: print("PERSONAGGI senza blocco: " + ", ".join(manca))
-        chiavi = [k for k in P if k in ORDINE]
-        if chiavi != [n for n in ORDINE if n in chiavi]: print("ORDINE: i blocchi non sono nell'ordine dell'app (stampa() li rimette in ordine)")
-        senza = [a for a in ABITANTI if a not in assenti and not re.search(r"\b" + a + r"\b", tutto)]
-        if tn.startswith("pre"): print("DELEGHE: al Pre-dawn gli abitanti dormono; una delega si da' solo a chi lavora la notte o per l'alba (02c 18)")
-        else: print("DELEGHE: " + ("abitanti presenti mai nominati nel batch: " + ", ".join(senza) + " (una delega a ognuno, con nome e cosa esatta: 02c 20)" if senza else "tutti gli abitanti presenti sono nominati; controllare che ognuno abbia una cosa esatta da fare, data da chi gli sta accanto")
-              + (" | fuori zona: " + ", ".join(assenti) if assenti else ""))
-        if dove is None: print("POSIZIONI: non date. Passare dove={personaggio: zona} dal controllo del mondo (02a A3)")
     if tn.startswith("mid"):
         print("CONSIGLIO: c'e' un progetto grande, nuovo o irreversibile da discutere stanotte? (02c 15)")
         print("NOTTE: dopo questi resoconti si consegnano insieme Pre-dawn e Morning")
     if tn.startswith("noon") or tn.startswith("morn"):
         print("MATTINA: la lista delle cose in attesa e' andata a Davide oggi, in poche righe?")
-    if gear is None and len(P) >= 5:
-        print("GEAR: schede non date. Passare gear={personaggio: artefatti e oggetti col nome, letti dal sito (20)}: senza, lo script non vede se un oggetto nominato c'e' davvero")
     print("REGOLE: spuntare ogni blocco sui sedici principi di 02a, sui modelli di 02a2 e su doti e artefatti di 02a3; 02b, 02c, 02d e 02e per il perche' e nei dubbi.")
     print("ATTESE: rileggere il documento 10 (cose in attesa). Cio che scade in questo turno va in un prompt, dentro un ordine di lavoro, con etichetta e posto.")
     print("INVENTARIO: rileggere il documento 12 (che cosa c'e', a che cosa serve, dove sta) e aggiornarlo dopo ogni giro di resoconti.")
     return ok
 
 
-def stampa(P, turno, casella=None, solo=None):
+def stampa(P, turno, casella, solo=None):
     """Blocchi pronti da consegnare: nome intero, turno, casella e conteggio sopra ogni blocco, un blocco di codice su una riga, nell'ordine dell'app."""
-    casella = casella or CASELLE.get(turno.lower())
+    if turno not in TURNI or type(casella) is not int or casella not in (1, 2):
+        raise ValueError("indicare turno e casella effettiva 1 o 2")
+    if casella == 2 and turno != "Morning":
+        raise ValueError("la riserva in casella 2 è solo per Morning")
     fence = "`" * 3
-    chiavi = [n for n in ORDINE if n in P] + [k for k in P if k not in ORDINE]
+    chiavi = sorted(P, key=lambda g: min(ORDINE.index(n) for n in re.split(r"[+ ,/]+", g.strip())))
     out = []
     for k in chiavi:
         if solo and k not in solo: continue
@@ -593,7 +652,7 @@ def autotest():
         for P, kw, atteso in elenco:
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf):
-                esito = check(P, **kw)
+                esito = _controlla_testi(P, **kw)
             if (blocca and esito) or atteso not in buf.getvalue():
                 falliti += 1
                 print(f"AUTOTEST FALLITO: atteso '{atteso}' per {P}\n{buf.getvalue()}")
@@ -602,14 +661,14 @@ def autotest():
              "Nyx": "Go east to Dire Jungle, your directional sense of smell and fast reflexes keeping you clear of the swamp pools and of every danger."}
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        esito = check(buoni, turno="Evening", dove={"Gromm": CASA, "Aeryth": "Inside Crashed UFO", "Nyx": "Bright Jungle"})
+        esito = _controlla_testi(buoni, turno="Evening", dove={"Gromm": CASA, "Aeryth": "Inside Crashed UFO", "Nyx": "Bright Jungle"})
     if not esito:
         falliti += 1
         print("AUTOTEST FALLITO: i blocchi buoni non passano\n" + buf.getvalue())
     # un passaggio scritto bene dai due lati, con le schede: nessuna riga PASSAGGIO ne' GEAR
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        check({"Aeryth": _DA_AERYTH, "Iris": _A_IRIS}, turno="Midnight",
+        _controlla_testi({"Aeryth": _DA_AERYTH, "Iris": _A_IRIS}, turno="Midnight",
               gear={"Aeryth": "Frozen Ember x12, Mist Stone x2, alien Ray Gun x7, Light Glass", "Iris": "alien Ray Gun, Light Glass"})
     if "PASSAGGIO" in buf.getvalue() or "GEAR:" in buf.getvalue():
         falliti += 1
@@ -617,14 +676,14 @@ def autotest():
     # 16 dic, 20:33: un artefatto lasciato fisso in un impianto non deve tornare nello zaino, e la nota IMPIANTO compare
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        check({"Julia": "With Varrik build a stone cold cell in the pantry of Zone D, walls of two brick courses packed with dry ash and a tight oak door. Set four of your Frozen Embers fixed in place in its iron wall cage, until frost covers the inner wall. Then hang the dried meat inside, as much as you can."}, turno="Noon")
+        _controlla_testi({"Julia": "With Varrik build a stone cold cell in the pantry of Zone D, walls of two brick courses packed with dry ash and a tight oak door. Set four of your Frozen Embers fixed in place in its iron wall cage, until frost covers the inner wall. Then hang the dried meat inside, as much as you can."}, turno="Noon")
     if "deve tornarci" in buf.getvalue() or "IMPIANTO" not in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: l'impianto fisso scritto bene viene segnalato, o manca la nota\n" + buf.getvalue())
     # 17 dic, 03:28: la veglia di Nyx con la Mist Stone nel ciondolo (02a2 V11) non chiede il ritorno nello zaino
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        check({"Nyx": "Walk the wall and the ash slope from cover to cover within call until dawn, hidden in the green cloud of the Mist Stone in your open chest locket, your Ray Gun that melts anything a valley away ready in your bare hand. With your directional sense of smell and night vision, use the Light Glass plate in your goggles to see every warm heat bloom, name aloud to Durin every beast and stranger and which way it comes from, and wake him at any that comes on. At dawn snap your chest locket shut."}, turno="Pre-dawn")
+        _controlla_testi({"Nyx": "Walk the wall and the ash slope from cover to cover within call until dawn, hidden in the green cloud of the Mist Stone in your open chest locket, your Ray Gun that melts anything a valley away ready in your bare hand. With your directional sense of smell and night vision, use the Light Glass plate in your goggles to see every warm heat bloom, name aloud to Durin every beast and stranger and which way it comes from, and wake him at any that comes on. At dawn snap your chest locket shut."}, turno="Pre-dawn")
     if "deve tornarci" in buf.getvalue() or "contenitore senza" in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: il ciondolo di Nyx viene segnalato\n" + buf.getvalue())
@@ -634,6 +693,6 @@ def autotest():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a: autotest()
+    if not a: sys.exit(0 if autotest() else 1)
     elif a[0] == "ora": print(adesso())
     elif a[0] == "orari": [controlla_orari(f) for f in a[1:]]

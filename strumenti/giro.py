@@ -1,0 +1,184 @@
+"""Confronta le caselle lette dal sito. Nessun accesso di rete o invio autonomo."""
+from copy import deepcopy
+from datetime import datetime, timedelta
+import json
+import re
+from zoneinfo import ZoneInfo
+
+from check import ORDINE, TURNI, MARGINE, check, espandi
+
+DUBLINO = ZoneInfo("Europe/Dublin")
+ORE = (2, 6, 10, 14, 18, 22)
+FORMATO = "%Y-%m-%d_%H"
+
+
+class Conflitto(ValueError):
+    """Preservare il contenuto sul sito e verificare la discordanza."""
+
+
+def _uniche(coppie):
+    oggetto = {}
+    for k, v in coppie:
+        if k in oggetto:
+            raise ValueError(f"Chiave duplicata: {k}")
+        oggetto[k] = v
+    return oggetto
+
+
+def leggi(testo):
+    """Usare anche per leggere il JSON delle bozze prima di creare il piano."""
+    return json.loads(testo, object_pairs_hook=_uniche)
+
+
+def _origine(turno):
+    data = datetime.strptime(turno, FORMATO).replace(tzinfo=DUBLINO)
+    if data.strftime(FORMATO) != turno or data.hour not in ORE:
+        raise ValueError("ID del turno non valido")
+    return data
+
+
+def obiettivi(turno):
+    data = _origine(turno)
+    return [(data + timedelta(hours=h)).strftime(FORMATO)
+            for h in ((4, 8) if data.hour == 22 else (4,))]
+
+
+def _fase(turno):
+    return TURNI[ORE.index(_origine(turno).hour)]
+
+
+def _aperto(turno, fase_sito, ora):
+    inizio = _origine(turno)
+    adesso = datetime.now(DUBLINO) if ora is None else ora
+    if adesso.tzinfo is None:
+        raise ValueError("Serve un orario con fuso")
+    if turno != fase_sito or not inizio <= adesso < inizio + timedelta(hours=4):
+        raise Conflitto("Il turno risolto o la finestra di scrittura sono cambiati")
+
+
+def _coppia(valori):
+    if not isinstance(valori, list) or len(valori) != 2 or not all(isinstance(t, str) for t in valori):
+        raise ValueError("Leggere entrambe le caselle, usare stringa vuota solo se vuota")
+
+
+def _griglia(griglia):
+    if not isinstance(griglia, dict) or set(griglia) != set(ORDINE):
+        raise ValueError("Servono le due caselle di tutti gli undici personaggi")
+    for valori in griglia.values():
+        _coppia(valori)
+
+
+def _verifica(p):
+    if p.get("versione") != 1 or p["destinazioni"] != obiettivi(p["turno"]):
+        raise ValueError("Piano o destinazioni non validi")
+    for chiave in ("prima", "dopo"):
+        _griglia(p[chiave])
+    verificati = p["verificati"]
+    if not isinstance(verificati, list) or len(set(verificati)) != len(verificati) or set(verificati) - set(ORDINE):
+        raise ValueError("Elenco verifiche alterato")
+    for nome in ORDINE:
+        for i, t in enumerate(p["dopo"][nome]):
+            if i >= len(p["destinazioni"]):
+                if t != p["prima"][nome][i]:
+                    raise Conflitto("La seconda casella va lasciata invariata di giorno")
+                continue
+            if (not re.fullmatch(r"[a-zA-Z0-9 .,'!?]{1,%d}" % MARGINE, t)
+                    or not re.search("[a-zA-Z]", t) or t != t.strip() or "  " in t):
+                raise ValueError(f"Testo non valido per {nome} nella casella {i+1}")
+            precedente = p["prima"][nome][i]
+            if precedente and precedente != t and not (_fase(p["turno"]) == "Pre-dawn" and i == 0):
+                raise Conflitto(f"{nome} ha già un ordine diverso")
+
+
+def crea(turno, prima, blocchi, dove, gear, *, riserva=None):
+    """Un elemento di blocchi per casella dovuta. riserva è il piano della Midnight."""
+    destinazioni = obiettivi(turno)
+    _griglia(prima)
+    if not isinstance(blocchi, list) or len(blocchi) != len(destinazioni):
+        raise ValueError("Numero di turni da compilare errato")
+    dopo = deepcopy(prima)
+    for i, (dest, b) in enumerate(zip(destinazioni, blocchi)):
+        if not check(b["testi"], turno=_fase(dest), dove=dove, gear=gear,
+                     sonno=b.get("sonno"), assenti=b.get("assenti"), dormono=b.get("dormono")):
+            raise ValueError("Controllo fallito per " + dest)
+        for n, t in espandi(b["testi"]).items():
+            prima_n = prima[n][i]
+            if prima_n and prima_n != t:
+                # Solo il Morning della riserva confermata può essere rivisto dopo il Pre-dawn.
+                if riserva is not None:
+                    _verifica(riserva)
+                if (not riserva or riserva["destinazioni"] != [turno, dest] or i != 0
+                        or n not in riserva["verificati"] or riserva["dopo"][n][1] != prima_n
+                        or riserva["prima"][n][1] != ""):
+                    raise Conflitto(f"{n} casella {i+1}: ordine preesistente da preservare")
+            dopo[n][i] = t
+    p = dict(versione=1, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
+             dopo=dopo, verificati=[])
+    _verifica(p)
+    return p
+
+
+def riprendi(originale, salvato):
+    """Solo le verifiche possono avanzare rispetto al primo commit del piano."""
+    _verifica(originale)
+    _verifica(salvato)
+    if ({**salvato, "verificati": originale["verificati"]} != originale
+            or not set(originale["verificati"]) <= set(salvato["verificati"])):
+        raise Conflitto("Il piano è stato modificato o ha perso verifiche")
+    return deepcopy(salvato)
+
+
+def avanzamento(p, sha_piano):
+    """Piccolo file di avanzamento associato alla versione immutabile del piano."""
+    _verifica(p)
+    if not isinstance(sha_piano, str) or not re.fullmatch("[0-9a-f]{40}", sha_piano):
+        raise ValueError("Occorre lo SHA del file del piano riletto su GitHub")
+    return dict(turno=p["turno"], piano=sha_piano, verificati=list(p["verificati"]))
+
+
+def ricarica(originale, sha_piano, stato):
+    """stato=None solo se il file di avanzamento non è mai stato creato."""
+    base = avanzamento(originale, sha_piano)
+    if base["verificati"]:
+        raise Conflitto("Il piano iniziale deve avere verifiche vuote")
+    if stato is None:
+        return deepcopy(originale)
+    if (not isinstance(stato, dict) or set(stato) != set(base)
+            or stato["turno"] != base["turno"] or stato["piano"] != sha_piano):
+        raise Conflitto("L’avanzamento si riferisce a un altro piano")
+    return riprendi(originale, {**originale, "verificati": stato["verificati"]})
+
+
+def prossima(p, nome, attuali, fase_sito, *, ora=None):
+    """Restituisce (casella, testo), oppure None se entrambe le caselle coincidono."""
+    _verifica(p)
+    _aperto(p["turno"], fase_sito, ora)
+    _coppia(attuali)
+    if nome not in ORDINE:
+        raise ValueError("Personaggio non autorizzato")
+    azione = None
+    for i, (attuale, prima, dopo) in enumerate(zip(attuali, p["prima"][nome], p["dopo"][nome])):
+        if attuale == dopo:
+            continue
+        if attuale != prima or nome in p["verificati"]:
+            raise Conflitto(f"{nome} casella {i+1}: modifica esterna, non sovrascrivere")
+        if azione is None:
+            azione = (i+1, dopo)
+    return azione
+
+
+def conferma(p, nome, rilettura, fase_sito, *, ora=None):
+    """Chiamare dopo aver riaperto le caselle sul sito. Restituisce una nuova copia."""
+    if prossima(p, nome, rilettura, fase_sito, ora=ora) is not None:
+        raise Conflitto(f"{nome}: salvataggio incompleto")
+    aggiornato = deepcopy(p)
+    aggiornato["verificati"] = [n for n in ORDINE if n == nome or n in p["verificati"]]
+    return aggiornato
+
+
+def concluso(p, riletture, fase_sito, *, ora=None):
+    _griglia(riletture)
+    for n in ORDINE:
+        if prossima(p, n, riletture[n], fase_sito, ora=ora) is not None:
+            return False
+    return set(p["verificati"]) == set(ORDINE)

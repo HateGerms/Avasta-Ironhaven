@@ -1,0 +1,227 @@
+"""Simulazioni in memoria. Nessuna chiamata al sito o a GitHub."""
+from contextlib import redirect_stdout
+from copy import deepcopy
+from datetime import datetime
+import io
+import json
+import unittest
+
+from check import CASA, ORDINE, TURNI, check, espandi, stampa
+from giro import (avanzamento, ricarica, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
+                  prossima, riprendi)
+
+
+class TestAvasta(unittest.TestCase):
+    def setUp(self):
+        self.log = io.StringIO()
+        out = redirect_stdout(self.log)
+        out.__enter__()
+        self.addCleanup(out.__exit__, None, None, None)
+        self.testi = {n: "At the pantry sort the dried fruit and fill as many baskets as you can." for n in ORDINE}
+        self.testi["Vera"] = "Have Kacia, Arzazi and Aron fill baskets with fruit. Build as many shelves as you can for the pantry from spare wood."
+        self.testi["Julia"] = "Have Lollino and Fabbro sort the dried fruit. Fill as many baskets as you can."
+        self.gear = {n: ["Basket", "Apple"] for n in ORDINE}
+        self.zone = dict.fromkeys(ORDINE, CASA)
+        self.orig = {n: ["", ""] for n in ORDINE}
+        self.ora = datetime(2026, 12, 24, 6, 35, tzinfo=DUBLINO)
+        self.id = "2026-12-24_06"
+
+    def controlla(self):
+        return check(self.testi, "Noon", dove=self.zone, gear=self.gear)
+
+    def piano(self):
+        return crea(self.id, self.orig, [{"testi": self.testi}], self.zone, self.gear)
+
+    def notte(self):
+        pre = {n: "Fold your blanket. Then sleep until dawn." for n in ORDINE}
+        pre["Nyx"] = self.testi["Nyx"]
+        morn = dict(self.testi, Nyx="Fold your blanket. Then sleep until noon.")
+        return crea("2026-12-23_22", self.orig, [{"testi": pre}, {"testi": morn}], self.zone, self.gear)
+
+    def test_completo(self):
+        self.assertTrue(self.controlla())
+        self.assertEqual(self.log.getvalue().count("TUTTO OK"), 1)
+
+    def test_ogni_assente_blocca(self):
+        for n in ORDINE:
+            with self.subTest(n=n):
+                t = self.testi.pop(n)
+                self.assertFalse(self.controlla())
+                self.testi[n] = t
+        self.assertNotIn("TUTTO OK", self.log.getvalue())
+
+    def test_vuoto(self):
+        self.testi.clear()
+        self.assertFalse(self.controlla())
+
+    def test_ordine_mancante(self):
+        for t in (None, "", "   ", "!", "X" * 496, "A\nB", "A:B"):
+            self.testi["Durin"] = t
+            self.assertFalse(self.controlla())
+
+    def test_gruppo(self):
+        self.testi["Gromm / Drogath"] = self.testi.pop("Gromm")
+        self.testi.pop("Drogath")
+        self.assertTrue(self.controlla())
+        self.assertEqual(list(espandi(self.testi)), ORDINE)
+
+    def test_un_blocco(self):
+        self.testi = {"+".join(ORDINE): self.testi["Vera"] + " " + self.testi["Julia"].split(".")[0] + "."}
+        self.assertTrue(self.controlla(), self.log.getvalue())
+        self.testi = {"+".join(ORDINE[:-1]): next(iter(self.testi.values()))}
+        self.assertFalse(self.controlla())
+
+    def test_duplicato_o_estraneo(self):
+        for k in ("Vera+Durin", "Altro", "Vera+Vera"):
+            self.testi[k] = self.testi["Iris"]
+            self.assertFalse(self.controlla())
+            del self.testi[k]
+
+    def test_schede(self):
+        for m in (self.gear, self.zone):
+            for t in (None, "", 42, [None]):
+                old = m["Iris"]
+                m["Iris"] = t
+                self.assertFalse(self.controlla())
+                m["Iris"] = old
+        self.gear["Iris"] = []
+        self.assertTrue(self.controlla())
+        del self.gear["Iris"]
+        self.assertFalse(self.controlla())
+
+    def test_delega(self):
+        self.testi["Vera"] = self.testi["Durin"]
+        self.assertFalse(self.controlla())
+
+    def test_caselle(self):
+        for t in TURNI:
+            self.assertIn("casella 1", stampa(self.testi, t, 1))
+        self.assertIn("casella 2", stampa(self.testi, "Morning", 2))
+        for i in (0, 2, 3, 6, True, None):
+            with self.assertRaises(ValueError):
+                stampa(self.testi, "Noon", i)
+
+    def test_fasi(self):
+        for h, dest in zip(("02","06","10","14","18"), ("06","10","14","18","22")):
+            self.assertEqual(obiettivi("2026-12-24_"+h), ["2026-12-24_"+dest])
+        self.assertEqual(obiettivi("2026-12-31_22"), ["2027-01-01_02","2027-01-01_06"])
+        with self.assertRaises(ValueError):
+            obiettivi("2026-12-24_03")
+
+    def test_json_duplicato(self):
+        with self.assertRaises(ValueError):
+            leggi('{"testi":{"Nyx":"A","Nyx":"B"}}')
+
+    def test_meta_turno(self):
+        p = self.piano()
+        sito = deepcopy(self.orig)
+        checkpoint = deepcopy(p)
+        for n in ORDINE[:6]:
+            sito[n][0] = self.testi[n]
+            if n != ORDINE[5]:  # l'ultimo salvataggio non ha ancora ricevuto conferma
+                checkpoint = conferma(checkpoint, n, sito[n], self.id, ora=self.ora)
+        checkpoint = ricarica(p, "1"*40, leggi(json.dumps(avanzamento(checkpoint, "1"*40))))
+        scritti = []
+        for n in ORDINE:
+            azione = prossima(checkpoint, n, sito[n], self.id, ora=self.ora)
+            if azione:
+                i, testo = azione
+                sito[n][i-1] = testo
+                scritti.append(n)
+            checkpoint = conferma(checkpoint, n, sito[n], self.id, ora=self.ora)
+        self.assertEqual(scritti, ORDINE[6:])
+        self.assertTrue(concluso(checkpoint, sito, self.id, ora=self.ora))
+        self.assertEqual(p["verificati"], [])
+        self.assertTrue(all(prossima(checkpoint, n, sito[n], self.id, ora=self.ora) is None for n in ORDINE))
+
+    def test_riserva(self):
+        p = self.notte()
+        self.assertEqual(sum(bool(t) for v in p["dopo"].values() for t in v), 22)
+        ora = datetime(2026, 12, 23, 23, tzinfo=DUBLINO)
+        t = p["dopo"]["Nyx"]
+        self.assertEqual(prossima(p, "Nyx", [t[0], ""], p["turno"], ora=ora), (2, t[1]))
+        with self.assertRaises(Conflitto):
+            conferma(p, "Nyx", [t[0], ""], p["turno"], ora=ora)
+
+    def test_riesame_delle_due(self):
+        p = self.notte()
+        ora = datetime(2026, 12, 23, 23, tzinfo=DUBLINO)
+        mattina = {n: [v[1], ""] for n,v in p["dopo"].items()}
+        testi = {n: v[0] for n,v in mattina.items()}
+        testi["Durin"] = testi["Durin"].replace("fruit", "apples")
+        def riesame():
+            return crea("2026-12-24_02", mattina, [{"testi": testi}], self.zone, self.gear, riserva=p)
+        with self.assertRaises(Conflitto):
+            riesame()
+        p = conferma(p, "Durin", p["dopo"]["Durin"], p["turno"], ora=ora)
+        self.assertEqual(riesame()["dopo"]["Durin"][0], testi["Durin"])
+        mattina["Durin"][0] = "Intervento di Davide"
+        with self.assertRaises(Conflitto):
+            riesame()
+
+    def test_cronologia(self):
+        p = self.piano()
+        for id_sito, h in ((self.id, 10), (self.id, 5), ("2026-12-24_10", 7)):
+            with self.assertRaises(Conflitto):
+                prossima(p, "Julia", ["", ""], id_sito, ora=self.ora.replace(hour=h))
+
+    def test_modifica_esterna(self):
+        p = self.piano()
+        for t in (["Utente", ""], ["", "Utente"]):
+            with self.assertRaises(Conflitto):
+                prossima(p, "Julia", t, self.id, ora=self.ora)
+        p = conferma(p, "Julia", p["dopo"]["Julia"], self.id, ora=self.ora)
+        with self.assertRaises(Conflitto):
+            prossima(p, "Julia", ["",""], self.id, ora=self.ora)
+
+    def test_ordine_esistente(self):
+        self.orig["Vera"][0] = "Utente"
+        with self.assertRaises(Conflitto):
+            self.piano()
+        self.orig["Vera"] = ["", "Manuale"]
+        self.assertEqual(self.piano()["dopo"]["Vera"][1], "Manuale")
+
+    def test_piano_alterato(self):
+        p = self.piano()
+        copia = deepcopy(p)
+        copia["dopo"]["Durin"][0] = "Altro."
+        with self.assertRaises(Conflitto):
+            riprendi(p, copia)
+        self.assertFalse(concluso(p, p["dopo"], self.id, ora=self.ora))
+
+    def test_checkpoint_altrui(self):
+        p = self.piano()
+        self.assertEqual(p, ricarica(p, "1"*40, None))
+        stato = avanzamento(p, "1"*40)
+        with self.assertRaises(Conflitto):
+            ricarica(p, "2"*40, stato)
+        with self.assertRaises(Conflitto):
+            ricarica(p, "1"*40, dict(stato, turno="2025-11-10_02"))
+        with self.assertRaises(ValueError):
+            ricarica(p, "1"*40, dict(stato, verificati=["Vera","Vera"]))
+
+    def test_riserva_obbligatoria(self):
+        with self.assertRaises(ValueError):
+            crea("2026-12-24_22", self.orig, [{"testi": self.testi}], self.zone, self.gear)
+
+    def test_protezione_fascia_diurna(self):
+        p = self.piano()
+        p["dopo"]["Nyx"][1] = "Seconda casella."
+        with self.assertRaises(Conflitto):
+            prossima(p, "Nyx", ["",""], self.id, ora=self.ora)
+
+    def test_sonno_individuale(self):
+        self.testi["Nyx / Vera"] = self.testi.pop("Vera")
+        del self.testi["Nyx"]
+        self.assertFalse(check(self.testi, "Morning", gear=self.gear, dove=self.zone))
+        self.assertTrue(check(self.testi, "Morning", gear=self.gear, dove=self.zone,
+                              sonno={"Nyx":"Eccezione fittizia di prova"}))
+
+    def test_dati_incompleti(self):
+        del self.orig["Nyx"]
+        with self.assertRaises(ValueError):
+            self.piano()
+
+
+if __name__ == "__main__":
+    unittest.main()

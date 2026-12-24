@@ -10,6 +10,25 @@ Le schede di gioco prevalgono sui resoconti. In caso di discordanza conservare e
 
 Ogni registro ha un nome univoco nella forma `registri/AAAA-MM-GG_HH.md`. Data e ora si riferiscono al turno raccontato. Pre-dawn corrisponde a 02, Morning a 06, Noon a 10, Afternoon a 14, Evening a 18 e Midnight a 22. L’ora del salvataggio non cambia il nome.
 
+## Per gestire un turno
+
+1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.
+2. Consultare [direttive](fonti/00.md) e [preferenze](fonti/01.md). Prima di ogni gruppo di ordini rileggere integralmente [lista di controllo](fonti/04.md) e [produzione e deleghe](fonti/11.md). Per le altre materie usare la tabella sotto.
+3. Applicare la [procedura di salvataggio e ripresa](strumenti/README.md). Il piano per gli ordini successivi è identificato dal turno che ha generato la decisione, come il registro. I piani partono dal primo nuovo giro dopo il passaggio. Le bozze storiche non vanno reinserite sul sito.
+
+## Riferimenti recuperati
+
+La [raccolta storica](storico/README.md) conserva i **numeri originali** di Claude. Le direttive attuali di Davide e i fatti più recenti prevalgono su ogni vecchia istruzione. Il [registro di raccordo](registri/2026-12-24_02.md#punteggio) riunisce i cinque turni successivi alla tabella di valutazione.
+
+| Per verificare | Aprire |
+| --- | --- |
+| Esiti, cause e rimedi | [14 · Punteggio dei turni](storico/14-punteggio-dei-turni.md) |
+| Materiali e alternative nel gioco | [16 · Materiali](storico/16-materiali-e-scorciatoie.md) insieme a [07 · Scala](fonti/07.md) |
+| Mappa, meccaniche e viaggi | [01 · Regole e meccaniche](storico/01-regole-e-meccaniche.md) e [02e · Viaggi](storico/02e-regole-dall-11-dicembre.md) |
+| Corredi e dotazioni | [17 · Corredi](storico/17-corredi.md) e [17b · Censimento storico](storico/17b-censimento-corredi-15-dicembre.md). Controllare il Gear attuale |
+| Precedenti delle regole | [02b](storico/02b-regole-in-prova.md) · [02c](storico/02c-regole-dal-2-dicembre.md) · [02d](storico/02d-regole-dal-7-dicembre.md) · [02e](storico/02e-regole-dall-11-dicembre.md) |
+| Resoconti e decisioni anteriori | [Indice storico](storico/README.md#registri) · [Ultimo passaggio](storico/registri/07zzzzzi-stato-24-dicembre-notte.md) |
+
 ## Documenti di partenza
 
 Le copie in [fonti](fonti/) conservano le direttive, la storia e i riferimenti precedenti al passaggio. I testi di vecchi ordini e gli orari delle vecchie automazioni sono documentazione storica. Le istruzioni successive di Davide hanno la precedenza.
