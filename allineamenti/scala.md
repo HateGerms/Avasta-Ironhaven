@@ -43,6 +43,38 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 
 <!-- Fine scala aggiornata -->
 
+## Passo 20 sul Brak II
+
+**Piano di lavoro del 24 dicembre 2026, Dublino** · [Direttive di Davide](../stato.md#posizioni-e-rientro) · [Consegne](../attese.md) · [Lista tecnica e vincoli del passo 20](../fonti/07.md#L261) · [Midnight](../registri/2026-12-24_22.md)
+
+**Responsabile Baldrik Runeforg.** Far funzionare la fonte sul Brak II e dimostrare che alimenta un carico separato. Conservare il complesso trasportabile. La fonte è stata recuperata intera e spenta. Non è accertato se accumuli energia, la produca o richieda altri sistemi della nave. Il metodo di Roger è dimostrato sulle celle. Il Volt è un apparecchio diverso.
+
+### Primo lavoro del 25 dicembre
+
+La riserva Morning prevede già il riscontro di Varrik. Al giro Morning delle 06:35 di Dublino confrontare il suo esito con Gear e cronache e preparare il Noon se la fase è aperta. Avviare lo studio esterno anche se il secondo carro è ancora bloccato. Conservare i lavori compatibili, la linea di Iris e l'affiancamento di Aron senza assegnare la stessa persona a due postazioni insieme.
+
+- **Primo carro.** Gromm e Baldrik si incontrano in Zone D. Usare lo [stesso elenco](artefatti.md) da entrambi i lati, per lotti se occorre. Baldrik conserva tutto il bottino nel proprio Gear. Verificare anche la cella condivisa con Drogath, le voci accorpate e le quantità che Baldrik aveva già. Lasciare carro e quattro pietre a Gromm. Se il passaggio è parziale riprendere dal residuo. Accertare che il pianale sia libero.
+- **Secondo carro.** Se Varrik e le schede non chiariscono la collocazione dell'unico Volt e delle quattro lampade, avvisare Davide e mantenere il carico fermo. Intanto Vera e Aeryth possono leggere i segni visibili. Appena chiarito, Drogath coordina con Iris la consegna delle sole lamiere per i sabot, tenendo distinti i profilati. Verificare che le legature della fonte restino sicure. Drogath e Baldrik indicano entrambi il passaggio del Brak II con la fonte fissata. Controllare il Gear di Baldrik e le due cronache. Se il carro resta fuori scheda, lasciare aperta la custodia. Nessun sollevamento per il passaggio.
+
+### Scheda di lavoro e prove
+
+| Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
+|---|---|---|---|---|---|
+| Segni e attacchi esterni | Distinguere ingresso, uscita, comandi e raffreddamento | Condotti e linee della nave citati nel [passo 20](../fonti/07.md#L261). Funzione ignota | Alien Machine Handbook, disegno di Baldrik, Lexicon di Vera, Alien Cube Handbook di Aeryth e Cubo con Vera | Dal Noon, Vera e Aeryth confrontano i simboli. Baldrik interpreta gli attacchi da fuori | Schema con riferimenti visibili, significato documentato, dubbi e condizioni di arresto. Confrontare con il Cubo i simboli della fonte e le indicazioni di avvio e arresto |
+| Telaio, sede di prova e involucro | Proteggere persone e tenere il complesso mobile | Parcheggio in Zone D confermato. Carico indicato come multi-ton. Gru provata a 2400 libbre. [Inventario](inventario.md) | Esame a vista possibile subito. Per spostare serve custodia chiarita | Durin valuta appoggio, ingombri, stabilità e spazio interno lontano da stanze e viveri. Nymeris rileva il calore iniziale con Light Glass | Nessuna lesione visibile, anomalia termica o cedimento. Verificare stabilità anche con gli accessori, mantenendo le pietre nelle tasche |
+| Circuito di raffreddamento rimovibile | Mantenere la temperatura ammessa | Pompa cilindrica spenta nel Gear di Baldrik, mai provata. Tubi, vasca e ritorno da verificare | Identificare fluido, attacchi e requisiti. Prova separata della pompa con acqua solo se compatibile | Baldrik e Nymeris. Varrik solo nei limiti del recupero | Circolazione e ritorno osservati senza perdite prima del collegamento. Se la pompa non è idonea tenere ferma la fonte |
+| Interfaccia, linea staccabile e quadro mobile | Separare alimentazione di servizio, eventuale ingresso e uscita di prova | Tracciato a gesso solo fino alla culla. Verificare percorso effettivo, rame, contatti, niobio e rete YBCO. Strumento ad ago rinviato, stabilizzatore della stazione di capacità ignota | Requisiti di regolazione e limiti leggibili. Verificare componenti disponibili prima di fabbricare o impegnare pezzi | Baldrik verifica il regolatore. Aeryth segue linea, presa, fusibile, strumento e comando remoto in parallelo al raffreddamento. Iris per la precisione quando disponibile | Controlli e arresto provati a fonte isolata, protezioni e letture adatte. Nessun prelievo dal Volt o smontaggio della stazione sulla sola somiglianza |
+| Primo avvio controllato | Verificare la risposta ad avvio e arresto | Nessuna accensione documentata. [Criteri precedenti](../fonti/07.md#L261) | Funzione, limiti, integrità, custodia, raffreddamento e arresto confermati. Riparo verificato sul posto | Con Davide sveglio, big arc furnace e stazione fermi. Baldrik alla regolazione, Aeryth al comando a distanza, Nymeris al controllo termico. Altri lontani | Al minimo regime documentato, risposta prevista dal manuale o dai segni decifrati, valori stabili e arresto riuscito. Spegnere al primo punto caldo, perdita, instabilità o risposta inattesa |
+| Lampada e motore di prova | Dimostrare che l'energia utile viene dalla fonte | Sul Volt riuscirono lampada e motore 8. Disponibilità e compatibilità da riconfermare | Avvio e arresto riusciti, uscita separata dalla rete e dal Volt, servizi necessari mantenuti distinti | Baldrik e Aeryth. Prima lampada indipendente, poi motore di banco di Ironhaven a vuoto se la prova regge. Nymeris sorveglia il calore | Lampada stabile, motore che gira, arresto e riavvio ripetibili. Registrare durata, indicazioni, temperatura e carico effettivo senza estrapolare la potenza |
+
+### Scelta dopo la lettura
+
+- **Se è un accumulatore**, cercare lo stato di carica. Se già sufficiente passare alla prova di uscita dopo i controlli. Altrimenti usare soltanto il metodo di ricarica confermato per questa unità. Verificare che la carica aumenti, poi che alimenti la lampada a ricarica esclusa.
+- **Se è un generatore**, identificare cosa richiede per avvio, funzionamento e arresto. Seguire solo la sequenza documentata. Separare il contributo degli ausiliari dall'uscita utile. Una lampada accesa da sola non distingue un generatore da una riserva di carica.
+- **Se la funzione resta dubbia**, annotare il primo simbolo, componente o requisito mancante e cercare la risposta nei manuali, negli schemi e nel Cubo. Continuare solo i lavori indipendenti a fonte spenta. Se servono apertura o rischi importanti, riferire a Davide e attendere la decisione.
+
+La fonte resta sul Brak II. Culla come appoggio di riserva, due pietre di Durin riservate. Nessun collegamento alla rete di distribuzione di casa come utenza di prova. Dopo ogni riscontro registrare sotto **20** i progressi effettivi, anche più di uno nello stesso turno, e il primo ostacolo rimasto. La prima utenza operativa dopo il collaudo resta da scegliere.
+
 ## Base del Pre-dawn del 24 dicembre 2026
 
 Il [registro iniziale](../registri/2026-12-24_02.md) e le note seguenti conservano il punto di partenza. Per ogni passo prevale il risultato più recente sopra. Verificare sempre scorte e disponibilità. Un incarico rimane da verificare finché la cronaca non ne documenta il risultato.
