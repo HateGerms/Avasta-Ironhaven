@@ -4,6 +4,29 @@ La data di riferimento è quella del **turno risolto** in Atlas, ora di Dublino.
 
 [Lettura delle schede](accesso.md) · [Bilancio del Morning](bilancio.md) · [Configurazione](../automazione/README.md)
 
+## Qualità degli ordini
+
+Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../analisi/2026-12-24/README.md). Applicarlo a ogni blocco insieme ai sedici principi del [04](../fonti/04.md) e alle [deleghe del documento 11](../fonti/11.md). Il voto storico e le regole collaudate restano invariati.
+
+### Prima della stesura
+
+Nel controllo del mondo del registro in preparazione, accanto a ciascun personaggio, annotare per il **turno di destinazione** il risultato atteso e il passo che renderà possibile. Separare le previsioni dai fatti già accertati. Usare una frase breve anche per chi partecipa a un viaggio comune. Alla Midnight separare Pre-dawn e riserva Morning. Al Pre-dawn rivalutare il criterio della riserva insieme al testo, conservando gli ordini validi.
+
+### Prima di approvare il testo
+
+- **Partenza.** Confermare persona, posto, materiale nella forma giusta, strumento funzionante e tempo utile. Se manca un requisito, procurarlo prima. Se una lavorazione è in attesa, prevedere un impiego utile in entrambi i casi. Dopo una prova fallita intervenire sull'ostacolo documentato.
+- **Carico di lavoro.** Dare precedenza al passaggio che sblocca il seguito. Un solo nuovo lavoro di precisione, con prova sul pezzo e prosecuzione utile se resta tempo. Contare anche gli spostamenti. Per un presidio legare il compito al posto da mantenere.
+- **Consegne.** Leggere insieme i due testi. Verificare chi dà, chi prende, oggetto, quantità e destinazione finale. Un pezzo da produrre o asciugare in questo turno resta indisponibile per il lavoro di un altro. Assegnare intanto a chi aspetta un compito indipendente.
+- **Riscontro.** Inserire nel lavoro l'azione che renda evidente il risultato. Per una misura decisiva indicare riferimento e unità pertinenti. Per una domanda collegare la risposta a un'azione del destinatario. Tenere le annotazioni di controllo fuori dalle caselle. Evitare rapporti di routine e formule obbligatorie.
+
+Rileggere l'ordine come se il personaggio lo eseguisse alla lettera. Se manca l'azione che permette di verificare il risultato decisivo, correggere la frase e ripetere i controlli prima di creare il piano.
+
+**Esempio storico.** Per Iris la verifica del 24 richiedeva tre letture consecutive uguali sulla stessa barra. Il riscontro permette di confrontare le misure. L'accuratezza assoluta e la presenza dell'astuccio richiedono riscontri propri.
+
+### Al giro successivo
+
+Recuperare dal registro che ha preparato quel turno il criterio associato a data, fase e personaggio. Confrontarlo con l'ordine **effettivo** della cronaca, rispettando le modifiche di Davide. Se il criterio manca o il testo è cambiato, valutare solo quanto richiesto dall'ordine effettivo. Una cronaca senza istruzioni non misura la qualità del testo. Applicare la [verifica degli esiti](bilancio.md) prima di scegliere il passo seguente.
+
 ## Prima della scrittura
 
 - Verificare che non esistano un piano o un registro per questa chiave prima di avviare un nuovo giro. Se esistono, seguire la ripresa. Se il registro è già completo, limitarsi ad allineare gli eventuali documenti arretrati.

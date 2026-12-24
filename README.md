@@ -19,7 +19,7 @@ La memoria operativa è il ramo `main` di questo archivio privato. Verificare la
 ## Per gestire un turno
 
 1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.
-2. Consultare [direttive](fonti/00.md) e [preferenze](fonti/01.md). Prima di ogni gruppo di ordini rileggere integralmente [lista di controllo](fonti/04.md) e [produzione e deleghe](fonti/11.md). Per le altre materie usare la tabella sotto.
+2. Consultare [direttive](fonti/00.md) e [preferenze](fonti/01.md). Prima di ogni gruppo di ordini rileggere integralmente [lista di controllo](fonti/04.md) e [produzione e deleghe](fonti/11.md). Applicare a ogni personaggio il [metodo approvato per la qualità degli ordini](strumenti/README.md#qualità-degli-ordini) e verificare il risultato al turno seguente. Per le altre materie usare la tabella sotto.
 3. Applicare la [procedura di salvataggio e ripresa](strumenti/README.md). Il piano per gli ordini successivi è identificato dal turno che ha generato la decisione, come il registro. I piani partono dal primo nuovo giro dopo il passaggio. Le bozze storiche non vanno reinserite sul sito.
 
 ## Riferimenti recuperati
@@ -28,6 +28,7 @@ La [raccolta storica](storico/README.md) conserva i **numeri originali** di Clau
 
 | Per verificare | Aprire |
 | --- | --- |
+| Esempi di ordini e risultati | [Analisi del 10–24 dicembre](analisi/2026-12-24/README.md) · [Riscontri per personaggio](analisi/2026-12-24/riscontri.csv) |
 | Esiti, cause e rimedi | [14 · Punteggio dei turni](storico/14-punteggio-dei-turni.md) |
 | Materiali e alternative nel gioco | [16 · Materiali](storico/16-materiali-e-scorciatoie.md) insieme a [07 · Scala](fonti/07.md) |
 | Mappa, meccaniche e viaggi | [01 · Regole e meccaniche](storico/01-regole-e-meccaniche.md) e [02e · Viaggi](storico/02e-regole-dall-11-dicembre.md) |
