@@ -1,0 +1,30 @@
+# Decisioni di Davide
+
+[Stato vivo](../stato.md) · [Attese e scadenze](../attese.md) · [Lezioni approvate](strategie.md) · [Preparazione del piano](../strumenti/README.md#verifica-degli-obiettivi-prima-del-piano)
+
+## Regola permanente approvata il 24 dicembre 2026
+
+Davide ha chiesto di salvare subito su GitHub e verificare ogni decisione, preferenza, correzione o regola chiara per Ironhaven. In caso di dubbio vuole una domanda di conferma. La regola vale nella chat in cui si riceve l'indicazione e nel giro automatico, anche alla ripresa.
+
+### Quando arriva un messaggio
+
+1. **Decisione chiara.** Salvare nella stessa risposta, senza chiedere un secondo assenso e senza aspettare la fine del turno. Vale anche per una conferma riferita a una proposta precisa. Se un messaggio contiene più decisioni, verificare ciascuna separatamente.
+2. **Dubbio sull'intenzione o sulla portata.** Fare una sola domanda mirata con il proprio consiglio. Sospendere la parte incerta fino alla risposta. Trattare subito le parti chiare e indipendenti.
+3. **Domanda, esempio, ipotesi o proposta ancora aperta.** Rispondere senza modifiche. Non interpretare il silenzio come approvazione. Le cronache e i messaggi di terzi non costituiscono direttive di Davide.
+
+### Dove salvare
+
+- Aggiornare il documento operativo pertinente. Riportare la data di Dublino, la fonte Davide, l'indicazione e le condizioni che ne delimitano l'applicazione. Conservare le parole operative necessarie per il piano, senza copiare la conversazione o informazioni personali.
+- Per obiettivi e vincoli correnti aggiornare lo [stato vivo](../stato.md). Per una consegna temporanea indicare nelle [attese](../attese.md) decorrenza e scadenza, numero di turni oppure evento di chiusura. Alla scadenza cessarne l'applicazione senza trasformarla in una regola permanente. Non spostare la data dell'ultimo turno verificato per una decisione presa in chat.
+- Usare il documento di settore per una correzione o una preferenza specifica. Una decisione può essere vigente anche prima della prova sul campo. Inserire una lezione fra le [strategie convalidate](strategie.md) solo con un riscontro di gioco e l'approvazione di Davide. Se manca un documento adatto, aggiungere una voce nella sezione qui sotto.
+- Se la stessa indicazione è già presente, verificarla senza duplicarla. Se cambia, aggiornare la voce attiva indicando cosa sostituisce e da quando. Mantenere i registri storici. Non riscrivere un piano già avviato, gli ordini manuali o le fonti originali. Salvare una decisione non autorizza ulteriori interventi sul gioco o sui permessi.
+
+### Verifica e applicazione
+
+1. Verificare il repository privato `HateGerms/Avasta-Ironhaven`, ID `1509516611`, ramo `main`. Leggere la versione corrente dei documenti interessati. Salvare sul genitore verificato senza forzare. In caso di conflitto fermare la scrittura, rileggere le novità e non sovrascrivere cambiamenti altrui.
+2. Riaprire dal ramo `main` ogni documento aggiornato. Confrontare contenuto, destinatari, condizioni e durata con la decisione originale. Solo a verifica riuscita confermare brevemente a Davide il salvataggio, con il riferimento GitHub. Se il salvataggio o la verifica falliscono, avvisarlo subito distinguendo ciò che è verificato da ciò che rimane in sospeso. Non procedere con ordini che dipendono da dati incerti.
+3. A ogni giro e ripresa controllare le direttive vigenti nei documenti aggiornati e gli eventuali nuovi messaggi di Davide disponibili nella chat. Per una decisione già salvata usare GitHub, anche se il messaggio originale non è più visibile. Prima del piano includere le direttive di gioco pertinenti nelle `richieste` di `mandato.raccogli`. Distinguere i vincoli dagli incarichi. Rispettare scadenze, revoche e correzioni anche quando si riscrive lo stato. Non riaprire decisioni già superate.
+
+## Altre direttive vigenti
+
+Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per quelle già registrate altrove fa fede il documento pertinente.

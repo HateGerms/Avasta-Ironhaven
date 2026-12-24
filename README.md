@@ -18,6 +18,8 @@ La memoria operativa è il ramo `main` di questo archivio privato. Verificare la
 
 **Prima di proporre come svolgere un lavoro**, anche per un esempio in chat, distinguere tutti i risultati richiesti e i vincoli. Consultare l'[indice delle strategie](strumenti/strategie.md) e le [lezioni approvate](allineamenti/strategie.md). Confrontare i precedenti e scegliere la soluzione più efficiente per la situazione effettiva. Per una domanda non modificare gioco, automazione o documenti.
 
+**[Decisioni di Davide](allineamenti/decisioni.md)** · Salvare subito nel documento GitHub pertinente ogni decisione, preferenza, regola o correzione chiara ricevuta in chat. Rileggere su `main` prima di confermare. Se c'è un dubbio chiedere conferma. A ogni giro e ripresa verificare le decisioni in vigore, comprese quelle temporanee, prima del piano.
+
 ## Per gestire un turno
 
 1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Usare l'[inventario operativo](allineamenti/inventario.md) e seguire [la manutenzione di Aron](strumenti/manutenzione.md) prima di preparare il nuovo piano. Per Aron scegliere una postazione al giorno con soli macchinari interi. Il limite viene ricalcolato dai riscontri di fine giornata. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.
