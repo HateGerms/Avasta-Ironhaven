@@ -3,6 +3,9 @@ from copy import deepcopy
 from contextlib import redirect_stdout
 import io
 import unittest
+from unittest.mock import patch
+
+from mandato import assegna, obiettivi as voci, raccogli
 
 from check import CASA, ORDINE
 from giro import crea, obiettivi, ricarica
@@ -11,6 +14,13 @@ from strategie import indice, integra, prepara, valida
 
 class Strategie(unittest.TestCase):
     def setUp(self):
+        self.documenti = ("**Priorità** · Riempire la dispensa",
+                          "| Cosa | Quando |\n|---|---|\n| Mantelli | Dopo la concia |")
+        documenti = patch("mandato._documenti", return_value=self.documenti)
+        self.archivio = documenti.start()
+        self.addCleanup(documenti.stop)
+        self.decisioni = {"P": ["Vera", 1, "baskets"], "A01": ["attesa", "Aron deve terminare la concia"]}
+        self.mandato = assegna(raccogli([], []), self.decisioni)
         self.turno = "2026-12-24_06"
         self.orig = {n: ["", ""] for n in ORDINE}
         self.zone = dict.fromkeys(ORDINE, CASA)
@@ -35,7 +45,8 @@ class Strategie(unittest.TestCase):
     def piano(self, blocchi=None):
         lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
         with redirect_stdout(io.StringIO()):
-            return crea(self.turno, self.orig, blocchi or [self.b], self.zone, lettura, deepcopy(lettura))
+            return crea(self.turno, self.orig, blocchi or [self.b], self.zone, lettura, deepcopy(lettura),
+                        mandato=self.mandato)
 
     def test_fonti_prima_del_testo(self):
         fonti = prepara(self.s)
@@ -160,6 +171,7 @@ class Strategie(unittest.TestCase):
             k["testi"][n] = "Fold your blanket. Then sleep until " + ("noon." if n == "Nyx" else "dawn.")
             k["strategie"][n] = dict(attivita=["riposo"], scelta="Fase della razza", riscontro="Riposo")
             mattina["strategie"][n]["attivita"].append("riserva")
+        self.mandato = assegna(raccogli([], []), dict(self.decisioni, P=["Vera", 2, "baskets"]))
         p = self.piano([pre, mattina])
         self.assertEqual(list(p["strategie"]), obiettivi(self.turno))
         del mattina["strategie"]["Iris"]
@@ -177,10 +189,95 @@ class Strategie(unittest.TestCase):
     def test_piano_storico_senza_revisione(self):
         p = self.piano()
         lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
+        del p["mandato"]
+        with self.assertRaisesRegex(ValueError, "Mandato"):
+            ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura)))
+        p["versione"] = 2
+        self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
         del p["strategie"]
         with self.assertRaisesRegex(ValueError, "strategica"):
             ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura)))
         p["versione"] = 1
+        self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
+
+    def test_platino_omesso_sia_dalla_strategia_sia_dal_testo(self):
+        fonti = raccogli(["Cerca oro e platino"], [])
+        self.assertEqual(set(voci(fonti)), {"P", "A01", "R01.oro", "R01.platino"})
+        decisioni = {**self.decisioni, "R01.oro": ["Durin", 1, "gold"]}
+        with self.assertRaisesRegex(ValueError, "R01.platino"):
+            assegna(fonti, decisioni)
+        decisioni["R01.platino"] = ["Durin", 1, "native platinum"]
+        self.mandato = assegna(fonti, decisioni)
+        self.assertEqual(self.piano()["mandato"]["fonti"]["R01"], "Cerca oro e platino")
+        self.s["Durin"]["rilievo"]["minerali"] = ["gold"]
+        with self.assertRaisesRegex(ValueError, "platino.*rilievo"):
+            self.piano()
+        self.testi["Durin"] = self.testi["Durin"].replace(" and native platinum, in that order", "")
+        with self.assertRaisesRegex(ValueError, "R01.platino"):
+            self.piano()
+        self.mandato["decisioni"]["R01.platino"] = ["Durin", 1, "gold"]
+        with self.assertRaisesRegex(ValueError, "R01.platino"):
+            self.piano()
+
+    def test_non_ordinare_un_vincolo(self):
+        fonti = raccogli(["Cerca oro ma non platino"], [])
+        self.s["Durin"]["rilievo"]["minerali"] = ["gold"]
+        self.testi["Durin"] = self.testi["Durin"].replace(" and native platinum, in that order", "")
+        self.mandato = assegna(fonti, {**self.decisioni, "R01.oro": ["Durin", 1, "gold"],
+                                      "R01.platino": ["vincolo", "Escluso da Davide nella richiesta R01"]})
+        self.assertNotIn("platinum", self.piano()["dopo"]["Durin"][0])
+
+    def test_officina_e_divisione_fra_personaggi(self):
+        fonti = raccogli(["Controlla gru e cavo"], [])
+        self.mandato = assegna(fonti, {**self.decisioni, "R01.gru": ["Iris", 1, "crane"],
+                                      "R01.cavo": ["Baldrik", 1, "cable"]})
+        self.testi["Iris"] = "Inspect the crane and the cable. Sort as many tools as you can."
+        with self.assertRaisesRegex(ValueError, "cavo.*Baldrik"):
+            self.piano()
+        self.testi["Iris"] = self.testi["Iris"].replace(" and the cable", "")
+        self.testi["Baldrik"] = "Inspect the cable. Sort as many tools as you can."
+        self.piano()
+
+    def test_termini_interi_e_novita(self):
+        fonti = raccogli(["Concludi il lavoro", "Store gold and platinum"], ["Aeryth, the cart is ready"])
+        self.assertEqual(set(voci(fonti)), {"P", "A01", "R01", "R02.oro", "R02.platino", "N01"})
+        with self.assertRaisesRegex(ValueError, "N01"):
+            assegna(fonti, self.decisioni)
+
+    def test_attese_e_richiami(self):
+        self.archivio.return_value = (self.documenti[0], self.documenti[1] +
+                                      "\n\n## Ricordi\n| Cosa | Chi | Prossima |\n|---|---|---|\n| Lupo | Vera | Oggi |")
+        fonti = raccogli([], [])
+        self.assertIn("Lupo", fonti["A02"])
+        with self.assertRaisesRegex(ValueError, "A02"):
+            assegna(fonti, self.decisioni)
+        with self.assertRaisesRegex(ValueError, "A02"):
+            assegna(fonti, dict(self.decisioni, A02=["attesa", "ok"]))
+        with self.assertRaisesRegex(ValueError, "Fonti cambiate"):
+            self.piano()
+
+    def test_dati_incompleti(self):
+        for arg in ((None, []), ([""], []), ([], None)):
+            with self.assertRaises(ValueError):
+                raccogli(*arg)
+        for stato, attese in (("", self.documenti[1]), (self.documenti[0], ""),
+                              (self.documenti[0], self.documenti[1] + "\n| incompleta |")):
+            self.archivio.return_value = stato, attese
+            with self.assertRaises(ValueError):
+                raccogli([], [])
+
+    def test_mandato_necessario_e_casella_corretta(self):
+        self.mandato["decisioni"]["P"][1] = 2
+        with self.assertRaisesRegex(ValueError, "casella fuori"):
+            self.piano()
+        self.mandato = None
+        with self.assertRaisesRegex(ValueError, "Mandato"):
+            self.piano()
+
+    def test_ripresa_indipendente_dallo_stato_successivo(self):
+        p = self.piano()
+        self.archivio.side_effect = AssertionError("In ripresa il piano è congelato")
+        lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
         self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
 
     def test_lezione_con_due_fonti(self):

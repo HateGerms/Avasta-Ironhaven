@@ -5,6 +5,7 @@ import json
 import re
 from zoneinfo import ZoneInfo
 
+import mandato as controllo_mandato
 from strategie import valida
 from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
@@ -70,10 +71,10 @@ def _griglia(griglia):
         _coppia(valori)
 
 
-def _verifica(p):
-    if p.get("versione") not in (1, 2) or p["destinazioni"] != obiettivi(p["turno"]):
+def _verifica(p, *, nuovo=False):
+    if p.get("versione") not in (1, 2, 3) or p["destinazioni"] != obiettivi(p["turno"]):
         raise ValueError("Piano o destinazioni non validi")
-    if p["versione"] == 2:
+    if p["versione"] >= 2:
         revisioni = p.get("strategie")
         if (not isinstance(revisioni, dict) or set(revisioni) != set(p["destinazioni"])
                 or any(not isinstance(s, dict) or set(s) != set(ORDINE) for s in revisioni.values())):
@@ -82,6 +83,10 @@ def _verifica(p):
         raise ValueError("Versione del piano non coerente con le strategie")
     for chiave in ("prima", "dopo"):
         _griglia(p[chiave])
+    if p["versione"] == 3:
+        controllo_mandato.verifica(p, nuovo=nuovo)
+    elif "mandato" in p:
+        raise ValueError("Versione del piano non coerente con il mandato")
     verificati = p["verificati"]
     if not isinstance(verificati, list) or len(set(verificati)) != len(verificati) or set(verificati) - set(ORDINE):
         raise ValueError("Elenco verifiche alterato")
@@ -99,7 +104,7 @@ def _verifica(p):
                 raise Conflitto(f"{nome} ha già un ordine diverso")
 
 
-def crea(turno, prima, blocchi, dove, lettura, rilettura, *, riserva=None):
+def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riserva=None):
     """Un elemento di blocchi per casella dovuta. riserva è il piano della Midnight."""
     destinazioni = obiettivi(turno)
     _griglia(prima)
@@ -129,9 +134,9 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, riserva=None):
                         or riserva["prima"][n][1] != ""):
                     raise Conflitto(f"{n} casella {i+1}: ordine preesistente da preservare")
             dopo[n][i] = t
-    p = dict(versione=2, strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
+    p = dict(versione=3, mandato=deepcopy(mandato), strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
              dopo=dopo, verificati=[], gear=impronte(gear))
-    _verifica(p)
+    _verifica(p, nuovo=True)
     return p
 
 

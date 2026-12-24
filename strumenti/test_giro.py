@@ -5,6 +5,9 @@ from datetime import datetime
 import io
 import json
 import unittest
+from unittest.mock import patch
+
+from mandato import assegna, raccogli
 
 from check import CASA, ORDINE, TURNI, check, espandi, stampa
 from giro import (avanzamento, ricarica, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
@@ -13,6 +16,13 @@ from giro import (avanzamento, ricarica, DUBLINO, Conflitto, concluso, conferma,
 
 class TestAvasta(unittest.TestCase):
     def setUp(self):
+        fonti = ("**Priorità** · Controllare le scorte di frutta",
+                 "| Cosa | Quando |\n|---|---|\n| Legna | Al rientro |")
+        documenti = patch("mandato._documenti", return_value=fonti)
+        documenti.start()
+        self.addCleanup(documenti.stop)
+        self.mandato = assegna(raccogli([], []), {
+            "P": ["Iris", 1, "fruit"], "A01": ["attesa", "Alla fine del viaggio"]})
         self.log = io.StringIO()
         out = redirect_stdout(self.log)
         out.__enter__()
@@ -45,13 +55,15 @@ class TestAvasta(unittest.TestCase):
         return {"testi": testi, "strategie": schede}
 
     def piano(self):
-        return crea(self.id, self.orig, [self.blocco(self.testi)], self.zone, *self.letture(self.id))
+        return crea(self.id, self.orig, [self.blocco(self.testi)], self.zone, *self.letture(self.id),
+                    mandato=self.mandato)
 
     def notte(self):
         pre = {n: "Fold your blanket. Then sleep until dawn." for n in ORDINE}
         pre["Nyx"] = self.testi["Nyx"]
         morn = dict(self.testi, Nyx="Fold your blanket. Then sleep until noon.")
-        return crea("2026-12-23_22", self.orig, [self.blocco(pre), self.blocco(morn)], self.zone, *self.letture("2026-12-23_22"))
+        return crea("2026-12-23_22", self.orig, [self.blocco(pre), self.blocco(morn)], self.zone, *self.letture("2026-12-23_22"),
+                    mandato=assegna(raccogli([], []), dict(self.mandato["decisioni"], P=["Iris", 2, "fruit"])))
 
     def test_completo(self):
         self.assertTrue(self.controlla())
@@ -165,7 +177,8 @@ class TestAvasta(unittest.TestCase):
         testi = {n: v[0] for n,v in mattina.items()}
         testi["Durin"] = testi["Durin"].replace("fruit", "apples")
         def riesame():
-            return crea("2026-12-24_02", mattina, [self.blocco(testi)], self.zone, *self.letture("2026-12-24_02"), riserva=p)
+            return crea("2026-12-24_02", mattina, [self.blocco(testi)], self.zone, *self.letture("2026-12-24_02"), riserva=p,
+                        mandato=self.mandato)
         with self.assertRaises(Conflitto):
             riesame()
         p = conferma(p, "Durin", p["dopo"]["Durin"], p["turno"], ora=ora)
