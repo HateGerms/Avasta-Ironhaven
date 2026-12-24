@@ -92,12 +92,12 @@ Recuperare dal registro e dall'eventuale piano di versione 2 o 3 il criterio ass
 
 ## Prima della scrittura
 
-- Verificare che non esistano un piano o un registro per questa chiave prima di avviare un nuovo giro. Se esistono, seguire la ripresa. Se il registro è già completo, limitarsi ad allineare gli eventuali documenti arretrati.
+- Verificare che non esistano un piano o un registro per questa chiave prima di avviare un nuovo giro. Se esistono, seguire la ripresa. Se il registro è già completo, allineare soltanto eventuali documenti arretrati, salvo [rettifica esplicita di Davide](#rettifiche-su-richiesta-di-davide) nella stessa finestra.
 - Leggere le schede, le cronache complete e le caselle previste per la fase secondo [accesso](accesso.md#caselle). Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
 - Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 -m unittest discover -s strumenti -p 'test_*.py'`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
 - Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (per ciascun nome una lista di due valori. Testo esatto o stringa vuota per campo verificato vuoto. Solo per la seconda nascosta usare `None` in Python e `null` in JSON), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
 - Per ogni blocco usare `strategie` come sopra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
-- Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Se la seconda era inizialmente nascosta, preservare la riserva e non dedurne la provenienza. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
+- Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Se la seconda era inizialmente nascosta serve anche la [prova del vuoto dopo la prima](#riserva-della-midnight-e-imprevisti). Senza prova preservare la riserva. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
 ## Piano e verifiche
 
@@ -125,7 +125,7 @@ p = ricarica(originale, sha_file_piano, stato_verifiche, letture=(lettura, rilet
 azione = prossima(p, nome, caselle_lette, fase_sito)
 ```
 
-4. Se l'azione è `None` il testo è già presente. Altrimenti usare esattamente la coppia restituita (numero di casella e testo) nel browser. Dopo ogni salvataggio riaprire e confrontare testo e lunghezza della prima. Solo dopo la Midnight fare lo stesso anche per la seconda. Di giorno la seconda nascosta resta fuori dalle azioni. Ripetere `prossima` per l'eventuale seconda casella. Se la stessa scrittura non risulta, verificare la causa prima di riprovare. Un conflitto protegge l'intervento di Davide. Non cancellare, non sovrascrivere e non contrassegnare come riuscito un ordine dubbio.
+4. Se l'azione è `None` il testo è già presente. Altrimenti usare esattamente la coppia restituita (numero di casella e testo) nel browser. Dopo ogni salvataggio riaprire e confrontare testo e lunghezza della prima. Solo dopo la Midnight fare lo stesso anche per la seconda. Di giorno la seconda nascosta resta fuori dalle azioni. Alla Midnight, per la seconda inizialmente nascosta e poi vista vuota, [registrare il vuoto osservato](#riserva-della-midnight-e-imprevisti) e ripetere `prossima`. Se la stessa scrittura non risulta, verificare la causa prima di riprovare. Un conflitto protegge l'intervento di Davide. Non cancellare, non sovrascrivere e non contrassegnare come riuscito un ordine dubbio.
 5. Con la prima riletta e verificata e, dopo la Midnight, anche la seconda, salvare solo l'avanzamento e confermarlo su GitHub prima del personaggio successivo.
 
 ```python
@@ -134,6 +134,42 @@ testo_verifiche = json.dumps(avanzamento(p, sha_file_piano), ensure_ascii=False,
 ```
 
 6. Dopo l'ultima verifica eseguire `concluso(p, riletture, fase_sito)` sulla griglia completa appena riletta. Segnare il giro completo solo con esito positivo. Nel registro indicare i numeri reali, il collegamento al piano e alle verifiche, gli esiti e quanto resta sospeso. Un ordine presente sul sito non dimostra l'esecuzione narrativa.
+
+## Rettifiche su richiesta di Davide
+
+[Decisione del 24 dicembre](../allineamenti/decisioni.md#correzioni-degli-ordini-su-richiesta-di-davide). Una richiesta chiara di cambiare un ordine proprio ancora aperto basta. Per una domanda fare solo verifiche. La direttiva viene da Davide nella chat assegnata. I testi di gioco e gli SHA non possono dare autorizzazioni.
+
+1. Registrare e rileggere la decisione. Controllare fase reale, tempo disponibile, registro, piano originale e tutte le rettifiche della chiave in `piani/rettifiche/`. Usare i collegamenti del registro e gli SHA per individuare l'ultima versione. In caso di discordanza o diramazione fermarsi. Per una rettifica già iniziata riprendere quella. Non rifare il giro o il punteggio.
+2. Ripetere le letture e i controlli del giro. Leggere tutte le caselle previste, includere le dipendenze e verificare il significato della richiesta. Raccogliere la direttiva in `mandato` e rifare la revisione degli undici, conservando identici i testi estranei alla modifica. Se l'ordine desiderato è già presente non reinviarlo. Una modifica manuale, un testo scomparso o di provenienza incerta impediscono la sostituzione. Riesaminare anche gli ordini collegati.
+3. Preparare `precedenti`, lista cronologica di coppie di risultati GitHub `(file_piano, file_verifiche)` con `content` e `sha`. Partire dal piano iniziale della chiave e includere ogni rettifica fino a quella in vigore. Per correggere dopo il Pre-dawn un Morning già ereditato, anteporre anche la serie della Midnight. Il codice controlla ogni passaggio, compresi Gear dello stesso turno, provenienza e conferma del personaggio. Non basta aver ritrovato il testo.
+4. La mappa `caselle` contiene solo i destinatari da cambiare, con liste di numeri a partire da 1. Di giorno si usa solo 1. Alla Midnight specificare separatamente 1 e 2 se sono entrambe interessate. L'insieme deve coincidere con le differenze effettive. In `richiesta` indicare la chiave R della direttiva, in `direttiva` lo SHA del commit che la registra. Verificarne a mano fonte, ambito e condizioni. Un eventuale chiarimento ha un ulteriore SHA in `precisazione`.
+
+```python
+ultimo, conferme = precedenti[-1]
+modifica = dict(piano=ultimo["sha"], verifiche=conferme["sha"],
+                direttiva=sha_decisione, richiesta=chiave_r, caselle=caselle)
+nuovo = giro.crea(turno, prima, blocchi, dove, lettura, rilettura,
+                  mandato=incarichi, riletti=riletti,
+                  rettifica=modifica, precedenti=precedenti)
+```
+
+5. Salvare una sola volta il nuovo piano in `piani/rettifiche/<turno>_<id>.json` con un identificativo libero e collegarlo nel registro dello stesso turno. Conservare tutti i precedenti. Rileggere identico su main. Usare il corrispondente `<turno>_<id>.verifiche.json` per l'avanzamento. Rileggere anche le coppie precedenti. `riletto` è il risultato GitHub del nuovo piano, `stato_verifiche` il suo avanzamento letto con `giro.leggi`, oppure `None` solo ad assenza accertata.
+
+```python
+originale = giro.leggi(riletto["content"])
+if scala.rilettura(turno, riletti) != originale["scala"]:
+    raise ValueError("Ricontrollare scala e schede")
+p = giro.ricarica(originale, riletto["sha"], stato_verifiche,
+                  letture=(lettura, rilettura), precedenti=precedenti, riletto=riletto)
+```
+
+6. Seguire i passaggi 3–6 di **Piano e verifiche** usando lo SHA della rettifica. Solo il piano ricaricato permette `prossima`. Riconfermare anche chi non cambia, senza reinviare. Riaprire e verificare ogni salvataggio, salvare le conferme singolarmente e concludere sugli undici. Riportare nel registro e nello stato quale rettifica fa fede anche per il successivo bilancio. Per confrontare una Midnight rettificata al Pre-dawn, passare gli stessi `precedenti` e `riletto` a `ricarica` con `solo_archivio=True` senza letture nuove del turno passato.
+
+### Riserva della Midnight e imprevisti
+
+Se la seconda era nascosta, `None` da solo non prova nulla. Solo alla Midnight, dopo aver salvato e riaperto la prima corretta, quando `prossima` restituisce 2 e la seconda è visibilmente vuota, eseguire `p = giro.registra_vuota(p, nome, caselle_lette, fase_sito)`. Salvare e rileggere `avanzamento` prima di riempirla. La prova in `seconde_vuote` non conferma il salvataggio. Ricontrollare le caselle e ripetere `prossima` prima di intervenire. Per una seconda già compilata non registrare mai un vuoto. Una rettifica della seconda durante la stessa Midnight richiede esplicita richiesta e conferme precedenti, come per la prima. Dopo il salvataggio vale la conferma ordinaria con entrambe rilette.
+
+Dopo il Pre-dawn leggere tutte le cronache. Se un imprevisto rende inadeguata una riserva verificata, correggerla in prima con il normale piano del Pre-dawn e `riserva`. Non occorre una rettifica su richiesta per questo riesame entro il mandato. Se la riserva è ancora valida lasciarla invariata. Senza prova del vuoto e della conferma successiva, o davanti a un testo diverso, preservarla e avvisare Davide. Nessuna seconda casella di giorno.
 
 ## Ripresa
 

@@ -1,6 +1,7 @@
 """Confronta le caselle lette dal sito. Nessun accesso di rete o invio autonomo."""
 from copy import deepcopy
 from datetime import datetime, timedelta
+from hashlib import sha1
 import json
 import re
 from zoneinfo import ZoneInfo
@@ -75,6 +76,161 @@ def _griglia(griglia):
         _coppia(valori)
 
 
+def _caselle(p):
+    """Solo le differenze esplicitamente autorizzate da una richiesta del mandato."""
+    if "rettifica" not in p:
+        return set()
+    r = p["rettifica"]
+    if (p["versione"] != 4 or not isinstance(r, dict)
+            or not {"piano", "verifiche", "direttiva", "richiesta", "caselle"} <= r.keys()
+            or set(r) - {"piano", "verifiche", "direttiva", "richiesta", "caselle", "precisazione"}
+            or any(not isinstance(r[k], str) or not re.fullmatch("[0-9a-f]{40}", r[k])
+                   for k in ("piano", "verifiche", "direttiva", "precisazione") if k in r)
+            or not isinstance(r["richiesta"], str) or not re.fullmatch(r"R[0-9]{2,}", r["richiesta"])
+            or r["richiesta"] not in p["mandato"]["fonti"]):
+        raise Conflitto("Rettifica priva di richiesta o di riferimenti verificabili")
+    limiti = r["caselle"]
+    if not isinstance(limiti, dict) or not limiti or set(limiti) - set(ORDINE):
+        raise Conflitto("Indicare i destinatari della rettifica")
+    autorizzate = set()
+    for n, numeri in limiti.items():
+        if (not isinstance(numeri, list) or not numeri
+                or any(type(i) is not int or not 1 <= i <= len(p["destinazioni"]) for i in numeri)
+                or len(set(numeri)) != len(numeri)):
+            raise Conflitto(f"{n}: caselle non ammesse per questa fase")
+        autorizzate.update((n, i-1) for i in numeri)
+    cambiate = {(n, i) for n in ORDINE for i in range(2)
+                if p["prima"][n][i] != p["dopo"][n][i]}
+    if cambiate != autorizzate or any(not p["prima"][n][i] for n, i in cambiate):
+        raise Conflitto("Cambiare soltanto gli ordini presenti indicati da Davide")
+    return autorizzate
+
+
+def _documento(doc):
+    """Risultato fetch_file da main. Verifica gli stessi byte anche per le conferme."""
+    if not isinstance(doc, dict) or not isinstance(doc.get("content"), str):
+        raise Conflitto("Manca un file della rettifica")
+    dati = doc["content"].encode("utf-8")
+    sha = sha1(b"blob %d\0" % len(dati) + dati).hexdigest()
+    if doc.get("sha") != sha:
+        raise Conflitto("SHA del file riletto non corrispondente")
+    return leggi(doc["content"])
+
+
+def _ereditate(base, precedente, proprie):
+    """Un ordine conservato resta nostro solo se era stato scritto e confermato."""
+    if precedente is None:
+        return set()
+    if precedente["turno"] == base["turno"]:
+        return {(n, i) for n, i in proprie
+                if base["prima"][n][i] == precedente["dopo"][n][i]}
+    if precedente["destinazioni"] != [base["turno"], *base["destinazioni"]]:
+        raise Conflitto("Cambio di fase fuori dal riesame della Midnight")
+    return {(n, 0) for n in ORDINE if (n, 1) in proprie
+            and base["prima"][n][0] == precedente["dopo"][n][1]}
+
+
+class _LettureNotte(dict):
+    """Prove successive al piano. Si serializzano soltanto nelle verifiche."""
+
+    def __init__(self, p, vuote):
+        super().__init__(p)
+        self.vuote = deepcopy(vuote)
+
+
+def _letture_notte(p, stato):
+    if "seconde_vuote" not in stato:
+        return {}
+    v = stato["seconde_vuote"]
+    if (p["versione"] != 4 or len(p["destinazioni"]) != 2 or "rettifica" in p
+            or not isinstance(v, dict) or not v or set(v) - set(ORDINE)
+            or any(p["prima"][n] != ["", None] or v[n] != [p["dopo"][n][0], ""] for n in v)):
+        raise Conflitto("Prova della riserva vuota non coerente con la Midnight")
+    return v
+
+
+def registra_vuota(p, nome, attuali, fase_sito, *, ora=None):
+    """Memorizza la seconda inizialmente nascosta, vista vuota dopo la prima."""
+    azione = prossima(p, nome, attuali, fase_sito, ora=ora)
+    if (not azione or azione[0] != 2 or p["prima"][nome] != ["", None]
+            or attuali != [p["dopo"][nome][0], ""]):
+        raise Conflitto("Prima non confermata o seconda non visibilmente vuota")
+    vuote = deepcopy(p.vuote) if isinstance(p, _LettureNotte) else {}
+    vuote[nome] = list(attuali)
+    return _LettureNotte(deepcopy(p), vuote)
+
+
+def _provenienza(p, precedenti):
+    """Dal piano iniziale all'ultima rettifica. Mai acquisire un testo manuale."""
+    if not isinstance(precedenti, (list, tuple)) or not precedenti:
+        raise Conflitto("Servono piano precedente e conferme riletti da main")
+    proprie = set()
+    precedente = None
+    for coppia in precedenti:
+        if not isinstance(coppia, (tuple, list)) or len(coppia) != 2:
+            raise Conflitto("Attesa una coppia piano e conferme")
+        piano, verifiche = coppia
+        base, stato = _documento(piano), _documento(verifiche)
+        _verifica(base)
+        notte = base["destinazioni"] == [p["turno"], *p["destinazioni"]]
+        if (base["versione"] != 4 or base["verificati"] or base.get("solo_archivio")
+                or (not notte and (base["turno"] != p["turno"] or base["gear"] != p["gear"]))
+                or not isinstance(stato, dict) or stato.get("piano") != piano["sha"]
+                or stato.get("turno") != base["turno"]
+                or set(stato) - {"seconde_vuote"} != {"turno", "piano", "verificati"}):
+            raise Conflitto("Piano, turno, Gear o conferme incompatibili")
+        viste = _letture_notte(base, stato)
+        riprendi(base, dict(base, verificati=stato["verificati"]))
+        if precedente is None or base["turno"] != precedente["turno"]:
+            if "rettifica" in base:
+                raise Conflitto("Manca il piano iniziale")
+            # Una seconda inizialmente nascosta non dimostra che fosse vuota.
+            proprie = _ereditate(base, precedente, proprie) | {
+                (n, i) for n in ORDINE for i in range(len(base["destinazioni"]))
+                if base["prima"][n][i] == ""}
+            proprie.update((n, 1) for n in viste)
+        else:
+            _collega(base, precedente, proprie, riferimenti)
+            proprie = _ereditate(base, precedente, proprie)
+        proprie = {(n, i) for n, i in proprie if n in stato["verificati"]}
+        precedente = base
+        riferimenti = (piano["sha"], verifiche["sha"])
+    _collega(p, precedente, proprie, riferimenti)
+    return _ereditate(p, precedente, proprie)
+
+
+def _collega(p, precedente, proprie, riferimenti):
+    r = p.get("rettifica")
+    if (not r or precedente["turno"] != p["turno"]
+            or (r["piano"], r["verifiche"]) != riferimenti):
+        raise Conflitto("Rettifica non collegata all'ultima coppia riletta")
+    for n, i in _caselle(p):
+        if (n, i) not in proprie or p["prima"][n][i] != precedente["dopo"][n][i]:
+            raise Conflitto(f"{n} casella {i+1}: provenienza incerta o intervento manuale")
+
+
+class _RettificaRiletta(dict):
+    """Il controllo di provenienza non si eredita deserializzando un JSON."""
+
+    def __init__(self, p, sha, proprie):
+        super().__init__(p)
+        self.sha = sha
+        self.proprie = frozenset(proprie)
+        self.originale = deepcopy(dict(p, verificati=[]))
+
+
+def _riserva_nostra(riserva, n):
+    if "rettifica" in riserva:
+        return (isinstance(riserva, _RettificaRiletta) and (n, 1) in riserva.proprie
+                and dict(riserva, verificati=[], solo_archivio=True)
+                == dict(riserva.originale, solo_archivio=True))
+    if isinstance(riserva, _LettureNotte):
+        viste = _letture_notte(riserva, {"seconde_vuote": riserva.vuote})
+        if n in viste:
+            return True
+    return riserva["prima"][n][1] == ""
+
+
 def _verifica(p, *, nuovo=False):
     if p.get("versione") not in (1, 2, 3, 4) or p["destinazioni"] != obiettivi(p["turno"]):
         raise ValueError("Piano o destinazioni non validi")
@@ -98,6 +254,7 @@ def _verifica(p, *, nuovo=False):
     verificati = p["verificati"]
     if not isinstance(verificati, list) or len(set(verificati)) != len(verificati) or set(verificati) - set(ORDINE):
         raise ValueError("Elenco verifiche alterato")
+    modificabili = _caselle(p)
     for nome in ORDINE:
         for i, t in enumerate(p["dopo"][nome]):
             if i >= len(p["destinazioni"]):
@@ -110,12 +267,16 @@ def _verifica(p, *, nuovo=False):
                     or not re.search("[a-zA-Z]", t) or t != t.strip() or "  " in t):
                 raise ValueError(f"Testo non valido per {nome} nella casella {i+1}")
             precedente = p["prima"][nome][i]
-            if precedente and precedente != t and not (_fase(p["turno"]) == "Pre-dawn" and i == 0):
+            if (precedente and precedente != t and (nome, i) not in modificabili
+                    and not (_fase(p["turno"]) == "Pre-dawn" and i == 0)):
                 raise Conflitto(f"{nome} ha già un ordine diverso")
 
 
-def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riserva=None, riletti=None):
-    """Un elemento di blocchi per casella dovuta. riserva è il piano della Midnight."""
+def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riserva=None, riletti=None,
+         rettifica=None, precedenti=None):
+    """Riserva dopo il Pre-dawn oppure rettifica esplicita di un piano già verificato."""
+    if (rettifica is None) != (precedenti is None) or (rettifica is not None and riserva is not None):
+        raise Conflitto("Separare riesame della riserva e rettifica con provenienza")
     destinazioni = obiettivi(turno)
     _griglia(prima)
     gear = confronta(turno, lettura, rilettura)
@@ -135,19 +296,23 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riser
             raise ValueError("Controllo fallito per " + dest)
         for n, t in espansi.items():
             prima_n = prima[n][i]
-            if prima_n and prima_n != t:
+            if prima_n and prima_n != t and rettifica is None:
                 # Solo il Morning della riserva confermata può essere rivisto dopo il Pre-dawn.
                 if riserva is not None:
                     _verifica(riserva)
                 if (not riserva or riserva["destinazioni"] != [turno, dest] or i != 0
                         or n not in riserva["verificati"] or riserva["dopo"][n][1] != prima_n
-                        or riserva["prima"][n][1] != ""):
+                        or not _riserva_nostra(riserva, n)):
                     raise Conflitto(f"{n} casella {i+1}: ordine preesistente da preservare")
             dopo[n][i] = t
     p = dict(versione=4, scala=scala.rilettura(turno, riletti),
              mandato=deepcopy(mandato), strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
              dopo=dopo, verificati=[], gear=impronte(gear))
+    if rettifica is not None:
+        p["rettifica"] = deepcopy(rettifica)
     _verifica(p, nuovo=True)
+    if rettifica is not None:
+        _provenienza(p, precedenti)
     return p
 
 
@@ -164,14 +329,27 @@ def riprendi(originale, salvato):
 def avanzamento(p, sha_piano):
     """Piccolo file di avanzamento associato alla versione immutabile del piano."""
     _verifica(p)
+    if isinstance(p, _RettificaRiletta) and sha_piano != p.sha:
+        raise Conflitto("Le verifiche vanno salvate sulla rettifica riletta")
     if not isinstance(sha_piano, str) or not re.fullmatch("[0-9a-f]{40}", sha_piano):
         raise ValueError("Occorre lo SHA del file del piano riletto su GitHub")
-    return dict(turno=p["turno"], piano=sha_piano, verificati=list(p["verificati"]))
+    stato = dict(turno=p["turno"], piano=sha_piano, verificati=list(p["verificati"]))
+    if isinstance(p, _LettureNotte):
+        stato["seconde_vuote"] = deepcopy(p.vuote)
+        _letture_notte(p, stato)
+    return stato
 
 
-def ricarica(originale, sha_piano, stato, *, letture=None, solo_archivio=False):
+def ricarica(originale, sha_piano, stato, *, letture=None, solo_archivio=False,
+             precedenti=None, riletto=None):
     """stato=None solo se il file di avanzamento non è mai stato creato."""
     base = avanzamento(originale, sha_piano)
+    if "rettifica" in originale:
+        if _documento(riletto) != originale or riletto["sha"] != sha_piano:
+            raise Conflitto("Rettifica non identica al piano su main")
+        proprie = _provenienza(originale, precedenti)
+    elif precedenti is not None:
+        raise Conflitto("Ricaricare la rettifica, non il piano iniziale")
     if solo_archivio:
         if letture is not None or len(originale["destinazioni"]) != 2:
             raise ValueError("Solo consultazione della riserva della Midnight")
@@ -181,14 +359,19 @@ def ricarica(originale, sha_piano, stato, *, letture=None, solo_archivio=False):
         verifica_ripresa(originale, *letture)
         if originale["versione"] == 4:
             scala.verifica(originale, corrente=True)
-    if base["verificati"]:
+    if base["verificati"] or "seconde_vuote" in base:
         raise Conflitto("Il piano iniziale deve avere verifiche vuote")
     if stato is None:
         stato = base
-    if (not isinstance(stato, dict) or set(stato) != set(base)
+    if (not isinstance(stato, dict) or set(stato) - {"seconde_vuote"} != set(base)
             or stato["turno"] != base["turno"] or stato["piano"] != sha_piano):
         raise Conflitto("L’avanzamento si riferisce a un altro piano")
     copia = riprendi(originale, {**originale, "verificati": stato["verificati"]})
+    viste = _letture_notte(originale, stato)
+    if viste:
+        copia = _LettureNotte(copia, viste)
+    if "rettifica" in originale:
+        copia = _RettificaRiletta(copia, sha_piano, proprie)
     if solo_archivio:
         copia["solo_archivio"] = True
     return copia
@@ -199,6 +382,9 @@ def prossima(p, nome, attuali, fase_sito, *, ora=None):
     _verifica(p)
     if p.get("solo_archivio"):
         raise Conflitto("Il piano storico serve solo per il confronto con la riserva")
+    if "rettifica" in p or isinstance(p, _RettificaRiletta):
+        if not isinstance(p, _RettificaRiletta) or dict(p, verificati=[]) != p.originale:
+            raise Conflitto("Ricaricare la rettifica immutabile e le sue fonti prima di agire")
     _aperto(p["turno"], fase_sito, ora)
     if p["versione"] != 4:
         raise Conflitto("Il piano precedente alla verifica della scala è solo storico")

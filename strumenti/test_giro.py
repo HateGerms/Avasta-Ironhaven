@@ -11,7 +11,7 @@ from supporto_scala import prepara_scala, letti
 from mandato import assegna, raccogli
 
 from check import CASA, ORDINE, TURNI, check, espandi, stampa
-from giro import (avanzamento, ricarica, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
+from giro import (avanzamento, ricarica, registra_vuota, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
                   prossima, riprendi)
 
 
@@ -333,6 +333,244 @@ class TestAvasta(unittest.TestCase):
         del self.orig["Nyx"]
         with self.assertRaises(ValueError):
             self.piano()
+
+
+    @staticmethod
+    def file_github(valore):
+        from scala import _sha
+        testo = json.dumps(valore, ensure_ascii=False, indent=2) + "\n"
+        return dict(content=testo, sha=_sha(testo))
+
+    def coppia(self, p, nomi=None):
+        file = self.file_github(p)
+        conferme = avanzamento(p, file["sha"])
+        conferme["verificati"] = list(ORDINE if nomi is None else nomi)
+        return file, self.file_github(conferme)
+
+    def correggi(self, base, *, catena=None, prima=None, cambi=None, limiti=None, voce="R01"):
+        catena = [self.coppia(base)] if catena is None else catena
+        piano, conferme = catena[-1]
+        prima = deepcopy(base["dopo"]) if prima is None else prima
+        cambi = {"Durin": [1]} if cambi is None else cambi
+        blocchi = []
+        for i, dest in enumerate(base["destinazioni"], 1):
+            testi = {n: v[i-1] for n, v in prima.items()}
+            for n, numeri in cambi.items():
+                if i in numeri:
+                    testi[n] = (testi[n].replace("dried apples", "dried pears")
+                                .replace("dried fruit", "dried apples").replace("blanket", "quilt"))
+            blocchi.append(self.blocco(testi))
+        r = dict(piano=piano["sha"], verifiche=conferme["sha"], richiesta=voce, direttiva="a"*40,
+                 caselle=cambi if limiti is None else limiti)
+        fonti = raccogli(["Modifica la consegna di prova"], [])
+        m = assegna(fonti, dict(base["mandato"]["decisioni"], R01=["vincolo", "Solo i cambi indicati"]))
+        t = base["turno"]
+        return crea(t, prima, blocchi, self.zone, *self.letture(t), mandato=m,
+                    riletti=letti(), rettifica=r, precedenti=catena)
+
+    def rileggi(self, p, catena, stato=None, archivio=False):
+        file = self.file_github(p)
+        return ricarica(p, file["sha"], stato, precedenti=catena, riletto=file,
+                        letture=None if archivio else self.letture(p["turno"]), solo_archivio=archivio)
+
+    def test_rettifica_immutabile_e_ripresa(self):
+        iniziale = self.piano()
+        catena = [self.coppia(iniziale)]
+        nuovo = self.correggi(iniziale, cambi={"Durin": [1], "Nyx": [1]})
+        sito = deepcopy(iniziale["dopo"])
+        with self.assertRaises(Conflitto):
+            prossima(nuovo, "Nyx", sito["Nyx"], self.id, ora=self.ora)
+        p = self.rileggi(nuovo, catena)
+        for n in ORDINE:
+            azione = prossima(p, n, sito[n], self.id, ora=self.ora)
+            if n in ("Nyx", "Durin"):
+                self.assertEqual(azione, (1, nuovo["dopo"][n][0]))
+                sito[n][0] = azione[1]
+            else:
+                self.assertIsNone(azione)
+            if n == "Nyx":
+                # Interruzione dopo Save e prima della conferma.
+                p = self.rileggi(nuovo, catena, avanzamento(p, p.sha))
+                self.assertIsNone(prossima(p, n, sito[n], self.id, ora=self.ora))
+            p = conferma(p, n, sito[n], self.id, ora=self.ora)
+        self.assertTrue(concluso(p, sito, self.id, ora=self.ora))
+        self.assertEqual(self.coppia(iniziale), catena[0])
+        self.assertEqual(nuovo["verificati"], [])
+        with self.assertRaises(Conflitto):
+            prossima(p, "Nyx", iniziale["dopo"]["Nyx"], self.id, ora=self.ora)
+
+    def test_rettifica_non_acquisisce_ordini_manuali(self):
+        p = self.piano()
+        for valore in ("ripe", "new"):
+            sito = deepcopy(p["dopo"])
+            sito["Durin"][0] = self.testi["Durin"].replace("baskets", valore + " baskets")
+            with self.assertRaises(Conflitto):
+                self.correggi(p, prima=sito)
+        self.orig["Durin"][0] = self.testi["Durin"]
+        with self.assertRaises(Conflitto):
+            self.correggi(self.piano())
+
+    def test_rettifica_solo_caselle_indicate_e_confermate(self):
+        b = self.piano()
+        for limiti in ({}, {"Nyx": [1]}, {"Durin": [2]}, {"Durin": [True]}, {"Durin": [1, 1]}):
+            with self.subTest(limiti=limiti), self.assertRaises(Conflitto):
+                self.correggi(b, limiti=limiti)
+        with self.assertRaises(Conflitto):
+            self.correggi(b, catena=[self.coppia(b, ["Nyx"])])
+        with self.assertRaises(Conflitto):
+            self.correggi(b, voce="R02")
+        with self.assertRaises(Conflitto):
+            self.correggi(b, voce="P")
+
+    def test_rettifica_verifica_file_e_stato(self):
+        b = self.piano()
+        p = self.correggi(b)
+        for i in [0, 1]:
+            coppia = self.coppia(b)
+            coppia[i]["content"] += " "
+            with self.assertRaises(Conflitto):
+                self.rileggi(p, [coppia])
+        with self.assertRaises(Conflitto):
+            self.rileggi(p, [self.coppia(b, ["Durin"])])
+        with self.assertRaises(Conflitto):
+            self.rileggi(p, [self.coppia(b)], avanzamento(b, "1"*40))
+        with self.assertRaises(Conflitto):
+            ricarica(p, self.file_github(p)["sha"], None, letture=self.letture(self.id))
+        with self.assertRaises(Conflitto):
+            self.rileggi(p, [])
+        r = self.rileggi(p, [self.coppia(b)])
+        r["dopo"]["Durin"][0] = "Sort all fresh pears."
+        with self.assertRaises(Conflitto):
+            prossima(r, "Durin", b["dopo"]["Durin"], self.id, ora=self.ora)
+
+    def test_rettifica_finestra_e_intervento_successivo(self):
+        b = self.piano()
+        p = self.rileggi(self.correggi(b), [self.coppia(b)])
+        for caselle in (["Manual edit.", ""], ["", ""], [self.testi["Durin"], "Manual edit."]):
+            with self.assertRaises(Conflitto):
+                prossima(p, "Durin", caselle, self.id, ora=self.ora)
+        with self.assertRaises(Conflitto):
+            prossima(p, "Durin", b["dopo"]["Durin"], self.id, ora=self.ora.replace(hour=10))
+
+    def test_rettifiche_consecutive(self):
+        b = self.piano()
+        uno = self.correggi(b)
+        catena = [self.coppia(b), self.coppia(uno)]
+        due = self.correggi(uno, catena=catena, cambi={"Nyx": [1], "Durin": [1]})
+        self.assertIn("pears", due["dopo"]["Durin"][0])
+        self.assertEqual(due["prima"], uno["dopo"])
+        self.assertEqual(self.rileggi(due, catena), due)
+        for incompleta in (catena[1:], catena[:1], catena[::-1]):
+            with self.assertRaises(Conflitto):
+                self.rileggi(due, incompleta)
+
+    def test_rettifica_midnight_e_riesame_dopo_imprevisto(self):
+        b = self.notte()
+        p = self.correggi(b, cambi={"Durin": [2]})
+        r = self.rileggi(p, [self.coppia(b)])
+        self.assertEqual(prossima(r, "Durin", b["dopo"]["Durin"], b["turno"],
+                                  ora=self.ora.replace(hour=23)), (2, p["dopo"]["Durin"][1]))
+        notte = self.rileggi(p, [self.coppia(b)], leggi(self.coppia(p)[1]["content"]), archivio=True)
+        giorno = p["destinazioni"][0]
+        prepara_scala(self, giorno)
+        prima = {n: [v[1], None] for n, v in p["dopo"].items()}
+        testi = {n: v[0] for n, v in prima.items()}
+        testi["Durin"] = testi["Durin"].replace("apples", "pears")
+        riesame = crea(giorno, prima, [self.blocco(testi)], self.zone, *self.letture(giorno),
+                       mandato=self.mandato, riserva=notte, riletti=letti())
+        self.assertEqual(riesame["dopo"]["Durin"], [testi["Durin"], None])
+        self.assertEqual(riesame["dopo"]["Nyx"], prima["Nyx"])
+
+    def test_rettifica_non_acquisisce_seconda_nascosta(self):
+        self.orig["Durin"][1] = None
+        with self.assertRaises(Conflitto):
+            self.correggi(self.notte(), cambi={"Durin": [2]})
+
+    def test_solo_una_casella_corretta_alla_volta_dopo_midnight(self):
+        notte = self.notte()
+        p = self.correggi(notte, cambi={"Durin": [1, 2]})
+        r = self.rileggi(p, [self.coppia(notte)])
+        pre, mattino = p["dopo"]["Durin"]
+        iniziali = notte["dopo"]["Durin"]
+        def azione(attuali):
+            return prossima(r, "Durin", attuali, p["turno"], ora=self.ora.replace(hour=23))
+        self.assertEqual(azione(iniziali), (1, pre))
+        self.assertEqual(azione([pre, iniziali[1]]), (2, mattino))
+        self.assertIsNone(azione([pre, mattino]))
+        with self.assertRaises(Conflitto):
+            azione([pre, "New human edit."])
+
+    def test_manualita_conservata_attraverso_le_rettifiche(self):
+        base = self.piano()
+        manuale = deepcopy(base["dopo"])
+        manuale["Nyx"][0] = manuale["Nyx"][0].replace("baskets", "small baskets")
+        uno = self.correggi(base, prima=manuale)
+        self.assertEqual(uno["dopo"]["Nyx"], manuale["Nyx"])
+        with self.assertRaises(Conflitto):
+            self.correggi(uno, catena=[self.coppia(base), self.coppia(uno)], cambi={"Nyx": [1]})
+
+    def test_riserva_osservata_vuota_dopo_la_prima(self):
+        self.orig["Durin"] = ["", None]
+        p = self.notte()
+        t = p["turno"]
+        ora = self.ora.replace(hour=23)
+        pre, mattino = p["dopo"]["Durin"]
+        file = self.file_github(p)
+        for dati in (["", None], [pre, None], [pre, mattino], [pre, "Manual"], ["Manual", ""]):
+            with self.assertRaises(Conflitto):
+                registra_vuota(p, "Durin", dati, t, ora=ora)
+        viste = registra_vuota(p, "Durin", [pre, ""], t, ora=ora)
+        parziale = avanzamento(viste, file["sha"])
+        self.assertNotIn("seconde_vuote", avanzamento(p, file["sha"]))
+        self.assertEqual(parziale["verificati"], [])
+        self.assertEqual(parziale["seconde_vuote"], {"Durin": [pre, ""]})
+        with self.assertRaises(Conflitto):
+            self.correggi(p, catena=[(file, self.file_github(parziale))], cambi={"Durin": [2]})
+        r = ricarica(p, file["sha"], parziale, letture=self.letture(t))
+        with self.assertRaises(Conflitto):
+            prossima(r, "Durin", [pre, "Manual"], t, ora=ora)
+        confermato = conferma(r, "Durin", [pre, mattino], t, ora=ora)
+        stato = avanzamento(confermato, file["sha"])
+        coppia = (file, self.file_github(stato))
+        variante = self.correggi(p, catena=[coppia], cambi={"Durin": [2]})
+        self.assertEqual(self.rileggi(variante, [coppia])["prima"]["Durin"], [pre, mattino])
+        archivio = ricarica(p, file["sha"], stato, solo_archivio=True)
+        giorno = p["destinazioni"][0]
+        prepara_scala(self, giorno)
+        prima = {n: [v[1], None] for n, v in p["dopo"].items()}
+        testi = {n: v[0] for n, v in prima.items()}
+        testi["Durin"] = testi["Durin"].replace("fruit", "pears")
+        def riesame():
+            return crea(giorno, prima, [self.blocco(testi)], self.zone, *self.letture(giorno),
+                        mandato=self.mandato, riserva=archivio, riletti=letti())
+        self.assertEqual(riesame()["dopo"]["Durin"], [testi["Durin"], None])
+        prima["Durin"][0] = "Different human instruction."
+        with self.assertRaises(Conflitto):
+            riesame()
+
+    def test_prova_vuota_errata_o_di_giorno(self):
+        for genera in (self.piano, self.notte):
+            p = genera()
+            stato = avanzamento(p, "1"*40)
+            stato["seconde_vuote"] = {"Durin": ["Other text", ""]}
+            with self.assertRaises(Conflitto):
+                ricarica(p, "1"*40, stato, letture=self.letture(p["turno"]))
+
+    def test_correzione_dopo_pre_dawn_con_riserva_invariata(self):
+        notte = self.notte()
+        t = notte["destinazioni"][0]
+        prepara_scala(self, t)
+        prima = {n: [v[1], None] for n, v in notte["dopo"].items()}
+        testi = {n: v[0] for n, v in prima.items()}
+        p = crea(t, prima, [self.blocco(testi)], self.zone, *self.letture(t),
+                 mandato=self.mandato, riletti=letti())
+        with self.assertRaises(Conflitto):
+            self.correggi(p)
+        catena = [self.coppia(notte), self.coppia(p)]
+        nuovo = self.correggi(p, catena=catena)
+        r = self.rileggi(nuovo, catena)
+        self.assertEqual(prossima(r, "Durin", prima["Durin"], t, ora=self.ora.replace(day=25, hour=3)),
+                         (1, nuovo["dopo"]["Durin"][0]))
 
 
 if __name__ == "__main__":
