@@ -6,6 +6,8 @@
 
 ## Abitanti e collaboratori
 
+- **[Gundren Ironskin](../fonti/08.md#L346)** è alleato e membro di Ironhaven. Davide ne conferma la presenza a Ironhaven il 24 dicembre 2026 alle 20:31 di Dublino e chiede di correggere la classificazione tra i partiti. Usare il suo nome nei compiti concordati. La presenza vale per la situazione attuale e va ricontrollata a ogni turno. Se assente, includerlo fra gli assenti. Nessuna casella sua, nessuna delega da abitante. Per Vera è prevista la consegna della sola mappa.
+
 Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Rivolgersi a lei per ciò che manca o sta finendo. Arzazi lavora di giorno a lacci e corde e dorme in camera. Aron lavora anche a cuoio, ceramica e forni. Lollino segue la forgia e la muratura. Per i lavori effettivi controllare le [attese](../attese.md). King e Krystil sono morti, Midfinger non gioca più. Doghdba e Zippy sono affidati a Nymeris.
 
 - **Le tre elfe** 🗣: Aeryth nella squadra, Iris alla precisione, Nymeris alla chimica (ora nella squadra).
