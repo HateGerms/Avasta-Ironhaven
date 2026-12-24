@@ -6,7 +6,7 @@
 
 **Priorità** · Rientrare da Cliffs Foot a Volcanic Mouth con gli otto, Gundren e i due carri. Drone163 confermato sul Brak. Nessuna parola, offerta di cibo o acqua. Tenere Vera lontana dal prigioniero dopo la battuta riferita da Aeryth. Nessun ritorno a cercare Drone137. Ustione medicata di Varrik, 36 ore residue. Verificare fatica dei troll e recupero di sonno di Nyx.
 
-**Prossimo turno** · Noon delle 10 di Dublino. Giro Morning interrotto prima del piano. Undici prime caselle vuote, seconda non verificabile a prima vuota. Nessun ordine inviato. Verificare le due caselle e il tempo utile alla ripresa. Non ripetere il conteggio del Morning.
+**Prossimo turno** · Noon delle 10 di Dublino. Giro Morning chiuso alle 07:15. [Undici ordini Noon](piani/2026-12-24_06.json) salvati in prima e [riletti](piani/2026-12-24_06.verifiche.json), seconde intatte. Al giro delle 10:35 verificare le cronache del Noon prima di preparare l’Afternoon. [Decisione di Davide del 24](allineamenti/decisioni.md#caselle-e-nome-del-giro) sul nome del giro e sulle caselle.
 
 **Bilancio** · [Morning del 24](registri/2026-12-24_06.md) incluso una volta, **776 pieni su 874**. Sei turni dal Noon del 23, 56 pieni su 66. Doppia lettura Gear concorde.
 
@@ -21,7 +21,7 @@
 
 ## Priorità in officina
 
-- **Linea delle munizioni** · Davide, 24 dicembre circa 00:20. Non interrompere senza avvisarlo. Iris ha 12 sabot e il residuo curvo della barra ricevuta. Verificare i bossoli. Vasca dello zinco con telaio pronto, Fabbro ha colato barre di piombo, restano lamiera, rivestimento e tenuta. Nessun nuovo ordine Noon inviato. Strumento ad ago rinviato.
+- **Linea delle munizioni** · Davide, 24 dicembre circa 00:20. Non interrompere senza avvisarlo. Iris ha 12 sabot e il residuo curvo della barra ricevuta. Verificare i bossoli. Vasca dello zinco con telaio pronto, Fabbro ha colato barre di piombo, restano lamiera, rivestimento e tenuta. Noon affidato a Iris per controllo dei bossoli e dei dodici sabot e a Baldrik con Fabbro e Lollino per la vasca. Se le barre sono calde proseguire sul telaio. Strumento ad ago rinviato.
 - **Ordine dei lavori** 🗣 (20 dic, 09:52): prima le cose già avviate, poi il forno da ceramica appena c'è da cuocere, e gli avanzi piccoli delle liste chiuse come terzo ordine di chi è a casa, uno per turno.
 - Culla pronta e percorso del cavo segnato. Montaggio da confermare. Gru con cavo di acciaio provata fino a 2400 libbre. Peso della fonte sconosciuto. Micrometro azzerato sul campione e astuccio pronto. Vedi [inventario](allineamenti/inventario.md), [scala](allineamenti/scala.md) e [artefatti](allineamenti/artefatti.md).
 - Stazione a quattro celle rimandata. L.U.N.A. e androide fermi. Niente motori alieni sulle macchine di casa. Gli obiettivi 2 e 6 richiedono una nuova decisione di Davide. Vedi [obiettivi](allineamenti/obiettivi.md).
@@ -35,7 +35,7 @@
 - **Calla** (halfling): dal 20 dic ha un Ray Gun di Nyx (eccezione al principio 13, decisa da Davide). Ospite in Zone D con Kacia dall'Evening del 22 🗣 ("Che venga accolta bene"; tour 17:51 ✅); recinto dei suoi animali chiuso ✅ (Morning del 23). Mai sulla **upper forge terrace** 🗣 (19:40). 🗣 (23 dic, 11:38) **Va in un altro insediamento a riprendere cose sue** e ha chiesto che cosa ci serve: lista data (`07zzzzze2`). Quando parte e quando torna ❓: dall'Evening del 23 Arzazi le apre i cancelli se esce (Julia); per il rientro serve l'ora.
 - Roger (Drone 43) è assente, come confermato da Davide il 24 dicembre. Ricerca chiusa. Nessun incarico o dipendenza da lui. Restano i suoi insegnamenti. Reptile è partito, niente deleghe finché assente. Escludere chi non è più presente. Vedi [squadra e collaboratori](allineamenti/personaggi.md).
 - **Morning del 24** · Julia ha provato la strong room, stufa bassa, letto e coperte, solo chiavistello esterno funzionante. Razioni minerali e salamoia da verificare. Kacia e Arzazi hanno rifornito Zone D. Fabbro e Lollino hanno lavorato con Baldrik. Mantelli affidati ad Aron, esito aperto.
-- **Aron.** Davide, 24 dicembre. Dal Noon manutentore in prova dopo i mantelli del Morning. Solo macchinari interi di una postazione al giorno. Partire da tornio e fresatrice con specialista. Rispettare [attrezzi, delega e rapporto di Midnight](attese.md). Usare il [registro di manutenzione](allineamenti/manutenzione.md) per aggiornare il limite. Un'assenza esplicita richiede la [verifica per Ratiba](allineamenti/segnalazioni.md).
+- **Aron.** Davide, 24 dicembre. Dal Noon manutentore in prova dopo i mantelli del Morning. Solo macchinari interi di una postazione al giorno. Noon assegnato tramite Julia e Iris. Verificare i mantelli, gli attrezzi disponibili e mancanti e i due esiti distinti di tornio e fresatrice con Iris. Nessuna ispezione ancora confermata. Rispettare [attrezzi, delega e rapporto di Midnight](attese.md). Usare il [registro di manutenzione](allineamenti/manutenzione.md) per aggiornare il limite. Un'assenza esplicita richiede la [verifica per Ratiba](allineamenti/segnalazioni.md).
 
 ## Scorte
 
