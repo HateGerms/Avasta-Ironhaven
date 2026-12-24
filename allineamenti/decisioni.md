@@ -40,3 +40,7 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 ## Caselle e nome del giro
 
 **24 dicembre 2026 · Davide, correzione dopo il Morning.** Il giro prende il nome dalla fase risolta. Il giro Morning prepara il Noon. Riprendere lo stesso giro Morning del 24 nella finestra utile senza ricontare gli esiti. Di giorno verificare, compilare quando dovuto e rileggere la prima casella. Lasciare intatta la seconda, anche se nascosta o già compilata. La sua mancata visibilità non blocca la prima e non dimostra che sia vuota. Dopo la Midnight gestire e verificare entrambe, prima Pre-dawn e poi riserva Morning. Al Pre-dawn conservare la riserva valida. Proteggere sempre le modifiche manuali. Questa regola sostituisce il controllo obbligatorio della seconda vuota di giorno.
+
+## Correzioni degli ordini su richiesta di Davide
+
+**24 dicembre 2026 · Davide, Dublino.** Dopo la rettifica separata di Nyx per il Noon, rendere permanente in `giro.py` la possibilità di correggere gli ordini su richiesta chiara di Davide senza chiedere una seconda conferma tecnica. Conservare il piano precedente e le sue verifiche. Applicare la modifica solo nella finestra aperta, alle caselle interessate e agli ordini che dipendono dalla modifica, sulla base di testi e provenienza verificati. Proteggere le modifiche manuali. Salvare e rileggere una rettifica separata prima di intervenire. Per gli imprevisti dopo il Pre-dawn resta la rivalutazione della riserva Morning. Nessuna estensione ai turni scaduti o alle seconde caselle di giorno.
