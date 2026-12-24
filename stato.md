@@ -4,7 +4,7 @@
 
 [Registro del turno](registri/2026-12-24_06.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Missione speciale di Nyx per localizzare Reptile, possibile presenza a Cliffs Foot da verificare. Coordinare con il rientro già pianificato. Rientrare da Cliffs Foot a Volcanic Mouth con gli otto, Gundren e i due carri. Drone163 confermato sul Brak. Nessuna parola, offerta di cibo o acqua. Tenere Vera lontana dal prigioniero dopo la battuta riferita da Aeryth. Nessun ritorno a cercare Drone137. Ustione medicata di Varrik, 36 ore residue. Verificare fatica dei troll e recupero di sonno di Nyx.
+**Priorità** · Al Noon Nyx resta a Cliffs Foot per localizzare Reptile. La presenza di Reptile è da verificare. Gli altri sette rientrano a Volcanic Mouth con Aeryth in testa, Gundren e i due carri. Drone163 confermato sul Brak. Nessuna parola, offerta di cibo o acqua. Tenere Vera lontana dal prigioniero dopo la battuta riferita da Aeryth. Nessun ritorno a cercare Drone137. Ustione medicata di Varrik, 36 ore residue. Verificare fatica dei troll e recupero di sonno di Nyx.
 
 **Prossimo turno** · Noon delle 10 di Dublino. Giro Morning chiuso alle 07:15. [Undici ordini Noon](piani/2026-12-24_06.json) salvati in prima e [riletti](piani/2026-12-24_06.verifiche.json), seconde intatte. Al giro delle 10:35 verificare le cronache del Noon prima di preparare l’Afternoon. [Decisione di Davide del 24](allineamenti/decisioni.md#caselle-e-nome-del-giro) sul nome del giro e sulle caselle.
 
@@ -50,6 +50,6 @@ Le quantità e le diciture originali di Kacia sono nella [scheda storica delle s
 
 ## Aggiornamenti tra due turni
 
-- **24 dicembre 2026, Dublino · Davide**. «Try to locate Reptile. He could be here in Cliffs Foot.» Missione speciale di Nyx, sola ricerca. Ultima direzione riferita da Arzazi il 23 verso nordest. Nessun avvistamento confermato a Cliffs Foot. Il piano del Noon già verificato menziona Nyx in avanguardia negli otto ordini di rientro. Verificare l’eventuale rettifica prima di considerare la ricerca assegnata.
+- **24 dicembre 2026, Dublino · Davide**. «Try to locate Reptile. He could be here in Cliffs Foot.» Missione speciale di Nyx, sola ricerca. Ultima direzione riferita da Arzazi il 23 verso nordest. Nessun avvistamento confermato a Cliffs Foot. Conferma di Davide per il Noon del 24 alle 10 di Dublino. «Sì, Nyx cerca ora e gli altri rientrano con Aeryth in testa». Rettifica separata per le otto prime caselle collegate, preservando il piano iniziale e le modifiche manuali. Nessun cambio per i tre a casa o le seconde caselle. Verificare la rettifica sul sito prima di considerarla eseguita.
 
 Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore, con fonte e data. Le scadenze restano nelle [attese](attese.md). Il [registro](registri/) conserva la cronologia. Per le direttive precedenti al rientro consultare la [copia storica del 24 dicembre](storico/riordino-2026-12-24/README.md).
