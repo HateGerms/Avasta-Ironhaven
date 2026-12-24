@@ -33,7 +33,7 @@ Solo le cose che contano, soprattutto la conoscenza: **non a ogni turno e niente
 |---|---|---|---|
 | **the Thirty-Six-Sided Cube**: 📜 "It holds our knowledge" | Vera | Pre-dawn del 23 | a casa, prima del sonno, entro il 26 |
 | **il Lexicon** e la **lingua aliena** | Vera, le elfe | Lexicon: Evening del 22; lingua: **Midnight del 23** (Vera a Drone163) | a casa, non con Drone163 🗣; Lexicon entro il 26 |
-| **mappa della nave** | Vera | **Morning del 23** | quando si va in un posto nuovo |
+| **Mappa della nave** · Davide, 24 dicembre. Ripulirsi, spiegare come leggerla e consegnarla piegata con augurio di buona fortuna. | Vera a Gundren Ironskin | **Morning del 23** · mappa usata da Vera | Dal 24 dopo Afternoon. Dettagli della spiegazione in revisione con Davide. Prima di procedere controllare presenza e Gear. Chiudere alla conferma della consegna nelle cronache e aggiornare la custodia. |
 | **Alien Machine Handbook** · lezioni già ricevute su celle e motori | Baldrik, Iris e Julia | Pre-dawn del 24, Baldrik ha ripassato la ricarica e tracciato il percorso del cavo | quando si lavora sulla fonte primaria |
 | **console di L.U.N.A.** ❗ su nessuna scheda | — | Pre-dawn del 23: 📜 "twenty-seven little electromagnetic clapper relays", tutti liberi | fra una settimana |
 | **Doghdba e Zippy** | Nymeris al gatehouse | Nutriti da Arzazi al Morning del 23 | Verifica Evening del 24, poi ogni due o tre giorni |

@@ -52,6 +52,8 @@ Le quantità e le diciture originali di Kacia sono nella [scheda storica delle s
 
 ## Aggiornamenti tra due turni
 
+- **Davide, 24 dicembre 2026 · Vera e la mappa della nave.** Vera Corvino si ripulisce, raggiunge Gundren Ironskin con la sua mappa, gli spiega in dettaglio come leggerla, poi la piega, gliela consegna e gli augura buona fortuna. Temi indicati da Davide per la spiegazione sono armi, trappole, luoghi segreti e artefatti. Davide ha chiesto di rivedere insieme i dettagli prima di fissare il testo. Consegna della sola mappa, nessun altro oggetto o nuova missione. [Attesa](attese.md) aperta, ordine Evening ancora invariato.
+
 - **Davide, 24 dicembre 2026 · Missione di Nyx**. [Rettifica del Noon](piani/rettifiche/2026-12-24_06_nyx.json) eseguita. La ricerca a Cliffs Foot non ha localizzato Reptile. Solo in caso di incontro Nyx gli dirà che Varrik è ferito e gli chiederà di accompagnarlo a Ironhaven. Nessuna delega a Reptile assente.
 
 - **Davide, 24 dicembre 2026 · Rientro di Nyx**. «Facciamo.tornare casa Nyx». [Rettifica](piani/rettifiche/2026-12-24_10_rientro_nyx.json) eseguita al posto del sonno. Confine superato, ingresso ancora da confermare.
