@@ -99,6 +99,10 @@ Recuperare dal registro e dall'eventuale piano di versione 2 o 3 il criterio ass
 - Per ogni blocco usare `strategie` come sopra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
 - Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Se la seconda era inizialmente nascosta serve anche la [prova del vuoto dopo la prima](#riserva-della-midnight-e-imprevisti). Senza prova preservare la riserva. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
+### Gundren Ironskin
+
+Per la [decisione del 24 dicembre](../allineamenti/personaggi.md#abitanti-e-collaboratori) Gundren è un alleato autonomo. Verificare la posizione e la decisione di Davide per il compito prima di nominarlo. In caso di assenza includere `"Gundren"` in `assenti` insieme agli altri assenti del turno. Il controllo riconosce nome e cognome. Se la presenza è incerta sospendere le azioni che dipendono da lui. Nessuna sua casella o delega da abitante. Restano i vincoli sugli oggetti alieni.
+
 ## Piano e verifiche
 
 Dalla cartella `strumenti`, usare le funzioni seguenti con i dati acquisiti. I nomi in minuscolo nell'esempio sono variabili, non valori da dedurre.

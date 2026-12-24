@@ -60,6 +60,37 @@ class TestAvasta(unittest.TestCase):
         return crea(self.id, self.orig, [self.blocco(self.testi)], self.zone, *self.letture(self.id),
                     mandato=self.mandato, riletti=letti())
 
+    def test_gundren_alleato_nominabile_senza_delega_o_casella(self):
+        self.assertTrue(self.controlla())
+        self.testi["Nymeris"] = "Teach Gundren Ironskin to read the map until he traces the exit. Fold the map. Give it to Gundren."
+        self.assertTrue(self.controlla())
+        self.assertIn("Gundren Ironskin, alleato autonomo", self.log.getvalue())
+        self.testi["Gundren"] = self.testi["Nymeris"]
+        self.assertFalse(self.controlla())
+        self.assertIn("nome sconosciuto", self.log.getvalue())
+
+    def test_gundren_assente_blocca_anche_il_cognome(self):
+        for nome in ("Gundren", "Ironskin", "Gundren Ironskin", "ironskin"):
+            with self.subTest(nome=nome):
+                self.testi["Nymeris"] = f"Teach {nome} to read the map until he traces the exit. Fold the map. Put it in your pack."
+                self.assertTrue(self.controlla())
+                blocco = dict(self.blocco(self.testi), assenti=["Reptile", "Gundren"])
+                with self.assertRaisesRegex(ValueError, "Controllo fallito"):
+                    crea(self.id, self.orig, [blocco], self.zone, *self.letture(self.id),
+                         mandato=self.mandato, riletti=letti())
+                self.assertIn("Gundren e' fuori zona", self.log.getvalue())
+
+    def test_gundren_assente_senza_incarichi(self):
+        self.assertTrue(check(self.testi, "Noon", dove=self.zone, gear=self.gear, assenti=["Gundren", "Reptile"]))
+        self.assertFalse(check(self.testi, "Noon", dove=self.zone, gear=self.gear, dormono=["Gundren"]))
+
+    def test_gundren_protezione_oggetti_alieni(self):
+        for nome in ("Gundren Ironskin", "Ironskin"):
+            with self.subTest(nome=nome):
+                self.testi["Nymeris"] = f"Sort as many baskets as you can. Give {nome} the alien artifacts."
+                self.assertFalse(self.controlla())
+                self.assertIn("oggetto alieno", self.log.getvalue())
+
     def notte(self):
         prepara_scala(self, "2026-12-24_22")
         pre = {n: "Fold your blanket. Then sleep until dawn." for n in ORDINE}

@@ -21,7 +21,9 @@ NOMI = {"Vera": "Vera Corvino", "Nyx": "Nyx", "Iris": "Iris Moonveil", "Julia": 
 NOSTRI = list(ORDINE)
 ABITANTI = ["Kacia", "Arzazi", "Aron", "Lollino", "Reptile", "Fabbro"]  # Lollino a deleghe (14 dic 23:35); King e Krystil morti (15 dic 14:36); Reptile (17 dic) e Fabbro come abitanti
 ASSENTI = ["Reptile"]  # partito il 23 dicembre, da verificare a ogni turno
-PARTITI = ["Gundren", "Bobo", "Labrador", "Midfinger", "King", "Krystil"]  # partiti, morti o da ignorare: mai nei blocchi (02d 24)
+PARTITI = ["Bobo", "Labrador", "Midfinger", "King", "Krystil"]  # partiti, morti o da ignorare: mai nei blocchi (02d 24)
+# Alleato autonomo. La posizione si verifica per il turno, senza delega obbligatoria.
+GUNDREN = r"(?i:\b(?:Gundren(?: Ironskin)?|Ironskin)\b)"
 ESECUTORI = ["Gromm", "Drogath"]                    # intelligenza bassa: troll, orchi
 ELFI = ["Iris", "Aeryth", "Nymeris"]   # vedono gia' al buio: per loro la Light Glass porta solo il calore (11 dic, 14:57)
 NANI = ["Varrik", "Baldrik", "Durin"]               # intuito strutturale: leggere, tagliare, costruire, la pietra
@@ -80,7 +82,7 @@ LABEL_OK = ["eastern slope", "eastern slopes", "southern rim", "eastern steam ve
             "eastern brick kiln",
             "Western Overhang Forward Camp", "western hull", "east wall",
             "West radial corridor", "North radial corridor", "East radial corridor", "South radial corridor"]
-NPC = r"\b(Kacia|Aron|Krystil|Arzazi|Lollino|King|Gundren|Midfinger|Reptile|Fabbro)\b"
+NPC = rf"\b(Kacia|Aron|Krystil|Arzazi|Lollino|King|Midfinger|Reptile|Fabbro)\b|{GUNDREN}"
 ALIENO = r"\b(Ray Guns?|alien weapons?|artifacts?|floating plates?|Untrue Mirror|Light Glass|Talking Stone|power cells?|alien devices?|whole devices?)\b"
 # artefatti che si usano fuori dallo zaino e ci devono tornare nello stesso blocco (02d 22 e 24); Light Glass e Ray Gun si portano addosso
 RITORNO = (r"\b(Mist Stones?|Repel Stones?|Repeated Motion Stones?|Soft Metal Sheets?|Boiling Stones?|Bent Space Lens|Wind Spheres?|Untrue Mirror|"
@@ -194,9 +196,9 @@ def check(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=N
         assenti = ASSENTI if assenti is None else assenti
         if dormono is None:
             dormono = list(ABITANTI) if turno == "Pre-dawn" else []
-        for gruppo in (assenti, dormono):
-            if not isinstance(gruppo, (list, tuple, set)) or any(n not in ABITANTI for n in gruppo):
-                raise ValueError("abitanti assenti o a riposo non validi")
+        for gruppo, ammessi in ((assenti, ABITANTI + ["Gundren"]), (dormono, ABITANTI)):
+            if not isinstance(gruppo, (list, tuple, set)) or any(n not in ammessi for n in gruppo):
+                raise ValueError("nomi assenti o a riposo non validi")
         if sonno is not None and (not isinstance(sonno, dict) or any(
                 n not in testi or not isinstance(m, str) or not m.strip() for n, m in sonno.items())):
             raise ValueError("indicare le eccezioni al sonno per singolo personaggio con il motivo")
@@ -219,7 +221,7 @@ def check(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=N
 
 def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None, dormono=None):
     """sonno = {personaggio: motivo} per le sole eccezioni al sonno GIA' DETTE A DAVIDE.
-    dove = {personaggio: zona} dal controllo del mondo. assenti = abitanti fuori zona in questo batch (se non dato vale ASSENTI).
+    dove = {personaggio: zona} dal controllo del mondo. assenti = abitanti fuori zona e Gundren se assente.
     gear = {personaggio: artefatti e oggetti col nome della sua scheda, letti dal sito (20)}: un oggetto ordinato come suo deve esserci.
     dormono = abitanti che dormono in questo turno (se non dato: tutti al Pre-dawn, nessuno negli altri turni)."""
     ok = True
@@ -326,10 +328,10 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         for p in PARTITI:
             pat = r"\bKing\b(?! Durin)" if p == "King" else r"\b" + p + r"\b"  # "King Durin" e' il titolo di Durin, non l'orco King (19 dic)
             if not re.search(pat, t): continue
-            if p == "Gundren": probs.append("NOTA: Gundren si nomina solo dove Davide ha deciso di lavorare con lui (stazione 17 dic, tuta 19 dic, nave 23 dic): niente blocchi suoi, niente pezzi alieni ne' disegni a lui (03, 05)")
-            else: probs.append(f"REGOLA: {p} e' partito o da ignorare: niente deleghe ne' blocchi per lui (02d 24)")
+            probs.append(f"REGOLA: {p} e' partito o da ignorare: niente deleghe ne' blocchi per lui (02d 24)")
         for a in assenti:
-            if re.search(r"\b" + a + r"\b", t): probs.append(f"REGOLA: {a} e' fuori zona: nessuna delega possibile finche' non torna")
+            pat = GUNDREN if a == "Gundren" else r"\b" + re.escape(a) + r"\b"
+            if re.search(pat, t): probs.append(f"REGOLA: {a} e' fuori zona: nessuna delega possibile finche' non torna")
         # viaggi
         viaggio = [i for i, x in enumerate(fr) if re.search(r"\b(go|goes|walk|ride) " + DIREZ + r"\b", x, re.I)]
         vg = re.search(VIAGGIO, t, re.I)
@@ -370,6 +372,8 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
             probs.append("REGOLA: L.U.N.A. nominata fuori casa: niente segreti nei prompt fuori regione (02b 5)")
         # note: non bloccano, ma si leggono
         nota = ""
+        if re.search(GUNDREN, t) and "Gundren" not in assenti:
+            nota += " | NOTA: Gundren Ironskin, alleato autonomo. Verificare presenza e incarico concordato con Davide. Nessuna casella sua o delega da abitante."
         if _impianto:
             nota += " | NOTA: IMPIANTO: artefatto lasciato fisso (02a 13, 16 dic 20:33): l'impianto ha un nome suo nel blocco, lo monta uno dei nostri, e dopo il turno si guarda il resoconto e si segna in 13b e 12"
         # 1) ogni oggetto ordinato come suo sta sulla scheda di chi lo usa: gear = {personaggio: testo del Gear letto dal sito (20)}
@@ -628,7 +632,7 @@ def autotest():
         ({"Nymeris": "Staying in Inside Crashed UFO, fire the Ray Gun in your bare hand, which almost melts rock."}, dict(turno="Noon"), "parola che limita"),
         ({"Baldrik": "Using none of your alien pieces, show Midfinger how to bore the bearing blocks."}, dict(turno="Noon"), "Midfinger e' partito"),
         ({"Gromm": "Carry the steel to King at the gate."}, dict(turno="Noon"), "King e' partito"),
-        ({"Gromm": "With your great troll strength lift and hold for Gundren at his armor on the upper forge terrace."}, dict(turno="Noon"), "Gundren si nomina solo"),
+        ({"Gromm": "With your great troll strength lift and hold for Gundren at his armor on the upper forge terrace."}, dict(turno="Noon", assenti=["Gundren"]), "Gundren e' fuori zona"),
         ({"Gromm": "Carry the steel to Aron at the gate."}, dict(turno="Noon", assenti=["Aron"]), "Aron e' fuori zona"),
         ({"Durin": "Staying in Inside Crashed UFO, keep watch from cover to cover until dawn."}, dict(turno="Pre-dawn"), "al Pre-dawn non dorme"),
         ({"Nyx": "Scrape the pelts and salt them."}, dict(turno="Morning"), "dorme al Morning"),
@@ -643,6 +647,7 @@ def autotest():
     ]
     # note: non bloccano il batch, ma devono comparire
     note = [
+        ({"Vera": "Teach Gundren Ironskin to read your map until he traces the exit. Fold the map. Give it to Gundren."}, dict(turno="Midnight"), "Gundren Ironskin, alleato autonomo"),
         ({"Nyx": "Go east to Bright Jungle, taking first your two pelts."}, dict(turno="Evening", dove={"Nyx": "Wild Shore"}), "viaggio da solo"),
         ({"Nyx": "Go east to Dire Jungle."}, dict(turno="Evening", dove={"Nyx": "Bright Jungle"}), "forma piena"),
         ({"Nyx": "Staying in Wild Shore, fill your woven bark basket with shells for your resin tree cache."}, dict(turno="Noon", dove={"Nyx": "Wild Shore"}), "bastano poche parole"),
