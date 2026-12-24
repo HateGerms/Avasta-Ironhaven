@@ -16,7 +16,7 @@ Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Ri
 
 ## Morning del 24
 
-Gli otto sono a Cliffs Foot con i due carri, Gundren con loro secondo Varrik. Ustione di Varrik medicata, 36 ore residue. Nyx ha viaggiato invece di dormire. Verificare recupero e fatica dei due troll. Aeryth riferisce una domanda di Vera a Drone163 nel Morning. Resta il divieto di comunicare con lui e di offrirgli acqua o cibo. Nel Noon Vera è assegnata al fianco di Drogath, lontana dal prigioniero.
+Gli otto sono a Cliffs Foot con i due carri, Gundren con loro secondo Varrik. Ustione di Varrik medicata, 36 ore residue. Nyx ha viaggiato invece di dormire. Verificare recupero e fatica dei due troll. Aeryth riferisce una domanda di Vera a Drone163 nel Morning. Resta il divieto di comunicare con lui e di offrirgli acqua o cibo. Nel Noon Vera è assegnata al fianco di Drogath, lontana dal prigioniero. [Rettifica del Noon](../piani/rettifiche/2026-12-24_06_nyx.json) verificata alle 08:10. Aeryth guida i sette. Nyx cerca Reptile a Cliffs Foot e, se lo trova, gli chiede di accompagnarlo a Ironhaven perché Varrik è ferito. Identificazione, risposta e rientro restano da accertare.
 
 A Volcanic Mouth, Iris e Baldrik sono sulla terrazza, Julia nella Drying House. Kacia ha reso sego e registrato quanto Arzazi ha portato, capra, legna e fibra di bast. Aron ha ricevuto l’incarico dei mantelli, esito da accertare. Fabbro ha completato il cavo e colato barre di piombo. Lollino ha aiutato con la gru e il telaio della vasca. Per il [Noon](../piani/2026-12-24_06.json) Julia verifica mantelli e attrezzi con Aron e lo indirizza a Iris per tornio e fresatrice. Esiti da accertare. Kacia alla capra, Arzazi a stanza e cancelli, Fabbro e Lollino con Baldrik alla vasca.
 
