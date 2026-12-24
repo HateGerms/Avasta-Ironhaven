@@ -138,7 +138,7 @@ LINT = [
  (r"\b(discord|narrator|players?|prompts?|credits?)\b", "parola da fuori gioco: nei prompt solo azioni di gioco e nomi di personaggi", None),
  # Partenza confermata da Davide. I vecchi nomi della stanza e degli oggetti restano validi.
  (r"\b(?:Roger|Drone ?43)\b(?!'s (?:old |former )?(?:strong room|room|workbench|bench|charging station|lessons?|handbook|message|Ray Gun)\b)",
-  "Roger è assente, non assegnargli lavori né contare sulla sua presenza (stato.md §8)", None),
+  "Roger è assente, non assegnargli lavori né contare sulla sua presenza (stato.md, Persone e vincoli in vigore)", None),
  (r"\b(on|along) (the|your) way\b|\bas you (go|travel|walk|pass)\b|\balong the road\b|\ben route\b|\bwhile (traveling|travelling|walking)\b",
   "raccolte o lavori lungo la strada: finiscono prima del cammino e il tempo non basta per il confine (2-3 dic). Prima fai qui, poi vai (02e 29)", None),
 ]

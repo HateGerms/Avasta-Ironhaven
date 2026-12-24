@@ -4,6 +4,8 @@
 
 Il file JSON conserva le istruzioni e le impostazioni del giro ChatGPT al momento del salvataggio. L'esecuzione rimane nel pianificatore di ChatGPT. Un cambiamento al file da solo non modifica la programmazione. Il calendario è espresso nel fuso Europe/Dublin.
 
+Il giro segue la [procedura corrente](../operativa/giro.md) e consulta le [schede specialistiche](../specialistica/README.md) per attività. Prima di un ripristino verificare anche questi percorsi e l'[indice](../README.md). Il [testo precedente al riordino](../storico/riordino-2026-12-24/automazione/backup.json) resta per confronto.
+
 ## Ripristino
 
 1. Cercare il compito di Davide **Avasta · Turni di Ironhaven** nella chat del progetto. Verificare che sia quello giusto, che sia unico e che Davide non ne abbia ordinato la sospensione. Se manca o il destinatario è incerto, non creare un doppione.

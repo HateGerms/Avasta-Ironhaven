@@ -4,6 +4,8 @@ La data di riferimento è quella del **turno risolto** in Atlas, ora di Dublino.
 
 [Lettura delle schede](accesso.md) · [Bilancio del Morning](bilancio.md) · [Configurazione](../automazione/README.md)
 
+Seguire la [procedura del turno](../operativa/giro.md) e l'[indice per attività](../specialistica/README.md). Mantenere in `stato.md` le righe **Ultimo turno verificato** e **Priorità** nei formati correnti. Le tabelle complete restano in `attese.md`. Per la ripresa usare i registri effettivi e i piani della partita, mai le copie storiche o i dati delle prove.
+
 ## Qualità degli ordini
 
 Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../analisi/2026-12-24/README.md). Applicarlo a ogni blocco insieme ai sedici principi del [04](../fonti/04.md) e alle [deleghe del documento 11](../fonti/11.md). Il voto storico e le regole collaudate restano invariati.

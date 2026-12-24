@@ -1,0 +1,23 @@
+# Missioni, alleati e precedenti
+
+[Indice](README.md) · [Posizioni e vincoli in vigore](../stato.md) · [Persone](../allineamenti/personaggi.md)
+
+## Prima di partire
+
+Controllare autorizzazione, data e obiettivo della missione, persone presenti, carichi, ritorno e zone adiacenti. Una missione o una nuova uscita richiedono una decisione di Davide. Per ogni viaggio applicare 04 e la [strategia di viaggio](../strumenti/strategie.md). Usare le regole del turno risolto e verificare la destinazione sulle schede.
+
+Mappa, da nord a sud: Overlook Plateau, UFO Crash Site (dentro la nave: Inside Crashed UFO), Cliffs Foot, Volcanic Mouth (Ironhaven).
+
+## Rientro dal relitto
+
+La decisione del 23 dicembre di rientrare prevale sul vecchio piano di ricerca. Non tornare alla nave per completare una lista superata. Confermare le posizioni leggendo [stato e cronache](../stato.md). Consultare gli accordi di missione per applicare solo le condizioni ancora vigenti.
+
+- [Accordi, percorsi e condizioni della spedizione](../storico/riordino-2026-12-24/stato.md). Il blocco sulla cattura descrive anche la preparazione della strong room. Per la consegna fare riferimento alle [attese](../attese.md).
+- [Missione e mappa della nave](../fonti/10.md) e [riferimenti precedenti](../fonti/02.md). Le fasi passate, comprese le prove su Roger, non assegnano compiti.
+- [Conoscenze ricevute da Roger](../storico/22-roger-piano.md). Resta possibile consultare gli insegnamenti documentati e gli oggetti effettivamente presenti, senza richiedere la collaborazione di chi è partito.
+
+## Condizioni di incontro
+
+- Proteggere l'ubicazione della base. Con estranei o giocatori vicini, tenere carri e zaini al sicuro, gli estranei dove siano visibili e davanti alla protezione, senza aggredirli se non è necessario. Bloccare un furto senza ferire il responsabile. L'alleato Gundren è esente dalla sorveglianza. Le decisioni su nuovi rapporti o conflitti spettano a Davide.
+- Mirfak e Oziggies hanno una tregua. In caso di incontro rispettare le [decisioni attuali](../stato.md). Per le ustioni di Mirfak, Nymeris usa i kit medici davanti a uno scudo, con gli altri a mani vuote e lontani dai carretti, senza domande né dialogo. Per Calla vige il riserbo sulla nave.
+- Vera interpreta. Le tre elfe parlano correntemente la lingua aliena. Usare «speaking the alien tongue fluently» quando serve. Il Lexicon rimane nello zaino di Vera. Non riprendere i colloqui con Drone163 senza una nuova direttiva.

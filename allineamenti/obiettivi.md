@@ -1,0 +1,23 @@
+# Obiettivi e decisioni da riprendere
+
+[Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
+
+**Ultimo turno verificato** · [2026-12-24_02](../registri/2026-12-24_02.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).
+
+## Percorso di sviluppo
+
+Sviluppare Ironhaven fino a rendere autonome raccolta, scavo, fusione ed esplorazione. Dare priorità agli impianti che fanno risparmiare turni. Lavorare in parallelo sulle diverse discipline. I numeri sotto appartengono al documento 25, distinti dai passi della scala.
+
+- 1 completato con la stazione di ricarica. Roger è partito.
+- 2, catalogo dei pezzi e delle loro funzioni, e 6, laboratorio, dipendevano da Roger. Attendere una decisione di Davide per ridefinirli. [Proposta precedente, punto 4](../storico/00d-istruzioni-progetto-correzioni-22-dicembre.md).
+- 3 impiegare gli artefatti a casa, un uso nuovo alla volta. 4 ricaricare le celle, poi riprodurle. 5 prevenire le scorte a zero.
+- 7 la squadra è uscita dalla nave e sta rientrando. Valgono le istruzioni attuali. Le precedenti fasi di esplorazione sono chiuse.
+- 8–10 e la ripresa di L.U.N.A. richiedono la decisione di Davide. L'androide è sospeso. I motori alieni restano riservati.
+
+## Preparazione a lungo termine
+
+Secondo obiettivo: preparare il trasloco del settlement in montagna, nella neve. Servono vestiti pesanti e mimetici per la neve, mantelli di volpe e tante pellicce, maschere degli scout in porcellana bianca e borracce. Ci lavorano Kacia, Nyx, Julia e Aron; per ora va avanti dentro le scorte, senza turni in più.
+
+Esplorazione e raccolta nelle altre regioni: di base va Nyx, creato apposta; se serve più gente, Nymeris e Aeryth. In casa i materiali li raccolgono tutti.
+
+Reclutamento: Vera Corvino (umana; Fast learner, Decent at diplomacy and trading; Diplomatic, Empathetic, Trustworthy, Assertive, Analytical, Calm, Xenophilic) convince la gente a unirsi a noi, alieni compresi. Si puntano gli NPC e i giocatori ancora attivi: un campo vuoto con le cose dentro è di chi ha finito i crediti o è in missione. Le reclute vanno nella città di NPC in una zona di mezzo, non a Ironhaven; gli alieni della nave a Ironhaven, se Davide lo decide. Un vagante a crediti finiti che uno dei nostri incontra fuori si porta dentro: i nostri vecchi abitanti a casa, gli estranei alla città di NPC. Nessuno di Ironhaven fa scambi con estranei.
