@@ -4,7 +4,7 @@
 
 [Registro del turno](registri/2026-12-24_10.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Portare i sette a Ironhaven con Aeryth in testa, Gundren e i due carri. Sono al margine nord di Volcanic Mouth. Verificare arrivo, ricovero di Drone163 e stato di Varrik. Nyx è stanco a Cliffs Foot dopo la ricerca negativa di Reptile. Verificare il recupero del sonno prima del rientro. Proseguire la linea in officina.
+**Priorità** · Portare i sette a Ironhaven con Aeryth in testa, Gundren e i due carri. Sono al margine nord di Volcanic Mouth. Verificare arrivo, ricovero di Drone163 e stato di Varrik. Nyx è stanco a Cliffs Foot dopo la ricerca negativa di Reptile. Davide ha disposto il rientro di Nyx già in Afternoon al posto del sonno sul posto. Verificare l’arrivo e la fatica. Proseguire la linea in officina.
 
 **Prossimo turno** · Afternoon delle 14 di Dublino. Giro Noon chiuso alle 10:45 sul sito. [Piano](piani/2026-12-24_10.json) e [11 prime verificate](piani/2026-12-24_10.verifiche.json), seconde intatte. Al giro delle 14:35 leggere gli esiti prima di preparare Evening. [Decisioni su caselle e rettifiche](allineamenti/decisioni.md).
 
@@ -12,7 +12,7 @@
 
 ## Posizioni e rientro
 
-**Cliffs Foot** · Nyx sulle cenge centrali, nessuna traccia fresca, incontro o risposta di Reptile. Maschera che limita il fiuto. Eccezione di sonno fino a sera per la stanchezza descritta dopo il Morning di viaggio. Nessuna nuova zona di ricerca autorizzata.
+**Cliffs Foot** · Nyx sulle cenge centrali, nessuna traccia fresca, incontro o risposta di Reptile. Maschera che limita il fiuto. Riposo da rivalutare al rientro per la stanchezza dopo il Morning di viaggio. Nessuna nuova zona di ricerca autorizzata.
 
 **Volcanic Mouth** · Aeryth, Vera, Varrik, Drogath, Nymeris, Gromm e Durin al confine nord. Per Durin la Location cita il passaggio precedente a Cliffs Foot, ma Zone, cronaca e avviso concordano su Volcanic Mouth. Gundren visto da Durin e Varrik. Varrik ha l’ustione medicata a sinistra, 32 ore residue. Gli altri sono Healthy. Controllare fatica dei troll. Fonte primaria spenta sul Brak II. Il Volt con quattro lampade compare su Varrik e nella voce del Brak II, non duplicare. Drone163 legato e coperto sul Brak. Distanza da Vera e ordine dei carri discordanti. Nessuno scambio riferito al Noon. Vera resti con Drogath lontana dal prigioniero. Nessun ritorno a cercare Drone137. Iris e Baldrik sulla upper forge terrace, Julia nella Drying House di Zone D. Calla da verificare.
 
@@ -53,5 +53,7 @@ Le quantità e le diciture originali di Kacia sono nella [scheda storica delle s
 ## Aggiornamenti tra due turni
 
 - **Davide, 24 dicembre 2026 · Missione di Nyx**. [Rettifica del Noon](piani/rettifiche/2026-12-24_06_nyx.json) eseguita. La ricerca a Cliffs Foot non ha localizzato Reptile. Solo in caso di incontro Nyx gli dirà che Varrik è ferito e gli chiederà di accompagnarlo a Ironhaven. Nessuna delega a Reptile assente.
+
+- **Davide, 24 dicembre 2026 · Rientro di Nyx**. «Facciamo.tornare casa Nyx». Rientro diretto da Cliffs Foot verso Ironhaven a partire dall’Afternoon delle 14, senza proseguire la ricerca. Da rettificare la sola prima casella di Nyx se ancora conforme. Controllare separatamente il confine e l’ingresso a casa.
 
 Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore, con fonte e data. Le scadenze restano nelle [attese](attese.md). Il [registro](registri/) conserva la cronologia. Per le direttive precedenti al rientro consultare la [copia storica del 24 dicembre](storico/riordino-2026-12-24/README.md).
