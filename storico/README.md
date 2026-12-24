@@ -6,6 +6,15 @@ Copie in Markdown lette nella vista del codice il 24 dicembre 2026. Le righe vuo
 
 Le versioni di 10, 12 e 13b già trasferite sono state confrontate per intero ed erano presenti in [09](../fonti/09.md), [05](../fonti/05.md) e [06](../fonti/06.md). Il documento 23 e il registro 07zzzzzi descrivono il medesimo Pre-dawn del [primo registro corrente](../registri/2026-12-24_02.md). Contarlo una sola volta.
 
+## Passaggio di gestione
+
+Documenti conservati per riferimento. Le procedure valide sono nell'[indice corrente](../README.md).
+
+- [00b · Istruzioni brevi di partenza](passaggio/00b-istruzioni-brevi.md)
+- [13 · Accesso dal browser di Claude](passaggio/13-accesso-claude.md)
+- [14 · Vecchia programmazione di Claude](passaggio/14-programmazione-claude.md), distinta dal 14 sul punteggio
+- [Configurazione ChatGPT precedente alla doppia lettura](passaggio/automazione-chatgpt-precedente.json)
+
 ## Documenti
 
 - [00 · ruolo di claude](00-ruolo-di-claude.md)

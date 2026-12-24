@@ -1,0 +1,18 @@
+# Avasta · Valutazione giornaliera
+
+Il giro del Morning esamina la giornata dal Noon precedente al Morning incluso, secondo le sei fasi di Dublino. Il bilancio usa gli esiti delle istruzioni **risolte**. I tentativi di scrittura del nuovo piano si registrano separatamente.
+
+## Una tabella per registro
+
+Dal Morning del 24 dicembre 2026 inserire nel registro una sola sezione con titolo `## Esiti AAAA-MM-GG_HH`, sostituendo la chiave con la data e la fase del file. La tabella ha quattro colonne. La prima riga è `| Personaggio | Esito | Cause | Fatti e rimedio |`, la seconda `| --- | --- | --- | --- |`. Seguono gli undici nomi brevi in ordine, una sola riga per ciascuno, anche se hanno viaggiato insieme. Non inserire altre tabelle in questa sezione. Usare un nuovo titolo di secondo livello per l'analisi o le altre parti del registro.
+
+- Per ogni blocco risolto usare un esito del [documento 14](../storico/14-punteggio-dei-turni.md). Le etichette sono `pieno`, `con difetto`, `parziale`, `fallito`, `senza istruzioni`. Un dettaglio non citato resta da verificare. Valutare il risultato in base agli ordini effettivi. Se mancano le cronache necessarie, tenere il registro provvisorio ed escluderlo dal conteggio fino al recupero.
+- Per un pieno scrivere `—` nella colonna Cause. Per gli altri esiti usare A per una regola esistente trascurata, B per una verifica del mondo mancata, C per parole interpretate diversamente e D per un limite del narratore. Se documentate più cause separarle con la virgola. Usare `?` quando la causa resta da stabilire. Non attribuire una causa narrativa a un problema di accesso.
+- Nell'ultima colonna descrivere in breve fatti, evidenza e rimedio quando pertinente. Evitare il carattere verticale all'interno delle celle. Aggiungere i dettagli del turno nelle sezioni successive. Le cause si possono sovrapporre. Ogni destinatario riceve un solo voto.
+
+## Revisione del mattino
+
+1. Preparare il registro del Morning con gli esiti reali, prima di scrivere il bilancio. Usare `python3 strumenti/bilancio.py AAAA-MM-GG_06` dalla copia di lavoro con i registri effettivi. In alternativa chiamare `bilancio.bilancio(chiave, registri)` con un dizionario di testi indicizzati per turno. Il [registro di raccordo](../registri/2026-12-24_02.md#punteggio) fornisce i primi cinque turni per il primo giorno. Le cause storiche vanno verificate negli originali, perché la tabella di raccordo contiene solo i conteggi.
+2. Verificare la copertura e i totali. Se mancano turni, indicarli e riportare solo il campione disponibile. Rileggere gli insuccessi, individuare i problemi ripetuti e distinguere quelli evitabili. Non sommare il bilancio al totale cumulato, già aggiornato turno per turno.
+3. Nel registro del Morning inserire una sola sezione `## Bilancio della giornata` con copertura, esiti, cause confermate, punti da verificare e, solo se motivata, una proposta concreta. Collegare ogni proposta al personaggio e al turno che la giustificano. Al giro successivo verificarne l'effetto se è stata adottata. In caso di ripresa aggiornare questa sezione senza duplicarla.
+4. A Davide inviare una riga se emerge un problema ricorrente, una perdita, un turno senza istruzioni o una lacuna. Le proposte di modifica delle regole restano tali finché Davide non le approva. Eventuali difficoltà del bilancio vanno segnalate senza bloccare ordini già convalidati.

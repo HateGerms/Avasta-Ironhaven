@@ -5,6 +5,7 @@ import json
 import re
 from zoneinfo import ZoneInfo
 
+from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
 
 DUBLINO = ZoneInfo("Europe/Dublin")
@@ -90,10 +91,11 @@ def _verifica(p):
                 raise Conflitto(f"{nome} ha già un ordine diverso")
 
 
-def crea(turno, prima, blocchi, dove, gear, *, riserva=None):
+def crea(turno, prima, blocchi, dove, lettura, rilettura, *, riserva=None):
     """Un elemento di blocchi per casella dovuta. riserva è il piano della Midnight."""
     destinazioni = obiettivi(turno)
     _griglia(prima)
+    gear = confronta(turno, lettura, rilettura)
     if not isinstance(blocchi, list) or len(blocchi) != len(destinazioni):
         raise ValueError("Numero di turni da compilare errato")
     dopo = deepcopy(prima)
@@ -113,7 +115,7 @@ def crea(turno, prima, blocchi, dove, gear, *, riserva=None):
                     raise Conflitto(f"{n} casella {i+1}: ordine preesistente da preservare")
             dopo[n][i] = t
     p = dict(versione=1, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
-             dopo=dopo, verificati=[])
+             dopo=dopo, verificati=[], gear=impronte(gear))
     _verifica(p)
     return p
 
@@ -136,22 +138,34 @@ def avanzamento(p, sha_piano):
     return dict(turno=p["turno"], piano=sha_piano, verificati=list(p["verificati"]))
 
 
-def ricarica(originale, sha_piano, stato):
+def ricarica(originale, sha_piano, stato, *, letture=None, solo_archivio=False):
     """stato=None solo se il file di avanzamento non è mai stato creato."""
     base = avanzamento(originale, sha_piano)
+    if solo_archivio:
+        if letture is not None or len(originale["destinazioni"]) != 2:
+            raise ValueError("Solo consultazione della riserva della Midnight")
+    else:
+        if not isinstance(letture, (tuple, list)) or len(letture) != 2:
+            raise ValueError("Per riprendere servono due letture Gear aggiornate")
+        verifica_ripresa(originale, *letture)
     if base["verificati"]:
         raise Conflitto("Il piano iniziale deve avere verifiche vuote")
     if stato is None:
-        return deepcopy(originale)
+        stato = base
     if (not isinstance(stato, dict) or set(stato) != set(base)
             or stato["turno"] != base["turno"] or stato["piano"] != sha_piano):
         raise Conflitto("L’avanzamento si riferisce a un altro piano")
-    return riprendi(originale, {**originale, "verificati": stato["verificati"]})
+    copia = riprendi(originale, {**originale, "verificati": stato["verificati"]})
+    if solo_archivio:
+        copia["solo_archivio"] = True
+    return copia
 
 
 def prossima(p, nome, attuali, fase_sito, *, ora=None):
     """Restituisce (casella, testo), oppure None se entrambe le caselle coincidono."""
     _verifica(p)
+    if p.get("solo_archivio"):
+        raise Conflitto("Il piano storico serve solo per il confronto con la riserva")
     _aperto(p["turno"], fase_sito, ora)
     _coppia(attuali)
     if nome not in ORDINE:

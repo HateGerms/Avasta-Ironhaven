@@ -10,6 +10,12 @@ Le schede di gioco prevalgono sui resoconti. In caso di discordanza conservare e
 
 Ogni registro ha un nome univoco nella forma `registri/AAAA-MM-GG_HH.md`. Data e ora si riferiscono al turno raccontato. Pre-dawn corrisponde a 02, Morning a 06, Noon a 10, Afternoon a 14, Evening a 18 e Midnight a 22. L’ora del salvataggio non cambia il nome.
 
+## Per le nuove chat
+
+La memoria operativa è il ramo `main` di questo archivio privato. Verificare la data dello stato e l'ultimo registro prima di usare i dati. In caso di ritardo, recuperare dal registro e confrontare con il sito. Le copie di partenza in `fonti/02.md` e `fonti/03.md` e quelle allegate al progetto sono storiche. Il ciclo manuale del documento 00 è stato sostituito dal giro programmato.
+
+[Accesso e doppia lettura del Gear](strumenti/accesso.md) · [Revisione del mattino](strumenti/bilancio.md) · [Backup del giro automatico](automazione/README.md)
+
 ## Per gestire un turno
 
 1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.

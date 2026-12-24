@@ -2,12 +2,14 @@
 
 La data di riferimento è quella del **turno risolto** in Atlas, ora di Dublino. Per esempio, un Morning del 24 dicembre 2026 ha chiave `2026-12-24_06` e prepara il Noon. La Midnight prepara due turni del giorno successivo. Ogni personaggio ha sempre due caselle. Di giorno si lascia intatta la seconda, anche se Davide l'ha già riempita.
 
+[Lettura delle schede](accesso.md) · [Bilancio del Morning](bilancio.md) · [Configurazione](../automazione/README.md)
+
 ## Prima della scrittura
 
 - Verificare che non esistano un piano o un registro per questa chiave prima di avviare un nuovo giro. Se esistono, seguire la ripresa. Se il registro è già completo, limitarsi ad allineare gli eventuali documenti arretrati.
 - Leggere le schede, le cronache complete e le due caselle reali. Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
-- Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 strumenti/test_giro.py`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
-- Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (due stringhe per nome, anche se vuote), `dove` (Zone di ciascuno), `gear` (testo o elenco di voci per ciascuno, lista vuota solo se la scheda è stata verificata vuota) e `blocchi` (lista di uno o due dizionari in ordine di casella).
+- Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 -m unittest discover -s strumenti -p 'test_*.py'`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
+- Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (due stringhe per nome, anche se vuote), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
 - Per ogni blocco usare `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
 - Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
@@ -19,7 +21,7 @@ Dalla cartella `strumenti`, usare le funzioni seguenti con i dati acquisiti. I n
 import json
 from giro import leggi, crea, ricarica, prossima, conferma, avanzamento, concluso
 
-piano = crea(turno, prima, blocchi, dove, gear, riserva=riserva)
+piano = crea(turno, prima, blocchi, dove, lettura, rilettura, riserva=riserva)
 testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
 ```
 
@@ -28,7 +30,7 @@ testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
 3. Per ciascun personaggio, controllare che il turno non sia in elaborazione e che la sua fase risolta e l'ora corrispondano. Riaprire le due caselle. Usare l'orologio reale, senza passare il parametro di prova `ora`.
 
 ```python
-p = ricarica(leggi(testo_riletto), sha_file_piano, stato_verifiche)
+p = ricarica(leggi(testo_riletto), sha_file_piano, stato_verifiche, letture=(lettura, rilettura))
 azione = prossima(p, nome, caselle_lette, fase_sito)
 ```
 
@@ -44,8 +46,11 @@ testo_verifiche = json.dumps(avanzamento(p, sha_file_piano), ensure_ascii=False,
 
 ## Ripresa
 
-Ripartire dal piano salvato e dalle conferme, senza rigenerare gli ordini. Se l'ultima scrittura è arrivata al sito e manca la conferma, la rilettura evita di reinserirla. Dopo una perdita di connessione riprendere nella stessa esecuzione se possibile. Alla riapertura di una finestra ancora valida confrontare nuovamente tutti gli undici. Se il turno è già scattato, non recuperare la scrittura in una nuova casella. Ricostruire gli esiti dalle cronache, attribuire gli ordini al turno corretto e segnalare le lacune. Per un piano della Midnight interrotto, verificare a parte l'eventuale Morning ancora valido. La ripresa necessita di un'esecuzione attiva e dell'accesso ai due servizi.
+Per riprendere il turno attuale acquisire due letture nuove e passarle a `ricarica` per confrontarle con il piano salvato. Ricontrollare anche salute e posizione prima di procedere. Se si carica soltanto il vecchio piano della Midnight per confrontare la riserva con il Morning, usare `ricarica` con `solo_archivio=True` senza letture e non usare quel piano per nuove scritture. Se l'ultima scrittura è arrivata al sito e manca la conferma, la rilettura evita di reinserirla. Dopo una perdita di connessione riprendere nella stessa esecuzione se possibile. Alla riapertura di una finestra ancora valida confrontare nuovamente tutti gli undici. Se il turno è già scattato, non recuperare la scrittura in una nuova casella. Ricostruire gli esiti dalle cronache, attribuire gli ordini al turno corretto e segnalare le lacune. Per un piano della Midnight interrotto, verificare a parte l'eventuale Morning ancora valido. La ripresa necessita di un'esecuzione attiva e dell'accesso ai due servizi.
 
 ## Chiusura
 
 Un solo file per turno in `registri/`. Leggere le versioni correnti di registro, `stato.md` e `attese.md`. Aggiornare assieme i tre documenti, se possibile con un solo commit basato sull'ultima revisione di main e con controllo del commit atteso. In alternativa salvare prima il registro con le variazioni necessarie, poi allineare le due pagine. Controllare la rilettura. Il punteggio storico del Pre-dawn del 24 è già incluso. Non sommarlo di nuovo. Ogni turno successivo aggiunge undici esiti complessivi, con un voto per destinatario anche per un viaggio comune. Non attribuire un voto definitivo senza i resoconti necessari.
+
+
+Per gli esiti e la revisione giornaliera seguire [la procedura del bilancio](bilancio.md).

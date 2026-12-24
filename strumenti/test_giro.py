@@ -29,14 +29,18 @@ class TestAvasta(unittest.TestCase):
     def controlla(self):
         return check(self.testi, "Noon", dove=self.zone, gear=self.gear)
 
+    def letture(self, turno):
+        serie = {n: dict(nome=n, turno=turno, completo=True, voci=v) for n,v in self.gear.items()}
+        return serie, deepcopy(serie)
+
     def piano(self):
-        return crea(self.id, self.orig, [{"testi": self.testi}], self.zone, self.gear)
+        return crea(self.id, self.orig, [{"testi": self.testi}], self.zone, *self.letture(self.id))
 
     def notte(self):
         pre = {n: "Fold your blanket. Then sleep until dawn." for n in ORDINE}
         pre["Nyx"] = self.testi["Nyx"]
         morn = dict(self.testi, Nyx="Fold your blanket. Then sleep until noon.")
-        return crea("2026-12-23_22", self.orig, [{"testi": pre}, {"testi": morn}], self.zone, self.gear)
+        return crea("2026-12-23_22", self.orig, [{"testi": pre}, {"testi": morn}], self.zone, *self.letture("2026-12-23_22"))
 
     def test_completo(self):
         self.assertTrue(self.controlla())
@@ -120,7 +124,7 @@ class TestAvasta(unittest.TestCase):
             sito[n][0] = self.testi[n]
             if n != ORDINE[5]:  # l'ultimo salvataggio non ha ancora ricevuto conferma
                 checkpoint = conferma(checkpoint, n, sito[n], self.id, ora=self.ora)
-        checkpoint = ricarica(p, "1"*40, leggi(json.dumps(avanzamento(checkpoint, "1"*40))))
+        checkpoint = ricarica(p, "1"*40, leggi(json.dumps(avanzamento(checkpoint, "1"*40))), letture=self.letture(self.id))
         scritti = []
         for n in ORDINE:
             azione = prossima(checkpoint, n, sito[n], self.id, ora=self.ora)
@@ -150,7 +154,7 @@ class TestAvasta(unittest.TestCase):
         testi = {n: v[0] for n,v in mattina.items()}
         testi["Durin"] = testi["Durin"].replace("fruit", "apples")
         def riesame():
-            return crea("2026-12-24_02", mattina, [{"testi": testi}], self.zone, self.gear, riserva=p)
+            return crea("2026-12-24_02", mattina, [{"testi": testi}], self.zone, *self.letture("2026-12-24_02"), riserva=p)
         with self.assertRaises(Conflitto):
             riesame()
         p = conferma(p, "Durin", p["dopo"]["Durin"], p["turno"], ora=ora)
@@ -191,18 +195,18 @@ class TestAvasta(unittest.TestCase):
 
     def test_checkpoint_altrui(self):
         p = self.piano()
-        self.assertEqual(p, ricarica(p, "1"*40, None))
+        self.assertEqual(p, ricarica(p, "1"*40, None, letture=self.letture(self.id)))
         stato = avanzamento(p, "1"*40)
         with self.assertRaises(Conflitto):
-            ricarica(p, "2"*40, stato)
+            ricarica(p, "2"*40, stato, letture=self.letture(self.id))
         with self.assertRaises(Conflitto):
-            ricarica(p, "1"*40, dict(stato, turno="2025-11-10_02"))
+            ricarica(p, "1"*40, dict(stato, turno="2025-11-10_02"), letture=self.letture(self.id))
         with self.assertRaises(ValueError):
-            ricarica(p, "1"*40, dict(stato, verificati=["Vera","Vera"]))
+            ricarica(p, "1"*40, dict(stato, verificati=["Vera","Vera"]), letture=self.letture(self.id))
 
     def test_riserva_obbligatoria(self):
         with self.assertRaises(ValueError):
-            crea("2026-12-24_22", self.orig, [{"testi": self.testi}], self.zone, self.gear)
+            crea("2026-12-24_22", self.orig, [{"testi": self.testi}], self.zone, *self.letture("2026-12-24_22"))
 
     def test_protezione_fascia_diurna(self):
         p = self.piano()
@@ -216,6 +220,24 @@ class TestAvasta(unittest.TestCase):
         self.assertFalse(check(self.testi, "Morning", gear=self.gear, dove=self.zone))
         self.assertTrue(check(self.testi, "Morning", gear=self.gear, dove=self.zone,
                               sonno={"Nyx":"Eccezione fittizia di prova"}))
+
+    def test_ripresa_richiede_gear(self):
+        p = self.piano()
+        with self.assertRaises(ValueError):
+            ricarica(p, "1"*40, None)
+        with self.assertRaises(ValueError):
+            ricarica(p, "1"*40, None, solo_archivio=True)
+        prima, seconda = self.letture(self.id)
+        prima["Durin"]["voci"] = seconda["Durin"]["voci"] = ["Apple x3"]
+        with self.assertRaisesRegex(ValueError, "Durin"):
+            ricarica(p, "1"*40, None, letture=(prima, seconda))
+
+    def test_archivio_in_sola_lettura(self):
+        p = self.notte()
+        solo = ricarica(p, "1"*40, None, solo_archivio=True)
+        with self.assertRaisesRegex(Conflitto, "storico"):
+            prossima(solo, "Vera", ["", ""], p["turno"],
+                     ora=datetime(2026, 12, 23, 23, tzinfo=DUBLINO))
 
     def test_dati_incompleti(self):
         del self.orig["Nyx"]
