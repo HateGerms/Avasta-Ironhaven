@@ -4,7 +4,7 @@ Archivio privato della partita di Ironhaven nel mondo Atlas. Orari di Dublino.
 
 ## Partita
 
-[Stato vivo](stato.md) · [Attese](attese.md) · [Inventario e mappa](allineamenti/inventario.md) · [Manutenzione di Aron](allineamenti/manutenzione.md) · [Registri dei turni](registri/) · [Schede di gioco](https://avasta-new-god.com/dashboard)
+[Stato vivo](stato.md) · [Attese](attese.md) · [Inventario e mappa](allineamenti/inventario.md) · [Manutenzione di Aron](allineamenti/manutenzione.md) · [Segnalazioni a Ratiba](allineamenti/segnalazioni.md) · [Registri dei turni](registri/) · [Schede di gioco](https://avasta-new-god.com/dashboard)
 
 Le schede di gioco prevalgono sui resoconti. In caso di discordanza conservare entrambe le versioni e segnalare la verifica. Il registro più recente prevale sui riepiloghi. Il [primo registro in questo archivio](registri/2026-12-24_02.md) è quello del Pre-dawn del 24 dicembre 2026.
 

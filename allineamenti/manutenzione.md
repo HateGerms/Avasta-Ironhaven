@@ -15,6 +15,12 @@ Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senz
 - **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine · con specialista
 - **27/12 · Forni elettrici** · Big arc furnace, Forno da ceramica elettrico · con specialista
 
+## Macchinari segnalati come assenti
+
+[Verifica delle prove e stato dei messaggi a Ratiba](segnalazioni.md)
+
+Nessuna assenza esplicita da verificare.
+
 ## Come cambia il carico
 
 Prova iniziale. In attesa del primo resoconto di fine giornata.

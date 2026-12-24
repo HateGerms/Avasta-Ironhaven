@@ -62,7 +62,8 @@ def macchina(b):
 
 
 def assegnabile(b):
-    return macchina(b) and b["postazione"] != "Da localizzare" and b["accesso"] in ACCESSI[:2]
+    return (macchina(b) and not b["assenza"] and b["postazione"] != "Da localizzare"
+            and b["accesso"] in ACCESSI[:2])
 
 
 def carica(dati):
@@ -82,7 +83,7 @@ def carica(dati):
             else:
                 giorno(m)
             esigi(m < PRIMO, "Le novità vanno nel diario " + k)
-        beni[k] = dict(b, controllo="", incarico="", problema="", tentativi=0)
+        beni[k] = dict(b, controllo="", incarico="", problema="", tentativi=0, assenza="", dichiarazione="")
     esigi(bool(beni), "Catalogo vuoto")
     return beni
 
@@ -96,11 +97,13 @@ def ricostruisci(catalogo, eventi):
         t = previsto
         previsto = dopo(t)
         esigi(not set(e) - {"turno", "citati", "stati", "incarichi", "ispezioni", "guasti",
-                            "risolti", "accessi", "spostati", "rapporto", "nota", "nuovi", "postazioni"}, "Campo ignoto " + t)
+                            "risolti", "accessi", "spostati", "rapporto", "nota", "nuovi", "postazioni", "assenze", "chiarite"},
+              "Campo ignoto " + t)
         for campo in ("citati", "incarichi", "risolti"):
             v = e.get(campo, [])
             esigi(isinstance(v, list) and all(testo(x) for x in v) and len(v) == len(set(v)), campo)
-        for campo in ("stati", "ispezioni", "guasti", "accessi", "spostati", "nuovi", "postazioni"):
+        for campo in ("stati", "ispezioni", "guasti", "accessi", "spostati", "nuovi", "postazioni",
+                      "assenze", "chiarite"):
             v = e.get(campo, {})
             esigi(isinstance(v, dict) and (campo == "nuovi" or all(testo(x) for x in v.values())), campo)
         if "nota" in e:
@@ -132,6 +135,13 @@ def ricostruisci(catalogo, eventi):
             esigi(k in beni and "nota" in e, "Cambio di postazione non motivato " + k)
             esigi(macchina(beni[k]) and postazione != "-", "Solo macchinari nelle postazioni di Aron")
             beni[k]["postazione"] = postazione
+        assenze = e.get("assenze", {})
+        chiarite = e.get("chiarite", {})
+        esigi(not set(assenze).intersection(citati | set(chiarite)), "Presenza e assenza discordanti")
+        for k, motivo in chiarite.items():
+            esigi(k in beni and beni[k]["assenza"] and len(motivo.split()) >= 2,
+                  "Chiusura senza caso o senza causa per " + k)
+            beni[k].update(assenza="", dichiarazione="", incarico="", tentativi=0)
         for k in incarichi | set(visite):
             esigi(beni[k]["fonte"].isdecimal() or beni[k]["fonte"] <= t, "Incarico precedente alla costruzione")
             esigi(macchina(beni[k]), "Solo macchinari completi per Aron, escludere " + k)
@@ -140,8 +150,15 @@ def ricostruisci(catalogo, eventi):
             if beni[k]["incarico"][:10] != t[:10]:
                 beni[k]["tentativi"] += 1
             beni[k]["incarico"] = t
+        # Lo stesso episodio può essere ripetuto a voce alla Midnight. Conservare la prima chiave.
+        for k, frase in assenze.items():
+            esigi(t >= "2026-12-24_10" and k in beni and macchina(beni[k]) and len(frase.split()) >= 2,
+                  "Verificare la dichiarazione di assenza per " + k)
+            if not beni[k]["assenza"]:
+                beni[k].update(assenza=t, dichiarazione=frase, incarico="", tentativi=0)
         for k in citati:
             b = beni[k]
+            esigi(not b["assenza"], "Chiarire il riscontro successivo per " + k)
             esigi(b["fonte"].isdecimal() or b["fonte"] <= t, "Bene non ancora disponibile " + k)
             b["menzione"] = t
             if k in e.get("spostati", {}):
@@ -257,7 +274,7 @@ def rapporto(beni, eventi):
     raggruppati = {}
     for k, b in beni.items():
         raggruppati.setdefault(b["postazione"], []).append(k)
-    attivi = [k for k in beni if beni[k]["accesso"] in ACCESSI[:2]]
+    attivi = [k for k, b in beni.items() if assegnabile(b)]
     confermati = [k for k in beni if beni[k]["controllo"]]
     linee = ["# Ironhaven · Manutenzione di Aron", "",
              f"**Aggiornato al [{data(t)}]({origine(t)})** · [Inventario e mappa](inventario.md) · "
@@ -283,6 +300,15 @@ def rapporto(beni, eventi):
     dubbi = [b["bene"] for b in beni.values() if b["tentativi"] >= 2]
     if dubbi:
         linee.extend(["", "**Chiedere un riscontro diretto sul posto** · " + ", ".join(dubbi)])
+    linee.extend(["", "## Macchinari segnalati come assenti", "",
+                  "[Verifica delle prove e stato dei messaggi a Ratiba](segnalazioni.md)", ""])
+    casi = [(k, b) for k, b in beni.items() if b["assenza"]]
+    if not casi:
+        linee.append("Nessuna assenza esplicita da verificare.")
+    for k, b in casi:
+        t0 = b["assenza"]
+        linee.append(f"- **{b['bene']}** · [{t0}.{k}]({origine(t0)}) · "
+                     f"Ultima menzione precedente {data(b['menzione'])}. Verificare data di costruzione o uso e luogo.")
     linee.extend(["", "## Come cambia il carico", ""])
     if not esiti:
         linee.append("Prova iniziale. In attesa del primo resoconto di fine giornata.")
@@ -318,6 +344,9 @@ def rapporto(beni, eventi):
                 return f"[{data(v)}]({origine(v)})" if v and v != "?" and v >= PRIMO else data(v)
             prossima = agenda[k].strftime("%d/%m/%y") if k in agenda else ("Da ricalcolare" if k in attivi else "Vincolo")
             problema = " · **Aperto** " + b["problema"] if b["problema"] else ""
+            if b["assenza"]:
+                problema += " · **Assenza segnalata** " + data(b["assenza"])
+                prossima = "Da chiarire"
             priorita = " ★" if b["critico"] == "1" else ""
             linee.append(f"| [{b['bene']}]({link}){priorita} · {k} | {rimando(b['menzione'])} | "
                          f"{rimando(b['controllo'])} | {prossima} | {b['accesso']} | {b['condizione']}{problema} |")
@@ -351,6 +380,9 @@ def richiami(testo_attese, beni, eventi):
         riepilogo += f" Limite {limite}. Proposta per il {d:%d/%m/%y} · {postazione(beni, gruppo)} · {nomi}."
     else:
         riepilogo += " Rivedere i vincoli prima di assegnare una postazione."
+    aperti = [f"{b['assenza']}.{k}" for k, b in beni.items() if b["assenza"]]
+    if aperti:
+        riepilogo += " Assenze da seguire in allineamenti/segnalazioni.md · " + ", ".join(aperti) + "."
     marker = r"<!--aron-->[^\n|]*<!--/aron-->"
     esigi(len(re.findall(marker, testo_attese)) == 1 and any(
         r.startswith("| **Aron · manutenzione") and re.search(marker, r)
@@ -386,6 +418,11 @@ def aggiorna(radice, evento=None, controlla=False):
             for k, frase in evento.get("ispezioni", {}).items():
                 esigi(testo(frase) and f"Aron [{k}] {frase}" in cronaca.splitlines(),
                       "Manca la riga di riscontro di Aron nel registro per " + k)
+            for campo, etichetta in (("assenze", "Assenza Aron"), ("chiarite", "Chiusura assenza")):
+                esigi(isinstance(evento.get(campo, {}), dict), campo + " non valido")
+                for k, frase in evento.get(campo, {}).items():
+                    esigi(testo(frase) and f"{etichetta} [{k}] {frase}" in cronaca.splitlines(),
+                          "Manca la riga di riscontro per " + campo + " " + k)
             if evento.get("rapporto"):
                 esigi(f"Rapporto Aron [{evento['rapporto']}] {evento.get('nota', '')}" in cronaca.splitlines(),
                       "Esito del rapporto di Aron assente dal registro")

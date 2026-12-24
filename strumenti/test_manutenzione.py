@@ -52,6 +52,10 @@ class Manutenzione(unittest.TestCase):
         righe = [e["turno"]]
         for k, s in e.get("ispezioni", {}).items():
             righe.append(f"Aron [{k}] {s}")
+        for k, s in e.get("assenze", {}).items():
+            righe.append(f"Assenza Aron [{k}] {s}")
+        for k, s in e.get("chiarite", {}).items():
+            righe.append(f"Chiusura assenza [{k}] {s}")
         if "rapporto" in e:
             righe.append(f"Rapporto Aron [{e['rapporto']}] {e['nota']}")
         (self.registri / (e["turno"] + ".md")).write_text("\n".join(righe), encoding="utf-8")
@@ -235,6 +239,47 @@ class Manutenzione(unittest.TestCase):
         a = calendario(self.stato(), self.eventi)
         self.assertNotIn("dado", a)
         self.assertNotIn("tornio", a)
+
+    def test_assenza_esplicita_non_diventa_presenza_o_ispezione(self):
+        self.giro("06", citati=["tornio"])
+        frase = "Il tornio non esiste qui"
+        self.giro("10", incarichi=["tornio"], assenze={"tornio": frase})
+        s = self.stato()
+        self.assertEqual(s["tornio"]["menzione"], "2026-12-24_06")
+        self.assertFalse(s["tornio"]["controllo"])
+        self.assertNotIn("tornio", calendario(s, self.eventi))
+        self.assertIn("34 in rotazione, 2 con vincoli", self.pagina.read_text())
+        self.assertNotIn("Incarichi senza esito", self.pagina.read_text())
+        self.giro("14", assenze={"tornio": "Tornio assente"})
+        self.assertEqual(self.stato()["tornio"]["assenza"], "2026-12-24_10")
+        self.assertEqual(self.pagina.read_text().count("2026-12-24_10.tornio"), 1)
+        self.giro("18", chiarite={"tornio": "Ritrovato dal tecnico in officina"}, citati=["tornio"])
+        self.assertIn("tornio", calendario(self.stato(), self.eventi))
+        self.assertNotIn("2026-12-24_10.tornio", self.pagina.read_text())
+        self.giro("22", rapporto="ricevuto", nota="Riepilogo completato",
+                  assenze={"tornio": frase})
+        self.assertEqual(self.stato()["tornio"]["assenza"], "2026-12-24_22")
+
+    def test_rapporto_assente_e_guasto_non_aprono_un_caso(self):
+        self.giro("06")
+        self.giro("10", incarichi=["tornio", "fresa"])
+        self.giro("14", citati=["tornio"], guasti={"tornio": "Fermo ma presente"})
+        self.giro("18")
+        self.giro("22", rapporto="assente", nota="Nessuna risposta riportata")
+        self.assertFalse(any(b["assenza"] for b in self.stato().values()))
+        self.assertIn("Nessuna assenza esplicita", self.pagina.read_text())
+
+    def test_senza_riga_fattuale_o_con_discordanze(self):
+        self.giro("06")
+        e = self.evento("10", assenze={"tornio": "Il tornio è assente"})
+        (self.registri / (e["turno"] + ".md")).write_text(e["turno"] + "\nControllare il tornio")
+        with self.assertRaisesRegex(ValueError, "assenze"):
+            aggiorna(self.root, e)
+        with self.assertRaisesRegex(ValueError, "discordanti"):
+            ricostruisci(self.catalogo, self.eventi[:-1] + [dict(e, citati=["tornio"])])
+        self.catalogo[0]["postazione"] = "-"
+        with self.assertRaisesRegex(ValueError, "dichiarazione"):
+            self.stato()
 
     def test_cambio_danno(self):
         self.assertEqual(dopo("2026-12-31_22"), "2027-01-01_02")
