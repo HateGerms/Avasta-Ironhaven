@@ -4,7 +4,7 @@
 
 [Registro del turno](registri/2026-12-24_22.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Al Pre-dawn verificare sonno, scorte di Nyx, richiami di Vera e prima effettiva del Morning già preparata. Al Morning confermare custodia del Volt, consegna ad Aron, pelli, tela, viveri e medicazioni. Proseguire la linea, non usare i due scarti. Prima del passaggio del Brak II chiarire la discordanza tra schede e cronache.
+**Priorità** · Al Pre-dawn verificare sonno, scorte di Nyx, richiami di Vera e prima effettiva del Morning già preparata. Al Morning confermare custodia del Volt, consegna ad Aron, pelli, tela, viveri e medicazioni. Proseguire la linea, non usare i due scarti. Dal 25 iniziare lo studio a fonte spenta, liberare il Brak portando il bottino nel Gear di Baldrik, destinare le lamiere a Iris per i sabot e affidare a Baldrik il Brak II con la fonte. Chiarire prima la custodia del Volt per i passaggi dal Brak II.
 
 **Prossimo turno** · Pre-dawn del 25 dicembre alle 02 di Dublino. [Piano Midnight](piani/2026-12-24_22.json) e [verifiche](piani/2026-12-24_22.verifiche.json). Alle 22:52 tutte le 22 caselle rilette. Alle 02 verificare il Morning in prima, non riscrivere la riserva valida, seconda intatta. Bilancio di sei turni dopo il Morning.
 
@@ -18,7 +18,7 @@
 
 - Davide, 23 dicembre alle 22:53 e 22:54. Rientro immediato. Curare Drone163 e portarlo a casa. La ricerca nella nave, il corridoio est e i colloqui con lui sono chiusi. Conservare la strong room del gatehouse come indicato nelle [attese](attese.md). Stufa, letto, coperte, dotazione di acqua salata e razioni minerali, chiavistello esterno provato. Rispettare il divieto di offerte e dialogo.
 - **Due Repel Stones riservate** 🗣 (notte fra il 23 e il 24 dic: "Teniamone due per un altro progetto."): le due nello zaino di Durin; non vanno sotto i carretti. Quale progetto ❓, lo dice Davide.
-- **Fonte primaria trasportabile** 🗣 (23 dic, tarda sera: "Assolutamente trasportabile."): resta sul Brak II con raffreddamento, stabilizzatore e quadretto suoi, e una presa che si stacca (`15c` §6). La culla di Baldrik è il banco d'appoggio. ❗ 🗣 "No, se la porta dietro Baldrik.": è di **Baldrik**, nel suo Gear; a casa Drogath gli passa il Brak II con la fonte (due blocchi, stesse parole). Versione da zaino come il Volt ❓: `15c` §6.
+- **Carri e fonte primaria trasportabile** · Davide, 24 dicembre 2026 dopo la Midnight, Dublino. Gromm consegna a Baldrik tutto il bottino del Brak. Baldrik lo raccoglie e lo conserva nel proprio Gear. Il Brak resta libero a Gromm con le quattro Repel Stones montate. Le sole lamiere in lega di alluminio del Brak II vanno a chi segue i sabot, Iris. Baldrik tiene nel suo Gear il Brak II con la fonte fissata, come deciso il 23 e confermato oggi. Drogath e Baldrik concordano il passaggio nei due ordini. Dal 25 dicembre iniziare a capire come funziona e preparare l'avvio sul carro. Culla come appoggio, raffreddamento, stabilizzatore, quadro e presa staccabile come da [passo 20](fonti/07.md#L261). Nessuna apertura senza assenso di Davide. [Carichi](allineamenti/artefatti.md) e [condizioni di chiusura](attese.md).
 - La fonte è stata recuperata intera, spenta. Conservare la distinzione dal Volt. Per gli ostacoli sulle creste consultare le attese e i precedenti del percorso. Valutare i rischi prima di muovere i carri.
 
 ## Priorità in officina
