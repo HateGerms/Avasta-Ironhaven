@@ -50,6 +50,18 @@
           }
         },
         {
+          "id": "21.6",
+          "pezzo": "Consegna del lotto di chiavi, martello e lima",
+          "funzione": "Rendere disponibili ad Aron i tre tipi già provati senza attendere la cassetta",
+          "base": "Banco della terrazza, Durin alla Midnight del 24. Pinze già con Aron secondo Baldrik",
+          "dopo": [
+            "21.1"
+          ],
+          "chi": "Durin",
+          "quando": "Preparare al Pre-dawn e consegnare al primo risveglio utile di Aron",
+          "prova": "Aron riceve il lotto provato e lo ripone con le pinze"
+        },
+        {
           "id": "21.2",
           "pezzo": "Pinze, cacciaviti con manico e riga",
           "funzione": "Presa, regolazione e misura",
@@ -93,7 +105,8 @@
             "21.1",
             "21.2",
             "21.3",
-            "21.4"
+            "21.4",
+            "21.6"
           ],
           "chi": "Baldrik",
           "quando": "Al turno dopo l’ultima prova, verificando le consegne precedenti",
