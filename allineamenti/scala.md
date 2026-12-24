@@ -7,9 +7,18 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-24_02](../registri/2026-12-24_02.md)
+**Ultimo turno verificato** · [2026-12-24_06](../registri/2026-12-24_06.md)
 
-Aggiornamenti del turno · passaggio iniziale
+Aggiornamenti del turno · 4, 6, 19, 20
+
+### Ultimi risultati sui passi da 1 a 20
+
+Prevalgono sulla situazione di partenza riportata sotto.
+
+- **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
+- **6** · 🔄 in corso · Julia ha trasformato le strisce asciutte in pemmican con sego e sale e riempito la Drying House con nuova carne di capra e lucertola dal Frost. Quantità da verificare. [2026-12-24_06](../registri/2026-12-24_06.md)
+- **19** · 🔄 in corso · Iris ha prodotto 12 sabot al tornio con controllo al banco di precisione, micrometro e calibri. Baldrik e Lollino hanno costruito il telaio della vasca, mancano lamiera di piombo e prova con acqua. [2026-12-24_06](../registri/2026-12-24_06.md)
+- **20** · 🔄 in corso · Fonte spenta a Cliffs Foot sul Brak II. Baldrik ha provato la gru con cavo di acciaio e argano fino a 2400 libbre. Peso della fonte, trasferimento e collegamento restano da verificare. [2026-12-24_06](../registri/2026-12-24_06.md)
 
 <!-- Fine scala aggiornata -->
 
