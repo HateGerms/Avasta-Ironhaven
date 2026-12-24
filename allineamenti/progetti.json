@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-24_14",
+  "turno": "2026-12-24_18",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,18 +8,18 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Julia riferisce che Kacia ha depositato la capra salata nella cella fredda. Distinguere il Frost dalla cella. Scorte residue da verificare.",
-      "turno": "2026-12-24_14"
+      "fonte": "Vera non trova marciume nella Drying House. Strisce recenti ancora umide al centro, girate e distanziate sul vapore. Nessuna nuova porzione confermata.",
+      "turno": "2026-12-24_18"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha separato i 12 sabot per conformità nella scatola foderata. Bossoli validi contesi fra 64 di Iris e 80 con altri 4 separati di Baldrik. Vasca asciutta e sostegni rinforzati da Baldrik con Lollino e Fabbro.",
-      "turno": "2026-12-24_14"
+      "fonte": "Iris, Durin e Baldrik concordano su 64 bossoli validi. Dodici sabot separati nella scatola, ripartizione discordante 10 e 2, 6 e 6, 12 e 0. Lotto sospeso per controllo.",
+      "turno": "2026-12-24_18"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Vera e Drogath confermano la fonte primaria spenta e assicurata sulla Central Promenade di Zone D. Brak II fuori dal Gear di Drogath. Verificare custodia prima di consegna, peso e collegamento.",
-      "turno": "2026-12-24_14"
+      "fonte": "Drogath ha agganciato il Brak II sulla Central Promenade. Fonte spenta e cavi tesi. Volt e lampade contesi fra Gear e cronache. Nessuna consegna o accensione.",
+      "turno": "2026-12-24_18"
     }
   },
   "schede": {
@@ -57,7 +57,12 @@
           "dopo": [],
           "chi": "Baldrik",
           "quando": "Dal primo lotto con Lollino",
-          "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione"
+          "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione",
+          "esito": {
+            "stato": "in corso",
+            "fonte": "Baldrik e Lollino hanno finito le pinze sul banco della terrazza. Presa sul filo senza slittamento e apertura libera prima della tempra. Mancano consegna, cacciaviti e riga.",
+            "turno": "2026-12-24_18"
+          }
         },
         {
           "id": "21.3",
@@ -100,19 +105,19 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Julia riferisce che Kacia ha depositato la capra salata nella cella fredda. Distinguere il Frost dalla cella. Scorte residue da verificare."
+      "Vera non trova marciume nella Drying House. Strisce recenti ancora umide al centro, girate e distanziate sul vapore. Nessuna nuova porzione confermata."
     ],
     "19": [
       "in corso",
-      "Iris ha separato i 12 sabot per conformità nella scatola foderata. Bossoli validi contesi fra 64 di Iris e 80 con altri 4 separati di Baldrik. Vasca asciutta e sostegni rinforzati da Baldrik con Lollino e Fabbro."
+      "Iris, Durin e Baldrik concordano su 64 bossoli validi. Dodici sabot separati nella scatola, ripartizione discordante 10 e 2, 6 e 6, 12 e 0. Lotto sospeso per controllo."
     ],
     "20": [
       "in corso",
-      "Vera e Drogath confermano la fonte primaria spenta e assicurata sulla Central Promenade di Zone D. Brak II fuori dal Gear di Drogath. Verificare custodia prima di consegna, peso e collegamento."
+      "Drogath ha agganciato il Brak II sulla Central Promenade. Fonte spenta e cavi tesi. Volt e lampade contesi fra Gear e cronache. Nessuna consegna o accensione."
     ],
-    "21.1": [
+    "21.2": [
       "in corso",
-      "Baldrik e Lollino hanno riservato acciaio da utensili. Aron ha esaminato martelli, lime e chiavi. Mancano sette tipi di utensili e restano da accertare le prove e la consegna."
+      "Baldrik e Lollino hanno finito le pinze sul banco della terrazza. Presa sul filo senza slittamento e apertura libera prima della tempra. Mancano consegna, cacciaviti e riga."
     ]
   }
 }
