@@ -34,3 +34,5 @@ Davide ha chiesto di salvare subito su GitHub e verificare ogni decisione, prefe
 Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per quelle già registrate altrove fa fede il documento pertinente.
 
 - **24 dicembre 2026 · Davide.** Per le nuove chat, i giri e le riprese seguire la [divisione in tre aree](../README.md). La memoria operativa contiene priorità, vincoli e impegni aperti. Le schede specialistiche conservano dettagli e riferimenti per materia. Lo storico conserva le versioni originali e le vicende concluse. Mantenere ogni informazione ricostruibile e non riattivare direttive superate. Applicare la stessa divisione all'unica automazione esistente.
+
+- **24 dicembre 2026 · Davide.** Mantenere brevi il file 00 del progetto e il testo dell'unica automazione. Usare le procedure correnti indicate nell'[indice](../README.md) per i dettagli e i controlli, conservando tutte le regole e verificando i riferimenti. La [procedura del turno](../operativa/giro.md) vale anche alla ripresa. La semplificazione non cambia autorizzazioni, priorità o orari.

@@ -8,6 +8,12 @@ Il giro segue la [procedura corrente](../operativa/giro.md) e consulta le [sched
 
 L'aggiornamento della [scala e delle schede](../strumenti/scala.md) si esegue a ogni turno risolto. Per i nuovi piani usare la versione 4 con i riferimenti alla coppia verificata su GitHub. Conservare queste istruzioni anche dopo un ripristino.
 
+## Verifica delle istruzioni brevi
+
+Il testo del giro e il file 00 del progetto rimandano alle procedure condivise su `main`. Per verificare l'avvio seguire le letture dell'[indice](../README.md) e tutti i passaggi del [giro](../operativa/giro.md), anche alla ripresa. Se manca una fonte obbligatoria fermare la scrittura interessata e avvisare Davide.
+
+La [configurazione integrale precedente](https://github.com/HateGerms/Avasta-Ironhaven/blob/ad91c24475c6d05ecd4a5d9bcfeb95006573cd77/automazione/backup.json) e la versione 6 del file 00 del progetto restano disponibili per confronti. Nessun ripristino automatico.
+
 ## Ripristino
 
 1. Cercare il compito di Davide **Avasta · Turni di Ironhaven** nella chat del progetto. Verificare che sia quello giusto, che sia unico e che Davide non ne abbia ordinato la sospensione. Se manca o il destinatario è incerto, non creare un doppione.
