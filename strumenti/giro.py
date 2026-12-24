@@ -61,13 +61,16 @@ def _aperto(turno, fase_sito, ora):
 
 
 def _coppia(valori):
-    if not isinstance(valori, list) or len(valori) != 2 or not all(isinstance(t, str) for t in valori):
-        raise ValueError("Leggere entrambe le caselle, usare stringa vuota solo se vuota")
+    """None solo in seconda posizione indica un campo non esposto dal sito."""
+    if (not isinstance(valori, list) or len(valori) != 2
+            or not isinstance(valori[0], str)
+            or (valori[1] is not None and not isinstance(valori[1], str))):
+        raise ValueError("Prima casella obbligatoria. Seconda con testo o None se nascosta")
 
 
 def _griglia(griglia):
     if not isinstance(griglia, dict) or set(griglia) != set(ORDINE):
-        raise ValueError("Servono le due caselle di tutti gli undici personaggi")
+        raise ValueError("Servono le letture di tutti gli undici personaggi")
     for valori in griglia.values():
         _coppia(valori)
 
@@ -101,7 +104,9 @@ def _verifica(p, *, nuovo=False):
                 if t != p["prima"][nome][i]:
                     raise Conflitto("La seconda casella va lasciata invariata di giorno")
                 continue
-            if (not re.fullmatch(r"[a-zA-Z0-9 .,'!?]{1,%d}" % MARGINE, t)
+            if i == 1 and p["prima"][nome][1] is None and p["prima"][nome][0] != "":
+                raise Conflitto(f"{nome}: alla Midnight con prima presente leggere anche la seconda")
+            if (not isinstance(t, str) or not re.fullmatch(r"[a-zA-Z0-9 .,'!?]{1,%d}" % MARGINE, t)
                     or not re.search("[a-zA-Z]", t) or t != t.strip() or "  " in t):
                 raise ValueError(f"Testo non valido per {nome} nella casella {i+1}")
             precedente = p["prima"][nome][i]
@@ -190,7 +195,7 @@ def ricarica(originale, sha_piano, stato, *, letture=None, solo_archivio=False):
 
 
 def prossima(p, nome, attuali, fase_sito, *, ora=None):
-    """Restituisce (casella, testo), oppure None se entrambe le caselle coincidono."""
+    """Restituisce (casella, testo), oppure None se le caselle dovute coincidono."""
     _verifica(p)
     if p.get("solo_archivio"):
         raise Conflitto("Il piano storico serve solo per il confronto con la riserva")
@@ -203,6 +208,23 @@ def prossima(p, nome, attuali, fase_sito, *, ora=None):
         raise ValueError("Personaggio non autorizzato")
     azione = None
     for i, (attuale, prima, dopo) in enumerate(zip(attuali, p["prima"][nome], p["dopo"][nome])):
+        if i == 1:
+            if len(p["destinazioni"]) == 1:
+                # Mai scrivere la seconda di giorno. Se entrambe le osservazioni
+                # sono leggibili resta attivo il controllo di modifica esterna.
+                if prima is not None and attuale is not None and attuale != prima:
+                    raise Conflitto(f"{nome} casella 2: modifica esterna, non sovrascrivere")
+                continue
+            if attuale is None:
+                # La riserva si può leggere solo dopo il vero ordine Pre-dawn.
+                if attuali[0] == "" and azione and azione[0] == 1 and prima in ("", None):
+                    continue
+                raise Conflitto(f"{nome}: leggere la riserva Morning prima di proseguire")
+            if prima is None and attuale == "" and nome not in p["verificati"]:
+                # Ora è visibilmente vuota. Prima di aprirla va riletta la prima.
+                if azione is None:
+                    azione = (2, dopo)
+                continue
         if attuale == dopo:
             continue
         if attuale != prima or nome in p["verificati"]:

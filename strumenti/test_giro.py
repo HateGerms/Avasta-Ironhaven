@@ -68,6 +68,67 @@ class TestAvasta(unittest.TestCase):
         return crea("2026-12-24_22", self.orig, [self.blocco(pre), self.blocco(morn)], self.zone, *self.letture("2026-12-24_22"),
                     riletti=letti(), mandato=assegna(raccogli([], []), dict(self.mandato["decisioni"], P=["Iris", 2, "fruit"])))
 
+    def test_giorno_nascosta_fino_alla_chiusura(self):
+        self.orig = {n: ["", None] for n in ORDINE}
+        p = self.piano()
+        sito = deepcopy(self.orig)
+        for n in ORDINE:
+            self.assertIsNone(p["dopo"][n][1])
+            self.assertEqual(prossima(p, n, sito[n], self.id, ora=self.ora), (1, self.testi[n]))
+            sito[n] = [self.testi[n], None if n == "Nyx" else "Manuale"]
+            p = conferma(p, n, sito[n], self.id, ora=self.ora)
+        self.assertTrue(concluso(p, sito, self.id, ora=self.ora))
+        self.assertIsNone(prossima(p, "Iris", [self.testi["Iris"], ""], self.id, ora=self.ora))
+
+    def test_prima_obbligatoria_e_seconda_tipizzata(self):
+        p = self.piano()
+        for v in ([None, ""], ["", False], [""], []):
+            with self.assertRaises(ValueError):
+                prossima(p, "Nyx", v, self.id, ora=self.ora)
+
+    def test_giorno_prima_manuale_con_seconda_nascosta(self):
+        self.orig["Julia"] = ["", None]
+        p = self.piano()
+        with self.assertRaises(Conflitto):
+            prossima(p, "Julia", ["Manuale", None], self.id, ora=self.ora)
+        with self.assertRaises(Conflitto):
+            conferma(p, "Julia", ["", None], self.id, ora=self.ora)
+
+    def test_notte_riserva_rivelata_dopo_prima(self):
+        self.orig["Nyx"] = ["", None]
+        p = self.notte()
+        ora = self.ora.replace(hour=23)
+        def azione(valori):
+            return prossima(p, "Nyx", valori, p["turno"], ora=ora)
+        pre, mattino = p["dopo"]["Nyx"]
+        self.assertEqual(azione(["", None]), (1, pre))
+        self.assertEqual(azione([pre, ""]), (2, mattino))
+        self.assertIsNone(azione([pre, mattino]))
+        for valori in ([pre, None], [pre, "Manuale"], ["", "Manuale"]):
+            with self.assertRaises(Conflitto):
+                azione(valori)
+        with self.assertRaises(Conflitto):
+            conferma(p, "Nyx", [pre, None], p["turno"], ora=ora)
+        p = conferma(p, "Nyx", [pre, mattino], p["turno"], ora=ora)
+        with self.assertRaises(Conflitto):
+            azione([pre, ""])
+        with self.assertRaises(Conflitto):
+            azione([pre, None])
+
+    def test_notte_non_trattare_ignota_come_riserva_nostra(self):
+        self.orig["Nyx"] = ["", None]
+        p = self.notte()
+        ora = self.ora.replace(hour=23)
+        p = conferma(p, "Nyx", p["dopo"]["Nyx"], p["turno"], ora=ora)
+        giorno = "2026-12-25_02"
+        prepara_scala(self, giorno)
+        prima = {n: [v[1], None] for n, v in p["dopo"].items()}
+        testi = {n: v[0] for n, v in prima.items()}
+        testi["Nyx"] = "Fix your blanket. Then sleep until noon."
+        with self.assertRaises(Conflitto):
+            crea(giorno, prima, [self.blocco(testi)], self.zone, *self.letture(giorno),
+                 riserva=p, mandato=self.mandato, riletti=letti())
+
     def test_completo(self):
         self.assertTrue(self.controlla())
         self.assertEqual(self.log.getvalue().count("TUTTO OK"), 1)

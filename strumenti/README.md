@@ -93,11 +93,11 @@ Recuperare dal registro e dall'eventuale piano di versione 2 o 3 il criterio ass
 ## Prima della scrittura
 
 - Verificare che non esistano un piano o un registro per questa chiave prima di avviare un nuovo giro. Se esistono, seguire la ripresa. Se il registro è già completo, limitarsi ad allineare gli eventuali documenti arretrati.
-- Leggere le schede, le cronache complete e le due caselle reali. Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
+- Leggere le schede, le cronache complete e le caselle previste per la fase secondo [accesso](accesso.md#caselle). Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
 - Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 -m unittest discover -s strumenti -p 'test_*.py'`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
-- Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (due stringhe per nome, anche se vuote), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
+- Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (per ciascun nome una lista di due valori. Testo esatto o stringa vuota per campo verificato vuoto. Solo per la seconda nascosta usare `None` in Python e `null` in JSON), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
 - Per ogni blocco usare `strategie` come sopra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
-- Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
+- Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Se la seconda era inizialmente nascosta, preservare la riserva e non dedurne la provenienza. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
 ## Piano e verifiche
 
@@ -114,7 +114,7 @@ testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
 
 1. **Prima di qualsiasi modifica ad Avasta**, creare una volta sola `piani/<turno>.json` su GitHub e rileggerlo. Controllare che sia identico. Il file è immutabile e contiene testi esatti, letture iniziali, destinazioni e verifiche inizialmente vuote. Annotare lo SHA del file restituito dalla lettura. Su conflitto rileggere, mai forzare. Non memorizzare accessi.
 2. Leggere `piani/<turno>.verifiche.json`. Solo l'assenza accertata del file permette di iniziare senza conferme. Un errore di rete non equivale a un file assente.
-3. Per ciascun personaggio, controllare che il turno non sia in elaborazione e che la sua fase risolta e l'ora corrispondano. Riaprire le due caselle. Usare l'orologio reale, senza passare il parametro di prova `ora`.
+3. Per ciascun personaggio, controllare che il turno non sia in elaborazione e che la sua fase risolta e l'ora corrispondano. Ricontrollare la prima e, dopo la Midnight, anche la seconda appena visibile. Usare l'orologio reale, senza passare il parametro di prova `ora`.
 
 ```python
 import scala
@@ -125,8 +125,8 @@ p = ricarica(originale, sha_file_piano, stato_verifiche, letture=(lettura, rilet
 azione = prossima(p, nome, caselle_lette, fase_sito)
 ```
 
-4. Se l'azione è `None` il testo è già presente. Altrimenti usare esattamente la coppia restituita (numero di casella e testo) nel browser. Rileggere entrambe le caselle dopo ogni salvataggio, confrontare testo e lunghezza. Ripetere `prossima` per l'eventuale seconda casella. Se la stessa scrittura non risulta, verificare la causa prima di riprovare. Un conflitto protegge l'intervento di Davide. Non cancellare, non sovrascrivere e non contrassegnare come riuscito un ordine dubbio.
-5. Con entrambe le caselle rilette e verificate, salvare solo l'avanzamento e confermarlo su GitHub prima del personaggio successivo.
+4. Se l'azione è `None` il testo è già presente. Altrimenti usare esattamente la coppia restituita (numero di casella e testo) nel browser. Dopo ogni salvataggio riaprire e confrontare testo e lunghezza della prima. Solo dopo la Midnight fare lo stesso anche per la seconda. Di giorno la seconda nascosta resta fuori dalle azioni. Ripetere `prossima` per l'eventuale seconda casella. Se la stessa scrittura non risulta, verificare la causa prima di riprovare. Un conflitto protegge l'intervento di Davide. Non cancellare, non sovrascrivere e non contrassegnare come riuscito un ordine dubbio.
+5. Con la prima riletta e verificata e, dopo la Midnight, anche la seconda, salvare solo l'avanzamento e confermarlo su GitHub prima del personaggio successivo.
 
 ```python
 p = conferma(p, nome, caselle_rilette, fase_sito)
