@@ -1,18 +1,18 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [24/12/26 · 18](../registri/2026-12-24_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [24/12/26 · 22](../registri/2026-12-24_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **2**.
 
-**Una postazione al giorno, fino a 2 macchinari.** Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.
+**Una postazione al giorno, fino a 3 macchinari.** Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.
 
 ## Prossimi controlli
 
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
 - **25/12 · Forni elettrici** · Big arc furnace, Forno da ceramica elettrico · con specialista
-- **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine · con specialista
-- **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill · con specialista
+- **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine, Motorized grinding stand · con specialista
+- **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill, Bench shear · con specialista
 - **28/12 · Sollevamento sulla terrazza** · Geared capstan winch 8 a 1, Gantry crane · con specialista
 
 ## Macchinari segnalati come assenti
@@ -23,11 +23,11 @@ Nessuna assenza esplicita da verificare.
 
 ## Come cambia il carico
 
-Prova iniziale. In attesa del primo resoconto di fine giornata.
+- [24/12/26 · 22](../registri/2026-12-24_22.md) · Riscontri **2/2** · Limite 2 → 3 · provare un macchinario in più.
 
 ## Ultimi rapporti di fine giornata
 
-Primo rapporto atteso alla Midnight del 24 dicembre.
+- [24/12/26 · 22](../registri/2026-12-24_22.md) · **ricevuto** · Tornio a vite madre e fresatrice motorizzata ispezionati e oliati, entrambi in ordine senza necessità di riparazioni oggi.
 
 ## Macchinari per postazione
 
@@ -84,11 +84,11 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 29/12/26 | Affiancato | Upper forge terrace |
-| [Bench shear](../fonti/05.md#L67) · cesoia | ? | — | 29/12/26 | Affiancato | Motore 5 |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 31/12/26 | Affiancato | Fabbro ha prolungato il cavo |
+| [Bench shear](../fonti/05.md#L67) · cesoia | ? | — | 27/12/26 | Affiancato | Motore 5 |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 29/12/26 | Affiancato | Fabbro ha prolungato il cavo |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 10](../registri/2026-12-24_10.md) | — | 27/12/26 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 27/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
-| [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 31/12/26 | Affiancato | Julia alla pressa a vite, Morning del 23 |
+| [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 29/12/26 | Affiancato | Julia alla pressa a vite, Morning del 23 |
 
 ### Officina storica
 
@@ -124,11 +124,11 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [24/12/26 · 10](../registri/2026-12-24_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 01/01/27 | Affiancato | Tornio a vite madre in ordine e pronto secondo Iris. |
-| [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 10](../registri/2026-12-24_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Fresatrice motorizzata in ordine e pronta secondo Iris. |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Ispezionato e oliato, in ordine |
+| [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Ispezionata e oliata, in ordine |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | ? | — | 26/12/26 | Affiancato | Motore 6 |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 26/12/26 | Affiancato | Completato e provato |
-| [Motorized grinding stand](../fonti/05.md#L74) · mola | 16/12/26 · 06 | — | 30/12/26 | Affiancato | Motore 7 |
+| [Motorized grinding stand](../fonti/05.md#L74) · mola | 16/12/26 · 06 | — | 26/12/26 | Affiancato | Motore 7 |
 
 ### Banco di ricarica
 

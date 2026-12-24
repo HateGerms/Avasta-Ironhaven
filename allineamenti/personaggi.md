@@ -2,11 +2,11 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_10](../registri/2026-12-24_10.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+**Ultimo turno verificato** · [2026-12-24_22](../registri/2026-12-24_22.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
 
 ## Abitanti e collaboratori
 
-- **[Gundren Ironskin](../fonti/08.md#L346)** è alleato e membro di Ironhaven. Davide ne conferma la presenza a Ironhaven il 24 dicembre 2026 alle 20:31 di Dublino e chiede di correggere la classificazione tra i partiti. Usare il suo nome nei compiti concordati. La presenza vale per la situazione attuale e va ricontrollata a ogni turno. Se assente, includerlo fra gli assenti. Nessuna casella sua, nessuna delega da abitante. Per Vera è prevista la consegna della sola mappa.
+- **[Gundren Ironskin](../fonti/08.md#L346)** è alleato e membro di Ironhaven. Davide ne conferma la presenza a Ironhaven il 24 dicembre 2026 alle 20:31 di Dublino e chiede di correggere la classificazione tra i partiti. Usare il suo nome nei compiti concordati. Alla [Midnight del 24](../registri/2026-12-24_22.md) Vera gli ha consegnato la sola mappa originale e lo ha visto uscire dai cancelli. Alleato assente fino a nuovo riscontro. Verificare la presenza a ogni turno. Nessuna casella sua, nessuna delega da abitante.
 
 Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Rivolgersi a lei per ciò che manca o sta finendo. Arzazi lavora di giorno a lacci e corde e dorme in camera. Aron lavora anche a cuoio, ceramica e forni. Lollino segue la forgia e la muratura. Per i lavori effettivi controllare le [attese](../attese.md). King e Krystil sono morti, Midfinger non gioca più. Doghdba e Zippy sono affidati a Nymeris.
 
@@ -15,6 +15,10 @@ Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Ri
 - **Reptile** se n'è andato 📜 "on good terms for the northeast without incident" (Arzazi, Morning del 23): niente più deleghe; la sua stanza in Zone D è libera.
 - Equipaggiamento degli abitanti: scudo, lancia, elmo d'acciaio, attrezzi del mestiere. Mai Ray Gun né oggetti alieni.
 - **Calla**, halfling, ospite in Zone D con Kacia: otto 📜 "dinosaur hatchlings", il cinghiale, la slitta e il suo Ray Gun. Sa la regola degli scambi. Quando serve, ChatGPT prepara il prompt di Calla e Davide lo inserisce, mai Ironhaven nel testo.
+
+## Midnight del 24
+
+Tutti gli undici a Ironhaven. Nyx ha recuperato il sonno. Varrik protetto, 20 ore residue. Julia ha raccolto il rapporto di Aron. Pinze ricevute, pelli e giare in verifica. Kacia ha porzionato pemmican e seguito stufato e animali. Arzazi ha controllato le sedi delle barre. Fabbro e Lollino hanno mostrato i pezzi a Durin per le prove. Nessuno sfinimento segnalato. [Registro](../registri/2026-12-24_22.md).
 
 ## Noon del 24
 
