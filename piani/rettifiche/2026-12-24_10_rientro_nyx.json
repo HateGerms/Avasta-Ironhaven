@@ -1,0 +1,694 @@
+{
+  "versione": 4,
+  "scala": {
+    "allineamenti/scala.md": "ab7cd89ac8db07771d8842f73c055fdf71ef0196",
+    "allineamenti/progetti.json": "c6a739ccb9d1f5bcce40eb05311f3fba7c2fa532"
+  },
+  "mandato": {
+    "fonti": {
+      "P": "Portare i sette a Ironhaven con Aeryth in testa, Gundren e i due carri. Sono al margine nord di Volcanic Mouth. Verificare arrivo, ricovero di Drone163 e stato di Varrik. Nyx è stanco a Cliffs Foot dopo la ricerca negativa di Reptile. Davide ha disposto il rientro di Nyx già in Afternoon al posto del sonno sul posto. Verificare l’arrivo e la fatica. Proseguire la linea in officina.",
+      "A01": "| **Fonte primaria** spenta sul Brak II al confine nord di Volcanic Mouth. Culla pronta e percorso segnato, montaggio del cavo da verificare. Consegna a Baldrik solo a casa, nei due ordini. Verificare peso prima del sollevamento. | Con Drogath | al rientro |",
+      "A02": "| **Drone163** legato e coperto sul Brak, guarito. Posizione confermata da Gear e cronache. Vera gli ha parlato secondo Aeryth. Nessun dialogo né offerta di acqua o cibo. Stanza accanto al Gate #2, stufa al minimo, letto, coperte e chiavistello esterno provati. Arzazi ha risposto al tubo. Verificare salamoia, razioni, cancelli e ricovero con Gromm e Nymeris. Nessuna offerta riferita al Noon. Sciogliere solo a porta chiusa. Avvisare Davide al rientro se ancora non beve. | Con Gromm | Afternoon del 24 e arrivo |",
+      "A03": "| **Drone137** ha sparato da est ed è stato respinto, secondo Gromm. Nessun nuovo tentativo di cattura. | Relitto | solo in caso di nuovo contatto |",
+      "A04": "| **Mirfak e Oziggies**: usciti dal portello all'Afternoon del 23 col fumo, non più visti fino al Noon del 24. Se tornano a mani vuote, Nymeris cura Mirfak 🗣 | fuori dalla nave ❓ | a ogni giro |",
+      "A05": "| **Nyx · rientro a Ironhaven**. Davide, 24 dicembre. Al Noon nessun segno fresco sulle cenge centrali. Nessun incontro. Se lo trova dirgli che Varrik è ferito e chiedergli di accompagnarlo a Ironhaven. Nessuna delega o ricerca in nuove zone. | Cliffs Foot | Davide, 24 dicembre dopo il Noon. Rientro diretto al posto del riposo in Afternoon. Verificare attraversamento a Volcanic Mouth, fatica, apertura e ingresso effettivo a Ironhaven prima di chiudere. |",
+      "A06": "| **Rientro**. Sette al margine nord con Aeryth in testa, Gundren e i due carri, Nyx separato. Varrik 32 ore residue. Verificare passaggio dei cancelli, alleato, carichi, mani di Gromm, braccia di Drogath e medicazione di Varrik prima dei passaggi. | Volcanic Mouth | alla risoluzione di Afternoon |",
+      "A07": "| **Officina e stanza**. Stanza provata. Gru con cavo di acciaio provata a 2400 libbre. Lamiera e rivestimento della vasca completati al Noon, due perdite corrette. Seconda prova riuscita. Controllare tenuta e supporti. Strumento ad ago rinviato. | Upper forge terrace | Afternoon del 24 |",
+      "A08": "| **Officina**. Campione e astuccio pronti. Iris ha 12 sabot e residuo curvo. Numero dei bossoli validi detto ma non riportato al Noon. Controllare gruppi e conformità dalle misure già prese. | Upper forge terrace | Afternoon del 24 |",
+      "A09": "| **Carbone**: la storta è vuota, il carbone è a casa (Fabbro, Afternoon), in parte macinato | casa | quando serve |",
+      "A10": "| **Pelli di capra e volpe**. Julia e Aron confermano al Noon la necessità di pelli conciate e altra tela di bast per i mantelli completi. Verificare concia e stoffa prima della confezione. | Zone D | Afternoon del 24 |",
+      "A11": "| **Viveri**. Julia ha prodotto pemmican e messo altra carne salata sulle rastrelliere ora piene. Kacia ha reso sego. Arzazi ha portato capra e legna. Capra salata al Noon con Julia. Accertare deposito nel Frost. Verificare quantità residue e asciugatura. Reptile assente. | Zone D | ogni mattina |",
+      "A12": "| **Bast**. Arzazi ha riportato fibra, quantità e specie da verificare con Kacia in Afternoon. Corda, tela, bende e cuoio a casa da reintegrare. Eventuale missione di Nyx nella Dire Jungle per fibra, legna e calcare riservata a Davide. | Zone D | al rientro della squadra |",
+      "A13": "| **Creste vetrificate**: solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro | fra Cliffs Foot e il relitto | `05` |",
+      "A14": "| **Mech suit**: manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto | upper forge terrace | quando Davide decide |",
+      "A15": "| **Silenziatore e fucile da cecchino di Nyx**: decisi il 12 dic 🗣, mai fatti | — | — |",
+      "A16": "| **Ipoclorito**: finito al Noon; la cella è spenta finché Nymeris è via | laboratorio | al rientro |",
+      "A17": "| Carica delle due celle attive | stazione | mai col big arc furnace acceso |",
+      "A18": "| Vetro nel crogiolo col Ray Gun; stazione a quattro celle | — | rimandati 🗣 |",
+      "A19": "| **Aron · attrezzi personali**. Julia verifica con Aron i pezzi disponibili. Coltelli da cuoio e mezzaluna già documentati. Preparare la cassetta personale denominata «Aron's maintenance toolbox» con chiavi su misura per i dadi in uso, pinze, martello con manico, cacciaviti adatti alle viti, lima con manico, riga, spazzola e oliatore. Per il cuoio verificare anche lesina e aghi. Riservare gli attrezzi liberi e adatti. Baldrik coordina con Lollino la produzione di quelli mancanti in piccoli lotti di qualità masterwork, con acciaio da utensili per le parti di lavoro, scorte confermate e macchine idonee. Se manca il materiale adatto procurarlo prima. Provare ogni pezzo sul lavoro reale. Al turno successivo alla conferma far consegnare ad Aron i pezzi pronti. Registrare separatamente pezzi mancanti, provati e ricevuti, con luogo di custodia. | Zone D e upper forge terrace | Al Noon Aron segnala in Zone D la mancanza di ogni pezzo elencato salvo la lesina, da verificare. Nessuna consegna confermata. In Afternoon verificare con Baldrik attrezzi liberi in officina e acciaio disponibile. Scheda prima della fabbricazione. Tenere aperto fino alla consegna verificata |",
+      "A20": "| **Aron · manutenzione in prova**. Julia o chi è sul posto gli affida esclusivamente macchinari interi di una sola postazione. Un controllo per macchina. Escludere componenti, locali e arredi. Al Noon del 24 Iris conferma tornio e fresatrice in ordine a macchine ferme. Limite raggiunto. Usare il [registro di manutenzione](allineamenti/manutenzione.md) per rispettare il limite, gli attrezzi necessari e l'affiancamento. <!--aron-->Ultima verifica 24/12/26 · 10 in Officina meccanica. Limite 2. Proposta per il 25/12/26 · Forni elettrici · Big arc furnace, Forno da ceramica elettrico.<!--/aron--> | Ironhaven | Dal Noon del 24, ogni giornata di prova. Preservare i mantelli del Morning e le altre consegne aperte |",
+      "A21": "| **Aron · rapporto di fine giornata**. Dopo l'Evening far chiedere a Julia o a un solo presente il resoconto di Aron per la Midnight. Una sola domanda per conoscere nome, condizioni, lavori fatti e necessità di ogni macchina, incluse quelle in ordine. Dopo la Midnight registrare gli esiti e riferire a Davide macchine confermate su richieste e nuovo limite. Segnalare le lacune e lasciare aperti gli esiti mancanti. Se Aron dichiara assente una macchina, verificare subito le prove e seguire la [procedura per Ratiba](allineamenti/segnalazioni.md) anche prima della Midnight. | Postazione di Aron | Ogni Midnight della prova, dal 24. Preparare alle 18:35 e verificare alle 22:35, ora di Dublino |",
+      "A22": "| **the Thirty-Six-Sided Cube**: 📜 \"It holds our knowledge\" | Vera | Pre-dawn del 23 | a casa, prima del sonno, entro il 26 |",
+      "A23": "| **il Lexicon** e la **lingua aliena** | Vera, le elfe | Lexicon: Evening del 22; lingua: **Midnight del 23** (Vera a Drone163) | a casa, non con Drone163 🗣; Lexicon entro il 26 |",
+      "A24": "| **mappa della nave** | Vera | **Morning del 23** | quando si va in un posto nuovo |",
+      "A25": "| **Alien Machine Handbook** · lezioni già ricevute su celle e motori | Baldrik, Iris e Julia | Pre-dawn del 24, Baldrik ha ripassato la ricarica e tracciato il percorso del cavo | quando si lavora sulla fonte primaria |",
+      "A26": "| **console di L.U.N.A.** ❗ su nessuna scheda | — | Pre-dawn del 23: 📜 \"twenty-seven little electromagnetic clapper relays\", tutti liberi | fra una settimana |",
+      "A27": "| **Doghdba e Zippy** | Nymeris, al confine | **Morning del 23** (nutriti da Arzazi) | ogni due o tre giorni |",
+      "A28": "| **Il Volt** e quattro lampade nel Gear di Varrik e nella descrizione del Brak II di Drogath. Non contare due volte. | Varrik e Drogath | Noon del 24 | chiarire custodia al rientro, separare dalla fonte primaria |",
+      "A29": "| **stazione di ricarica** | Baldrik | Noon del 22 | quando si carica una cella |",
+      "A30": "| **centrale grande** | — | Afternoon del 19 | un controllo ogni tanto |",
+      "R01": "Rientro immediato",
+      "R02": "E basta tentare di dare da mangiare all'alieno o di comunicare con lui.",
+      "R03": "Nessun ritorno a cercare Drone137.",
+      "R04": "Teniamone due per un altro progetto.",
+      "R05": "No, se la porta dietro Baldrik.",
+      "R06": "Ottone",
+      "R07": "Non interrompere senza avvisarlo.",
+      "R08": "Partire da tornio e fresatrice nell'officina meccanica, con uno specialista sul posto.",
+      "R09": "Solo macchinari interi, una postazione al giorno.",
+      "R10": "Aron's maintenance toolbox",
+      "R11": "L.U.N.A. e androide fermi.",
+      "R12": "Solo browser autorizzato, HateBugs, Atlas e caselle degli undici.",
+      "R13": "Lasciare intatta la seconda, anche se nascosta o già compilata.",
+      "R14": "Nessuno scambio con estranei.",
+      "R15": "trattiamolo come uno di noi… non serve nascondergli cose",
+      "R16": "Soecial mission for Nyx,\nTry to locate Reptile. He could be here in Cliffs Foot.",
+      "R17": "Sì, Nyx cerca ora e gli altri rientrano con Aeryth in testa",
+      "R18": "Perché senza contatto? No trovalo.",
+      "R19": "Se lo trova, che gli chiedo accompagnarlo ad Ironhaven che Varrik è ferito!",
+      "R20": "Sciogliere solo a porta chiusa.",
+      "R21": "Avvisare Davide al rientro se ancora non beve.",
+      "R22": "Facciamo.tornare casa Nyx",
+      "N01": "Noon Nyx · steady wave of tiredness",
+      "N02": "Noon Nyx · no fresh signs or scent of Reptile",
+      "N03": "Noon Gromm · Bound tight in cordage and covered beneath a bedroll",
+      "N04": "Noon Vera · keeping well away from Gromm and the second cart",
+      "N05": "Noon Drogath · completely shut off and locked down tight",
+      "N06": "Noon Varrik · 32 Hours To Full Recovery",
+      "N07": "Noon Durin · Gundren marched close by",
+      "N08": "Noon Aeryth · bringing the entire expedition safely into the new zone",
+      "N09": "Noon Julia · Zone D is missing spanners, pliers, a hammer, screwdrivers, a file, a graduated rule, a brush, an oiler, and proper steel needles",
+      "N10": "Noon Julia · until the hides soaking downstairs finished tanning and more bast cloth was woven",
+      "N11": "Noon Julia · Arzazi answered through the tube and confirmed everything was secure",
+      "N12": "Noon Julia · help Kacia salt the goat meat",
+      "N13": "Noon Iris · both big machines down as fully sound",
+      "N14": "Noon Iris · Calling out the count of sound cases aloud to Baldrik",
+      "N15": "Noon Iris · measured all twelve",
+      "N16": "Noon Baldrik · outside wooden frame staying completely dry",
+      "N17": "Attese · Riservare gli attrezzi liberi e adatti.",
+      "N18": "Attese · Baldrik coordina con Lollino la produzione di quelli mancanti in piccoli lotti di qualità masterwork",
+      "N19": "Attese · Verificare peso prima del sollevamento.",
+      "N20": "Noon Durin · entered Cliffs Foot from the northwest pass, Zone Volcanic Mouth",
+      "N21": "Noon Gromm · while Vera walked near",
+      "N22": "Noon Julia · stay ready to open the siege gates on sight",
+      "N23": "Attese · Un controllo per macchina.",
+      "N24": "Noon Nyx · nose stayed mostly blocked by the charcoal filter",
+      "N25": "Noon del 24 · Nyx Healthy sulle cenge di Cliffs Foot, nessuna traccia di Reptile. La colonna ha raggiunto Volcanic Mouth lungo i cairn.",
+      "N26": "Noon del 24 · Arzazi ha già ricevuto la consegna di aprire ai nostri a vista."
+    },
+    "decisioni": {
+      "P": [
+        "Nyx",
+        1,
+        "Go south to Volcanic Mouth"
+      ],
+      "A01": [
+        "Drogath",
+        1,
+        "primary source off"
+      ],
+      "A02": [
+        "Gromm",
+        1,
+        "strong room"
+      ],
+      "A03": [
+        "vincolo",
+        "Escluso ogni rientro verso il relitto"
+      ],
+      "A04": [
+        "vincolo",
+        "Nessuna ricomparsa. Tregua e sole cure già previste in condizioni sicure"
+      ],
+      "A05": [
+        "Nyx",
+        1,
+        "toward home"
+      ],
+      "A06": [
+        "Aeryth",
+        1,
+        "lead"
+      ],
+      "A07": [
+        "Baldrik",
+        1,
+        "zinc vat"
+      ],
+      "A08": [
+        "Iris",
+        1,
+        "sound brass cases"
+      ],
+      "A09": [
+        "verificato",
+        "Carbone già a casa il 23, disponibilità in polvere da rivalutare prima del consumo"
+      ],
+      "A10": [
+        "Julia",
+        1,
+        "hides"
+      ],
+      "A11": [
+        "Julia",
+        1,
+        "goat"
+      ],
+      "A12": [
+        "Julia",
+        1,
+        "bast"
+      ],
+      "A13": [
+        "verificato",
+        "Creste già superate prima del Noon"
+      ],
+      "A14": [
+        "decisione",
+        "Tuta sospesa fino a nuova scelta di Davide"
+      ],
+      "A15": [
+        "attesa",
+        "Precedenza alla linea e al rientro di Nyx"
+      ],
+      "A16": [
+        "attesa",
+        "Cella spenta fino al ritorno di Nymeris al laboratorio"
+      ],
+      "A17": [
+        "vincolo",
+        "Nessuna carica col forno grande in uso"
+      ],
+      "A18": [
+        "decisione",
+        "Stazione a quattro celle e vetro rimandati da Davide"
+      ],
+      "A19": [
+        "Baldrik",
+        1,
+        "Aron's maintenance toolbox"
+      ],
+      "A20": [
+        "verificato",
+        "Con Iris al Noon entrambe le ispezioni riuscite. Limite due esaurito"
+      ],
+      "A21": [
+        "attesa",
+        "Preparare una sola richiesta dopo Evening per la Midnight"
+      ],
+      "A22": [
+        "attesa",
+        "Ripasso a casa prima del sonno entro il 26"
+      ],
+      "A23": [
+        "attesa",
+        "Lexicon entro il 26 lontano dal prigioniero"
+      ],
+      "A24": [
+        "attesa",
+        "Mappa riservata alla visita di zone nuove autorizzate"
+      ],
+      "A25": [
+        "attesa",
+        "Ripasso alla presa in carico della fonte da parte di Baldrik"
+      ],
+      "A26": [
+        "vincolo",
+        "Solo richiamo della console fra una settimana, progetto sospeso"
+      ],
+      "A27": [
+        "attesa",
+        "Ultimo pasto il 23, riscontro di Nymeris dal 25"
+      ],
+      "A28": [
+        "attesa",
+        "Verificare il Volt dopo l’arrivo dei carri senza raddoppiare le lampade"
+      ],
+      "A29": [
+        "attesa",
+        "Richiamare al prossimo ciclo di carica"
+      ],
+      "A30": [
+        "attesa",
+        "Controllo periodico al prossimo intervento in centrale"
+      ],
+      "R01": [
+        "Durin",
+        1,
+        "Ironhaven"
+      ],
+      "R02": [
+        "Vera",
+        1,
+        "no talk"
+      ],
+      "R03": [
+        "vincolo",
+        "Esclusa nuova ricerca di Drone137"
+      ],
+      "R04": [
+        "vincolo",
+        "Entrambe le pietre restano riservate a Durin"
+      ],
+      "R05": [
+        "attesa",
+        "Drogath e Baldrik in luoghi distinti. Passaggio nei due ordini dopo riscontro a casa"
+      ],
+      "R06": [
+        "Iris",
+        1,
+        "brass"
+      ],
+      "R07": [
+        "Baldrik",
+        1,
+        "zinc vat"
+      ],
+      "R08": [
+        "verificato",
+        "Iris ha verificato entrambe le macchine con Aron"
+      ],
+      "R09": [
+        "vincolo",
+        "Nessuna ulteriore ispezione nella giornata del 24"
+      ],
+      "R10": [
+        "Baldrik",
+        1,
+        "Aron's maintenance toolbox"
+      ],
+      "R11": [
+        "vincolo",
+        "Esclusi androide e L.U.N.A."
+      ],
+      "R12": [
+        "vincolo",
+        "Solo gli undici personaggi Atlas di HateBugs"
+      ],
+      "R13": [
+        "vincolo",
+        "Afternoon nella sola prima. Riserva intatta"
+      ],
+      "R14": [
+        "vincolo",
+        "Nessuno scambio con estranei"
+      ],
+      "R15": [
+        "vincolo",
+        "Gundren autonomo, alleato della colonna senza incarico"
+      ],
+      "R16": [
+        "verificato",
+        "Nyx ha cercato nelle cenge di Cliffs Foot per quattro ore senza tracce"
+      ],
+      "R17": [
+        "Aeryth",
+        1,
+        "lead"
+      ],
+      "R18": [
+        "verificato",
+        "Nessun avvistamento né traccia utile nella ricerca del Noon"
+      ],
+      "R19": [
+        "attesa",
+        "Nessun incontro al Noon. Nessuna ulteriore ricerca durante il rientro diretto."
+      ],
+      "R20": [
+        "Gromm",
+        1,
+        "door shut"
+      ],
+      "R21": [
+        "attesa",
+        "Avviso a Davide se al ricovero persiste il rifiuto di bere"
+      ],
+      "N01": [
+        "attesa",
+        "Stanchezza confermata. Rivalutare il sonno dopo il rientro richiesto da Davide."
+      ],
+      "N02": [
+        "vincolo",
+        "Nessuna missione estesa a zone diverse da Cliffs Foot"
+      ],
+      "N03": [
+        "Gromm",
+        1,
+        "bound and covered"
+      ],
+      "N04": [
+        "Vera",
+        1,
+        "far from"
+      ],
+      "N05": [
+        "Drogath",
+        1,
+        "primary source off"
+      ],
+      "N06": [
+        "Varrik",
+        1,
+        "left arm"
+      ],
+      "N07": [
+        "Durin",
+        1,
+        "ally"
+      ],
+      "N08": [
+        "Aeryth",
+        1,
+        "Ironhaven"
+      ],
+      "N09": [
+        "Baldrik",
+        1,
+        "spanners"
+      ],
+      "N10": [
+        "Julia",
+        1,
+        "bast"
+      ],
+      "N11": [
+        "Julia",
+        1,
+        "Arzazi"
+      ],
+      "N12": [
+        "Julia",
+        1,
+        "Frost"
+      ],
+      "N13": [
+        "verificato",
+        "Tornio e fresatrice pronti secondo Iris, nessuna segnalazione per Ratiba"
+      ],
+      "N14": [
+        "Iris",
+        1,
+        "aloud"
+      ],
+      "N15": [
+        "Iris",
+        1,
+        "twelve sabots"
+      ],
+      "N16": [
+        "Baldrik",
+        1,
+        "dry"
+      ],
+      "N17": [
+        "Baldrik",
+        1,
+        "reserve"
+      ],
+      "N18": [
+        "attesa",
+        "Nessuna produzione di utensili prima di riscontro in officina, materiale idoneo e scheda"
+      ],
+      "N19": [
+        "vincolo",
+        "Fonte legata sul carro, nessun sollevamento"
+      ],
+      "N20": [
+        "verificato",
+        "Zona e avviso di viaggio confermano Volcanic Mouth anche per Durin"
+      ],
+      "N21": [
+        "Vera",
+        1,
+        "Drogath"
+      ],
+      "N22": [
+        "Julia",
+        1,
+        "gates"
+      ],
+      "N23": [
+        "vincolo",
+        "Oggi nessuna ispezione ripetuta o altra postazione"
+      ],
+      "N24": [
+        "Nyx",
+        1,
+        "mask"
+      ],
+      "R22": [
+        "Nyx",
+        1,
+        "Go south to Volcanic Mouth"
+      ],
+      "N25": [
+        "Nyx",
+        1,
+        "high basalt shelf"
+      ],
+      "N26": [
+        "Julia",
+        1,
+        "open the gates"
+      ]
+    }
+  },
+  "strategie": {
+    "2026-12-24_14": {
+      "Vera": {
+        "attivita": [
+          "viaggio"
+        ],
+        "scelta": "Umana empatica. E4 e marcia del Noon, mantenere la distanza effettiva nonostante le versioni diverse.",
+        "riscontro": "Confine nord, maschera di bast, Lexicon al sicuro. Entrare nella promenade con Drogath lontano dal prigioniero per evitare nuovi contatti.",
+        "progetti": {}
+      },
+      "Nyx": {
+        "attivita": [
+          "viaggio",
+          "esplorazione",
+          "artefatto"
+        ],
+        "scelta": "Davide ordina il rientro. Catfolk cauto e stanco ma sano. E39 E40 E41 H5 sul percorso riuscito al Noon. Maschera sigillata, riflessi e ottica senza deviazioni. Sonno rivalutato dopo la marcia.",
+        "riscontro": "Da Cliffs Foot alle cenge centrali, maschera a carbone, lenti, Mist Stone nel medaglione, acqua e viveri. Verificare ingresso a Volcanic Mouth, medaglione chiuso, fatica e posizione rispetto ai cancelli per completare il rientro a Ironhaven.",
+        "progetti": {}
+      },
+      "Iris": {
+        "attivita": [
+          "precisione",
+          "misura",
+          "produzione",
+          "tecnologia"
+        ],
+        "scelta": "Elfa analitica e precisa. E45 e 11 F. Rendere il conto visibile nei gruppi e separare i pezzi validi dai difformi usando i dati esistenti.",
+        "riscontro": "Terrazza, banco di precisione, bossoli già separati e 12 sabot di lega nel Gear. Verificare quantità per il prossimo lotto e pezzi conformi.",
+        "progetti": {
+          "19": "sound brass cases"
+        },
+        "prova": "how many sound brass cases"
+      },
+      "Julia": {
+        "attivita": [
+          "delega",
+          "produzione",
+          "attesa",
+          "misura"
+        ],
+        "scelta": "Umana disciplinata e cooperativa. E16 E17. Controllo con Kacia in Zone D mentre Arzazi resta al cancello.",
+        "riscontro": "Drying House, sale e capra, fibra di bast riportata e pelli in concia. Verificare deposito, tela per i mantelli e apertura ai nostri.",
+        "progetti": {
+          "6": "goat"
+        },
+        "prova": "check the hides",
+        "ripiego": "sort the bast"
+      },
+      "Varrik": {
+        "attivita": [
+          "viaggio",
+          "assistenza"
+        ],
+        "scelta": "Nano stoico. E4, la marcia in protezione di Durin ha conservato la medicazione.",
+        "riscontro": "Confine nord, maschera, medicazione, Volt non movimentato. Arrivare con braccio protetto e verificare la ferita prima di carichi.",
+        "progetti": {}
+      },
+      "Aeryth": {
+        "attivita": [
+          "viaggio",
+          "esplorazione",
+          "artefatto"
+        ],
+        "scelta": "Elfa prudente e agile, guida confermata al Noon. E2, guida leggera lungo il sentiero dei cairn.",
+        "riscontro": "Confine nord, maschera, Mist Stone nel medaglione e ottica del casco. Far passare la colonna e controllare il transito di entrambi i carri.",
+        "progetti": {}
+      },
+      "Drogath": {
+        "attivita": [
+          "viaggio",
+          "artefatto"
+        ],
+        "scelta": "Troll disciplinato, E4, imbracatura e stesso traino del Noon. Consegna rinviata finché il carico non risulta a casa.",
+        "riscontro": "Confine nord, maschera e Brak II assicurato con cavo di acciaio. Arrivare alla central promenade a fonte spenta per la consegna successiva.",
+        "progetti": {
+          "20": "primary source off"
+        }
+      },
+      "Nymeris": {
+        "attivita": [
+          "viaggio",
+          "esplorazione",
+          "artefatto",
+          "assistenza"
+        ],
+        "scelta": "Elfa cauta con udito acuto. E3 poi L8. All’arrivo affianca Gromm per la sola verifica delle condizioni del prigioniero.",
+        "riscontro": "Confine nord, filtro, elmo con lenti, Mist Stone e kit medici. Verificare la coda della colonna e condizioni di Drone163 nella stanza, senza dialogo.",
+        "progetti": {}
+      },
+      "Gromm": {
+        "attivita": [
+          "viaggio",
+          "artefatto",
+          "assistenza"
+        ],
+        "scelta": "Troll forte e cooperativo. E4, stesso carrello senza altro carico. Trasporto breve nella stanza con Nymeris presente.",
+        "riscontro": "Confine nord, maschera, Brak e Drone163 in Gear. Verificare il ricovero, la chiusura e il vincolo sulle offerte prima di decidere il seguito.",
+        "progetti": {}
+      },
+      "Baldrik": {
+        "attivita": [
+          "produzione",
+          "tecnologia",
+          "delega",
+          "attesa"
+        ],
+        "scelta": "Nano analitico. E17 e 11 D. Controllare le due riparazioni e usare la presenza di Aron per distinguere la carenza locale da quella di tutta la casa.",
+        "riscontro": "Terrazza, vasca rivestita di piombo e piena di acqua, attrezzi di officina da verificare. Confermare la tenuta per il lavoro successivo e riservare utensili liberi prima di far produrre i mancanti.",
+        "progetti": {
+          "19": "zinc vat"
+        },
+        "prova": "check the zinc vat",
+        "ripiego": "locate each leak",
+        "contesto": "La vasca dello zinco è un impianto già rivestito. Cerca perdite a due giunti in officina, nessun rilievo minerario."
+      },
+      "Durin": {
+        "attivita": [
+          "viaggio",
+          "assistenza"
+        ],
+        "scelta": "Nano prudente. E4 e Noon, scudo e copertura di Varrik mentre Aeryth guida.",
+        "riscontro": "Confine nord secondo Zone e viaggio. Maschera e scudo metallico, due Repel Stones riservate. Verificare arrivo col ferito e alleato prima di altre consegne.",
+        "progetti": {}
+      }
+    }
+  },
+  "turno": "2026-12-24_10",
+  "destinazioni": [
+    "2026-12-24_14"
+  ],
+  "prima": {
+    "Vera": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Walk beside Drogath far from Drone163 all the way to the central promenade, no talk, signals or offers of food or water to Drone163. From beside the Brak II check its steel lashings with Drogath for any shifting of the load.",
+      ""
+    ],
+    "Nyx": [
+      "Staying in Cliffs Foot, charcoal mask snug, use your fast reflexes to evade danger as you check a high sheltered basalt alcove on the central escarpment for tracks, wide of smoking cracks and ash pits, hidden in the green cloud of the Mist Stone in your open chest locket. Use your Light Glass plate to see any warm heat bloom in the shadows, then snap your chest locket shut under cover. In a clear dry spot hidden from view with fresh air, sleep until evening in your fur lined bedroll.",
+      ""
+    ],
+    "Iris": [
+      "On the upper forge terrace at the precision bench put the sound brass cases in rows of ten with the remainder apart, keeping the other stages separate. Call out to Baldrik aloud how many sound brass cases there are in all, stating the full rows and the remainder. With your elven precision use your micrometer readings for all twelve sabots to separate any outliers from those matching the first, keeping both groups apart in your lined box.",
+      ""
+    ],
+    "Julia": [
+      "In Zone D have Kacia Binva store the salted goat in the Frost and through the speaking tube have Arzazi open the gates to our party on sight and bar them after both carts and the last scout pass. With Kacia check the hides and if cured sort them by size for hooded snow cloaks, otherwise sort the bast by fibre quality for cloth. Have Kacia name the kind and amount of bast aloud as you set aside all usable fibres for weaving.",
+      ""
+    ],
+    "Varrik": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Walk beside Durin with your hurt left arm sheltered by his shield, keeping your pack straps off the burn. Inside Inner Siege Gate 2 check the dressing for any rubbing or dampness with Durin under the gatehouse lamp and adjust your straps to keep it clear.",
+      ""
+    ],
+    "Aeryth": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Use your elven hearing and superior balance to lead both carts through the chicane, hidden in the green cloud of the Mist Stone in your open chest locket, snapping your chest locket shut before the gate. From the gatehouse apron check that both carts and Nymeris pass safely inside Inner Siege Gate 2.",
+      ""
+    ],
+    "Drogath": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. With your great troll strength tow the Brak II, your second hovering cart, by its harness to the central promenade with Vera beside you far from Drone163, primary source off, steel cables tight. Check the steel lashings with Vera there and secure the load on the cart.",
+      ""
+    ],
+    "Nymeris": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Listen behind with elven hearing hidden by the Mist Stone in your gloved left hand, wrapping the Mist Stone back in your pack at the gate. Behind the shut strong room door with Gromm use your Light Glass plate to see any hot swelling on Drone163, look for signs of drinking, no talk, signals or offers of food or water to Drone163, then leave together and bolt the door outside.",
+      ""
+    ],
+    "Gromm": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. With your great troll strength tow the Brak, your hovering cart, inside Gate 2 with Drone163 bound and covered, no talk, signals or offers of food or water to Drone163. With Nymeris present gently lift and carry Drone163 onto the bed in the strong room by Gate 2, untie only with the door shut, keep him warm under blankets, then leave together and bolt the door outside.",
+      ""
+    ],
+    "Baldrik": [
+      "On the upper forge terrace have Fabbro and Lollino help you check the zinc vat for leaks and Aron reserve spare fitting spanners, pliers, hammer, screwdrivers, file, rule, brush, oiler, awl and needles for Aron's maintenance toolbox. If dry secure the vat supports with your structural intuition, otherwise locate each leak and brace the seams together. With Lollino set aside available tool steel for missing tools including steel needles and have Aron name the gaps aloud.",
+      ""
+    ],
+    "Durin": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. March beside your ally and Varrik, shielding Varrik's hurt left arm with your metal shield raised against loose stones. Inside Inner Siege Gate 2 check the dressing with Varrik under the gatehouse lamp, keeping pressure off the burn.",
+      ""
+    ]
+  },
+  "dopo": {
+    "Vera": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Walk beside Drogath far from Drone163 all the way to the central promenade, no talk, signals or offers of food or water to Drone163. From beside the Brak II check its steel lashings with Drogath for any shifting of the load.",
+      ""
+    ],
+    "Nyx": [
+      "Go south to Volcanic Mouth toward home along the high basalt shelf marked by three stone cairns topped with glass shards, wide of the ash gully and smoking fissures, charcoal mask sealed, your pack secure, hidden in the green cloud of the Mist Stone in your open chest locket, as you use your Light Glass plate to see every warm heat bloom ahead, your directional sense of smell and fast reflexes alert for danger, snapping your chest locket shut under cover when you arrive.",
+      ""
+    ],
+    "Iris": [
+      "On the upper forge terrace at the precision bench put the sound brass cases in rows of ten with the remainder apart, keeping the other stages separate. Call out to Baldrik aloud how many sound brass cases there are in all, stating the full rows and the remainder. With your elven precision use your micrometer readings for all twelve sabots to separate any outliers from those matching the first, keeping both groups apart in your lined box.",
+      ""
+    ],
+    "Julia": [
+      "In Zone D have Kacia Binva store the salted goat in the Frost and through the speaking tube have Arzazi open the gates to our party on sight and bar them after both carts and the last scout pass. With Kacia check the hides and if cured sort them by size for hooded snow cloaks, otherwise sort the bast by fibre quality for cloth. Have Kacia name the kind and amount of bast aloud as you set aside all usable fibres for weaving.",
+      ""
+    ],
+    "Varrik": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Walk beside Durin with your hurt left arm sheltered by his shield, keeping your pack straps off the burn. Inside Inner Siege Gate 2 check the dressing for any rubbing or dampness with Durin under the gatehouse lamp and adjust your straps to keep it clear.",
+      ""
+    ],
+    "Aeryth": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Use your elven hearing and superior balance to lead both carts through the chicane, hidden in the green cloud of the Mist Stone in your open chest locket, snapping your chest locket shut before the gate. From the gatehouse apron check that both carts and Nymeris pass safely inside Inner Siege Gate 2.",
+      ""
+    ],
+    "Drogath": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. With your great troll strength tow the Brak II, your second hovering cart, by its harness to the central promenade with Vera beside you far from Drone163, primary source off, steel cables tight. Check the steel lashings with Vera there and secure the load on the cart.",
+      ""
+    ],
+    "Nymeris": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. Listen behind with elven hearing hidden by the Mist Stone in your gloved left hand, wrapping the Mist Stone back in your pack at the gate. Behind the shut strong room door with Gromm use your Light Glass plate to see any hot swelling on Drone163, look for signs of drinking, no talk, signals or offers of food or water to Drone163, then leave together and bolt the door outside.",
+      ""
+    ],
+    "Gromm": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. With your great troll strength tow the Brak, your hovering cart, inside Gate 2 with Drone163 bound and covered, no talk, signals or offers of food or water to Drone163. With Nymeris present gently lift and carry Drone163 onto the bed in the strong room by Gate 2, untie only with the door shut, keep him warm under blankets, then leave together and bolt the door outside.",
+      ""
+    ],
+    "Baldrik": [
+      "On the upper forge terrace have Fabbro and Lollino help you check the zinc vat for leaks and Aron reserve spare fitting spanners, pliers, hammer, screwdrivers, file, rule, brush, oiler, awl and needles for Aron's maintenance toolbox. If dry secure the vat supports with your structural intuition, otherwise locate each leak and brace the seams together. With Lollino set aside available tool steel for missing tools including steel needles and have Aron name the gaps aloud.",
+      ""
+    ],
+    "Durin": [
+      "Return with your column to Ironhaven by the cairn path, masks on, clear of vents, Aeryth leading, Nymeris last. March beside your ally and Varrik, shielding Varrik's hurt left arm with your metal shield raised against loose stones. Inside Inner Siege Gate 2 check the dressing with Varrik under the gatehouse lamp, keeping pressure off the burn.",
+      ""
+    ]
+  },
+  "verificati": [],
+  "gear": {
+    "Vera": "d51d346420d59e235a5fdfd29ee28d2ee99950541f553e464928752f50e86fcb",
+    "Nyx": "65570d8ccfd8327458818831b2d9aef1a817d4ad4d4d6a1922b1641c15b4a9ce",
+    "Iris": "c4eab1a64d7c42c187fa3cc31dfbd92885d0323667cb4b3915e432925d7c55ee",
+    "Julia": "02c45fb5af757141bd60af381b93dbe8b9939772437c1b03267ec2311b9f86a1",
+    "Varrik": "2604685df5c521aa515002d133687d2d6e20d69c17cda03beca01a42e74c18ee",
+    "Aeryth": "5a6d5851d49d8a89ea6cbc79e16f672c44b1a08fc5aff1b9a3d16a76d9e212fd",
+    "Drogath": "8091d412d6149dba2b8249d89388fc8f9eb26aad303d816ae7f533bf9fa94dc7",
+    "Nymeris": "e089b7c34bba05b59e96003670ce471a56ee7b804f788401d6766d13daa71774",
+    "Gromm": "8a976aebe5fc3548bf9bc495a98e4f4f1c6e8ec0884d7cd88403ac52cfaee73a",
+    "Baldrik": "9aa64f43d201ef7347e7b072360eba11e40628f18fd0100f3028e122fc661425",
+    "Durin": "589c3be38327e87f6300bb8b5e1a3741d0de97aa704689df99e2c88ffceef110"
+  },
+  "rettifica": {
+    "piano": "ff937c1b2418994bcae4c0cb3ceb9583b0cc9f6e",
+    "verifiche": "d5278d1aca02adb4b70db6699116cd999d8d4b42",
+    "direttiva": "6124cd1b785e32822280ed490ad4abd9640ae945",
+    "richiesta": "R22",
+    "caselle": {
+      "Nyx": [
+        1
+      ]
+    }
+  }
+}
