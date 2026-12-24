@@ -2,7 +2,7 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_06](../registri/2026-12-24_06.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+**Ultimo turno verificato** · [2026-12-24_10](../registri/2026-12-24_10.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
 
 ## Abitanti e collaboratori
 
@@ -13,6 +13,12 @@ Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Ri
 - **Reptile** se n'è andato 📜 "on good terms for the northeast without incident" (Arzazi, Morning del 23): niente più deleghe; la sua stanza in Zone D è libera.
 - Equipaggiamento degli abitanti: scudo, lancia, elmo d'acciaio, attrezzi del mestiere. Mai Ray Gun né oggetti alieni.
 - **Calla**, halfling, ospite in Zone D con Kacia: otto 📜 "dinosaur hatchlings", il cinghiale, la slitta e il suo Ray Gun. Sa la regola degli scambi. Quando serve, ChatGPT prepara il prompt di Calla e Davide lo inserisce, mai Ironhaven nel testo.
+
+## Noon del 24
+
+Sette al margine nord di Volcanic Mouth, Gundren con loro, entrambi i carri oltre il confine. Ustione di Varrik in guarigione, 32 ore residue. Nyx stanco sulle cenge di Cliffs Foot, ricerca di Reptile senza tracce. Nessun contatto. Riposo fino a sera ordinato, risultato atteso.
+
+Iris ha affiancato Aron in officina. Tornio e fresatrice in ordine. Julia e Aron hanno verificato carenze di utensili e materiali per i mantelli in Zone D. Kacia ha salato la capra con Julia, Arzazi ha risposto dal gatehouse. Lollino e Fabbro hanno rivestito la vasca con Baldrik. Vedi [registro](../registri/2026-12-24_10.md).
 
 ## Morning del 24
 

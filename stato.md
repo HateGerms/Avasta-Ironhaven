@@ -1,18 +1,20 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-24_06 · Morning del 24 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-24_10 · Noon del 24 dicembre 2026 · Atlas
 
-[Registro del turno](registri/2026-12-24_06.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
+[Registro del turno](registri/2026-12-24_10.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Al Noon Nyx resta a Cliffs Foot per localizzare Reptile. Se lo trova gli dirà che Varrik è ferito e gli chiederà di accompagnarlo a Ironhaven. Presenza e risposta da verificare. Gli altri sette rientrano a Volcanic Mouth con Aeryth in testa, Gundren e i due carri. Drone163 confermato sul Brak. Nessuna parola, offerta di cibo o acqua. Tenere Vera lontana dal prigioniero dopo la battuta riferita da Aeryth. Nessun ritorno a cercare Drone137. Ustione medicata di Varrik, 36 ore residue. Verificare fatica dei troll e recupero di sonno di Nyx.
+**Priorità** · Portare i sette a Ironhaven con Aeryth in testa, Gundren e i due carri. Sono al margine nord di Volcanic Mouth. Verificare arrivo, ricovero di Drone163 e stato di Varrik. Nyx è stanco a Cliffs Foot dopo la ricerca negativa di Reptile. Verificare il recupero del sonno prima del rientro. Proseguire la linea in officina.
 
-**Prossimo turno** · Noon delle 10 di Dublino. Giro Morning chiuso alle 07:15. [Rettifica del Noon](piani/rettifiche/2026-12-24_06_nyx.json) conclusa alle 08:10. Otto prime caselle aggiornate, tre invariate, [undici verificate](piani/rettifiche/2026-12-24_06_nyx.verifiche.json), seconde intatte. Piano iniziale conservato nel registro. Al giro delle 10:35 verificare le cronache del Noon prima di preparare l’Afternoon. [Decisione di Davide del 24](allineamenti/decisioni.md#caselle-e-nome-del-giro) sul nome del giro e sulle caselle.
+**Prossimo turno** · Afternoon delle 14 di Dublino. Giro Noon chiuso alle 10:45 sul sito. [Piano](piani/2026-12-24_10.json) e [11 prime verificate](piani/2026-12-24_10.verifiche.json), seconde intatte. Al giro delle 14:35 leggere gli esiti prima di preparare Evening. [Decisioni su caselle e rettifiche](allineamenti/decisioni.md).
 
-**Bilancio** · [Morning del 24](registri/2026-12-24_06.md) incluso una volta, **776 pieni su 874**. Sei turni dal Noon del 23, 56 pieni su 66. Doppia lettura Gear concorde.
+**Bilancio** · [Noon del 24](registri/2026-12-24_10.md) incluso una volta, 10 pieni e una ricerca fallita. **786 pieni su 885**. Doppia lettura concorde, 426 voci Gear invariate.
 
 ## Posizioni e rientro
 
-**Cliffs Foot** · Vera, Nyx, Varrik, Aeryth, Drogath, Nymeris, Gromm e Durin oltre il passo. Varrik conferma anche Gundren. Fonte primaria spenta sul Brak II. Il Volt con quattro lampade compare su Varrik e nella voce del Brak II, non duplicare. Drone163 legato e coperto sul Brak secondo Gear di Gromm e cronache. **Volcanic Mouth** · Iris e Baldrik sulla upper forge terrace, Julia nella Drying House di Zone D. Calla da verificare.
+**Cliffs Foot** · Nyx sulle cenge centrali, nessuna traccia fresca, incontro o risposta di Reptile. Maschera che limita il fiuto. Eccezione di sonno fino a sera per la stanchezza descritta dopo il Morning di viaggio. Nessuna nuova zona di ricerca autorizzata.
+
+**Volcanic Mouth** · Aeryth, Vera, Varrik, Drogath, Nymeris, Gromm e Durin al confine nord. Per Durin la Location cita il passaggio precedente a Cliffs Foot, ma Zone, cronaca e avviso concordano su Volcanic Mouth. Gundren visto da Durin e Varrik. Varrik ha l’ustione medicata a sinistra, 32 ore residue. Gli altri sono Healthy. Controllare fatica dei troll. Fonte primaria spenta sul Brak II. Il Volt con quattro lampade compare su Varrik e nella voce del Brak II, non duplicare. Drone163 legato e coperto sul Brak. Distanza da Vera e ordine dei carri discordanti. Nessuno scambio riferito al Noon. Vera resti con Drogath lontana dal prigioniero. Nessun ritorno a cercare Drone137. Iris e Baldrik sulla upper forge terrace, Julia nella Drying House di Zone D. Calla da verificare.
 
 - Davide, 23 dicembre alle 22:53 e 22:54. Rientro immediato. Curare Drone163 e portarlo a casa. La ricerca nella nave, il corridoio est e i colloqui con lui sono chiusi. Preparare la strong room del gatehouse come indicato nelle [attese](attese.md). Stufa, letto, coperte, dotazione di acqua salata e razioni minerali, chiavistello esterno provato. Rispettare il divieto di offerte e dialogo.
 - **Due Repel Stones riservate** 🗣 (notte fra il 23 e il 24 dic: "Teniamone due per un altro progetto."): le due nello zaino di Durin; non vanno sotto i carretti. Quale progetto ❓, lo dice Davide.
@@ -21,7 +23,7 @@
 
 ## Priorità in officina
 
-- **Linea delle munizioni** · Davide, 24 dicembre circa 00:20. Non interrompere senza avvisarlo. Iris ha 12 sabot e il residuo curvo della barra ricevuta. Verificare i bossoli. Vasca dello zinco con telaio pronto, Fabbro ha colato barre di piombo, restano lamiera, rivestimento e tenuta. Noon affidato a Iris per controllo dei bossoli e dei dodici sabot e a Baldrik con Fabbro e Lollino per la vasca. Se le barre sono calde proseguire sul telaio. Strumento ad ago rinviato.
+- **Linea delle munizioni** · Davide, 24 dicembre circa 00:20. Non interrompere senza avvisarlo. Iris ha 12 sabot e il residuo curvo della barra. Ha contato i bossoli validi e misurato i sabot. Mancano i valori nella cronaca. Vasca dello zinco rivestita e provata ad acqua da Baldrik, Fabbro e Lollino. Due perdite riparate. Verificare tenuta prolungata, supporti, quantità di bossoli e risultati delle misure. Strumento ad ago rinviato.
 - **Ordine dei lavori** 🗣 (20 dic, 09:52): prima le cose già avviate, poi il forno da ceramica appena c'è da cuocere, e gli avanzi piccoli delle liste chiuse come terzo ordine di chi è a casa, uno per turno.
 - Culla pronta e percorso del cavo segnato. Montaggio da confermare. Gru con cavo di acciaio provata fino a 2400 libbre. Peso della fonte sconosciuto. Micrometro azzerato sul campione e astuccio pronto. Vedi [inventario](allineamenti/inventario.md), [scala](allineamenti/scala.md) e [artefatti](allineamenti/artefatti.md).
 - Stazione a quattro celle rimandata. L.U.N.A. e androide fermi. Niente motori alieni sulle macchine di casa. Gli obiettivi 2 e 6 richiedono una nuova decisione di Davide. Vedi [obiettivi](allineamenti/obiettivi.md).
@@ -34,12 +36,12 @@
 - Tregua con Mirfak e Oziggies. Sorvegliarli se vicini, senza inseguirli, parlare, fare domande o consegnare oggetti alieni. Se ricompaiono, Nymeris cura le ustioni di Mirfak con le precauzioni concordate. Rispettare le [condizioni di incontro](specialistica/missioni.md).
 - **Calla** (halfling): dal 20 dic ha un Ray Gun di Nyx (eccezione al principio 13, decisa da Davide). Ospite in Zone D con Kacia dall'Evening del 22 🗣 ("Che venga accolta bene"; tour 17:51 ✅); recinto dei suoi animali chiuso ✅ (Morning del 23). Mai sulla **upper forge terrace** 🗣 (19:40). 🗣 (23 dic, 11:38) **Va in un altro insediamento a riprendere cose sue** e ha chiesto che cosa ci serve: lista data (`07zzzzze2`). Quando parte e quando torna ❓: dall'Evening del 23 Arzazi le apre i cancelli se esce (Julia); per il rientro serve l'ora.
 - Roger (Drone 43) è assente, come confermato da Davide il 24 dicembre. Ricerca chiusa. Nessun incarico o dipendenza da lui. Restano i suoi insegnamenti. Reptile è partito, niente deleghe finché assente. Escludere chi non è più presente. Vedi [squadra e collaboratori](allineamenti/personaggi.md).
-- **Morning del 24** · Julia ha provato la strong room, stufa bassa, letto e coperte, solo chiavistello esterno funzionante. Razioni minerali e salamoia da verificare. Kacia e Arzazi hanno rifornito Zone D. Fabbro e Lollino hanno lavorato con Baldrik. Mantelli affidati ad Aron, esito aperto.
-- **Aron.** Davide, 24 dicembre. Dal Noon manutentore in prova dopo i mantelli del Morning. Solo macchinari interi di una postazione al giorno. Noon assegnato tramite Julia e Iris. Verificare i mantelli, gli attrezzi disponibili e mancanti e i due esiti distinti di tornio e fresatrice con Iris. Nessuna ispezione ancora confermata. Rispettare [attrezzi, delega e rapporto di Midnight](attese.md). Usare il [registro di manutenzione](allineamenti/manutenzione.md) per aggiornare il limite. Un'assenza esplicita richiede la [verifica per Ratiba](allineamenti/segnalazioni.md).
+- **Stanza e mantelli** · Stufa al minimo, letto, coperte e chiavistello esterno provati al Morning. Arzazi ha risposto al tubo al Noon, dotazione precisa e apertura da verificare. Per i mantelli completi mancano pelli conciate e tela di bast.
+- **Aron.** Davide, 24 dicembre. Manutentore in prova. Al Noon tornio e fresatrice in ordine con Iris, due controlli su due, limite raggiunto per oggi. Una sola postazione al giorno e solo macchine intere. Rapporto unico per Midnight da richiedere dopo Evening. In Zone D mancano utensili, verificare disponibilità in officina e acciaio idoneo prima della scheda e della produzione. Vedi [attese](attese.md) e [diario](allineamenti/manutenzione.md). Nessun macchinario assente. Ricontrollare le [segnalazioni](allineamenti/segnalazioni.md) a ogni giro.
 
 ## Scorte
 
-Dati di Kacia e aggiornamenti fino al Morning del 24. Julia ha fatto pemmican e riempito i ferri con carne salata. Kacia ha reso sego e registrato capra, legna e fibra di bast da Arzazi. Quantità e specie della fibra da verificare. Controllare i cambiamenti più recenti prima di assegnare lavori. Distinguere le quantità storiche dalla disponibilità attuale.
+Dati di Kacia e aggiornamenti fino al Noon del 24. Julia e Kacia hanno salato la capra, da verificare il deposito nel Frost. Julia ha fatto pemmican e riempito i ferri con carne salata. Kacia ha reso sego e registrato capra, legna e fibra di bast da Arzazi. Quantità e specie della fibra da verificare. Controllare i cambiamenti più recenti prima di assegnare lavori. Distinguere le quantità storiche dalla disponibilità attuale.
 
 - **Esaurite secondo l'ultimo riscontro.** Pelli conciate, cuoio, cordame, tessuto e bende pulite di fibra liberiana, cappucci di pelliccia, fibra d'ibisco identificata, lamiera di piombo, tondini di ferro avanzati, bauxite fine, grafite, calcare e calcite, zinco in metallo. Dal Noon del 23 anche ipoclorito e potassa. Argento da verificare.
 - **Scarse al precedente controllo, consistenza residua da verificare.** Pemmican, carne secca, sego, acqua sterile, legna, salamoia e olio da macchina.
@@ -50,6 +52,6 @@ Le quantità e le diciture originali di Kacia sono nella [scheda storica delle s
 
 ## Aggiornamenti tra due turni
 
-- **Davide, 24 dicembre 2026 · Missione di Nyx**. Cercare Reptile a Cliffs Foot e, se trovato, avvicinarsi, dire che Varrik è ferito e chiedergli di accompagnare Nyx a Ironhaven. Rientro degli altri sette con Aeryth in testa. [Rettifica separata verificata](registri/2026-12-24_06.md#rettifica-conclusa-alle-0810-di-dublino). La deroga tecnica limitata a queste otto caselle è esaurita. Non dedurre la presenza di Reptile dalla richiesta.
+- **Davide, 24 dicembre 2026 · Missione di Nyx**. [Rettifica del Noon](piani/rettifiche/2026-12-24_06_nyx.json) eseguita. La ricerca a Cliffs Foot non ha localizzato Reptile. Solo in caso di incontro Nyx gli dirà che Varrik è ferito e gli chiederà di accompagnarlo a Ironhaven. Nessuna delega a Reptile assente.
 
 Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore, con fonte e data. Le scadenze restano nelle [attese](attese.md). Il [registro](registri/) conserva la cronologia. Per le direttive precedenti al rientro consultare la [copia storica del 24 dicembre](storico/riordino-2026-12-24/README.md).

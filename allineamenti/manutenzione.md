@@ -1,8 +1,8 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [24/12/26 · 06](../registri/2026-12-24_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [24/12/26 · 10](../registri/2026-12-24_10.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **0**.
+**12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **2**.
 
 **Una postazione al giorno, fino a 2 macchinari.** Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.
 
@@ -10,10 +10,10 @@
 
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
-- **24/12 · Officina meccanica** · Tornio a vite madre, Milling machine · con specialista
 - **25/12 · Forni elettrici** · Big arc furnace, Forno da ceramica elettrico · con specialista
 - **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine · con specialista
 - **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill · con specialista
+- **28/12 · Sollevamento sulla terrazza** · Geared capstan winch 8 a 1, Gantry crane · con specialista
 
 ## Macchinari segnalati come assenti
 
@@ -86,7 +86,7 @@ Fonderia, Upper forge terrace
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 29/12/26 | Affiancato | Upper forge terrace |
 | [Bench shear](../fonti/05.md#L67) · cesoia | ? | — | 29/12/26 | Affiancato | Motore 5 |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 31/12/26 | Affiancato | Fabbro ha prolungato il cavo |
-| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 27/12/26 | Affiancato | Confermato in uso |
+| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 10](../registri/2026-12-24_10.md) | — | 27/12/26 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 27/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
 | [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 31/12/26 | Affiancato | Julia alla pressa a vite, Morning del 23 |
 
@@ -124,8 +124,8 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 24/12/26 | Affiancato | Iris lo ha usato per 12 sabot e il campione |
-| [Milling machine](../fonti/05.md#L66) ★ · fresa | [23/12/26 · 10](../storico/registri/07zzzzze-stato-23-dicembre-giorno.md) | — | 24/12/26 | Affiancato | Usata per la cava nell'albero |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [24/12/26 · 10](../registri/2026-12-24_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 01/01/27 | Affiancato | Tornio a vite madre in ordine e pronto secondo Iris. |
+| [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 10](../registri/2026-12-24_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Fresatrice motorizzata in ordine e pronta secondo Iris. |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | ? | — | 26/12/26 | Affiancato | Motore 6 |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 26/12/26 | Affiancato | Completato e provato |
 | [Motorized grinding stand](../fonti/05.md#L74) · mola | 16/12/26 · 06 | — | 30/12/26 | Affiancato | Motore 7 |
@@ -150,4 +150,5 @@ Banchi della terrazza
 
 ## Storico recente delle ispezioni
 
-Nessun controllo di Aron confermato nella prova.
+- [24/12/26 · 10](../registri/2026-12-24_10.md) · Tornio a vite madre · Tornio a vite madre in ordine e pronto secondo Iris.
+- [24/12/26 · 10](../registri/2026-12-24_10.md) · Milling machine · Fresatrice motorizzata in ordine e pronta secondo Iris.
