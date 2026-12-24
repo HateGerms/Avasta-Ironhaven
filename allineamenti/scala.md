@@ -7,18 +7,18 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-24_06](../registri/2026-12-24_06.md)
+**Ultimo turno verificato** · [2026-12-24_10](../registri/2026-12-24_10.md)
 
-Aggiornamenti del turno · 4, 6, 19, 20
+Aggiornamenti del turno · 6, 19, 20
 
 ### Ultimi risultati sui passi da 1 a 20
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Julia ha trasformato le strisce asciutte in pemmican con sego e sale e riempito la Drying House con nuova carne di capra e lucertola dal Frost. Quantità da verificare. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **19** · 🔄 in corso · Iris ha prodotto 12 sabot al tornio con controllo al banco di precisione, micrometro e calibri. Baldrik e Lollino hanno costruito il telaio della vasca, mancano lamiera di piombo e prova con acqua. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **20** · 🔄 in corso · Fonte spenta a Cliffs Foot sul Brak II. Baldrik ha provato la gru con cavo di acciaio e argano fino a 2400 libbre. Peso della fonte, trasferimento e collegamento restano da verificare. [2026-12-24_06](../registri/2026-12-24_06.md)
+- **6** · 🔄 in corso · Julia e Kacia hanno salato la capra e riposto fagotti e giare nella Drying House. Deposito finale nel Frost e quantità residue da verificare. [2026-12-24_10](../registri/2026-12-24_10.md)
+- **19** · 🔄 in corso · Iris ha separato e contato i bossoli validi e misurato i 12 sabot, valori non narrati. Baldrik, Fabbro e Lollino hanno laminato il piombo e rivestito la vasca dello zinco. Due perdite riparate, esterno asciutto alla seconda prova con acqua. Tenuta prolungata da verificare. [2026-12-24_10](../registri/2026-12-24_10.md)
+- **20** · 🔄 in corso · Drogath ha controllato i cavi e portato il Brak II con la fonte primaria spenta al limite nord di Volcanic Mouth. Culla pronta e gru provata a 2400 libbre al Morning. Restano arrivo, consegna, peso e collegamento. [2026-12-24_10](../registri/2026-12-24_10.md)
 
 <!-- Fine scala aggiornata -->
 

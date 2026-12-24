@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-24_06",
+  "turno": "2026-12-24_10",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,37 +8,33 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Julia ha trasformato le strisce asciutte in pemmican con sego e sale e riempito la Drying House con nuova carne di capra e lucertola dal Frost. Quantità da verificare.",
-      "turno": "2026-12-24_06"
+      "fonte": "Julia e Kacia hanno salato la capra e riposto fagotti e giare nella Drying House. Deposito finale nel Frost e quantità residue da verificare.",
+      "turno": "2026-12-24_10"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha prodotto 12 sabot al tornio con controllo al banco di precisione, micrometro e calibri. Baldrik e Lollino hanno costruito il telaio della vasca, mancano lamiera di piombo e prova con acqua.",
-      "turno": "2026-12-24_06"
+      "fonte": "Iris ha separato e contato i bossoli validi e misurato i 12 sabot, valori non narrati. Baldrik, Fabbro e Lollino hanno laminato il piombo e rivestito la vasca dello zinco. Due perdite riparate, esterno asciutto alla seconda prova con acqua. Tenuta prolungata da verificare.",
+      "turno": "2026-12-24_10"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Fonte spenta a Cliffs Foot sul Brak II. Baldrik ha provato la gru con cavo di acciaio e argano fino a 2400 libbre. Peso della fonte, trasferimento e collegamento restano da verificare.",
-      "turno": "2026-12-24_06"
+      "fonte": "Drogath ha controllato i cavi e portato il Brak II con la fonte primaria spenta al limite nord di Volcanic Mouth. Culla pronta e gru provata a 2400 libbre al Morning. Restano arrivo, consegna, peso e collegamento.",
+      "turno": "2026-12-24_10"
     }
   },
   "schede": {},
   "ultimo": {
-    "4": [
-      "pronto",
-      "Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata."
-    ],
     "6": [
       "in corso",
-      "Julia ha trasformato le strisce asciutte in pemmican con sego e sale e riempito la Drying House con nuova carne di capra e lucertola dal Frost. Quantità da verificare."
+      "Julia e Kacia hanno salato la capra e riposto fagotti e giare nella Drying House. Deposito finale nel Frost e quantità residue da verificare."
     ],
     "19": [
       "in corso",
-      "Iris ha prodotto 12 sabot al tornio con controllo al banco di precisione, micrometro e calibri. Baldrik e Lollino hanno costruito il telaio della vasca, mancano lamiera di piombo e prova con acqua."
+      "Iris ha separato e contato i bossoli validi e misurato i 12 sabot, valori non narrati. Baldrik, Fabbro e Lollino hanno laminato il piombo e rivestito la vasca dello zinco. Due perdite riparate, esterno asciutto alla seconda prova con acqua. Tenuta prolungata da verificare."
     ],
     "20": [
       "in corso",
-      "Fonte spenta a Cliffs Foot sul Brak II. Baldrik ha provato la gru con cavo di acciaio e argano fino a 2400 libbre. Peso della fonte, trasferimento e collegamento restano da verificare."
+      "Drogath ha controllato i cavi e portato il Brak II con la fonte primaria spenta al limite nord di Volcanic Mouth. Culla pronta e gru provata a 2400 libbre al Morning. Restano arrivo, consegna, peso e collegamento."
     ]
   }
 }
