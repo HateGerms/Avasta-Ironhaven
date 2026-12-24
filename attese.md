@@ -1,21 +1,21 @@
 # Ironhaven · Attese
 
-**Aggiornate al turno 2026-12-24_02** · Pre-dawn del 24 dicembre 2026. [Registro](registri/2026-12-24_02.md) · [Obiettivi e attese di lungo periodo](fonti/09.md)
+**Aggiornate al turno 2026-12-24_06** · Morning del 24 dicembre 2026. [Registro](registri/2026-12-24_06.md) · [Obiettivi e attese di lungo periodo](fonti/09.md)
 
 ## 3. Attese con un tempo
 | Cosa | Dove | Quando si guarda |
 |---|---|---|
-| **Fonte primaria** spenta sul Brak II, distinta dal Volt. Culla pronta e percorso del cavo segnato a gesso. Verificare che il carico raggiunga Cliffs Foot con Drogath. | UFO Crash Site | Morning del 24 |
-| **Drone163** legato, guarito secondo Nymeris e il Gear di Gromm. I resoconti lo danno sul Brak ma la descrizione del Gear lo colloca ancora all’interno. Controllare all’arrivo. Nessuna offerta di cibo o acqua né parole. Strong room del gatehouse accanto al Gate #2, legacci tolti solo a porta chiusa. Se ancora non beve, ricordare il rischio a Davide al rientro. | Con Gromm, posizione esatta da verificare | Morning del 24 |
+| **Fonte primaria** spenta sul Brak II a Cliffs Foot. Culla pronta e percorso segnato, montaggio del cavo da verificare. Consegna a Baldrik solo a casa, nei due ordini. Verificare peso prima del sollevamento. | Con Drogath | al rientro |
+| **Drone163** legato e coperto sul Brak, guarito. Posizione confermata da Gear e cronache. Vera gli ha parlato secondo Aeryth. Nessun dialogo né offerta di acqua o cibo. Stanza accanto al Gate #2, stufa al minimo, letto, coperte e chiavistello esterno provati. Verificare dotazione di salamoia e razioni. Sciogliere solo a porta chiusa. Avvisare Davide al rientro se ancora non beve. | Con Gromm | prossimo tratto e arrivo |
 | **Drone137** ha sparato da est ed è stato respinto, secondo Gromm. Nessun nuovo tentativo di cattura. | Relitto | solo in caso di nuovo contatto |
-| **Mirfak e Oziggies**: usciti dal portello all'Afternoon del 23 col fumo, non più visti (né Evening né Midnight). Se tornano a mani vuote, Nymeris cura Mirfak 🗣 | fuori dalla nave ❓ | a ogni giro |
-| **Rientro**. Otto fuori, Gundren uscito secondo i resoconti. Controllare gruppo, carri, salute e stanchezza prima di puntare a Volcanic Mouth. Il rientro al Noon è una stima. | UFO Crash Site verso Cliffs Foot | Morning del 24 |
-| **Officina e stanza**. Micrometro provato con tre letture uguali. Campione e astuccio ancora da confermare. Culla e chiavistello esterno pronti. Verificare cavo e prova della gru, vasca dello zinco, controllo della strong room del gatehouse. Strumento ad ago rinviato. | Upper forge terrace e gatehouse | Morning del 24 |
-| **Officina**. Verificare la consegna della barra di lega di Baldrik a Iris e quanto concluso da Iris. Stato dei bossoli da verificare. | Upper forge terrace | Morning del 24 |
+| **Mirfak e Oziggies**: usciti dal portello all'Afternoon del 23 col fumo, non più visti fino al Morning del 24. Se tornano a mani vuote, Nymeris cura Mirfak 🗣 | fuori dalla nave ❓ | a ogni giro |
+| **Rientro**. Otto e due carri arrivati, Gundren visto da Varrik. Proseguire verso Volcanic Mouth. Ustione di Varrik 36 ore residue. Verificare mani di Gromm, braccia di Drogath e riposo di Nyx. Noon non inviato, controllare le caselle. | Cliffs Foot | prima del prossimo spostamento |
+| **Officina e stanza**. Campione e astuccio completati, gru con cavo di acciaio provata a 2400 libbre. Stanza provata da Julia. Vasca con telaio pronto, piombo in barre, lamiera e prova con acqua mancanti. Strumento ad ago rinviato. | Upper forge terrace | prossimo lavoro utile |
+| **Officina**. Barra consegnata, 12 sabot e residuo curvo nel Gear di Iris. Verificare stato e quantità dei bossoli. | Upper forge terrace | prossimo lavoro utile |
 | **Carbone**: la storta è vuota, il carbone è a casa (Fabbro, Afternoon), in parte macinato | casa | quando serve |
-| **Pelli di capra e volpe**: Midnight, Aron le lavora morbide, esito ❓; Morning: mantelli da neve col cappuccio | leather workshop | Morning del 24 |
-| **Viveri**: 📜 "dense pemmican and dried meat are severely depleted" (Morning del 23). Pemmican fatto all'Evening; alla Midnight strisce ancora umide e altra carne (capra, Megalania) appesa nella Drying House; Pre-dawn girate da Julia. Al Morning verificare pemmican e altra carne stesa. Senza Reptile non caccia nessuno | Zone D | ogni mattina |
-| **Bast** (fibra, corda, tela, bende) e cuoio: finiti. L'ibisco non c'è a Volcanic Mouth ❓: 💡 un giro di Nyx nella Dire Jungle al rientro (fibra, legna, calcare), missione che decide Davide | — | al rientro della squadra |
+| **Pelli di capra e volpe**. Aron incaricato dei mantelli da neve con cappuccio. Verificare consegna prima di considerare concluso il lavoro. | leather workshop | dal Noon del 24 |
+| **Viveri**. Julia ha prodotto pemmican e messo altra carne salata sulle rastrelliere ora piene. Kacia ha reso sego. Arzazi ha portato capra e legna. Verificare quantità residue e asciugatura. Reptile assente. | Zone D | ogni mattina |
+| **Bast**. Arzazi ha riportato fibra, quantità e specie ignote. Corda, tela, bende e cuoio a casa da reintegrare. Eventuale missione di Nyx nella Dire Jungle per fibra, legna e calcare riservata a Davide. | Zone D | al rientro della squadra |
 | **Creste vetrificate**: solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro | fra Cliffs Foot e il relitto | `05` |
 | **Mech suit**: manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto | upper forge terrace | quando Davide decide |
 | **Silenziatore e fucile da cecchino di Nyx**: decisi il 12 dic 🗣, mai fatti | — | — |
@@ -36,6 +36,6 @@ Solo le cose che contano, soprattutto la conoscenza: **non a ogni turno e niente
 | **Alien Machine Handbook** · lezioni già ricevute su celle e motori | Baldrik, Iris e Julia | Pre-dawn del 24, Baldrik ha ripassato la ricarica e tracciato il percorso del cavo | quando si lavora sulla fonte primaria |
 | **console di L.U.N.A.** ❗ su nessuna scheda | — | Pre-dawn del 23: 📜 "twenty-seven little electromagnetic clapper relays", tutti liberi | fra una settimana |
 | **Doghdba e Zippy** | Nymeris, ora via | **Morning del 23** (nutriti da Arzazi) | ogni due o tre giorni |
-| **Il Volt** | Quattro lampade del Brak II alimentate dal Volt, scheda di Drogath. Nelle fonti precedenti assegnato a Varrik | Pre-dawn del 24 | al rientro distinguere il Volt dalla fonte primaria |
+| **Il Volt** e quattro lampade nel Gear di Varrik e nella descrizione del Brak II di Drogath. Non contare due volte. | Varrik e Drogath | Morning del 24 | chiarire custodia al rientro, separare dalla fonte primaria |
 | **stazione di ricarica** | Baldrik | Noon del 22 | quando si carica una cella |
 | **centrale grande** | — | Afternoon del 19 | un controllo ogni tanto |

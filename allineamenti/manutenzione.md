@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [24/12/26 · 02](../registri/2026-12-24_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [24/12/26 · 06](../registri/2026-12-24_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **0**.
 
@@ -11,9 +11,9 @@
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
 - **24/12 · Officina meccanica** · Tornio a vite madre, Milling machine · con specialista
-- **25/12 · Sollevamento sulla terrazza** · Gantry crane, Geared capstan winch 8 a 1 · con specialista
+- **25/12 · Forni elettrici** · Big arc furnace, Forno da ceramica elettrico · con specialista
 - **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine · con specialista
-- **27/12 · Forni elettrici** · Big arc furnace, Forno da ceramica elettrico · con specialista
+- **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill · con specialista
 
 ## Macchinari segnalati come assenti
 
@@ -65,8 +65,8 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | 22/12/26 · 10 | — | 27/12/26 | Affiancato | Upper forge terrace. Rivestimento ripristinato |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | 23/12/26 · 06 | — | 27/12/26 | Affiancato | Sei giare cotte |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | 22/12/26 · 10 | — | 25/12/26 | Affiancato | Upper forge terrace. Rivestimento ripristinato |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | 23/12/26 · 06 | — | 25/12/26 | Affiancato | Sei giare cotte |
 
 ### Sollevamento sulla terrazza
 
@@ -74,8 +74,8 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Gantry crane](../fonti/05.md#L62) ★ · gru | 07/12/26 | — | 25/12/26 | Affiancato | Sostituzione fune e prova da verificare |
-| [Geared capstan winch 8 a 1](../fonti/05.md#L75) ★ · argano | 20/12/26 · 10 | — | 25/12/26 | Affiancato | Motore 9 |
+| [Gantry crane](../fonti/05.md#L62) ★ · gru | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 28/12/26 | Affiancato | Cavo di acciaio montato e provato a 2400 libbre |
+| [Geared capstan winch 8 a 1](../fonti/05.md#L75) ★ · argano | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 28/12/26 | Affiancato | Motore 9 |
 
 ### Formatura dei metalli
 
@@ -83,11 +83,11 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 30/12/26 | Affiancato | Upper forge terrace |
-| [Bench shear](../fonti/05.md#L67) · cesoia | ? | — | 30/12/26 | Affiancato | Motore 5 |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | 20/12/26 · 06 | — | 31/12/26 | Affiancato | Motore 2 |
-| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | 23/12/26 · 06 | — | 28/12/26 | Affiancato | Confermato in uso |
-| [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 28/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 29/12/26 | Affiancato | Upper forge terrace |
+| [Bench shear](../fonti/05.md#L67) · cesoia | ? | — | 29/12/26 | Affiancato | Motore 5 |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 31/12/26 | Affiancato | Fabbro ha prolungato il cavo |
+| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 27/12/26 | Affiancato | Confermato in uso |
+| [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 27/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
 | [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 31/12/26 | Affiancato | Julia alla pressa a vite, Morning del 23 |
 
 ### Officina storica
@@ -124,11 +124,11 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | 22/12/26 · 02 | — | 24/12/26 | Affiancato | Mandrino a quattro griffe |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 24/12/26 | Affiancato | Iris lo ha usato per 12 sabot e il campione |
 | [Milling machine](../fonti/05.md#L66) ★ · fresa | [23/12/26 · 10](../storico/registri/07zzzzze-stato-23-dicembre-giorno.md) | — | 24/12/26 | Affiancato | Usata per la cava nell'albero |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | ? | — | 26/12/26 | Affiancato | Motore 6 |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 26/12/26 | Affiancato | Completato e provato |
-| [Motorized grinding stand](../fonti/05.md#L74) · mola | 16/12/26 · 06 | — | 29/12/26 | Affiancato | Motore 7 |
+| [Motorized grinding stand](../fonti/05.md#L74) · mola | 16/12/26 · 06 | — | 30/12/26 | Affiancato | Motore 7 |
 
 ### Banco di ricarica
 

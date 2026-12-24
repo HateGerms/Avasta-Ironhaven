@@ -2,7 +2,7 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_02](../registri/2026-12-24_02.md) · Base del 23 dicembre con i riscontri del Pre-dawn del 24. Verificare il Gear reale e le discrepanze prima di ogni uso.
+**Ultimo turno verificato** · [2026-12-24_06](../registri/2026-12-24_06.md) · Riscontri fino al Morning del 24. A Cliffs Foot il Gear di Gromm conferma Drone163 legato e coperto sul Brak. Sul Brak II fonte primaria spenta e assicurata. Varrik e la voce Brak II di Drogath riportano entrambi il Volt e quattro lampade. Custodia da chiarire, un solo insieme. Due Repel Stones di Durin riservate. Ray Gun destinato a Gundren ancora nel Gear di Drogath. Verificare il Gear reale e le discrepanze prima di ogni uso.
 
 Per gli effetti e il primo utilizzatore consultare [06](../fonti/06.md). Il riferimento storico a una persona non ne conferma la presenza. Distinguere il Volt dalla fonte primaria sul Brak II. Escludere dai conteggi duplicati lo stesso carico chiamato in due modi.
 

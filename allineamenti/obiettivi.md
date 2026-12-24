@@ -2,7 +2,7 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_02](../registri/2026-12-24_02.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).
+**Ultimo turno verificato** · [2026-12-24_06](../registri/2026-12-24_06.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).
 
 ## Percorso di sviluppo
 
@@ -10,8 +10,8 @@ Sviluppare Ironhaven fino a rendere autonome raccolta, scavo, fusione ed esplora
 
 - 1 completato con la stazione di ricarica. Roger è partito.
 - 2, catalogo dei pezzi e delle loro funzioni, e 6, laboratorio, dipendevano da Roger. Attendere una decisione di Davide per ridefinirli. [Proposta precedente, punto 4](../storico/00d-istruzioni-progetto-correzioni-22-dicembre.md).
-- 3 impiegare gli artefatti a casa, un uso nuovo alla volta. 4 ricaricare le celle, poi riprodurle. 5 prevenire le scorte a zero.
-- 7 la squadra è uscita dalla nave e sta rientrando. Valgono le istruzioni attuali. Le precedenti fasi di esplorazione sono chiuse.
+- 3 impiegare gli artefatti a casa, un uso nuovo alla volta. 4 ricaricare le celle, poi riprodurle. 5 prevenire le scorte a zero. Nuovo pemmican e fibra di bast arrivata, quantità da verificare. Per la vasca manca lamiera di piombo, Fabbro ha colato barre.
+- 7 la squadra è a Cliffs Foot con Drone163 e la fonte sui due carri. Rientro a Volcanic Mouth ancora da compiere. Valgono le istruzioni attuali. Le precedenti fasi di esplorazione sono chiuse.
 - 8–10 e la ripresa di L.U.N.A. richiedono la decisione di Davide. L'androide è sospeso. I motori alieni restano riservati.
 
 ## Preparazione a lungo termine
