@@ -7,18 +7,38 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-24_10](../registri/2026-12-24_10.md)
+**Ultimo turno verificato** · [2026-12-24_14](../registri/2026-12-24_14.md)
 
-Aggiornamenti del turno · 6, 19, 20
+Aggiornamenti del turno · 6, 19, 20, 21.1
 
 ### Ultimi risultati sui passi da 1 a 20
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Julia e Kacia hanno salato la capra e riposto fagotti e giare nella Drying House. Deposito finale nel Frost e quantità residue da verificare. [2026-12-24_10](../registri/2026-12-24_10.md)
-- **19** · 🔄 in corso · Iris ha separato e contato i bossoli validi e misurato i 12 sabot, valori non narrati. Baldrik, Fabbro e Lollino hanno laminato il piombo e rivestito la vasca dello zinco. Due perdite riparate, esterno asciutto alla seconda prova con acqua. Tenuta prolungata da verificare. [2026-12-24_10](../registri/2026-12-24_10.md)
-- **20** · 🔄 in corso · Drogath ha controllato i cavi e portato il Brak II con la fonte primaria spenta al limite nord di Volcanic Mouth. Culla pronta e gru provata a 2400 libbre al Morning. Restano arrivo, consegna, peso e collegamento. [2026-12-24_10](../registri/2026-12-24_10.md)
+- **6** · 🔄 in corso · Julia riferisce che Kacia ha depositato la capra salata nella cella fredda. Distinguere il Frost dalla cella. Scorte residue da verificare. [2026-12-24_14](../registri/2026-12-24_14.md)
+- **19** · 🔄 in corso · Iris ha separato i 12 sabot per conformità nella scatola foderata. Bossoli validi contesi fra 64 di Iris e 80 con altri 4 separati di Baldrik. Vasca asciutta e sostegni rinforzati da Baldrik con Lollino e Fabbro. [2026-12-24_14](../registri/2026-12-24_14.md)
+- **20** · 🔄 in corso · Vera e Drogath confermano la fonte primaria spenta e assicurata sulla Central Promenade di Zone D. Brak II fuori dal Gear di Drogath. Verificare custodia prima di consegna, peso e collegamento. [2026-12-24_14](../registri/2026-12-24_14.md)
+
+### 21. Aron's maintenance toolbox
+
+Dotare Aron di un corredo personale provato per manutenzione e cuoio
+
+- **Origine** · Davide, attese del 24 dicembre e verifica di Baldrik in Afternoon
+- **Responsabile** · Baldrik
+- **Materiali** · Acciaio da utensili riservato in quantità ignota. Verificare legno duro, filo, setole, lamiera e olio prima dei rispettivi lotti.
+- **Attrezzi e postazioni** · Upper forge terrace, forge elettriche, banco, morsa, mola motorizzata e riga di riferimento
+- **Ordine e alternative** · Provare i pezzi liberi e produrre in piccoli lotti con Lollino e Fabbro. In caso di carenza riservare i materiali prima di continuare. Consegnare ogni lotto al turno dopo la prova.
+- **Sblocca** · Manutenzione ordinaria e cuciture senza sottrarre utensili alle macchine
+- **Collaudo finale** · Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato
+
+| Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
+|---|---|---|---|---|---|
+| 21.1 Chiavi su misura, martello e lima con manici | Serraggi e finitura | 🔄 in corso · Baldrik e Lollino hanno riservato acciaio da utensili. Aron ha esaminato martelli, lime e chiavi. Mancano sette tipi di utensili e restano da accertare le prove e la consegna. [2026-12-24_14](../registri/2026-12-24_14.md) | Esaminati da Aron in Afternoon, idoneità incerta | Baldrik · Da subito sugli esemplari liberi | Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi |
+| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | ⏳ da fare | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
+| 21.3 Lesina con manico e aghi di acciaio | Cuciture del cuoio | ⏳ da fare | Mancanti secondo Aron, cuoio finito | Baldrik · Quando disponibili ritaglio di cuoio e filo | Foro pulito e punti regolari su ritaglio |
+| 21.4 Spazzola, oliatore e cassetta leggera con manico | Pulizia, lubrificazione e custodia | ⏳ da fare | Spazzola e oliatore mancanti, verificare contenitore e materiali | Baldrik · Con dotazioni confermate prima di assemblare | Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico |
+| 21.5 Corredo completo | Uso personale e custodia | ⏳ da fare | Nessun pezzo consegnato al 24 Afternoon · 21.1 · 21.2 · 21.3 · 21.4 | Baldrik · Al turno dopo l’ultima prova, verificando le consegne precedenti | Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato |
 
 <!-- Fine scala aggiornata -->
 

@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-24_10",
+  "turno": "2026-12-24_14",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,33 +8,111 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Julia e Kacia hanno salato la capra e riposto fagotti e giare nella Drying House. Deposito finale nel Frost e quantità residue da verificare.",
-      "turno": "2026-12-24_10"
+      "fonte": "Julia riferisce che Kacia ha depositato la capra salata nella cella fredda. Distinguere il Frost dalla cella. Scorte residue da verificare.",
+      "turno": "2026-12-24_14"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha separato e contato i bossoli validi e misurato i 12 sabot, valori non narrati. Baldrik, Fabbro e Lollino hanno laminato il piombo e rivestito la vasca dello zinco. Due perdite riparate, esterno asciutto alla seconda prova con acqua. Tenuta prolungata da verificare.",
-      "turno": "2026-12-24_10"
+      "fonte": "Iris ha separato i 12 sabot per conformità nella scatola foderata. Bossoli validi contesi fra 64 di Iris e 80 con altri 4 separati di Baldrik. Vasca asciutta e sostegni rinforzati da Baldrik con Lollino e Fabbro.",
+      "turno": "2026-12-24_14"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Drogath ha controllato i cavi e portato il Brak II con la fonte primaria spenta al limite nord di Volcanic Mouth. Culla pronta e gru provata a 2400 libbre al Morning. Restano arrivo, consegna, peso e collegamento.",
-      "turno": "2026-12-24_10"
+      "fonte": "Vera e Drogath confermano la fonte primaria spenta e assicurata sulla Central Promenade di Zone D. Brak II fuori dal Gear di Drogath. Verificare custodia prima di consegna, peso e collegamento.",
+      "turno": "2026-12-24_14"
     }
   },
-  "schede": {},
+  "schede": {
+    "21": {
+      "nome": "Aron's maintenance toolbox",
+      "origine": "Davide, attese del 24 dicembre e verifica di Baldrik in Afternoon",
+      "obiettivo": "Dotare Aron di un corredo personale provato per manutenzione e cuoio",
+      "responsabile": "Baldrik",
+      "materiali": "Acciaio da utensili riservato in quantità ignota. Verificare legno duro, filo, setole, lamiera e olio prima dei rispettivi lotti.",
+      "attrezzi": "Upper forge terrace, forge elettriche, banco, morsa, mola motorizzata e riga di riferimento",
+      "sequenza": "Provare i pezzi liberi e produrre in piccoli lotti con Lollino e Fabbro. In caso di carenza riservare i materiali prima di continuare. Consegnare ogni lotto al turno dopo la prova.",
+      "sblocca": "Manutenzione ordinaria e cuciture senza sottrarre utensili alle macchine",
+      "collaudo": "Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato",
+      "passi": [
+        {
+          "id": "21.1",
+          "pezzo": "Chiavi su misura, martello e lima con manici",
+          "funzione": "Serraggi e finitura",
+          "base": "Esaminati da Aron in Afternoon, idoneità incerta",
+          "dopo": [],
+          "chi": "Baldrik",
+          "quando": "Da subito sugli esemplari liberi",
+          "prova": "Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi",
+          "esito": {
+            "stato": "in corso",
+            "fonte": "Baldrik e Lollino hanno riservato acciaio da utensili. Aron ha esaminato martelli, lime e chiavi. Mancano sette tipi di utensili e restano da accertare le prove e la consegna.",
+            "turno": "2026-12-24_14"
+          }
+        },
+        {
+          "id": "21.2",
+          "pezzo": "Pinze, cacciaviti con manico e riga",
+          "funzione": "Presa, regolazione e misura",
+          "base": "Mancanti in officina secondo Aron, acciaio riservato",
+          "dopo": [],
+          "chi": "Baldrik",
+          "quando": "Dal primo lotto con Lollino",
+          "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione"
+        },
+        {
+          "id": "21.3",
+          "pezzo": "Lesina con manico e aghi di acciaio",
+          "funzione": "Cuciture del cuoio",
+          "base": "Mancanti secondo Aron, cuoio finito",
+          "dopo": [],
+          "chi": "Baldrik",
+          "quando": "Quando disponibili ritaglio di cuoio e filo",
+          "prova": "Foro pulito e punti regolari su ritaglio"
+        },
+        {
+          "id": "21.4",
+          "pezzo": "Spazzola, oliatore e cassetta leggera con manico",
+          "funzione": "Pulizia, lubrificazione e custodia",
+          "base": "Spazzola e oliatore mancanti, verificare contenitore e materiali",
+          "dopo": [],
+          "chi": "Baldrik",
+          "quando": "Con dotazioni confermate prima di assemblare",
+          "prova": "Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico"
+        },
+        {
+          "id": "21.5",
+          "pezzo": "Corredo completo",
+          "funzione": "Uso personale e custodia",
+          "base": "Nessun pezzo consegnato al 24 Afternoon",
+          "dopo": [
+            "21.1",
+            "21.2",
+            "21.3",
+            "21.4"
+          ],
+          "chi": "Baldrik",
+          "quando": "Al turno dopo l’ultima prova, verificando le consegne precedenti",
+          "prova": "Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato"
+        }
+      ]
+    }
+  },
   "ultimo": {
     "6": [
       "in corso",
-      "Julia e Kacia hanno salato la capra e riposto fagotti e giare nella Drying House. Deposito finale nel Frost e quantità residue da verificare."
+      "Julia riferisce che Kacia ha depositato la capra salata nella cella fredda. Distinguere il Frost dalla cella. Scorte residue da verificare."
     ],
     "19": [
       "in corso",
-      "Iris ha separato e contato i bossoli validi e misurato i 12 sabot, valori non narrati. Baldrik, Fabbro e Lollino hanno laminato il piombo e rivestito la vasca dello zinco. Due perdite riparate, esterno asciutto alla seconda prova con acqua. Tenuta prolungata da verificare."
+      "Iris ha separato i 12 sabot per conformità nella scatola foderata. Bossoli validi contesi fra 64 di Iris e 80 con altri 4 separati di Baldrik. Vasca asciutta e sostegni rinforzati da Baldrik con Lollino e Fabbro."
     ],
     "20": [
       "in corso",
-      "Drogath ha controllato i cavi e portato il Brak II con la fonte primaria spenta al limite nord di Volcanic Mouth. Culla pronta e gru provata a 2400 libbre al Morning. Restano arrivo, consegna, peso e collegamento."
+      "Vera e Drogath confermano la fonte primaria spenta e assicurata sulla Central Promenade di Zone D. Brak II fuori dal Gear di Drogath. Verificare custodia prima di consegna, peso e collegamento."
+    ],
+    "21.1": [
+      "in corso",
+      "Baldrik e Lollino hanno riservato acciaio da utensili. Aron ha esaminato martelli, lime e chiavi. Mancano sette tipi di utensili e restano da accertare le prove e la consegna."
     ]
   }
 }
