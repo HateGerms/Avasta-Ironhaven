@@ -1,0 +1,638 @@
+{
+  "versione": 4,
+  "scala": {
+    "allineamenti/scala.md": "42acb1334a7900a4ee87cf046a939d81cb57a8fc",
+    "allineamenti/progetti.json": "3a245b15c996f62873879dc065082acec200c785"
+  },
+  "mandato": {
+    "fonti": {
+      "P": "Portare i sette a Ironhaven con Aeryth in testa, Gundren e i due carri. Sono al margine nord di Volcanic Mouth. Verificare arrivo, ricovero di Drone163 e stato di Varrik. Nyx è stanco a Cliffs Foot dopo la ricerca negativa di Reptile. Davide ha disposto il rientro di Nyx già in Afternoon al posto del sonno sul posto. Verificare l’arrivo e la fatica. Proseguire la linea in officina.",
+      "A01": "| **Fonte primaria** spenta sul Brak II al confine nord di Volcanic Mouth. Culla pronta e percorso segnato, montaggio del cavo da verificare. Consegna a Baldrik solo a casa, nei due ordini. Verificare peso prima del sollevamento. | Con Drogath | al rientro |",
+      "A02": "| **Drone163** legato e coperto sul Brak, guarito. Posizione confermata da Gear e cronache. Vera gli ha parlato secondo Aeryth. Nessun dialogo né offerta di acqua o cibo. Stanza accanto al Gate #2, stufa al minimo, letto, coperte e chiavistello esterno provati. Arzazi ha risposto al tubo. Verificare salamoia, razioni, cancelli e ricovero con Gromm e Nymeris. Nessuna offerta riferita al Noon. Sciogliere solo a porta chiusa. Avvisare Davide al rientro se ancora non beve. | Con Gromm | Afternoon del 24 e arrivo |",
+      "A03": "| **Drone137** ha sparato da est ed è stato respinto, secondo Gromm. Nessun nuovo tentativo di cattura. | Relitto | solo in caso di nuovo contatto |",
+      "A04": "| **Mirfak e Oziggies**: usciti dal portello all'Afternoon del 23 col fumo, non più visti fino al Noon del 24. Se tornano a mani vuote, Nymeris cura Mirfak 🗣 | fuori dalla nave ❓ | a ogni giro |",
+      "A05": "| **Nyx · rientro a Ironhaven**. Davide, 24 dicembre. Al Noon nessun segno fresco sulle cenge centrali. Nessun incontro. Se lo trova dirgli che Varrik è ferito e chiedergli di accompagnarlo a Ironhaven. Nessuna delega o ricerca in nuove zone. | Cliffs Foot | Davide, 24 dicembre dopo il Noon. [Ordine di rientro verificato](piani/rettifiche/2026-12-24_10_rientro_nyx.json) al posto del riposo in Afternoon. Verificare attraversamento a Volcanic Mouth, fatica, apertura e ingresso effettivo a Ironhaven prima di chiudere. |",
+      "A06": "| **Rientro**. Sette al margine nord con Aeryth in testa, Gundren e i due carri, Nyx separato. Varrik 32 ore residue. Verificare passaggio dei cancelli, alleato, carichi, mani di Gromm, braccia di Drogath e medicazione di Varrik prima dei passaggi. | Volcanic Mouth | alla risoluzione di Afternoon |",
+      "A07": "| **Officina e stanza**. Stanza provata. Gru con cavo di acciaio provata a 2400 libbre. Lamiera e rivestimento della vasca completati al Noon, due perdite corrette. Seconda prova riuscita. Controllare tenuta e supporti. Strumento ad ago rinviato. | Upper forge terrace | Afternoon del 24 |",
+      "A08": "| **Officina**. Campione e astuccio pronti. Iris ha 12 sabot e residuo curvo. Numero dei bossoli validi detto ma non riportato al Noon. Controllare gruppi e conformità dalle misure già prese. | Upper forge terrace | Afternoon del 24 |",
+      "A09": "| **Carbone**: la storta è vuota, il carbone è a casa (Fabbro, Afternoon), in parte macinato | casa | quando serve |",
+      "A10": "| **Pelli di capra e volpe**. Julia e Aron confermano al Noon la necessità di pelli conciate e altra tela di bast per i mantelli completi. Verificare concia e stoffa prima della confezione. | Zone D | Afternoon del 24 |",
+      "A11": "| **Viveri**. Julia ha prodotto pemmican e messo altra carne salata sulle rastrelliere ora piene. Kacia ha reso sego. Arzazi ha portato capra e legna. Capra salata al Noon con Julia. Accertare deposito nel Frost. Verificare quantità residue e asciugatura. Reptile assente. | Zone D | ogni mattina |",
+      "A12": "| **Bast**. Arzazi ha riportato fibra, quantità e specie da verificare con Kacia in Afternoon. Corda, tela, bende e cuoio a casa da reintegrare. Eventuale missione di Nyx nella Dire Jungle per fibra, legna e calcare riservata a Davide. | Zone D | al rientro della squadra |",
+      "A13": "| **Creste vetrificate**: solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro | fra Cliffs Foot e il relitto | `05` |",
+      "A14": "| **Mech suit**: manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto | upper forge terrace | quando Davide decide |",
+      "A15": "| **Silenziatore e fucile da cecchino di Nyx**: decisi il 12 dic 🗣, mai fatti | — | — |",
+      "A16": "| **Ipoclorito**: finito al Noon; la cella è spenta finché Nymeris è via | laboratorio | al rientro |",
+      "A17": "| Carica delle due celle attive | stazione | mai col big arc furnace acceso |",
+      "A18": "| Vetro nel crogiolo col Ray Gun; stazione a quattro celle | — | rimandati 🗣 |",
+      "A19": "| **Aron · attrezzi personali**. Julia verifica con Aron i pezzi disponibili. Coltelli da cuoio e mezzaluna già documentati. Preparare la cassetta personale denominata «Aron's maintenance toolbox» con chiavi su misura per i dadi in uso, pinze, martello con manico, cacciaviti adatti alle viti, lima con manico, riga, spazzola e oliatore. Per il cuoio verificare anche lesina e aghi. Riservare gli attrezzi liberi e adatti. Baldrik coordina con Lollino la produzione di quelli mancanti in piccoli lotti di qualità masterwork, con acciaio da utensili per le parti di lavoro, scorte confermate e macchine idonee. Se manca il materiale adatto procurarlo prima. Provare ogni pezzo sul lavoro reale. Al turno successivo alla conferma far consegnare ad Aron i pezzi pronti. Registrare separatamente pezzi mancanti, provati e ricevuti, con luogo di custodia. | Zone D e upper forge terrace | Al Noon Aron segnala in Zone D la mancanza di ogni pezzo elencato salvo la lesina, da verificare. Nessuna consegna confermata. In Afternoon verificare con Baldrik attrezzi liberi in officina e acciaio disponibile. Scheda prima della fabbricazione. Tenere aperto fino alla consegna verificata |",
+      "A20": "| **Aron · manutenzione in prova**. Julia o chi è sul posto gli affida esclusivamente macchinari interi di una sola postazione. Un controllo per macchina. Escludere componenti, locali e arredi. Al Noon del 24 Iris conferma tornio e fresatrice in ordine a macchine ferme. Limite raggiunto. Usare il [registro di manutenzione](allineamenti/manutenzione.md) per rispettare il limite, gli attrezzi necessari e l'affiancamento. <!--aron-->Ultima verifica 24/12/26 · 10 in Officina meccanica. Limite 2. Proposta per il 25/12/26 · Forni elettrici · Big arc furnace, Forno da ceramica elettrico.<!--/aron--> | Ironhaven | Dal Noon del 24, ogni giornata di prova. Preservare i mantelli del Morning e le altre consegne aperte |",
+      "A21": "| **Aron · rapporto di fine giornata**. Dopo l'Evening far chiedere a Julia o a un solo presente il resoconto di Aron per la Midnight. Una sola domanda per conoscere nome, condizioni, lavori fatti e necessità di ogni macchina, incluse quelle in ordine. Dopo la Midnight registrare gli esiti e riferire a Davide macchine confermate su richieste e nuovo limite. Segnalare le lacune e lasciare aperti gli esiti mancanti. Se Aron dichiara assente una macchina, verificare subito le prove e seguire la [procedura per Ratiba](allineamenti/segnalazioni.md) anche prima della Midnight. | Postazione di Aron | Ogni Midnight della prova, dal 24. Preparare alle 18:35 e verificare alle 22:35, ora di Dublino |",
+      "A22": "| **the Thirty-Six-Sided Cube**: 📜 \"It holds our knowledge\" | Vera | Pre-dawn del 23 | a casa, prima del sonno, entro il 26 |",
+      "A23": "| **il Lexicon** e la **lingua aliena** | Vera, le elfe | Lexicon: Evening del 22; lingua: **Midnight del 23** (Vera a Drone163) | a casa, non con Drone163 🗣; Lexicon entro il 26 |",
+      "A24": "| **mappa della nave** | Vera | **Morning del 23** | quando si va in un posto nuovo |",
+      "A25": "| **Alien Machine Handbook** · lezioni già ricevute su celle e motori | Baldrik, Iris e Julia | Pre-dawn del 24, Baldrik ha ripassato la ricarica e tracciato il percorso del cavo | quando si lavora sulla fonte primaria |",
+      "A26": "| **console di L.U.N.A.** ❗ su nessuna scheda | — | Pre-dawn del 23: 📜 \"twenty-seven little electromagnetic clapper relays\", tutti liberi | fra una settimana |",
+      "A27": "| **Doghdba e Zippy** | Nymeris, al confine | **Morning del 23** (nutriti da Arzazi) | ogni due o tre giorni |",
+      "A28": "| **Il Volt** e quattro lampade nel Gear di Varrik e nella descrizione del Brak II di Drogath. Non contare due volte. | Varrik e Drogath | Noon del 24 | chiarire custodia al rientro, separare dalla fonte primaria |",
+      "A29": "| **stazione di ricarica** | Baldrik | Noon del 22 | quando si carica una cella |",
+      "A30": "| **centrale grande** | — | Afternoon del 19 | un controllo ogni tanto |",
+      "R01": "Rientro immediato",
+      "R02": "E basta tentare di dare da mangiare all'alieno o di comunicare con lui.",
+      "R03": "Nessun ritorno a cercare Drone137.",
+      "R04": "Teniamone due per un altro progetto.",
+      "R05": "No, se la porta dietro Baldrik.",
+      "R06": "Ottone",
+      "R07": "Non interrompere senza avvisarlo.",
+      "R08": "Partire da tornio e fresatrice nell'officina meccanica, con uno specialista sul posto.",
+      "R09": "Solo macchinari interi, una postazione al giorno.",
+      "R10": "Aron's maintenance toolbox",
+      "R11": "L.U.N.A. e androide fermi.",
+      "R12": "Solo browser autorizzato, HateBugs, Atlas e caselle degli undici.",
+      "R13": "Lasciare intatta la seconda, anche se nascosta o già compilata.",
+      "R14": "Nessuno scambio con estranei.",
+      "R15": "trattiamolo come uno di noi… non serve nascondergli cose",
+      "R16": "Se lo trova, che gli chiedo accompagnarlo ad Ironhaven che Varrik è ferito!",
+      "R17": "Sciogliere solo a porta chiusa.",
+      "R18": "Avvisare Davide al rientro se ancora non beve.",
+      "R19": "Facciamo.tornare casa Nyx",
+      "N01": "Vera Afternoon 24 · stones of the Central Promenade in Zone D, leaving the gatehouse area far behind. Stopping beside the hovering",
+      "N02": "Vera Afternoon 24 · haven, Zone D refectory table",
+      "N03": "Nyx Afternoon 24 · ne marker and crossed out of the cliffs and into the Volcanic Mouth.",
+      "N04": "Iris Afternoon 24 · ge. There are six full rows of ten sound brass cases here, and four more left over, you called out to him.",
+      "N05": "Iris Afternoon 24 · mpartment and the outliers in the other. You closed the lid on the box, leaving your workbench neat and your sorted pa",
+      "N06": "Julia Afternoon 24 · you, \"I have stored the salted cuts securely in the cold cell.\" With the meat taken care of, you walked over to the brass speaking tube rout",
+      "N07": "Julia Afternoon 24 · the bundle of stripped hibiscus bast fiber, the remaining raw cordage fiber, and the liana vines.\" You set aside every sc",
+      "N08": "Julia Afternoon 24 · and Megalania skins still sat soaking down in the dark bark liquor. You realized right away you could not cut any ma",
+      "N09": "Varrik Afternoon 24 · urin, but the straps were starting to bite during the push,\" you told him as you both carefully shifted your leather pack",
+      "N10": "Aeryth Afternoon 24 · ade sure that both carts, the guards, and the captive all passed safely inside the inner siege gate before the heavy iron was barred",
+      "N11": "Drogath Afternoon 24 · hing down the massive unpowered primary power source, the generator assembly, the caged lamps, and the salvaged alloy struts and sh",
+      "N12": "Nymeris Afternoon 24 · that the clay water jars on the pantry shelf had not been touched at all. You did not speak or make a single gesture to him the entire time. You",
+      "N13": "Nymeris Afternoon 24 · lder burn had healed up clean and that the clay water jars on the pantry shelf had not been touched at all.",
+      "N14": "Gromm Afternoon 24 · ss plate. You untied the thick cordage knots around his wrists and ankles, pulled the warm blankets right up over his chest",
+      "N15": "Gromm Afternoon 24 · slot until it locked tight with a heavy click.",
+      "N16": "Baldrik Afternoon 24 · rrace sounds. Eighty sound cases in eight full rows of ten, with four more set apart, Iris Moonveil said. You a",
+      "N17": "Baldrik Afternoon 24 · avy metal and set aside the best tool steel so Lollino could forge the missing implements and fine steel needles for the w",
+      "N18": "Baldrik Afternoon 24 · from his kit. I am missing pliers, screwdrivers, a measuring rule, a brush, an oiler, an awl, and steel needles,",
+      "N19": "Baldrik Afternoon 24 · ldered joints completely dry and secure, you used your dwarven structural intuition to check and reinforce the timber",
+      "N20": "Durin Afternoon 24 · on the carts. What remains to be salvaged or captured at the downed saucer? Gundren asked you. You stood by the gate whi",
+      "N21": "Gear Afternoon · Iris senza sabot, Drogath senza Brak II, Gromm con Brak senza Drone163",
+      "N22": "Gear Afternoon · Varrik con VOLT e quattro lampade, Health 28 ore"
+    },
+    "decisioni": {
+      "P": [
+        "Nyx",
+        1,
+        "Ironhaven"
+      ],
+      "A01": [
+        "Drogath",
+        1,
+        "primary power source"
+      ],
+      "A02": [
+        "verificato",
+        "Gromm e Nymeris hanno chiuso la stanza con Drone163 dentro"
+      ],
+      "A03": [
+        "vincolo",
+        "Missione chiusa senza ricerca al relitto"
+      ],
+      "A04": [
+        "attesa",
+        "Nessun nuovo avvistamento, applicare tregua al contatto"
+      ],
+      "A05": [
+        "Nyx",
+        1,
+        "Inner Siege Gate 2"
+      ],
+      "A06": [
+        "verificato",
+        "Durin vede Gundren e Varrik al sicuro dentro"
+      ],
+      "A07": [
+        "verificato",
+        "Sostegni rinforzati e giunti asciutti nella cronaca di Baldrik"
+      ],
+      "A08": [
+        "Iris",
+        1,
+        "sound brass cases"
+      ],
+      "A09": [
+        "attesa",
+        "Carbone in sede, controllare polvere prima di usarlo"
+      ],
+      "A10": [
+        "Julia",
+        1,
+        "Aron"
+      ],
+      "A11": [
+        "Vera",
+        1,
+        "salted meat"
+      ],
+      "A12": [
+        "Julia",
+        1,
+        "hibiscus bast"
+      ],
+      "A13": [
+        "vincolo",
+        "Nessuna deviazione verso le creste vetrificate"
+      ],
+      "A14": [
+        "decisione",
+        "Mech suit ferma fino a direttiva di Davide"
+      ],
+      "A15": [
+        "attesa",
+        "Priorità al rientro e alla linea prima del lavoro per Nyx"
+      ],
+      "A16": [
+        "attesa",
+        "Nymeris controlla prima il ferito, poi valutare laboratorio e scorte"
+      ],
+      "A17": [
+        "vincolo",
+        "Nessuna ricarica durante il forno grande"
+      ],
+      "A18": [
+        "vincolo",
+        "Vetro e quattro celle ancora rimandati"
+      ],
+      "A19": [
+        "Baldrik",
+        1,
+        "maintenance toolbox"
+      ],
+      "A20": [
+        "vincolo",
+        "Due macchine già viste, nessuna ulteriore ispezione"
+      ],
+      "A21": [
+        "attesa",
+        "Rapporto unico da preparare dopo Evening"
+      ],
+      "A22": [
+        "attesa",
+        "Cubo di Vera da usare entro il 26 prima del sonno"
+      ],
+      "A23": [
+        "attesa",
+        "Lexicon entro il 26 senza contatto col prigioniero"
+      ],
+      "A24": [
+        "attesa",
+        "Mappa al prossimo luogo nuovo autorizzato"
+      ],
+      "A25": [
+        "attesa",
+        "Manuale quando la fonte sarà confermata e affidata"
+      ],
+      "A26": [
+        "vincolo",
+        "Console esclusa per sospensione di Davide"
+      ],
+      "A27": [
+        "Nymeris",
+        1,
+        "Doghdba"
+      ],
+      "A28": [
+        "Varrik",
+        1,
+        "the Volt"
+      ],
+      "A29": [
+        "attesa",
+        "Stazione alla prossima carica autorizzata"
+      ],
+      "A30": [
+        "attesa",
+        "Controllo centrale dopo le urgenze del rientro"
+      ],
+      "R01": [
+        "verificato",
+        "Squadra e alleato entrati al Gate 2"
+      ],
+      "R02": [
+        "vincolo",
+        "Nessuna interazione né offerta al prigioniero"
+      ],
+      "R03": [
+        "vincolo",
+        "Relitto escluso da questo turno e nessuna cattura"
+      ],
+      "R04": [
+        "vincolo",
+        "Le due Repel Stones di Durin rimangono riservate"
+      ],
+      "R05": [
+        "attesa",
+        "Consegna a Baldrik solo dopo verifica fisica del Brak II"
+      ],
+      "R06": [
+        "Iris",
+        1,
+        "brass cases"
+      ],
+      "R07": [
+        "Iris",
+        1,
+        "sound brass cases"
+      ],
+      "R08": [
+        "verificato",
+        "Tornio e fresatrice confermati al Noon da Iris"
+      ],
+      "R09": [
+        "vincolo",
+        "Nessun altro controllo di Aron nella giornata"
+      ],
+      "R10": [
+        "Baldrik",
+        1,
+        "maintenance toolbox"
+      ],
+      "R11": [
+        "vincolo",
+        "Sospesi entrambi i progetti per direttiva"
+      ],
+      "R12": [
+        "vincolo",
+        "Solo caselle dei nostri undici di Atlas"
+      ],
+      "R13": [
+        "vincolo",
+        "Prime soltanto dopo Afternoon"
+      ],
+      "R14": [
+        "vincolo",
+        "Nessuno scambio esterno nella finestra"
+      ],
+      "R15": [
+        "vincolo",
+        "Gundren alleato interno senza incarico proprio"
+      ],
+      "R16": [
+        "attesa",
+        "Nessun incontro con Reptile, niente deviazioni"
+      ],
+      "R17": [
+        "verificato",
+        "Sciolto da Gromm, sequenza della prima chiusura non descritta"
+      ],
+      "R18": [
+        "verificato",
+        "Davide avvisato delle giare intatte senza dedurre rifiuto"
+      ],
+      "R19": [
+        "Nyx",
+        1,
+        "Ironhaven"
+      ],
+      "N01": [
+        "Drogath",
+        1,
+        "Central Promenade"
+      ],
+      "N02": [
+        "Vera",
+        1,
+        "Zone D"
+      ],
+      "N03": [
+        "Nyx",
+        1,
+        "cairn path"
+      ],
+      "N04": [
+        "Iris",
+        1,
+        "sound brass cases"
+      ],
+      "N05": [
+        "Iris",
+        1,
+        "lined box"
+      ],
+      "N06": [
+        "verificato",
+        "Kacia conferma la cella fredda, identità del Frost ancora incerta"
+      ],
+      "N07": [
+        "Julia",
+        1,
+        "hibiscus bast"
+      ],
+      "N08": [
+        "Julia",
+        1,
+        "bark liquor"
+      ],
+      "N09": [
+        "Varrik",
+        1,
+        "left arm"
+      ],
+      "N10": [
+        "verificato",
+        "Passaggio dei carri concluso con Aeryth e retroguardia"
+      ],
+      "N11": [
+        "Drogath",
+        1,
+        "primary power source"
+      ],
+      "N12": [
+        "verificato",
+        "Nessuna bevuta osservata, segnalazione fatta a Davide"
+      ],
+      "N13": [
+        "verificato",
+        "Nymeris conferma ustione di Drone163 guarita"
+      ],
+      "N14": [
+        "verificato",
+        "Polsi e caviglie liberati da Gromm"
+      ],
+      "N15": [
+        "Gromm",
+        1,
+        "bolt"
+      ],
+      "N16": [
+        "Durin",
+        1,
+        "sound brass cases"
+      ],
+      "N17": [
+        "Baldrik",
+        1,
+        "tool steel"
+      ],
+      "N18": [
+        "Baldrik",
+        1,
+        "pliers"
+      ],
+      "N19": [
+        "verificato",
+        "Vasca rinforzata da Baldrik con Lollino e Fabbro"
+      ],
+      "N20": [
+        "vincolo",
+        "Nessun ritorno alla nave per la domanda di Gundren"
+      ],
+      "N21": [
+        "Drogath",
+        1,
+        "Brak II"
+      ],
+      "N22": [
+        "Varrik",
+        1,
+        "caged lamps"
+      ]
+    }
+  },
+  "strategie": {
+    "2026-12-24_18": {
+      "Vera": {
+        "attivita": [
+          "produzione",
+          "attesa"
+        ],
+        "scelta": "E17. Vera analitica al refettorio, prosegue la conservazione separando i pezzi ancora umidi.",
+        "riscontro": "Zone D, rastrelliere piene al Noon. Separare le strisce pronte e proseguire il trattamento delle altre per ripristinare le scorte.",
+        "progetti": {
+          "6": "salted meat"
+        },
+        "prova": "check the salted meat",
+        "ripiego": "space the damp strips"
+      },
+      "Nyx": {
+        "attivita": [
+          "viaggio",
+          "artefatto"
+        ],
+        "scelta": "E39 H5. Catfolk solo, percorso dei sette riuscito. Sensi e ottica nel buio, niente soste.",
+        "riscontro": "Nord di Volcanic Mouth, maschera a carbone e medaglione. Entrare al Gate 2 identificato, per recuperare al sicuro.",
+        "progetti": {}
+      },
+      "Iris": {
+        "attivita": [
+          "misura",
+          "precisione",
+          "tecnologia"
+        ],
+        "scelta": "E45. Elfa precisa già al banco. Confronto indipendente con Durin invece di affidarsi alla voce udita da Baldrik.",
+        "riscontro": "Banco di precisione, file e scatola. Concordare il totale e distinguere i due gruppi per decidere il lotto.",
+        "progetti": {
+          "19": "sound brass cases"
+        },
+        "prova": "count the matching pieces"
+      },
+      "Julia": {
+        "attivita": [
+          "produzione",
+          "delega",
+          "misura"
+        ],
+        "scelta": "E16 e 11 D. Julia conosce le fibre già selezionate, aiuto locale e luce del refettorio.",
+        "riscontro": "Zone D con Kacia e Aron. Filato robusto misurato e pelli curate in attesa dei mantelli.",
+        "progetti": {},
+        "prova": "how many equal lengths"
+      },
+      "Varrik": {
+        "attivita": [
+          "assistenza",
+          "artefatto"
+        ],
+        "scelta": "L8 e Gear attuale. Nano analitico, controllo visivo senza carico né alimentazione.",
+        "riscontro": "Gate 2, medicazione, Volt e lampade nel Gear. Verificare con Nymeris il braccio e chiarire la custodia.",
+        "progetti": {}
+      },
+      "Aeryth": {
+        "attivita": [
+          "delega",
+          "assistenza"
+        ],
+        "scelta": "E58. Elfa al gatehouse con udito e vista notturna, Arzazi ha già riarmato i fili.",
+        "riscontro": "Apron del Gate 2 illuminato. Provare gli allarmi con Arzazi e consentire il passaggio identificato di Nyx.",
+        "progetti": {}
+      },
+      "Drogath": {
+        "attivita": [
+          "tecnologia",
+          "attesa"
+        ],
+        "scelta": "E17. Troll sul posto, solo verifica del parcheggio e del carico già assicurato, nessun passaggio.",
+        "riscontro": "Central Promenade, imbracatura nel Gear ma carro solo in cronaca. Identificarlo e verificarne la custodia prima del trasferimento.",
+        "progetti": {
+          "20": "primary power source"
+        },
+        "prova": "check the parking spot",
+        "ripiego": "inspect the paved route"
+      },
+      "Nymeris": {
+        "attivita": [
+          "assistenza",
+          "artefatto"
+        ],
+        "scelta": "L8 E58. Elfa con kit e ottica, al gatehouse dopo la chiusura. Cura e animali sul posto.",
+        "riscontro": "Gatehouse, controllo termico di Varrik con la lastra e verifica dei due animali per stabilire le necessità.",
+        "progetti": {}
+      },
+      "Gromm": {
+        "attivita": [
+          "assistenza"
+        ],
+        "scelta": "E13 e principio 11. Troll accanto alla stanza con il proprio carro, verifica semplice senza traino pesante.",
+        "riscontro": "Accanto alla strong room, chiavistello e Brak. Accertare chiusura e fissaggio del carico per il successivo scarico.",
+        "progetti": {}
+      },
+      "Baldrik": {
+        "attivita": [
+          "delega",
+          "produzione",
+          "tecnologia",
+          "avvio",
+          "precisione"
+        ],
+        "scelta": "E50 e 11 F. Nano con acciaio riservato e due aiutanti già sul posto, prova sul lavoro prima di consegnare.",
+        "riscontro": "Terrazza, forge elettriche e morsa. Verificare i tre utensili liberi e ottenere pinze provate per la consegna successiva.",
+        "progetti": {
+          "21.1": "spanners",
+          "21.2": "pliers"
+        },
+        "prova": "grip steel wire without slipping"
+      },
+      "Durin": {
+        "attivita": [
+          "misura",
+          "tecnologia"
+        ],
+        "scelta": "E45. Nano analitico libero dopo la cura. Conta indipendentemente con Iris, libera Baldrik per la cassetta.",
+        "riscontro": "Dal cancello al banco di Iris. Verificare le file con riscontro fisico comune e isolare le fasi diverse.",
+        "progetti": {
+          "19": "sound brass cases"
+        },
+        "prova": "count the sound brass cases"
+      }
+    }
+  },
+  "turno": "2026-12-24_14",
+  "destinazioni": [
+    "2026-12-24_18"
+  ],
+  "prima": {
+    "Vera": [
+      "",
+      null
+    ],
+    "Nyx": [
+      "",
+      null
+    ],
+    "Iris": [
+      "",
+      null
+    ],
+    "Julia": [
+      "",
+      null
+    ],
+    "Varrik": [
+      "",
+      null
+    ],
+    "Aeryth": [
+      "",
+      null
+    ],
+    "Drogath": [
+      "",
+      null
+    ],
+    "Nymeris": [
+      "",
+      null
+    ],
+    "Gromm": [
+      "",
+      null
+    ],
+    "Baldrik": [
+      "",
+      null
+    ],
+    "Durin": [
+      "",
+      null
+    ]
+  },
+  "dopo": {
+    "Vera": [
+      "In the Drying House in Zone D check the salted meat on every iron rack for damp centres and signs of spoilage under a lamp. If dry and sound sort all the dried strips into daily portions for the refectory and keep them dry on clean racks, otherwise space the damp strips across the irons for steady drying, turning them for even airflow and keeping any spoiled meat entirely apart from all food.",
+      null
+    ],
+    "Nyx": [
+      "Staying in Volcanic Mouth, return to Ironhaven along the cairn path clear of vents and beasts, pack secure, respirator sealed, hidden in the green cloud of the Mist Stone in your open chest locket, using your night vision, directional sense of smell and fast reflexes for danger. Use your Light Glass plate to see every warm heat bloom ahead. Snap your chest locket shut before the chicane and call your name to Arzazi from cover, passing inside Inner Siege Gate 2 once the way is clear.",
+      null
+    ],
+    "Iris": [
+      "At the precision assembly bench on the upper forge terrace count the sound brass cases one by one in front of Durin, keeping every other stage separate. Call out to Durin how many sound cases there are and compare both counts row by row until they agree. With elven precision check both compartments of the lined box against your micrometer readings for the twelve sabots, keeping the groups separate, count the matching pieces and call out both group sizes to Durin.",
+      null
+    ],
+    "Julia": [
+      "In Zone D have Kacia Binva help spin the sorted hibiscus bast and have Aron tend the goat and Megalania hides in bark liquor in the leather workshop. By lamplight in the textile corner spin as much strong even yarn as you can for hooded snow cloaks, winding it into equal lengths spanning the upright frame loom and keeping the remainder apart. Have Kacia Binva say aloud how many equal lengths you have as you set the yarn beside the loom.",
+      null
+    ],
+    "Varrik": [
+      "Under the gatehouse lamp keep your hurt left arm supported and let Nymeris examine the dressing with your straps clear of the burn. Without lifting anything check your gear by sight for the Volt, your portable alien power plant built to be carried on a pack frame, and the four caged lamps. Tell Nymeris exactly where each is and how many lamps you see, keeping everything switched off and in place.",
+      null
+    ],
+    "Aeryth": [
+      "At the gatehouse have Arzazi test both gate bars and alarms and on hearing Nyx call his name confirm his face before clearing the tripwires and opening for Nyx alone, barring both gates and resetting the wires once Nyx is inside. With your elven hearing and night vision check each alarm contact with Arzazi from inside, tracing any silent contact to its wire and securing loose connections until each rings clearly, keeping the approach in view.",
+      null
+    ],
+    "Drogath": [
+      "On the Central Promenade in Zone D check the parking spot where you tightened the steel cables on the Brak II, your second hovering cart. If present use your great troll strength to check every binding over the massive unpowered primary power source by hand and secure your hauling harness to the cart, leaving the load parked and off, otherwise inspect the paved route back to the gatehouse inside Ironhaven for the parked cart and stand beside it without moving it.",
+      null
+    ],
+    "Nymeris": [
+      "Under the gatehouse lamp with Varrik use your Light Glass plate to see any hot swelling around the dressing on his left shoulder and upper arm, keeping the clean dry dressing in place and easing any rubbing with elven precision. Check where Varrik points out his gear without moving it. With elven hearing and night vision check Doghdba at the sally port and Zippy on the lookout ledge for signs of hunger or injury and tend any hurts with your medical kit.",
+      null
+    ],
+    "Gromm": [
+      "Beside the gatehouse strong room check the outer bolt by hand, keeping the door locked and silent, no talk, gestures or offers of food or water to Drone163. Inside Inner Siege Gate 2 use your great troll strength to pull each lashing snug on the Brak, your hovering cart, with your thick rigging cordage. Check all four corner pockets by hand and keep the loaded cart parked clear of the gate bars and passage.",
+      null
+    ],
+    "Baldrik": [
+      "On the upper forge terrace have Fabbro test spare spanners on matching nuts and a hammer and file with hardwood handles on scrap steel, and Lollino help you make masterwork pliers with integral grips from the reserved tool steel for Aron's maintenance toolbox, heating only at the electric arc forges. With your structural intuition fit the pivot and jaws at your vise until the jaws grip steel wire without slipping and open freely. Keep all proven tools together on your bench for Aron.",
+      null
+    ],
+    "Durin": [
+      "Go straight to the precision assembly bench on the upper forge terrace and independently count the sound brass cases one by one with Iris, keeping every other stage separate. Tell Iris your total aloud and compare both counts row by row until they agree. Keep the agreed rows and the remainder separate on the bench and check the two groups Iris names against the twelve pieces in the lined box without mixing them.",
+      null
+    ]
+  },
+  "verificati": [],
+  "gear": {
+    "Vera": "d51d346420d59e235a5fdfd29ee28d2ee99950541f553e464928752f50e86fcb",
+    "Nyx": "65570d8ccfd8327458818831b2d9aef1a817d4ad4d4d6a1922b1641c15b4a9ce",
+    "Iris": "ad0f2ff56853cca6eb6434ec9b0adefcc4b949e0e4d6477625697fba99cdb6ea",
+    "Julia": "02c45fb5af757141bd60af381b93dbe8b9939772437c1b03267ec2311b9f86a1",
+    "Varrik": "2604685df5c521aa515002d133687d2d6e20d69c17cda03beca01a42e74c18ee",
+    "Aeryth": "5a6d5851d49d8a89ea6cbc79e16f672c44b1a08fc5aff1b9a3d16a76d9e212fd",
+    "Drogath": "56f06ccba82933fe83ad02ad027a3f1f9a1985fc76b222c6aa34b91c0d9e073b",
+    "Nymeris": "82da37a2bd304040a9716b285805a141a605ec3d2fab6967356611a4ab37e253",
+    "Gromm": "6d4630cfc4e735321ceae96d0d0ced5f60d3d63f3489f6afa5da29758bf2918d",
+    "Baldrik": "9aa64f43d201ef7347e7b072360eba11e40628f18fd0100f3028e122fc661425",
+    "Durin": "589c3be38327e87f6300bb8b5e1a3741d0de97aa704689df99e2c88ffceef110"
+  }
+}
