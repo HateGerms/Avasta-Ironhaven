@@ -33,14 +33,25 @@ class TestAvasta(unittest.TestCase):
         serie = {n: dict(nome=n, turno=turno, completo=True, voci=v) for n,v in self.gear.items()}
         return serie, deepcopy(serie)
 
+    @staticmethod
+    def blocco(testi):
+        schede = {}
+        for n, t in testi.items():
+            tipi = ["riposo"] if "sleep" in t else ["produzione"]
+            if "Have " in t:
+                tipi.append("delega")
+            schede[n] = dict(attivita=tipi, scelta=f"{n} ha già gli oggetti per il compito",
+                             riscontro="Coperta riposta e riposo" if "sleep" in t else "Ceste in dispensa")
+        return {"testi": testi, "strategie": schede}
+
     def piano(self):
-        return crea(self.id, self.orig, [{"testi": self.testi}], self.zone, *self.letture(self.id))
+        return crea(self.id, self.orig, [self.blocco(self.testi)], self.zone, *self.letture(self.id))
 
     def notte(self):
         pre = {n: "Fold your blanket. Then sleep until dawn." for n in ORDINE}
         pre["Nyx"] = self.testi["Nyx"]
         morn = dict(self.testi, Nyx="Fold your blanket. Then sleep until noon.")
-        return crea("2026-12-23_22", self.orig, [{"testi": pre}, {"testi": morn}], self.zone, *self.letture("2026-12-23_22"))
+        return crea("2026-12-23_22", self.orig, [self.blocco(pre), self.blocco(morn)], self.zone, *self.letture("2026-12-23_22"))
 
     def test_completo(self):
         self.assertTrue(self.controlla())
@@ -154,7 +165,7 @@ class TestAvasta(unittest.TestCase):
         testi = {n: v[0] for n,v in mattina.items()}
         testi["Durin"] = testi["Durin"].replace("fruit", "apples")
         def riesame():
-            return crea("2026-12-24_02", mattina, [{"testi": testi}], self.zone, *self.letture("2026-12-24_02"), riserva=p)
+            return crea("2026-12-24_02", mattina, [self.blocco(testi)], self.zone, *self.letture("2026-12-24_02"), riserva=p)
         with self.assertRaises(Conflitto):
             riesame()
         p = conferma(p, "Durin", p["dopo"]["Durin"], p["turno"], ora=ora)
@@ -206,7 +217,7 @@ class TestAvasta(unittest.TestCase):
 
     def test_riserva_obbligatoria(self):
         with self.assertRaises(ValueError):
-            crea("2026-12-24_22", self.orig, [{"testi": self.testi}], self.zone, *self.letture("2026-12-24_22"))
+            crea("2026-12-24_22", self.orig, [self.blocco(self.testi)], self.zone, *self.letture("2026-12-24_22"))
 
     def test_protezione_fascia_diurna(self):
         p = self.piano()

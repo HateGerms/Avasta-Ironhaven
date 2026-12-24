@@ -16,10 +16,12 @@ La memoria operativa è il ramo `main` di questo archivio privato. Verificare la
 
 [Accesso e doppia lettura del Gear](strumenti/accesso.md) · [Revisione del mattino](strumenti/bilancio.md) · [Backup del giro automatico](automazione/README.md)
 
+**Prima di proporre come svolgere un lavoro**, anche per un esempio in chat, consultare l'[indice delle strategie](strumenti/strategie.md) e le [lezioni approvate](allineamenti/strategie.md). Confrontare i precedenti e scegliere la soluzione più efficiente per la situazione effettiva. Per una domanda non modificare gioco, automazione o documenti.
+
 ## Per gestire un turno
 
 1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.
-2. Consultare [direttive](fonti/00.md) e [preferenze](fonti/01.md). Prima di ogni gruppo di ordini rileggere integralmente [lista di controllo](fonti/04.md) e [produzione e deleghe](fonti/11.md). Applicare a ogni personaggio il [metodo approvato per la qualità degli ordini](strumenti/README.md#qualità-degli-ordini) e verificare il risultato al turno seguente. Per le altre materie usare la tabella sotto.
+2. Consultare [direttive](fonti/00.md) e [preferenze](fonti/01.md). Prima di ogni gruppo di ordini rileggere integralmente [lista di controllo](fonti/04.md) e [produzione e deleghe](fonti/11.md). Applicare a ogni personaggio la [revisione strategica](strumenti/README.md#revisione-strategica-obbligatoria) e il [metodo approvato per la qualità degli ordini](strumenti/README.md#qualità-degli-ordini) e verificare il risultato al turno seguente. Per le altre materie usare la tabella sotto.
 3. Applicare la [procedura di salvataggio e ripresa](strumenti/README.md). Il piano per gli ordini successivi è identificato dal turno che ha generato la decisione, come il registro. I piani partono dal primo nuovo giro dopo il passaggio. Le bozze storiche non vanno reinserite sul sito.
 
 ## Riferimenti recuperati

@@ -5,6 +5,7 @@ import json
 import re
 from zoneinfo import ZoneInfo
 
+from strategie import valida
 from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
 
@@ -70,8 +71,15 @@ def _griglia(griglia):
 
 
 def _verifica(p):
-    if p.get("versione") != 1 or p["destinazioni"] != obiettivi(p["turno"]):
+    if p.get("versione") not in (1, 2) or p["destinazioni"] != obiettivi(p["turno"]):
         raise ValueError("Piano o destinazioni non validi")
+    if p["versione"] == 2:
+        revisioni = p.get("strategie")
+        if (not isinstance(revisioni, dict) or set(revisioni) != set(p["destinazioni"])
+                or any(not isinstance(s, dict) or set(s) != set(ORDINE) for s in revisioni.values())):
+            raise ValueError("Revisione strategica incompleta nel piano")
+    elif "strategie" in p:
+        raise ValueError("Versione del piano non coerente con le strategie")
     for chiave in ("prima", "dopo"):
         _griglia(p[chiave])
     verificati = p["verificati"]
@@ -99,11 +107,18 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, riserva=None):
     if not isinstance(blocchi, list) or len(blocchi) != len(destinazioni):
         raise ValueError("Numero di turni da compilare errato")
     dopo = deepcopy(prima)
+    revisioni = {}
     for i, (dest, b) in enumerate(zip(destinazioni, blocchi)):
+        espansi = espandi(b["testi"])
+        invariati = {n for n, t in espansi.items() if prima[n][i] == t}
+        try:
+            revisioni[dest] = valida(b, invariati=invariati)
+        except ValueError as ex:
+            raise ValueError(f"{dest} da rivedere prima del piano. {ex}") from ex
         if not check(b["testi"], turno=_fase(dest), dove=dove, gear=gear,
                      sonno=b.get("sonno"), assenti=b.get("assenti"), dormono=b.get("dormono")):
             raise ValueError("Controllo fallito per " + dest)
-        for n, t in espandi(b["testi"]).items():
+        for n, t in espansi.items():
             prima_n = prima[n][i]
             if prima_n and prima_n != t:
                 # Solo il Morning della riserva confermata può essere rivisto dopo il Pre-dawn.
@@ -114,7 +129,7 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, riserva=None):
                         or riserva["prima"][n][1] != ""):
                     raise Conflitto(f"{n} casella {i+1}: ordine preesistente da preservare")
             dopo[n][i] = t
-    p = dict(versione=1, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
+    p = dict(versione=2, strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
              dopo=dopo, verificati=[], gear=impronte(gear))
     _verifica(p)
     return p

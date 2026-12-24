@@ -12,6 +12,37 @@ Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../a
 
 Nel controllo del mondo del registro in preparazione, accanto a ciascun personaggio, annotare per il **turno di destinazione** il risultato atteso e il passo che renderà possibile. Separare le previsioni dai fatti già accertati. Usare una frase breve anche per chi partecipa a un viaggio comune. Alla Midnight separare Pre-dawn e riserva Morning. Al Pre-dawn rivalutare il criterio della riserva insieme al testo, conservando gli ordini validi.
 
+### Revisione strategica obbligatoria
+
+Prima della stesura leggere [strategie.md](strategie.md) e le [integrazioni approvate](../allineamenti/strategie.md) anche quando la tabella è ancora vuota. Scaricare entrambi i file insieme ai moduli Python nella loro posizione originale. L'indice si usa anche per valutare una singola ipotesi in chat, senza avviare alcun giro.
+
+Per ogni casella preparare `blocco["strategie"]` come dizionario indicizzato dai nomi brevi degli undici, compresi i singoli partecipanti ai gruppi. Compilarlo a partire dagli obiettivi e dai resoconti, prima dei testi. Dalla cartella `strumenti` richiamare `from strategie import prepara` e poi `criteri = prepara(blocco["strategie"])`. Leggere le indicazioni risultanti per attività, confrontare con il precedente più pertinente e correggere la scelta se necessario.
+
+- `attivita` è la lista dei codici della prima colonna, ad esempio `["produzione", "delega"]`. Includere tutte le attività pertinenti, anche `riserva` per il Morning anticipato.
+- `scelta` riassume in una frase il precedente o la fonte e il vantaggio rispetto all'alternativa, tenendo conto di razza, tratti utili e lavoro parallelo. Se manca un precedente, dichiararlo. `riscontro` è il risultato concreto atteso e il passo che sblocca. Riutilizzare queste note nel controllo del mondo.
+- Per `rilievo` inserire **prima** tutti i minerali da cercare nello stesso luogo, in ordine di priorità. Usare i nomi inglesi che dovranno comparire nel testo. Indicare il futuro incaricato dello scavo solo come previsione. Se occorrono due rilievi distinti nello stesso luogo, documentare la ragione in `rilievo.separazione` sul secondo, in ordine di squadra. Se il controllo suggerisce E15 per un'azione diversa, specificare in `contesto` la ragione verificabile. A casa mantenere un lavoro produttivo compatibile, per esempio raccogliere campioni separati durante il rilievo.
+- Per `scavo` su giacimento già individuato indicare `fonte` del ritrovamento e `riferimento` inglese ripreso nell'ordine. Verificare che il riferimento sia anteriore e ancora valido. Un futuro segno di gesso non è una fonte.
+- Per `precisione`, `misura`, `tecnologia` o `attesa` riportare in `prova` il breve passaggio inglese del testo definitivo che verifica il risultato o il requisito. Per `attesa` includere anche `ripiego` con il lavoro alternativo testuale. Il confronto letterale è un aiuto. Controllare anche che l'azione dimostri davvero il risultato.
+
+Esempio parziale e ipotetico di una voce di `strategie`, valido solo se entrambi i materiali richiedono un rilievo.
+
+```json
+{
+  "Durin": {
+    "attivita": ["rilievo"],
+    "scelta": "E15 e rilievo del 16 novembre. Un solo nano con intuito strutturale lascia Baldrik libero in officina.",
+    "riscontro": "Segni e campioni distinti per decidere quali filoni far scavare a Drogath.",
+    "rilievo": {
+      "luogo": "deep secondary tubes",
+      "minerali": ["gold", "native platinum"],
+      "estrattore": "Drogath"
+    }
+  }
+}
+```
+
+Dopo la stesura `crea` verifica le strategie prima del controllo ordinario. Se la verifica fallisce, riesaminare la richiesta originale, il testo e i riscontri. Non eliminare materiali o cambiare etichette solo per superare la prova. Per un ordine preesistente conservato identico rimane la revisione individuale, senza imporre una riscrittura. Nei nuovi piani di versione 2 le note sono in `piano["strategie"][destinazione][nome]`. Al gioco arriva solo il testo previsto da `prossima`. Per la ripresa i piani già salvati, inclusi quelli di versione 1, restano immutati.
+
 ### Prima di approvare il testo
 
 - **Partenza.** Confermare persona, posto, materiale nella forma giusta, strumento funzionante e tempo utile. Se manca un requisito, procurarlo prima. Se una lavorazione è in attesa, prevedere un impiego utile in entrambi i casi. Dopo una prova fallita intervenire sull'ostacolo documentato.
@@ -25,7 +56,7 @@ Rileggere l'ordine come se il personaggio lo eseguisse alla lettera. Se manca l'
 
 ### Al giro successivo
 
-Recuperare dal registro che ha preparato quel turno il criterio associato a data, fase e personaggio. Confrontarlo con l'ordine **effettivo** della cronaca, rispettando le modifiche di Davide. Se il criterio manca o il testo è cambiato, valutare solo quanto richiesto dall'ordine effettivo. Una cronaca senza istruzioni non misura la qualità del testo. Applicare la [verifica degli esiti](bilancio.md) prima di scegliere il passo seguente.
+Recuperare dal registro e dall'eventuale piano di versione 2 il criterio associato a data, fase e personaggio. Per i filoni confermati seguire [la raccolta dopo il rilievo](strategie.md#esempio-di-decisione-per-oro-e-platino) e aggiornare le attese senza duplicarle. Confrontarlo con l'ordine **effettivo** della cronaca, rispettando le modifiche di Davide. Se il criterio manca o il testo è cambiato, valutare solo quanto richiesto dall'ordine effettivo. Una cronaca senza istruzioni non misura la qualità del testo. Applicare la [verifica degli esiti](bilancio.md) prima di scegliere il passo seguente.
 
 ## Prima della scrittura
 
@@ -33,7 +64,7 @@ Recuperare dal registro che ha preparato quel turno il criterio associato a data
 - Leggere le schede, le cronache complete e le due caselle reali. Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
 - Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 -m unittest discover -s strumenti -p 'test_*.py'`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
 - Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (due stringhe per nome, anche se vuote), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
-- Per ogni blocco usare `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
+- Per ogni blocco usare `strategie` come sopra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
 - Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
 ## Piano e verifiche

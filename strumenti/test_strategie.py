@@ -1,0 +1,197 @@
+"""Scenari fittizi tratti dai casi di Ironhaven. Nessun ordine va al gioco."""
+from copy import deepcopy
+from contextlib import redirect_stdout
+import io
+import unittest
+
+from check import CASA, ORDINE
+from giro import crea, obiettivi, ricarica
+from strategie import indice, integra, prepara, valida
+
+
+class Strategie(unittest.TestCase):
+    def setUp(self):
+        self.turno = "2026-12-24_06"
+        self.orig = {n: ["", ""] for n in ORDINE}
+        self.zone = dict.fromkeys(ORDINE, CASA)
+        self.testi = {n: "At the pantry sort the dried fruit and fill as many baskets as you can."
+                      for n in ORDINE}
+        self.testi["Vera"] = ("Have Kacia, Arzazi and Aron fill baskets with fruit. "
+                              "Build as many shelves as you can for the pantry from spare wood.")
+        self.testi["Julia"] = "Have Lollino and Fabbro sort the dried fruit. Fill as many baskets as you can."
+        self.s = {n: {"attivita": ["produzione"], "scelta": f"{n} ha già le ceste sul posto",
+                      "riscontro": "Frutta divisa nelle ceste"} for n in ORDINE}
+        for n in ("Vera", "Julia"):
+            self.s[n]["attivita"].append("delega")
+        self.testi["Durin"] = ("With your structural intuition read the stone in the deep secondary tubes for "
+                               "the richest veins you can find of gold and native platinum, in that order, "
+                               "marking each with a chalk sign. Gather separate samples from the marked veins all shift.")
+        self.s["Durin"] = {"attivita": ["rilievo"], "scelta": "D1 e precedente del 16 novembre, un solo nano",
+                           "riscontro": "Segni separati per inviare il carro dopo la conferma",
+                           "rilievo": {"luogo": "deep secondary tubes", "minerali": ["gold", "native platinum"],
+                                       "estrattore": "Drogath"}}
+        self.b = dict(testi=self.testi, strategie=self.s)
+
+    def piano(self, blocchi=None):
+        lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
+        with redirect_stdout(io.StringIO()):
+            return crea(self.turno, self.orig, blocchi or [self.b], self.zone, lettura, deepcopy(lettura))
+
+    def test_fonti_prima_del_testo(self):
+        fonti = prepara(self.s)
+        self.assertIn("E15", fonti["Durin"]["rilievo"])
+        self.assertIn("E16", fonti["Julia"]["delega"])
+        self.assertIn("I14", fonti["Julia"]["produzione"])
+        self.assertIn("E40", indice()["esplorazione"])
+        self.assertIn("scala", indice()["tecnologia"])
+
+    def test_oro_e_platino_in_un_rilievo(self):
+        piano = self.piano()
+        self.assertEqual(piano["dopo"]["Durin"], [self.testi["Durin"], ""])
+        r = piano["strategie"]["2026-12-24_10"]["Durin"]["rilievo"]
+        self.assertEqual(r["estrattore"], "Drogath")
+        self.assertEqual(r["minerali"], ["gold", "native platinum"])
+        self.assertNotIn("platinum", piano["dopo"]["Drogath"][0])
+        self.s["Durin"]["rilievo"]["minerali"].clear()
+        self.assertEqual(len(r["minerali"]), 2)
+
+    def test_rilievo_incompleto_anche_con_testo_formalmente_valido(self):
+        base = self.testi["Durin"]
+        for prima, dopo in (("gold and ", ""), (" and native platinum", ""),
+                            ("gold and native platinum", "native platinum and gold"),
+                            ("deep secondary tubes", "forge"), ("structural intuition", "patience"),
+                            ("marking each with a chalk sign", "carrying your chalk"),
+                            ("marking each with a chalk sign", "marking only one with chalk"),
+                            ("marking each with a chalk sign", "marking each without chalk")):
+            with self.subTest(dopo=dopo), self.assertRaisesRegex(ValueError, "E15"):
+                self.testi["Durin"] = base.replace(prima, dopo)
+                self.piano()
+
+    def test_scavo_senza_riferimento_precedente(self):
+        self.testi["Drogath"] = "Dig the gold ore where Durin will mark the veins with chalk."
+        with self.assertRaisesRegex(ValueError, "E14"):
+            self.piano()
+
+    def test_ricerca_con_gesso_soltanto_in_inventario(self):
+        self.testi["Durin"] = self.testi["Durin"].replace(
+            "marking each with a chalk sign", "carrying your chalk and studying each old sign")
+        with self.assertRaisesRegex(ValueError, "E15"):
+            self.piano()
+
+    def test_senza_estrazione_successiva(self):
+        del self.s["Durin"]["rilievo"]["estrattore"]
+        with self.assertRaisesRegex(ValueError, "scavo successivo"):
+            self.piano()
+
+    def test_rilievo_senza_etichetta(self):
+        self.s["Durin"] = deepcopy(self.s["Baldrik"])
+        with self.assertRaisesRegex(ValueError, "E15"):
+            self.piano()
+
+    def test_stesso_posto_due_nani(self):
+        self.s["Baldrik"] = deepcopy(self.s["Durin"])
+        self.s["Durin"]["rilievo"]["minerali"] = ["gold"]
+        self.s["Baldrik"]["rilievo"]["minerali"] = ["native platinum"]
+        with self.assertRaisesRegex(ValueError, "unire"):
+            prepara(self.s)
+        self.s["Baldrik"]["rilievo"]["luogo"] = "old chromitite gallery"
+        self.assertIn("rilievo", prepara(self.s)["Baldrik"])
+
+    def test_giacimento_noto_indipendente(self):
+        self.s["Durin"]["rilievo"]["minerali"] = ["gold"]
+        self.testi["Durin"] = self.testi["Durin"].replace(" and native platinum, in that order", "")
+        self.testi["Drogath"] = ("With your great troll strength dig native platinum at the old chalk marks "
+                                  "with your steel pick. Load your ore wagon and haul as much as you can "
+                                  "to the upper forge terrace.")
+        self.s["Drogath"] = dict(attivita=["scavo"], scelta="Filone noto, carro disponibile",
+                                 riscontro="Carico sulla terrazza", riferimento="old chalk marks",
+                                 fonte="Segni già confermati nel turno simulato precedente")
+        self.assertEqual(self.piano()["dopo"]["Drogath"][0], self.testi["Drogath"])
+        del self.s["Drogath"]["fonte"]
+        with self.assertRaisesRegex(ValueError, "E14"):
+            self.piano()
+
+    def test_micrometro_criterio_omesso(self):
+        prova = "three consecutive readings agree"
+        self.s["Iris"] = dict(attivita=["precisione", "misura"], scelta="Precisione elfica sulla stessa barra",
+                              riscontro="Ripetibilità per confrontare i pezzi", prova=prova)
+        self.testi["Iris"] = ("With your elven precision turn the thimble on the micrometer until "
+                              "three consecutive readings agree on the same steel bar. Sort the finished gauges "
+                              "on the bench. Then fit as many of the remaining handles as you can.")
+        self.piano()
+        self.testi["Iris"] = self.testi["Iris"].replace(prova, "the tool works")
+        with self.assertRaisesRegex(ValueError, "Iris"):
+            self.piano()
+
+    def test_attesa_con_alternativa(self):
+        self.s["Iris"] = dict(attivita=["attesa"], scelta="Il pezzo potrebbe ancora essere umido",
+                              riscontro="Tavola pronta oppure telai finiti", prova="check the board",
+                              ripiego="sort the frames")
+        self.testi["Iris"] = "Check the board. If dry fit it, otherwise sort the frames."
+        valida(self.b)
+        self.testi["Iris"] = "Check the board. If dry fit it."
+        with self.assertRaisesRegex(ValueError, "E17"):
+            valida(self.b)
+
+    def test_nessuna_revisione_o_vuota(self):
+        for campo in ("attivita", "scelta", "riscontro"):
+            with self.subTest(campo=campo), self.assertRaises(ValueError):
+                b = deepcopy(self.b)
+                b["strategie"]["Iris"][campo] = ""
+                self.piano([b])
+        with self.assertRaisesRegex(ValueError, "revisione"):
+            self.piano([{"testi": self.testi}])
+
+    def test_viaggio_una_scheda_per_destinatario(self):
+        self.testi["Vera+Nyx"] = self.testi.pop("Vera")
+        del self.testi["Nyx"]
+        self.s["Vera"]["attivita"] = self.s["Nyx"]["attivita"] = ["viaggio"]
+        self.assertEqual(len(valida(self.b)), 11)
+        del self.s["Nyx"]
+        with self.assertRaisesRegex(ValueError, "undici"):
+            valida(self.b)
+
+    def test_revisione_anche_per_la_riserva(self):
+        self.turno = "2026-12-24_22"
+        pre = deepcopy(self.b)
+        mattina = deepcopy(self.b)
+        for n in ORDINE:
+            k = mattina if n == "Nyx" else pre
+            k["testi"][n] = "Fold your blanket. Then sleep until " + ("noon." if n == "Nyx" else "dawn.")
+            k["strategie"][n] = dict(attivita=["riposo"], scelta="Fase della razza", riscontro="Riposo")
+            mattina["strategie"][n]["attivita"].append("riserva")
+        p = self.piano([pre, mattina])
+        self.assertEqual(list(p["strategie"]), obiettivi(self.turno))
+        del mattina["strategie"]["Iris"]
+        with self.assertRaisesRegex(ValueError, "2026-12-25_06"):
+            self.piano([pre, mattina])
+
+    def test_scelta_e_testo_rimangono_separati(self):
+        originale = self.testi["Durin"]
+        self.orig["Durin"][0] = originale
+        self.s["Durin"]["riscontro"] = "Riesame del testo identico già confermato"
+        p = self.piano()
+        self.assertEqual(p["prima"]["Durin"], p["dopo"]["Durin"])
+        self.assertNotIn("Riesame", p["dopo"]["Durin"][0])
+
+    def test_piano_storico_senza_revisione(self):
+        p = self.piano()
+        lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
+        del p["strategie"]
+        with self.assertRaisesRegex(ValueError, "strategica"):
+            ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura)))
+        p["versione"] = 1
+        self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
+
+    def test_lezione_con_due_fonti(self):
+        base = {"misura": "E45"}
+        riga = "| misura | Rileggere la scala | registri/2026-12-24_02.md · Esempio | Davide 2026-12-24 |"
+        self.assertIn("scala", integra(base, riga)["misura"])
+        self.assertEqual(base["misura"], "E45")
+        for t in (riga.replace("registri/", ""), riga.replace("Davide", "?"), riga+"\n"+riga):
+            with self.assertRaises(ValueError):
+                integra(base, t)
+
+
+if __name__ == "__main__":
+    unittest.main()
