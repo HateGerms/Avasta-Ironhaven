@@ -2,7 +2,7 @@
 
 **Ultimo turno verificato** · 2026-12-24_02 · Pre-dawn del 24 dicembre 2026 · Atlas
 
-[Registro del turno](registri/2026-12-24_02.md) · [Attese](attese.md) · [Stato precedente](fonti/02.md) · [Decisioni della Midnight](fonti/03.md) · [Ultimo registro di Claude](storico/registri/07zzzzzi-stato-24-dicembre-notte.md)
+[Registro del turno](registri/2026-12-24_02.md) · [Attese](attese.md) · [Inventario](allineamenti/inventario.md) · [Registro di Aron](allineamenti/manutenzione.md) · [Stato precedente](fonti/02.md) · [Decisioni della Midnight](fonti/03.md) · [Ultimo registro di Claude](storico/registri/07zzzzzi-stato-24-dicembre-notte.md)
 
 **Priorità** · Rientrare con i due carri. Tutti gli otto sono al sito del relitto, fuori dalla nave. La fonte primaria è sul Brak II. Controllare sul Brak la posizione di Drone163, che i resoconti danno a bordo ma la voce Gear di Gromm colloca ancora dentro la nave. Nessun ritorno a cercare Drone137. Niente offerte di cibo o acqua, né tentativi di comunicare con Drone163. Ustione di Varrik medicata, 40 ore residue sul suo profilo. Nessun altro ferito fra gli undici.
 
@@ -76,7 +76,7 @@
 - **Agli sgoccioli**: 📜 "dense pemmican and dried meat are severely depleted" (Morning del 23); sego, acqua sterile, legna, salnitro, zolfo, salgemma, salamoia, olio da macchina (Afternoon del 20; zolfo, salnitro e salgemma poi riforniti, qui sotto).
 - **Ci sono**: ottone; **310 libbre di calcina di zinco** (📜 "zinc oxide calcine"); **195 libbre di zolfo pulito**; salnitro; il materiale della linea delle munizioni; 300 libbre di salgemma; **sei giare cotte col coperchio**; acido; lanugine di tifa; nichel e cromite; lingotti di nichel-cromo; carne nel Frost; cinghiale salato. **Squadra**: viveri per almeno tre giorni (Drogath quattro giorni dal 22, Nymeris cinque più 60 libbre di carne secca, Varrik sei); due gomene di cavo d'acciaio sul Brak II.
 
-## 5. Costruito dalla sera del 16 (il resto è in `12`)
+## 5. Costruito dalla sera del 16 (vedi [inventario completo](allineamenti/inventario.md))
 **Stazione di ricarica di Roger**; **cella fredda** e **the Frost**; **il Volt**.
 **Per la missione**: razioni di minerali e acqua salata; il richiamo di Roger nel Lexicon col corno di rame; la mappa della nave (zaino di Vera); coperte; **scudi pesanti** di aerogel e piastrelle (Varrik, Drogath, Gromm); bozzelli; barelle e imbracature; ganci e chiodi; lampade; presa multipla e prolunghe; sedici fusibili; kit da campo; bedroll per tutti; medicine; **il Brak II**; due gomene di cavo d'acciaio; due lanterne con otturatore e Light Stone; due pertiche imbottite; **rete zavorrata** (Aeryth) e **quattro legacci** (Nymeris).
 **Dal 21**: forno da ceramica elettrico acceso (passo 16); filo di resistenza nuovo; storta dello zinco; mandrino a tre griffe; primo zinco.
@@ -88,7 +88,7 @@
 **Altro**: il Lexicon; morsa; piani di riscontro; righe; calibri; calibro dei passi; cinque paia di riduttori, attacchi e quattro motori riavvolti; filiera nuova; ciondolo della Mist Stone di Aeryth; Drying House; primo vetro di quarzo; storta di ferro del carbone; il **vecchio laminatoio** di novembre, a motore (📜 "older DC-motor-driven automated rolling mill").
 
 ## 6. Abitanti, Fabbro e Calla
-- **Aron, manutentore in prova** · Direttiva di Davide del 24 dicembre 2026, da attuare dal Noon. Resta valido il Morning già affidato ai mantelli. Julia o chi è sul posto gli delega un intervento concreto per volta. Ruotare le zone e scegliere per primi gli impianti importanti da tempo senza conferma. Usare il nome documentato e il luogo esatto. Rispettare riposo e competenze, coinvolgere uno specialista per le riparazioni complesse. Per il corredo personale, i controlli e il resoconto di ogni Midnight seguire le [attese](attese.md). Distinguere l'incarico dato dall'esito nella cronaca.
+- **Aron, manutentore in prova** · Direttiva di Davide del 24 dicembre 2026, da attuare dal Noon. Resta valido il Morning già affidato ai mantelli. Julia o chi è sul posto gli delega un intervento concreto per volta. Ruotare le zone e scegliere per primi gli impianti importanti da tempo senza conferma. Usare il nome documentato e il luogo esatto. Rispettare riposo e competenze, coinvolgere uno specialista per le riparazioni complesse. Per il corredo personale e il resoconto di ogni Midnight seguire le [attese](attese.md). Per le ispezioni aggiornare il [registro di Aron](allineamenti/manutenzione.md) a ogni turno con la [procedura di manutenzione](strumenti/manutenzione.md). Distinguere l'incarico dato dall'esito nella cronaca.
 - **Deleghe del Morning del 24** (in casella): **Aron** mantelli da neve, **Arzazi** lacci e legna secca, **Kacia** sego (da Julia); **Fabbro** cavo d'acciaio e gru, **Lollino** vasca dello zinco (da Baldrik). Al Pre-dawn dormono.
 - Alla Midnight: Lollino ✅ (chiavistello, poi la culla con Baldrik), Fabbro 🔄 (cavo, esito ❓); Kacia (stanza), Aron (pelli), Arzazi (animali) avvisati al tubo, esiti ❓.
 - All'Evening: Kacia ✅ (sego per Aron, pemmican con Julia, legna o bast d'ibisco da chiedere ad Arzazi), Arzazi (cancelli a Calla se parte ❓), Aron ❓, Lollino ✅ (con Baldrik), Fabbro ✅ (carbone a casa dall'Afternoon).

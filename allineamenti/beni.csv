@@ -1,0 +1,160 @@
+id,settore,bene,fonte,menzione,accesso,critico,condizione
+cairn,Accessi,Sentiero dei cairn,28,?,Scorta,0,Ingresso esterno
+trincea,Accessi,Trincea del cavo di rame,28,?,Scorta,1,Percorso esterno
+fili,Accessi,Fili di allarme,28,2026-12-14_22,Scorta,1,Sul sentiero
+chicane,Accessi,Chicane a V,29,?,Scorta,1,Barriera esterna
+gate1,Accessi,Exterior Gate 1,30,2026-12-19_14,Affiancato,1,Accesso esterno
+spioncino,Accessi,Spioncino del Gate 1,30,?,Aron,0,Presente in mappa
+sally,Accessi,Sally port,30,2026-12-19_14,Affiancato,1,Passaggio
+vedetta,Accessi,Lookout ledge,30,2026-12-16_22,Affiancato,0,Sopra il primo cancello
+gate2,Accessi,Inner Siege Gate 2,31,2026-12-19_14,Affiancato,1,Accesso interno
+contatti,Accessi,Contact switches,93,2026-12-15,Affiancato,1,Ai due cancelli
+campana,Accessi,Campana del Gate 2,31,?,Aron,1,Verificare con il presidio
+campanelli,Accessi,Campanelli e avvisatori,93,2026-12-15,Affiancato,1,Due campanelli di scorta
+luce_gate,Accessi,Lampada del gatehouse apron,31,?,Affiancato,0,Illuminazione
+guardia,Accessi,Gatehouse,31,?,Aron,1,Lato interno
+stanza,Accessi,Strong room,32,?,Riservato,1,Accesso da coordinare con Julia
+stufa,Accessi,Stufa elettrica del gatehouse,92,2026-12-17_06,Riservato,1,Stanza di Drone 43
+chiavistello,Accessi,Chiavistello esterno,2026-12-23_22,?,Riservato,1,Installazione riportata nello stato vivo. Prova da verificare
+promenade,Quartieri,Central promenade,33,?,Aron,0,Piazzale di carico
+sanctum,Quartieri,Ironcrown Sanctum,34,?,Riservato,0,Zone A
+royal,Quartieri,Royal Chamber,34,?,Riservato,0,Zone A
+room1,Quartieri,Elven Rangers' Suite,35,?,Riservato,0,"Zone B, stanza 1"
+room2,Quartieri,Dwarven Engineers' Suite,36,2026-12-19,Riservato,0,"Zone B, stanza 2"
+room3,Quartieri,Human and Allied Quarters,37,2026-12-19,Riservato,0,"Zone B, stanza 3"
+alcove,Quartieri,Guardians' Alcove,38,?,Riservato,0,Zone C
+lampade,Quartieri,Lampade dei quartieri,93,2026-12-15,Affiancato,0,Zone B e D
+acqua,Quartieri,Condensation pools,94,2026-12-07,Aron,1,Fondo della caverna. Controllo visivo degli accessi
+refettorio,Zone D,Refectory table,39,?,Aron,0,Refettorio
+cucina,Zone D,Cucina e Zone D hearth,39,?,Aron,0,Ispezione a riposo
+rast_carne,Zone D,Rastrelliere della carne,39,?,Aron,0,Accanto al focolare
+sala,Zone D,Sala comune,39,2026-12-19,Aron,0,Residential terrace
+strategy,Zone D,Strategy table,39,?,Aron,0,Sala comune
+magazzino,Zone D,Quartermaster stores,40,?,Aron,1,Coordinarsi con Kacia
+scaffali,Zone D,Quartermaster shelves,40,2026-12-17_02,Aron,1,Quattro campate
+medici,Zone D,Medical shelf,40,?,Affiancato,0,Con Kacia
+lavagna,Zone D,Lavagna dei minimi,40,?,Aron,0,Presso Kacia
+pantry,Zone D,Pantry,89,?,Aron,1,Adiacente al Frost
+drying,Zone D,Drying House,89,2026-12-16_06,Aron,1,Presa d'aria e sfiato
+frost,Zone D,The Frost,90,2026-12-19_10,Affiancato,1,"Solo involucro e chiusure, nucleo riservato"
+porta_frost,Zone D,Porta e chiavistello del Frost,90,2026-12-18_22,Aron,1,Porta d'acciaio
+julia,Zone D,Banco di Julia,41,?,Affiancato,0,Con Julia
+reptile,Zone D,Stanza di Reptile,44,2026-12-23_06,Aron,0,"Libera, letto non confermato"
+porta_reptile,Zone D,Porta della stanza di Reptile,44,2026-12-18_06,Aron,0,Montata e provata
+recinto,Zone D,Stone and timber pen,45,2026-12-23_06,Aron,0,Recinto di Calla. Chiusura esterna
+cuoio,Leather workshop,Leather workshop,91,2026-12-19_06,Aron,0,Trenta metri sotto Zone D
+banco_cuoio,Leather workshop,Dry worktable,43,2026-12-17_14,Aron,0,Banco asciutto
+rast_cuoio,Leather workshop,Rastrelliere del cuoio,43,?,Aron,0,Verificare la stabilità
+vasca_cuoio,Leather workshop,Fossa da concia,43,2026-12-19_06,Aron,0,Esito delle pelli da verificare
+lab,Laboratorio,Chemistry laboratory,88,2026-12-21_10,Affiancato,1,"Zone D, con Julia"
+banco_lab,Laboratorio,Banco in pietra,2026-12-23_14,?,Affiancato,0,Banco del laboratorio
+acido,Laboratorio,Camera dell'acido,88,2026-12-18_22,Specialista,1,Solo responsabile del laboratorio
+porta_lab,Laboratorio,Porta d'acciaio del laboratorio,88,2026-12-16_10,Affiancato,0,Con Julia
+piastre,Laboratorio,Due piastre elettriche,88,?,Affiancato,0,Nichrome
+cella,Laboratorio,Cella con vaso poroso,88,?,Sospeso,1,Spenta in attesa di Nymeris
+alambicco,Laboratorio,Alambicco di ceramica,122,2026-12-01,Affiancato,0,Due pezzi
+essiccatoio,Laboratorio,Nicchia con sportello di rame,46,2026-12-22_18,Specialista,0,"Zone D, accesso riservato"
+tubo,Laboratorio,Fallback tube,48,?,Specialista,0,Corda guida
+deposito,Laboratorio,Spark proof magazine vault,94,?,Specialista,1,Accesso riservato
+bunker,Laboratorio,Stone proofing bunker,94,2026-12-23_06,Specialista,1,Accesso riservato
+centrale,Energia,Great power plant,59,2026-12-19_14,Scorta,1,Eastern slope. In funzione nell'ultima verifica
+boiler,Energia,Great Boiler,59,?,Scorta,1,"Centrale grande, con tecnico"
+steam,Energia,Steam main,59,?,Scorta,1,"Centrale grande, con tecnico"
+pompa,Energia,Feed pump,59,2026-12-13_18,Scorta,1,Cinghia di Aron
+turbina,Energia,Great Turbine,59,?,Scorta,1,Centrale grande
+condensatore,Energia,Condensatore,59,?,Scorta,1,Centrale grande
+dynamo,Energia,Great Dynamo,59,?,Scorta,1,Centrale grande
+reostato,Energia,Reostato ad acqua salata,59,?,Scorta,1,Centrale grande
+regolatore,Energia,Heavy centrifugal flyball governor,59,2026-12-14_10,Scorta,1,Tarato
+mark1,Energia,Magma power plant,60,2026-11-18,Scorta,1,Magma adit. Potenza ignota
+linea,Energia,Heavy transmission line,61,?,Scorta,1,Pendio e terrazza
+quadro,Energia,Main switchboard,61,2026-12-19_10,Affiancato,1,"Upper forge terrace, con Baldrik"
+galva,Energia,Galvanometro con scala,61,2026-12-19_10,Affiancato,0,Quadro principale
+aghi,Energia,Strumenti ad ago del quadro,61,2026-12-16,Affiancato,0,Scala da verificare
+mark2,Energia,Mark II Cavern Dynamo,94,2026-12-07,Verifica,1,Ubicazione precisa da verificare
+batterie,Energia,Batterie del Mark II,94,2026-12-07,Verifica,0,Confermare disponibilità
+turbina2,Energia,Seconda turbina,94,2026-11-11,Sospeso,0,Progetto fermo
+arco,Fonderia,Big arc furnace,62,2026-12-22_10,Affiancato,1,Upper forge terrace. Rivestimento ripristinato
+gru,Fonderia,Gantry crane,62,2026-12-07,Affiancato,1,Sostituzione fune e prova da verificare
+letti,Fonderia,Cooling beds,62,?,Affiancato,0,Upper forge terrace
+forge,Fonderia,Electric arc forges,63,2026-12-21_18,Affiancato,1,"Tre registrate, due in un resoconto. Numero da confermare"
+hearth,Fonderia,Main forge hearth,64,2026-12-16_22,Sospeso,0,Nessuna riaccensione
+maglio,Fonderia,Motorized trip hammer,64,?,Affiancato,0,Upper forge terrace
+mantice,Fonderia,Mantice della forgia,64,?,Verifica,0,Verificare lo stato
+ret_zinco,Fonderia,Storta dello zinco,73,2026-12-21_22,Affiancato,0,Upper forge terrace
+ceramica,Fonderia,Forno da ceramica elettrico,87,2026-12-23_06,Affiancato,1,Sei giare cotte
+reverbero,Fonderia,Reverberatory hearth,82,?,Sospeso,0,Vecchia officina
+bloomery,Fonderia,Bloomery,82,?,Sospeso,0,Vecchia officina
+crogiolo,Fonderia,Arc crucible,82,?,Sospeso,0,Vecchia officina
+vuoto,Fonderia,Pompa del vuoto,82,?,Sospeso,0,Tenuta da verificare
+camera,Fonderia,Camera a vuoto,82,?,Sospeso,0,Tenuta da verificare
+galvano,Fonderia,Galvanoplastica,82,?,Sospeso,0,Vecchia officina
+fossa,Fonderia,Fossa con gru da due tonnellate,82,?,Sospeso,0,Vecchia officina
+ret_carbone,Pendio est,Storta di ferro del carbone,73,2026-12-22_22,Scorta,0,"Magma adit, localizzazione da ricontrollare"
+magma,Pendio est,Great Magma Furnace,85,2026-12-22_22,Scorta,1,Eastern slope
+pit,Pendio est,Foundry pits,85,?,Scorta,0,Eastern slope
+sabbia,Pendio est,Letti di sabbia,85,?,Scorta,0,Eastern slope
+frantoio,Pendio est,Stamp mill,85,?,Scorta,1,Eastern slope
+brick,Pendio est,Eastern brick kiln,86,2026-12-17_10,Scorta,0,Vicino al magma adit. Tre mole da verificare
+terra,Upper forge terrace,Upper forge terrace,49,2026-12-23_06,Aron,1,Piano sopraelevato
+skid,Upper forge terrace,Skid way,75,2026-12-20_10,Affiancato,1,Collegamento alla promenade
+argano,Upper forge terrace,Geared capstan winch 8 a 1,75,2026-12-20_10,Affiancato,1,Motore 9
+voce,Upper forge terrace,Acoustic speaking tube,75,2026-12-23_06,Aron,1,Comunicazione con Zone D
+luce_terr,Upper forge terrace,Lampade della terrazza,93,2026-12-15,Affiancato,0,Illuminazione
+tornio,Upper forge terrace,Tornio a vite madre,65,2026-12-22_02,Affiancato,1,Mandrino a quattro griffe
+fresa,Upper forge terrace,Milling machine,66,2026-12-21_18,Affiancato,1,Motore 3
+alesa,Upper forge terrace,Horizontal boring machine,67,?,Affiancato,0,Motore 6
+cesoia,Upper forge terrace,Bench shear,67,?,Affiancato,0,Motore 5
+trafila,Upper forge terrace,Wire drawing bench,67,2026-12-20_06,Affiancato,0,Motore 2
+filiera,Upper forge terrace,Filiera nuova,67,2026-12-20_06,Affiancato,0,Montata sul banco
+laminatoio,Upper forge terrace,Older DC motor driven automated rolling mill,68,2026-12-23_06,Affiancato,1,Confermato in uso
+trapano,Upper forge terrace,Trapano a colonna,69,2026-12-22_06,Affiancato,1,Completato e provato
+pressa,Upper forge terrace,Motorized crank press,70,2026-12-23_06,Affiancato,1,Montaggio in corso al Morning del 23
+caricamento,Upper forge terrace,Banco di caricamento,71,2026-12-23_06,Specialista,0,Accesso riservato
+matrici,Upper forge terrace,Matrici e calibri di produzione,72,2026-12-23_06,Specialista,0,Con Iris
+mola,Upper forge terrace,Motorized grinding stand,74,2026-12-16_06,Affiancato,0,Motore 7
+perforatrice,Upper forge terrace,Deep hole barrel boring rig,77,2026-12-17_06,Verifica,0,Ubicazione ed esito incerti
+quattro,Upper forge terrace,Macchina a quattro canne,81,2026-12-07,Specialista,0,Conferma da rinnovare
+boring,Upper forge terrace,Lathe bed boring machine,81,2026-12-07,Specialista,0,Conferma da rinnovare
+rifling,Upper forge terrace,Mechanical rifling bench,81,2026-12-07,Specialista,0,Conferma da rinnovare
+matrici_old,Upper forge terrace,Matrici storiche,81,2026-12-07,Verifica,0,Distinzione da accertare
+vite,Upper forge terrace,Screw press,81,2026-12-23_06,Affiancato,0,"Julia alla pressa a vite, Morning del 23"
+mantlet,Upper forge terrace,Siege mantlet,84,?,Sospeso,0,Cottura non confermata
+riparo,Upper forge terrace,Heavy ceramic blast shield,84,?,Verifica,0,Possibile coincidenza col mantlet
+mot01,Motori della terrazza,Motore 1,76,?,Verifica,0,Destinazione da verificare
+mot02,Motori della terrazza,Motore 2,76,2026-12-16_10,Affiancato,0,Trafila
+mot03,Motori della terrazza,Motore 3,76,2026-12-16_10,Affiancato,0,Fresatrice
+mot04,Motori della terrazza,Motore 4,76,?,Verifica,0,Destinazione da verificare
+mot05,Motori della terrazza,Motore 5,76,2026-12-16_10,Affiancato,0,Cesoia
+mot06,Motori della terrazza,Motore 6,76,2026-12-16_10,Affiancato,0,Alesatrice
+mot07,Motori della terrazza,Motore 7,76,2026-12-16_10,Affiancato,0,Mola
+mot08,Motori della terrazza,Motore 8,76,2026-12-17_10,Affiancato,0,Prova sul Volt
+mot09,Motori della terrazza,Motore 9,76,2026-12-15_22,Affiancato,0,Argano
+mot10,Motori della terrazza,Motore 10,76,?,Affiancato,0,Scorta provata
+mot11,Motori della terrazza,Motore 11,76,2026-12-22_06,Affiancato,0,Trapano
+mot12,Motori della terrazza,Motore 12,76,2026-12-23_06,Affiancato,0,Pressa
+riavvolti,Motori della terrazza,Quattro motori riavvolti,76,?,Riservato,0,Mech suit di Gundren
+precisione,Banchi della terrazza,Precision assembly bench,78,?,Aron,0,Banco di precisione
+basalto,Banchi della terrazza,Basalt assembly bench,78,?,Aron,0,Banco di basalto
+baldrik,Banchi della terrazza,Baldrik's bench,78,?,Affiancato,0,Con Baldrik
+rack,Banchi della terrazza,Custom wooden armory rack,78,2026-12-17_02,Affiancato,0,Controllo del supporto
+morsa,Banchi della terrazza,Morsa di acciaio,78,2026-12-18_22,Aron,0,Morsa da banco
+piani,Banchi della terrazza,Tre piani di riscontro,78,2026-12-19_06,Affiancato,0,Ultimo esito positivo
+calibri,Banchi della terrazza,Due calibri a corsoio,78,?,Affiancato,0,Strumenti di precisione
+righe,Banchi della terrazza,Righe,78,2026-12-19,Affiancato,0,Strumenti di misura
+passi,Banchi della terrazza,Calibro dei passi,78,2026-12-20,Affiancato,0,Strumento di misura
+maschi,Banchi della terrazza,Maschi e filiere,78,?,Affiancato,0,Tre serie e tre coppie
+micro,Banchi della terrazza,Micrometro a vite,2026-12-23_22,?,Affiancato,0,Accanto ai calibri
+stazione,Banchi della terrazza,Stazione di ricarica e prova,79,2026-12-22_10,Specialista,1,Componenti alieni riservati
+culla,Banchi della terrazza,Culla di acciaio della fonte primaria,2026-12-23_22,?,Specialista,1,Sostegno separato dalla culla delle celle
+banco_43,Banchi della terrazza,Banco di Drone 43,80,2026-12-20,Affiancato,0,Libero
+luna,Banchi della terrazza,Console L.U.N.A.,83,2026-12-23_02,Sospeso,0,Solo conservazione. Progetto fermo
+automa,Banchi della terrazza,Automa MK.1,83,2026-12-13,Sospeso,0,"Equilibrio irrisolto, progetto fermo"
+brak,Trasporto,The Brak,98,2026-12-23_06,Missione,1,Con Gromm. Artefatti riservati
+brak2,Trasporto,The Brak II,99,2026-12-23_06,Missione,1,Con Drogath. Artefatti riservati
+volt,Trasporto,The Volt,97,?,Missione,1,"Unità portatile, componenti riservati"
+fonte,Trasporto,The primary power source,2026-12-23_14,?,Missione,1,Fonte primaria recuperata
+lampade_carro,Trasporto,Quattro lampade in gabbia,97,?,Missione,0,Sul Brak II
+carro,Trasporto,Heavy flanged wheel ore wagon,100,?,Affiancato,0,Con Drogath. Posizione da confermare
+barelle,Trasporto,Barelle della spedizione,111,2026-12-23_06,Missione,0,Sul Brak II
+bozzelli,Trasporto,Bozzelli della spedizione,111,2026-12-23_06,Missione,0,Sul Brak II

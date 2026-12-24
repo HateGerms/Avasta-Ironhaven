@@ -4,7 +4,7 @@ Archivio privato della partita di Ironhaven nel mondo Atlas. Orari di Dublino.
 
 ## Partita
 
-[Stato vivo](stato.md) · [Attese](attese.md) · [Registri dei turni](registri/) · [Schede di gioco](https://avasta-new-god.com/dashboard)
+[Stato vivo](stato.md) · [Attese](attese.md) · [Inventario e mappa](allineamenti/inventario.md) · [Manutenzione di Aron](allineamenti/manutenzione.md) · [Registri dei turni](registri/) · [Schede di gioco](https://avasta-new-god.com/dashboard)
 
 Le schede di gioco prevalgono sui resoconti. In caso di discordanza conservare entrambe le versioni e segnalare la verifica. Il registro più recente prevale sui riepiloghi. Il [primo registro in questo archivio](registri/2026-12-24_02.md) è quello del Pre-dawn del 24 dicembre 2026.
 
@@ -20,7 +20,7 @@ La memoria operativa è il ramo `main` di questo archivio privato. Verificare la
 
 ## Per gestire un turno
 
-1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.
+1. Aprire [stato vivo](stato.md), [attese](attese.md) e il registro indicato in testa allo stato. Usare l'[inventario operativo](allineamenti/inventario.md) e seguire [la manutenzione di Aron](strumenti/manutenzione.md) prima di preparare il nuovo piano. Controllare le eventuali modifiche successive in `allineamenti/`. Le tabelle delle scadenze e dei richiami al narratore sono mantenute soltanto in `attese.md`.
 2. Consultare [direttive](fonti/00.md) e [preferenze](fonti/01.md). Prima di ogni gruppo di ordini rileggere integralmente [lista di controllo](fonti/04.md) e [produzione e deleghe](fonti/11.md). Prima della scelta confrontare [obiettivi e fonti originali](strumenti/README.md#verifica-degli-obiettivi-prima-del-piano). Applicare a ogni personaggio la [revisione strategica](strumenti/README.md#revisione-strategica-obbligatoria) e il [metodo approvato per la qualità degli ordini](strumenti/README.md#qualità-degli-ordini) e verificare il risultato al turno seguente. Per le altre materie usare la tabella sotto.
 3. Applicare la [procedura di salvataggio e ripresa](strumenti/README.md). Il piano per gli ordini successivi è identificato dal turno che ha generato la decisione, come il registro. I piani partono dal primo nuovo giro dopo il passaggio. Le bozze storiche non vanno reinserite sul sito.
 
@@ -47,7 +47,7 @@ Le copie in [fonti](fonti/) conservano le direttive, la storia e i riferimenti p
 | Direttive | [00 · Istruzioni](fonti/00.md) · [01 · Preferenze](fonti/01.md) |
 | Situazione al passaggio | [02 · Stato precedente](fonti/02.md) · [03 · Midnight del 23 e decisioni sul rientro](fonti/03.md) |
 | Ordini | [04 · Controlli, modelli e doti](fonti/04.md) · [11 · Produzione e deleghe](fonti/11.md) |
-| Ironhaven | [05 · Inventario e mappa](fonti/05.md) · [06 · Artefatti](fonti/06.md) · [07 · Scala tecnologica](fonti/07.md) |
+| Ironhaven | [Inventario aggiornato](allineamenti/inventario.md) · [05 · Inventario originale](fonti/05.md) · [06 · Artefatti](fonti/06.md) · [07 · Scala tecnologica](fonti/07.md) |
 | Squadra e missioni | [08 · Personaggi e alleati](fonti/08.md) · [09 · Attese e obiettivi](fonti/09.md) · [10 · Missione nella nave](fonti/10.md) |
 | Controllo dei prompt | [12 · Versioni 09g e 09h](fonti/12.md) · [Script aggiornato](strumenti/check.py) |
 

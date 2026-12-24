@@ -8,6 +8,10 @@ La data di riferimento è quella del **turno risolto** in Atlas, ora di Dublino.
 
 Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../analisi/2026-12-24/README.md). Applicarlo a ogni blocco insieme ai sedici principi del [04](../fonti/04.md) e alle [deleghe del documento 11](../fonti/11.md). Il voto storico e le regole collaudate restano invariati.
 
+### Inventario e manutenzione
+
+Applicare la [procedura di Aron](manutenzione.md) dopo la lettura delle cronache e prima di raccogliere le fonti per il piano. Usare [inventario e mappa correnti](../allineamenti/inventario.md) insieme allo stato, ai registri e agli allineamenti più recenti. Il documento 05 è la fonte storica. L'aggiornamento della manutenzione si svolge nella copia locale verificata, con il registro fattuale del turno in preparazione. Leggere la proposta aggiornata nelle attese. Conservare le altre righe, compresi attrezzi e rapporto di Aron. Una proposta non dimostra una delega eseguita.
+
 ### Verifica degli obiettivi prima del piano
 
 Leggere la richiesta originale, il registro più recente, gli allineamenti, le due tabelle delle attese e le nuove cronache prima di scegliere i personaggi. Partire dai risultati necessari e dai vincoli. Per ogni risultato chiedersi che cosa rischia di rimanere fuori anche se gli undici ordini fossero impeccabili. Verificare anche la disponibilità reale di materiali, attrezzature e persone. Una domanda di Davide o un esempio ipotetico non assegna alcun lavoro.
@@ -126,7 +130,7 @@ Per riprendere il turno attuale acquisire due letture nuove e passarle a `ricari
 
 ## Chiusura
 
-Un solo file per turno in `registri/`. Leggere le versioni correnti di registro, `stato.md` e `attese.md`. Aggiornare assieme i tre documenti, se possibile con un solo commit basato sull'ultima revisione di main e con controllo del commit atteso. In alternativa salvare prima il registro con le variazioni necessarie, poi allineare le due pagine. Controllare la rilettura. Il punteggio storico del Pre-dawn del 24 è già incluso. Non sommarlo di nuovo. Ogni turno successivo aggiunge undici esiti complessivi, con un voto per destinatario anche per un viaggio comune. Non attribuire un voto definitivo senza i resoconti necessari.
+Un solo file per turno in `registri/`. Verificare anche la chiave di manutenzione con `python3 strumenti/manutenzione.py --controlla` e includere i dati aggiornati di Aron e dell’inventario nel salvataggio di chiusura. Leggere le versioni correnti di registro, `stato.md` e `attese.md`. Aggiornare assieme i tre documenti, se possibile con un solo commit basato sull'ultima revisione di main e con controllo del commit atteso. In alternativa salvare prima il registro con le variazioni necessarie, poi allineare le due pagine. Controllare la rilettura. Il punteggio storico del Pre-dawn del 24 è già incluso. Non sommarlo di nuovo. Ogni turno successivo aggiunge undici esiti complessivi, con un voto per destinatario anche per un viaggio comune. Non attribuire un voto definitivo senza i resoconti necessari.
 
 
 Per gli esiti e la revisione giornaliera seguire [la procedura del bilancio](bilancio.md).
