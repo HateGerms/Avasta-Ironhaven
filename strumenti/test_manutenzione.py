@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from manutenzione import (AVVIO, DATI, PRIMO, aggiorna, calendario, dopo, ricostruisci, unici)
+from manutenzione import (AVVIO, DATI, PRIMO, aggiorna, andamento, calendario, dopo, ricostruisci, unici)
 
 
 class Manutenzione(unittest.TestCase):
@@ -24,10 +24,10 @@ class Manutenzione(unittest.TestCase):
         self.pagina = a / "manutenzione.md"
         self.catalogo = []
         for i in range(59, 95):
-            k = {59: "banco_cuoio", 60: "rast_cuoio", 61: "argano", 62: "riservato"}.get(i, f"bene_{i}")
-            self.catalogo.append(dict(zip(DATI, (k, "Cuoio" if i <= 60 else "Officina", k, str(i),
+            k = {59: "tornio", 60: "fresa", 61: "argano", 62: "riservato"}.get(i, f"bene_{i}")
+            self.catalogo.append(dict(zip(DATI, (k, "Lavorazioni" if i <= 60 else "Officina", k, str(i),
                                       "?", "Riservato" if i == 62 else "Aron",
-                                      "1" if i == 61 else "0", "Stato iniziale"))))
+                                      "1" if i == 61 else "0", "Stato iniziale", "Lavorazioni" if i <= 60 else "Officina"))))
         f = io.StringIO()
         out = csv.DictWriter(f, fieldnames=DATI)
         out.writeheader()
@@ -62,39 +62,39 @@ class Manutenzione(unittest.TestCase):
 
     def test_primo_settore_e_copertura(self):
         a = calendario(self.stato(), self.eventi)
-        self.assertEqual({k for k in a if a[k] == AVVIO}, {"banco_cuoio", "rast_cuoio"})
+        self.assertEqual({k for k in a if a[k] == AVVIO}, {"tornio", "fresa"})
         self.assertNotIn("riservato", a)
         self.assertEqual(len(a), 35)
         self.assertEqual(a["argano"], date(2026, 12, 25))
 
     def test_menzione_delega_e_ispezione_sono_distinte(self):
-        self.giro("06", citati=["banco_cuoio"])
-        self.giro("10", incarichi=["banco_cuoio", "rast_cuoio"])
-        self.assertEqual(self.stato()["banco_cuoio"]["menzione"], "2026-12-24_06")
-        self.assertFalse(self.stato()["banco_cuoio"]["controllo"])
-        self.giro("14", citati=["banco_cuoio"], ispezioni={"banco_cuoio": "Il banco è stabile"})
-        self.giro("18", citati=["banco_cuoio"])
+        self.giro("06", citati=["tornio"])
+        self.giro("10", incarichi=["tornio", "fresa"])
+        self.assertEqual(self.stato()["tornio"]["menzione"], "2026-12-24_06")
+        self.assertFalse(self.stato()["tornio"]["controllo"])
+        self.giro("14", citati=["tornio"], ispezioni={"tornio": "Il tornio è stabile"})
+        self.giro("18", citati=["tornio"])
         s = self.stato()
-        self.assertEqual(s["banco_cuoio"]["menzione"], "2026-12-24_18")
-        self.assertEqual(s["banco_cuoio"]["controllo"], "2026-12-24_14")
-        self.assertFalse(s["rast_cuoio"]["controllo"])
-        self.assertTrue(s["rast_cuoio"]["incarico"])
-        self.assertGreater(calendario(s, self.eventi)["banco_cuoio"], AVVIO)
-        self.giro("22", rapporto="parziale", nota="Rastrelliere ancora da verificare")
-        self.assertEqual(calendario(self.stato(), self.eventi)["rast_cuoio"], date(2026, 12, 25))
+        self.assertEqual(s["tornio"]["menzione"], "2026-12-24_18")
+        self.assertEqual(s["tornio"]["controllo"], "2026-12-24_14")
+        self.assertFalse(s["fresa"]["controllo"])
+        self.assertTrue(s["fresa"]["incarico"])
+        self.assertGreater(calendario(s, self.eventi)["tornio"], AVVIO)
+        self.giro("22", rapporto="parziale", nota="Fresatrice ancora da verificare")
+        self.assertEqual(calendario(self.stato(), self.eventi)["fresa"], date(2026, 12, 25))
         self.assertEqual(aggiorna(self.root, controlla=True), self.pagina.read_text(encoding="utf-8"))
 
     def test_mancata_risposta(self):
         self.giro("06")
-        self.giro("10", incarichi=["banco_cuoio"])
+        self.giro("10", incarichi=["tornio"])
         self.giro("14")
         self.giro("18")
         with self.assertRaises(ValueError):
             self.giro("22")
         self.eventi.pop()
         self.giro("22", rapporto="assente", nota="Nessuna risposta nel resoconto")
-        self.assertTrue(self.stato()["banco_cuoio"]["incarico"])
-        self.assertEqual(self.stato()["banco_cuoio"]["condizione"], "Stato iniziale")
+        self.assertTrue(self.stato()["tornio"]["incarico"])
+        self.assertEqual(self.stato()["tornio"]["condizione"], "Stato iniziale")
 
     def test_guasto_urgente_e_chiusura_esplicita(self):
         self.giro("06", citati=["bene_90"], guasti={"bene_90": "Un supporto allentato"})
@@ -116,9 +116,9 @@ class Manutenzione(unittest.TestCase):
 
     def test_ispezione_senza_riscontro(self):
         self.giro("06")
-        self.giro("10", incarichi=["banco_cuoio"])
-        e = self.evento("14", citati=["banco_cuoio"], ispezioni={"banco_cuoio": "Il banco è stabile"})
-        (self.registri / (e["turno"]+".md")).write_text(e["turno"] + "\nAron deve controllare il banco.")
+        self.giro("10", incarichi=["tornio"])
+        e = self.evento("14", citati=["tornio"], ispezioni={"tornio": "Il tornio è stabile"})
+        (self.registri / (e["turno"]+".md")).write_text(e["turno"] + "\nAron deve controllare il tornio.")
         with self.assertRaisesRegex(ValueError, "riscontro"):
             aggiorna(self.root, e)
 
@@ -131,13 +131,14 @@ class Manutenzione(unittest.TestCase):
             json.loads('{"turno":1,"turno":2}', object_pairs_hook=unici)
 
     def test_bene_nuovo_e_spostamento(self):
-        nuovo = dict(bene="Carrello", settore="Officina", accesso="Aron", critico="0", condizione="Pronto")
-        self.giro("06", nuovi={"carrello": nuovo}, citati=["carrello"])
-        self.giro("10", citati=["carrello"], spostati={"carrello": "Cuoio"})
-        self.assertEqual(self.stato()["carrello"]["settore"], "Cuoio")
-        self.assertIn("carrello", calendario(self.stato(), self.eventi))
-        self.giro("14", accessi={"carrello": "Missione"}, nota="Partito con la squadra")
-        self.assertNotIn("carrello", calendario(self.stato(), self.eventi))
+        nuovo = dict(bene="Compressore", settore="Officina", postazione="Officina", accesso="Aron", critico="0", condizione="Pronto")
+        self.giro("06", nuovi={"compressore": nuovo}, citati=["compressore"])
+        self.giro("10", citati=["compressore"], spostati={"compressore": "Lavorazioni"},
+                  postazioni={"compressore": "Lavorazioni"}, nota="Macchina trasferita")
+        self.assertEqual(self.stato()["compressore"]["settore"], "Lavorazioni")
+        self.assertIn("compressore", calendario(self.stato(), self.eventi))
+        self.giro("14", accessi={"compressore": "Missione"}, nota="Partito con la squadra")
+        self.assertNotIn("compressore", calendario(self.stato(), self.eventi))
 
     def test_stato_e_vista_non_allineati(self):
         (self.root / "stato.md").write_text("**Ultimo turno verificato** · 2026-12-24_06")
@@ -151,10 +152,10 @@ class Manutenzione(unittest.TestCase):
 
     def test_richiamo_unico_e_localizzato(self):
         p = self.root / "attese.md"
-        self.assertIn("banco_cuoio", p.read_text())
+        self.assertIn("tornio", p.read_text())
         self.giro("06")
-        self.giro("10", citati=["banco_cuoio"], ispezioni={"banco_cuoio": "Il banco è stabile"})
-        self.assertIn("Ultima verifica 24/12/26 · 10 in Cuoio.", p.read_text())
+        self.giro("10", citati=["tornio"], ispezioni={"tornio": "Il tornio è stabile"})
+        self.assertIn("Ultima verifica 24/12/26 · 10 in Lavorazioni.", p.read_text())
         self.assertTrue(p.read_text().startswith("Prima\n"))
         self.assertTrue(p.read_text().endswith("\nDopo\n"))
         p.write_text(p.read_text() * 2)
@@ -168,16 +169,72 @@ class Manutenzione(unittest.TestCase):
             for h in ("06", "10", "14", "18", "22"):
                 e = {"turno": f"2026-12-{d}_{h}"}
                 if h == "10":
-                    e["incarichi"] = ["banco_cuoio", "rast_cuoio"]
+                    e["incarichi"] = ["tornio", "fresa"]
                 if h == "22":
                     e.update(rapporto="assente", nota="Da verificare sul posto")
                 self.eventi.append(e)
             if d == "24":
                 self.eventi.append({"turno": "2026-12-25_02"})
         b = self.stato()
-        self.assertEqual(b["banco_cuoio"]["tentativi"], 2)
-        self.assertFalse(b["banco_cuoio"]["controllo"])
+        self.assertEqual(b["tornio"]["tentativi"], 2)
+        self.assertFalse(b["tornio"]["controllo"])
         self.assertEqual(calendario(b, self.eventi)["argano"], date(2026, 12, 26))
+
+    def test_carico_da_due_a_tre_riapertura(self):
+        richiesti = ["tornio", "fresa"]
+        self.giro("06")
+        self.giro("10", incarichi=richiesti)
+        self.giro("14", citati=richiesti, ispezioni={k: "Macchina in ordine" for k in richiesti})
+        self.giro("18")
+        self.assertEqual(andamento(self.eventi)[0], 2)
+        self.giro("22", rapporto="ricevuto", nota="Verificate entrambe le macchine")
+        a = calendario(self.stato(), self.eventi)
+        self.assertEqual(len([k for k in a if a[k] == date(2026, 12, 25)]), 3)
+        vista = aggiorna(self.root, controlla=True)
+        self.assertIn("Riscontri **2/2**", vista)
+        self.assertIn("Limite 2 → 3", vista)
+        self.assertEqual(aggiorna(self.root, self.eventi[-1]), vista)
+
+    def test_carico_con_parziali_e_controlli_spontanei(self):
+        eventi = []
+        for i, (n, v, esito, limite) in enumerate((
+            (2, 2, "ricevuto", 3), (3, 3, "ricevuto", 4), (4, 2, "parziale", 2),
+            (2, 0, "assente", 2), (2, 0, "rinviato", 2), (2, 1, "ricevuto", 1),
+            (1, 0, "parziale", 1), (1, 1, "ricevuto", 2), (1, 1, "ricevuto", 2)
+        )):
+            d = "2027-01-" + str(i+10)
+            ids = [f"m{j}" for j in range(n)]
+            ispezioni = dict.fromkeys(ids[:v] + ["extra"], "Macchina in ordine")
+            eventi.extend([dict(turno=d+"_10", incarichi=ids),
+                           dict(turno=d+"_14", incarichi=ids, citati=ids),
+                           dict(turno=d+"_18", ispezioni=ispezioni),
+                           dict(turno=d+"_22", rapporto=esito, ispezioni=ispezioni)])
+            carico, esiti = andamento(eventi)
+            self.assertEqual(carico, limite)
+            self.assertEqual(esiti[-1]["extra"], ["extra"])
+            self.assertEqual(len(esiti[-1]["confermati"]), v)
+            self.assertEqual(len(esiti[-1]["richiesti"]), n)
+
+    def test_solo_macchine_e_una_postazione(self):
+        self.catalogo[-1]["postazione"] = "-"
+        self.catalogo[-2]["postazione"] = "Altra postazione"
+        b = self.stato()
+        proposte = calendario(b, self.eventi)
+        self.assertNotIn("bene_94", proposte)
+        for d in set(proposte.values()):
+            self.assertEqual(len({b[k]["postazione"] for k, g in proposte.items() if g == d}), 1)
+        self.evento("06", citati=["bene_94"])
+        self.evento("10", incarichi=["bene_94"])
+        with self.assertRaisesRegex(ValueError, "Solo macchinari"):
+            self.stato()
+
+    def test_componente_nuovo_e_macchina_senza_sede(self):
+        dado = dict(bene="Dado", settore="Officina", accesso="Aron", critico="0", condizione="Pronto")
+        self.giro("06", nuovi={"dado": dado}, citati=["dado"])
+        self.giro("10", spostati={"tornio": "Altro"}, citati=["tornio"])
+        a = calendario(self.stato(), self.eventi)
+        self.assertNotIn("dado", a)
+        self.assertNotIn("tornio", a)
 
     def test_cambio_danno(self):
         self.assertEqual(dopo("2026-12-31_22"), "2027-01-01_02")

@@ -10,7 +10,7 @@ Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../a
 
 ### Inventario e manutenzione
 
-Applicare la [procedura di Aron](manutenzione.md) dopo la lettura delle cronache e prima di raccogliere le fonti per il piano. Usare [inventario e mappa correnti](../allineamenti/inventario.md) insieme allo stato, ai registri e agli allineamenti più recenti. Il documento 05 è la fonte storica. L'aggiornamento della manutenzione si svolge nella copia locale verificata, con il registro fattuale del turno in preparazione. Leggere la proposta aggiornata nelle attese. Conservare le altre righe, compresi attrezzi e rapporto di Aron. Una proposta non dimostra una delega eseguita.
+Applicare la [procedura di Aron](manutenzione.md) dopo la lettura delle cronache e prima di raccogliere le fonti per il piano. Usare [inventario e mappa correnti](../allineamenti/inventario.md) insieme allo stato, ai registri e agli allineamenti più recenti. Il documento 05 è la fonte storica. L'aggiornamento della manutenzione si svolge nella copia locale verificata, con il registro fattuale del turno in preparazione. Per Aron applicare la proposta aggiornata nelle attese. Una postazione al giorno, solo macchinari interi e un esito per macchina. Alla Midnight registrare la copertura e il nuovo limite. Conservare le altre righe, compresi attrezzi e rapporto di Aron. Una proposta non dimostra una delega eseguita.
 
 ### Verifica degli obiettivi prima del piano
 
