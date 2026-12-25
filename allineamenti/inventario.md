@@ -102,7 +102,7 @@ Grande caverna dentro un vulcano, zona **Volcanic Mouth**, angolo sud-est (🎭 
 | **Banco di caricamento** (misurino fisso, pressa a C, punzone e incudine degli inneschi, matrice di piantaggio) | upper forge terrace | Inneschi e cartucce | ✅ Evening del 20 (Julia e Lollino); cinquanta inneschi caricati e provati, 120 coppette riempite al Noon del 23. Ancora umide nell’Afternoon, esito finale da verificare | Bossoli, sabot |
 | **Matrici e calibri dei bossoli e dei penetratori** | upper forge terrace | Pezzi uguali | ✅ tre matrici da 14,50 mm coi calibri, punzone e matrice delle coppette, punzone e due matrici di stiratura (Iris); 36 penetratori di tungsteno. Nell’Afternoon del 23 Iris ha completato lo stampo del fondello e la contropunta | — |
 | **Storta di ferro del carbone** | magma adit, 450 metri a est-sud-est | Carbone di legna | ✅ Seconda carica rimossa dal calore al Noon del 23, carbone portato a casa da Fabbro nell’Afternoon come riferito all’Evening. Storta vuota | Verificare la scorta macinata effettiva prima del prossimo uso |
-| **Storta dello zinco** | upper forge terrace | Zinco dalla calcina | Primo zinco, circa 24 libbre alla Midnight del 21. Al 24 restano documentate 310 libbre di calcina. Zinco metallico esaurito secondo le scorte | Vasca rivestita e provata ad acqua |
+| **Storta dello zinco** | upper forge terrace | Zinco dalla calcina | Primo zinco, circa 24 libbre alla Midnight del 21. Calcina pronta da un lotto di 310 libbre di sfalerite, resa ignota. Zinco metallico esaurito secondo le scorte | Vasca rivestita e provata ad acqua |
 | **Vasca dello zinco** | upper forge terrace | Linea delle munizioni | Telaio di tavole rinforzato, Baldrik e Lollino al Morning del 24. Nuova lamiera prodotta e posata al Noon del 24 | Seconda prova ad acqua riuscita dopo due riparazioni. Giunti asciutti e sostegni rinforzati al 24 Afternoon |
 | 📜 **"motorized grinding stand"** | upper forge terrace | Mola d'allumina da 30 cm sul cavalletto di Iris, motore 7 | ✅ in uso dal Morning del 16 | Altre tre mole nel forno di Aron |
 | **skid way** con 📜 "the 8:1 geared capstan winch"; acoustic speaking tube | bordo della terrazza | Carichi fra terrazza e promenade, anche il carro; ordini a voce a Kacia | ✅ motore 9 all'argano (Midnight del 15) | — |
@@ -161,9 +161,11 @@ Grande caverna dentro un vulcano, zona **Volcanic Mouth**, angolo sud-est (🎭 
 - I **pezzi della nave** vanno tutti a Baldrik (a gruppi, nei turni di sonno): `13b` e `23`, paragrafo 7.
 
 ## 3. Scorte
+
+**Precisazione del 25 dicembre 2026, Dublino.** Nella cronaca di Baldrik del Morning del 23, Fabbro indica 310 libbre per il lotto iniziale di sfalerite trasformato in calcina. I riepiloghi precedenti attribuivano quel peso alla calcina. Il peso ottenuto e la quantità rimasta sono ignoti. Il carbone è rientrato in parte macinato e Fabbro ne ha usato per il piombo al Morning del 24. Iris segnala poco acciaio all’[Afternoon del 25](../registri/2026-12-25_14.md).
 Le quantità correnti sono nello [stato vivo, §4](../stato.md) e nelle [attese](../attese.md). Restano quattro campate di scaffali, la lavagna dei minimi di Kacia, la Drying House e la dispensa nella strong room del gatehouse. La tabella del 7 dicembre è in `12c`.
 
-- **Aggiornamento al 24 dicembre.** Carbone di nuovo a casa, parte già macinata. Restano documentate 310 libbre di calcina di zinco, 195 libbre di zolfo pulito, 300 libbre di salgemma e sei giare cotte con coperchio. Ottone e salnitro presenti.
+- **Aggiornamento al 24 dicembre.** Carbone di nuovo a casa, parte già macinata. Restano documentate calcina di zinco, 195 libbre di zolfo pulito, 300 libbre di salgemma e sei giare cotte con coperchio. Ottone e salnitro presenti.
 - **Da reintegrare o verificare.** Ipoclorito e potassa esauriti al Noon del 23. Restano da verificare il saldo di viveri dopo il nuovo pemmican, le pelli, il sego, l'olio da macchina e la legna. Non convertire le risorse individuate in scorte disponibili.
 
 ## 4. Risorse e segni di gesso (dove scavare)

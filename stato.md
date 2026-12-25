@@ -10,6 +10,8 @@
 
 **Bilancio** · Afternoon incluso una volta, 8 pieni e 3 con difetto. Totale 846 pieni su 962.
 
+**Dal prossimo piano** · 25 dicembre 2026, Dublino, dopo l’Afternoon. Davide affida la gestione delle [priorità dopo il rientro](allineamenti/obiettivi.md#priorità-dopo-il-rientro) a ChatGPT entro il mandato. Dopo i riscontri dell’Evening far avanzare in parallelo centrale sul Brak II, fonderia con priorità a zinco e acciaio da utensili e lavori di precisione già aperti. Prevenire carenze e accorpare i passaggi compatibili. Varrik riprende gli impianti a guarigione confermata. Nessuna rettifica dell’Evening.
+
 ## Posizioni e rientro
 
 **Nyx** · A Zone D, ha separato i fasci asciutti di ibisco a file di cinque. Otre pieno. Totale dei fasci non narrato.
@@ -49,7 +51,7 @@ Il Frost è la cella frigorifera per carne e altri deperibili accanto alla dispe
 - **Esaurite secondo l’ultimo riscontro.** Cordame, cappucci di pelliccia, lamiera di piombo, tondini di ferro avanzati, bauxite fine, grafite, calcare e calcite, zinco in metallo. Dal Noon del 23 anche ipoclorito e potassa. Argento da verificare. Cella spenta e integra con salamoia a livello secondo Nymeris.
 - **Scarse alla Midnight secondo Kacia.** Pelli conciate, cuoio, giare di scorta col coperchio, bende pulite di bast e legna secca stagionata. Alcune indicate prima come esaurite. Nessun rifornimento quantificato. Nymeris ha riservato materiale per Varrik dai kit, distinto dal laboratorio. Verificare anche pemmican, carne secca, sego, acqua sterile, salamoia e olio da macchina.
 - **Rifornite.** Carbone di nuovo a casa dall'Afternoon del 23 grazie a Fabbro. Verificare la disponibilità in polvere. Zolfo, salnitro e salgemma sono stati riforniti dopo la segnalazione del 20.
-- **Ultime disponibilità documentate, da ricontrollare** · ottone; **310 libbre di calcina di zinco** (📜 "zinc oxide calcine"); **195 libbre di zolfo pulito**; salnitro; il materiale della linea delle munizioni; 300 libbre di salgemma; **sei giare cotte col coperchio**; acido; lanugine di tifa; nichel e cromite; lingotti di nichel-cromo; carne nel Frost; cinghiale salato. **Squadra**: precedente stima di viveri per almeno tre giorni, ora durata ignota per Nyx (Drogath quattro giorni dal 22, Nymeris cinque più 60 libbre di carne secca, Varrik sei); due gomene di cavo d'acciaio sul Brak II.
+- **Ultime disponibilità documentate, da ricontrollare** · ottone; **calcina di zinco da un lotto di 310 libbre di sfalerite** (resa e residuo ignoti, [cronaca di Baldrik](allineamenti/inventario.md#3-scorte)); **195 libbre di zolfo pulito**; salnitro; il materiale della linea delle munizioni; 300 libbre di salgemma; **sei giare cotte col coperchio**; acido; lanugine di tifa; nichel e cromite; lingotti di nichel-cromo; carne nel Frost; cinghiale salato. **Squadra**: precedente stima di viveri per almeno tre giorni, ora durata ignota per Nyx (Drogath quattro giorni dal 22, Nymeris cinque più 60 libbre di carne secca, Varrik sei); due gomene di cavo d'acciaio sul Brak II.
 
 Le quantità e le diciture originali di Kacia sono nella [scheda storica delle scorte](storico/riordino-2026-12-24/stato.md#L81-L85).
 
