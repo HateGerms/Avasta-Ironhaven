@@ -4,6 +4,8 @@
 
 **Ultimo turno verificato** · [2026-12-24_10](../registri/2026-12-24_10.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).
 
+**Riscontro [Morning del 25 dicembre](../registri/2026-12-25_06.md)** · Tutti a Ironhaven. Casi e sabot custoditi da Iris. Culla disponibile, fonte spenta sulla promenade. Priorità al trasferimento del bottino del primo Brak a Baldrik e allo studio esterno della fonte. Il Volt discordante ferma le consegne del Brak II. Aron ha ricevuto il primo lotto di utensili e attende i due cacciaviti. Le scelte riservate e i progetti sospesi restano in attesa.
+
 ## Percorso di sviluppo
 
 Sviluppare Ironhaven fino a rendere autonome raccolta, scavo, fusione ed esplorazione. Dare priorità agli impianti che fanno risparmiare turni. Lavorare in parallelo sulle diverse discipline. I numeri sotto appartengono al documento 25, distinti dai passi della scala.

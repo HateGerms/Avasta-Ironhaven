@@ -1,20 +1,20 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-25_02 · Pre-dawn del 25 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-25_06 · Morning del 25 dicembre 2026 · Atlas
 
-[Registro del turno](registri/2026-12-25_02.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
+[Registro del turno](registri/2026-12-25_06.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Al Morning verificare custodia del Volt, consegna ad Aron, pelli, tela, viveri e medicazioni. Proseguire la linea, tenere separati i due scarti. Dal Noon studio della fonte spenta e scarico del Brak nel Gear di Baldrik. Chiarire la custodia del Volt prima di consegnare a Iris le lamiere e a Baldrik il Brak II con la fonte.
+**Priorità** · Al Noon scaricare il Brak nel Gear di Baldrik e iniziare lo studio esterno della fonte spenta. Il Volt e le quattro lampade restano discordanti. Rinviare consegna lamiere e Brak II. Chiudere attese di cucina, pelli, medicazioni, cacciaviti e verifiche di Aron.
 
-**Prossimo turno** · Morning del 25 dicembre alle 06 di Dublino. Undici prime caselle conformi alla riserva della Midnight. [Piano](piani/2026-12-25_02.json) e [verifiche](piani/2026-12-25_02.verifiche.json). Bilancio di sei turni dopo il Morning.
+**Prossimo turno** · Noon del 25 dicembre alle 10 di Dublino. Giro Morning in corso.
 
-**Bilancio** · Pre-dawn incluso una volta, 11 pieni. **822 pieni su 929**. Due letture Gear, 421 voci. Una stecca di gesso di Nyx risulta parzialmente usata.
+**Bilancio** · 8 pieni e 3 con difetto, da includere alla chiusura. Base 822 pieni su 929.
 
 ## Posizioni e rientro
 
-**Nyx** · Rientro concluso all’Evening, identificato da Aeryth e ammesso da Arzazi. Healthy. Ha recuperato il sonno alla Midnight, fatica attenuata. Al Pre-dawn ha selezionato i pacchi sani di pemmican e carne secca in file da cinque, segnando quelli sospetti. Totali ignoti. Al Morning rabbocco e sonno diurno. Nessuna ricerca di Reptile.
+**Nyx** · Otre pieno e sonno fino a mezzogiorno confermati dopo aver separato i pacchi sani in dispensa al Pre-dawn. Nessuna ricerca di Reptile.
 
-**Volcanic Mouth** · Tutti a Ironhaven. Dieci Healthy. Varrik ha dormito con medicazione asciutta e 16 ore di recupero residue. Dieci a riposo nei quartieri, Nyx in dispensa. Aeryth conferma chiavistello e fermo esterni inseriti. Nymeris riferisce medicazioni asciutte e raccolte in cima allo zaino, Gear invariato. Gromm e Drogath hanno sganciato le imbracature. Carri fermi sulla Central Promenade, con carico legato e fonte spenta. Brak nel Gear di Gromm, Brak II fuori Gear. Baldrik ha segnato il passaggio. Baldrik e Drogath riportano Volt e lampade sul carro, la scheda di Varrik li mantiene. Verificare a vista al Morning e sospendere i passaggi del secondo carro finché persiste la discordanza. Ray Gun destinato a Gundren ancora su Drogath. Nessuno sfinimento segnalato.
+**Volcanic Mouth** · Tutti a Ironhaven. Dieci Healthy e Varrik in Room 2, ustione medicata con 12 ore residue. Nyx in Room 3 dopo acqua e sonno. Aeryth al gatehouse, allarmi funzionanti e stanza chiusa e silenziosa. Vera in Drying House, Iris e Baldrik in terrazza, Julia al telaio, Drogath alla cucina, Nymeris al laboratorio, Gromm alla promenade, Durin alle giare. Corsia libera, Brak e Brak II fermi, fonte spenta. La cronaca di Varrik colloca il Volt e quattro lampade sul Brak II, il Gear di Varrik le riporta. Nessuna seconda unità. Brak nel Gear di Gromm, Brak II fuori Gear. Sospesi i trasferimenti legati al Brak II.
 
 - Davide, 23 dicembre alle 22:53 e 22:54. Rientro immediato. Curare Drone163 e portarlo a casa. La ricerca nella nave, il corridoio est e i colloqui con lui sono chiusi. Conservare la strong room del gatehouse come indicato nelle [attese](attese.md). Stufa, letto, coperte, dotazione di acqua salata e razioni minerali, chiavistello esterno provato. Rispettare il divieto di offerte e dialogo.
 - **Due Repel Stones riservate** 🗣 (notte fra il 23 e il 24 dic: "Teniamone due per un altro progetto."): le due nello zaino di Durin; non vanno sotto i carretti. Quale progetto ❓, lo dice Davide.
@@ -52,10 +52,17 @@ Le quantità e le diciture originali di Kacia sono nella [scheda storica delle s
 
 ## Aggiornamenti tra due turni
 
-- **Vera e Gundren Ironskin** · Presente a Ironhaven come confermato da Davide alle 20:31. Alla [Midnight del 24](registri/2026-12-24_22.md) Vera gli ha spiegato la mappa, consegnato l’originale piegato e augurato buona fortuna. Mappa assente dal Gear. Non sono espliciti tutti i dettagli o la prova di orientamento. Consegna chiusa. Vera lo ha visto uscire dai cancelli. Alleato assente fino a nuovo riscontro. Nessuna nuova missione.
+- **Vera e Gundren Ironskin** · Presente a Ironhaven come confermato da Davide alle 20:31. Alla [Midnight del 24](registri/2026-12-24_22.md) Vera gli ha spiegato la mappa, consegnato l’originale piegato e augurato buona fortuna. Mappa assente dal Gear. Non sono espliciti tutti i dettagli o la prova di orientamento. Consegna chiusa. Vera lo ha visto uscire dai cancelli. Baldrik lo ha rivisto al Morning alla stazione di ricarica, poi verso il gatehouse. Posizione finale incerta. Nessuna nuova missione.
 
 - **Davide, 24 dicembre 2026 · Missione di Nyx**. [Rettifica del Noon](piani/rettifiche/2026-12-24_06_nyx.json) eseguita. La ricerca a Cliffs Foot non ha localizzato Reptile. Solo in caso di incontro Nyx gli dirà che Varrik è ferito e gli chiederà di accompagnarlo a Ironhaven. Nessuna delega a Reptile assente.
 
 - **Davide, 24 dicembre 2026 · Rientro di Nyx**. «Facciamo.tornare casa Nyx». [Rettifica](piani/rettifiche/2026-12-24_10_rientro_nyx.json) eseguita al posto del sonno. Confine superato, ingresso confermato all’Evening del 24, rientro chiuso.
 
 Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore, con fonte e data. Le scadenze restano nelle [attese](attese.md). Il [registro](registri/) conserva la cronologia. Per le direttive precedenti al rientro consultare la [copia storica del 24 dicembre](storico/riordino-2026-12-24/README.md).
+
+### Riscontri Morning del 25 dicembre
+
+- 64 bossoli già noti ricontati, scarti separati. Scatola dei sabot chiusa.
+- Chiavi, martello e lima consegnati ad Aron. Due cacciaviti provati sul banco di Baldrik. Riga ancora da fare. Giare con crepe segnate e coperchi divisi, verificare asciugatura.
+- Tela tre palmi, filato quasi esaurito. Quali pelli siano pronte resta da chiarire. Carne sfusa scarsa, strisce ancora umide, sego in raffreddamento e pemmican nei contenitori. Legna secca separata dalla umida. Scorte mediche smistate e riserva Varrik a parte. Totali mancanti.
+- Gundren visto da Baldrik usare la stazione per i due Ray Gun e avviarsi al gatehouse. Posizione finale da verificare. Nessuna delega o consegna prevista. Reptile e Roger non risultano rientrati.

@@ -7,18 +7,18 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-25_02](../registri/2026-12-25_02.md)
+**Ultimo turno verificato** · [2026-12-25_06](../registri/2026-12-25_06.md)
 
-Aggiornamenti del turno · 6, 19, 20
+Aggiornamenti del turno · 6, 19, 20, 21.2, 21.6
 
 ### Ultimi risultati sui passi da 1 a 20
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Nyx ha selezionato i pacchi di pemmican e carne secca in dispensa senza aprirli, segnato i sospetti col gesso e messo i sani in file da cinque. Totali ancora ignoti. [2026-12-25_02](../registri/2026-12-25_02.md)
-- **19** · 🔄 in corso · Iris ha chiuso e lasciato sul banco la scatola foderata con dieci sabot conformi e due fuori misura in scomparti separati. [2026-12-25_02](../registri/2026-12-25_02.md)
-- **20** · 🔄 in corso · Baldrik ha segnato il passaggio sulla promenade. Fonte spenta e carico fissato al Brak II. Baldrik e Drogath vi citano il Volt e le lampade, tuttora nel Gear di Varrik. [2026-12-25_02](../registri/2026-12-25_02.md)
+- **6** · 🔄 in corso · Vera e Kacia confermano poca carne secca sfusa, pemmican nei contenitori e sego a raffreddare. Strisce ancora umide girate e distanziate. Totali non riportati. [2026-12-25_06](../registri/2026-12-25_06.md)
+- **19** · 🔄 in corso · Iris ha riconfermato i 64 bossoli validi in sei file da dieci più quattro, con scarti separati e scatola dei sabot chiusa sul banco. [2026-12-25_06](../registri/2026-12-25_06.md)
+- **20** · 🔄 in corso · Gromm ha liberato la corsia della promenade, carri fermi. La cronaca di Varrik attribuisce Volt e quattro lampade al Brak II, il suo Gear li mantiene. Fonte spenta e trasferimenti del secondo carro in attesa. [2026-12-25_06](../registri/2026-12-25_06.md)
 
 ### 21. Aron's maintenance toolbox
 
@@ -35,8 +35,8 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 | Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
 |---|---|---|---|---|---|
 | 21.1 Chiavi su misura, martello e lima con manici | Serraggi e finitura | ✅ pronto · Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare. [2026-12-24_22](../registri/2026-12-24_22.md) | Esaminati da Aron in Afternoon, idoneità incerta | Baldrik · Da subito sugli esemplari liberi | Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi |
-| 21.6 Consegna del lotto di chiavi, martello e lima | Rendere disponibili ad Aron i tre tipi già provati senza attendere la cassetta | ⏳ da fare | Banco della terrazza, Durin alla Midnight del 24. Pinze già con Aron secondo Baldrik · 21.1 | Durin · Preparare al Pre-dawn e consegnare al primo risveglio utile di Aron | Aron riceve il lotto provato e lo ripone con le pinze |
-| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | 🔄 in corso · Baldrik ha consegnato le pinze ad Aron che le ha riposte in Zone D. Mancano cacciaviti e riga. [2026-12-24_22](../registri/2026-12-24_22.md) | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
+| 21.6 Consegna del lotto di chiavi, martello e lima | Rendere disponibili ad Aron i tre tipi già provati senza attendere la cassetta | ✅ pronto · Durin ha consegnato ad Aron chiavi, martello e lima da tenere accanto alle pinze. Julia conferma la consegna. [2026-12-25_06](../registri/2026-12-25_06.md) | Banco della terrazza, Durin alla Midnight del 24. Pinze già con Aron secondo Baldrik · 21.1 | Durin · Preparare al Pre-dawn e consegnare al primo risveglio utile di Aron | Aron riceve il lotto provato e lo ripone con le pinze |
+| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | 🔄 in corso · Baldrik e Lollino hanno finito e provato due cacciaviti con manici. Sono sul banco di Baldrik. Riga ancora mancante. [2026-12-25_06](../registri/2026-12-25_06.md) | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
 | 21.3 Lesina con manico e aghi di acciaio | Cuciture del cuoio | ⏳ da fare | Mancanti secondo Aron, cuoio finito | Baldrik · Quando disponibili ritaglio di cuoio e filo | Foro pulito e punti regolari su ritaglio |
 | 21.4 Spazzola, oliatore e cassetta leggera con manico | Pulizia, lubrificazione e custodia | ⏳ da fare | Spazzola e oliatore mancanti, verificare contenitore e materiali | Baldrik · Con dotazioni confermate prima di assemblare | Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico |
 | 21.5 Corredo completo | Uso personale e custodia | ⏳ da fare | Nessun pezzo consegnato al 24 Afternoon · 21.1 · 21.2 · 21.3 · 21.4 · 21.6 | Baldrik · Al turno dopo l’ultima prova, verificando le consegne precedenti | Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato |

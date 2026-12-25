@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [25/12/26 · 02](../registri/2026-12-25_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [25/12/26 · 06](../registri/2026-12-25_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **2**.
 
@@ -128,7 +128,7 @@ Upper forge terrace
 | [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Ispezionata e oliata, in ordine |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | ? | — | 26/12/26 | Affiancato | Motore 6 |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 26/12/26 | Affiancato | Completato e provato |
-| [Motorized grinding stand](../fonti/05.md#L74) · mola | 16/12/26 · 06 | — | 26/12/26 | Affiancato | Motore 7 |
+| [Motorized grinding stand](../fonti/05.md#L74) · mola | [25/12/26 · 06](../registri/2026-12-25_06.md) | — | 26/12/26 | Affiancato | Motore 7 |
 
 ### Banco di ricarica
 
@@ -136,7 +136,7 @@ Banchi della terrazza
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Stazione di ricarica e prova](../fonti/05.md#L79) ★ · stazione | [24/12/26 · 02](../registri/2026-12-24_02.md) | — | Vincolo | Specialista | Percorso del cavo segnato fino alla culla |
+| [Stazione di ricarica e prova](../fonti/05.md#L79) ★ · stazione | [25/12/26 · 06](../registri/2026-12-25_06.md) | — | Vincolo | Specialista | Usata al Morning sotto il controllo di Baldrik per i due Ray Gun di Gundren, interruttore assicurato dopo |
 
 ### Robotica
 
