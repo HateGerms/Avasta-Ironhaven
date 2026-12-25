@@ -7,18 +7,18 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-24_22](../registri/2026-12-24_22.md)
+**Ultimo turno verificato** · [2026-12-25_02](../registri/2026-12-25_02.md)
 
-Aggiornamenti del turno · 6, 19, 20, 21.1, 21.2
+Aggiornamenti del turno · 6, 19, 20
 
 ### Ultimi risultati sui passi da 1 a 20
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Kacia ha porzionato pemmican e seguito lo stufato secondo Vera. Nyx ha consumato parte della propria scorta. Nessun nuovo totale. [2026-12-24_22](../registri/2026-12-24_22.md)
-- **19** · 🔄 in corso · Iris ha controllato due volte ciascuno dei dodici sabot col micrometro azzerato sul campione. Dieci conformi e due fuori misura separati nella scatola. Restano 64 bossoli validi dal turno precedente. [2026-12-24_22](../registri/2026-12-24_22.md)
-- **20** · 🔄 in corso · Baldrik conferma la scritta VOLT sul telaio e quattro lampade sul Brak II, separati dalla fonte primaria spenta. Il Gear li attribuisce a Varrik. Nessun passaggio. [2026-12-24_22](../registri/2026-12-24_22.md)
+- **6** · 🔄 in corso · Nyx ha selezionato i pacchi di pemmican e carne secca in dispensa senza aprirli, segnato i sospetti col gesso e messo i sani in file da cinque. Totali ancora ignoti. [2026-12-25_02](../registri/2026-12-25_02.md)
+- **19** · 🔄 in corso · Iris ha chiuso e lasciato sul banco la scatola foderata con dieci sabot conformi e due fuori misura in scomparti separati. [2026-12-25_02](../registri/2026-12-25_02.md)
+- **20** · 🔄 in corso · Baldrik ha segnato il passaggio sulla promenade. Fonte spenta e carico fissato al Brak II. Baldrik e Drogath vi citano il Volt e le lampade, tuttora nel Gear di Varrik. [2026-12-25_02](../registri/2026-12-25_02.md)
 
 ### 21. Aron's maintenance toolbox
 

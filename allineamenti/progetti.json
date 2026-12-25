@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-24_22",
+  "turno": "2026-12-25_02",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,18 +8,18 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Kacia ha porzionato pemmican e seguito lo stufato secondo Vera. Nyx ha consumato parte della propria scorta. Nessun nuovo totale.",
-      "turno": "2026-12-24_22"
+      "fonte": "Nyx ha selezionato i pacchi di pemmican e carne secca in dispensa senza aprirli, segnato i sospetti col gesso e messo i sani in file da cinque. Totali ancora ignoti.",
+      "turno": "2026-12-25_02"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha controllato due volte ciascuno dei dodici sabot col micrometro azzerato sul campione. Dieci conformi e due fuori misura separati nella scatola. Restano 64 bossoli validi dal turno precedente.",
-      "turno": "2026-12-24_22"
+      "fonte": "Iris ha chiuso e lasciato sul banco la scatola foderata con dieci sabot conformi e due fuori misura in scomparti separati.",
+      "turno": "2026-12-25_02"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Baldrik conferma la scritta VOLT sul telaio e quattro lampade sul Brak II, separati dalla fonte primaria spenta. Il Gear li attribuisce a Varrik. Nessun passaggio.",
-      "turno": "2026-12-24_22"
+      "fonte": "Baldrik ha segnato il passaggio sulla promenade. Fonte spenta e carico fissato al Brak II. Baldrik e Drogath vi citano il Volt e le lampade, tuttora nel Gear di Varrik.",
+      "turno": "2026-12-25_02"
     }
   },
   "schede": {
@@ -118,23 +118,15 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Kacia ha porzionato pemmican e seguito lo stufato secondo Vera. Nyx ha consumato parte della propria scorta. Nessun nuovo totale."
+      "Nyx ha selezionato i pacchi di pemmican e carne secca in dispensa senza aprirli, segnato i sospetti col gesso e messo i sani in file da cinque. Totali ancora ignoti."
     ],
     "19": [
       "in corso",
-      "Iris ha controllato due volte ciascuno dei dodici sabot col micrometro azzerato sul campione. Dieci conformi e due fuori misura separati nella scatola. Restano 64 bossoli validi dal turno precedente."
+      "Iris ha chiuso e lasciato sul banco la scatola foderata con dieci sabot conformi e due fuori misura in scomparti separati."
     ],
     "20": [
       "in corso",
-      "Baldrik conferma la scritta VOLT sul telaio e quattro lampade sul Brak II, separati dalla fonte primaria spenta. Il Gear li attribuisce a Varrik. Nessun passaggio."
-    ],
-    "21.1": [
-      "pronto",
-      "Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare."
-    ],
-    "21.2": [
-      "in corso",
-      "Baldrik ha consegnato le pinze ad Aron che le ha riposte in Zone D. Mancano cacciaviti e riga."
+      "Baldrik ha segnato il passaggio sulla promenade. Fonte spenta e carico fissato al Brak II. Baldrik e Drogath vi citano il Volt e le lampade, tuttora nel Gear di Varrik."
     ]
   }
 }

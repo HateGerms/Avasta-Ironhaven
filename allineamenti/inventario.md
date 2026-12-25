@@ -1,10 +1,12 @@
 # Ironhaven · Inventario e mappa
 
-**Aggiornato al [Midnight del 24 dicembre 2026](../registri/2026-12-24_22.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
+**Aggiornato al [Pre-dawn del 25 dicembre 2026](../registri/2026-12-25_02.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
 
 Questa è la versione operativa del documento 12. Il [documento 05 originale](../fonti/05.md) conserva la situazione del Morning del 23. Le informazioni datate restano riferimenti storici. Controllare le schede e le cronache successive prima di assegnare un lavoro.
 
 **Manutenzione per postazioni.** Il [registro di Aron](manutenzione.md) seleziona solo i macchinari completi. I componenti e le dotazioni restano documentati qui. Ogni macchina conta una sola volta nel resoconto.
+
+Al Pre-dawn del 25 i troll hanno sganciato le imbracature dai due carri fermi sulla Central Promenade. Baldrik ha segnato il passaggio, fonte spenta. Volt e quattro lampade restano discordanti tra cronache e Gear di Varrik. Nessuna consegna. Aeryth conferma chiavistello e fermo esterni. Sul banco di precisione Iris lascia chiusa la scatola foderata con i dodici sabot separati, il micrometro e il campione. Durin riunisce sul banco gli attrezzi per Aron. Julia lascia il filo del telaio di Zone D fermo e uniforme.
 
 ## Novità dal Morning del 23
 
