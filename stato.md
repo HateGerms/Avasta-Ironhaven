@@ -1,20 +1,20 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-25_06 · Morning del 25 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-25_10 · Noon del 25 dicembre 2026 · Atlas
 
-[Registro del turno](registri/2026-12-25_06.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
+[Registro del turno](registri/2026-12-25_10.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Al Noon scaricare il Brak nel Gear di Baldrik e iniziare lo studio esterno della fonte spenta. Il Volt e le quattro lampade restano discordanti. Rinviare consegna lamiere e Brak II. Chiudere attese di cucina, pelli, medicazioni, cacciaviti e verifiche di Aron.
+**Priorità** · Al prossimo turno predisporre più capacità per Baldrik senza togliere nulla dal Gear. Continuare sulla fonte spenta usando i segni verificati e il manuale. Bloccare le consegne del Brak II e delle lamiere finché il Gear di Varrik resta discordante. Sistemare i forni con Aron a freddo, verificare asciugatura e conservare scorte e medicazioni.
 
-**Prossimo turno** · Noon del 25 dicembre alle 10 di Dublino. Undici prime caselle verificate. [Piano](piani/2026-12-25_06.json) e [verifiche](piani/2026-12-25_06.verifiche.json).
+**Prossimo turno** · Afternoon del 25 dicembre alle 14 di Dublino. Giro Noon in corso.
 
-**Bilancio** · Morning incluso una volta, 8 pieni e 3 con difetto. Totale 830 pieni su 940. Giornata 54 pieni su 66, copertura 6/6.
+**Bilancio** · 8 pieni, 1 con difetto, 2 parziali da includere alla chiusura. Base 830 pieni su 940.
 
 ## Posizioni e rientro
 
-**Nyx** · Otre pieno e sonno fino a mezzogiorno confermati dopo aver separato i pacchi sani in dispensa al Pre-dawn. Nessuna ricerca di Reptile.
+**Nyx** · Otre pieno. Ha contato 20 pacchi di carne secca e 3 porzioni sfuse sane in Zone D, poi dormito spontaneamente fino a fine turno. Nessuna ricerca di Reptile.
 
-**Volcanic Mouth** · Tutti a Ironhaven. Dieci Healthy e Varrik in Room 2, ustione medicata con 12 ore residue. Nyx in Room 3 dopo acqua e sonno. Aeryth al gatehouse, allarmi funzionanti e stanza chiusa e silenziosa. Vera in Drying House, Iris e Baldrik in terrazza, Julia al telaio, Drogath alla cucina, Nymeris al laboratorio, Gromm alla promenade, Durin alle giare. Corsia libera, Brak e Brak II fermi, fonte spenta. La cronaca di Varrik colloca il Volt e quattro lampade sul Brak II, il Gear di Varrik le riporta. Nessuna seconda unità. Brak nel Gear di Gromm, Brak II fuori Gear. Sospesi i trasferimenti legati al Brak II.
+**Volcanic Mouth** · Tutti a Ironhaven. Dieci Healthy e Varrik in Room 2, benda asciutta e 8 ore di recupero. Nyx in Room 3 dopo il conteggio e sonno spontaneo. Vera, Aeryth, Drogath, Gromm e Baldrik sulla promenade. Iris al banco, Julia al telaio, Nymeris al laboratorio, Durin alle giare. Brak parzialmente scaricato e fermo con 6 piastrelle, 2 alloggiamenti e 5 celle legati. Brak II in piano e fuori Gear, fonte spenta, legature salde. Volt e lampade visti lì da due persone ma ancora nel Gear di Varrik. Nessuna seconda unità. Carro e lamiere in attesa. Ray Gun destinato a Gundren ancora su Drogath.
 
 - Davide, 23 dicembre alle 22:53 e 22:54. Rientro immediato. Curare Drone163 e portarlo a casa. La ricerca nella nave, il corridoio est e i colloqui con lui sono chiusi. Conservare la strong room del gatehouse come indicato nelle [attese](attese.md). Stufa, letto, coperte, dotazione di acqua salata e razioni minerali, chiavistello esterno provato. Rispettare il divieto di offerte e dialogo.
 - **Due Repel Stones riservate** 🗣 (notte fra il 23 e il 24 dic: "Teniamone due per un altro progetto."): le due nello zaino di Durin; non vanno sotto i carretti. Quale progetto ❓, lo dice Davide.
@@ -66,3 +66,10 @@ Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore
 - Chiavi, martello e lima consegnati ad Aron. Due cacciaviti provati sul banco di Baldrik. Riga ancora da fare. Giare con crepe segnate e coperchi divisi, verificare asciugatura.
 - Tela tre palmi, filato quasi esaurito. Quali pelli siano pronte resta da chiarire. Carne sfusa scarsa, strisce ancora umide, sego in raffreddamento e pemmican nei contenitori. Legna secca separata dalla umida. Scorte mediche smistate e riserva Varrik a parte. Totali mancanti.
 - Gundren visto da Baldrik usare la stazione per i due Ray Gun e avviarsi al gatehouse. Posizione finale da verificare. Nessuna delega o consegna prevista. Reptile e Roger non risultano rientrati.
+
+### Riscontri Noon del 25 dicembre
+
+- Custodia del lotto scaricato da Gromm confermata nel Gear di Baldrik. Rimangono sei piastrelle, due alloggiamenti e cinque celle. Prima di ritentare serve più capacità.
+- Vera e Aeryth riconoscono i segni di distribuzione ausiliaria e ingresso. Classe, fluido, altri collegamenti e regime della fonte ancora ignoti.
+- Aron ha ricevuto i cacciaviti e ispezionato i due forni a freddo. La sera un unico resoconto, nessuna segnalazione di macchine assenti. Nessuna pelle asciutta da tagliare.
+- Scorte confermate, 32 pacchi di pemmican, 20 di carne secca e tre porzioni sane a parte. Kacia ha registrato i conteggi.

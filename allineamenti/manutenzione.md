@@ -1,8 +1,8 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [25/12/26 · 06](../registri/2026-12-25_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [25/12/26 · 10](../registri/2026-12-25_10.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **2**.
+**12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
 **Una postazione al giorno, fino a 3 macchinari.** Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.
 
@@ -10,10 +10,10 @@
 
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
-- **25/12 · Forni elettrici** · Big arc furnace, Forno da ceramica elettrico · con specialista
 - **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine, Motorized grinding stand · con specialista
 - **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill, Bench shear · con specialista
 - **28/12 · Sollevamento sulla terrazza** · Geared capstan winch 8 a 1, Gantry crane · con specialista
+- **29/12 · Formatura dei metalli** · Motorized trip hammer, Screw press, Wire drawing bench · con specialista
 
 ## Macchinari segnalati come assenti
 
@@ -65,8 +65,8 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | 22/12/26 · 10 | — | 25/12/26 | Affiancato | Upper forge terrace. Rivestimento ripristinato |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | 23/12/26 · 06 | — | 25/12/26 | Affiancato | Sei giare cotte |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [25/12/26 · 10](../registri/2026-12-25_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Rappezzo refrattario duro e integro. Cenere e fini da rimuovere, elettrodi da sistemare e polvere da togliere da shunt e conduttori. Forno freddo e spento. |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [25/12/26 · 10](../registri/2026-12-25_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Serpentina e striscia di fusibile integre. Mattoni del fondo da spazzare e perni del coperchio da oliare. Forno freddo e spento. |
 
 ### Sollevamento sulla terrazza
 
@@ -150,5 +150,7 @@ Banchi della terrazza
 
 ## Storico recente delle ispezioni
 
+- [25/12/26 · 10](../registri/2026-12-25_10.md) · Big arc furnace · Rappezzo refrattario duro e integro. Cenere e fini da rimuovere, elettrodi da sistemare e polvere da togliere da shunt e conduttori. Forno freddo e spento.
+- [25/12/26 · 10](../registri/2026-12-25_10.md) · Forno da ceramica elettrico · Serpentina e striscia di fusibile integre. Mattoni del fondo da spazzare e perni del coperchio da oliare. Forno freddo e spento.
 - [24/12/26 · 10](../registri/2026-12-24_10.md) · Tornio a vite madre · Tornio a vite madre in ordine e pronto secondo Iris.
 - [24/12/26 · 10](../registri/2026-12-24_10.md) · Milling machine · Fresatrice motorizzata in ordine e pronta secondo Iris.

@@ -11,6 +11,8 @@
 
 **Riscontro [Morning del 25 dicembre](../registri/2026-12-25_06.md)** · Corsia della promenade sgombra secondo Gromm, entrambi i carri fermi, senza passaggi. Varrik riporta Volt e lampade sul Brak II, la sua scheda continua ad attribuirglieli. Fonte fissata e spenta. I due Ray Gun portati e ricaricati da Gundren secondo Baldrik sono distinti da quello ancora con Drogath.
 
+**[Noon del 25 dicembre](../registri/2026-12-25_10.md)** · Nel Gear di Baldrik sono entrati il motore d’aria, i condensatori al tantalio, i condotti di niobio, il relè regolatore, i tre moduli ottici e la rete micro YBCO. Nel Gear di Gromm e sul Brak rimangono sei piastrelle ceramiche, alloggiamento dell'unità ambientale, alloggiamento dell'unità di controllo a strati e cinque celle, una delle quali condivisa con Drogath. Lo zaino di Baldrik è pieno. Sul Brak II fonte chiusa e spenta, telaio in piano e cavi saldi. Varrik e Drogath danno il Volt e quattro lampade sul carro, la scheda di Varrik li mantiene. Lamiere e Brak II in attesa di riconciliazione.
+
 Per gli effetti e il primo utilizzatore consultare [06](../fonti/06.md). Il riferimento storico a una persona non ne conferma la presenza. Distinguere il Volt dalla fonte primaria sul Brak II. Escludere dai conteggi duplicati lo stesso carico chiamato in due modi.
 
 - **Ray Gun: 56 nostri** (dall'Evening del 23, col Ray Gun di Drone163; scheda di Aeryth delle 18:16), più quello di Calla: Julia 20, Iris 20, **Aeryth 6**, Nymeris 2, **Gromm 2**, uno a testa Vera, Nyx, Varrik, Drogath (📜 "designated for Gundren"), Baldrik, Durin. Al corridoio est nessun Ray Gun per terra (Varrik, Midnight del 23).

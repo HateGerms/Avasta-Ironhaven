@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-25_06",
+  "turno": "2026-12-25_10",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,18 +8,18 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Vera e Kacia confermano poca carne secca sfusa, pemmican nei contenitori e sego a raffreddare. Strisce ancora umide girate e distanziate. Totali non riportati.",
-      "turno": "2026-12-25_06"
+      "fonte": "Kacia conta 32 pacchi sigillati di pemmican. Nyx conta 20 pacchi sigillati di carne secca e 3 porzioni sfuse sane e riferisce entrambe le cifre a Kacia.",
+      "turno": "2026-12-25_10"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha riconfermato i 64 bossoli validi in sei file da dieci più quattro, con scarti separati e scatola dei sabot chiusa sul banco.",
-      "turno": "2026-12-25_06"
+      "fonte": "Iris ha riconfermato ed etichettato il lotto di 64 bossoli validi. Banco pulito e asciutto, sabot custoditi separatamente.",
+      "turno": "2026-12-25_10"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Gromm ha liberato la corsia della promenade, carri fermi. La cronaca di Varrik attribuisce Volt e quattro lampade al Brak II, il suo Gear li mantiene. Fonte spenta e trasferimenti del secondo carro in attesa.",
-      "turno": "2026-12-25_06"
+      "fonte": "Vera e Aeryth hanno identificato i segni di distribuzione ausiliaria e valvola d’ingresso sulla fonte spenta. Durin trova il Brak II in piano con legature salde. Funzione e limiti ignoti. Volt e lampade visti sul carro da Varrik e Drogath, ma ancora nel Gear di Varrik.",
+      "turno": "2026-12-25_10"
     }
   },
   "schede": {
@@ -77,8 +77,8 @@
           "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione",
           "esito": {
             "stato": "in corso",
-            "fonte": "Baldrik e Lollino hanno finito e provato due cacciaviti con manici. Sono sul banco di Baldrik. Riga ancora mancante.",
-            "turno": "2026-12-25_06"
+            "fonte": "Durin ha consegnato ad Aron i due cacciaviti provati. Julia conferma che Aron li ha riposti con gli altri attrezzi. Riga ancora mancante.",
+            "turno": "2026-12-25_10"
           }
         },
         {
@@ -123,23 +123,19 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Vera e Kacia confermano poca carne secca sfusa, pemmican nei contenitori e sego a raffreddare. Strisce ancora umide girate e distanziate. Totali non riportati."
+      "Kacia conta 32 pacchi sigillati di pemmican. Nyx conta 20 pacchi sigillati di carne secca e 3 porzioni sfuse sane e riferisce entrambe le cifre a Kacia."
     ],
     "19": [
       "in corso",
-      "Iris ha riconfermato i 64 bossoli validi in sei file da dieci più quattro, con scarti separati e scatola dei sabot chiusa sul banco."
+      "Iris ha riconfermato ed etichettato il lotto di 64 bossoli validi. Banco pulito e asciutto, sabot custoditi separatamente."
     ],
     "20": [
       "in corso",
-      "Gromm ha liberato la corsia della promenade, carri fermi. La cronaca di Varrik attribuisce Volt e quattro lampade al Brak II, il suo Gear li mantiene. Fonte spenta e trasferimenti del secondo carro in attesa."
+      "Vera e Aeryth hanno identificato i segni di distribuzione ausiliaria e valvola d’ingresso sulla fonte spenta. Durin trova il Brak II in piano con legature salde. Funzione e limiti ignoti. Volt e lampade visti sul carro da Varrik e Drogath, ma ancora nel Gear di Varrik."
     ],
     "21.2": [
       "in corso",
-      "Baldrik e Lollino hanno finito e provato due cacciaviti con manici. Sono sul banco di Baldrik. Riga ancora mancante."
-    ],
-    "21.6": [
-      "pronto",
-      "Durin ha consegnato ad Aron chiavi, martello e lima da tenere accanto alle pinze. Julia conferma la consegna."
+      "Durin ha consegnato ad Aron i due cacciaviti provati. Julia conferma che Aron li ha riposti con gli altri attrezzi. Riga ancora mancante."
     ]
   }
 }
