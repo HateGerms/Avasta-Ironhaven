@@ -7,20 +7,20 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-25_14](../registri/2026-12-25_14.md)
+**Ultimo turno verificato** · [2026-12-25_18](../registri/2026-12-25_18.md)
 
-Aggiornamenti del turno · 6, 10, 16, 20, 21.2
+Aggiornamenti del turno · 6, 10, 16, 19, 20, 21.2
 
 ### Ultimi risultati sui passi da 1 a 20
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Vera registra tre teglie di sego solido e una caldaia di sego liquido. Le strisce asciutte sono separate dalle umide. Nyx ha disposto i fasci lunghi e asciutti in file di cinque, totale assente. [2026-12-25_14](../registri/2026-12-25_14.md)
-- **10** · 🔄 in corso · Nymeris trova la cella asciutta e spenta, nove colture attive e la riserva di Varrik distinta. Bende comuni scarse e giare comuni di ipoclorito vuote. [2026-12-25_14](../registri/2026-12-25_14.md)
-- **16** · 🔄 in corso · Durin abbina i coperchi alle giare a parete asciutta e integra. Julia e Aron trovano il forno ceramico pulito e pronto per il lotto asciutto, ancora spento. Totale giare omesso. [2026-12-25_14](../registri/2026-12-25_14.md)
-- **19** · 🔄 in corso · Iris ha riconfermato ed etichettato il lotto di 64 bossoli validi. Banco pulito e asciutto, sabot custoditi separatamente. [2026-12-25_10](../registri/2026-12-25_10.md)
-- **20** · 🔄 in corso · Baldrik e Aeryth identificano dai manuali la valvola direzionale del ramo ausiliario di raffreddamento e alimentazione. Mezzo richiesto e funzione complessiva ancora ignoti. Fonte chiusa, spenta e fissata. [2026-12-25_14](../registri/2026-12-25_14.md)
+- **6** · 🔄 in corso · Nyx ha riunito la fibra asciutta sul ripiano e consegnato un fascio a Julia. Filato e tela aumentati al telaio. Kacia ha confezionato e registrato le strisce secche. [2026-12-25_18](../registri/2026-12-25_18.md)
+- **10** · 🔄 in corso · Nymeris ha riposto due pacchi di medicazioni comuni sullo scaffale. Scorta di tela pulita quasi finita. Riserva di Varrik distinta, guarigione completa. [2026-12-25_18](../registri/2026-12-25_18.md)
+- **16** · 🔄 in corso · Durin ha portato sei giare asciutte e integre con coperchi abbinati accanto al forno ceramico elettrico freddo e spento. Cottura da fare. [2026-12-25_18](../registri/2026-12-25_18.md)
+- **19** · 🔄 in corso · Iris e Drogath confermano sei lamiere di lega sul banco di precisione, separate dai profilati del Brak II. Nessun nuovo sabot documentato in questa consegna. [2026-12-25_18](../registri/2026-12-25_18.md)
+- **20** · 🔄 in corso · Nel Gear di Baldrik il Brak II con la fonte primaria chiusa e spenta e i profilati, più un sacco con quattro celle separate dal primo Brak. Volt e quattro lampade a Varrik. Fluido e uscita ancora da identificare. [2026-12-25_18](../registri/2026-12-25_18.md)
 
 ### 21. Aron's maintenance toolbox
 
@@ -38,7 +38,7 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 |---|---|---|---|---|---|
 | 21.1 Chiavi su misura, martello e lima con manici | Serraggi e finitura | ✅ pronto · Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare. [2026-12-24_22](../registri/2026-12-24_22.md) | Esaminati da Aron in Afternoon, idoneità incerta | Baldrik · Da subito sugli esemplari liberi | Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi |
 | 21.6 Consegna del lotto di chiavi, martello e lima | Rendere disponibili ad Aron i tre tipi già provati senza attendere la cassetta | ✅ pronto · Durin ha consegnato ad Aron chiavi, martello e lima da tenere accanto alle pinze. Julia conferma la consegna. [2026-12-25_06](../registri/2026-12-25_06.md) | Banco della terrazza, Durin alla Midnight del 24. Pinze già con Aron secondo Baldrik · 21.1 | Durin · Preparare al Pre-dawn e consegnare al primo risveglio utile di Aron | Aron riceve il lotto provato e lo ripone con le pinze |
-| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | 🔄 in corso · Iris, Fabbro e Lollino mettono da parte acciaio da utensili diritto al banco per la riga. Riga ancora da costruire e provare. [2026-12-25_14](../registri/2026-12-25_14.md) | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
+| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | ✅ pronto · Iris ha verificato la riga di acciaio sul campione rettificato e la tiene nel Gear. Pinze provate sul filo il 24 Evening e cacciaviti sulle viti il 25 Morning già consegnati. Resta la consegna della riga. [2026-12-25_18](../registri/2026-12-25_18.md) | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
 | 21.3 Lesina con manico e aghi di acciaio | Cuciture del cuoio | ⏳ da fare | Mancanti secondo Aron, cuoio finito | Baldrik · Quando disponibili ritaglio di cuoio e filo | Foro pulito e punti regolari su ritaglio |
 | 21.4 Spazzola, oliatore e cassetta leggera con manico | Pulizia, lubrificazione e custodia | ⏳ da fare | Spazzola e oliatore mancanti, verificare contenitore e materiali | Baldrik · Con dotazioni confermate prima di assemblare | Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico |
 | 21.5 Corredo completo | Uso personale e custodia | ⏳ da fare | Nessun pezzo consegnato al 24 Afternoon · 21.1 · 21.2 · 21.3 · 21.4 · 21.6 | Baldrik · Al turno dopo l’ultima prova, verificando le consegne precedenti | Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato |

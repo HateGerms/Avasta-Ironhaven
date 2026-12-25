@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-25_14",
+  "turno": "2026-12-25_18",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,28 +8,28 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Vera registra tre teglie di sego solido e una caldaia di sego liquido. Le strisce asciutte sono separate dalle umide. Nyx ha disposto i fasci lunghi e asciutti in file di cinque, totale assente.",
-      "turno": "2026-12-25_14"
+      "fonte": "Nyx ha riunito la fibra asciutta sul ripiano e consegnato un fascio a Julia. Filato e tela aumentati al telaio. Kacia ha confezionato e registrato le strisce secche.",
+      "turno": "2026-12-25_18"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha riconfermato ed etichettato il lotto di 64 bossoli validi. Banco pulito e asciutto, sabot custoditi separatamente.",
-      "turno": "2026-12-25_10"
+      "fonte": "Iris e Drogath confermano sei lamiere di lega sul banco di precisione, separate dai profilati del Brak II. Nessun nuovo sabot documentato in questa consegna.",
+      "turno": "2026-12-25_18"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Baldrik e Aeryth identificano dai manuali la valvola direzionale del ramo ausiliario di raffreddamento e alimentazione. Mezzo richiesto e funzione complessiva ancora ignoti. Fonte chiusa, spenta e fissata.",
-      "turno": "2026-12-25_14"
+      "fonte": "Nel Gear di Baldrik il Brak II con la fonte primaria chiusa e spenta e i profilati, più un sacco con quattro celle separate dal primo Brak. Volt e quattro lampade a Varrik. Fluido e uscita ancora da identificare.",
+      "turno": "2026-12-25_18"
     },
     "10": {
       "stato": "in corso",
-      "fonte": "Nymeris trova la cella asciutta e spenta, nove colture attive e la riserva di Varrik distinta. Bende comuni scarse e giare comuni di ipoclorito vuote.",
-      "turno": "2026-12-25_14"
+      "fonte": "Nymeris ha riposto due pacchi di medicazioni comuni sullo scaffale. Scorta di tela pulita quasi finita. Riserva di Varrik distinta, guarigione completa.",
+      "turno": "2026-12-25_18"
     },
     "16": {
       "stato": "in corso",
-      "fonte": "Durin abbina i coperchi alle giare a parete asciutta e integra. Julia e Aron trovano il forno ceramico pulito e pronto per il lotto asciutto, ancora spento. Totale giare omesso.",
-      "turno": "2026-12-25_14"
+      "fonte": "Durin ha portato sei giare asciutte e integre con coperchi abbinati accanto al forno ceramico elettrico freddo e spento. Cottura da fare.",
+      "turno": "2026-12-25_18"
     }
   },
   "schede": {
@@ -86,9 +86,9 @@
           "quando": "Dal primo lotto con Lollino",
           "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione",
           "esito": {
-            "stato": "in corso",
-            "fonte": "Iris, Fabbro e Lollino mettono da parte acciaio da utensili diritto al banco per la riga. Riga ancora da costruire e provare.",
-            "turno": "2026-12-25_14"
+            "stato": "pronto",
+            "fonte": "Iris ha verificato la riga di acciaio sul campione rettificato e la tiene nel Gear. Pinze provate sul filo il 24 Evening e cacciaviti sulle viti il 25 Morning già consegnati. Resta la consegna della riga.",
+            "turno": "2026-12-25_18"
           }
         },
         {
@@ -133,23 +133,27 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Vera registra tre teglie di sego solido e una caldaia di sego liquido. Le strisce asciutte sono separate dalle umide. Nyx ha disposto i fasci lunghi e asciutti in file di cinque, totale assente."
+      "Nyx ha riunito la fibra asciutta sul ripiano e consegnato un fascio a Julia. Filato e tela aumentati al telaio. Kacia ha confezionato e registrato le strisce secche."
     ],
     "10": [
       "in corso",
-      "Nymeris trova la cella asciutta e spenta, nove colture attive e la riserva di Varrik distinta. Bende comuni scarse e giare comuni di ipoclorito vuote."
+      "Nymeris ha riposto due pacchi di medicazioni comuni sullo scaffale. Scorta di tela pulita quasi finita. Riserva di Varrik distinta, guarigione completa."
     ],
     "16": [
       "in corso",
-      "Durin abbina i coperchi alle giare a parete asciutta e integra. Julia e Aron trovano il forno ceramico pulito e pronto per il lotto asciutto, ancora spento. Totale giare omesso."
+      "Durin ha portato sei giare asciutte e integre con coperchi abbinati accanto al forno ceramico elettrico freddo e spento. Cottura da fare."
+    ],
+    "19": [
+      "in corso",
+      "Iris e Drogath confermano sei lamiere di lega sul banco di precisione, separate dai profilati del Brak II. Nessun nuovo sabot documentato in questa consegna."
     ],
     "20": [
       "in corso",
-      "Baldrik e Aeryth identificano dai manuali la valvola direzionale del ramo ausiliario di raffreddamento e alimentazione. Mezzo richiesto e funzione complessiva ancora ignoti. Fonte chiusa, spenta e fissata."
+      "Nel Gear di Baldrik il Brak II con la fonte primaria chiusa e spenta e i profilati, più un sacco con quattro celle separate dal primo Brak. Volt e quattro lampade a Varrik. Fluido e uscita ancora da identificare."
     ],
     "21.2": [
-      "in corso",
-      "Iris, Fabbro e Lollino mettono da parte acciaio da utensili diritto al banco per la riga. Riga ancora da costruire e provare."
+      "pronto",
+      "Iris ha verificato la riga di acciaio sul campione rettificato e la tiene nel Gear. Pinze provate sul filo il 24 Evening e cacciaviti sulle viti il 25 Morning già consegnati. Resta la consegna della riga."
     ]
   }
 }
