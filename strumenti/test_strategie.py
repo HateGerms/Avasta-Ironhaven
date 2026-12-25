@@ -255,12 +255,34 @@ class Strategie(unittest.TestCase):
                                       "\n\n## Ricordi\n| Cosa | Chi | Prossima |\n|---|---|---|\n| Lupo | Vera | Oggi |")
         fonti = raccogli([], [])
         self.assertIn("Lupo", fonti["A02"])
-        with self.assertRaisesRegex(ValueError, "A02"):
-            assegna(fonti, self.decisioni)
+        # Una riga delle attese senza decisione resta fuori dal piano; una decisione data va motivata.
+        self.assertNotIn("A02", assegna(fonti, self.decisioni)["fonti"])
         with self.assertRaisesRegex(ValueError, "A02"):
             assegna(fonti, dict(self.decisioni, A02=["attesa", "ok"]))
         with self.assertRaisesRegex(ValueError, "Fonti cambiate"):
             self.piano()
+
+    def test_righe_delle_attese_facoltative(self):
+        self.mandato = assegna(raccogli([], []), {"P": ["Vera", 1, "baskets"]})
+        p = self.piano()
+        self.assertEqual(set(p["mandato"]["fonti"]), {"P"})
+        self.assertRegex(p["mandato"]["attese"], "^[0-9a-f]{40}$")
+        with self.assertRaisesRegex(ValueError, "A07"):
+            assegna(raccogli([], []), {"P": ["Vera", 1, "baskets"], "A07": ["attesa", "Riga che non esiste nelle attese"]})
+        with self.assertRaisesRegex(ValueError, "N01"):
+            assegna(raccogli([], ["Vera, the pantry is full"]), {"P": ["Vera", 1, "baskets"]})
+        self.mandato["attese"] = "0" * 40
+        with self.assertRaisesRegex(ValueError, "Fonti cambiate"):
+            self.piano()
+
+    def test_piano_salvato_prima_dell_alleggerimento(self):
+        p = self.piano()
+        lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
+        del p["mandato"]["attese"]
+        self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
+        p["mandato"]["attese"] = "non è uno sha"
+        with self.assertRaisesRegex(ValueError, "SHA"):
+            ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura)))
 
     def test_dati_incompleti(self):
         for arg in ((None, []), ([""], []), ([], None)):

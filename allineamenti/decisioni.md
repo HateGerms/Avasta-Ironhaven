@@ -45,6 +45,8 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 - **24 dicembre 2026 · Davide.** Mantenere brevi il file 00 del progetto e il testo dell'unica automazione. Usare le procedure correnti indicate nell'[indice](../README.md) per i dettagli e i controlli, conservando tutte le regole e verificando i riferimenti. La [procedura del turno](../operativa/giro.md) vale anche alla ripresa. La semplificazione non cambia autorizzazioni, priorità o orari.
 
+- **25 dicembre 2026 · Davide, Dublino, 19:15.** Approva la proposta di Claude per alleggerire il giro, da far vedere a ChatGPT prima dell'unione: decisione obbligatoria solo per priorità, richieste e novità, con le righe delle attese facoltative; un solo salvataggio delle verifiche a fine giro; prova data dal prodotto finito; stato corto. [Procedura tecnica](../strumenti/README.md).
+
 ## Caselle e nome del giro
 
 **24 dicembre 2026 · Davide, correzione dopo il Morning.** Il giro prende il nome dalla fase risolta. Il giro Morning prepara il Noon. Riprendere lo stesso giro Morning del 24 nella finestra utile senza ricontare gli esiti. Di giorno verificare, compilare quando dovuto e rileggere la prima casella. Lasciare intatta la seconda, anche se nascosta o già compilata. La sua mancata visibilità non blocca la prima e non dimostra che sia vuota. Dopo la Midnight gestire e verificare entrambe, prima Pre-dawn e poi riserva Morning. Al Pre-dawn conservare la riserva valida. Proteggere sempre le modifiche manuali. Questa regola sostituisce il controllo obbligatorio della seconda vuota di giorno.

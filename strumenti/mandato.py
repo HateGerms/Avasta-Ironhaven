@@ -1,5 +1,6 @@
 """Confronto fra fonti anteriori al piano e caselle effettive. Nessun accesso al gioco."""
 from copy import deepcopy
+from hashlib import sha1
 from pathlib import Path
 import re
 
@@ -90,8 +91,14 @@ def obiettivi(fonti):
     return voci
 
 
+def _sha(testo):
+    """Stesso SHA di Git per il contenuto del file."""
+    dati = testo.encode("utf-8")
+    return sha1(b"blob %d\0" % len(dati) + dati).hexdigest()
+
+
 def _controlla(fonti, decisioni):
-    if not isinstance(fonti, dict) or not {"P", "A01"} <= fonti.keys() or not all(
+    if not isinstance(fonti, dict) or "P" not in fonti or not all(
             isinstance(k, str) and re.fullmatch(r"P|[ARN]\d{2,}", k) and isinstance(v, str) and v.strip()
             for k, v in fonti.items()):
         raise ValueError("Fonti del mandato mancanti o incomplete")
@@ -112,22 +119,35 @@ def _controlla(fonti, decisioni):
 
 
 def assegna(fonti, decisioni):
-    """Preparare prima dei testi. Rileggere le fonti locali anche alla creazione del piano."""
-    _controlla(fonti, decisioni)
+    """Preparare prima dei testi. Rileggere le fonti locali anche alla creazione del piano.
+
+    Priorità, richieste e novità richiedono sempre una decisione. Le righe delle attese
+    sono facoltative: nel piano restano solo quelle decise, con lo SHA di attese.md."""
+    if not isinstance(fonti, dict) or not isinstance(decisioni, dict):
+        raise ValueError("Fonti del mandato mancanti o incomplete")
     def estratti(prefisso):
         return [fonti[k] for k in sorted(fonti, key=lambda x: int(x[1:] or 0)) if k.startswith(prefisso)]
-    if fonti != raccogli(estratti("R"), estratti("N")):
+    complete = raccogli(estratti("R"), estratti("N"))
+    if (set(fonti) - set(complete) or any(complete[k] != v for k, v in fonti.items())
+            or any(k not in fonti for k in complete if not k.startswith("A"))):
         raise ValueError("Fonti cambiate, riesaminare stato e attese")
-    return deepcopy({"fonti": fonti, "decisioni": decisioni})
+    scelte = {k: v for k, v in complete.items() if not k.startswith("A") or k in decisioni}
+    _controlla(scelte, decisioni)
+    return deepcopy({"fonti": scelte, "decisioni": decisioni, "attese": _sha(_documenti()[1])})
 
 
 def verifica(piano, *, nuovo=False):
-    """In ripresa si usano solo le fonti già congelate nel piano salvato."""
+    """In ripresa si usano solo le fonti già congelate nel piano salvato.
+
+    I piani salvati prima dell'alleggerimento, senza SHA delle attese, restano validi."""
     m = piano.get("mandato")
-    if not isinstance(m, dict) or set(m) != {"fonti", "decisioni"}:
+    if not isinstance(m, dict) or set(m) not in ({"fonti", "decisioni"}, {"fonti", "decisioni", "attese"}):
         raise ValueError("Mandato obbligatorio per i nuovi piani")
+    if "attese" in m and (not isinstance(m["attese"], str) or not re.fullmatch("[0-9a-f]{40}", m["attese"])):
+        raise ValueError("SHA delle attese non valido")
     if nuovo:
-        assegna(m["fonti"], m["decisioni"])
+        if assegna(m["fonti"], m["decisioni"]) != m:
+            raise ValueError("Fonti cambiate, riesaminare stato e attese")
     else:
         _controlla(m["fonti"], m["decisioni"])
     for k, d in m["decisioni"].items():
