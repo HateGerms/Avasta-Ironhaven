@@ -6,9 +6,9 @@
 
 **Priorità** · Al Morning verificare custodia del Volt, consegna ad Aron, pelli, tela, viveri e medicazioni. Proseguire la linea, tenere separati i due scarti. Dal Noon studio della fonte spenta e scarico del Brak nel Gear di Baldrik. Chiarire la custodia del Volt prima di consegnare a Iris le lamiere e a Baldrik il Brak II con la fonte.
 
-**Prossimo turno** · Morning del 25 dicembre alle 06 di Dublino. Undici prime caselle conformi alla riserva della Midnight. Bilancio di sei turni dopo il Morning.
+**Prossimo turno** · Morning del 25 dicembre alle 06 di Dublino. Undici prime caselle conformi alla riserva della Midnight. [Piano](piani/2026-12-25_02.json) e [verifiche](piani/2026-12-25_02.verifiche.json). Bilancio di sei turni dopo il Morning.
 
-**Bilancio** · Pre-dawn 11 pieni, da includere alla chiusura. Base 811 pieni su 918. Due letture Gear, 421 voci. Una stecca di gesso di Nyx risulta parzialmente usata.
+**Bilancio** · Pre-dawn incluso una volta, 11 pieni. **822 pieni su 929**. Due letture Gear, 421 voci. Una stecca di gesso di Nyx risulta parzialmente usata.
 
 ## Posizioni e rientro
 
