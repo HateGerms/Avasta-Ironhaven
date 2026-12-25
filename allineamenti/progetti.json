@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-25_18",
+  "turno": "2026-12-25_22",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,28 +8,28 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Nyx ha riunito la fibra asciutta sul ripiano e consegnato un fascio a Julia. Filato e tela aumentati al telaio. Kacia ha confezionato e registrato le strisce secche.",
-      "turno": "2026-12-25_18"
+      "fonte": "Kacia ha porzionato la capra salata al Frost, richiuso e registrato. Nyx ha filato ibisco in matasse per bende, separate dalle fibre del mantello.",
+      "turno": "2026-12-25_22"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris e Drogath confermano sei lamiere di lega sul banco di precisione, separate dai profilati del Brak II. Nessun nuovo sabot documentato in questa consegna.",
-      "turno": "2026-12-25_18"
+      "fonte": "Nel Gear di Iris sedici sabot conformi, sei nuovi e dieci precedenti. Due scarti restano separati. Nymeris ha messo da parte un nuovo lotto di polvere di gioco, pesi ignoti. Durin e Fabbro hanno ottenuto zinco metallico, peso ignoto.",
+      "turno": "2026-12-25_22"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Nel Gear di Baldrik il Brak II con la fonte primaria chiusa e spenta e i profilati, più un sacco con quattro celle separate dal primo Brak. Volt e quattro lampade a Varrik. Fluido e uscita ancora da identificare.",
-      "turno": "2026-12-25_18"
+      "fonte": "Gear di Baldrik con il Brak II, schema aggiornato con le indicazioni su fluido e uscita, unità chiusa e spenta. I valori esatti non sono narrati. Restano da verificare i requisiti del circuito.",
+      "turno": "2026-12-25_22"
     },
     "10": {
       "stato": "in corso",
-      "fonte": "Nymeris ha riposto due pacchi di medicazioni comuni sullo scaffale. Scorta di tela pulita quasi finita. Riserva di Varrik distinta, guarigione completa.",
-      "turno": "2026-12-25_18"
+      "fonte": "Julia ha tessuto una striscia pulita di tela per bende. Nymeris ha ordinato lo scaffale comune mantenendo separata la riserva di Varrik.",
+      "turno": "2026-12-25_22"
     },
     "16": {
       "stato": "in corso",
-      "fonte": "Durin ha portato sei giare asciutte e integre con coperchi abbinati accanto al forno ceramico elettrico freddo e spento. Cottura da fare.",
-      "turno": "2026-12-25_18"
+      "fonte": "Varrik ha portato a termine il ciclo di cottura di sei giare con coperchi al forno elettrico, poi lo ha spento. Lotto in raffreddamento, da verificare a freddo.",
+      "turno": "2026-12-25_22"
     }
   },
   "schede": {
@@ -87,8 +87,8 @@
           "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione",
           "esito": {
             "stato": "pronto",
-            "fonte": "Iris ha verificato la riga di acciaio sul campione rettificato e la tiene nel Gear. Pinze provate sul filo il 24 Evening e cacciaviti sulle viti il 25 Morning già consegnati. Resta la consegna della riga.",
-            "turno": "2026-12-25_18"
+            "fonte": "Iris ha consegnato ad Aron la riga masterwork di acciaio verificata, ora assente dal suo Gear. Pinze e cacciaviti già verificati e consegnati.",
+            "turno": "2026-12-25_22"
           }
         },
         {
@@ -133,27 +133,27 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Nyx ha riunito la fibra asciutta sul ripiano e consegnato un fascio a Julia. Filato e tela aumentati al telaio. Kacia ha confezionato e registrato le strisce secche."
+      "Kacia ha porzionato la capra salata al Frost, richiuso e registrato. Nyx ha filato ibisco in matasse per bende, separate dalle fibre del mantello."
     ],
     "10": [
       "in corso",
-      "Nymeris ha riposto due pacchi di medicazioni comuni sullo scaffale. Scorta di tela pulita quasi finita. Riserva di Varrik distinta, guarigione completa."
+      "Julia ha tessuto una striscia pulita di tela per bende. Nymeris ha ordinato lo scaffale comune mantenendo separata la riserva di Varrik."
     ],
     "16": [
       "in corso",
-      "Durin ha portato sei giare asciutte e integre con coperchi abbinati accanto al forno ceramico elettrico freddo e spento. Cottura da fare."
+      "Varrik ha portato a termine il ciclo di cottura di sei giare con coperchi al forno elettrico, poi lo ha spento. Lotto in raffreddamento, da verificare a freddo."
     ],
     "19": [
       "in corso",
-      "Iris e Drogath confermano sei lamiere di lega sul banco di precisione, separate dai profilati del Brak II. Nessun nuovo sabot documentato in questa consegna."
+      "Nel Gear di Iris sedici sabot conformi, sei nuovi e dieci precedenti. Due scarti restano separati. Nymeris ha messo da parte un nuovo lotto di polvere di gioco, pesi ignoti. Durin e Fabbro hanno ottenuto zinco metallico, peso ignoto."
     ],
     "20": [
       "in corso",
-      "Nel Gear di Baldrik il Brak II con la fonte primaria chiusa e spenta e i profilati, più un sacco con quattro celle separate dal primo Brak. Volt e quattro lampade a Varrik. Fluido e uscita ancora da identificare."
+      "Gear di Baldrik con il Brak II, schema aggiornato con le indicazioni su fluido e uscita, unità chiusa e spenta. I valori esatti non sono narrati. Restano da verificare i requisiti del circuito."
     ],
     "21.2": [
       "pronto",
-      "Iris ha verificato la riga di acciaio sul campione rettificato e la tiene nel Gear. Pinze provate sul filo il 24 Evening e cacciaviti sulle viti il 25 Morning già consegnati. Resta la consegna della riga."
+      "Iris ha consegnato ad Aron la riga masterwork di acciaio verificata, ora assente dal suo Gear. Pinze e cacciaviti già verificati e consegnati."
     ]
   }
 }
