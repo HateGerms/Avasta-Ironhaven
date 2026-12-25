@@ -86,3 +86,5 @@ Superato il silenzio per questa missione dal primo turno utile, compresa la fine
 ## Ripresa del 25 dicembre
 
 **25 dicembre 2026 · Davide, Dublino, dopo l’Evening.** «Attiva». Revocata la pausa dei turni. Riprendere il giro dell’Evening per la Midnight nella finestra utile e continuare con l’unica automazione già attiva. Invariati gestore, progetti sospesi, riserve e limiti di accesso.
+
+**25 dicembre 2026 · Davide, Dublino, dopo le 21:03.** «Vai procedi» conferma che ChatGPT gestisce da solo le undici prime caselle della Midnight del 25 alle 22:00. Vale un unico piano per l’Evening, preservando eventuali interventi manuali. Nessun passaggio di gestione a Claude.
