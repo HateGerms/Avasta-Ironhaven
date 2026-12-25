@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [25/12/26 · 14](../registri/2026-12-25_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [25/12/26 · 18](../registri/2026-12-25_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -66,7 +66,7 @@ Fonderia
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [25/12/26 · 14](../registri/2026-12-25_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Cenere e polvere rimosse a freddo, refrattario integro, elettrodi in sede, spento |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [25/12/26 · 14](../registri/2026-12-25_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Fondo spazzato e perni oliati, pulito e spento |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [25/12/26 · 18](../registri/2026-12-25_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Freddo e spento, sei giare con coperchi pronte accanto |
 
 ### Sollevamento sulla terrazza
 

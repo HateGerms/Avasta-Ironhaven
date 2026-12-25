@@ -2,13 +2,15 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_22](../registri/2026-12-24_22.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+**Ultimo turno verificato** · [Evening del 25 dicembre](../registri/2026-12-25_18.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+
+**Evening del 25** · Tutti Healthy. Varrik guarito secondo la sua cronaca, medicazione asciutta confermata da Nymeris. Julia riferisce indolenzimento alle spalle. Vera resta dedicata a Drone163 con Aeryth di scorta. L’alieno è rimasto silenzioso, il rientro è avvenuto insieme. Arzazi di guardia, Kacia ha registrato le strisce secche. Aron è partito per la conceria. Lollino e Fabbro hanno ricevuto le indicazioni di Durin al forno ceramico. Risultato delle deleghe da verificare.
 
 **Riscontro [Morning del 25 dicembre](../registri/2026-12-25_06.md)** · Gundren visto da Baldrik alla stazione al Morning, poi diretto al gatehouse. Posizione finale incerta. Nessuna delega a lui. Kacia ai viveri, Arzazi agli allarmi, Aron a pelli e ricezione attrezzi, Lollino ai cacciaviti e Fabbro incaricato del legno. Varrik in recupero, 12 ore. Nyx ha dormito al Morning dopo il rabbocco.
 
 ## Abitanti e collaboratori
 
-- **[Gundren Ironskin](../fonti/08.md#L346)** è alleato e membro di Ironhaven. Davide ne conferma la presenza a Ironhaven il 24 dicembre 2026 alle 20:31 di Dublino e chiede di correggere la classificazione tra i partiti. Usare il suo nome nei compiti concordati. Alla [Midnight del 24](../registri/2026-12-24_22.md) Vera gli ha consegnato la sola mappa originale e lo ha visto uscire dai cancelli. Alleato assente fino a nuovo riscontro. Verificare la presenza a ogni turno. Nessuna casella sua, nessuna delega da abitante.
+- **[Gundren Ironskin](../fonti/08.md#L346)** è alleato e membro di Ironhaven. Davide ne conferma la presenza a Ironhaven il 24 dicembre 2026 alle 20:31 di Dublino e chiede di correggere la classificazione tra i partiti. Usare il suo nome nei compiti concordati. Alla [Midnight del 24](../registri/2026-12-24_22.md) Vera gli ha consegnato la sola mappa originale e lo ha visto uscire dai cancelli. Rivisto al Morning del 25 alla stazione e in direzione del gatehouse. Posizione finale incerta. Verificare la presenza a ogni turno. Nessuna casella sua, nessuna delega da abitante.
 
 Kacia Binva conosce le scorte di magazzino, i viveri, la concia e la chimica. Rivolgersi a lei per ciò che manca o sta finendo. Arzazi lavora di giorno a lacci e corde e dorme in camera. Aron lavora anche a cuoio, ceramica e forni. Lollino segue la forgia e la muratura. Per i lavori effettivi controllare le [attese](../attese.md). King e Krystil sono morti, Midfinger non gioca più. Doghdba e Zippy sono affidati a Nymeris.
 
