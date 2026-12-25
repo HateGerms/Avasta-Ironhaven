@@ -147,6 +147,10 @@ def ricostruisci(catalogo, eventi):
             esigi(macchina(beni[k]), "Solo macchinari completi per Aron, escludere " + k)
             esigi(assegnabile(beni[k]), "Accesso da verificare prima della delega " + k)
         for k in incarichi:
+            # Il lavoro indicato dall'ispezione dello stesso giorno è il seguito di quel ciclo,
+            # non un nuovo incarico: non apre deleghe e non conta come tentativo.
+            if k not in visite and beni[k]["controllo"][:10] == t[:10]:
+                continue
             if beni[k]["incarico"][:10] != t[:10]:
                 beni[k]["tentativi"] += 1
             beni[k]["incarico"] = t

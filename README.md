@@ -4,7 +4,7 @@ Mondo **Atlas** · Ora di Dublino · Repository privato `HateGerms/Avasta-Ironha
 
 ## 1. Memoria operativa
 
-- **Nuova chat.** Leggere [direttive](fonti/00.md), [preferenze](fonti/01.md), [decisioni di Davide](allineamenti/decisioni.md), [stato vivo](stato.md), [attese](attese.md) e l'ultimo [registro](registri/). Verificare chiave, fase, aggiornamenti successivi e piani interrotti. Le domande richiedono solo lettura. Le direttive chiare si salvano e si verificano subito.
+- **Nuova chat.** Leggere [gestore attivo](operativa/gestore.md), [direttive](fonti/00.md), [preferenze](fonti/01.md), [decisioni di Davide](allineamenti/decisioni.md), [stato vivo](stato.md), [attese](attese.md) e l'ultimo [registro](registri/). Verificare chiave, fase, aggiornamenti successivi e piani interrotti. Le domande richiedono solo lettura. Le direttive chiare si salvano e si verificano subito.
 - **Scelta del lavoro.** Anche per un esempio in chat, consultare [strategie](strumenti/strategie.md) e [lezioni approvate](allineamenti/strategie.md). Leggere tutte le fonti pertinenti prima di decidere.
 - **Giro autorizzato.** Seguire la [procedura del turno](operativa/giro.md) nella sola chat assegnata. Prima di ogni gruppo di ordini rileggere integralmente [04 · Controlli, modelli e doti](fonti/04.md) e [11 · Produzione e deleghe](fonti/11.md). Per le verifiche usare [strumenti](strumenti/README.md).
 

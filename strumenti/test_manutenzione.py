@@ -184,6 +184,22 @@ class Manutenzione(unittest.TestCase):
         self.assertFalse(b["tornio"]["controllo"])
         self.assertEqual(calendario(b, self.eventi)["argano"], date(2026, 12, 26))
 
+    def test_seguito_dello_stesso_giorno_non_riapre_la_delega(self):
+        # Caso reale del 25 dicembre: ispezione dei due forni al Noon, pulizia indicata da Aron all'Afternoon.
+        coppia = ["tornio", "fresa"]
+        self.giro("06")
+        self.giro("10", incarichi=coppia, citati=coppia, ispezioni={k: "Da pulire e oliare" for k in coppia})
+        self.giro("14", incarichi=coppia, citati=coppia, stati={k: "Pulito e oliato a freddo" for k in coppia})
+        b = self.stato()
+        for k in coppia:
+            self.assertEqual((b[k]["tentativi"], b[k]["incarico"]), (0, ""))
+            self.assertEqual(b[k]["condizione"], "Pulito e oliato a freddo")
+        self.assertNotIn("Incarichi senza esito", self.pagina.read_text(encoding="utf-8"))
+        a = calendario(b, self.eventi)
+        self.assertEqual(a["argano"], date(2026, 12, 25))
+        self.assertGreater(min(a[k] for k in coppia), date(2026, 12, 25))
+        self.assertEqual(andamento(self.eventi)[0], 2)
+
     def test_carico_da_due_a_tre_riapertura(self):
         richiesti = ["tornio", "fresa"]
         self.giro("06")

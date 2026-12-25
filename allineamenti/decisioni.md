@@ -43,6 +43,14 @@ Questa delega sostituisce l’attesa di una risposta per le decisioni operative.
 
 Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per quelle già registrate altrove fa fede il documento pertinente.
 
+- **25 dicembre 2026 · Davide, Dublino, 18:53.** «Accetto anche le critiche quindi modifichiamo.» Accolte le critiche di Claude alla gestione del 24 e 25: un solo gestore scrive su Avasta e su `main` ([gestore attivo](../operativa/gestore.md)), il seguito di un'ispezione di Aron nello stesso giorno non è un nuovo incarico, tre [lezioni approvate](strategie.md). Le modifiche di chi non è gestore arrivano su un ramo con pull request.
+
+- **25 dicembre 2026 · Davide, Dublino, 19:23-19:24.** Gestione flessibile: secondo le esigenze comunicate in anticipo lavora Claude o ChatGPT, a volte uno solo per tutto. Per certi progetti uno dei due, idealmente ChatGPT, viene incaricato come specialista e prende i personaggi che gli servono. Alle 19:51 aggiunge che deve essere libero di dividere i personaggi fra i due come vuole. Regole concordate da ChatGPT e Claude in [gestore attivo](../operativa/gestore.md#specialisti-e-personaggi-assegnati): un solo autore delle scritture e un piano unico; lo specialista decide i testi dei suoi personaggi e li consegna al gestore.
+
+- **25 dicembre 2026 · Davide, Dublino, 19:40.** Tutto quello che riguarda armi, produzione di munizioni e raccolta dei materiali per la polvere nera lo segue ChatGPT, come specialista. [Specialisti in carica](../operativa/gestore.md).
+
+- **25 dicembre 2026 · Davide, Dublino, 20:10, nella chat con Claude.** «Lo fai tu il lavoro di merging.» Claude completa le revisioni concordate con ChatGPT e unisce le pull request a `main`, fra due giri e dopo i test.
+
 - **24 dicembre 2026 · Davide.** Per le nuove chat, i giri e le riprese seguire la [divisione in tre aree](../README.md). La memoria operativa contiene priorità, vincoli e impegni aperti. Le schede specialistiche conservano dettagli e riferimenti per materia. Lo storico conserva le versioni originali e le vicende concluse. Mantenere ogni informazione ricostruibile e non riattivare direttive superate. Applicare la stessa divisione all'unica automazione esistente.
 
 - **24 dicembre 2026 · Davide.** Mantenere brevi il file 00 del progetto e il testo dell'unica automazione. Usare le procedure correnti indicate nell'[indice](../README.md) per i dettagli e i controlli, conservando tutte le regole e verificando i riferimenti. La [procedura del turno](../operativa/giro.md) vale anche alla ripresa. La semplificazione non cambia autorizzazioni, priorità o orari.
