@@ -299,6 +299,18 @@ class TestAvasta(unittest.TestCase):
         with self.assertRaises(Conflitto):
             prossima(p, "Julia", ["",""], self.id, ora=self.ora)
 
+    def test_ordine_cancellato_dopo_la_conferma(self):
+        # Davide svuota a mano una casella già confermata e il giro si interrompe.
+        originale = self.piano()
+        p = conferma(originale, "Vera", originale["dopo"]["Vera"], self.id, ora=self.ora)
+        stato = leggi(json.dumps(avanzamento(p, "1"*40)))
+        ripreso = ricarica(originale, "1"*40, stato, letture=self.letture(self.id))
+        with self.assertRaises(Conflitto):
+            prossima(ripreso, "Vera", ["", ""], self.id, ora=self.ora)
+        # Senza la conferma salvata per persona la ripresa la riproporrebbe: per questo resta per persona.
+        senza = ricarica(originale, "1"*40, None, letture=self.letture(self.id))
+        self.assertEqual(prossima(senza, "Vera", ["", ""], self.id, ora=self.ora), (1, originale["dopo"]["Vera"][0]))
+
     def test_ordine_esistente(self):
         self.orig["Vera"][0] = "Utente"
         with self.assertRaises(Conflitto):

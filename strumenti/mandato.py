@@ -4,7 +4,15 @@ from hashlib import sha1
 from pathlib import Path
 import re
 
-from check import ORDINE
+from check import ORDINE, TURNI
+
+ORE = ("02", "06", "10", "14", "18", "22")
+# In attese.md, a classificazione finita, una riga con questo commento attiva le righe facoltative.
+CLASSIFICATE = re.compile(r"<!--\s*scadenze-marcate\s*-->")
+# Marcatori nelle righe delle attese, di solito nella colonna «Quando si guarda».
+SCADE = re.compile(r"\[scade (\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22))\]")
+OGNI_GIRO = re.compile(r"\[ogni giro\]")
+OGNI_FASE = re.compile(r"\[ogni (" + "|".join(TURNI) + r")\]")
 
 # Parole da verificare separatamente nelle richieste dirette, anche in un unico ordine.
 # Nessuna inferenza dalle citazioni storiche, dalle condizioni o dalle scorte.
@@ -118,11 +126,33 @@ def _controlla(fonti, decisioni):
         raise ValueError(f"{k}: indicare nome, casella e frase oppure stato e riscontro concreto")
 
 
-def assegna(fonti, decisioni):
+def _obbligatorie(complete, attese, destinazioni):
+    righe = {k: v for k, v in complete.items() if k.startswith("A")}
+    if not CLASSIFICATE.search(attese):
+        return set(righe)  # transizione: finché le righe non sono marcate, si decidono tutte
+    if not isinstance(destinazioni, (list, tuple)) or not destinazioni or not all(
+            isinstance(d, str) and re.fullmatch(r"\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)", d) for d in destinazioni):
+        raise ValueError("Servono le destinazioni del piano per le righe obbligatorie")
+    fasi = {TURNI[ORE.index(d[-2:])] for d in destinazioni}
+    ultima = max(destinazioni)
+    return {k for k, v in righe.items()
+            if OGNI_GIRO.search(v) or any(f in fasi for f in OGNI_FASE.findall(v))
+            or any(s <= ultima for s in SCADE.findall(v))}
+
+
+def obbligatorie(fonti, destinazioni):
+    """Righe delle attese da decidere per queste destinazioni: le marcate in scadenza, le ricorrenti
+    e quelle di ogni giro. Prima della classificazione, tutte."""
+    return _obbligatorie(fonti, _documenti()[1], destinazioni)
+
+
+def assegna(fonti, decisioni, destinazioni=None):
     """Preparare prima dei testi. Rileggere le fonti locali anche alla creazione del piano.
 
-    Priorità, richieste e novità richiedono sempre una decisione. Le righe delle attese
-    sono facoltative: nel piano restano solo quelle decise, con lo SHA di attese.md."""
+    Priorità, richieste e novità richiedono sempre una decisione. Le righe delle attese sono
+    obbligatorie finché attese.md non dichiara la classificazione delle scadenze; dopo, solo le
+    marcate per le destinazioni del piano e quelle che il gestore collega a esiti o ordini.
+    Nel piano restano le righe decise, con lo SHA di attese.md."""
     if not isinstance(fonti, dict) or not isinstance(decisioni, dict):
         raise ValueError("Fonti del mandato mancanti o incomplete")
     def estratti(prefisso):
@@ -131,9 +161,19 @@ def assegna(fonti, decisioni):
     if (set(fonti) - set(complete) or any(complete[k] != v for k, v in fonti.items())
             or any(k not in fonti for k in complete if not k.startswith("A"))):
         raise ValueError("Fonti cambiate, riesaminare stato e attese")
-    scelte = {k: v for k, v in complete.items() if not k.startswith("A") or k in decisioni}
+    attese = _documenti()[1]
+    if not CLASSIFICATE.search(attese) and fonti != complete:
+        raise ValueError("Fonti cambiate, riesaminare stato e attese")
+    if CLASSIFICATE.search(attese):
+        scelte = {k: v for k, v in complete.items() if not k.startswith("A") or k in decisioni}
+        if destinazioni is not None:
+            mancano = _obbligatorie(complete, attese, destinazioni) - set(decisioni)
+            if mancano:
+                raise ValueError("Righe delle attese obbligatorie senza decisione: " + ", ".join(sorted(mancano)))
+    else:
+        scelte = dict(complete)
     _controlla(scelte, decisioni)
-    return deepcopy({"fonti": scelte, "decisioni": decisioni, "attese": _sha(_documenti()[1])})
+    return deepcopy({"fonti": scelte, "decisioni": decisioni, "attese": _sha(attese)})
 
 
 def verifica(piano, *, nuovo=False):
@@ -146,7 +186,7 @@ def verifica(piano, *, nuovo=False):
     if "attese" in m and (not isinstance(m["attese"], str) or not re.fullmatch("[0-9a-f]{40}", m["attese"])):
         raise ValueError("SHA delle attese non valido")
     if nuovo:
-        if assegna(m["fonti"], m["decisioni"]) != m:
+        if assegna(m["fonti"], m["decisioni"], destinazioni=piano.get("destinazioni")) != m:
             raise ValueError("Fonti cambiate, riesaminare stato e attese")
     else:
         _controlla(m["fonti"], m["decisioni"])

@@ -45,7 +45,7 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 - **24 dicembre 2026 · Davide.** Mantenere brevi il file 00 del progetto e il testo dell'unica automazione. Usare le procedure correnti indicate nell'[indice](../README.md) per i dettagli e i controlli, conservando tutte le regole e verificando i riferimenti. La [procedura del turno](../operativa/giro.md) vale anche alla ripresa. La semplificazione non cambia autorizzazioni, priorità o orari.
 
-- **25 dicembre 2026 · Davide, Dublino, 19:15.** Approva la proposta di Claude per alleggerire il giro, da far vedere a ChatGPT prima dell'unione: decisione obbligatoria solo per priorità, richieste e novità, con le righe delle attese facoltative; un solo salvataggio delle verifiche a fine giro; prova data dal prodotto finito; stato corto. [Procedura tecnica](../strumenti/README.md).
+- **25 dicembre 2026 · Davide, Dublino, 19:15.** Approva la proposta di Claude per alleggerire il giro, rivista con ChatGPT lo stesso giorno: decisione sempre obbligatoria per priorità, richieste e novità; righe delle attese facoltative solo dopo la classificazione, con i marcatori obbligatori per scadenze, ricorrenze e ogni giro; conferme salvate per persona come prima; prova data dal prodotto finito; stato corto. [Procedura tecnica](../strumenti/README.md).
 
 ## Caselle e nome del giro
 
