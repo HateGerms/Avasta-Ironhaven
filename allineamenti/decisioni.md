@@ -82,3 +82,7 @@ Per ora il Volt portatile resta assegnato a Varrik. Per l'equipaggiamento fa fed
 **Davide, 25 dicembre 2026, Dublino, dopo l’Afternoon.** «Vera prova di nuovo a instaurare una connessione.» Vera resta dedicata a questa missione. Riprendere il dialogo nella lingua aliena e i segni utili al contatto, adattando i [precedenti di Roger](../storico/22-roger-piano.md#3-lealtà) alle risposte effettive di Drone163. Una scorta accompagna Vera e resta in allerta per tutta la visita, andata e ritorno compresi, finché ci si potrà fidare. Coordinare entrambi gli ordini. Se manca la scorta, rinviare la visita.
 
 Superato il silenzio per questa missione dal primo turno utile, compresa la finestra Evening ancora aperta se rettificabile. Restano la porta chiusa, la custodia e il divieto di offerte di cibo e acqua. Nessuna estensione automatica dei privilegi di Roger. Distinguere il primo scambio dalla fiducia e lasciare a Davide la decisione di togliere la scorta. Le altre missioni chiuse rimangono tali.
+
+## Ripresa del 25 dicembre
+
+**25 dicembre 2026 · Davide, Dublino, dopo l’Evening.** «Attiva». Revocata la pausa dei turni. Riprendere il giro dell’Evening per la Midnight nella finestra utile e continuare con l’unica automazione già attiva. Invariati gestore, progetti sospesi, riserve e limiti di accesso.
