@@ -24,10 +24,10 @@ Per ogni reparto indicare quale risultato concreto si cerca e quale ostacolo res
 Sviluppare Ironhaven fino a rendere autonome raccolta, scavo, fusione ed esplorazione. Dare priorità agli impianti che fanno risparmiare turni. Lavorare in parallelo sulle diverse discipline. I numeri sotto appartengono al documento 25, distinti dai passi della scala.
 
 - 1 completato con la stazione di ricarica. Roger è partito.
-- 2, catalogo dei pezzi e delle loro funzioni, e 6, laboratorio, dipendevano da Roger. Attendere una decisione di Davide per ridefinirli. [Proposta precedente, punto 4](../storico/00d-istruzioni-progetto-correzioni-22-dicembre.md).
+- **2 e 6 · Ripresa autorizzata da [Davide il 25 dicembre 2026, Dublino](decisioni.md#progetti-tecnologici-e-ritmo-di-avasta).** Il gestore incaricato, ChatGPT o Claude, guida lo sviluppo in tutti i rami con la squadra di Ironhaven e la [scala tecnologica](scala.md), senza attendere Roger. Per il **2** proseguire il catalogo dei pezzi della nave e degli artefatti, distinguendo le funzioni dimostrate da quelle da accertare. Per il **6** proseguire lo sviluppo del laboratorio secondo le necessità dei progetti. Per ogni nuovo progetto vale la [procedura delle schede](../strumenti/scala.md). [Proposta precedente, punto 4](../storico/00d-istruzioni-progetto-correzioni-22-dicembre.md).
 - 3 impiegare gli artefatti a casa, un uso nuovo alla volta. 4 ricaricare le celle, poi riprodurle. 5 prevenire le scorte a zero. Nuovo pemmican e fibra di bast arrivata, quantità da verificare. Vasca rivestita e seconda prova ad acqua riuscita al Noon del 24.
 - 7 sette e i due carri con Drone163 e la fonte sono a Volcanic Mouth, ancora fuori da Ironhaven. Nyx è a Cliffs Foot senza tracce di Reptile. Valgono le istruzioni attuali. Le precedenti fasi di esplorazione sono chiuse.
-- 8–10 e la ripresa di L.U.N.A. richiedono la decisione di Davide. L'androide è sospeso. I motori alieni restano riservati.
+- **8–10 sospesi** per conferma di Davide del 25 dicembre 2026. Riprodurre i pezzi alieni, scegliere la macchina di punta e riprendere L.U.N.A. richiedono una nuova decisione di Davide. L'androide resta sospeso. I motori alieni restano riservati.
 
 ## Preparazione a lungo termine
 
