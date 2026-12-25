@@ -6,7 +6,7 @@
 
 **Altri assistenti** · Claude: revisione in sola lettura, giro automatico sospeso dal 24 dicembre 2026 alle 03:16 di Dublino.
 
-**Specialisti in carica** · nessuno.
+**Specialisti in carica** · ChatGPT per armi, munizioni e polvere nera, compresa la raccolta dei materiali come il salnitro (Davide, 25 dicembre 2026, 19:40). Personaggi da indicare qui all'avvio di ogni incarico. Decorrenza dall'accordo fra ChatGPT e Claude.
 
 Secondo le esigenze che Davide comunica in anticipo, il gestore può essere ChatGPT o Claude, e a volte uno solo fa tutto. Solo il gestore attivo scrive su Avasta e su `main`, salvo uno specialista nei limiti scritti qui sotto. Questa pagina cambia soltanto per decisione di Davide.
 
