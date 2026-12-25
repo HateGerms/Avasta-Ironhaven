@@ -51,10 +51,10 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 
 ### Primo lavoro del 25 dicembre
 
-La riserva Morning prevede già il riscontro di Varrik. Al giro Morning delle 06:35 di Dublino confrontare il suo esito con Gear e cronache e preparare il Noon se la fase è aperta. Avviare lo studio esterno anche se il secondo carro è ancora bloccato. Conservare i lavori compatibili, la linea di Iris e l'affiancamento di Aron senza assegnare la stessa persona a due postazioni insieme.
+**Davide, 25 dicembre 2026, Dublino, dopo il Noon.** Per ora il Volt portatile resta a Varrik. Il suo Gear conferma la dotazione. La posizione sul carro per illuminare il lavoro non blocca la consegna della fonte e delle lamiere. Proseguire lo studio esterno della fonte già avviato. Conservare i lavori compatibili, la linea di Iris e l'affiancamento di Aron senza assegnare la stessa persona a due postazioni insieme.
 
 - **Primo carro.** Gromm e Baldrik si incontrano in Zone D. Usare lo [stesso elenco](artefatti.md) da entrambi i lati, per lotti se occorre. Baldrik conserva tutto il bottino nel proprio Gear. Verificare anche la cella condivisa con Drogath, le voci accorpate e le quantità che Baldrik aveva già. Lasciare carro e quattro pietre a Gromm. Se il passaggio è parziale riprendere dal residuo. Accertare che il pianale sia libero.
-- **Secondo carro.** Se Varrik e le schede non chiariscono la collocazione dell'unico Volt e delle quattro lampade, avvisare Davide e mantenere il carico fermo. Intanto Vera e Aeryth possono leggere i segni visibili. Appena chiarito, Drogath coordina con Iris la consegna delle sole lamiere per i sabot, tenendo distinti i profilati. Verificare che le legature della fonte restino sicure. Drogath e Baldrik indicano entrambi il passaggio del Brak II con la fonte fissata. Controllare il Gear di Baldrik e le due cronache. Se il carro resta fuori scheda, lasciare aperta la custodia. Nessun sollevamento per il passaggio.
+- **Secondo carro.** Lasciare a Varrik il Volt e le quattro lampade, evitando di coinvolgerli nei trasferimenti. Drogath coordina con Iris la consegna delle sole lamiere per i sabot, tenendo distinti i profilati. Verificare che le legature della fonte restino sicure. Drogath e Baldrik indicano entrambi il passaggio del Brak II con la fonte fissata. Controllare il Gear di Baldrik e le due cronache. Se il carro resta fuori scheda, lasciare aperta la custodia. Nessun sollevamento per il passaggio.
 
 ### Scheda di lavoro e prove
 
