@@ -6,7 +6,7 @@
 
 **Priorità** · Vera dedicata al contatto con Drone163, sempre accompagnata da una scorta in allerta. Scaricare dal Brak le celle compatte col sacco di Baldrik. Separare le lamiere per Iris e affidare a Baldrik il Brak II con la fonte fissata, con riscontro distinto per ogni consegna. Fonte chiusa e spenta. Procedere sulle giare selezionate, sulla riga di Aron e sulle scorte di bende e filato.
 
-**Prossimo turno** · Evening del 25 dicembre alle 18:00 di Dublino. Undici prime caselle verificate. [Piano](piani/2026-12-25_14.json) e [verifiche](piani/2026-12-25_14.verifiche.json).
+**Prossimo turno** · Evening del 25 dicembre alle 18:00 di Dublino. Per il bilancio valgono il [piano rettificato](piani/rettifiche/2026-12-25_14_vera_drone163.json) e le [undici conferme](piani/rettifiche/2026-12-25_14_vera_drone163.verifiche.json). Solo Vera e Aeryth cambiate rispetto al [piano iniziale](piani/2026-12-25_14.json). Verificare la scorta dalla cucina al rientro e la risposta spontanea di Drone163, se presente. Studio delle uscite sul Brak II rinviato, consegne dei carri invariate.
 
 **Bilancio** · Afternoon incluso una volta, 8 pieni e 3 con difetto. Totale 846 pieni su 962.
 
