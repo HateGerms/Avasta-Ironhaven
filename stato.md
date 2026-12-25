@@ -1,20 +1,20 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-25_10 · Noon del 25 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-25_14 · Afternoon del 25 dicembre 2026 · Atlas
 
-[Registro del turno](registri/2026-12-25_10.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
+[Registro del turno](registri/2026-12-25_14.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Al prossimo turno predisporre più capacità per Baldrik senza togliere nulla dal Gear. Continuare sulla fonte spenta usando i segni verificati e il manuale. Coordinare le sole lamiere per Iris e il Brak II con la fonte per Baldrik. Il Volt resta assegnato a Varrik. Sistemare i forni con Aron a freddo, verificare asciugatura e conservare scorte e medicazioni.
+**Priorità** · Scaricare dal Brak le celle compatte col sacco di Baldrik. Separare le lamiere per Iris e affidare a Baldrik il Brak II con la fonte fissata, con riscontro distinto per ogni consegna. Fonte chiusa e spenta. Procedere sulle giare selezionate, sulla riga di Aron e sulle scorte di bende e filato.
 
-**Prossimo turno** · Afternoon del 25 dicembre alle 14 di Dublino. Undici prime caselle verificate. [Piano](piani/2026-12-25_10.json) e [verifiche](piani/2026-12-25_10.verifiche.json).
+**Prossimo turno** · Evening del 25 dicembre alle 18:00 di Dublino. Giro Afternoon in corso.
 
-**Bilancio** · Noon incluso una volta, 8 pieni, 1 con difetto e 2 parziali. Totale 838 pieni su 951.
+**Bilancio** · 8 pieni e 3 con difetto da includere alla chiusura. Base 838 pieni su 951.
 
 ## Posizioni e rientro
 
-**Nyx** · Otre pieno. Ha contato 20 pacchi di carne secca e 3 porzioni sfuse sane in Zone D, poi dormito spontaneamente fino a fine turno. Nessuna ricerca di Reptile.
+**Nyx** · A Zone D, ha separato i fasci asciutti di ibisco a file di cinque. Otre pieno. Totale dei fasci non narrato.
 
-**Volcanic Mouth** · Tutti a Ironhaven. Dieci Healthy e Varrik in Room 2, benda asciutta e 8 ore di recupero. Nyx in Room 3 dopo il conteggio e sonno spontaneo. Vera, Aeryth, Drogath, Gromm e Baldrik sulla promenade. Iris al banco, Julia al telaio, Nymeris al laboratorio, Durin alle giare. Brak parzialmente scaricato e fermo con 6 piastrelle, 2 alloggiamenti e 5 celle legati. Brak II in piano e fuori Gear, fonte spenta, legature salde. Varrik e Drogath vi hanno visto il Volt e quattro lampade. Il Gear li attribuisce a Varrik. Un solo insieme. Consegne di carro e lamiere ancora da eseguire. Ray Gun destinato a Gundren ancora su Drogath.
+**Volcanic Mouth** · Tutti a Ironhaven, dieci Healthy. Varrik in Room 2, benda asciutta e quattro ore residue. Brak fermo, restano sei piastrelle, due alloggiamenti e cinque celle, una condivisa. Il sacco vuoto ora è nel Gear di Baldrik. Brak II sulla promenade, fonte chiusa e spenta. Volt e quattro lampade nel Gear di Varrik. Ray Gun destinato a Gundren ancora su Drogath.
 
 - Davide, 23 dicembre alle 22:53 e 22:54. Rientro immediato. Curare Drone163 e portarlo a casa. La ricerca nella nave, il corridoio est e i colloqui con lui sono chiusi. Conservare la strong room del gatehouse come indicato nelle [attese](attese.md). Stufa, letto, coperte, dotazione di acqua salata e razioni minerali, chiavistello esterno provato. Rispettare il divieto di offerte e dialogo.
 - **Due Repel Stones riservate** 🗣 (notte fra il 23 e il 24 dic: "Teniamone due per un altro progetto."): le due nello zaino di Durin; non vanno sotto i carretti. Quale progetto ❓, lo dice Davide.
@@ -76,3 +76,12 @@ Conservare qui solo fatti e vincoli ancora da riportare nei documenti di settore
 - Vera e Aeryth riconoscono i segni di distribuzione ausiliaria e ingresso. Classe, fluido, altri collegamenti e regime della fonte ancora ignoti.
 - Aron ha ricevuto i cacciaviti e ispezionato i due forni a freddo. La sera un unico resoconto, nessuna segnalazione di macchine assenti. Nessuna pelle asciutta da tagliare.
 - Scorte confermate, 32 pacchi di pemmican, 20 di carne secca e tre porzioni sane a parte. Kacia ha registrato i conteggi.
+
+### Riscontri Afternoon del 25 dicembre
+
+- Sacco nel Gear, adatto a celle compatte e parti imbottite, piastrelle da legare all’esterno. Manuali concordi sul ramo di raffreddamento e alimentazione. Fonte chiusa e spenta.
+- Con Aron pulisce fondo e perni del forno ceramico, poi cenere e polvere del forno ad arco. Elettrodi lasciati in sede. Entrambi freddi e spenti, olio usato.
+- Fabbro smista l’acciaio, Lollino pulisce la morsa e Iris riserva il pezzo diritto. Scorta bassa. Scatola sul banco. Iris riscontra anche la manutenzione dei due forni con Julia e Aron.
+- Kacia registra tre teglie di sego solidificato, due di capra e volpe e una di cinghiale quasi esaurita. Caldaia con sego liquido, trogolo vuoto. Strisce secche sul ripiano, quelle ancora umide distanziate, porta della Drying House richiusa.
+- Cella spenta e asciutta. Bende comuni scarse, giare comuni di ipoclorito vuote, nove colture attive. Totali di pacchi e tamponi medicinali omessi. Riserva di Varrik separata.
+- Giare asciutte e integre abbinate ai coperchi, altre lasciate ad asciugare. Annuncia il totale senza che il numero compaia. Disponibilità esatta aperta.

@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-25_10",
+  "turno": "2026-12-25_14",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,8 +8,8 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Kacia conta 32 pacchi sigillati di pemmican. Nyx conta 20 pacchi sigillati di carne secca e 3 porzioni sfuse sane e riferisce entrambe le cifre a Kacia.",
-      "turno": "2026-12-25_10"
+      "fonte": "Vera registra tre teglie di sego solido e una caldaia di sego liquido. Le strisce asciutte sono separate dalle umide. Nyx ha disposto i fasci lunghi e asciutti in file di cinque, totale assente.",
+      "turno": "2026-12-25_14"
     },
     "19": {
       "stato": "in corso",
@@ -18,8 +18,18 @@
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Vera e Aeryth hanno identificato i segni di distribuzione ausiliaria e valvola d’ingresso sulla fonte spenta. Durin trova il Brak II in piano con legature salde. Funzione e limiti ignoti. Volt e lampade visti sul carro da Varrik e Drogath, ma ancora nel Gear di Varrik.",
-      "turno": "2026-12-25_10"
+      "fonte": "Baldrik e Aeryth identificano dai manuali la valvola direzionale del ramo ausiliario di raffreddamento e alimentazione. Mezzo richiesto e funzione complessiva ancora ignoti. Fonte chiusa, spenta e fissata.",
+      "turno": "2026-12-25_14"
+    },
+    "10": {
+      "stato": "in corso",
+      "fonte": "Nymeris trova la cella asciutta e spenta, nove colture attive e la riserva di Varrik distinta. Bende comuni scarse e giare comuni di ipoclorito vuote.",
+      "turno": "2026-12-25_14"
+    },
+    "16": {
+      "stato": "in corso",
+      "fonte": "Durin abbina i coperchi alle giare a parete asciutta e integra. Julia e Aron trovano il forno ceramico pulito e pronto per il lotto asciutto, ancora spento. Totale giare omesso.",
+      "turno": "2026-12-25_14"
     }
   },
   "schede": {
@@ -77,8 +87,8 @@
           "prova": "Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione",
           "esito": {
             "stato": "in corso",
-            "fonte": "Durin ha consegnato ad Aron i due cacciaviti provati. Julia conferma che Aron li ha riposti con gli altri attrezzi. Riga ancora mancante.",
-            "turno": "2026-12-25_10"
+            "fonte": "Iris, Fabbro e Lollino mettono da parte acciaio da utensili diritto al banco per la riga. Riga ancora da costruire e provare.",
+            "turno": "2026-12-25_14"
           }
         },
         {
@@ -123,19 +133,23 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Kacia conta 32 pacchi sigillati di pemmican. Nyx conta 20 pacchi sigillati di carne secca e 3 porzioni sfuse sane e riferisce entrambe le cifre a Kacia."
+      "Vera registra tre teglie di sego solido e una caldaia di sego liquido. Le strisce asciutte sono separate dalle umide. Nyx ha disposto i fasci lunghi e asciutti in file di cinque, totale assente."
     ],
-    "19": [
+    "10": [
       "in corso",
-      "Iris ha riconfermato ed etichettato il lotto di 64 bossoli validi. Banco pulito e asciutto, sabot custoditi separatamente."
+      "Nymeris trova la cella asciutta e spenta, nove colture attive e la riserva di Varrik distinta. Bende comuni scarse e giare comuni di ipoclorito vuote."
+    ],
+    "16": [
+      "in corso",
+      "Durin abbina i coperchi alle giare a parete asciutta e integra. Julia e Aron trovano il forno ceramico pulito e pronto per il lotto asciutto, ancora spento. Totale giare omesso."
     ],
     "20": [
       "in corso",
-      "Vera e Aeryth hanno identificato i segni di distribuzione ausiliaria e valvola d’ingresso sulla fonte spenta. Durin trova il Brak II in piano con legature salde. Funzione e limiti ignoti. Volt e lampade visti sul carro da Varrik e Drogath, ma ancora nel Gear di Varrik."
+      "Baldrik e Aeryth identificano dai manuali la valvola direzionale del ramo ausiliario di raffreddamento e alimentazione. Mezzo richiesto e funzione complessiva ancora ignoti. Fonte chiusa, spenta e fissata."
     ],
     "21.2": [
       "in corso",
-      "Durin ha consegnato ad Aron i due cacciaviti provati. Julia conferma che Aron li ha riposti con gli altri attrezzi. Riga ancora mancante."
+      "Iris, Fabbro e Lollino mettono da parte acciaio da utensili diritto al banco per la riga. Riga ancora da costruire e provare."
     ]
   }
 }

@@ -37,3 +37,5 @@ Per il residuo sul Brak usare il riscontro del Noon sopra. Per l'assegnazione de
 - Ogni Ray Gun è un'arma che spara, mai guasta, a mano nuda: "that melts clean through anything", o "that melts anything a valley away" per uno sparo lungo. In casa è anche un attrezzo che taglia e fonde la roccia, con le stesse parole.
 - **Brak II** 🗣: secondo carretto, di Drogath, quattro Repel Stones; nei prompt "the Brak II, your second hovering cart".
 - **Mist Stone** 🗣: accesa fuori e in combattimento, spenta davanti a chi si deve convincere. Impianti fissi, Ray Gun anche attrezzo: `02a` principi 13 e 14.
+
+**[Afternoon del 25 dicembre](../registri/2026-12-25_14.md)** · Sacco nel Gear, adatto a celle compatte e parti imbottite, piastrelle da legare all’esterno. Manuali concordi sul ramo di raffreddamento e alimentazione. Fonte chiusa e spenta. Sei piastrelle, due alloggiamenti e cinque celle sul Brak. Gromm e Baldrik confermano la capienza del sacco per pezzi compatti. Corsia libera. Un blocco condiviso contato una volta. Volt e lampade restano assegnati a Varrik. Lamiere e Brak II ancora da consegnare.
