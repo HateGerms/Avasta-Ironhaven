@@ -6,9 +6,9 @@
 
 **Priorità** · Al prossimo turno predisporre più capacità per Baldrik senza togliere nulla dal Gear. Continuare sulla fonte spenta usando i segni verificati e il manuale. Bloccare le consegne del Brak II e delle lamiere finché il Gear di Varrik resta discordante. Sistemare i forni con Aron a freddo, verificare asciugatura e conservare scorte e medicazioni.
 
-**Prossimo turno** · Afternoon del 25 dicembre alle 14 di Dublino. Giro Noon in corso.
+**Prossimo turno** · Afternoon del 25 dicembre alle 14 di Dublino. Undici prime caselle verificate. [Piano](piani/2026-12-25_10.json) e [verifiche](piani/2026-12-25_10.verifiche.json).
 
-**Bilancio** · 8 pieni, 1 con difetto, 2 parziali da includere alla chiusura. Base 830 pieni su 940.
+**Bilancio** · Noon incluso una volta, 8 pieni, 1 con difetto e 2 parziali. Totale 838 pieni su 951.
 
 ## Posizioni e rientro
 
