@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [25/12/26 · 18](../registri/2026-12-25_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [25/12/26 · 22](../registri/2026-12-25_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -23,10 +23,12 @@ Nessuna assenza esplicita da verificare.
 
 ## Come cambia il carico
 
+- [25/12/26 · 22](../registri/2026-12-25_22.md) · Riscontri **2/2** · Limite 3 → 3 · prova ridotta o rapporto parziale.
 - [24/12/26 · 22](../registri/2026-12-24_22.md) · Riscontri **2/2** · Limite 2 → 3 · provare un macchinario in più.
 
 ## Ultimi rapporti di fine giornata
 
+- [25/12/26 · 22](../registri/2026-12-25_22.md) · **ricevuto** · Aron conferma entrambi i forni spenti, puliti e meccanicamente in ordine. Cerniere del ceramico oliate e rappezzo del forno grande asciutto.
 - [24/12/26 · 22](../registri/2026-12-24_22.md) · **ricevuto** · Tornio a vite madre e fresatrice motorizzata ispezionati e oliati, entrambi in ordine senza necessità di riparazioni oggi.
 
 ## Macchinari per postazione
@@ -65,8 +67,8 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [25/12/26 · 14](../registri/2026-12-25_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Cenere e polvere rimosse a freddo, refrattario integro, elettrodi in sede, spento |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [25/12/26 · 18](../registri/2026-12-25_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Freddo e spento, sei giare con coperchi pronte accanto |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [25/12/26 · 22](../registri/2026-12-25_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Aron lo riferisce pulito e integro, rappezzo asciutto. Spento durante la cottura e la fonderia |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [25/12/26 · 22](../registri/2026-12-25_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Completato il ciclo di sei giare e coperchi, spento con lotto in raffreddamento |
 
 ### Sollevamento sulla terrazza
 
@@ -124,7 +126,7 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Ispezionato e oliato, in ordine |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [25/12/26 · 22](../registri/2026-12-25_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Ispezionato e oliato, in ordine |
 | [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 30/12/26 | Affiancato | Ispezionata e oliata, in ordine |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | ? | — | 26/12/26 | Affiancato | Motore 6 |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 26/12/26 | Affiancato | Completato e provato |

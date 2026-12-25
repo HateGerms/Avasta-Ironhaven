@@ -4,6 +4,8 @@
 
 **Davide, 25 dicembre 2026, Dublino, dopo il Noon.** Il Volt è stato costruito apposta per essere trasportato. Resta assegnato a Varrik fino a nuova indicazione. Un Volt e quattro lampade nel suo Gear. Varrik li aveva [lasciati sul Brak II per illuminare il lavoro](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md#L38). Quel supporto fisico è compatibile con la dotazione di Varrik. La fonte primaria della nave resta fissata al Brak II. Escludere Volt e lampade dai passaggi a Baldrik e Iris. Nessuna nuova ricerca del Volt a scheda invariata.
 
+**[Midnight del 25 dicembre](../registri/2026-12-25_22.md)** · Nel Gear di Baldrik due alloggiamenti distinti per controllo ambientale e unità di controllo, quattro piastrelle ceramiche e il blocco ausiliario trasferito, ancora marcato condiviso con Drogath e Gromm. Una cella sola. Sul Brak di Gromm restano due piastrelle legate e le quattro pietre montate. Il Brak II è nel Gear di Baldrik con fonte chiusa e spenta. Schema aggiornato con indicazioni su fluido e uscita. Volt e quattro lampade restano nel Gear di Varrik.
+
 **[Evening del 25 dicembre](../registri/2026-12-25_18.md)** · Gromm e Baldrik confermano il passaggio di un blocco rettangolare e tre ausiliari nel sacco di Baldrik. Sul Brak di Gromm restano un solo blocco ausiliario condiviso con Drogath, due alloggiamenti distinti per controllo ambientale e unità di controllo e sei piastrelle ceramiche. Quattro pietre montate. Il Gear di Baldrik conferma anche il Brak II, con fonte primaria chiusa e spenta e profilati. Iris e Drogath confermano le sei lamiere al banco di precisione. Consegne del secondo carro e delle lamiere chiuse. Volt e quattro lampade restano nel Gear di Varrik.
 
 **Riscontro storico** · [2026-12-24_10](../registri/2026-12-24_10.md) · Riscontri fino al Noon del 24. Al confine nord di Volcanic Mouth il Gear di Gromm conferma Drone163 legato e coperto sul Brak. Sul Brak II fonte primaria spenta e assicurata. Varrik e la voce Brak II di Drogath riportano entrambi il Volt e quattro lampade. Allora la custodia era in dubbio. Un solo insieme. Due Repel Stones di Durin riservate. Ray Gun destinato a Gundren ancora nel Gear di Drogath. Verificare il Gear reale e le discrepanze prima di ogni uso.
@@ -21,7 +23,7 @@ Per gli effetti e il primo utilizzatore consultare [06](../fonti/06.md). Il rife
 
 ## Dotazioni storiche prima dello scarico
 
-Per il residuo sul Brak usare il riscontro dell’Evening sopra. Per l'assegnazione del Volt vale il chiarimento del 25.
+Per il residuo sul Brak usare il riscontro della Midnight sopra. Per l'assegnazione del Volt vale il chiarimento del 25.
 
 - **Ray Gun: 56 nostri** (dall'Evening del 23, col Ray Gun di Drone163; scheda di Aeryth delle 18:16), più quello di Calla: Julia 20, Iris 20, **Aeryth 6**, Nymeris 2, **Gromm 2**, uno a testa Vera, Nyx, Varrik, Drogath (📜 "designated for Gundren"), Baldrik, Durin. Al corridoio est nessun Ray Gun per terra (Varrik, Midnight del 23).
 - **Tutto il bottino è sul Brak (Gromm)**: gruppo motore dell'aria, alloggiamento dell'unità ambientale, sei piastrelle di ceramica, cinque blocchi cella (uno ausiliario condiviso con Drogath, uno rettangolare, tre ausiliari), capsule dei condensatori al tantalio, alloggiamento dell'unità di controllo a strati, condotti di niobio, unità relè-regolatore cilindrica, sotto-pannello di sensori ottici, gruppo ottico di instradamento, gruppo di sensori ottici, **rocchetto di rete conduttiva micro-YBCO**.

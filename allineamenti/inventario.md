@@ -1,10 +1,12 @@
 # Ironhaven · Inventario e mappa
 
-**Aggiornato all’[Evening del 25 dicembre](../registri/2026-12-25_18.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
+**Aggiornato alla [Midnight del 25 dicembre](../registri/2026-12-25_22.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
 
 Questa è la versione operativa del documento 12. Il [documento 05 originale](../fonti/05.md) conserva la situazione del Morning del 23. Le informazioni datate restano riferimenti storici. Controllare le schede e le cronache successive prima di assegnare un lavoro.
 
 **Manutenzione per postazioni.** Il [registro di Aron](manutenzione.md) seleziona solo i macchinari completi. I componenti e le dotazioni restano documentati qui. Ogni macchina conta una sola volta nel resoconto.
+
+**[Midnight del 25 dicembre](../registri/2026-12-25_22.md)** · Nel Gear di Baldrik due alloggiamenti distinti per controllo ambientale e unità di controllo, quattro piastrelle ceramiche e il blocco ausiliario trasferito, ancora marcato condiviso con Drogath e Gromm. Una cella sola. Sul Brak di Gromm restano due piastrelle legate e le quattro pietre montate. Il Brak II è nel Gear di Baldrik con fonte chiusa e spenta. Schema aggiornato con indicazioni su fluido e uscita. Volt e quattro lampade restano nel Gear di Varrik.
 
 **[Evening del 25 dicembre](../registri/2026-12-25_18.md)** · Gromm e Baldrik confermano il passaggio di un blocco rettangolare e tre ausiliari nel sacco di Baldrik. Sul Brak di Gromm restano un solo blocco ausiliario condiviso con Drogath, due alloggiamenti distinti per controllo ambientale e unità di controllo e sei piastrelle ceramiche. Quattro pietre montate. Il Gear di Baldrik conferma anche il Brak II, con fonte primaria chiusa e spenta e profilati. Iris e Drogath confermano le sei lamiere al banco di precisione. Consegne del secondo carro e delle lamiere chiuse. Volt e quattro lampade restano nel Gear di Varrik.
 
@@ -169,6 +171,8 @@ Grande caverna dentro un vulcano, zona **Volcanic Mouth**, angolo sud-est (🎭 
 - I **pezzi della nave** vanno tutti a Baldrik (a gruppi, nei turni di sonno): `13b` e `23`, paragrafo 7.
 
 ## 3. Scorte
+
+**[Midnight del 25 dicembre](../registri/2026-12-25_22.md)** · Iris conserva i sedici sabot conformi nel Gear. Due fuori misura restano nella scatola. La riga in acciaio per la manutenzione è stata consegnata ad Aron. Zinco metallico di Durin e Fabbro sul ripiano di raffreddamento, peso ignoto. Sei giare con coperchi cotte e in raffreddamento a forno spento. Kacia ha porzionato la capra salata al Frost. Tela nuova per bende e matasse fini al telaio. Nel laboratorio nuovo lotto di polvere di gioco separato ed etichettato, peso ignoto. Scaffale medico riordinato.
 
 [Evening del 25 dicembre](../registri/2026-12-25_18.md) · Kacia registra e confeziona le strisce secche. Nuovo totale ignoto. Al Noon risultavano 32 pacchi di pemmican, 20 di carne secca e tre porzioni sane a parte. Tre teglie di sego solidificato all’Afternoon, una di cinghiale quasi finita e due di capra e volpe. Sego liquido in caldaia. Nyx consegna un fascio a Julia e lega la fibra asciutta restante. Julia aggiunge filato e file regolari di tela da mantello. Pelli affidate ad Aron, esito ignoto. Nymeris colloca due pacchi comuni di medicazioni sullo scaffale del laboratorio, tela pulita quasi finita. Riserva di Varrik separata.
 

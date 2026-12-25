@@ -2,7 +2,9 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [Evening del 25 dicembre](../registri/2026-12-25_18.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+**Ultimo turno verificato** · [Midnight del 25 dicembre](../registri/2026-12-25_22.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+
+**[Midnight del 25 dicembre](../registri/2026-12-25_22.md)** · Tutti Healthy. Vera e Aeryth a Zone D dopo il saluto senza risposta. Segnale Home confermato nel piano. Aron ha riferito sui due forni e ha ricevuto da Iris la riga personale. Kacia ha porzionato al Frost, Arzazi ha tenuto i cancelli e ritorto la corda. Lollino ha assistito Iris al banco, Fabbro ha lavorato allo zinco e allo smistamento con Durin.
 
 **Evening del 25** · Tutti Healthy. Varrik guarito secondo la sua cronaca, medicazione asciutta confermata da Nymeris. Julia riferisce indolenzimento alle spalle. Vera resta dedicata a Drone163 con Aeryth di scorta. L’alieno è rimasto silenzioso, il rientro è avvenuto insieme. Arzazi di guardia, Kacia ha registrato le strisce secche. Aron è partito per la conceria. Lollino e Fabbro hanno ricevuto le indicazioni di Durin al forno ceramico. Risultato delle deleghe da verificare.
 
