@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from supporto_scala import prepara_scala, letti
-from mandato import assegna, obiettivi as voci, raccogli
+from mandato import assegna, obbligatorie, obiettivi as voci, raccogli
 
 from check import CASA, ORDINE
 from giro import crea, obiettivi, ricarica
@@ -255,12 +255,59 @@ class Strategie(unittest.TestCase):
                                       "\n\n## Ricordi\n| Cosa | Chi | Prossima |\n|---|---|---|\n| Lupo | Vera | Oggi |")
         fonti = raccogli([], [])
         self.assertIn("Lupo", fonti["A02"])
+        # Transizione: senza classificazione delle scadenze ogni riga resta da decidere.
         with self.assertRaisesRegex(ValueError, "A02"):
             assegna(fonti, self.decisioni)
         with self.assertRaisesRegex(ValueError, "A02"):
             assegna(fonti, dict(self.decisioni, A02=["attesa", "ok"]))
         with self.assertRaisesRegex(ValueError, "Fonti cambiate"):
             self.piano()
+
+    def classifica(self, *righe):
+        self.archivio.return_value = (self.documenti[0], "<!--scadenze-marcate-->\n| Cosa | Quando |\n|---|---|\n"
+                                      + "\n".join(righe))
+        return raccogli([], [])
+
+    def test_righe_facoltative_dopo_la_classificazione(self):
+        fonti = self.classifica("| Mantelli | Dopo la concia |", "| Lupo | Al Noon del 25 controllato |")
+        self.mandato = assegna(fonti, {"P": ["Vera", 1, "baskets"]})
+        p = self.piano()
+        self.assertEqual(set(p["mandato"]["fonti"]), {"P"})
+        self.assertRegex(p["mandato"]["attese"], "^[0-9a-f]{40}$")
+        with self.assertRaisesRegex(ValueError, "A07"):
+            assegna(fonti, {"P": ["Vera", 1, "baskets"], "A07": ["attesa", "Riga che non esiste nelle attese"]})
+        with self.assertRaisesRegex(ValueError, "N01"):
+            assegna(raccogli([], ["Vera, the pantry is full"]), {"P": ["Vera", 1, "baskets"]})
+        self.mandato["attese"] = "0" * 40
+        with self.assertRaisesRegex(ValueError, "Fonti cambiate"):
+            self.piano()
+
+    def test_marcatori_delle_scadenze(self):
+        fonti = self.classifica("| Mantelli | Dopo la concia |",
+                                "| Rapporto di Aron | Ogni sera [ogni Midnight] |",
+                                "| Lupo | Al Noon del 25 controllato, poi alla Midnight |",
+                                "| Cancelli | [ogni giro] |",
+                                "| Consegna a Iris | [scade 2026-12-24_10] |")
+        # Dall'Evening la destinazione è la Midnight: rapporto di Aron obbligatorio, data storica no.
+        self.assertEqual(obbligatorie(fonti, ["2026-12-24_22"]), {"A02", "A04", "A05"})
+        self.assertEqual(obbligatorie(fonti, ["2026-12-24_10"]), {"A04", "A05"})
+        self.assertEqual(obbligatorie(fonti, ["2026-12-24_06"]), {"A04"})
+        decise = {"P": ["attesa", "Priorità rivista per la notte"], "A04": ["vincolo", "Cancelli chiusi da Arzazi"],
+                  "A05": ["attesa", "Consegna dopo il rientro di Iris"]}
+        with self.assertRaisesRegex(ValueError, "obbligatorie senza decisione: A02"):
+            assegna(fonti, decise, destinazioni=["2026-12-24_22"])
+        decise["A02"] = ["attesa", "Julia chiede il rapporto alla Midnight"]
+        self.assertEqual(set(assegna(fonti, decise, destinazioni=["2026-12-24_22"])["fonti"]),
+                         {"P", "A02", "A04", "A05"})
+
+    def test_piano_salvato_prima_dell_alleggerimento(self):
+        p = self.piano()
+        lettura = {n: dict(nome=n, turno=self.turno, completo=True, voci=["Basket"]) for n in ORDINE}
+        del p["mandato"]["attese"]
+        self.assertEqual(ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura))), p)
+        p["mandato"]["attese"] = "non è uno sha"
+        with self.assertRaisesRegex(ValueError, "SHA"):
+            ricarica(p, "b"*40, None, letture=(lettura, deepcopy(lettura)))
 
     def test_dati_incompleti(self):
         for arg in ((None, []), ([""], []), ([], None)):
