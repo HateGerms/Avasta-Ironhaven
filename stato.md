@@ -4,7 +4,7 @@
 
 [Registro del turno](registri/2026-12-25_14.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Documentazione per attività](specialistica/README.md)
 
-**Priorità** · Vera dedicata al contatto con Drone163, sempre accompagnata da una scorta in allerta. Scaricare dal Brak le celle compatte col sacco di Baldrik. Separare le lamiere per Iris e affidare a Baldrik il Brak II con la fonte fissata, con riscontro distinto per ogni consegna. Fonte chiusa e spenta. Procedere sulle giare selezionate, sulla riga di Aron e sulle scorte di bende e filato.
+**Priorità** · Finire i sabot con Iris e aumentare la riserva di polvere da sparo in gioco, cercando di ottenerne di più in meno turni. Vera resta dedicata a Drone163 con scorta in allerta. Proseguire in parallelo i lavori aperti, inclusi Brak e Brak II, fonte chiusa e spenta, fonderia, giare, manutenzione, bende e filato. Ripartire dagli esiti dell’Evening senza ripetere le consegne riuscite.
 
 **Prossimo turno** · Evening del 25 dicembre alle 18:00 di Dublino. Per il bilancio valgono il [piano rettificato](piani/rettifiche/2026-12-25_14_vera_drone163.json) e le [undici conferme](piani/rettifiche/2026-12-25_14_vera_drone163.verifiche.json). Solo Vera e Aeryth cambiate rispetto al [piano iniziale](piani/2026-12-25_14.json). Verificare la scorta dalla cucina al rientro e la risposta spontanea di Drone163, se presente. Studio delle uscite sul Brak II rinviato, consegne dei carri invariate.
 
@@ -26,6 +26,8 @@
 - La fonte è stata recuperata intera, spenta. Conservare la distinzione dal Volt. Per gli ostacoli sulle creste consultare le attese e i precedenti del percorso. Valutare i rischi prima di muovere i carri.
 
 ## Priorità in officina
+
+**[Davide, 25 dicembre 2026, Dublino, dopo l’Evening](allineamenti/obiettivi.md#priorità-dopo-il-rientro).** Dal prossimo giro autorizzato seguire separatamente [lotto di sabot e riserva di polvere da sparo](attese.md). Quantità di polvere finita da accertare.
 
 - **Custodia e ordini · Davide, 25 dicembre 2026, Dublino.** Il prodotto finito trasportabile va nel Gear di chi lo tiene. I componenti possono restare al banco durante la lavorazione. Citare ogni tanto gli impianti fissi nel loro uso normale. Formulare i controlli in positivo, anche per la fonte sul Brak II. [Criteri di Davide](allineamenti/decisioni.md#custodia-personale-e-formulazione-positiva).
 - **Linea delle munizioni** · Davide, 24 dicembre circa 00:20. Non interrompere senza avvisarlo. Solo armor piercing. Restano 64 bossoli validi dal controllo congiunto. Alla Midnight Iris ha verificato due volte ciascuno dei dodici sabot e conferma dieci conformi e due fuori misura nei due scomparti separati al banco di precisione, fuori Gear. Al Pre-dawn Iris ha chiuso e lasciato sul banco la scatola foderata con i due lotti separati, il micrometro e il campione. Residuo della barra con Iris. Risolta la discordanza del conteggio. Nessun uso degli scarti. Vasca asciutta e rinforzata. Strumento ad ago rinviato.

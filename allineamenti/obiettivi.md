@@ -10,6 +10,8 @@
 
 ## Priorità dopo il rientro
 
+**Davide, 25 dicembre 2026, Dublino, dopo l’Evening.** Dal prossimo giro autorizzato, finire i sabot e aumentare la riserva di polvere da sparo in gioco. Cercare una soluzione ripetibile che dia più scorta in meno turni. Tenere separati i due risultati. Valutare i progressi dalle cronache e dal Gear, senza impegnare un turno in un nuovo conteggio già confermato. Proseguono in parallelo il [contatto con Drone163](decisioni.md#contatto-con-drone163), con Vera e scorta in allerta, e gli altri lavori aperti. Rispettare le pause e le [attese](../attese.md).
+
 **25 dicembre 2026, Dublino, dopo l’Afternoon.** Davide conferma la gestione autonoma del piano proposto. Dal prossimo piano, scegliere il lavoro secondo gli esiti reali dell’Evening e dei turni successivi. Le assegnazioni sono adattabili. Restano valide le [decisioni riservate](decisioni.md), le sospensioni e le consegne aperte. Successiva [direttiva di Davide sul contatto con Drone163](decisioni.md#contatto-con-drone163) del 25 dicembre, Dublino. Vera dedicata a questa missione con scorta in allerta. Rettifica limitata agli incarichi coinvolti.
 
 - **Centrale sul Brak II.** Baldrik e Aeryth uniscono studio tecnico e lettura dei simboli compatibilmente con la scorta. Vera resta assegnata a Drone163. Partire dall’ingresso già identificato e dal prossimo requisito da chiarire per il [collaudo](scala.md#passo-20-sul-brak-ii). Volt a Varrik.
