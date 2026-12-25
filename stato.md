@@ -6,9 +6,9 @@
 
 **Priorità** · Al Noon scaricare il Brak nel Gear di Baldrik e iniziare lo studio esterno della fonte spenta. Il Volt e le quattro lampade restano discordanti. Rinviare consegna lamiere e Brak II. Chiudere attese di cucina, pelli, medicazioni, cacciaviti e verifiche di Aron.
 
-**Prossimo turno** · Noon del 25 dicembre alle 10 di Dublino. Giro Morning in corso.
+**Prossimo turno** · Noon del 25 dicembre alle 10 di Dublino. Undici prime caselle verificate. [Piano](piani/2026-12-25_06.json) e [verifiche](piani/2026-12-25_06.verifiche.json).
 
-**Bilancio** · 8 pieni e 3 con difetto, da includere alla chiusura. Base 822 pieni su 929.
+**Bilancio** · Morning incluso una volta, 8 pieni e 3 con difetto. Totale 830 pieni su 940. Giornata 54 pieni su 66, copertura 6/6.
 
 ## Posizioni e rientro
 
