@@ -10,9 +10,9 @@
 
 ## Priorità dopo il rientro
 
-**25 dicembre 2026, Dublino, dopo l’Afternoon.** Davide conferma la gestione autonoma del piano proposto. Dal prossimo piano, scegliere il lavoro secondo gli esiti reali dell’Evening e dei turni successivi. Le assegnazioni sono adattabili. Restano valide le [decisioni riservate](decisioni.md), le sospensioni e le consegne aperte. Le caselle dell’Evening restano invariate.
+**25 dicembre 2026, Dublino, dopo l’Afternoon.** Davide conferma la gestione autonoma del piano proposto. Dal prossimo piano, scegliere il lavoro secondo gli esiti reali dell’Evening e dei turni successivi. Le assegnazioni sono adattabili. Restano valide le [decisioni riservate](decisioni.md), le sospensioni e le consegne aperte. Successiva [direttiva di Davide sul contatto con Drone163](decisioni.md#contatto-con-drone163) del 25 dicembre, Dublino. Vera dedicata a questa missione con scorta in allerta. Rettifica limitata agli incarichi coinvolti.
 
-- **Centrale sul Brak II.** Baldrik, Aeryth e Vera uniscono studio tecnico e lettura dei simboli. Partire dall’ingresso già identificato e dal prossimo requisito da chiarire per il [collaudo](scala.md#passo-20-sul-brak-ii). Volt a Varrik.
+- **Centrale sul Brak II.** Baldrik e Aeryth uniscono studio tecnico e lettura dei simboli compatibilmente con la scorta. Vera resta assegnata a Drone163. Partire dall’ingresso già identificato e dal prossimo requisito da chiarire per il [collaudo](scala.md#passo-20-sul-brak-ii). Volt a Varrik.
 - **Fonderia.** Durin con Fabbro e Lollino dà precedenza allo zinco e all’acciaio da utensili, secondo scorte, macchine e disponibilità. Gromm e Drogath completano i passaggi dai carri con Baldrik, poi passano a estrazione e trasporti utili a casa. Nessuna nuova missione esterna.
 - **Officina e impianti.** Iris segue il banco di precisione e la linea aperta. Dopo la guarigione confermata, Varrik torna agli impianti e all’automazione. Per i progetti nuovi vale la procedura delle schede.
 - **Scorte e cure.** Julia, Nyx e Nymeris portano avanti in parallelo tessuti, rifornimenti e assistenza con gli abitanti disponibili. Anticipare le carenze.
