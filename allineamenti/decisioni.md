@@ -152,3 +152,5 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 ## Visita di Thiggak e del suo gruppo
 
 **26 dicembre 2026 · Davide, Dublino, 13:52.** «Thiggak and his crew are visitind Ironhaven maybe they will be in for the upcoming turn. Che siano accolti e gli venga offerto cibo e un tour di Ironhaven.» All’arrivo accogliere Thiggak e il suo gruppo, offrire loro un pasto e accompagnarli in visita. La presenza è possibile già all’Afternoon del 26 e va verificata. Se la visita slitta, mantenere aperto il richiamo. Resta il riserbo sugli spazi e sulle attività riservate. Applicare insieme alla rettifica sulla qualità.
+
+**Precisazione di Davide, 13:53.** «Al cancello, poi solo le aree comuni di Zone D». Aeryth accoglie il gruppo al cancello su avviso di Arzazi, offre il pasto in refettorio e accompagna gli ospiti solo nelle aree comuni di Zone D. Finché non arrivano prosegue il proprio lavoro. La visita ha precedenza sul pulsante.
