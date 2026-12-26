@@ -112,3 +112,9 @@ Criteri: niente turni interi per trasporti, pulizie, viveri, bende o letture di 
 ## Correzioni delle regole del 26 dicembre
 
 **26 dicembre 2026 · Davide, Dublino, 09:19.** «Ok applica le correzioni» alle contraddizioni trovate da Claude rileggendo le regole su GitHub. In `fonti/04.md` tolti il divieto dei lavori delicati nel Morning, i «turni alla cieca» e il conteggio delle scorte prima di un lotto, chiesto ai personaggi. In `fonti/00.md`, `strumenti/scala.md` e `operativa/giro.md` la scheda tecnica di un progetto nuovo si salva senza mostrarla prima a Davide, perché lo sviluppo tecnologico lo decide chi gestisce: a Davide si riferisce nel messaggio del giro. Nel metodo del 24 precisato che il controllo delle scorte lo fa chi scrive il piano. In stato e attese tolte le verifiche dei saldi affidate ai personaggi e riallineato il Noon del 26 agli ordini effettivi. Resta a Davide chiarire se armi, munizioni e polvere restano a ChatGPT come specialista.
+
+## Passo 20 dopo i sabot di Baldrik
+
+**26 dicembre 2026 · Davide, Dublino.** «Ok, salva il piano su GitHub e procedi col passo 20 appena Baldrik ha finito il lavoro sui sabot.»
+
+Dal resoconto del Noon verificare a ogni giro l'esito dell'[incarico di Baldrik](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Appena conclusa la sua parte, assegnargli la fonte del Brak II nel primo turno utile secondo il [piano approvato](scala.md#passo-20-sul-brak-ii). Iris può proseguire il lotto in parallelo. Vera traduce lo schema con Baldrik quando lo consente la [missione Drone163](#contatto-con-drone163), con Aeryth sempre di scorta alle visite. Restano validi l'[avviso in chat prima di accendere](#autonomia-in-assenza-di-davide) e il sì esplicito di Davide per aprire la fonte.

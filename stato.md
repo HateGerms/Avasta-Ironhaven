@@ -4,7 +4,7 @@
 
 [Registro](registri/2026-12-26_06.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md) · [Indice per attività](specialistica/README.md)
 
-**Priorità** · Finire il lotto di sabot con Iris, aumentare la riserva di polvere da sparo in gioco con un rifornimento regolare di salnitro. Vera dedicata a Drone163 con Aeryth in allerta. Dialogo riaperto il 25. In parallelo liberare il primo Brak, studiare la centrale sul Brak II, rifornire la fonderia, riporre le giare cotte e proseguire manutenzione e tessili. Non ripetere le consegne.
+**Priorità** · Finire il lotto di sabot con Iris, aumentare la riserva di polvere da sparo in gioco con un rifornimento regolare di salnitro. Vera dedicata a Drone163 con Aeryth in allerta. Dialogo riaperto il 25. Appena la cronaca conferma che Baldrik ha finito il suo lavoro sui sabot, assegnargli il [passo 20 sul Brak II](allineamenti/scala.md#passo-20-sul-brak-ii) nel primo turno utile. Iris prosegue il lotto in parallelo. Liberare il primo Brak, rifornire la fonderia, riporre le giare cotte e proseguire manutenzione e tessili. Non ripetere le consegne.
 
 **Prossimo turno** · Noon del 26 dicembre alle 10:00 di Dublino. Recupero chiuso, 11/11 prime caselle rilette. [Piano](piani/2026-12-26_06.json) e [conferme](piani/2026-12-26_06.verifiche.json) del Morning; dieci caselle poi riscritte su decisione di Davide, testi effettivi nella [rettifica del registro](registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Non reinviare. Confrontare le cronache del Noon con quei testi.
 
