@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-26_10",
+  "turno": "2026-12-26_14",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,18 +8,18 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Julia ha affidato il pemmican a Kacia. Arzazi al presidio produce cordame in bast, con sbarre e allarmi confermati. Resta da verificare la produzione delle razioni.",
-      "turno": "2026-12-26_10"
+      "fonte": "Kacia ha iniziato a sigillare il pemmican e ha servito il pasto ai quattro ospiti. Quantità riposta in dispensa da confermare.",
+      "turno": "2026-12-26_14"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris ha finito e riposto nel Gear un nuovo lotto conforme insieme ai sedici precedenti. Baldrik ha provato l'attrezzatura con un campione conforme al banco. Acciaio da utensili disponibile per grado. Un carico di gioco consegnato al laboratorio e postazione pronta. Julia ha chiuso il materiale lavorato in giare separate.",
-      "turno": "2026-12-26_10"
+      "fonte": "Iris porta sedici sabot e due lotti approvati nel Gear. Lollino ha usato la cesoia, Durin e Drogath hanno finito le barre. Nymeris ha riposto il primo vaso raffinato e Gromm ha consegnato il secondo carico grezzo separato.",
+      "turno": "2026-12-26_14"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Brak II e fonte primaria nel Gear di Baldrik, chiusa e spenta sulla promenade. La prova conforme per Iris sblocca la ripresa del passo 20. Compatibilità e funzione della fonte restano da accertare.",
-      "turno": "2026-12-26_10"
+      "fonte": "Vera e Baldrik concordano su raffreddamento, uscita e arresto. Cavo segnato nel Gear di Varrik e pulsante a ritorno provato a mano al banco di Roger. Fonte sul Brak II chiusa e spenta. Da accertare fluido, versi, avvio, funzione e limiti prima dei collegamenti.",
+      "turno": "2026-12-26_14"
     },
     "10": {
       "stato": "in corso",
@@ -28,8 +28,8 @@
     },
     "16": {
       "stato": "in corso",
-      "fonte": "Julia ha prelevato cinque giare nuove cotte con coperchio per il deposito. Quantità residua del lotto non confermata.",
-      "turno": "2026-12-26_10"
+      "fonte": "Julia ha modellato un nuovo lotto di giare con i rispettivi coperchi, ora in asciugatura sulla rastrelliera di Zone D. Cottura ancora da fare.",
+      "turno": "2026-12-26_14"
     }
   },
   "schede": {
@@ -109,7 +109,12 @@
           "dopo": [],
           "chi": "Baldrik",
           "quando": "Con dotazioni confermate prima di assemblare",
-          "prova": "Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico"
+          "prova": "Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico",
+          "esito": {
+            "stato": "in corso",
+            "fonte": "Durin ha provato la spazzola sul banco e ottenuto una goccia controllata con l'oliatore. Fabbro ha portato entrambi al banco di Aron. Mancano cassetta chiusa e prova di sollevamento dal manico.",
+            "turno": "2026-12-26_14"
+          }
         },
         {
           "id": "21.5",
@@ -133,23 +138,23 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Julia ha affidato il pemmican a Kacia. Arzazi al presidio produce cordame in bast, con sbarre e allarmi confermati. Resta da verificare la produzione delle razioni."
-    ],
-    "10": [
-      "in corso",
-      "Nymeris ha preparato corredi medici comuni sul banco e li ha sistemati separati dalla riserva di Varrik, rimasta intatta. Numero non indicato."
+      "Kacia ha iniziato a sigillare il pemmican e ha servito il pasto ai quattro ospiti. Quantità riposta in dispensa da confermare."
     ],
     "16": [
       "in corso",
-      "Julia ha prelevato cinque giare nuove cotte con coperchio per il deposito. Quantità residua del lotto non confermata."
+      "Julia ha modellato un nuovo lotto di giare con i rispettivi coperchi, ora in asciugatura sulla rastrelliera di Zone D. Cottura ancora da fare."
     ],
     "19": [
       "in corso",
-      "Iris ha finito e riposto nel Gear un nuovo lotto conforme insieme ai sedici precedenti. Baldrik ha provato l'attrezzatura con un campione conforme al banco. Acciaio da utensili disponibile per grado. Un carico di gioco consegnato al laboratorio e postazione pronta. Julia ha chiuso il materiale lavorato in giare separate."
+      "Iris porta sedici sabot e due lotti approvati nel Gear. Lollino ha usato la cesoia, Durin e Drogath hanno finito le barre. Nymeris ha riposto il primo vaso raffinato e Gromm ha consegnato il secondo carico grezzo separato."
     ],
     "20": [
       "in corso",
-      "Brak II e fonte primaria nel Gear di Baldrik, chiusa e spenta sulla promenade. La prova conforme per Iris sblocca la ripresa del passo 20. Compatibilità e funzione della fonte restano da accertare."
+      "Vera e Baldrik concordano su raffreddamento, uscita e arresto. Cavo segnato nel Gear di Varrik e pulsante a ritorno provato a mano al banco di Roger. Fonte sul Brak II chiusa e spenta. Da accertare fluido, versi, avvio, funzione e limiti prima dei collegamenti."
+    ],
+    "21.4": [
+      "in corso",
+      "Durin ha provato la spazzola sul banco e ottenuto una goccia controllata con l'oliatore. Fabbro ha portato entrambi al banco di Aron. Mancano cassetta chiusa e prova di sollevamento dal manico."
     ]
   }
 }
