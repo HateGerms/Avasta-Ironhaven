@@ -7,20 +7,20 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-26_02](../registri/2026-12-26_02.md)
+**Ultimo turno verificato** · [2026-12-26_06](../registri/2026-12-26_06.md)
 
-Aggiornamenti del turno · 6, 10, 16
+Aggiornamenti del turno · 6, 10, 16, 19, 20
 
 ### Ultimi risultati sui passi da 1 a 20
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Nyx ha finito matasse di cordame a due capi, asciutte e ordinate per misura. Separate da filato per bende e fibre del mantello. [2026-12-26_02](../registri/2026-12-26_02.md)
-- **10** · 🔄 in corso · Julia ha riposto una striscia finita di tela per bende sul ripiano asciutto accanto al filato. Nymeris tiene accessibili i pacchi comuni e distinta la riserva. [2026-12-26_02](../registri/2026-12-26_02.md)
-- **16** · 🔄 in corso · Varrik mantiene il forno ceramico spento e chiuso con sei giare e coperchi in raffreddamento, quadro stabile e ripiano pulito. Integrità a freddo da verificare. [2026-12-26_02](../registri/2026-12-26_02.md)
-- **19** · 🔄 in corso · Nel Gear di Iris sedici sabot conformi, sei nuovi e dieci precedenti. Due scarti restano separati. Nymeris ha messo da parte un nuovo lotto di polvere di gioco, pesi ignoti. Durin e Fabbro hanno ottenuto zinco metallico, peso ignoto. [2026-12-25_22](../registri/2026-12-25_22.md)
-- **20** · 🔄 in corso · Gear di Baldrik con il Brak II, schema aggiornato con le indicazioni su fluido e uscita, unità chiusa e spenta. I valori esatti non sono narrati. Restano da verificare i requisiti del circuito. [2026-12-25_22](../registri/2026-12-25_22.md)
+- **6** · 🔄 in corso · Vera conferma il ritiro delle porzioni dal Frost e la chiusura. Nyx ha riposto le matasse per misura. Julia ha esaurito il filato fine e Aron trova le quattro pelli ancora umide e rigide. [2026-12-26_06](../registri/2026-12-26_06.md)
+- **10** · 🔄 in corso · Julia ha tessuto altra tela per bende. Nymeris ne ha ricavato due serie di medicazioni comuni in totale, separate dalla riserva di Varrik. Quantità e saldo ignoti. [2026-12-26_06](../registri/2026-12-26_06.md)
+- **16** · 🔄 in corso · Varrik ha concluso il raffreddamento delle sei giare e scaricato le coppie sane con i coperchi abbinati sul ripiano. Il numero delle coppie scaricate non è esplicito. Forni spenti. [2026-12-26_06](../registri/2026-12-26_06.md)
+- **19** · 🔄 in corso · Iris conserva sedici sabot approvati. Cesoia pronta, lega ordinata, due scarti separati. Durin e Fabbro hanno stoccato lo zinco freddo, Drogath ha portato acciaio separato per grado. Nymeris ha letto le etichette delle scorte di polvere di gioco. Pesi non riportati. [2026-12-26_06](../registri/2026-12-26_06.md)
+- **20** · 🔄 in corso · Baldrik ha seguito da fuori uscita e raffreddamento con manuale e schema, sigilli esaminati. Tipo di fluido e sigle detti ma omessi. Fonte intatta, chiusa e spenta sul Brak II. Funzione e limiti ancora aperti. [2026-12-26_06](../registri/2026-12-26_06.md)
 
 ### 21. Aron's maintenance toolbox
 

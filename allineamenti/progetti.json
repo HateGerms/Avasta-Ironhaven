@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-26_02",
+  "turno": "2026-12-26_06",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,28 +8,28 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Nyx ha finito matasse di cordame a due capi, asciutte e ordinate per misura. Separate da filato per bende e fibre del mantello.",
-      "turno": "2026-12-26_02"
+      "fonte": "Vera conferma il ritiro delle porzioni dal Frost e la chiusura. Nyx ha riposto le matasse per misura. Julia ha esaurito il filato fine e Aron trova le quattro pelli ancora umide e rigide.",
+      "turno": "2026-12-26_06"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Nel Gear di Iris sedici sabot conformi, sei nuovi e dieci precedenti. Due scarti restano separati. Nymeris ha messo da parte un nuovo lotto di polvere di gioco, pesi ignoti. Durin e Fabbro hanno ottenuto zinco metallico, peso ignoto.",
-      "turno": "2026-12-25_22"
+      "fonte": "Iris conserva sedici sabot approvati. Cesoia pronta, lega ordinata, due scarti separati. Durin e Fabbro hanno stoccato lo zinco freddo, Drogath ha portato acciaio separato per grado. Nymeris ha letto le etichette delle scorte di polvere di gioco. Pesi non riportati.",
+      "turno": "2026-12-26_06"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Gear di Baldrik con il Brak II, schema aggiornato con le indicazioni su fluido e uscita, unità chiusa e spenta. I valori esatti non sono narrati. Restano da verificare i requisiti del circuito.",
-      "turno": "2026-12-25_22"
+      "fonte": "Baldrik ha seguito da fuori uscita e raffreddamento con manuale e schema, sigilli esaminati. Tipo di fluido e sigle detti ma omessi. Fonte intatta, chiusa e spenta sul Brak II. Funzione e limiti ancora aperti.",
+      "turno": "2026-12-26_06"
     },
     "10": {
       "stato": "in corso",
-      "fonte": "Julia ha riposto una striscia finita di tela per bende sul ripiano asciutto accanto al filato. Nymeris tiene accessibili i pacchi comuni e distinta la riserva.",
-      "turno": "2026-12-26_02"
+      "fonte": "Julia ha tessuto altra tela per bende. Nymeris ne ha ricavato due serie di medicazioni comuni in totale, separate dalla riserva di Varrik. Quantità e saldo ignoti.",
+      "turno": "2026-12-26_06"
     },
     "16": {
       "stato": "in corso",
-      "fonte": "Varrik mantiene il forno ceramico spento e chiuso con sei giare e coperchi in raffreddamento, quadro stabile e ripiano pulito. Integrità a freddo da verificare.",
-      "turno": "2026-12-26_02"
+      "fonte": "Varrik ha concluso il raffreddamento delle sei giare e scaricato le coppie sane con i coperchi abbinati sul ripiano. Il numero delle coppie scaricate non è esplicito. Forni spenti.",
+      "turno": "2026-12-26_06"
     }
   },
   "schede": {
@@ -133,15 +133,23 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Nyx ha finito matasse di cordame a due capi, asciutte e ordinate per misura. Separate da filato per bende e fibre del mantello."
+      "Vera conferma il ritiro delle porzioni dal Frost e la chiusura. Nyx ha riposto le matasse per misura. Julia ha esaurito il filato fine e Aron trova le quattro pelli ancora umide e rigide."
     ],
     "10": [
       "in corso",
-      "Julia ha riposto una striscia finita di tela per bende sul ripiano asciutto accanto al filato. Nymeris tiene accessibili i pacchi comuni e distinta la riserva."
+      "Julia ha tessuto altra tela per bende. Nymeris ne ha ricavato due serie di medicazioni comuni in totale, separate dalla riserva di Varrik. Quantità e saldo ignoti."
     ],
     "16": [
       "in corso",
-      "Varrik mantiene il forno ceramico spento e chiuso con sei giare e coperchi in raffreddamento, quadro stabile e ripiano pulito. Integrità a freddo da verificare."
+      "Varrik ha concluso il raffreddamento delle sei giare e scaricato le coppie sane con i coperchi abbinati sul ripiano. Il numero delle coppie scaricate non è esplicito. Forni spenti."
+    ],
+    "19": [
+      "in corso",
+      "Iris conserva sedici sabot approvati. Cesoia pronta, lega ordinata, due scarti separati. Durin e Fabbro hanno stoccato lo zinco freddo, Drogath ha portato acciaio separato per grado. Nymeris ha letto le etichette delle scorte di polvere di gioco. Pesi non riportati."
+    ],
+    "20": [
+      "in corso",
+      "Baldrik ha seguito da fuori uscita e raffreddamento con manuale e schema, sigilli esaminati. Tipo di fluido e sigle detti ma omessi. Fonte intatta, chiusa e spenta sul Brak II. Funzione e limiti ancora aperti."
     ]
   }
 }
