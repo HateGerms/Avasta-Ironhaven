@@ -6,6 +6,8 @@ Copie in Markdown lette nella vista del codice il 24 dicembre 2026. Le righe vuo
 
 Le versioni di 10, 12 e 13b già trasferite sono state confrontate per intero ed erano presenti in [09](../fonti/09.md), [05](../fonti/05.md) e [06](../fonti/06.md). Il documento 23 e il registro 07zzzzzi descrivono il medesimo Pre-dawn del [primo registro corrente](../registri/2026-12-24_02.md). Contarlo una sola volta.
 
+**26 dicembre 2026 · Claude, su richiesta di Davide.** Aggiunte le copie di 00b e della storia dello script di controllo (09, 09b, 09c, 09c2, 09d, 09e, 09f), che qui mancavano, trascritte dal progetto su Claude. Lo script ricostruito da 09c e 09c2 supera il suo autotest (38 casi). Poi i documenti di archivio del progetto su Claude sono stati eliminati: le copie di questa cartella, di [fonti](../fonti) e di [passaggio](passaggio) restano l'unico archivio.
+
 ## Passaggio di gestione
 
 Documenti conservati per riferimento. Le procedure valide sono nell'[indice corrente](../README.md).
@@ -18,6 +20,7 @@ Documenti conservati per riferimento. Le procedure valide sono nell'[indice corr
 ## Documenti
 
 - [00 · ruolo di claude](00-ruolo-di-claude.md)
+- [00b · istruzioni progetto copia](00b-istruzioni-progetto-copia.md)
 - [00c · indice e ruolo com era il 14 dicembre](00c-indice-e-ruolo-com-era-il-14-dicembre.md)
 - [00d · istruzioni progetto correzioni 22 dicembre](00d-istruzioni-progetto-correzioni-22-dicembre.md)
 - [01 · regole e meccaniche](01-regole-e-meccaniche.md)
@@ -30,6 +33,13 @@ Documenti conservati per riferimento. Le procedure valide sono nell'[indice corr
 - [04b · ironhaven riferimento](04b-ironhaven-riferimento.md)
 - [06 · esempi prompt](06-esempi-prompt.md)
 - [08 · tecnologie da sviluppare](08-tecnologie-da-sviluppare.md)
+- [09 · controllo prompt](09-controllo-prompt.md)
+- [09b · controllo prompt storia](09b-controllo-prompt-storia.md)
+- [09c · script check py](09c-script-check-py.md)
+- [09c2 · script check py parte 2](09c2-script-check-py-parte-2.md)
+- [09d · script aggiunte del 15 dicembre](09d-script-aggiunte-del-15-dicembre.md)
+- [09e · script aggiunte del 16 dicembre](09e-script-aggiunte-del-16-dicembre.md)
+- [09f · script aggiunte del 19 dicembre](09f-script-aggiunte-del-19-dicembre.md)
 - [10b · attese archivio](10b-attese-archivio.md)
 - [10c · attese archivio 12 13 dicembre](10c-attese-archivio-12-13-dicembre.md)
 - [10d · attese archivio 14 dicembre](10d-attese-archivio-14-dicembre.md)
