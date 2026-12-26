@@ -38,7 +38,7 @@ Il 12 all'Afternoon gli [ordini dei due personaggi](../../storico/registri/07zzh
 
 Il 12 all'Evening [Julia chiede](../../storico/registri/07zzi-stato-12-dicembre-pomeriggio.md#L78) chi sia esausto fra Aron e Arzazi. La [scena](../../storico/registri/07zzj2-resoconti-evening-12-dicembre.md#L48) contiene la domanda senza chiarire chi debba riposare. Alla Midnight [chiede a Kacia di mandare a dormire chi è esausto](../../storico/registri/07zzj-stato-12-dicembre-sera.md#L63). [Kacia identifica Aron e si impegna a mandarlo a riposare](../../storico/registri/07zzk2-resoconti-midnight-12-dicembre.md#L62). L'impegno di Kacia da solo non prova che Aron abbia dormito.
 
-**Per Julia** controllerei anche le scorte prima di assegnare la produzione. Otto dei suoi 14 casi sotto il pieno con testo riguardano i presupposti. Il [12 a Noon](../../storico/14-punteggio-dei-turni.md#L170) il ripiego le fa preparare il filo mancante. All'Afternoon il motore viene montato, ma la vernice deve ancora asciugare. Nel turno dopo serve verificare l'asciugatura prima dell'impiego.
+**Per Julia** controllerei anche le scorte prima di assegnare la produzione (precisazione del 26 dicembre: il controllo lo fa chi scrive il piano, leggendo resoconti e registri, non un personaggio durante il turno). Otto dei suoi 14 casi sotto il pieno con testo riguardano i presupposti. Il [12 a Noon](../../storico/14-punteggio-dei-turni.md#L170) il ripiego le fa preparare il filo mancante. All'Afternoon il motore viene montato, ma la vernice deve ancora asciugare. Nel turno dopo serve verificare l'asciugatura prima dell'impiego.
 
 ### Durin e Gromm · Che cosa cambiare dopo una prova fallita
 

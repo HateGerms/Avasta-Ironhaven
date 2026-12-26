@@ -4,7 +4,7 @@
 
 [Registro](registri/2026-12-26_06.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md) · [Indice per attività](specialistica/README.md)
 
-**Priorità** · Finire il lotto di sabot con Iris, aumentare la riserva di polvere da sparo in gioco e misurarne la crescita per turno. Vera dedicata a Drone163 con Aeryth in allerta. Dialogo riaperto il 25. In parallelo liberare il primo Brak, studiare la centrale sul Brak II, rifornire la fonderia, riporre le giare cotte e proseguire manutenzione e tessili. Non ripetere le consegne.
+**Priorità** · Finire il lotto di sabot con Iris, aumentare la riserva di polvere da sparo in gioco con un rifornimento regolare di salnitro. Vera dedicata a Drone163 con Aeryth in allerta. Dialogo riaperto il 25. In parallelo liberare il primo Brak, studiare la centrale sul Brak II, rifornire la fonderia, riporre le giare cotte e proseguire manutenzione e tessili. Non ripetere le consegne.
 
 **Prossimo turno** · Noon del 26 dicembre alle 10:00 di Dublino. Recupero chiuso, 11/11 prime caselle rilette. [Piano](piani/2026-12-26_06.json) e [conferme](piani/2026-12-26_06.verifiche.json) verificati. Non reinviare. Confrontare con le cronache del Noon.
 
@@ -20,7 +20,7 @@ Undici Healthy a Ironhaven, Volcanic Mouth. Vera e Aeryth in cucina, Julia in Zo
 
 ## Priorità in officina
 
-- **Iris** ha sedici sabot conformi nel Gear. Due fuori misura nella scatola. 64 bossoli validi. Solo armor piercing, avvisare prima di interrompere la linea. Cesoia pronta, lega ordinata, residuo da verificare. Lotto con Lollino al Noon.
+- **Iris** ha sedici sabot conformi nel Gear. Due fuori misura nella scatola. 64 bossoli validi. Solo armor piercing, avvisare prima di interrompere la linea. Cesoia pronta, lega ordinata; il residuo si legge nei resoconti. Lotto con Lollino al Noon.
 - **Nymeris** tiene il nuovo lotto di polvere di gioco separato. Pesi letti ma omessi. Alla Midnight nitrato esaurito in laboratorio, riserva nel deposito non confermata. Al Noon rifornimento condizionato e corredi medici.
 - **Durin e Fabbro** hanno stoccato lo zinco freddo, peso ignoto. Drogath ha portato acciaio per grado alle rastrelliere. Nuovo lotto di zinco solo con scorte disponibili. Forno grande spento, mai caricare le celle mentre è acceso. **Varrik** ha scaricato le coppie sane di giare e coperchi dal forno spento. Sei in forno in origine, resa ignota. Trasporto affidato a Drogath. [Inventario](allineamenti/inventario.md).
 
@@ -32,4 +32,4 @@ Undici Healthy a Ironhaven, Volcanic Mouth. Vera e Aeryth in cucina, Julia in Zo
 
 ## Scorte
 
-Kacia ha prelevato le porzioni del Frost, cella per carne e deperibili. Saldi di razioni, legna e sego non verificati. Al Noon pemmican con Julia secondo disponibilità. Filato fine esaurito, reintegro affidato a Nyx. Cordame asciutto riposto, tela del mantello separata. Tre pelli di capra e una di volpe umide e rigide secondo Aron. Nuove medicazioni comuni sul ripiano, riserva di Varrik sigillata. Ipoclorito e potassa esauriti, cella spenta. Custodire i prodotti finiti trasportabili nel Gear, i componenti possono restare al banco. Formulare in positivo. [Scorte e carenze](allineamenti/inventario.md#3-scorte) e [attese](attese.md).
+Kacia ha prelevato le porzioni del Frost, cella per carne e deperibili. Le carenze le dice Kacia, senza conteggi dei personaggi. Al Noon il pemmican lo fa Kacia su delega di Julia. Filato fine esaurito, Nyx al Noon è al salnitro. Cordame asciutto riposto, tela del mantello separata. Tre pelli di capra e una di volpe umide e rigide secondo Aron. Nuove medicazioni comuni sul ripiano, riserva di Varrik sigillata. Ipoclorito e potassa esauriti, cella spenta. Custodire i prodotti finiti trasportabili nel Gear, i componenti possono restare al banco. Formulare in positivo. [Scorte e carenze](allineamenti/inventario.md#3-scorte) e [attese](attese.md).
