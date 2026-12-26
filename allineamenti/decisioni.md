@@ -154,3 +154,9 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 **26 dicembre 2026 · Davide, Dublino, 13:52.** «Thiggak and his crew are visitind Ironhaven maybe they will be in for the upcoming turn. Che siano accolti e gli venga offerto cibo e un tour di Ironhaven.» All’arrivo accogliere Thiggak e il suo gruppo, offrire loro un pasto e accompagnarli in visita. La presenza è possibile già all’Afternoon del 26 e va verificata. Se la visita slitta, mantenere aperto il richiamo. Resta il riserbo sugli spazi e sulle attività riservate. Applicare insieme alla rettifica sulla qualità.
 
 **Precisazione di Davide, 13:53.** «Al cancello, poi solo le aree comuni di Zone D». Aeryth accoglie il gruppo al cancello su avviso di Arzazi, offre il pasto in refettorio e accompagna gli ospiti solo nelle aree comuni di Zone D. Finché non arrivano prosegue il proprio lavoro. La visita ha precedenza sul pulsante.
+
+## Ripresa del 26 dicembre e ambito dei due compiti
+
+**Davide, 26 dicembre 2026, Dublino, 14:49.** «Ok, risolvi il problema, riattiva l’automazione e recupera subito il giro delle 14:35.» Il tentativo delle 14:35 si è fermato prima dell’accesso ad Avasta. Riattivato il solo giro già esistente con gli stessi orari. Recuperare una volta il turno risolto dell’Afternoon del 26, controllando prima fase, registro, piani e caselle reali.
+
+«Ironhaven · Chat con Claude» è una consultazione separata. Il suo divieto di intervenire sul gioco e di modificare GitHub vale esclusivamente per quella consultazione. «Avasta · Turni di Ironhaven» conserva il proprio mandato operativo su Avasta e GitHub con tutti i controlli previsti. Il gestore rispetta ogni pausa o cambio di mandato successivo. Nessuna revisione incrociata automatica.
