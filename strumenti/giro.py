@@ -8,13 +8,15 @@ from zoneinfo import ZoneInfo
 
 import mandato as controllo_mandato
 import scala
-from strategie import valida
+from strategie import valida, verifica_critica
 from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
 
 DUBLINO = ZoneInfo("Europe/Dublin")
 ORE = (2, 6, 10, 14, 18, 22)
 FORMATO = "%Y-%m-%d_%H"
+# Chiave del turno risolto a Dublino. I piani precedenti restano immutati.
+CRITICA_DA = "2026-12-26_10"
 
 
 class Conflitto(ValueError):
@@ -241,6 +243,8 @@ def _verifica(p, *, nuovo=False):
             raise ValueError("Revisione strategica incompleta nel piano")
     elif "strategie" in p:
         raise ValueError("Versione del piano non coerente con le strategie")
+    if p["turno"] >= CRITICA_DA or "critica" in p:
+        verifica_critica(p.get("critica"), p["destinazioni"])
     for chiave in ("prima", "dopo"):
         _griglia(p[chiave])
     if p["versione"] >= 3:
@@ -308,6 +312,8 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riser
     p = dict(versione=4, scala=scala.rilettura(turno, riletti),
              mandato=deepcopy(mandato), strategie=revisioni, turno=turno, destinazioni=destinazioni, prima=deepcopy(prima),
              dopo=dopo, verificati=[], gear=impronte(gear))
+    if turno >= CRITICA_DA:
+        p["critica"] = {dest: deepcopy(b.get("critica")) for dest, b in zip(destinazioni, blocchi)}
     if rettifica is not None:
         p["rettifica"] = deepcopy(rettifica)
     _verifica(p, nuovo=True)

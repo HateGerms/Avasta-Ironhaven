@@ -9,6 +9,12 @@ Usare questo indice prima delle proposte in chat e prima di redigere gli ordini.
 3. **Scegliere la persona.** Incrociare [dote razziale](../fonti/04.md#L284-L295), [tratti personali e precedenti](../fonti/08.md#L25-L35), posizione, salute e disponibilità. Valutare i tratti di ciascuno, citare nell'ordine soltanto quelli utili. Un tratto come Cooperative può aiutare una consegna coordinata. Stoic da solo non prova che una persona possa reggere un carico.
 4. **Rileggere la bozza.** Se il narratore eseguisse il testo alla lettera, quale risultato concreto consentirebbe il passo successivo? Controllare i passaggi nei due versi. Correggere ciò che si può migliorare prima del piano. Le note di revisione restano fuori dalle caselle.
 
+## Revisione critica della squadra
+
+[Regola permanente di Davide](../allineamenti/decisioni.md#revisione-critica-obbligatoria-a-ogni-giro) · Dopo le scelte individuali, confrontare gli undici insieme. Per ogni persona chiedersi quale risultato andrebbe perso spostandola sul miglior lavoro alternativo. Verificare che un collaboratore in più risolva un bisogno concreto e che il suo impiego non blocchi un’altra priorità. Conservare scorte di sicurezza, riposi e presidi dovuti.
+
+Prima dell’approvazione applicare la [procedura completa](README.md#revisione-critica-obbligatoria). Confrontare assegnazioni, materiali e postazioni per la stessa fase. Correggere la bozza se un’alternativa realizzabile serve meglio le priorità di Davide. Se il piano resta valido, spiegare il vantaggio di mantenerlo. Verificare di nuovo dopo ogni cambiamento.
+
 ## Indice delle attività
 
 | Attività | Strategia da applicare | Modelli e precedenti |

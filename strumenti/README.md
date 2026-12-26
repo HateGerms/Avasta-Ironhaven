@@ -86,6 +86,31 @@ Esempio parziale e ipotetico di una voce di `strategie`, valido solo se entrambi
 
 Dopo la stesura `crea` verifica le strategie prima del controllo ordinario. Se la verifica fallisce, riesaminare la richiesta originale, il testo e i riscontri. Non eliminare materiali o cambiare etichette solo per superare la prova. Per un ordine preesistente conservato identico rimane la revisione individuale, senza imporre una riscrittura. Nei piani di versione 3 le fonti e le decisioni sono in `piano["mandato"]` e le note in `piano["strategie"][destinazione][nome]`. Al gioco arriva solo il testo previsto da `prossima`. Per la ripresa i piani già salvati, inclusi quelli di versione 1 e 2, restano immutati.
 
+### Revisione critica obbligatoria
+
+[Davide, 26 dicembre 2026](../allineamenti/decisioni.md#revisione-critica-obbligatoria-a-ogni-giro) · Dal giro delle 10:35 di Dublino, chiave risolta `2026-12-26_10`, a ogni giro e per ogni destinazione. La prima verifica riguarda l’Afternoon del 26 in base ai resoconti del Noon. La regola resta attiva oltre il piano temporaneo.
+
+All’inizio confrontare gli esiti reali con le previsioni. Dopo la stesura, prima di `giro.crea`, rileggere insieme gli undici testi, le deleghe e gli impegni già presi. Confrontare la bozza con la migliore alternativa praticabile a parità di obiettivo, tempo, materiali e vincoli. Per ciascuno usare le note esistenti `scelta` e `riscontro` per motivare il contributo e il risultato osservabile. Includere chi riposa, chi è di scorta e chi ha già un ordine valido.
+
+Per l’intera squadra inserire **una sola sintesi per destinazione** in `blocco["critica"]`, accanto a `strategie` e `testi`. Usare un dizionario con le sette chiavi della tabella. Per ciascuna scrivere una breve frase distinta e concreta. Il controllo respinge risposte di una parola, note duplicate e formule come «tutto ok». Se un problema è assente, citare il fatto che permette di escluderlo.
+
+| Chiave | Verifica da svolgere |
+|---|---|
+| `squadra` | Per ciascuno, cosa si perderebbe spostandolo altrove? Ridurre doppioni e persone in attesa. Preservare assistenza, scorte e riposi necessari. |
+| `dipendenze` | Chi ha già cosa, dove e quando? Escludere prodotti attesi da altri nello stesso turno, doppie assegnazioni di persone o macchine, consegne discordanti e carichi incompatibili. |
+| `deleghe` | Cosa può fare un abitante competente, disponibile e sul posto? Liberare gli specialisti e integrare le faccende nel lavoro utile. |
+| `ostacolo` | Quale passaggio rallenta il risultato e quale riscontro lo dimostra? Se la causa è ignota distinguerla dall’ipotesi. Prima di avviare una macchina confrontare il beneficio con le alternative. |
+| `richiami` | Quali attese richiedono un’azione adesso? Separare la verifica di un evento dall’invio di una persona. Conservare gli impegni con scadenza e le direttive esplicite. |
+| `alternativa` | Indicare almeno una diversa distribuzione o sequenza concreta e il suo effetto sulle priorità. Per un ordine da preservare valutare solo opzioni consentite. |
+| `esito` | Quale scelta si conferma o si corregge e perché? Indicare il vantaggio atteso o il vincolo decisivo. Non inventare una modifica se la bozza regge. |
+
+Risolvere i conflitti prima dell’approvazione. Aggiornare le assegnazioni interessate, il mandato, le strategie e i testi collegati, quindi ripetere la revisione e i controlli. Riportare nel registro una riga per destinazione con alternativa, esito e motivo. Le note restano fuori dalle caselle di gioco.
+
+- **Midnight** · Una revisione per il Pre-dawn e una distinta per il Morning. Alle 02:35 rivalutare il Morning sugli imprevisti effettivi e preservare la riserva valida.
+- **Rettifica** · Ripetere la revisione sull’insieme degli undici rispettando il perimetro autorizzato. Conservare i testi estranei alla modifica.
+- **Ripresa** · Rileggere `piano["critica"][destinazione]` e verificare che la scelta resti compatibile con le letture attuali. In caso di conflitto seguire la procedura di ripresa e proteggere le modifiche manuali. Mai rigenerare un piano avviato.
+- **Controllo automatico** · `giro.crea`, `ricarica` e `prossima` verificano presenza e struttura delle note. Se una revisione manca o è incompleta, completarla prima di approvare la bozza. Il gestore valuta il merito delle scelte. I piani anteriori alla decorrenza restano leggibili senza integrazioni retroattive.
+
 ### Prima di approvare il testo
 
 - **Partenza.** Confermare persona, posto, materiale nella forma giusta, strumento funzionante e tempo utile. Se manca un requisito, procurarlo prima. Se una lavorazione è in attesa, prevedere un impiego utile in entrambi i casi. Dopo una prova fallita intervenire sull'ostacolo documentato.
@@ -99,7 +124,7 @@ Rileggere l'ordine come se il personaggio lo eseguisse alla lettera. Se manca l'
 
 ### Al giro successivo
 
-Recuperare dal registro e dall'eventuale piano di versione 2 o 3 il criterio associato a data, fase e personaggio. Per i filoni confermati seguire [la raccolta dopo il rilievo](strategie.md#esempio-di-decisione-per-oro-e-platino) e aggiornare le attese senza duplicarle. Confrontarlo con l'ordine **effettivo** della cronaca, rispettando le modifiche di Davide. Se il criterio manca o il testo è cambiato, valutare solo quanto richiesto dall'ordine effettivo. Una cronaca senza istruzioni non misura la qualità del testo. Applicare la [verifica degli esiti](bilancio.md) prima di scegliere il passo seguente.
+Recuperare dal registro e dall'eventuale piano di versione 2 o successiva il criterio associato a data, fase e personaggio. Per i filoni confermati seguire [la raccolta dopo il rilievo](strategie.md#esempio-di-decisione-per-oro-e-platino) e aggiornare le attese senza duplicarle. Confrontarlo con l'ordine **effettivo** della cronaca, rispettando le modifiche di Davide. Se il criterio manca o il testo è cambiato, valutare solo quanto richiesto dall'ordine effettivo. Una cronaca senza istruzioni non misura la qualità del testo. Applicare la [verifica degli esiti](bilancio.md) prima di scegliere il passo seguente.
 
 ## Prima della scrittura
 
@@ -107,7 +132,7 @@ Recuperare dal registro e dall'eventuale piano di versione 2 o 3 il criterio ass
 - Leggere le schede, le cronache complete e le caselle previste per la fase secondo [accesso](accesso.md#caselle). Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
 - Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 -m unittest discover -s strumenti -p 'test_*.py'`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
 - Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (per ciascun nome una lista di due valori. Testo esatto o stringa vuota per campo verificato vuoto. Solo per la seconda nascosta usare `None` in Python e `null` in JSON), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
-- Per ogni blocco usare `strategie` come sopra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
+- Per ogni blocco usare `strategie` come sopra, [`critica`](#revisione-critica-obbligatoria) per la squadra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Per le riserve scegliere soltanto lavori sostenibili con i fatti già accertati. Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
 - Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Se la seconda era inizialmente nascosta serve anche la [prova del vuoto dopo la prima](#riserva-della-midnight-e-imprevisti). Senza prova preservare la riserva. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
 ### Gundren Ironskin

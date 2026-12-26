@@ -126,3 +126,13 @@ Dal resoconto del Noon verificare a ogni giro l'esito dell'[incarico di Baldrik]
 Dal giro delle 10:35 del 26 leggere il [piano rivisto degli undici](Ironhaven_26-27_dicembre_2026.md) prima di assegnare i lavori. Confrontare gli esiti con la [rettifica del Noon](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Adattare le assegnazioni a ogni giro dall’Afternoon del 26 al Pre-dawn del 27 incluso. La traccia scade prima del Morning del 27 anche se le due caselle vengono preparate insieme. Restano valide le decisioni permanenti e le consegne aperte.
 
 Baldrik passa al [passo 20](#passo-20-dopo-i-sabot-di-baldrik) appena confermata la sua prova per Iris. Vera traduce quando il contatto con Drone163 lo consente. Diradare le visite in caso di silenzio e riprendere subito il dialogo se risponde, sempre con scorta. Restano validi i [vincoli di accensione e apertura](#autonomia-in-assenza-di-davide). Mulino da valutare sugli esiti, filatoio rinviato. Nessuno dei due è assegnato.
+
+## Revisione critica obbligatoria a ogni giro
+
+**26 dicembre 2026 · Davide, Dublino.** «Sì, rendi obbligatoria la revisione critica prima di ogni giro e salva la regola su GitHub. Applicala già dal giro delle 10:35.»
+
+Regola permanente dal giro del Noon del 26 dicembre 2026 alle 10:35 di Dublino, chiave `2026-12-26_10`, che prepara l’Afternoon. Vale anche dopo la scadenza del piano del 26 e 27. Il gestore effettua autonomamente la [revisione critica](../strumenti/README.md#revisione-critica-obbligatoria) dell’intera squadra sulla base dei risultati reali, prima di approvare ogni piano o rettifica. Non serve un secondo assistente.
+
+Per ciascuno degli undici valutare il contributo concreto rispetto all’impiego alternativo. Cercare persone in eccesso sullo stesso compito, dipendenze premature, sovrapposizioni e lavori delegabili. Distinguere il monitoraggio dall’intervento. Prima di automatizzare identificare dai resoconti il lavoro che rallenta il risultato. Confrontare almeno un’alternativa e motivare la conferma o la correzione. Risolvere le criticità prima dell’invio.
+
+Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare la riserva valida e modificare solo gli incarichi interessati da imprevisti. In ripresa rileggere la revisione del piano immutabile e confrontarla con i dati nuovi. Restano protetti gli interventi manuali e i piani storici.

@@ -61,6 +61,33 @@ def _lista(valore):
             and len({v.strip().casefold() for v in valore}) == len(valore))
 
 
+CAMPI_CRITICA = ("squadra", "dipendenze", "deleghe", "ostacolo", "richiami", "alternativa", "esito")
+
+
+def verifica_critica(critiche, destinazioni):
+    """Controlla la documentazione della revisione. Il gestore valuta fatti e scelte."""
+    if not isinstance(critiche, dict) or set(critiche) != set(destinazioni):
+        raise ValueError("Revisione critica richiesta per ogni destinazione del piano")
+    viste = set()
+    for dest in destinazioni:
+        note = critiche[dest]
+        if not isinstance(note, dict) or set(note) != set(CAMPI_CRITICA):
+            raise ValueError(f"{dest}: revisione critica incompleta. Servono " + ", ".join(CAMPI_CRITICA))
+        normalizzate = []
+        for campo in CAMPI_CRITICA:
+            valore = note[campo]
+            testo = " ".join(re.findall(r"\w+", valore.casefold())) if isinstance(valore, str) else ""
+            if (not _nota(testo) or " " not in testo
+                    or testo in {"n a", "tutto ok", "come sopra", "da verificare", "nessun problema"}):
+                raise ValueError(f"{dest}: motivare la revisione critica nel campo {campo}")
+            if testo in normalizzate:
+                raise ValueError(f"{dest}: nota duplicata nella revisione critica per {campo}")
+            normalizzate.append(testo)
+        if tuple(normalizzate) in viste:
+            raise ValueError(f"{dest}: valutare separatamente Pre-dawn e Morning nella revisione critica")
+        viste.add(tuple(normalizzate))
+
+
 def _obiettivi(nome, r):
     if (nome not in NANI or not isinstance(r, dict) or not _nota(r.get("luogo"))
             or not _lista(r.get("minerali")) or r.get("estrattore") not in ORDINE):

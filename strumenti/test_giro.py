@@ -60,6 +60,88 @@ class TestAvasta(unittest.TestCase):
         return crea(self.id, self.orig, [self.blocco(self.testi)], self.zone, *self.letture(self.id),
                     mandato=self.mandato, riletti=letti())
 
+    @staticmethod
+    def critica():
+        return {
+            "squadra": "Vera monta i ripiani mentre Julia riempie le ceste.",
+            "dipendenze": "Le ceste sono già in dispensa e si possono usare a terra.",
+            "deleghe": "Kacia segue la frutta lasciando Vera libera per i ripiani.",
+            "ostacolo": "Manca spazio sugli scaffali, la frutta è già secca.",
+            "richiami": "La legna si rivaluta al rientro, il gruppo è in casa.",
+            "alternativa": "Mandare Julia ad aiutare Vera lascerebbe ferme le ceste.",
+            "esito": "Confermo i due lavori paralleli per avere la frutta pronta.",
+        }
+
+    def test_critica_dal_giro_del_noon_non_dalla_destinazione(self):
+        self.id = "2026-12-26_06"
+        prepara_scala(self, self.id)
+        vecchio = self.piano()
+        self.assertNotIn("critica", vecchio)
+        self.assertEqual(ricarica(vecchio, "1"*40, None, letture=self.letture(self.id)), vecchio)
+        self.id = "2026-12-26_10"
+        prepara_scala(self, self.id)
+        with self.assertRaisesRegex(ValueError, "2026-12-26_14.*critica"):
+            self.piano()
+
+    def test_critica_blocca_note_mancanti_generiche_o_duplicate(self):
+        t = "2026-12-26_14"
+        prepara_scala(self, t)
+        note = self.critica()
+        blocco = dict(self.blocco(self.testi), critica=note)
+        for campo in list(note):
+            with self.subTest(campo=campo), self.assertRaisesRegex(ValueError, "critica"):
+                blocco["critica"] = {k: v for k, v in note.items() if k != campo}
+                crea(t, self.orig, [blocco], self.zone, *self.letture(t), mandato=self.mandato, riletti=letti())
+        for valore in (None, True, "", "OK.", "N/A", "Tutto ok", "da fare", note["alternativa"].upper()):
+            with self.subTest(valore=valore), self.assertRaisesRegex(ValueError, "critica"):
+                blocco["critica"] = dict(note, esito=valore)
+                crea(t, self.orig, [blocco], self.zone, *self.letture(t), mandato=self.mandato, riletti=letti())
+
+    def test_critica_privata_ripresa_e_rettifica(self):
+        t = "2026-12-26_10"
+        prepara_scala(self, t)
+        blocco = dict(self.blocco(self.testi), critica=self.critica())
+        p = crea(t, self.orig, [blocco], self.zone, *self.letture(t), mandato=self.mandato, riletti=letti())
+        dest = "2026-12-26_14"
+        blocco["critica"].clear()
+        self.assertEqual(p["critica"], {dest: self.critica()})
+        copia = ricarica(leggi(json.dumps(p)), "1"*40, None, letture=self.letture(t))
+        ora = self.ora.replace(day=26, hour=10)
+        self.assertEqual(prossima(copia, "Vera", self.orig["Vera"], t, ora=ora), (1, self.testi["Vera"]))
+        with self.assertRaisesRegex(ValueError, "critica"):
+            self.correggi(p)  # La rettifica deve contenere una propria revisione.
+        critica = dict(self.critica(), esito="Solo Durin cambia frutta come richiesto, ceste già pronte.")
+        rettifica = self.correggi(p, critica=critica)
+        riletta = self.rileggi(rettifica, [self.coppia(p)])
+        self.assertEqual(riletta["critica"][dest], critica)
+        self.assertEqual(p["critica"][dest], self.critica())
+        del copia["critica"]
+        with self.assertRaisesRegex(ValueError, "critica"):
+            ricarica(copia, "1"*40, None, letture=self.letture(t))
+        with self.assertRaisesRegex(ValueError, "critica"):
+            prossima(copia, "Vera", self.orig["Vera"], t, ora=ora)
+
+    def test_critica_notte_distinta_anche_per_la_riserva(self):
+        t = "2026-12-26_22"
+        prepara_scala(self, t)
+        pre = self.blocco({n: self.testi[n] if n == "Nyx" else "Fold your blanket. Then sleep until dawn."
+                           for n in ORDINE})
+        morn = self.blocco(dict(self.testi, Nyx="Fold your blanket. Then sleep until noon."))
+        pre["critica"] = dict(self.critica(), squadra="Nyx lavora mentre gli altri dormono.",
+                              deleghe="Gli abitanti dormono fino al mattino.",
+                              alternativa="La squadra riposerebbe meno anticipando le consegne.",
+                              esito="Solo Nyx riempie le ceste già disponibili.")
+        m = assegna(raccogli([], []), dict(self.mandato["decisioni"], P=["Iris", 2, "fruit"]))
+        def piano_notte():
+            return crea(t, self.orig, [pre, morn], self.zone, *self.letture(t), mandato=m, riletti=letti())
+        with self.assertRaisesRegex(ValueError, "2026-12-27_06.*critica"):
+            piano_notte()
+        morn["critica"] = deepcopy(pre["critica"])
+        with self.assertRaisesRegex(ValueError, "separatamente"):
+            piano_notte()
+        morn["critica"] = self.critica()
+        self.assertEqual(piano_notte()["critica"], dict(zip(obiettivi(t), [pre["critica"], morn["critica"]])))
+
     def test_gundren_alleato_nominabile_senza_delega_o_casella(self):
         self.assertTrue(self.controlla())
         self.testi["Nymeris"] = "Teach Gundren Ironskin to read the map until he traces the exit. Fold the map. Give it to Gundren."
@@ -390,7 +472,7 @@ class TestAvasta(unittest.TestCase):
         conferme["verificati"] = list(ORDINE if nomi is None else nomi)
         return file, self.file_github(conferme)
 
-    def correggi(self, base, *, catena=None, prima=None, cambi=None, limiti=None, voce="R01"):
+    def correggi(self, base, *, catena=None, prima=None, cambi=None, limiti=None, voce="R01", critica=None):
         catena = [self.coppia(base)] if catena is None else catena
         piano, conferme = catena[-1]
         prima = deepcopy(base["dopo"]) if prima is None else prima
@@ -403,6 +485,8 @@ class TestAvasta(unittest.TestCase):
                     testi[n] = (testi[n].replace("dried apples", "dried pears")
                                 .replace("dried fruit", "dried apples").replace("blanket", "quilt"))
             blocchi.append(self.blocco(testi))
+            if critica is not None:
+                blocchi[-1]["critica"] = critica
         r = dict(piano=piano["sha"], verifiche=conferme["sha"], richiesta=voce, direttiva="a"*40,
                  caselle=cambi if limiti is None else limiti)
         fonti = raccogli(["Modifica la consegna di prova"], [])
