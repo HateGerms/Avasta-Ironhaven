@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 import mandato as controllo_mandato
 import scala
+import efficienza
 from strategie import valida, verifica_critica, verifica_confronti, verifica_lavori
 from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
@@ -234,9 +235,12 @@ def _riserva_nostra(riserva, n):
     return riserva["prima"][n][1] == ""
 
 
-def _impronta_bozza(turno, prima, dopo, strategie, mandato):
+def _impronta_bozza(turno, prima, dopo, strategie, mandato, priorita=None, storico=None):
     # La squadra va rivalutata nel suo insieme anche se cambia un solo incarico.
-    dati = json.dumps([turno, prima, dopo, strategie, mandato], sort_keys=True, ensure_ascii=False)
+    parti = [turno, prima, dopo, strategie, mandato]
+    if priorita is not None:
+        parti.extend([priorita, storico])
+    dati = json.dumps(parti, sort_keys=True, ensure_ascii=False)
     return sha256(dati.encode("utf-8")).hexdigest()
 
 
@@ -256,6 +260,13 @@ def apri_revisione(turno, prima, blocchi, mandato):
         for n in ORDINE:
             dopo[n][i] = testi[n]
     verifica_lavori(destinazioni, prima, dopo, strategie, mandato)
+    if efficienza.attiva(turno, any("priorita" in b for b in blocchi)):
+        priorita = {d: b.get("priorita") for d, b in zip(destinazioni, blocchi)}
+        storico = efficienza.precedenti(scala.RADICE, turno)
+        r = efficienza.apri(destinazioni, prima, dopo, strategie, mandato, priorita, storico)
+        r["storico"] = storico
+        r["bozza"] = _impronta_bozza(turno, prima, dopo, strategie, mandato, priorita, storico)
+        return r
     return dict(bozza=_impronta_bozza(turno, prima, dopo, strategie, mandato),
                 confronti={dest: {n: dict(alternativa="", motivo="") for n in ORDINE}
                            for dest in destinazioni})
@@ -283,12 +294,27 @@ def _verifica(p, *, nuovo=False):
         _griglia(p[chiave])
     if riesame:
         r = p.get("riesame")
-        if not isinstance(r, dict) or set(r) != {"bozza", "confronti"}:
+        esteso = efficienza.attiva(p["turno"], "rettifica" in p)
+        campi = {"bozza", "confronti"}
+        if esteso:
+            campi.update(("storico", "obiezioni"))
+        if not isinstance(r, dict) or set(r) != campi:
             raise ValueError("Riesame separato mancante, usare apri_revisione sulla bozza completa")
-        if r["bozza"] != _impronta_bozza(p["turno"], p["prima"], p["dopo"], p["strategie"], p["mandato"]):
+        priorita, storico = p.get("priorita"), r.get("storico")
+        if esteso:
+            if (not isinstance(priorita, dict) or priorita.keys() != p["strategie"].keys()
+                    or not isinstance(storico, dict) or storico.keys() - set(ORDINE)
+                    or any(not isinstance(t, str) for t in storico.values())):
+                raise ValueError("Priorità e ripieghi precedenti richiesti per la revisione")
+            if nuovo and storico != efficienza.precedenti(scala.RADICE, p["turno"]):
+                raise ValueError("Rileggere i ripieghi precedenti e ripetere la revisione")
+        if r["bozza"] != _impronta_bozza(p["turno"], p["prima"], p["dopo"], p["strategie"],
+                                          p["mandato"], priorita, storico):
             raise ValueError("Bozza cambiata, ripetere il riesame degli undici")
         verifica_confronti(r["confronti"], p["destinazioni"], p["dopo"])
         verifica_lavori(p["destinazioni"], p["prima"], p["dopo"], p["strategie"], p["mandato"])
+        if esteso:
+            efficienza.verifica(p, storico)
     if p["versione"] >= 3:
         controllo_mandato.verifica(p, nuovo=nuovo)
     elif "mandato" in p:
@@ -358,6 +384,8 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riser
         p["critica"] = {dest: deepcopy(b.get("critica")) for dest, b in zip(destinazioni, blocchi)}
     if _riesame_dovuto(turno, rettifica is not None) or riesame is not None:
         p["riesame"] = deepcopy(riesame)
+    if efficienza.attiva(turno, rettifica is not None):
+        p["priorita"] = {d: deepcopy(b.get("priorita")) for d, b in zip(destinazioni, blocchi)}
     if rettifica is not None:
         p["rettifica"] = deepcopy(rettifica)
     _verifica(p, nuovo=True)

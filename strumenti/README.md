@@ -36,11 +36,15 @@ Leggere la richiesta originale, il registro più recente, gli allineamenti, le d
 Dalla stessa revisione di GitHub conservare nella radice di lavoro `stato.md` e `attese.md`, con `strumenti/mandato.py` nella sua cartella. Mantenere il formato della riga **Priorità** e delle due tabelle con prima colonna **Cosa**. In `strumenti` eseguire questo passaggio prima di `strategie.prepara`.
 
 ```python
+import efficienza
 import mandato
 fonti = mandato.raccogli(richieste, novita)
 for chiave, origine in mandato.obiettivi(fonti).items():
     print(chiave, origine)
-# Rileggere le fonti e compilare decisioni voce per voce.
+# Prima dei nomi, per ciascuna destinazione, ordinare i lavori raccolti.
+for blocco, lavori in zip(blocchi, lavori_per_destinazione):
+    blocco["priorita"] = efficienza.ordina(fonti, lavori)
+# Ora assegnare i nomi e compilare decisioni voce per voce.
 incarichi = mandato.assegna(fonti, decisioni)
 ```
 
@@ -53,6 +57,31 @@ incarichi = mandato.assegna(fonti, decisioni)
 ### Prima della stesura
 
 Nel controllo del mondo del registro in preparazione, accanto a ciascun personaggio, annotare per il **turno di destinazione** il risultato atteso e il passo che renderà possibile. Separare le previsioni dai fatti già accertati. Usare una frase breve anche per chi partecipa a un viaggio comune. Alla Midnight separare Pre-dawn e riserva Morning. Al Pre-dawn rivalutare il criterio della riserva insieme al testo, conservando gli ordini validi.
+
+### Lavori prima dei nomi
+
+[Decisione del 26 dicembre](../allineamenti/decisioni.md#priorità-ed-efficienza-nella-revisione-critica) · Dal giro delle 18:35 (`2026-12-26_18`) e nelle nuove rettifiche dell’Evening. Per **ogni destinazione**, elencare prima i risultati utili in base alle scorte, agli esiti e alle priorità di Davide. Includere anche gli impieghi alternativi praticabili. Rileggere il piano che ha dato gli ordini appena risolti, le verifiche e le rettifiche nella stessa copia locale, compresa la riserva della Midnight per il Morning.
+
+Ogni voce di `lavori` ha cinque campi. Esempio ipotetico con le chiavi del mandato del giro.
+
+```python
+lavori = [
+    dict(id="filato", risultato="Produrre filato per il telaio", fonte="N01",
+         classe="sblocco", impegno="normale"),
+    dict(id="tessuto", risultato="Tessere un nuovo tratto di stoffa", fonte="P",
+         classe="produzione", impegno="leggero", richiede=["filato"]),
+    dict(id="corde", risultato="Produrre corde per le reti", fonte="A01",
+         classe="produzione", impegno="leggero"),
+]
+```
+
+- `efficienza.ordina` mette in testa `vincolo` (obblighi, sicurezza e riposo necessario), poi `sblocco` (ciò che ferma altro lavoro), `produzione`, `accessorio`. A parità di classe ordinare per urgenza e utilità. Considerare la strada più breve per liberare gli specialisti. Una consegna o un piccolo utensile possono entrare in una delega.
+- `id` identifica il lavoro. `risultato` lo distingue in almeno tre parole significative. `fonte` deve rimanere tra le fonti scelte del mandato. `stato` vale `aperto` salvo indicazione `chiuso` o `bloccato`. `richiede` elenca gli ID da avere già chiusi. Un altro ordine in parallelo non dimostra che il materiale sia pronto. Se un esito cambia, rifare la lista. Per un bisogno nuovo distinguere il nuovo lavoro da quello finito.
+- `impegno` vale `breve`, `leggero`, `normale` o `pesante`. Per il riposo usare `impegno="breve"` e `requisiti=["riposo"]`. Il limite breve riguarda la sola incombenza compatibile col sonno. Se pertinenti aggiungere `requisiti` come lista fra `riposo`, `trasporto` (portare pesi), `scavo` e `precisione`.
+- Solo ora associare ciascuno al proprio `strategie[nome]["lavoro"]`, l’ID della lista. Più persone possono contribuire allo stesso risultato, ognuna con un compito motivato. Nella stessa strategia, in `azione` citare almeno due parole consecutive del lavoro personale nell’ordine definitivo. Per una casella conservata la citazione è facoltativa.
+- Se necessario specificare `limite` nella strategia con la stessa scala di impegno, per esempio `leggero` dopo un infortunio. In `esclusi` motivare per ID le ulteriori impossibilità reali, per esempio `{"corde": "Arzazi occupa la sola postazione libera"}`. Usare fatti su disponibilità, salute, luogo, competenze, attrezzi e lavoro già coperto. Non escludere un’alternativa perché meno gradita. Valutare anche uno scambio di incarichi.
+
+Il programma scarta i lavori conclusi o bloccati, verifica i prerequisiti dichiarati e limita il confronto in base a sonno, carichi, requisiti e impedimenti individuali. Il gestore risponde della completezza della lista e delle esclusioni. Se manca un lavoro praticabile, riesaminare i risultati veri, anche un modo più efficiente di raggiungerne uno. Evitare di inventare riempitivi.
 
 ### Revisione strategica obbligatoria
 
@@ -92,17 +121,22 @@ Dopo la stesura `crea` verifica le strategie prima del controllo ordinario. Se l
 
 **Dal giro delle 14:35 del 26 dicembre** (chiave risolta `2026-12-26_14`) e per ogni nuova rettifica, inclusa un’eventuale rettifica del Noon del 26, eseguire due fasi distinte. Il gestore attivo svolge entrambe. Il secondo parere resta solo su esplicita richiesta di Davide per il singolo caso.
 
-1. **Stesura.** Confrontare gli esiti reali con le previsioni. Preparare mandato, strategie e testi di tutti gli undici per le destinazioni previste. Lasciare fuori `critica`. Chiamare `riesame = giro.apri_revisione(turno, prima, blocchi, incarichi)`. La funzione controlla la bozza, ne registra l’impronta e restituisce i confronti vuoti. Nessuna casella viene scritta.
+1. **Stesura.** Confrontare gli esiti reali con le previsioni. Preparare mandato, strategie e testi di tutti gli undici per le destinazioni previste. Lasciare fuori `critica`. Chiamare `riesame = giro.apri_revisione(turno, prima, blocchi, incarichi)`. La funzione controlla la bozza, ne registra l’impronta e prepara i confronti. Dal giro delle 18:35 propone per ciascuno la prima alternativa compatibile della lista ordinata e prepara gli eventuali rilievi. Nessuna casella viene scritta.
 2. **Critica.** Ripartire dai resoconti, inventario e decisioni. Leggere i testi insieme senza basarsi sulle giustificazioni appena scritte. Cercare un motivo concreto per bocciare ogni incarico. Togliendo mentalmente le faccende e il lavoro delegato, che cosa produrrà quella persona? Serve adesso? Chi può farlo meglio? Verificare anche il ripiego, i compiti già conclusi e il contributo di ciascun aiutante. Un oggetto con nome simile può appartenere a un altro impianto.
 
-Per ogni nome breve in `riesame["confronti"][destinazione]` completare `alternativa` (migliore impiego praticabile nello stesso tempo) e `motivo` (fatto decisivo, cosa si guadagna o si perde). Usare frasi brevi e specifiche. Esempio ipotetico in un piano di prova.
+Dal giro delle 18:35 per ognuno degli undici, compresi i gruppi, leggere `riesame["confronti"][destinazione][nome]["alternativa"]`. Scrivere in `contro` l’obiezione più forte. **Vale il tempo di questa persona?** Indicare quale vantaggio si perderebbe e cercare di eliminare o accorpare il compito prima di difenderlo. Se l’alternativa proposta è impossibile, correggere la lista o l’esclusione motivata e riaprire la revisione. Se è migliore, cambiare l’incarico nei limiti consentiti. Altrimenti scrivere in `motivo` il fatto che risolve il confronto. Esempio ipotetico.
 
 ```python
-riesame["confronti"][destinazione]["Nyx"] = {
-    "alternativa": "Tessere un altro tratto di mantello",
-    "motivo": "Il filato è esaurito, produrre matasse rimette in moto il telaio",
-}
+obiezione = riesame["obiezioni"][destinazione]["Nyx"]
+obiezione["contro"] = "Le corde per le reti resterebbero da fare"
+confronto = riesame["confronti"][destinazione]["Nyx"]
+# L'alternativa viene dalla lista. Resta invariata durante la revisione.
+confronto["motivo"] = "Il telaio è fermo per mancanza di filato e il filatoio è pronto"
 ```
+
+Leggere tutti i codici di `obiezione["rilievi"]`. Il programma cerca lavoro manuale automatizzabile, ripieghi e loro ricorrenze, ripetizioni, accessori e priorità saltate. Valutare un eventuale «se» sui fatti disponibili prima di lasciare una scelta al narratore. Se cambia la bozza ripartire dalla stesura. Per conservare una scelta segnalata servono il motivo nel confronto e, per ogni codice, `[chiave, estratto letterale di almeno tre parole]` dal mandato. Per esempio `obiezione["rilievi"]["ripiego ripetuto"] = ["N03", "l’infermeria ha richiesto altre bende"]` soltanto se la fonte lo dice. Per `già fatto` e `ripiego ripetuto` occorre un fatto N o una richiesta R pertinente. Verificare sempre la stessa funzione, il materiale e la necessità attuale. Una corrispondenza testuale non prova il merito.
+
+Il confronto dei ripieghi usa la versione verificata più recente per ciascuno, poi la prima casella del piano per valutare la seconda. In assenza di una versione verificata controllare i resoconti e motivare comunque la necessità del ripiego. In ripresa il piano conserva sotto `riesame["storico"]` le frasi già lette. Priorità, storico e bozza sono legati dalla stessa impronta. I vecchi piani conservano i requisiti originari.
 
 Per chi riposa confrontare attività brevi compatibili col sonno. Per una scorta obbligatoria confrontare coperture ammesse. Se una casella è protetta motivare il vincolo e indicare la migliore alternativa consentita, anche per il prossimo turno utile. Rispettare i testi invariati. Ogni confronto deve essere individuale anche nei viaggi comuni. Alla Midnight compilare separatamente i due gruppi di undici. Se l’alternativa prevale, correggere e riesaminare. Solo dopo i confronti completare la sintesi di squadra.
 
@@ -118,11 +152,11 @@ Per l’intera squadra inserire **una sola sintesi per destinazione** in `blocco
 | `alternativa` | Indicare almeno una diversa distribuzione o sequenza concreta e il suo effetto sulle priorità. Per un ordine da preservare valutare solo opzioni consentite. |
 | `esito` | Quale scelta si conferma o si corregge e perché? Indicare il vantaggio atteso o il vincolo decisivo. Non inventare una modifica se la bozza regge. |
 
-Risolvere i conflitti prima dell’approvazione. Se cambiano mandato, letture iniziali delle caselle, strategie o testi, togliere le sintesi dalla bozza, riaprire il riesame e rifare confronti e controlli. Non copiare la valutazione precedente. Riportare nel registro una riga per destinazione con alternativa, esito e motivo. Le note restano fuori dalle caselle di gioco.
+Risolvere i conflitti prima dell’approvazione. Se cambiano priorità, mandato, letture iniziali delle caselle, strategie o testi, togliere le sintesi dalla bozza, riaprire il riesame e rifare confronti e controlli. Non copiare la valutazione precedente. Riportare nel registro una riga per destinazione con alternativa, esito e motivo. Le note restano fuori dalle caselle di gioco.
 
 - **Midnight** · Una revisione per il Pre-dawn e una distinta per il Morning. Alle 02:35 rivalutare il Morning sugli imprevisti effettivi e preservare la riserva valida.
 - **Rettifica** · Ripetere la revisione sull’insieme degli undici rispettando il perimetro autorizzato. Conservare i testi estranei alla modifica.
-- **Ripresa** · Rileggere `piano["critica"][destinazione]` e, dalla nuova decorrenza, `piano["riesame"]["confronti"][destinazione]`. Verificare che la scelta resti compatibile con le letture attuali. In caso di conflitto seguire la procedura di ripresa e proteggere le modifiche manuali. Mai rigenerare un piano avviato.
+- **Ripresa** · Rileggere `piano["critica"][destinazione]` e i confronti, le priorità e le obiezioni previsti alla data del piano. Verificare che la scelta resti compatibile con le letture attuali. In caso di conflitto seguire la procedura di ripresa e proteggere le modifiche manuali. Mai rigenerare un piano avviato.
 - **Controllo automatico** · `giro.crea`, `ricarica` e `prossima` controllano la corrispondenza della bozza, i confronti e le sette voci. I piani storici conservano i requisiti originari. Per i nuovi testi il controllo cerca riordini senza altro lavoro, ripieghi vuoti come l’attesa o i rocchetti lasciati per il futuro e ripetizioni riconoscibili, inclusi i sostegni della vasca già rinforzata. Verificare il motivo di ogni blocco. Un nuovo danno o una richiesta pertinente può giustificare la ripresa di un lavoro concluso. In quel caso citare in `strategie[nome]["ripresa"]` la relativa chiave N o R del mandato e motivarla nel confronto. Restano validi i blocchi della scala sui passi chiusi o bloccati. Una casella già presente e conservata identica non viene riscritta per effetto di questi controlli.
 - **Limiti** · Le verifiche riconoscono solo alcune formulazioni e non decidono se una fonte giustifica davvero un incarico. Valutare sempre il merito, inclusi i casi senza segnalazioni. Se il controllo interpreta male un ordine utile, precisare il risultato reale nel testo e ripetere la verifica.
 
@@ -148,7 +182,7 @@ Recuperare dal registro e dall'eventuale piano di versione 2 o successiva il cri
 - Leggere le schede, le cronache complete e le caselle previste per la fase secondo [accesso](accesso.md#caselle). Confermare mondo, account, fase e personaggio. Conservare la grafia esatta dei testi. Rileggere 04 e 11 e controllare a mano ogni blocco, inclusi numero e indipendenza degli ordini, doti, passaggi, sonno e incarichi. Una frase può contenere più azioni. Lo script da solo non ne interpreta il significato.
 - Ispezionare i sorgenti. Dalla radice eseguire `python3 strumenti/check.py` e `python3 -m unittest discover -s strumenti -p 'test_*.py'`. I test sono esclusivamente simulazioni. I moduli non si connettono al sito. Le operazioni sul sito spettano al giro nel browser autorizzato.
 - Usare i nomi brevi di `check.ORDINE` per tutti gli undici. Leggere il JSON con `giro.leggi` per rilevare chiavi duplicate. I dati richiesti sono `prima` (per ciascun nome una lista di due valori. Testo esatto o stringa vuota per campo verificato vuoto. Solo per la seconda nascosta usare `None` in Python e `null` in JSON), `dove` (Zone di ciascuno), `lettura` e `rilettura` (le due serie indipendenti descritte in [accesso](accesso.md)) e `blocchi` (lista di uno o due dizionari in ordine di casella).
-- Per ogni blocco usare `strategie` come sopra, [`critica`](#revisione-critica-obbligatoria) per la squadra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Il Morning scritto alla Midnight è un lavoro completo come gli altri, anche delicato; alle 02:35 si cambia solo per un imprevisto del Pre-dawn ([Davide, 26 dicembre](../allineamenti/decisioni.md#il-morning-scritto-alla-midnight)). Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
+- Per ogni blocco usare [`priorita`](#lavori-prima-dei-nomi) e `strategie` come sopra, [`critica`](#revisione-critica-obbligatoria) per la squadra, `testi` (nome o gruppo come `Nyx+Aeryth` associato a una stringa), `sonno` (solo le eccezioni comunicate, nome singolo e motivo), `assenti` (Reptile finché confermato) e, se necessario, `dormono` per gli abitanti. Il Morning scritto alla Midnight è un lavoro completo come gli altri, anche delicato; alle 02:35 si cambia solo per un imprevisto del Pre-dawn ([Davide, 26 dicembre](../allineamenti/decisioni.md#il-morning-scritto-alla-midnight)). Il limite operativo resta 495, il sito accetta fino a 500. La stampa richiede `casella=1` o `casella=2`.
 - Dopo il Pre-dawn, se il Morning è già presente e resta valido, verificarlo e registrarlo senza riscriverlo. Per sostituire una riserva diventata inadeguata, passare a `crea` come `riserva` il piano precedente ricaricato con le sue verifiche. La vecchia seconda casella deve corrispondere esattamente all'attuale prima casella. Se la seconda era inizialmente nascosta serve anche la [prova del vuoto dopo la prima](#riserva-della-midnight-e-imprevisti). Senza prova preservare la riserva. Con dati ambigui preservare il testo, segnalare la discrepanza e gestire le posizioni sicure senza assumere che gli altri compiti siano stati eseguiti.
 
 ### Gundren Ironskin
@@ -164,7 +198,7 @@ import json
 from giro import apri_revisione, leggi, crea, ricarica, prossima, conferma, avanzamento, concluso
 
 riesame = apri_revisione(turno, prima, blocchi, incarichi)
-# Compilare i confronti nel riesame e poi la sintesi critica in ciascun blocco.
+# Risolvere obiezioni e rilievi, motivare i confronti, poi compilare la sintesi di ciascun blocco.
 piano = crea(turno, prima, blocchi, dove, lettura, rilettura,
              mandato=incarichi, riserva=riserva, riletti=riletti, riesame=riesame)
 testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
@@ -207,7 +241,7 @@ ultimo, conferme = precedenti[-1]
 modifica = dict(piano=ultimo["sha"], verifiche=conferme["sha"],
                 direttiva=sha_decisione, richiesta=chiave_r, caselle=caselle)
 riesame = giro.apri_revisione(turno, prima, blocchi, incarichi)
-# Rifare i confronti e le sintesi rispettando le caselle protette.
+# Rifare obiezioni, rilievi, confronti e sintesi rispettando le caselle protette.
 nuovo = giro.crea(turno, prima, blocchi, dove, lettura, rilettura,
                   mandato=incarichi, riletti=riletti, riesame=riesame,
                   rettifica=modifica, precedenti=precedenti)

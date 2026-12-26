@@ -16,6 +16,21 @@ Nella colonna **Fatti e rimedio**, anche per un pieno, distinguere l'azione eseg
 
 Se manca il solo dato decisivo, conservare i progressi confermati e lasciare da verificare quel dato in `attese.md`, aggiornando la riga pertinente. Evitare di ripetere il lavoro già fatto. Per esempio, «Carbone consegnato secondo Fabbro. Peso da verificare sulla scorta prima di decidere il lotto». Mantenere un solo voto per personaggio secondo il documento 14.
 
+## Efficienza delle scelte
+
+Dal turno risolto `2026-12-26_18` valutare anche l’impiego del tempo di ciascuno, separatamente dal voto storico di esecuzione. Rileggere l’ultimo ordine effettivo, comprese le rettifiche, e il confronto disponibile quando fu scelto. Giudicare in base alle alternative, alle scorte, alla salute e ai fatti **conoscibili allora**. Il resoconto aiuta a capire il risultato, ma un imprevisto non rende sbagliata una scelta fondata.
+
+| Punti | Criterio |
+| --- | --- |
+| 2 | Migliore impiego praticabile per il tempo richiesto. Include sicurezza, vincoli e recupero necessario. |
+| 1 | Utile, ma accorpabile, delegabile o meno urgente di un’alternativa disponibile. |
+| 0 | Turno sprecato, lavoro già concluso senza nuovo bisogno o impedimento già noto. |
+| ? | Dati insufficienti per ricostruire la scelta. Precisare quale fatto manca. |
+
+Dopo la tabella degli esiti aprire una sezione autonoma `## Efficienza AAAA-MM-GG_HH` con la stessa chiave del registro. Inserire `| Personaggio | Punti | Motivo |`, `| --- | --- | --- |` e undici righe in ordine con i nomi brevi. Motivare con un fatto concreto, per esempio `| Gromm | 2 | Dopo due carichi l’indolenzimento richiedeva riposo |` se confermato. Un lavoro eseguito per intero può valere 0 per la scelta. La valutazione resta nel registro e fuori dagli ordini.
+
+Verificare `bilancio.efficienza(testo, turno)` prima di chiudere. Anche `scala.py --chiusura` controlla questa sezione. Al Morning, `bilancio.py` somma i punti con un massimo di due per ogni scelta valutabile e mostra a parte casi da rivedere e incertezze. Rileggere soprattutto le esecuzioni piene con 0 o 1, cercare ripetizioni e usare il risultato per la prossima lista di priorità. Non sommare questi punti al punteggio storico. Nessun recupero retroattivo e nessuno zero per le righe incerte o i turni mancanti.
+
 ## Revisione del mattino
 
 1. Preparare il registro del Morning con gli esiti reali, prima di scrivere il bilancio. Usare `python3 strumenti/bilancio.py AAAA-MM-GG_06` dalla copia di lavoro con i registri effettivi. In alternativa chiamare `bilancio.bilancio(chiave, registri)` con un dizionario di testi indicizzati per turno. Il [registro di raccordo](../registri/2026-12-24_02.md#punteggio) fornisce i primi cinque turni per il primo giorno. Le cause storiche vanno verificate negli originali, perché la tabella di raccordo contiene solo i conteggi.

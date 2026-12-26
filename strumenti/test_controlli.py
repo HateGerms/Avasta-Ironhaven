@@ -5,7 +5,7 @@ import unittest
 from check import ORDINE
 from gear import confronta, impronte, verifica_ripresa
 from giro import crea
-from bilancio import analizza, bilancio, finestra, descrivi
+from bilancio import analizza, bilancio, efficienza, finestra, descrivi
 
 
 class TestGear(unittest.TestCase):
@@ -66,6 +66,8 @@ class TestBilancio(unittest.TestCase):
             self.registri[t] = (f"## Esiti {t}\n\n| Personaggio | Esito | Cause | Fatti e rimedio |\n"
                                 "| --- | --- | --- | --- |\n" +
                                 "".join(f"| {n} | pieno | — | Fatto |\n" for n in ORDINE)
+                                + f"\n## Efficienza {t}\n| Personaggio | Punti | Motivo |\n| --- | --- | --- |\n"
+                                + "".join(f"| {n} | 2 | Sblocca spazio in dispensa |\n" for n in ORDINE)
                                 + "\n## Altro\n\n| Vera | fallito | A | Fuori tabella |\n")
 
     def test_finestra_annuale(self):
@@ -102,6 +104,28 @@ class TestBilancio(unittest.TestCase):
                        "Vera | fallito | B,B", "Vera | dubbio | ?"):
             with self.assertRaises(ValueError):
                 analizza(self.registri[self.m].replace("Vera | pieno | —",errore), self.m)
+
+    def test_efficienza_separata_dagli_esiti(self):
+        self.registri[self.m] = (self.registri[self.m].replace("Vera | 2 |", "Vera | 0 |")
+                                 .replace("Julia | 2 |", "Julia | 1 |").replace("Nyx | 2 |", "Nyx | ? |"))
+        b = bilancio(self.m, self.registri)
+        self.assertEqual(b["esiti"]["pieno"], 66)
+        self.assertEqual(b["efficienza"], {"2": 63, "1": 1, "0": 1, "?": 1})
+        self.assertIn("127/130 punti", descrivi(b))
+        self.assertEqual(len(b["rivedere"]), 3)
+
+    def test_scelte_incerte_senza_denominatore_fittizio(self):
+        b = bilancio(self.m, {self.m: self.registri[self.m].replace(" | 2 |", " | ? |")})
+        self.assertIn("nessuna scelta valutabile", descrivi(b))
+        self.assertNotIn("0/0", descrivi(b))
+
+    def test_efficienza_mancante_doppia_o_errata(self):
+        self.assertEqual(efficienza("", "2026-12-26_14"), {})
+        t = self.registri[self.m]
+        for x in ("", t + t, t.replace("Vera | 2", "Vera | 3"), t.replace("Vera | 2", "Nyx | 2"),
+                  t.replace("Sblocca spazio in dispensa", "Ok")):
+            with self.assertRaisesRegex(ValueError, "efficienza"):
+                efficienza(x, self.m)
 
     def test_raccordo_unico(self):
         testo = "| [Pre-dawn del 24](dati.md) | 11 | 0 | 0 | 0 | 0 | 767/863 |"

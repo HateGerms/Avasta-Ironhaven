@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 
+from bilancio import efficienza
 from check import ORDINE
 from manutenzione import dopo, esigi, giorno, unici
 
@@ -221,6 +222,7 @@ def controlla(turno):
 def chiusura(turno):
     """Confronto finale sulla copia ricaricata dopo il salvataggio dei dati del turno."""
     controlla(turno)
+    efficienza((RADICE / "registri" / (turno + ".md")).read_text(encoding="utf-8"), turno)
     for f, label in (("stato.md", "Ultimo turno verificato"), ("attese.md", "Aggiornate al turno")):
         testo = (RADICE / f).read_text(encoding="utf-8")
         date = re.findall(r"^\*\*" + label + r"[^\n]*?(\d{4}-\d\d-\d\d_\d\d)", testo, re.M)

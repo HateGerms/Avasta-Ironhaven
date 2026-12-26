@@ -4,6 +4,8 @@ Usare questo indice prima delle proposte in chat e prima di redigere gli ordini.
 
 ## Scelta prima della stesura
 
+Dal giro delle 18:35 del 26 dicembre e nelle nuove rettifiche dell’Evening seguire [lavori prima dei nomi](README.md#lavori-prima-dei-nomi). Ordinare obblighi, ostacoli da rimuovere, produzione e accessori sulla base degli esiti. Tenere un solo gestore. Per tutti gli undici mettere alla prova la scelta con un’obiezione, confrontarla con la prima alternativa praticabile e motivarla sui fatti. Se il lavoro può essere delegato o accorpato, rivalutare il tempo liberato. Al resoconto [valutare la scelta](bilancio.md#efficienza-delle-scelte) anche quando il narratore ha eseguito tutto.
+
 1. **Partire dalla richiesta.** Che cosa occorre davvero, che cosa abbiamo già e che cosa resta da verificare? Classificare tutte le attività pertinenti, anche quando due compiti stanno nello stesso ordine. Aprire i riferimenti e confrontare il precedente più vicino alla situazione attuale.
 2. **Confrontare le alternative.** Quale scelta rende di più nello stesso tempo? Cercare attività compatibili da unire e lavoro indipendente da svolgere in parallelo. Considerare la strada più breve che lasci liberi gli specialisti e rispetti sonno, carichi, priorità e sicurezza. Niente incarichi supplementari solo per riempire spazio.
 3. **Scegliere la persona.** Incrociare [dote razziale](../fonti/04.md#L284-L295), [tratti personali e precedenti](../fonti/08.md#L25-L35), posizione, salute e disponibilità. Valutare i tratti di ciascuno, citare nell'ordine soltanto quelli utili. Un tratto come Cooperative può aiutare una consegna coordinata. Stoic da solo non prova che una persona possa reggere un carico.

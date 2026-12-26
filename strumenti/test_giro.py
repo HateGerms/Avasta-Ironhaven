@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from supporto_scala import prepara_scala, letti
 from mandato import assegna, raccogli
+import efficienza
 
 from check import CASA, ORDINE, TURNI, check, espandi, stampa
 from giro import (apri_revisione, avanzamento, ricarica, registra_vuota, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
@@ -73,12 +74,32 @@ class TestAvasta(unittest.TestCase):
         }
 
     @staticmethod
-    def riesame(t, prima, blocchi, mandato):
+    def riesame(t, prima, blocchi, mandato, rettifica=False):
+        if efficienza.attiva(t, rettifica):
+            for b in blocchi:
+                b["priorita"] = efficienza.ordina(mandato["fonti"], [
+                    dict(id="ceste", risultato="Riempire ceste in dispensa", fonte="P",
+                         classe="produzione", impegno="normale"),
+                    dict(id="letto", risultato="Recuperare le forze dormendo", fonte="P",
+                         classe="vincolo", impegno="breve"),
+                    dict(id="chiudi", risultato="Chiudere la porta della dispensa", fonte="P",
+                         classe="accessorio", impegno="breve")])
+                for n, s in b["strategie"].items():
+                    if "riposo" in s["attivita"]:
+                        s.update(lavoro="letto", azione="sleep until")
+                    else:
+                        s.update(lavoro="ceste", azione="build as many" if n == "Vera" else "fill as many",
+                                 esclusi={"letto": "Ha appena finito di riposare"})
         bozza = [{k: v for k, v in b.items() if k != "critica"} for b in blocchi]
         r = apri_revisione(t, prima, bozza, mandato)
         beni = "mele pere arance noci pane sale farina uova latte patate cipolle".split()
         for i, gruppo in enumerate(r["confronti"].values()):
             for nome, bene in zip(ORDINE, beni):
+                if "obiezioni" in r:
+                    dest = obiettivi(t)[i]
+                    r["obiezioni"][dest][nome]["contro"] = f"Resta fuori la cesta di {bene}"
+                    gruppo[nome]["motivo"] = f"Le {bene} sono già in cucina" if i else f"Le {bene} restano in dispensa"
+                    continue
                 gruppo[nome] = dict(alternativa=f"Portare le ceste di {bene} alla cucina",
                                     motivo="Manca il ripiano in dispensa" if i == 0 else "La cucina ha ancora frutta")
         return r
@@ -597,7 +618,7 @@ class TestAvasta(unittest.TestCase):
         fonti = raccogli(["Modifica la consegna di prova"], [])
         m = assegna(fonti, dict(base["mandato"]["decisioni"], R01=["vincolo", "Solo i cambi indicati"]))
         t = base["turno"]
-        rsm = self.riesame(t, prima, blocchi, m) if critica else None
+        rsm = self.riesame(t, prima, blocchi, m, rettifica=True) if critica else None
         return crea(t, prima, blocchi, self.zone, *self.letture(t), mandato=m,
                     riletti=letti(), rettifica=r, precedenti=catena, riesame=rsm)
 
@@ -605,6 +626,22 @@ class TestAvasta(unittest.TestCase):
         file = self.file_github(p)
         return ricarica(p, file["sha"], stato, precedenti=catena, riletto=file,
                         letture=None if archivio else self.letture(p["turno"]), solo_archivio=archivio)
+
+    def test_nuova_rettifica_evening_conserva_il_piano_originario(self):
+        t = "2026-12-26_14"
+        prepara_scala(self, t)
+        b = self.blocco(self.testi)
+        r = self.riesame(t, self.orig, [b], self.mandato)
+        b["critica"] = self.critica()
+        iniziale = crea(t, self.orig, [b], self.zone, *self.letture(t), mandato=self.mandato,
+                        riletti=letti(), riesame=r)
+        catena = [self.coppia(iniziale)]
+        nuovo = self.correggi(iniziale, catena=catena, critica=self.critica())
+        riletto = self.rileggi(nuovo, catena)
+        self.assertNotIn("priorita", iniziale)
+        self.assertIn("priorita", riletto)
+        self.assertIn("obiezioni", riletto["riesame"])
+        self.assertEqual([n for n in ORDINE if riletto["dopo"][n] != iniziale["dopo"][n]], ["Durin"])
 
     def test_rettifica_immutabile_e_ripresa(self):
         iniziale = self.piano()
