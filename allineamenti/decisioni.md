@@ -131,7 +131,9 @@ Baldrik passa al [passo 20](#passo-20-dopo-i-sabot-di-baldrik) appena confermata
 
 **26 dicembre 2026 · Davide, Dublino.** «Sì, rendi obbligatoria la revisione critica prima di ogni giro e salva la regola su GitHub. Applicala già dal giro delle 10:35.»
 
-Regola permanente dal giro del Noon del 26 dicembre 2026 alle 10:35 di Dublino, chiave `2026-12-26_10`, che prepara l’Afternoon. Vale anche dopo la scadenza del piano del 26 e 27. Il gestore effettua autonomamente la [revisione critica](../strumenti/README.md#revisione-critica-obbligatoria) dell’intera squadra sulla base dei risultati reali, prima di approvare ogni piano o rettifica. Non serve un secondo assistente.
+Regola permanente dal giro del Noon del 26 dicembre 2026 alle 10:35 di Dublino, chiave `2026-12-26_10`, che prepara l’Afternoon. Vale anche dopo la scadenza del piano del 26 e 27. Il gestore effettua autonomamente la [revisione critica](../strumenti/README.md#revisione-critica-obbligatoria) dell’intera squadra sulla base dei risultati reali, prima di approvare ogni piano o rettifica.
+
+**26 dicembre 2026 · Davide, Dublino.** La revisione critica obbligatoria di ogni piano e rettifica spetta al solo [gestore attivo](../operativa/gestore.md). Davide esclude la revisione incrociata dei turni, anche facoltativa, inclusi la Midnight, i nuovi progetti e il piano giornaliero. Resta invariato l’incarico di Claude per la revisione e l’unione delle pull request.
 
 Per ciascuno degli undici valutare il contributo concreto rispetto all’impiego alternativo. Cercare persone in eccesso sullo stesso compito, dipendenze premature, sovrapposizioni e lavori delegabili. Distinguere il monitoraggio dall’intervento. Prima di automatizzare identificare dai resoconti il lavoro che rallenta il risultato. Confrontare almeno un’alternativa e motivare la conferma o la correzione. Risolvere le criticità prima dell’invio.
 
