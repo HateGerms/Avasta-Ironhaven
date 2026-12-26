@@ -133,6 +133,194 @@
           "prova": "Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato"
         }
       ]
+    },
+    "22": {
+      "nome": "Filatoio a motore",
+      "origine": "Davide, 26 dicembre 2026 alle 18:17-18:25, chat con Claude: «1 e 2 decisamente vanno bene», «Fai pure»",
+      "obiettivo": "Filare a macchina la fibra di bast e di ibisco, uniforme e più in fretta che a mano, per la stoffa dei mantelli da neve",
+      "responsabile": "Julia",
+      "materiali": "Legno duro per telaio e ruota, acciaio per asse e fuso, cuoio per la cinghia, decimo motore elettrico di scorta già provato. Verificare legno duro e cuoio nelle scorte prima del montaggio.",
+      "attrezzi": "Banco, tornio e forge elettriche ad arco della upper forge terrace; angolo tessile di Zone D accanto al telaio verticale",
+      "sequenza": "Montaggio completo del filatoio col suo motore, poi posa accanto al telaio con la corrente, poi prima filatura. Fino al collaudo Nyx tesse col filato già pronto, senza filare a mano.",
+      "sblocca": "Filato regolare per la stoffa dei mantelli da neve senza turni di filatura a mano; Nyx libera per tessere",
+      "collaudo": "Nyx fila al filatoio matasse uniformi dello spessore della tela da neve, più in fretta che a mano",
+      "passi": [
+        {
+          "id": "22.1",
+          "pezzo": "Filatoio montato col suo motore",
+          "funzione": "Telaio e ruota di legno duro, fuso con aletta e rocchetto, motore con interruttore, puleggia e cinghia di cuoio",
+          "base": "Decimo motore di scorta provato (inventario); legno duro e cuoio da verificare",
+          "dopo": [],
+          "chi": "Julia con Varrik; cinghia di Aron",
+          "quando": "Dal primo turno utile",
+          "prova": "La ruota gira a giri costanti col motore e si ferma con l'interruttore"
+        },
+        {
+          "id": "22.2",
+          "pezzo": "Posa nell'angolo tessile con la corrente",
+          "funzione": "Alimentare il filatoio accanto al telaio verticale",
+          "base": "Rete di casa fino a Zone D; percorso della linea da verificare",
+          "dopo": [
+            "22.1"
+          ],
+          "chi": "Varrik",
+          "quando": "Al turno dopo il montaggio",
+          "prova": "Il filatoio gira accanto al telaio verticale con l'interruttore a portata di mano"
+        },
+        {
+          "id": "22.3",
+          "pezzo": "Prima filatura",
+          "funzione": "Filato pronto per il telaio",
+          "base": "Fibra di bast e di ibisco sul ripiano asciutto",
+          "dopo": [
+            "22.2"
+          ],
+          "chi": "Nyx con Julia",
+          "quando": "Al turno dopo la posa",
+          "prova": "Nyx fila al filatoio matasse uniformi dello spessore della tela da neve, più in fretta che a mano"
+        }
+      ]
+    },
+    "23": {
+      "nome": "Binari della miniera e carrelli ribaltabili",
+      "origine": "Davide, 26 dicembre 2026 alle 18:17-18:25, chat con Claude: «qualcosa per alleviare le pene del trasporto», scelta 1, «Fai pure»",
+      "obiettivo": "Portare il materiale dai tubi della miniera alla central promenade su binari, coi carrelli tirati da un argano elettrico e svuotati ribaltandoli, senza traini a mano",
+      "responsabile": "Durin",
+      "materiali": "Acciaio per rotaie, ruote e assi; legno duro o pietra per le traversine; cavo d'acciaio; un motore nuovo per l'argano. Quantità da stimare sul tracciato.",
+      "attrezzi": "Big arc furnace e forge elettriche ad arco, laminatoio, tornio e banco della upper forge terrace; tubi profondi della miniera; piazzale di carico ai piedi dello skid way",
+      "sequenza": "Prima il tracciato, poi le rotaie a tratti dal fronte di scavo, in parallelo carrelli, argano e tramoggia, infine il collaudo. Il carro del minerale di Drogath ha già le ruote a flangia: si prova sui primi tratti. Fino al collaudo il Brak porta solo carichi leggeri.",
+      "sblocca": "Carichi continui dalla miniera senza turni di traino e senza turni per svuotare i carretti; i troll liberi per scavare",
+      "collaudo": "Un carrello carico va dal fronte di scavo alla tramoggia tirato dall'argano e si svuota ribaltandosi; Gromm carica soltanto",
+      "passi": [
+        {
+          "id": "23.1",
+          "pezzo": "Tracciato dal fronte di scavo alla promenade",
+          "funzione": "Lunghezza, pendenze e curve della linea",
+          "base": "Tubi profondi già percorsi da Gromm col percorso segnato",
+          "dopo": [],
+          "chi": "Durin con Gromm",
+          "quando": "Dal primo turno utile",
+          "prova": "Percorso segnato a gesso con lunghezza e pendenze, senza strettoie per un carrello"
+        },
+        {
+          "id": "23.2",
+          "pezzo": "Rotaie e traversine, a tratti dal fronte",
+          "funzione": "La via dei carrelli",
+          "base": "Acciaio della big arc furnace e laminatoio; quantità dal tracciato",
+          "dopo": [
+            "23.1"
+          ],
+          "chi": "Durin con Lollino; posa Drogath e Gromm",
+          "quando": "Dopo il tracciato, un tratto per lotto",
+          "prova": "Il carro del minerale scorre sul tratto posato senza uscire dai binari"
+        },
+        {
+          "id": "23.3",
+          "pezzo": "Due carrelli ribaltabili con ruote a flangia",
+          "funzione": "Portare il carico e scaricarlo da soli",
+          "base": "Carro del minerale di Drogath con ruote a flangia, da provare e adattare",
+          "dopo": [],
+          "chi": "Durin con Fabbro",
+          "quando": "In parallelo alle rotaie",
+          "prova": "Il carrello carico si ribalta con una leva e si svuota tutto"
+        },
+        {
+          "id": "23.4",
+          "pezzo": "Argano elettrico con cavo d'acciaio e carrucole di rinvio",
+          "funzione": "Tirare i carrelli lungo la linea",
+          "base": "Argano a ingranaggi 8:1 dello skid way come modello; motore nuovo da avvolgere",
+          "dopo": [
+            "23.1"
+          ],
+          "chi": "Varrik; motore di Julia",
+          "quando": "In parallelo alle rotaie",
+          "prova": "L'argano tira un carrello carico su tutta la linea e lo tiene fermo col freno"
+        },
+        {
+          "id": "23.5",
+          "pezzo": "Tramoggia con sportello ai piedi dello skid way",
+          "funzione": "Ricevere lo scarico dei carrelli sul piazzale di carico",
+          "base": "Piazzale di carico ai piedi dello skid way (inventario)",
+          "dopo": [
+            "23.1"
+          ],
+          "chi": "Lollino con Varrik",
+          "quando": "Prima del collaudo",
+          "prova": "Un carico versato scende dallo sportello senza intasarsi"
+        },
+        {
+          "id": "23.6",
+          "pezzo": "Collaudo della linea",
+          "funzione": "Prima corsa completa",
+          "base": "Linea, carrelli, argano e tramoggia pronti",
+          "dopo": [
+            "23.2",
+            "23.3",
+            "23.4",
+            "23.5"
+          ],
+          "chi": "Gromm carica, Varrik all'argano",
+          "quando": "A linea completa",
+          "prova": "Un carrello carico va dal fronte di scavo alla tramoggia tirato dall'argano e si svuota ribaltandosi; Gromm carica soltanto"
+        }
+      ]
+    },
+    "24": {
+      "nome": "Posta pneumatica",
+      "origine": "Davide, 26 dicembre 2026 alle 18:20-18:25, chat con Claude: scelta 5, «Fai pure»",
+      "obiettivo": "Mandare piccoli oggetti fra laboratorio, officina e magazzino in capsule dentro tubi, spinte da un ventilatore elettrico, senza consegne a mano",
+      "responsabile": "Varrik",
+      "materiali": "Argilla per tubi di ceramica smaltata, cuoio e lamiera per le capsule, un motore nuovo per il ventilatore. Lunghezze da misurare sul percorso.",
+      "attrezzi": "Forno da ceramica elettrico, banco e tornio della upper forge terrace",
+      "sequenza": "Tubi, ventilatore e capsule in parallelo, poi posa con le stazioni e prima corsa. Lungo lo skid way il tubo sale di 3,5 metri.",
+      "sblocca": "Attrezzi, vasetti e pezzi piccoli viaggiano da soli fra i tre posti; meno righe di consegna negli ordini",
+      "collaudo": "Una capsula con un attrezzo piccolo va dal laboratorio all'officina e torna",
+      "passi": [
+        {
+          "id": "24.1",
+          "pezzo": "Tubi di ceramica smaltata, diritti e curvi",
+          "funzione": "La condotta delle capsule",
+          "base": "Forno da ceramica elettrico, prima cottura riuscita al Morning del 23",
+          "dopo": [],
+          "chi": "Aron",
+          "quando": "Dal primo turno utile, un lotto per volta",
+          "prova": "Tubi lisci dentro che si innestano senza fessure"
+        },
+        {
+          "id": "24.2",
+          "pezzo": "Ventilatore con motore e interruttore",
+          "funzione": "Spingere e aspirare le capsule",
+          "base": "Motore nuovo da avvolgere",
+          "dopo": [],
+          "chi": "Julia",
+          "quando": "In parallelo ai tubi",
+          "prova": "Il ventilatore aspira e soffia con forza costante e si ferma con l'interruttore"
+        },
+        {
+          "id": "24.3",
+          "pezzo": "Capsule di cuoio e lamiera con guarnizione",
+          "funzione": "Contenere gli oggetti nel tubo",
+          "base": "Cuoio di Aron e lamiera della terrazza",
+          "dopo": [],
+          "chi": "Aron con Lollino",
+          "quando": "In parallelo ai tubi",
+          "prova": "La capsula scorre nel tubo senza incastrarsi"
+        },
+        {
+          "id": "24.4",
+          "pezzo": "Posa dei tubi e stazioni con sportello",
+          "funzione": "Collegare laboratorio di Zone D, upper forge terrace e magazzino",
+          "base": "Percorso da misurare lungo lo skid way e lo speaking tube",
+          "dopo": [
+            "24.1",
+            "24.2",
+            "24.3"
+          ],
+          "chi": "Varrik con Drogath",
+          "quando": "Quando tubi, ventilatore e capsule sono pronti",
+          "prova": "Una capsula con un attrezzo piccolo va dal laboratorio all'officina e torna"
+        }
+      ]
     }
   },
   "ultimo": {
