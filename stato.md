@@ -6,7 +6,7 @@
 
 **Priorità** · Fino al Pre-dawn del 27 incluso adattare il [piano degli undici](allineamenti/Ironhaven_26-27_dicembre_2026.md) ai risultati effettivi. Iris prosegue i sabot armor piercing. Julia segue la riserva di polvere di gioco e Nymeris il secondo carico. Baldrik e Vera al [passo 20](allineamenti/scala.md#passo-20-sul-brak-ii). Continuare attrezzi, rifornimento, tessili e manutenzione. Giare e piastrelle al passaggio utile. Qualità massima per tutto il lotto, senza suggerire problemi o selezioni.
 
-**Prossimo turno** · Evening del 26 alle 18:00 di Dublino. [Piano](piani/2026-12-26_14.json) e [verifiche](piani/2026-12-26_14.verifiche.json) delle 11 prime caselle. Seconde intatte. [Ripresa](allineamenti/decisioni.md#ripresa-del-26-dicembre-e-ambito-dei-due-compiti) conclusa, turno automatico delle 18:35 per preparare la Midnight. Valutare gli esiti prima dei nuovi ordini. Revisione critica individuale e di squadra, nessuna revisione incrociata automatica.
+**Prossimo turno** · Evening del 26 alle 18:00 di Dublino. [Piano](piani/2026-12-26_14.json) e [verifiche](piani/2026-12-26_14.verifiche.json) delle 11 prime caselle. Seconde intatte. [Ripresa](allineamenti/decisioni.md#ripresa-del-26-dicembre-e-ambito-dei-due-compiti) conclusa, turno automatico delle 18:35 per preparare la Midnight. Valutare gli esiti prima dei nuovi ordini. [Revisione autonoma](allineamenti/decisioni.md#priorità-ed-efficienza-nella-revisione-critica) con priorità prima dei nomi e voto di efficienza separato.
 
 **Bilancio** · Afternoon incluso una volta, 10 pieni e 1 con difetto. Totale 901 pieni su 1028.
 

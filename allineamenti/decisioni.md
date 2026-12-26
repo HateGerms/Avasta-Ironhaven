@@ -168,3 +168,9 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 ## Apertura della fonte per prudenza
 
 **26 dicembre 2026 · Davide, Dublino, 16:14.** «No beh puoi scrivere che è una prudenza.» Il sì di Davide prima di aprire la fonte primaria non viene da un suo ordine. È una cautela scritta da Claude la sera del 23 dicembre nel documento della fonte ([fonti/07.md](../fonti/07.md), sezione 6, riga segnata 💡: «niente si apre senza il sì di Davide»), poi ripresa nelle voci del 24 e del 25 come se fosse sua. Resta valida come prudenza: prima di aprire la fonte chiedere a Davide. Non cambia l’[accensione](#autonomia-in-assenza-di-davide) dopo i controlli con avviso in chat. I rischi grossi restano comunque decisioni di Davide.
+
+## Priorità ed efficienza nella revisione critica
+
+**26 dicembre 2026 · Davide, Dublino.** «Ok» ai cinque miglioramenti proposti dopo il confronto sugli [ordini Evening](../piani/2026-12-26_14.json). Dal prossimo giro delle 18:35 e nelle nuove rettifiche dell’Evening, il gestore ordina i lavori per priorità prima di assegnare gli undici. Nella revisione cerca un motivo per scartare ogni incarico, valuta se merita il tempo richiesto e lo confronta con il migliore impiego praticabile. I controlli segnalano lavorazioni manuali automatizzabili, ripieghi ripetuti senza necessità, lavori già conclusi, componenti secondari davanti a prerequisiti mancanti e alternative incompatibili con i vincoli personali. Valutare l’efficienza della scelta separatamente dall’esecuzione narrata, senza ricalcolare i punteggi storici.
+
+Rimangono un solo gestore e un solo giro, senza consultazione esterna. Le caselle già verificate restano intatte. La [revisione critica](../strumenti/README.md#revisione-critica-obbligatoria) comprende ancora le sette verifiche di squadra. Resta a Davide la decisione di chiedere eventuali rettifiche.
