@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-25_22",
+  "turno": "2026-12-26_02",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,8 +8,8 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Kacia ha porzionato la capra salata al Frost, richiuso e registrato. Nyx ha filato ibisco in matasse per bende, separate dalle fibre del mantello.",
-      "turno": "2026-12-25_22"
+      "fonte": "Nyx ha finito matasse di cordame a due capi, asciutte e ordinate per misura. Separate da filato per bende e fibre del mantello.",
+      "turno": "2026-12-26_02"
     },
     "19": {
       "stato": "in corso",
@@ -23,13 +23,13 @@
     },
     "10": {
       "stato": "in corso",
-      "fonte": "Julia ha tessuto una striscia pulita di tela per bende. Nymeris ha ordinato lo scaffale comune mantenendo separata la riserva di Varrik.",
-      "turno": "2026-12-25_22"
+      "fonte": "Julia ha riposto una striscia finita di tela per bende sul ripiano asciutto accanto al filato. Nymeris tiene accessibili i pacchi comuni e distinta la riserva.",
+      "turno": "2026-12-26_02"
     },
     "16": {
       "stato": "in corso",
-      "fonte": "Varrik ha portato a termine il ciclo di cottura di sei giare con coperchi al forno elettrico, poi lo ha spento. Lotto in raffreddamento, da verificare a freddo.",
-      "turno": "2026-12-25_22"
+      "fonte": "Varrik mantiene il forno ceramico spento e chiuso con sei giare e coperchi in raffreddamento, quadro stabile e ripiano pulito. Integrità a freddo da verificare.",
+      "turno": "2026-12-26_02"
     }
   },
   "schede": {
@@ -133,27 +133,15 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Kacia ha porzionato la capra salata al Frost, richiuso e registrato. Nyx ha filato ibisco in matasse per bende, separate dalle fibre del mantello."
+      "Nyx ha finito matasse di cordame a due capi, asciutte e ordinate per misura. Separate da filato per bende e fibre del mantello."
     ],
     "10": [
       "in corso",
-      "Julia ha tessuto una striscia pulita di tela per bende. Nymeris ha ordinato lo scaffale comune mantenendo separata la riserva di Varrik."
+      "Julia ha riposto una striscia finita di tela per bende sul ripiano asciutto accanto al filato. Nymeris tiene accessibili i pacchi comuni e distinta la riserva."
     ],
     "16": [
       "in corso",
-      "Varrik ha portato a termine il ciclo di cottura di sei giare con coperchi al forno elettrico, poi lo ha spento. Lotto in raffreddamento, da verificare a freddo."
-    ],
-    "19": [
-      "in corso",
-      "Nel Gear di Iris sedici sabot conformi, sei nuovi e dieci precedenti. Due scarti restano separati. Nymeris ha messo da parte un nuovo lotto di polvere di gioco, pesi ignoti. Durin e Fabbro hanno ottenuto zinco metallico, peso ignoto."
-    ],
-    "20": [
-      "in corso",
-      "Gear di Baldrik con il Brak II, schema aggiornato con le indicazioni su fluido e uscita, unità chiusa e spenta. I valori esatti non sono narrati. Restano da verificare i requisiti del circuito."
-    ],
-    "21.2": [
-      "pronto",
-      "Iris ha consegnato ad Aron la riga masterwork di acciaio verificata, ora assente dal suo Gear. Pinze e cacciaviti già verificati e consegnati."
+      "Varrik mantiene il forno ceramico spento e chiuso con sei giare e coperchi in raffreddamento, quadro stabile e ripiano pulito. Integrità a freddo da verificare."
     ]
   }
 }
