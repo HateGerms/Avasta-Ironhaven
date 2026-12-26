@@ -14,7 +14,7 @@ Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../a
 
 [Davide, 26 dicembre 2026, 08:22](../allineamenti/decisioni.md#criteri-per-scegliere-gli-ordini). Valgono per chiunque gestisca, prima di ogni altra scelta del piano.
 
-1. A ogni turno ogni personaggio fa avanzare un obiettivo. Nessun turno intero per un trasporto, una pulizia, un riordino o una lettura.
+1. A ogni turno ogni personaggio fa avanzare un obiettivo. Nessun turno intero per un trasporto, una pulizia, un riordino, una lettura, i viveri o le bende, salvo i casi urgenti della regola 3.
 2. Faccende e controlli stanno al massimo in una riga, dentro un lavoro che produce. Un trasferimento fra i nostri che non serve subito si rimanda.
 3. Niente controlli delle scorte nei blocchi: le carenze le dice Kacia. Ognuna va con una riga a chi fa quel mestiere: Kacia per i viveri, Arzazi per corde e lacci, Aron per cuoio e forni. Se torna sempre, si costruisce una macchina. Un personaggio ci spende un turno solo se è urgente, per esempio con dei feriti o prima di una partenza.
 4. Le righe delle [attese](../attese.md) portano la scadenza o la ricorrenza con i marcatori descritti sotto. Dopo la classificazione una riga senza marcatore non chiede un ordine: si decide quando la toccano esiti o ordini. Classificazione fatta il 26 dicembre: il commento `<!--scadenze-marcate-->` è in cima ad attese.md. Chi aggiorna una riga ne conserva o aggiorna il marcatore nell'ultima colonna. Una scadenza passata resta obbligatoria finché non si sposta o si toglie. Una riga nuova nasce col suo marcatore, o senza se aspetta un evento o una decisione di Davide.
