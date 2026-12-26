@@ -7,7 +7,7 @@
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-26_06](../registri/2026-12-26_06.md)
+**Ultimo turno verificato** · [2026-12-26_10](../registri/2026-12-26_10.md)
 
 Aggiornamenti del turno · 6, 10, 16, 19, 20
 
@@ -16,11 +16,11 @@ Aggiornamenti del turno · 6, 10, 16, 19, 20
 Prevalgono sulla situazione di partenza riportata sotto.
 
 - **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Vera conferma il ritiro delle porzioni dal Frost e la chiusura. Nyx ha riposto le matasse per misura. Julia ha esaurito il filato fine e Aron trova le quattro pelli ancora umide e rigide. [2026-12-26_06](../registri/2026-12-26_06.md)
-- **10** · 🔄 in corso · Julia ha tessuto altra tela per bende. Nymeris ne ha ricavato due serie di medicazioni comuni in totale, separate dalla riserva di Varrik. Quantità e saldo ignoti. [2026-12-26_06](../registri/2026-12-26_06.md)
-- **16** · 🔄 in corso · Varrik ha concluso il raffreddamento delle sei giare e scaricato le coppie sane con i coperchi abbinati sul ripiano. Il numero delle coppie scaricate non è esplicito. Forni spenti. [2026-12-26_06](../registri/2026-12-26_06.md)
-- **19** · 🔄 in corso · Iris conserva sedici sabot approvati. Cesoia pronta, lega ordinata, due scarti separati. Durin e Fabbro hanno stoccato lo zinco freddo, Drogath ha portato acciaio separato per grado. Nymeris ha letto le etichette delle scorte di polvere di gioco. Pesi non riportati. [2026-12-26_06](../registri/2026-12-26_06.md)
-- **20** · 🔄 in corso · Baldrik ha seguito da fuori uscita e raffreddamento con manuale e schema, sigilli esaminati. Tipo di fluido e sigle detti ma omessi. Fonte intatta, chiusa e spenta sul Brak II. Funzione e limiti ancora aperti. [2026-12-26_06](../registri/2026-12-26_06.md)
+- **6** · 🔄 in corso · Julia ha affidato il pemmican a Kacia. Arzazi al presidio produce cordame in bast, con sbarre e allarmi confermati. Resta da verificare la produzione delle razioni. [2026-12-26_10](../registri/2026-12-26_10.md)
+- **10** · 🔄 in corso · Nymeris ha preparato corredi medici comuni sul banco e li ha sistemati separati dalla riserva di Varrik, rimasta intatta. Numero non indicato. [2026-12-26_10](../registri/2026-12-26_10.md)
+- **16** · 🔄 in corso · Julia ha prelevato cinque giare nuove cotte con coperchio per il deposito. Quantità residua del lotto non confermata. [2026-12-26_10](../registri/2026-12-26_10.md)
+- **19** · 🔄 in corso · Iris ha finito e riposto nel Gear un nuovo lotto conforme insieme ai sedici precedenti. Baldrik ha provato l'attrezzatura con un campione conforme al banco. Acciaio da utensili disponibile per grado. Un carico di gioco consegnato al laboratorio e postazione pronta. Julia ha chiuso il materiale lavorato in giare separate. [2026-12-26_10](../registri/2026-12-26_10.md)
+- **20** · 🔄 in corso · Brak II e fonte primaria nel Gear di Baldrik, chiusa e spenta sulla promenade. La prova conforme per Iris sblocca la ripresa del passo 20. Compatibilità e funzione della fonte restano da accertare. [2026-12-26_10](../registri/2026-12-26_10.md)
 
 ### 21. Aron's maintenance toolbox
 
