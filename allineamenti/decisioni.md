@@ -160,3 +160,7 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 **Davide, 26 dicembre 2026, Dublino, 14:49.** «Ok, risolvi il problema, riattiva l’automazione e recupera subito il giro delle 14:35.» Il tentativo delle 14:35 si è fermato prima dell’accesso ad Avasta. Riattivato il solo giro già esistente con gli stessi orari. Recuperare una volta il turno risolto dell’Afternoon del 26, controllando prima fase, registro, piani e caselle reali.
 
 «Ironhaven · Chat con Claude» è una consultazione separata. Il suo divieto di intervenire sul gioco e di modificare GitHub vale esclusivamente per quella consultazione. «Avasta · Turni di Ironhaven» conserva il proprio mandato operativo su Avasta e GitHub con tutti i controlli previsti. Il gestore rispetta ogni pausa o cambio di mandato successivo. Nessuna revisione incrociata automatica.
+
+## Consultazione di Claude solo su richiesta
+
+**26 dicembre 2026 · Davide, Dublino.** «Si ma non serve che ti consulti con Claude.» Sospesa l’automazione «Ironhaven · Chat con Claude». ChatGPT gestisce i turni e svolge la revisione critica in autonomia, senza controllare la chat di Claude, scrivergli o aspettare un suo parere. Solo Davide può chiedere una consultazione per un caso specifico. Una richiesta singola non riattiva i controlli periodici. Restano invariati gli orari dei turni e l’incarico separato di Claude sulle pull request.
