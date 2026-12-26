@@ -1,5 +1,5 @@
 {
-  "turno": "2026-12-26_14",
+  "turno": "2026-12-26_18",
   "storici": {
     "4": {
       "stato": "pronto",
@@ -8,18 +8,18 @@
     },
     "6": {
       "stato": "in corso",
-      "fonte": "Kacia ha iniziato a sigillare il pemmican e ha servito il pasto ai quattro ospiti. Quantità riposta in dispensa da confermare.",
-      "turno": "2026-12-26_14"
+      "fonte": "Kacia conferma a Julia carne secca e grasso pronti e inizia a pressare altro pemmican. Resa in dispensa non narrata.",
+      "turno": "2026-12-26_18"
     },
     "19": {
       "stato": "in corso",
-      "fonte": "Iris porta sedici sabot e due lotti approvati nel Gear. Lollino ha usato la cesoia, Durin e Drogath hanno finito le barre. Nymeris ha riposto il primo vaso raffinato e Gromm ha consegnato il secondo carico grezzo separato.",
-      "turno": "2026-12-26_14"
+      "fonte": "Iris ripone un nuovo lotto approvato nel Gear, numero non indicato. Julia sigilla un nuovo vaso della riserva di gioco e Nymeris ripone il secondo vaso etichettato. Durin e Drogath completano i grezzi degli utensili al tornio.",
+      "turno": "2026-12-26_18"
     },
     "20": {
       "stato": "in corso",
-      "fonte": "Vera e Baldrik concordano su raffreddamento, uscita e arresto. Cavo segnato nel Gear di Varrik e pulsante a ritorno provato a mano al banco di Roger. Fonte sul Brak II chiusa e spenta. Da accertare fluido, versi, avvio, funzione e limiti prima dei collegamenti.",
-      "turno": "2026-12-26_14"
+      "fonte": "Vera e Baldrik annotano designazione del fluido, mandata, ritorno, sequenza di avvio e avvertenze. Il racconto omette nome del fluido e natura della fonte. Ritorno richiesto prima dell’avvio. Il Gear di Aeryth conferma il comando montato e provato a mano e quello di Varrik la protezione. Fonte sempre sigillata e spenta.",
+      "turno": "2026-12-26_18"
     },
     "10": {
       "stato": "in corso",
@@ -111,9 +111,9 @@
           "quando": "Con dotazioni confermate prima di assemblare",
           "prova": "Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico",
           "esito": {
-            "stato": "in corso",
-            "fonte": "Durin ha provato la spazzola sul banco e ottenuto una goccia controllata con l'oliatore. Fabbro ha portato entrambi al banco di Aron. Mancano cassetta chiusa e prova di sollevamento dal manico.",
-            "turno": "2026-12-26_14"
+            "stato": "pronto",
+            "fonte": "Durin solleva chiusa dal manico la cassetta leggera fatta da Fabbro e la lascia al banco di Aron. Spazzola e oliatore già collaudati al turno precedente.",
+            "turno": "2026-12-26_18"
           }
         },
         {
@@ -326,23 +326,19 @@
   "ultimo": {
     "6": [
       "in corso",
-      "Kacia ha iniziato a sigillare il pemmican e ha servito il pasto ai quattro ospiti. Quantità riposta in dispensa da confermare."
-    ],
-    "16": [
-      "in corso",
-      "Julia ha modellato un nuovo lotto di giare con i rispettivi coperchi, ora in asciugatura sulla rastrelliera di Zone D. Cottura ancora da fare."
+      "Kacia conferma a Julia carne secca e grasso pronti e inizia a pressare altro pemmican. Resa in dispensa non narrata."
     ],
     "19": [
       "in corso",
-      "Iris porta sedici sabot e due lotti approvati nel Gear. Lollino ha usato la cesoia, Durin e Drogath hanno finito le barre. Nymeris ha riposto il primo vaso raffinato e Gromm ha consegnato il secondo carico grezzo separato."
+      "Iris ripone un nuovo lotto approvato nel Gear, numero non indicato. Julia sigilla un nuovo vaso della riserva di gioco e Nymeris ripone il secondo vaso etichettato. Durin e Drogath completano i grezzi degli utensili al tornio."
     ],
     "20": [
       "in corso",
-      "Vera e Baldrik concordano su raffreddamento, uscita e arresto. Cavo segnato nel Gear di Varrik e pulsante a ritorno provato a mano al banco di Roger. Fonte sul Brak II chiusa e spenta. Da accertare fluido, versi, avvio, funzione e limiti prima dei collegamenti."
+      "Vera e Baldrik annotano designazione del fluido, mandata, ritorno, sequenza di avvio e avvertenze. Il racconto omette nome del fluido e natura della fonte. Ritorno richiesto prima dell’avvio. Il Gear di Aeryth conferma il comando montato e provato a mano e quello di Varrik la protezione. Fonte sempre sigillata e spenta."
     ],
     "21.4": [
-      "in corso",
-      "Durin ha provato la spazzola sul banco e ottenuto una goccia controllata con l'oliatore. Fabbro ha portato entrambi al banco di Aron. Mancano cassetta chiusa e prova di sollevamento dal manico."
+      "pronto",
+      "Durin solleva chiusa dal manico la cassetta leggera fatta da Fabbro e la lascia al banco di Aron. Spazzola e oliatore già collaudati al turno precedente."
     ]
   }
 }
