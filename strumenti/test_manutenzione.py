@@ -278,6 +278,39 @@ class Manutenzione(unittest.TestCase):
         self.assertIn("- bene_81 · Stato iniziale · ultima menzione 03/11/26", vista)
         self.assertIn("- **25/12 · Officina** · bene_79, bene_80 · guardare e oliare, senza riparazioni", vista)
 
+    def test_senza_riscontri_la_rotazione_passa_alle_successive(self):
+        vecchie = {"bene_70": "2026-11-18", "bene_71": "2026-11-19", "bene_72": "2026-12-01", "bene_73": "2026-12-02"}
+        for c in self.catalogo:
+            c["menzione"] = vecchie.get(c["id"], "2026-12-20")
+        for d in ("24", "25"):
+            for h in ("06", "10", "14", "18", "22"):
+                e = {"turno": f"2026-12-{d}_{h}"}
+                if h == "10":
+                    e["incarichi"] = ["bene_70", "bene_71"]
+                if h == "22":
+                    e.update(rapporto="assente", nota="Nessuna risposta di Aron")
+                self.eventi.append(e)
+            if d == "24":
+                self.eventi.append({"turno": "2026-12-25_02"})
+        b = self.stato()
+        self.assertEqual(b["bene_70"]["tentativi"], 2)
+        a = calendario(b, self.eventi)
+        self.assertEqual({k for k, g in a.items() if g == date(2026, 12, 26)}, {"bene_72", "bene_73"})
+        self.assertGreater(a["bene_70"], date(2026, 12, 26))
+
+    def test_ispezione_fuori_casa_con_la_scorta(self):
+        self.catalogo[22]["accesso"] = "Scorta"   # bene_81
+        self.evento("06")
+        self.evento("10", incarichi=["bene_81"])
+        self.evento("14", citati=["bene_81"], ispezioni={"bene_81": "Ruote pulite e oliate con la scorta"})
+        b = self.stato()
+        self.assertEqual(b["bene_81"]["controllo"], "2026-12-24_14")
+        self.assertNotIn("bene_81", calendario(b, self.eventi))
+        self.catalogo[23]["accesso"] = "Riservato"   # bene_82
+        self.evento("18", incarichi=["bene_82"])
+        with self.assertRaisesRegex(ValueError, "Accesso da verificare"):
+            self.stato()
+
     def test_componente_nuovo_e_macchina_senza_sede(self):
         dado = dict(bene="Dado", settore="Officina", accesso="Aron", critico="0", condizione="Pronto")
         self.giro("06", nuovi={"dado": dado}, citati=["dado"])

@@ -70,6 +70,12 @@ def assegnabile(b):
             and b["accesso"] in ROTAZIONE)
 
 
+def visitabile(b):
+    """In rotazione, oppure fuori casa con la scorta: Aron può ricevere l'incarico e riferire."""
+    return assegnabile(b) or (macchina(b) and not b["assenza"] and b["postazione"] != "Da localizzare"
+                              and b["accesso"] in FUORI)
+
+
 def citata(b):
     """Data dell'ultima menzione, o None se ignota."""
     m = b["menzione"]
@@ -165,7 +171,7 @@ def ricostruisci(catalogo, eventi):
         for k in incarichi | set(visite):
             esigi(beni[k]["fonte"].isdecimal() or beni[k]["fonte"] <= t, "Incarico precedente alla costruzione")
             esigi(macchina(beni[k]), "Solo macchinari completi per Aron, escludere " + k)
-            esigi(assegnabile(beni[k]), "Accesso da verificare prima della delega " + k)
+            esigi(visitabile(beni[k]), "Accesso da verificare prima della delega " + k)
         for k in incarichi:
             # Il lavoro indicato dall'ispezione dello stesso giorno è il seguito di quel ciclo,
             # non un nuovo incarico: non apre deleghe e non conta come tentativo.
@@ -262,7 +268,11 @@ def calendario(beni, eventi):
     def peso(k):
         b = beni[k]
         c = citata(b)
-        return (not b["problema"], b["tentativi"] != 1, c.toordinal() if c else 0, b["critico"] != "1", k)
+        chiave = c.toordinal() if c else 0
+        if b["tentativi"] >= 2 and b["incarico"]:
+            # Dopo due giornate senza esito la rotazione prosegue: l'ultimo incarico conta come una visita.
+            chiave = max(chiave, giorno(b["incarico"]).toordinal())
+        return (not b["problema"], b["tentativi"] != 1, chiave, b["critico"] != "1", k)
 
     fine = d + timedelta(days=FRESCA + len(attivi) + 1)
     while attivi and d <= fine:
