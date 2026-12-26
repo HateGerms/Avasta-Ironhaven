@@ -1,0 +1,708 @@
+{
+  "versione": 4,
+  "scala": {
+    "allineamenti/scala.md": "e8ef9900b44a03dd04565096a379b24076aad9b8",
+    "allineamenti/progetti.json": "ef800ef75246b91dc69953df95e48c2bff9b63b0"
+  },
+  "mandato": {
+    "fonti": {
+      "P": "Fino al Pre-dawn del 27 incluso adattare il [piano degli undici](allineamenti/Ironhaven_26-27_dicembre_2026.md) ai risultati effettivi. Iris prosegue i sabot armor piercing. Julia segue la riserva di polvere di gioco e Nymeris il secondo carico. Baldrik e Vera al [passo 20](allineamenti/scala.md#passo-20-sul-brak-ii). Continuare attrezzi, rifornimento, tessili e manutenzione. Giare e piastrelle al passaggio utile. Qualità massima per tutto il lotto, senza suggerire problemi o selezioni.",
+      "A01": "| **Fonte primaria e Brak II** · [Evening del 25](registri/2026-12-25_18.md). Consegna di Drogath conclusa. Nel Gear di Baldrik il carro con fonte primaria chiusa e spenta e profilati. Legature salde. Volt e lampade restano a Varrik. | Central Promenade, Zone D | [ogni giro] Afternoon, raffreddamento, uscita e arresto riconosciuti parlandone insieme. Verificare in privato con Vera e Baldrik fluido, mandata, ritorno, avvio e funzione sullo schema. Cavo nel Gear di Varrik, pulsante al banco di Roger provato a mano. Verificare protezione e montaggio scollegato ad Aeryth. Confermare i prerequisiti del passo 20 prima dei collegamenti. Avviso in chat prima di accendere dopo i controlli, anche con Davide assente. Apertura solo col suo assenso, per prudenza |",
+      "A04": "| **Drone163** guarito e slegato sul letto, stufa e chiavistello esterno confermati. Sequenza della chiusura prima di scioglierlo non narrata. Giare intatte, Davide avvisato. [Davide, 25 dicembre dopo l’Afternoon](allineamenti/decisioni.md#contatto-con-drone163) · Vera dedicata al contatto, come con Roger. Sempre con scorta in allerta. Verificare chiusura, salamoia, razioni e segni di consumo senza riaprire né offrire cibo o acqua. | Strong room presso Gate 2 | [ogni giro] Silenzio anche al Noon, dopo i due colpetti. Nessun segnale nuovo all’Afternoon. Diradare, salvo risposta. Alla prossima visita con Vera porta chiusa, nessuna offerta e Aeryth in allerta fino al rientro insieme su Home |",
+      "A11": "| **Polvere da sparo** · [Davide, 25 dicembre 2026, Dublino](allineamenti/obiettivi.md#priorità-dopo-il-rientro). Aumentare la riserva di gioco e trovare un modo per reintegrarla rapidamente e con regolarità. Quantità disponibile non confermata. | Ironhaven | Afternoon, primo vaso raffinato sul ripiano e secondo carico pieno grezzo a parte. Verificare la riserva di Julia o il ripiego su bende e separatamente il secondo lotto di Nymeris. Gromm dolorante dopo due carichi pieni, recupero fino alla Midnight. Valutare il mulino solo con resa documentata |",
+      "A15": "| **Bast** · Filato fine reintegrato all’Afternoon dopo l’esaurimento del Morning. Tela da bende già tessuta e tela del mantello distinte. Reintegrare corda, tela, bende e cuoio. Missione Dire Jungle per fibra, legna e calcare riservata a Davide. | Zone D | Nyx ha filato a mano nuove matasse fini di ibisco. Riprendere la tela del mantello sul telaio verticale in Zone D. Arzazi torce bast al presidio. Filatoio a motore rinviato |",
+      "A23": "| **Aron · attrezzi personali** · [Scheda 21](allineamenti/scala.md). Consegnati pinze, chiavi, martello, lima, cacciaviti e riga. Baldrik con Lollino e Fabbro, acciaio riservato. Mancano cassetta, lesina e aghi di acciaio. Coltelli da cuoio e mezzaluna già documentati. Provare ogni pezzo sul lavoro e consegnarlo ad Aron nel turno successivo alla conferma. | Upper forge terrace e Zone D | Spazzola e oliatore provati da Durin e lasciati da Fabbro al banco di Aron. Verificare ritiro tramite Gromm e cassetta sollevata chiusa dal manico da Fabbro. Confermare cuoio e filo prima della prova di lesina e aghi |",
+      "A25": "| **Aron · rapporto di fine giornata**. Dopo l'Evening far chiedere a Julia o a un solo presente il resoconto di Aron per la Midnight. Una sola domanda per conoscere nome, condizioni, lavori fatti e necessità di ogni macchina, incluse quelle in ordine. Dopo la Midnight registrare gli esiti e riferire a Davide macchine confermate su richieste e nuovo limite. Segnalare le lacune e lasciare aperti gli esiti mancanti. Se Aron dichiara assente una macchina, verificare subito le prove e seguire la [procedura per Ratiba](allineamenti/segnalazioni.md) anche prima della Midnight. | Postazione di Aron | [ogni Midnight] Ultimo rapporto alla [Midnight del 25](registri/2026-12-25_22.md), 2/2 e limite 3. Prossimo rapporto unico nella Midnight del 26 sulle tre macchine affidate nel Noon. Nessuna assenza dichiarata fino all’Afternoon |",
+      "R01": "I lavori si assegnano dal primo giro dopo l’unione, con le priorità del gestore.",
+      "R02": "Dalla rettifica dell’Afternoon del 26 e nei giri successivi, chiedere la massima qualità per ogni pezzo del lotto, con un riferimento positivo quando utile.",
+      "N01": "You traced the flow paths with your finger and marked the exact fluid designations, startup steps, and power supply warnings right onto the page.",
+      "N02": "The fluid here needs to run through this return loop before the startup sequence initiates.",
+      "N03": "masterwork remote control assembly with spring-loaded push switch fitted to marked paired cable",
+      "N04": "masterwork carved hardwood protective guard for spring-loaded remote push switch",
+      "N05": "You watched as Fabbro sawed the wood, chiseled the joints, and fitted a neat lid with a sturdy latch and carved handle.",
+      "N06": "You closed your eyes and slept heavily toward midnight, resting deep to recover your strength.",
+      "N07": "Using your night vision and the steady lamplight, you started working on the snow-cloak cloth right away.",
+      "N08": "Iris ripone un nuovo lotto approvato nel Gear, numero non indicato. Alcuni pezzi fuori campione sono narrati al banco.",
+      "N09": "You sealed the jar shut, left it safely on the stone shelf, and then headed back along the guide-rope to return to Zone D.",
+      "N10": "Kacia segnala carenza di bende pulite. Tela da bende già tessuta e tela del mantello distinte.",
+      "N11": "Durin e Drogath completano i grezzi degli utensili al tornio. Acciaio e legno duro già impiegati in terrazza.",
+      "N12": "Decimo motore di scorta provato. Per la cinghia serve cuoio adatto, non ancora confermato.",
+      "N13": "Tubi profondi già percorsi da Gromm col percorso segnato. Carro del minerale di Drogath con ruote a flangia."
+    },
+    "decisioni": {
+      "P": [
+        "Baldrik",
+        1,
+        "the exact coolant name"
+      ],
+      "R01": [
+        "Julia",
+        1,
+        "motorized spinning wheel"
+      ],
+      "R02": [
+        "Iris",
+        1,
+        "the finest quality of the approved sample"
+      ],
+      "A01": [
+        "Baldrik",
+        1,
+        "the exact coolant name"
+      ],
+      "A25": [
+        "Julia",
+        1,
+        "ask Aron once"
+      ],
+      "A04": [
+        "verificato",
+        "Silenzio dall’ultimo contatto confermato, nessuna nuova visita da ripetere a breve."
+      ],
+      "A15": [
+        "Nyx",
+        1,
+        "weave another masterwork section"
+      ],
+      "A11": [
+        "verificato",
+        "Primo vaso della riserva di gioco riposto e secondo vaso di laboratorio disponibile. Quantità non narrata e nessun dato per un mulino."
+      ],
+      "A23": [
+        "attesa",
+        "Cassetta lasciata al banco, chiedere custodia più avanti. Lesina e aghi attendono riscontro sul cuoio disponibile."
+      ],
+      "N01": [
+        "Vera",
+        1,
+        "translate the exact coolant name"
+      ],
+      "N02": [
+        "Baldrik",
+        1,
+        "trace the return line"
+      ],
+      "N03": [
+        "Aeryth",
+        1,
+        "masterwork remote control assembly"
+      ],
+      "N04": [
+        "Varrik",
+        1,
+        "masterwork carved hardwood protective guard"
+      ],
+      "N05": [
+        "Julia",
+        1,
+        "ask Aron once"
+      ],
+      "N06": [
+        "Gromm",
+        1,
+        "mark the turning clearance"
+      ],
+      "N07": [
+        "Nyx",
+        1,
+        "weave another masterwork section"
+      ],
+      "N08": [
+        "Iris",
+        1,
+        "complete your next lot"
+      ],
+      "N09": [
+        "verificato",
+        "Julia ha riposto un nuovo vaso chiuso nella riserva di gioco. Quantità omessa."
+      ],
+      "N10": [
+        "Nymeris",
+        1,
+        "make as many clean bandages"
+      ],
+      "N11": [
+        "Varrik",
+        1,
+        "prepared tool steel"
+      ],
+      "N12": [
+        "Julia",
+        1,
+        "hardwood spinning frame"
+      ],
+      "N13": [
+        "Durin",
+        1,
+        "measure the route"
+      ]
+    },
+    "attese": "7d136cd26cd1205207719a0eb7665520ef22d622"
+  },
+  "strategie": {
+    "2026-12-26_22": {
+      "Vera": {
+        "lavoro": "specifica",
+        "attivita": [
+          "studio",
+          "tecnologia",
+          "dialogo"
+        ],
+        "azione": "translate the exact coolant name",
+        "progetti": {
+          "20": "the exact coolant name"
+        },
+        "scelta": "Lexicon e manuale hanno già prodotto uno schema, manca la formula esplicita nella cronaca.",
+        "riscontro": "Baldrik ripete a Vera designazione e funzione a fonte spenta.",
+        "esclusi": {
+          "rapporto": "Julia è assegnata al richiamo unico di Aron",
+          "comando": "Il comando è già nella custodia personale di Aeryth",
+          "filatoio": "La parte leggera e il fuso sono già coperti",
+          "binari": "Durin e Gromm coprono la sola coppia di rilievo",
+          "cart": "Il carro è pesante e Drogath presidia la prova",
+          "sabot": "Il banco e il campione di produzione sono assegnati a Iris",
+          "tela": "Il telaio è occupato da Nyx e Vera non lo ha ancora usato",
+          "minerale": "Fabbro segue minerale e preparazione alla sua postazione"
+        },
+        "prova": "say back the fluid name"
+      },
+      "Nyx": {
+        "lavoro": "tela",
+        "attivita": [
+          "produzione"
+        ],
+        "azione": "weave another masterwork section",
+        "progetti": {},
+        "scelta": "La tessitura in lamplight ha funzionato e ha ancora matasse, mentre non può portare pesi.",
+        "riscontro": "Ampliare la stoffa con la stessa trama e lasciare il pezzo al telaio.",
+        "esclusi": {
+          "rapporto": "Julia è assegnata al richiamo unico di Aron",
+          "comando": "Aeryth ha il comando in Gear e la prova a banco",
+          "binari": "Lavoro interno coperto da Gromm e Durin",
+          "minerale": "La mansione di fonderia è coperta da Fabbro e richiede spostamenti non utili alla tessitura"
+        },
+        "limite": "leggero"
+      },
+      "Iris": {
+        "lavoro": "sabot",
+        "attivita": [
+          "produzione",
+          "precisione"
+        ],
+        "azione": "complete your next lot",
+        "progetti": {},
+        "scelta": "Iris ha il campione approvato e la serie già in lavorazione. La precisione elfica resta a quel banco.",
+        "riscontro": "Lotto intero della qualità approvata nel Gear di Iris, senza separazioni proposte.",
+        "esclusi": {
+          "specifica": "Solo Vera e Baldrik hanno schema e traduzioni già riscontrate",
+          "rapporto": "Julia tiene la sola richiesta di fine giornata",
+          "comando": "Aeryth ha il comando e la verifica già avviata",
+          "filatoio": "Julia e Varrik coprono i due lavori con attrezzi e postazioni diverse",
+          "binari": "Gromm e Durin coprono passaggi e misure",
+          "tela": "Il telaio verticale è occupato da Nyx",
+          "minerale": "Fabbro presidia già la preparazione del minerale"
+        },
+        "prova": "the finest quality of the approved sample"
+      },
+      "Julia": {
+        "lavoro": "filatoio",
+        "attivita": [
+          "avvio",
+          "tecnologia",
+          "produzione",
+          "delega"
+        ],
+        "azione": "make the masterwork hardwood spinning frame",
+        "progetti": {
+          "22.1": "motorized spinning wheel"
+        },
+        "scelta": "La riserva del gioco ha appena ricevuto un vaso. Motore 10 di scorta e legno duro lavorato permettono di iniziare.",
+        "riscontro": "Ruota libera sul telaio. Il solo rapporto di Aron ricevuto con condizioni delle tre macchine.",
+        "esclusi": {
+          "specifica": "Solo Vera e Baldrik hanno schema e traduzioni già riscontrate",
+          "rapporto": "Il rapporto è già assegnato alla stessa Julia in una riga"
+        },
+        "prova": "until it runs freely"
+      },
+      "Varrik": {
+        "lavoro": "filatoio",
+        "attivita": [
+          "avvio",
+          "tecnologia",
+          "precisione",
+          "passaggio"
+        ],
+        "azione": "make the masterwork spindle and bobbin",
+        "progetti": {
+          "22.1": "motorized spinning wheel"
+        },
+        "scelta": "Acciaio da utensili e legno duro sono disponibili. Effettua il solo passaggio già pronto e lavora su pezzi propri.",
+        "riscontro": "Fuso e rocchetto accoppiati nel suo Gear per il filatoio, protezione passata ad Aeryth.",
+        "esclusi": {
+          "specifica": "Solo Vera e Baldrik hanno schema e traduzioni già riscontrate",
+          "rapporto": "Julia fa la sola richiesta programmata ad Aron",
+          "comando": "La consegna libera Varrik, il comando è nel Gear di Aeryth"
+        },
+        "prova": "the bobbin seats on its spindle"
+      },
+      "Aeryth": {
+        "lavoro": "comando",
+        "attivita": [
+          "precisione",
+          "tecnologia",
+          "passaggio"
+        ],
+        "azione": "fit it to your masterwork remote control assembly",
+        "progetti": {
+          "20": "masterwork remote control assembly"
+        },
+        "scelta": "Confermata la custodia personale del comando. La protezione sagomata esiste e completa l’insieme scollegato.",
+        "riscontro": "Corsa regolare col riparo montato, capi isolati e comando nel Gear.",
+        "esclusi": {
+          "specifica": "Vera e Baldrik conoscono già le indicazioni specifiche annotate",
+          "rapporto": "Julia ha l’unica domanda di fine giornata"
+        },
+        "prova": "returns cleanly each time"
+      },
+      "Drogath": {
+        "lavoro": "cart",
+        "attivita": [
+          "avvio",
+          "tecnologia",
+          "produzione",
+          "delega"
+        ],
+        "azione": "brace the empty wagon",
+        "progetti": {
+          "23.3": "tipping cradle and lever"
+        },
+        "scelta": "Il carro esistente ha ruote flangiate e la forza di Drogath regge il banco pesante. Fabbro adatta il carro, separato dal tracciato.",
+        "riscontro": "Un piccolo carico scende sulla pietra presso il carro e il cassone torna in sede.",
+        "esclusi": {
+          "rapporto": "Julia ha già la sola richiesta di fine giornata",
+          "filatoio": "Julia e Varrik coprono i due lavori al banco",
+          "binari": "Durin e Gromm misurano il percorso, una terza persona non serve",
+          "tela": "Il telaio minuto è occupato da Nyx e richiede trama fine"
+        },
+        "prova": "the bed empties and settles back squarely"
+      },
+      "Nymeris": {
+        "lavoro": "bende",
+        "attivita": [
+          "produzione",
+          "assistenza"
+        ],
+        "azione": "make as many clean bandages",
+        "progetti": {},
+        "scelta": "Il vaso di laboratorio è concluso. Tela piegata e carenza segnalata danno un lavoro utile che lascia la riserva separata.",
+        "riscontro": "Un lotto pronto sulla mensola dei corredi comuni.",
+        "esclusi": {
+          "specifica": "Vera e Baldrik hanno già schema e lettura condivisa",
+          "rapporto": "Julia svolge il richiamo unico di Aron",
+          "comando": "Aeryth ha già attrezzi e comando al banco di Roger",
+          "binari": "Distanze e curve sono coperte da Durin e Gromm",
+          "sabot": "Un solo banco con la serie e il campione in custodia di Iris"
+        }
+      },
+      "Gromm": {
+        "lavoro": "binari",
+        "attivita": [
+          "avvio",
+          "tecnologia"
+        ],
+        "azione": "mark the turning clearance",
+        "progetti": {
+          "23.1": "turning clearance for the ore wagon"
+        },
+        "scelta": "Il riposo è narrato ma non il recupero completo. Conosce le curve e può segnare il percorso senza traino.",
+        "riscontro": "Gesso sulle curve, rientro con Durin, Brak vuoto e fermo.",
+        "esclusi": {
+          "rapporto": "Julia svolge il richiamo unico di Aron",
+          "comando": "Lavoro di precisione assegnato ad Aeryth con il suo comando",
+          "tela": "Il telaio minuto è occupato da Nyx e richiede trama fine"
+        },
+        "prova": "mark the turning clearance",
+        "limite": "leggero"
+      },
+      "Baldrik": {
+        "lavoro": "specifica",
+        "attivita": [
+          "studio",
+          "tecnologia"
+        ],
+        "azione": "put the exact coolant name",
+        "progetti": {
+          "20": "the exact coolant name"
+        },
+        "scelta": "Il Gear conferma lo schema annotato. Serve la parola verificabile prima di provare la pompa e la funzione prima di collegare.",
+        "riscontro": "Termine e funzione espliciti nello schema e confermati da Vera; fonte sigillata.",
+        "esclusi": {
+          "rapporto": "Julia raccoglie il solo rapporto di fine giornata",
+          "comando": "La prova indipendente è assegnata ad Aeryth che lo custodisce"
+        },
+        "prova": "say both findings back to Vera"
+      },
+      "Durin": {
+        "lavoro": "binari",
+        "attivita": [
+          "avvio",
+          "tecnologia",
+          "misura"
+        ],
+        "azione": "measure the route to the known workings",
+        "progetti": {
+          "23.1": "rail lengths"
+        },
+        "scelta": "Il tracciato precede le rotaie. Intuito strutturale e misura in paces sfruttano il percorso già usato da Gromm.",
+        "riscontro": "Lunghezza, pendenze e segni visibili per dimensionare i binari, rientro con Gromm.",
+        "esclusi": {
+          "specifica": "Vera e Baldrik hanno già una lettura comune dello schema",
+          "rapporto": "Julia ha la sola richiesta di fine giornata",
+          "comando": "Aeryth è l’unica che custodisce il comando montato",
+          "filatoio": "Il telaio e il fuso sono già coperti nei due banchi previsti"
+        },
+        "prova": "tell Gromm the length and grades aloud"
+      }
+    }
+  },
+  "turno": "2026-12-26_18",
+  "destinazioni": [
+    "2026-12-26_22"
+  ],
+  "prima": {
+    "Vera": [
+      "",
+      null
+    ],
+    "Nyx": [
+      "",
+      null
+    ],
+    "Iris": [
+      "",
+      null
+    ],
+    "Julia": [
+      "",
+      null
+    ],
+    "Varrik": [
+      "",
+      null
+    ],
+    "Aeryth": [
+      "",
+      null
+    ],
+    "Drogath": [
+      "",
+      null
+    ],
+    "Nymeris": [
+      "",
+      null
+    ],
+    "Gromm": [
+      "",
+      null
+    ],
+    "Baldrik": [
+      "",
+      null
+    ],
+    "Durin": [
+      "",
+      null
+    ]
+  },
+  "dopo": {
+    "Vera": [
+      "Meet Baldrik at his upper forge terrace bench in private and use the Lexicon, your complete grammar and dictionary of the alien tongue, to translate the exact coolant name and the passage on what supplies power. Say both aloud to Baldrik in plain words and point out the line requiring coolant return before startup. Have Baldrik say back the fluid name and the power source function from the passage, then stow the Lexicon in your own pack.",
+      null
+    ],
+    "Nyx": [
+      "At the upright bast twining frame loom in the Zone D textile corner, use the fine hibiscus yarn left on the dry shelf. With your night vision weave another masterwork section of the snow cloak cloth in lamplight, matching the width and even weave of the cloth on the loom. Leave the extended cloth tensioned on its frame and the remaining fine yarn on the dry shelf.",
+      null
+    ],
+    "Iris": [
+      "On the upper forge terrace have Lollino finish the cooled lathe tool blanks from the rack at the motorized grinder. At the precision assembly bench use your elven precision to complete your next lot of masterwork armor piercing sabots, each piece of the finest quality of the approved sample. Keep the entire finished lot in your own pack with your earlier batches.",
+      null
+    ],
+    "Julia": [
+      "On the upper forge terrace ask Aron once at the speaking tube for the condition, work done and needs of the Lathe bed boring machine, Mechanical rifling bench and Deep hole barrel boring rig. In the lamplight make the masterwork hardwood spinning frame and wheel from seasoned timber for the motorized spinning wheel. Seat the wheel on the frame until it runs freely and leave the frame at your bench.",
+      null
+    ],
+    "Varrik": [
+      "At Roger's bench give Aeryth the masterwork carved hardwood protective guard to keep in her own pack with her remote control. With your structural intuition make the masterwork spindle and bobbin for the motorized spinning wheel from prepared tool steel and seasoned hardwood at your bench on the upper forge terrace. Prove the bobbin seats on its spindle and keep the pair in your own pack.",
+      null
+    ],
+    "Aeryth": [
+      "Through the speaking tube have Arzazi twist bast cord at his gate post. At Roger's bench take the masterwork carved hardwood protective guard Varrik gives you and fit it to your masterwork remote control assembly with your elven precision under the electric lamps, keeping both free ends insulated and disconnected. Press the switch through its full travel until it returns cleanly each time with the guard fitted and keep the finished assembly in your own pack.",
+      null
+    ],
+    "Drogath": [
+      "At your heavy flanged wheel ore wagon on the upper forge terrace, use your great troll strength to brace the empty wagon as Fabbro directs while Fabbro fits a tipping cradle and lever from the steel and seasoned hardwood at the forge. Use the lever to tip a small load of loose rubble onto clear stone at its bay until the bed empties and settles back squarely. Leave the tipping ore wagon by its bay clear of the lane.",
+      null
+    ],
+    "Nymeris": [
+      "In Zone D have Kacia Binva set out meal portions from the Frost and close the door. At the apothecary take the folded bandage cloth from the dry shelf and use your elven precision to make as many clean bandages of the finest quality as you can. Roll each bandage for the common medical kits and store the whole lot on the dry medical shelf beside the kits, keeping Varrik's reserve sealed on its own shelf.",
+      null
+    ],
+    "Gromm": [
+      "From your bunk in Zone C meet Durin at the Central Promenade and follow the marked mine route inside Ironhaven together, leaving the Brak, your hovering cart, parked. Use your knowledge of the route to mark the turning clearance for the ore wagon at each bend in chalk as Durin measures the route. Stop at the known workings and return together to the Central Promenade.",
+      null
+    ],
+    "Baldrik": [
+      "At your private bench on the upper forge terrace with Vera, use your structural intuition to put the exact coolant name and the power source function in plain words on your existing marked diagram from the Alien Machine Handbook, then trace the return line that runs before startup and say both findings back to Vera. Stow the updated diagram and handbook in your own pack, leaving the source sealed and off on the Brak II.",
+      null
+    ],
+    "Durin": [
+      "Meet Gromm at the Central Promenade and follow the marked mine route inside Ironhaven together. With your structural intuition measure the route to the known workings in paces and mark the grades in chalk as Gromm marks the turning clearance, then tell Gromm the length and grades aloud at the Central Promenade so the rail lengths can be set. Mark the start for the rails in chalk beside the loading bay at the foot of the skid way.",
+      null
+    ]
+  },
+  "verificati": [],
+  "gear": {
+    "Vera": "a036d6d4a3c24dbeccbebb7ef7d22a8a4745649fca758a8e3e59818b1e9fd994",
+    "Nyx": "bc1eb7ee2a670bcbedf2cdfb04542f35c4dd451bba87ca97c9cf45a368d78da0",
+    "Iris": "fc4be9a794c8efa81f80f2f33b16719b3ee46d9c3807402fc812a77c3d1e3ae8",
+    "Julia": "4eff9f110de72b055af4f32849fd2b5001b442284d882c4d31cf618972a53b6e",
+    "Varrik": "c42a42753e3ff66d44f77222b8436c046df0d85f050e548040077c237c0cc63c",
+    "Aeryth": "87032a40f10acddd825dc9e605dba280af6431d670c8a009483863189eb50336",
+    "Drogath": "c70ca8f0418c13d3bc94fc610d499c7e9ee3c7d6d6d241b95b5506ef191b2d34",
+    "Nymeris": "e31f2a9a856bba48df5e353c3f74e375372ac1b8dcd4e9b849ce50cff51e15d4",
+    "Gromm": "5a6ff5d8e12b2df6eed343f3b6bc2549c37a3da6c180c7b0a2f0e0dca1246e42",
+    "Baldrik": "08e1df716c4c11350abd65519187b8d8c5f8c8760482c817326059792b6bf5be",
+    "Durin": "42cb54a5a07215964a3ffe1ca0e60481466d48520cba13e1880e922b60fb3bef"
+  },
+  "critica": {
+    "2026-12-26_22": {
+      "squadra": "Vera traduce e Baldrik fissa il risultato. Gromm riprende soltanto un lavoro leggero con Durin, mentre Drogath regge il carro al banco di Fabbro.",
+      "dipendenze": "La protezione esiste nel Gear di Varrik. I due pezzi del filatoio sono indipendenti. La pompa attende il fluido e il carro si prova senza rotaie nuove.",
+      "deleghe": "Julia chiede un solo rapporto ad Aron. Kacia prepara le porzioni, Arzazi resta al presidio, e Lollino cura i grezzi già raffreddati.",
+      "ostacolo": "Il fluido è annotato ma la parola è omessa. Il tracciato è necessario per dimensionare i binari. La cinghia attende cuoio adatto.",
+      "richiami": "Drone163 non ha risposto di nuovo, quindi nessuna visita ripetuta. La fonte resta spenta. Il rapporto unico di Midnight è inserito.",
+      "alternativa": "Passare Baldrik al filatoio e Durin al carro libererebbe due compiti brevi ma lascerebbe senza esito le specifiche e il percorso dei binari.",
+      "esito": "Confermate specifica e produzione. Avvio dei pezzi indipendenti di filatoio e trasporto. Tubi della posta rinviati finché Aron riferisce."
+    }
+  },
+  "riesame": {
+    "confronti": {
+      "2026-12-26_22": {
+        "Vera": {
+          "alternativa": "Completare un lotto di bende pulite per la mensola medica",
+          "motivo": "Le bende hanno già Nymeris e Vera è la traduttrice confermata. Il nuovo traguardo è un nome detto in chiaro e una funzione verificabile, assenti dalle cronache."
+        },
+        "Nyx": {
+          "alternativa": "Completare un lotto di bende pulite per la mensola medica",
+          "motivo": "Nymeris ha già la tela medica piegata. Nyx è al telaio con filato già pronto e prosegue la stoffa già tensionata, senza filare a mano."
+        },
+        "Iris": {
+          "alternativa": "Completare un lotto di bende pulite per la mensola medica",
+          "motivo": "Il campione e l’attrezzatura provati sono già al banco. La serie è la priorità e chiede qualità identica al campione sull’intero lotto; Nymeris copre le bende."
+        },
+        "Julia": {
+          "alternativa": "Proteggere il comando scollegato e provare il ritorno",
+          "motivo": "Telaio e ruota in legno duro sono indipendenti dalla cinghia. Aeryth possiede già il comando. Julia può prendere il rapporto di Aron dal tubo e avviare il telaio allo stesso turno."
+        },
+        "Varrik": {
+          "alternativa": "Misurare e segnare il tracciato interno per i binari",
+          "motivo": "Durin è già al tracciato. Il riparo è un pezzo pronto da passare in una frase. Fuso e rocchetto sono il risultato personale di Varrik e precedono il montaggio."
+        },
+        "Aeryth": {
+          "alternativa": "Preparare telaio e fuso del filatoio a motore",
+          "motivo": "La custodia già verificata permette ad Aeryth di ricevere il pezzo pronto e accertare la corsa a banco con il riparo in sede; i due pezzi del filatoio sono già coperti."
+        },
+        "Drogath": {
+          "alternativa": "Preparare minerale lavato pronto per la fonderia",
+          "motivo": "Il carro flangiato è già disponibile e il passo può lavorare in parallelo al tracciato. Drogath regge il peso e Fabbro esegue il lavoro di banco, con prova a carico leggero."
+        },
+        "Nymeris": {
+          "alternativa": "Preparare telaio e fuso del filatoio a motore",
+          "motivo": "Julia e Varrik coprono i pezzi del filatoio con i loro materiali. La specialista del laboratorio ha tela pronta e la carenza di bende è documentata; nessun terzo carico da trattare."
+        },
+        "Gromm": {
+          "alternativa": "Preparare minerale lavato pronto per la fonderia",
+          "motivo": "Può segnare curve sul tragitto conosciuto senza trainare né portare carichi. Preparare minerale richiederebbe più sforzo e Fabbro lo segue già."
+        },
+        "Baldrik": {
+          "alternativa": "Preparare telaio e fuso del filatoio a motore",
+          "motivo": "La scala assegna la fonte a Baldrik e il Gear conferma che custodisce lo schema annotato. La traduzione di Vera chiarisce il prerequisito con un esito esplicito, senza fare collegamenti."
+        },
+        "Durin": {
+          "alternativa": "Preparare un carro ribaltabile col carro a ruote flangiate",
+          "motivo": "Drogath e Fabbro adattano il carro in parallelo. I binari e la scelta dell’argano richiedono prima lunghezza, pendenze e raggi di svolta; Gromm conosce il percorso."
+        }
+      }
+    },
+    "obiezioni": {
+      "2026-12-26_22": {
+        "Vera": {
+          "contro": "Una terza lettura delle stesse pagine rischia di non far apparire il dato.",
+          "rilievi": {}
+        },
+        "Nyx": {
+          "contro": "La carenza di bende offre un uso alternativo dello stesso lavoro leggero.",
+          "rilievi": {}
+        },
+        "Iris": {
+          "contro": "Una parte del lotto precedente non coincideva col campione e il supporto medico è un impiego praticabile.",
+          "rilievi": {}
+        },
+        "Julia": {
+          "contro": "Il filatoio completo attende la cinghia e Julia potrebbe invece affiancare il comando.",
+          "rilievi": {}
+        },
+        "Varrik": {
+          "contro": "Un nano al tracciato potrebbe rendere più precise le pendenze e il riparo potrebbe assorbire tempo.",
+          "rilievi": {
+            "accessorio": [
+              "N04",
+              "masterwork carved hardwood protective guard for spring-loaded remote push switch"
+            ]
+          }
+        },
+        "Aeryth": {
+          "contro": "La fonte resta spenta e il filatoio avrebbe bisogno anche di precisione.",
+          "rilievi": {
+            "accessorio": [
+              "N03",
+              "masterwork remote control assembly with spring-loaded push switch fitted to marked paired cable"
+            ]
+          }
+        },
+        "Drogath": {
+          "contro": "Preparare altro minerale per le forge potrebbe essere più prevedibile del primo adattamento.",
+          "rilievi": {}
+        },
+        "Nymeris": {
+          "contro": "L’abilità di precisione sarebbe utile al fuso e Julia potrebbe fare le medicazioni.",
+          "rilievi": {
+            "priorità superata": [
+              "N10",
+              "Kacia segnala carenza di bende pulite."
+            ]
+          }
+        },
+        "Gromm": {
+          "contro": "Dopo due traini ha dormito ma il pieno recupero non è ancora narrato.",
+          "rilievi": {}
+        },
+        "Baldrik": {
+          "contro": "Con la funzione ancora incerta si potrebbe impiegare l’ingegnere sul filatoio.",
+          "rilievi": {}
+        },
+        "Durin": {
+          "contro": "Adattare il carro già esistente darebbe un prodotto tangibile prima delle misure.",
+          "rilievi": {}
+        }
+      }
+    },
+    "storico": {
+      "Julia": "make clean bandages"
+    },
+    "bozza": "c566b30612f183ee2f6f48f0a05718437d3999919b2866b8c1e382a6dfc5681e"
+  },
+  "priorita": {
+    "2026-12-26_22": [
+      {
+        "id": "specifica",
+        "risultato": "Fissare nome del fluido e natura della fonte sullo schema",
+        "fonte": "A01",
+        "classe": "vincolo",
+        "impegno": "normale",
+        "requisiti": [
+          "precisione"
+        ]
+      },
+      {
+        "id": "rapporto",
+        "risultato": "Raccogliere unico rapporto sulle tre macchine di Aron",
+        "fonte": "A25",
+        "classe": "vincolo",
+        "impegno": "breve"
+      },
+      {
+        "id": "comando",
+        "risultato": "Proteggere il comando scollegato e provare il ritorno",
+        "fonte": "N03",
+        "classe": "sblocco",
+        "impegno": "leggero",
+        "requisiti": [
+          "precisione"
+        ]
+      },
+      {
+        "id": "filatoio",
+        "risultato": "Preparare telaio e fuso del filatoio a motore",
+        "fonte": "R01",
+        "classe": "sblocco",
+        "impegno": "normale"
+      },
+      {
+        "id": "binari",
+        "risultato": "Misurare e segnare il tracciato interno per i binari",
+        "fonte": "N13",
+        "classe": "sblocco",
+        "impegno": "leggero"
+      },
+      {
+        "id": "pompa",
+        "risultato": "Provare separatamente il circuito di raffreddamento",
+        "fonte": "N02",
+        "classe": "sblocco",
+        "impegno": "normale",
+        "stato": "bloccato"
+      },
+      {
+        "id": "posta",
+        "risultato": "Cuocere il primo lotto di tubi della posta pneumatica",
+        "fonte": "R01",
+        "classe": "sblocco",
+        "impegno": "normale",
+        "stato": "bloccato"
+      },
+      {
+        "id": "cart",
+        "risultato": "Preparare un carro ribaltabile col carro a ruote flangiate",
+        "fonte": "N13",
+        "classe": "produzione",
+        "impegno": "normale",
+        "requisiti": [
+          "trasporto"
+        ]
+      },
+      {
+        "id": "sabot",
+        "risultato": "Proseguire lotto approvato di sabot al banco di precisione",
+        "fonte": "N08",
+        "classe": "produzione",
+        "impegno": "normale",
+        "requisiti": [
+          "precisione"
+        ]
+      },
+      {
+        "id": "tela",
+        "risultato": "Tessere un nuovo tratto di stoffa per mantello",
+        "fonte": "A15",
+        "classe": "produzione",
+        "impegno": "leggero"
+      },
+      {
+        "id": "minerale",
+        "risultato": "Preparare minerale lavato pronto per la fonderia",
+        "fonte": "N11",
+        "classe": "produzione",
+        "impegno": "leggero"
+      },
+      {
+        "id": "bende",
+        "risultato": "Completare un lotto di bende pulite per la mensola medica",
+        "fonte": "N10",
+        "classe": "produzione",
+        "impegno": "leggero"
+      }
+    ]
+  }
+}
