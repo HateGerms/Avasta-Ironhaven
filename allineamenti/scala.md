@@ -43,6 +43,64 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 | 21.4 Spazzola, oliatore e cassetta leggera con manico | Pulizia, lubrificazione e custodia | 🔄 in corso · Durin ha provato la spazzola sul banco e ottenuto una goccia controllata con l'oliatore. Fabbro ha portato entrambi al banco di Aron. Mancano cassetta chiusa e prova di sollevamento dal manico. [2026-12-26_14](../registri/2026-12-26_14.md) | Spazzola e oliatore mancanti, verificare contenitore e materiali | Baldrik · Con dotazioni confermate prima di assemblare | Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico |
 | 21.5 Corredo completo | Uso personale e custodia | ⏳ da fare | Nessun pezzo consegnato al 24 Afternoon · 21.1 · 21.2 · 21.3 · 21.4 · 21.6 | Baldrik · Al turno dopo l’ultima prova, verificando le consegne precedenti | Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato |
 
+### 22. Filatoio a motore
+
+Filare a macchina la fibra di bast e di ibisco, uniforme e più in fretta che a mano, per la stoffa dei mantelli da neve
+
+- **Origine** · Davide, 26 dicembre 2026 alle 18:17-18:25, chat con Claude: «1 e 2 decisamente vanno bene», «Fai pure»
+- **Responsabile** · Julia
+- **Materiali** · Legno duro per telaio e ruota, acciaio per asse e fuso, cuoio per la cinghia, decimo motore elettrico di scorta già provato. Verificare legno duro e cuoio nelle scorte prima del montaggio.
+- **Attrezzi e postazioni** · Banco, tornio e forge elettriche ad arco della upper forge terrace; angolo tessile di Zone D accanto al telaio verticale
+- **Ordine e alternative** · Montaggio completo del filatoio col suo motore, poi posa accanto al telaio con la corrente, poi prima filatura. Fino al collaudo Nyx tesse col filato già pronto, senza filare a mano.
+- **Sblocca** · Filato regolare per la stoffa dei mantelli da neve senza turni di filatura a mano; Nyx libera per tessere
+- **Collaudo finale** · Nyx fila al filatoio matasse uniformi dello spessore della tela da neve, più in fretta che a mano
+
+| Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
+|---|---|---|---|---|---|
+| 22.1 Filatoio montato col suo motore | Telaio e ruota di legno duro, fuso con aletta e rocchetto, motore con interruttore, puleggia e cinghia di cuoio | ⏳ da fare | Decimo motore di scorta provato (inventario); legno duro e cuoio da verificare | Julia con Varrik; cinghia di Aron · Dal primo turno utile | La ruota gira a giri costanti col motore e si ferma con l'interruttore |
+| 22.2 Posa nell'angolo tessile con la corrente | Alimentare il filatoio accanto al telaio verticale | ⏳ da fare | Rete di casa fino a Zone D; percorso della linea da verificare · 22.1 | Varrik · Al turno dopo il montaggio | Il filatoio gira accanto al telaio verticale con l'interruttore a portata di mano |
+| 22.3 Prima filatura | Filato pronto per il telaio | ⏳ da fare | Fibra di bast e di ibisco sul ripiano asciutto · 22.2 | Nyx con Julia · Al turno dopo la posa | Nyx fila al filatoio matasse uniformi dello spessore della tela da neve, più in fretta che a mano |
+
+### 23. Binari della miniera e carrelli ribaltabili
+
+Portare il materiale dai tubi della miniera alla central promenade su binari, coi carrelli tirati da un argano elettrico e svuotati ribaltandoli, senza traini a mano
+
+- **Origine** · Davide, 26 dicembre 2026 alle 18:17-18:25, chat con Claude: «qualcosa per alleviare le pene del trasporto», scelta 1, «Fai pure»
+- **Responsabile** · Durin
+- **Materiali** · Acciaio per rotaie, ruote e assi; legno duro o pietra per le traversine; cavo d'acciaio; un motore nuovo per l'argano. Quantità da stimare sul tracciato.
+- **Attrezzi e postazioni** · Big arc furnace e forge elettriche ad arco, laminatoio, tornio e banco della upper forge terrace; tubi profondi della miniera; piazzale di carico ai piedi dello skid way
+- **Ordine e alternative** · Prima il tracciato, poi le rotaie a tratti dal fronte di scavo, in parallelo carrelli, argano e tramoggia, infine il collaudo. Il carro del minerale di Drogath ha già le ruote a flangia: si prova sui primi tratti. Fino al collaudo il Brak porta solo carichi leggeri.
+- **Sblocca** · Carichi continui dalla miniera senza turni di traino e senza turni per svuotare i carretti; i troll liberi per scavare
+- **Collaudo finale** · Un carrello carico va dal fronte di scavo alla tramoggia tirato dall'argano e si svuota ribaltandosi; Gromm carica soltanto
+
+| Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
+|---|---|---|---|---|---|
+| 23.1 Tracciato dal fronte di scavo alla promenade | Lunghezza, pendenze e curve della linea | ⏳ da fare | Tubi profondi già percorsi da Gromm col percorso segnato | Durin con Gromm · Dal primo turno utile | Percorso segnato a gesso con lunghezza e pendenze, senza strettoie per un carrello |
+| 23.2 Rotaie e traversine, a tratti dal fronte | La via dei carrelli | ⏳ da fare | Acciaio della big arc furnace e laminatoio; quantità dal tracciato · 23.1 | Durin con Lollino; posa Drogath e Gromm · Dopo il tracciato, un tratto per lotto | Il carro del minerale scorre sul tratto posato senza uscire dai binari |
+| 23.3 Due carrelli ribaltabili con ruote a flangia | Portare il carico e scaricarlo da soli | ⏳ da fare | Carro del minerale di Drogath con ruote a flangia, da provare e adattare | Durin con Fabbro · In parallelo alle rotaie | Il carrello carico si ribalta con una leva e si svuota tutto |
+| 23.4 Argano elettrico con cavo d'acciaio e carrucole di rinvio | Tirare i carrelli lungo la linea | ⏳ da fare | Argano a ingranaggi 8:1 dello skid way come modello; motore nuovo da avvolgere · 23.1 | Varrik; motore di Julia · In parallelo alle rotaie | L'argano tira un carrello carico su tutta la linea e lo tiene fermo col freno |
+| 23.5 Tramoggia con sportello ai piedi dello skid way | Ricevere lo scarico dei carrelli sul piazzale di carico | ⏳ da fare | Piazzale di carico ai piedi dello skid way (inventario) · 23.1 | Lollino con Varrik · Prima del collaudo | Un carico versato scende dallo sportello senza intasarsi |
+| 23.6 Collaudo della linea | Prima corsa completa | ⏳ da fare | Linea, carrelli, argano e tramoggia pronti · 23.2 · 23.3 · 23.4 · 23.5 | Gromm carica, Varrik all'argano · A linea completa | Un carrello carico va dal fronte di scavo alla tramoggia tirato dall'argano e si svuota ribaltandosi; Gromm carica soltanto |
+
+### 24. Posta pneumatica
+
+Mandare piccoli oggetti fra laboratorio, officina e magazzino in capsule dentro tubi, spinte da un ventilatore elettrico, senza consegne a mano
+
+- **Origine** · Davide, 26 dicembre 2026 alle 18:20-18:25, chat con Claude: scelta 5, «Fai pure»
+- **Responsabile** · Varrik
+- **Materiali** · Argilla per tubi di ceramica smaltata, cuoio e lamiera per le capsule, un motore nuovo per il ventilatore. Lunghezze da misurare sul percorso.
+- **Attrezzi e postazioni** · Forno da ceramica elettrico, banco e tornio della upper forge terrace
+- **Ordine e alternative** · Tubi, ventilatore e capsule in parallelo, poi posa con le stazioni e prima corsa. Lungo lo skid way il tubo sale di 3,5 metri.
+- **Sblocca** · Attrezzi, vasetti e pezzi piccoli viaggiano da soli fra i tre posti; meno righe di consegna negli ordini
+- **Collaudo finale** · Una capsula con un attrezzo piccolo va dal laboratorio all'officina e torna
+
+| Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
+|---|---|---|---|---|---|
+| 24.1 Tubi di ceramica smaltata, diritti e curvi | La condotta delle capsule | ⏳ da fare | Forno da ceramica elettrico, prima cottura riuscita al Morning del 23 | Aron · Dal primo turno utile, un lotto per volta | Tubi lisci dentro che si innestano senza fessure |
+| 24.2 Ventilatore con motore e interruttore | Spingere e aspirare le capsule | ⏳ da fare | Motore nuovo da avvolgere | Julia · In parallelo ai tubi | Il ventilatore aspira e soffia con forza costante e si ferma con l'interruttore |
+| 24.3 Capsule di cuoio e lamiera con guarnizione | Contenere gli oggetti nel tubo | ⏳ da fare | Cuoio di Aron e lamiera della terrazza | Aron con Lollino · In parallelo ai tubi | La capsula scorre nel tubo senza incastrarsi |
+| 24.4 Posa dei tubi e stazioni con sportello | Collegare laboratorio di Zone D, upper forge terrace e magazzino | ⏳ da fare | Percorso da misurare lungo lo skid way e lo speaking tube · 24.1 · 24.2 · 24.3 | Varrik con Drogath · Quando tubi, ventilatore e capsule sono pronti | Una capsula con un attrezzo piccolo va dal laboratorio all'officina e torna |
+
 <!-- Fine scala aggiornata -->
 
 ## Passo 20 sul Brak II
