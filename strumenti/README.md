@@ -10,6 +10,17 @@ Seguire la [procedura del turno](../operativa/giro.md) e l'[indice per attività
 
 Davide ha approvato il 24 dicembre 2026 il [metodo ricavato dalle cronache](../analisi/2026-12-24/README.md). Applicarlo a ogni blocco insieme ai sedici principi del [04](../fonti/04.md) e alle [deleghe del documento 11](../fonti/11.md). Il voto storico e le regole collaudate restano invariati.
 
+### Che cosa merita un turno
+
+[Davide, 26 dicembre 2026, 08:22](../allineamenti/decisioni.md#criteri-per-scegliere-gli-ordini). Valgono per chiunque gestisca, prima di ogni altra scelta del piano.
+
+1. A ogni turno ogni personaggio fa avanzare un obiettivo. Nessun turno intero per un trasporto, una pulizia, un riordino o una lettura.
+2. Faccende e controlli stanno al massimo in una riga, dentro un lavoro che produce. Un trasferimento fra i nostri che non serve subito si rimanda.
+3. Niente controlli delle scorte nei blocchi: le carenze le dice Kacia. Ognuna va con una riga a chi fa quel mestiere: Kacia per i viveri, Arzazi per corde e lacci, Aron per cuoio e forni. Se torna sempre, si costruisce una macchina. Un personaggio ci spende un turno solo se è urgente, per esempio con dei feriti o prima di una partenza.
+4. Le righe delle [attese](../attese.md) portano la scadenza o la ricorrenza con i marcatori descritti sotto. Dopo la classificazione una riga senza marcatore non chiede un ordine: si decide quando la toccano esiti o ordini. Il commento `<!--scadenze-marcate-->` si aggiunge solo quando tutte le righe sono riviste; fino ad allora vale la transizione.
+
+Una riga delle attese, una manutenzione in calendario o un numero non narrato non giustificano da soli un turno intero.
+
 ### Scala a ogni turno
 
 Seguire la [procedura della scala](scala.md) per preparare le schede, registrare i fatti in ordine e verificare i due file su GitHub prima di creare il piano. I passi del gioco possono progredire insieme. In tutte le strategie dichiarare `progetti` con l'ID del passo e la frase del lavoro o `{}` fuori progetto. Usare `avvio` al primo ordine del progetto. Anche una delega o una riserva richiedono la classificazione.
