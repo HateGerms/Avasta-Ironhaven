@@ -14,6 +14,10 @@ ORARI = ("02", "06", "10", "14", "18", "22")
 ACCESSI = ("Aron", "Affiancato", "Scorta", "Specialista", "Riservato", "Verifica", "Sospeso", "Missione")
 PROVA = ("tornio", "fresa")
 CARICO_INIZIALE = len(PROVA)
+# Davide, 26 dicembre 2026: le visite di Aron servono a tenere vive nel racconto le macchine ferme.
+FRESCA = 5  # giorni: una macchina citata di recente è già viva e non ha bisogno della visita
+ROTAZIONE = ("Aron", "Affiancato", "Specialista", "Verifica")  # Specialista e Verifica: guardare e oliare, senza riparazioni
+FUORI = ("Scorta",)  # fuori casa: solo abbinate a un'uscita con scorta, elencate a parte
 DATI = ("id", "settore", "bene", "fonte", "menzione", "accesso", "critico", "condizione", "postazione")
 STORICO = {
     "2026-12-23_10": "07zzzzze-stato-23-dicembre-giorno",
@@ -63,7 +67,23 @@ def macchina(b):
 
 def assegnabile(b):
     return (macchina(b) and not b["assenza"] and b["postazione"] != "Da localizzare"
-            and b["accesso"] in ACCESSI[:2])
+            and b["accesso"] in ROTAZIONE)
+
+
+def citata(b):
+    """Data dell'ultima menzione, o None se ignota."""
+    m = b["menzione"]
+    return date.fromisoformat(m[:10]) if m and m != "?" else None
+
+
+def viva(b, d):
+    """Citata negli ultimi FRESCA giorni: il racconto la ricorda già."""
+    c = citata(b)
+    return c is not None and c + timedelta(days=FRESCA) > d
+
+
+def zona(beni, gruppo):
+    return ", ".join(sorted({beni[k]["settore"] for k in gruppo}))
 
 
 def carica(dati):
@@ -225,7 +245,8 @@ def postazione(beni, gruppo):
 
 
 def calendario(beni, eventi):
-    """Una postazione al giorno. La previsione non presume futuri resoconti positivi."""
+    """Prima le macchine dimenticate: una zona al giorno, fino al limite, saltando quelle citate di recente.
+    La previsione non presume futuri resoconti positivi."""
     t = eventi[-1]["turno"]
     d = max(AVVIO, giorno(t) + timedelta(days=t.endswith("_22")))
     limite, _ = andamento(eventi)
@@ -233,32 +254,33 @@ def calendario(beni, eventi):
     # Tenere ferma la delega effettiva di oggi. Un riscontro spontaneo non è un ordine.
     oggi = {k for e in eventi if e["turno"][:10] == str(d) for k in e.get("incarichi", [])}
     assegnati = sorted(oggi & attivi)
-    ultima = next((beni[k]["postazione"] for e in reversed(eventi)
-                   for k in sorted(e.get("ispezioni", {}))), None)
     date_visita = {}
+
+    def urgente(b):
+        return bool(b["problema"]) or b["tentativi"] == 1
 
     def peso(k):
         b = beni[k]
-        visto = b["menzione"] if b["menzione"] != "?" else ""
-        richiamo = b["tentativi"] == 1
-        seguito = b["incarico"][:10] if b["tentativi"] >= 2 else b["controllo"][:10]
-        return (not b["problema"], not richiamo, seguito, b["critico"] != "1",
-                b["postazione"] == ultima, visto, k)
+        c = citata(b)
+        return (not b["problema"], b["tentativi"] != 1, c.toordinal() if c else 0, b["critico"] != "1", k)
 
-    while attivi:
+    fine = d + timedelta(days=FRESCA + len(attivi) + 1)
+    while attivi and d <= fine:
+        pronti = [k for k in attivi if urgente(beni[k]) or not viva(beni[k], d)]
         if assegnati:
             gruppo, assegnati = assegnati, []
         elif (d == AVVIO and set(PROVA) <= attivi and not any(beni[k]["problema"] for k in attivi)
               and len({beni[k]["postazione"] for k in PROVA}) == 1):
             gruppo = list(PROVA)
+        elif pronti:
+            primo = beni[min(pronti, key=peso)]["settore"]
+            gruppo = sorted((k for k in pronti if beni[k]["settore"] == primo), key=peso)[:limite]
         else:
-            prima = beni[min(attivi, key=peso)]["postazione"]
-            gruppo = sorted((k for k in attivi if beni[k]["postazione"] == prima), key=peso)[:limite]
+            gruppo = []
         for k in gruppo:
             if beni[k]["controllo"][:10] != str(d):
                 date_visita[k] = d
                 attivi.discard(k)
-        ultima = beni[gruppo[0]]["postazione"]
         d += timedelta(days=1)
     return date_visita
 
@@ -285,17 +307,26 @@ def rapporto(beni, eventi):
              "[Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)", "",
              f"**{len(raggruppati)} postazioni** · {len(beni)} macchinari registrati. {len(attivi)} in rotazione, "
              f"{len(beni)-len(attivi)} con vincoli. Macchinari verificati da Aron con riscontro documentato · **{len(confermati)}**.",
-             "", f"**Una postazione al giorno, fino a {limite} " + ("macchinario" if limite == 1 else "macchinari") +
-             ".** Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.",
+             "", f"**Prima le macchine dimenticate: una zona al giorno, fino a {limite} " +
+             ("macchinario" if limite == 1 else "macchinari") +
+             f".** Si saltano quelle citate negli ultimi {FRESCA} giorni, che il racconto ricorda già. "
+             "Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.",
              "", "## Prossimi controlli", "",
              "Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.", ""]
     for d in sorted(set(agenda.values()))[:4]:
         obiettivi = [beni[k] for k, data_visita in agenda.items() if data_visita == d]
         nomi = ", ".join(b["bene"] for b in obiettivi)
-        tipo = " · con specialista" if any(b["accesso"] == "Affiancato" for b in obiettivi) else ""
-        linee.append(f"- **{d:%d/%m} · {postazione(beni, [b['id'] for b in obiettivi])}** · {nomi}{tipo}")
+        tipo = " · guardare e oliare, senza riparazioni" if any(
+            b["accesso"] in ("Specialista", "Verifica") for b in obiettivi) else ""
+        linee.append(f"- **{d:%d/%m} · {zona(beni, [b['id'] for b in obiettivi])}** · {nomi}{tipo}")
     if not agenda:
-        linee.append("Nessuna nuova ispezione pianificabile in questa fase.")
+        linee.append("Nessuna macchina dimenticata da visitare in questa fase.")
+    fuori = sorted((b for b in beni.values() if b["accesso"] in FUORI and not b["assenza"]),
+                   key=lambda b: (citata(b) or date.min, b["id"]))
+    if fuori:
+        linee.extend(["", "## Dimenticate fuori casa", "",
+                      "Da abbinare a un'uscita con scorta che va già da quelle parti. Prima le meno citate.", ""])
+        linee.extend(f"- {b['bene']} · {b['condizione']} · ultima menzione {data(b['menzione'])}" for b in fuori)
     for titolo, campo in (("Guasti aperti", "problema"), ("Incarichi senza esito", "incarico")):
         voci = [f"- {b['bene']} · " + (data(b[campo]) if campo == "incarico" else b[campo])
                 for b in beni.values() if b[campo]]
@@ -369,7 +400,7 @@ def richiami(testo_attese, beni, eventi):
     giorni = sorted(set(agenda.values()))
     scorso = next((e for e in reversed(eventi) if e.get("ispezioni")), None)
     if scorso:
-        ultimo = postazione(beni, scorso["ispezioni"])
+        ultimo = zona(beni, scorso["ispezioni"])
         riepilogo = f"Ultima verifica {data(scorso['turno'])} in {ultimo}."
     else:
         riepilogo = "Nessuna ispezione confermata."
@@ -381,9 +412,9 @@ def richiami(testo_attese, beni, eventi):
         if esiti and esiti[-1]["richiesti"]:
             v = esiti[-1]
             riepilogo += f" Riscontri {len(v['confermati'])}/{len(v['richiesti'])}."
-        riepilogo += f" Limite {limite}. Proposta per il {d:%d/%m/%y} · {postazione(beni, gruppo)} · {nomi}."
+        riepilogo += f" Limite {limite}. Proposta per il {d:%d/%m/%y} · {zona(beni, gruppo)} · {nomi}."
     else:
-        riepilogo += " Rivedere i vincoli prima di assegnare una postazione."
+        riepilogo += " Nessuna macchina dimenticata: Aron resta al suo mestiere."
     aperti = [f"{b['assenza']}.{k}" for k, b in beni.items() if b["assenza"]]
     if aperti:
         riepilogo += " Assenze da seguire in allineamenti/segnalazioni.md · " + ", ".join(aperti) + "."

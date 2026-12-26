@@ -235,18 +235,48 @@ class Manutenzione(unittest.TestCase):
             self.assertEqual(len(esiti[-1]["confermati"]), v)
             self.assertEqual(len(esiti[-1]["richiesti"]), n)
 
-    def test_solo_macchine_e_una_postazione(self):
+    def test_solo_macchine_e_una_zona(self):
         self.catalogo[-1]["postazione"] = "-"
         self.catalogo[-2]["postazione"] = "Altra postazione"
         b = self.stato()
         proposte = calendario(b, self.eventi)
         self.assertNotIn("bene_94", proposte)
         for d in set(proposte.values()):
-            self.assertEqual(len({b[k]["postazione"] for k, g in proposte.items() if g == d}), 1)
+            self.assertEqual(len({b[k]["settore"] for k, g in proposte.items() if g == d}), 1)
         self.evento("06", citati=["bene_94"])
         self.evento("10", incarichi=["bene_94"])
         with self.assertRaisesRegex(ValueError, "Solo macchinari"):
             self.stato()
+
+    def test_prima_le_dimenticate_e_le_vive_aspettano(self):
+        vecchie = {"bene_70": "2026-11-18", "bene_71": "2026-12-07", "bene_72": "2026-12-07"}
+        for c in self.catalogo:
+            c["menzione"] = vecchie.get(c["id"], "2026-12-20")
+        self.evento("06", citati=["bene_80"])  # citata il giorno dell'avvio: viva per cinque giorni
+        a = calendario(self.stato(), self.eventi)
+        primo = min(d for k, d in a.items() if k not in ("tornio", "fresa"))
+        self.assertEqual({k for k, d in a.items() if d == primo}, {"bene_70", "bene_71"})
+        self.assertGreaterEqual(a["bene_80"], date(2026, 12, 29))
+
+    def test_specialista_in_rotazione_e_scorta_a_parte(self):
+        for c in self.catalogo:
+            c["menzione"] = "2026-12-20"
+        self.catalogo[20].update(accesso="Specialista", menzione="2026-11-01")   # bene_79
+        self.catalogo[21].update(accesso="Verifica", menzione="2026-11-02")      # bene_80
+        self.catalogo[22].update(accesso="Scorta", menzione="2026-11-03")        # bene_81
+        a = calendario(self.stato(), self.eventi)
+        self.assertEqual(a["bene_79"], date(2026, 12, 25))
+        self.assertEqual(a["bene_80"], date(2026, 12, 25))
+        self.assertNotIn("bene_81", a)
+        f = io.StringIO()
+        out = csv.DictWriter(f, fieldnames=DATI)
+        out.writeheader()
+        out.writerows(self.catalogo)
+        (self.root / "allineamenti" / "beni.csv").write_text(f.getvalue(), encoding="utf-8")
+        vista = aggiorna(self.root)
+        self.assertIn("## Dimenticate fuori casa", vista)
+        self.assertIn("- bene_81 · Stato iniziale · ultima menzione 03/11/26", vista)
+        self.assertIn("- **25/12 · Officina** · bene_79, bene_80 · guardare e oliare, senza riparazioni", vista)
 
     def test_componente_nuovo_e_macchina_senza_sede(self):
         dado = dict(bene="Dado", settore="Officina", accesso="Aron", critico="0", condizione="Pronto")
