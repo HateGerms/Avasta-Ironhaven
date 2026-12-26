@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [25/12/26 · 22](../registri/2026-12-25_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [26/12/26 · 02](../registri/2026-12-26_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -67,8 +67,8 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [25/12/26 · 22](../registri/2026-12-25_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Aron lo riferisce pulito e integro, rappezzo asciutto. Spento durante la cottura e la fonderia |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [25/12/26 · 22](../registri/2026-12-25_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Completato il ciclo di sei giare e coperchi, spento con lotto in raffreddamento |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 02](../registri/2026-12-26_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Spento al Pre-dawn secondo Durin |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 02](../registri/2026-12-26_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Spento e chiuso durante raffreddamento delle sei giare, ripiano pulito |
 
 ### Sollevamento sulla terrazza
 
