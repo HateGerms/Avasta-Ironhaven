@@ -144,3 +144,7 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 ## Rettifica dell’Afternoon del 26
 
 **26 dicembre 2026 · Davide, Dublino, 11:39.** «Y» alla richiesta di correggere prima delle 14:00 gli ordini dell’Afternoon con le nuove regole. Riesaminare gli undici e le alternative sui risultati del Noon. Correggere gli incarichi interessati e le dipendenze nella sola prima casella, tutelando gli interventi manuali. Vale soltanto per il [giro del Noon](../registri/2026-12-26_10.md) nella finestra aperta. Nessuna seconda esecuzione del giro.
+
+## Qualità di tutto il lotto
+
+**26 dicembre 2026 · Davide, Dublino, 13:50.** «Esatto. Allora applica e modifica.» Dalla rettifica dell’Afternoon del 26 e nei giri successivi, chiedere la massima qualità per ogni pezzo del lotto, con un riferimento positivo quando utile. Evitare di suggerire al narratore difetti, scarti o fasce di qualità e di chiedere di cercarli o separare i pezzi migliori. Se un difetto emerge spontaneamente, registrarlo e intervenire solo quando serve. I fatti già osservati restano nei registri e si richiamano negli ordini solo per un intervento necessario. Restano le prove funzionali, la sicurezza e le separazioni per materiali, destinazione e proprietà. Correggere le prime caselle interessate ancora aperte, preservando gli interventi manuali.
