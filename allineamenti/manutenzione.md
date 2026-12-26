@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [26/12/26 · 10](../registri/2026-12-26_10.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [26/12/26 · 14](../registri/2026-12-26_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -86,7 +86,7 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 10](../registri/2026-12-26_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Spento secondo Varrik |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 14](../registri/2026-12-26_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 04/01/27 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 04/01/27 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
 | [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
@@ -107,7 +107,7 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 28/12/26 | Affiancato | Upper forge terrace |
-| [Bench shear](../fonti/05.md#L67) · cesoia | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 03/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
+| [Bench shear](../fonti/05.md#L67) · cesoia | [26/12/26 · 14](../registri/2026-12-26_14.md) | — | 03/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 31/12/26 | Affiancato | Fabbro ha prolungato il cavo |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 10](../registri/2026-12-24_10.md) | — | 31/12/26 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 30/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
@@ -147,7 +147,7 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [26/12/26 · 10](../registri/2026-12-26_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 03/01/27 | Affiancato | Ispezionato e oliato, in ordine |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [26/12/26 · 14](../registri/2026-12-26_14.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 03/01/27 | Affiancato | Ispezionato e oliato, in ordine |
 | [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 31/12/26 | Affiancato | Ispezionata e oliata, in ordine |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | ? | — | 27/12/26 | Affiancato | Motore 6 |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 27/12/26 | Affiancato | Completato e provato |

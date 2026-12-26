@@ -1,6 +1,6 @@
 # Ironhaven · Inventario e mappa
 
-**Aggiornato al [Noon del 26 dicembre](../registri/2026-12-26_10.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
+**Aggiornato al [turno Afternoon del 26 dicembre](../registri/2026-12-26_14.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
 
 Questa è la versione operativa del documento 12. Il [documento 05 originale](../fonti/05.md) conserva la situazione del Morning del 23. Le informazioni datate restano riferimenti storici. Controllare le schede e le cronache successive prima di assegnare un lavoro.
 
@@ -173,6 +173,14 @@ Grande caverna dentro un vulcano, zona **Volcanic Mouth**, angolo sud-est (🎭 
 - I **pezzi della nave** vanno tutti a Baldrik (a gruppi, nei turni di sonno): `13b` e `23`, paragrafo 7.
 
 ## 3. Scorte
+
+**[Afternoon del 26 dicembre](../registri/2026-12-26_14.md)**
+
+- **Banco di precisione** · Nel Gear di Iris sedici sabot più due lotti approvati. Nessun nuovo totale numerico. Taglio alla cesoia, tornio e micrometro confermati. Nuove barre da utensili per grado sulla rastrelliera di raffreddamento. Forno grande spento.
+- **Comando remoto** · Cavo doppio segnato e provato alla trazione nel Gear di Varrik. Pulsante a ritorno provato a mano sul banco di Roger. Ritagli di filo e pin non più nel Gear di Aeryth. Circuito ancora scollegato. Brak II sulla promenade, fonte chiusa e spenta.
+- **Utensili di Aron** · Spazzola da banco e oliatore prodotti da Fabbro, provati da Durin e lasciati al banco di Aron. Presa in custodia ancora da confermare.
+- **Laboratorio** · Primo vaso di salnitro raffinato etichettato sul ripiano asciutto. Secondo carico grezzo consegnato a parte presso la porta. Brak vuoto, piastrelle deposte al Noon ancora da ritirare. Riserva di Varrik intatta.
+- **Zone D** · Giare di Julia e coperchi accoppiati sulla rastrelliera ad asciugare. Nuove matasse fini di ibisco sul ripiano vicino al telaio verticale, tela del mantello sul telaio. Pelli umide. Kacia ha iniziato a sigillare il pemmican e ha servito quattro ospiti, saldi ignoti. Pesce e granchi degli ospiti esclusi dalle scorte.
 
 **[Noon del 26 dicembre](../registri/2026-12-26_10.md)**
 
