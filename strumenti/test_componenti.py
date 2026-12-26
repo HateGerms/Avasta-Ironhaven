@@ -80,6 +80,16 @@ class TestComponenti(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     c.catalogo(prepara(d, righe))
 
+    def test_nomi_pronti_per_i_blocchi(self):
+        cat = c.catalogo()
+        for r in cat:
+            with self.subTest(id=r["id"]):
+                self.assertRegex(c.nel_blocco(r), r"^[A-Za-z0-9 .,'!?]+$")
+        volt = next(r for r in cat if r["id"] == "volt")
+        self.assertTrue(c.nel_blocco(volt).startswith("the Volt, your portable alien power plant"))
+        self.assertEqual(c.nel_blocco({"id": "x", "nome": "one unpowered auxiliary power-cell block (shared with Gromm)"}),
+                         "one unpowered auxiliary power cell block shared with Gromm")
+
     def test_catalogo_e_pagina_del_repo(self):
         cat = c.catalogo()
         self.assertTrue(any(r["chi"] == "Varrik" for r in cat))

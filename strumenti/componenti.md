@@ -6,7 +6,7 @@
 
 ## Al giro della Midnight
 
-1. Dalla radice eseguire `python3 strumenti/componenti.py`. Stampa i tre componenti di Baldrik da più tempo non esaminati, prima quelli mai esaminati, e il Volt per Varrik.
+1. Dalla radice eseguire `python3 strumenti/componenti.py`. Stampa i tre componenti di Baldrik da più tempo non esaminati, prima quelli mai esaminati, e il Volt per Varrik, già nella forma che i blocchi accettano: senza trattini né parentesi, e il Volt col suo nome della direttiva. Se i nomi sono lunghi bastano due componenti.
 2. Nel blocco del sonno del Pre-dawn di Baldrik mettere una riga prima di dormire: lucidare ed esaminare quei componenti, col nome della scheda, e scrivere nell'Alien Machine Handbook ciò che capisce. Per Varrik la stessa cosa col Volt, «the Volt, your portable alien power plant», nominandone i pezzi alieni. Niente elenchi lunghi: la riga non deve togliere spazio al resto del blocco.
 
 ## Dopo i resoconti del Pre-dawn

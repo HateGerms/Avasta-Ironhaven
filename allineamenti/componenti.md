@@ -6,6 +6,8 @@
 
 **Prossimo Pre-dawn** · Baldrik: «one recharged rectangular, sealed power-cell block»; «two active rectangular alien power-cell blocks»; «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks» · Varrik: «VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp)»
 
+**Nei blocchi** · Baldrik: one recharged rectangular, sealed power cell block; two active rectangular alien power cell blocks; heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks · Varrik: the Volt, your portable alien power plant, with its sealed alien power cell block, power distribution control unit and stabilizer control unit
+
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
 | one recharged rectangular, sealed power-cell block | Baldrik | Energia | mai | — |
