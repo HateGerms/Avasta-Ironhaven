@@ -88,3 +88,9 @@ Superato il silenzio per questa missione dal primo turno utile, compresa la fine
 **25 dicembre 2026 · Davide, Dublino, dopo l’Evening.** «Attiva». Revocata la pausa dei turni. Riprendere il giro dell’Evening per la Midnight nella finestra utile e continuare con l’unica automazione già attiva. Invariati gestore, progetti sospesi, riserve e limiti di accesso.
 
 **25 dicembre 2026 · Davide, Dublino, dopo le 21:03.** «Vai procedi» conferma che ChatGPT gestisce da solo le undici prime caselle della Midnight del 25 alle 22:00. Vale un unico piano per l’Evening, preservando eventuali interventi manuali. Nessun passaggio di gestione a Claude.
+
+## Rettifica del Noon del 26
+
+**26 dicembre 2026 · Davide, Dublino, 07:42-07:49.** «Chat GPT non sta facendo un buon lavoro... sta usando un intero turno per svuotare un carretto.» «Anche perché c'è Kacia comunque, ci ha già detto cosa manca un sacco di volte.» «Riscrivi pure.» Claude riscrive otto prime caselle del Noon del 26, salvate e rilette dal server fra le 08:15 e le 08:40: Iris, Julia, Varrik, Drogath, Nymeris, Gromm, Baldrik e Durin. Vera, Nyx e Aeryth restano come nel [piano del Morning](../piani/2026-12-26_06.json).
+
+Criteri: niente turni interi per trasporti, pulizie o letture di scorte; le carenze le sa Kacia, non si chiedono più. Le faccende stanno in una riga dentro un lavoro che produce. Sulle munizioni: salnitro dalla crosta bianca delle deep geothermal pools nei secondary tubes (Varrik e Gromm col Brak), stazione di raffinazione pronta in laboratorio (Nymeris), attrezzatura per fare i sabot in serie (Baldrik), acciaio da utensili (Durin con Fabbro e Drogath). Le due piastrelle restano sul Brak. La gestione dei turni successivi resta da decidere con Davide.
