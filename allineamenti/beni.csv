@@ -73,15 +73,15 @@ galva,Energia,Galvanometro con scala,61,2026-12-19_10,Affiancato,0,Quadro princi
 aghi,Energia,Strumenti ad ago del quadro,61,2026-12-16,Affiancato,0,Scala da verificare,-
 mark2,Energia,Mark II Cavern Dynamo,94,2026-12-07,Verifica,1,Ubicazione precisa da verificare,Dinamo della caverna
 batterie,Energia,Batterie del Mark II,94,2026-12-07,Verifica,0,Confermare disponibilità,-
-turbina2,Energia,Seconda turbina,94,2026-11-11,Sospeso,0,Progetto fermo,-
+turbina2,Energia,Seconda turbina,94,2026-11-11,Verifica,0,Progetto fermo,Dinamo della caverna
 arco,Fonderia,Big arc furnace,62,2026-12-22_10,Affiancato,1,Upper forge terrace. Rivestimento ripristinato,Forni elettrici
 gru,Fonderia,Gantry crane,62,2026-12-07,Affiancato,1,Sostituzione fune e prova da verificare,Sollevamento sulla terrazza
-letti,Fonderia,Cooling beds,62,?,Affiancato,0,Upper forge terrace,-
+letti,Fonderia,Cooling beds,62,?,Affiancato,0,Upper forge terrace,Forni elettrici
 forge,Fonderia,Electric arc forges,63,2026-12-21_18,Affiancato,1,"Tre registrate, due in un resoconto. Numero da confermare",-
 hearth,Fonderia,Main forge hearth,64,2026-12-16_22,Sospeso,0,Nessuna riaccensione,-
 maglio,Fonderia,Motorized trip hammer,64,?,Affiancato,0,Upper forge terrace,Formatura dei metalli
 mantice,Fonderia,Mantice della forgia,64,?,Verifica,0,Verificare lo stato,-
-ret_zinco,Fonderia,Storta dello zinco,73,2026-12-21_22,Affiancato,0,Upper forge terrace,-
+ret_zinco,Fonderia,Storta dello zinco,73,2026-12-21_22,Affiancato,0,Upper forge terrace,Forni elettrici
 ceramica,Fonderia,Forno da ceramica elettrico,87,2026-12-23_06,Affiancato,1,Sei giare cotte,Forni elettrici
 reverbero,Fonderia,Reverberatory hearth,82,?,Sospeso,0,Vecchia officina,-
 bloomery,Fonderia,Bloomery,82,?,Sospeso,0,Vecchia officina,-
@@ -90,7 +90,7 @@ vuoto,Fonderia,Pompa del vuoto,82,?,Sospeso,0,Tenuta da verificare,Officina stor
 camera,Fonderia,Camera a vuoto,82,?,Sospeso,0,Tenuta da verificare,-
 galvano,Fonderia,Galvanoplastica,82,?,Sospeso,0,Vecchia officina,-
 fossa,Fonderia,Fossa con gru da due tonnellate,82,?,Sospeso,0,Vecchia officina,-
-ret_carbone,Pendio est,Storta di ferro del carbone,73,2026-12-22_22,Scorta,0,"Magma adit, localizzazione da ricontrollare",-
+ret_carbone,Pendio est,Storta di ferro del carbone,73,2026-12-22_22,Scorta,0,"Magma adit, localizzazione da ricontrollare",Centrale del magma adit
 magma,Pendio est,Great Magma Furnace,85,2026-12-22_22,Scorta,1,Eastern slope,Fonderia del pendio est
 pit,Pendio est,Foundry pits,85,?,Scorta,0,Eastern slope,-
 sabbia,Pendio est,Letti di sabbia,85,?,Scorta,0,Eastern slope,-

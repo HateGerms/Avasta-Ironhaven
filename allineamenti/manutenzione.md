@@ -2,7 +2,7 @@
 
 **Aggiornato al [26/12/26 · 06](../registri/2026-12-26_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**12 postazioni** · 27 macchinari registrati. 20 in rotazione, 7 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
+**12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
 **Prima le macchine dimenticate: una zona al giorno, fino a 3 macchinari.** Si saltano quelle citate negli ultimi 5 giorni, che il racconto ricorda già. Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.
 
@@ -12,7 +12,7 @@ Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senz
 
 - **26/12 · Upper forge terrace** · Horizontal boring machine, Lathe bed boring machine, Mechanical rifling bench · guardare e oliare, senza riparazioni
 - **27/12 · Fonderia** · Motorized trip hammer
-- **28/12 · Energia** · Mark II Cavern Dynamo · guardare e oliare, senza riparazioni
+- **28/12 · Energia** · Seconda turbina, Mark II Cavern Dynamo · guardare e oliare, senza riparazioni
 - **29/12 · Upper forge terrace** · Deep hole barrel boring rig, Trapano a colonna, Motorized crank press · guardare e oliare, senza riparazioni
 
 ## Dimenticate fuori casa
@@ -24,6 +24,7 @@ Da abbinare a un'uscita con scorta che va già da quelle parti. Prima le meno ci
 - Eastern brick kiln · Vicino al magma adit. Tre mole da verificare · ultima menzione 17/12/26 · 10
 - Great power plant · Eastern slope. In funzione nell'ultima verifica · ultima menzione 19/12/26 · 14
 - Great Magma Furnace · Eastern slope · ultima menzione 22/12/26 · 22
+- Storta di ferro del carbone · Storta vuota. Fabbro ha riportato il carbone nell'Afternoon · ultima menzione 23/12/26 · 18
 
 ## Macchinari segnalati come assenti
 
@@ -57,11 +58,12 @@ Energia
 
 ### Centrale del magma adit
 
-Energia
+Energia, Pendio est
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Magma power plant](../fonti/05.md#L60) ★ · mark1 | 18/11/26 | — | Vincolo | Scorta | Magma adit. Potenza ignota |
+| [Storta di ferro del carbone](../fonti/05.md#L73) · ret_carbone | [23/12/26 · 18](../storico/registri/07zzzzzg-stato-23-dicembre-sera.md) | — | Vincolo | Scorta | Storta vuota. Fabbro ha riportato il carbone nell'Afternoon |
 
 ### Dinamo della caverna
 
@@ -70,6 +72,7 @@ Energia
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Mark II Cavern Dynamo](../fonti/05.md#L94) ★ · mark2 | 07/12/26 | — | 28/12/26 | Verifica | Ubicazione precisa da verificare |
+| [Seconda turbina](../fonti/05.md#L94) · turbina2 | 11/11/26 | — | 28/12/26 | Verifica | Progetto fermo |
 
 ### Forni elettrici
 
@@ -78,7 +81,9 @@ Fonderia
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Spento secondo Varrik |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Freddo, scaricato e spento da Varrik |
+| [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 04/01/27 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
+| [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [25/12/26 · 22](../registri/2026-12-25_22.md) | — | 31/12/26 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
 
 ### Sollevamento sulla terrazza
 
