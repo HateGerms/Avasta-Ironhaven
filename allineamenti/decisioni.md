@@ -186,3 +186,9 @@ Rimangono un solo gestore e un solo giro, senza consultazione esterna. Le casell
 **26 dicembre 2026 · Davide, Dublino, 18:15-18:25, nella chat con Claude.** «Beh possiamo anche ragionarci io e te vero?» «Si stavo pensando a qualcosa per alleviare le pene del trasporto. 1 e 2 decisamente vanno bene.» «1. 4. 5.» «Fai pure.» Entrano nella scala tre progetti nuovi: [22 Filatoio a motore](scala.md#22-filatoio-a-motore), [23 Binari della miniera e carrelli ribaltabili](scala.md#23-binari-della-miniera-e-carrelli-ribaltabili) e [24 Posta pneumatica](scala.md#24-posta-pneumatica). I lavori si assegnano dal primo giro dopo l’unione, con le priorità del gestore.
 
 Il montacarichi a contrappeso con le Heavy Pebbles, scelto anche lui, cade: fra la promenade e la terrazza c’è già lo skid way con l’argano a ingranaggi a motore. Davide, 18:44: «Se non serve apposto.» I binari finiscono ai piedi dello skid way e da lì solleva l’argano che c’è già. Lo strumento ad ago, il maglio con una Repeated Motion Stone e il primo drone sono proposte di Claude ancora da decidere.
+
+## Passaggio a Claude del 26 dicembre
+
+**26 dicembre 2026 · Davide nella chat con ChatGPT, Dublino.** «Sì, passa la gestione a Claude e sospendi la tua automazione.» Claude è il gestore designato per gli undici. Questa decisione sostituisce la conferma di ChatGPT come gestore delle 21:05. Restano gli specialisti della PR #11 e un unico piano per tutti.
+
+«Avasta · Turni di Ironhaven» sospesa alle 21:17 di Dublino, con verifica nel pianificatore. Anche «Ironhaven · Chat con Claude» resta sospesa. La [consegna](../operativa/gestore.md#consegna-a-claude-del-26-dicembre) segue l’Evening già chiuso e conserva la rettifica delle 21:01. A Claude spetta completare i controlli, registrare il subentro e attivare il suo unico giro. Nessuna riattivazione automatica di ChatGPT.

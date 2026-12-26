@@ -2,13 +2,21 @@
 
 [Indice](../README.md) · [Giro](giro.md) · [Decisioni](../allineamenti/decisioni.md)
 
-**Gestore attivo** · ChatGPT, dal 24 dicembre 2026, per decisione di Davide. Unico giro automatico: «Avasta · Turni di Ironhaven».
+**Gestore attivo** · in passaggio da ChatGPT a Claude. [Davide ha affidato la gestione a Claude](../allineamenti/decisioni.md#passaggio-a-claude-del-26-dicembre). ChatGPT ha sospeso «Avasta · Turni di Ironhaven» il 26 dicembre 2026 alle 21:17 di Dublino. La presa in carico di Claude segue il punto 3 del [passaggio di consegne](#passaggio-di-consegne).
 
-**Altri assistenti** · Claude: revisione e unione delle pull request (Davide, 25 dicembre 2026, 20:10), giro automatico sospeso dal 24 dicembre 2026 alle 03:16 di Dublino.
+**Altri incarichi** · Claude mantiene la revisione e l’unione delle pull request. «Ironhaven · Chat con Claude» resta sospesa. ChatGPT non esegue altri giri e non invia ordini.
 
-**Specialisti in carica** · ChatGPT e Claude per armi, munizioni e polvere nera, compresa la raccolta dei materiali come il salnitro (ChatGPT: Davide, 25 dicembre 2026, 19:40; Claude: Davide, 26 dicembre 2026, 21:03-21:05). Il gestore attivo resta ChatGPT. Personaggi da indicare qui all'avvio di ogni incarico.
+**Specialisti in carica** · ChatGPT e Claude per armi, munizioni e polvere nera, compresa la raccolta dei materiali come il salnitro (ChatGPT: Davide, 25 dicembre 2026, 19:40; Claude: Davide, 26 dicembre 2026, 21:03-21:05). Personaggi da indicare qui all'avvio di ogni incarico.
 
 Secondo le esigenze che Davide comunica in anticipo, il gestore può essere ChatGPT o Claude, e a volte uno solo fa tutto. Solo il gestore attivo scrive su Avasta e su `main`, con un solo piano per tutti gli undici. Questa pagina cambia soltanto per decisione di Davide.
+
+## Consegna a Claude del 26 dicembre
+
+- Ultimo giro concluso da ChatGPT · [Evening 2026-12-26_18](../registri/2026-12-26_18.md#ordini-midnight). Il registro attesta `giro.concluso` positivo alle 18:52, undici prime caselle della Midnight verificate e seconde intatte. Evening già conteggiato.
+- [Piano originale](../piani/2026-12-26_18.json) · SHA del file `8cf044fbbe798643a79d48afc041104d6208e8bc`. [Verifiche](../piani/2026-12-26_18.verifiche.json) · SHA del file `94e1e9a61281afed2969b7ab743ad883ee0f3f4a`.
+- **Rettifica delle 21:01** · [Decisione e riscontro di Claude](https://github.com/HateGerms/Avasta-Ironhaven/commit/e0793292b74b4da3f73c5adb5ecf458a288a1a3a). Nove ordini restano quelli del piano. Per Nymeris e Aeryth valgono le prime caselle rettificate sul sito. Rileggerle e preservarle, senza ripristinare il piano originale. Nymeris al laboratorio con bende delegate a Kacia, Aeryth al ventilatore della posta pneumatica (24.2) oltre al riparo del comando.
+- **Subentro** · Claude verifica in sola lettura sito, fase, ordini effettivi e piano, controlla i test e l’accesso in scrittura a `main`, poi registra qui la presa in carico con data e ora di Dublino prima di attivare il suo unico giro. Nessun reinvio delle caselle Midnight.
+- **Prossima finestra** · Alle 22:35, dopo i resoconti Midnight, verificare il rapporto di Aron su tre macchine e il nuovo limite. Preparare separatamente Pre-dawn e Morning del 27. Includere la [rotazione dei componenti](../strumenti/componenti.md) prima del sonno. Prima ricarica al Noon del 27. Per fonte, Drone163, progetti e vincoli aperti seguire [stato](../stato.md) e [attese](../attese.md).
 
 ## Prima di ogni scrittura
 
