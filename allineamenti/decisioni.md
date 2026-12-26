@@ -105,6 +105,8 @@ Criteri: niente turni interi per trasporti, pulizie, viveri, bende o letture di 
 
 **26 dicembre 2026 · Davide, Dublino, 21:03-21:05.** «Ok ti riabilito armi e munizioni.» Alla domanda di Claude se scrivere in gestore.md che armi e munizioni le possono fare sia Claude sia ChatGPT: «Ye». Specialisti per armi, munizioni e polvere nera, salnitro compreso, ora ChatGPT e Claude. Il gestore attivo resta ChatGPT.
 
+**26 dicembre 2026 · Davide, Dublino, 21:06-21:23.** «Metto te come gestore.» Alla domanda di Claude se subentrare stasera alle 22:35 o domani alle 10:35: «Stasera. Riprendi tutto.» Claude gestore attivo dal giro delle 22:35 e unico specialista, armi e munizioni comprese. Il vecchio giro di Claude è riscritto per [operativa/giro.md](../operativa/giro.md) e riacceso alle :35.
+
 ## Scopo della manutenzione di Aron
 
 **26 dicembre 2026 · Davide, Dublino, 08:30-08:36.** «L'idea era: mandiamo in giro qualcuno che controlli le macchine così il narratore non si dimentica che le abbiamo, come era successo per il laminatoio.» «Queste macchine non è che devono ricevere la manutenzione ogni giorno.» «Adesso che lui le olii e faccia manutenzione va bene. Gli stiamo dando un lavoro vero.» «Ok» al piano di Claude: prima le macchine non citate da più tempo, saltando quelle usate negli ultimi cinque giorni; più macchine per giro, raggruppate per zona; fuori casa solo con una scorta che va già da quelle parti; niente affiancamento obbligatorio dentro casa; rapporto alla Midnight invariato. Spazzola e oliatore da far fare al prossimo turno. Criteri in [manutenzione](../strumenti/manutenzione.md#regola-permanente-per-aron).
