@@ -6,9 +6,13 @@
 
 **Priorità** · Dal giro delle 10:35 del 26 fino al Pre-dawn del 27 incluso applicare il [piano degli undici](allineamenti/Ironhaven_26-27_dicembre_2026.md) secondo gli esiti reali. Iris prosegue i sabot. Nymeris segue il laboratorio, Julia la riserva di polvere di gioco. Appena confermata la prova conforme e l’attrezzatura a disposizione di Iris, Baldrik riprende il [passo 20](allineamenti/scala.md#passo-20-sul-brak-ii). Vera segue Drone163 con Aeryth di scorta e traduce nei momenti liberi. Rifornire la fonderia, proseguire manutenzione e tessili. Giare e piastrelle al primo passaggio utile.
 
-**Prossimo turno** · Afternoon del 26 dicembre alle 14:00 di Dublino. Ordini salvati e riletti 11 su 11. Fanno fede la [rettifica dell’Afternoon](piani/rettifiche/2026-12-26_10_riesame.json) e le [verifiche](piani/rettifiche/2026-12-26_10_riesame.verifiche.json). Confrontare le cronache con questi testi e i relativi criteri di riuscita.
+**Prossimo turno** · Afternoon del 26 dicembre alle 14:00 di Dublino. Ordini salvati e riletti 11 su 11. Fanno fede la [rettifica dell’Afternoon](piani/rettifiche/2026-12-26_10_qualita.json) e le [verifiche](piani/rettifiche/2026-12-26_10_qualita.verifiche.json). Confrontare le cronache con questi testi e i relativi criteri di riuscita.
 
-**Da verificare dopo l’Afternoon** · Nyx fila a mano per il telaio verticale di Zone D. Julia modella giare o ricava bende dalla tela esistente. Varrik realizza il cavo di comando col suo rame isolato, Aeryth il pulsante. Entrambi restano scollegati. Nymeris lavora sul primo carico e Gromm torna col Brak per un secondo carico leggero. Rivalutare le sue forze al rientro.
+**[Thiggak e il suo gruppo](allineamenti/decisioni.md#visita-di-thiggak-e-del-suo-gruppo)** · Arrivo da verificare. Arzazi avvisa Aeryth, che accoglie il gruppo al cancello, offre il pasto in refettorio e guida la visita solo nelle aree comuni di Zone D. Mantenere il richiamo finché necessario.
+
+**Da verificare dopo l’Afternoon** · Nyx fila a mano per il telaio verticale di Zone D. Julia modella giare o ricava bende dalla tela esistente. Varrik realizza il cavo di comando col suo rame isolato, Aeryth il pulsante finché non è chiamata al cancello. Entrambi restano scollegati. Nymeris lavora sul primo carico e Gromm torna col Brak per un secondo carico leggero. Rivalutare le sue forze al rientro.
+
+**[Qualità per tutto il lotto](allineamenti/decisioni.md#qualità-di-tutto-il-lotto)** · Chiedere il risultato migliore su ogni pezzo. Valutare le prove nel racconto senza suggerire problemi o selezioni per qualità.
 
 **Bilancio** · Noon incluso una volta, 9 pieni e 2 con difetto. Totale 891 pieni su 1017.
 
