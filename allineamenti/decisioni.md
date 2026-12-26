@@ -118,3 +118,11 @@ Criteri: niente turni interi per trasporti, pulizie, viveri, bende o letture di 
 **26 dicembre 2026 · Davide, Dublino.** «Ok, salva il piano su GitHub e procedi col passo 20 appena Baldrik ha finito il lavoro sui sabot.»
 
 Dal resoconto del Noon verificare a ogni giro l'esito dell'[incarico di Baldrik](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Appena conclusa la sua parte, assegnargli la fonte del Brak II nel primo turno utile secondo il [piano approvato](scala.md#passo-20-sul-brak-ii). Iris può proseguire il lotto in parallelo. Vera traduce lo schema con Baldrik quando lo consente la [missione Drone163](#contatto-con-drone163), con Aeryth sempre di scorta alle visite. Restano validi l'[avviso in chat prima di accendere](#autonomia-in-assenza-di-davide) e il sì esplicito di Davide per aprire la fonte.
+
+## Piano dal Noon del 26 al Pre-dawn del 27
+
+**26 dicembre 2026 · Davide, Dublino.** «Sì, aggiorna il piano su GitHub e il markdown e applicalo dal giro delle 10:35 in base ai resoconti del Noon.»
+
+Dal giro delle 10:35 del 26 leggere il [piano rivisto degli undici](Ironhaven_26-27_dicembre_2026.md) prima di assegnare i lavori. Confrontare gli esiti con la [rettifica del Noon](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Adattare le assegnazioni a ogni giro dall’Afternoon del 26 al Pre-dawn del 27 incluso. La traccia scade prima del Morning del 27 anche se le due caselle vengono preparate insieme. Restano valide le decisioni permanenti e le consegne aperte.
+
+Baldrik passa al [passo 20](#passo-20-dopo-i-sabot-di-baldrik) appena confermata la sua prova per Iris. Vera traduce quando il contatto con Drone163 lo consente. Diradare le visite in caso di silenzio e riprendere subito il dialogo se risponde, sempre con scorta. Restano validi i [vincoli di accensione e apertura](#autonomia-in-assenza-di-davide). Mulino da valutare sugli esiti, filatoio rinviato. Nessuno dei due è assegnato.
