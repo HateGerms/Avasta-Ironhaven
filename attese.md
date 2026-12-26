@@ -2,6 +2,8 @@
 
 **Aggiornate al turno 2026-12-26_02** · Pre-dawn del 26 dicembre 2026. [Registro](registri/2026-12-26_02.md) · [Obiettivi](fonti/09.md)
 
+**Recupero in corso** · Davide, 26 dicembre 2026, Dublino, «Recuperiamo.» Riprendere il solo Morning del 26 per il Noon delle 10, preservando gli interventi manuali. Scade alla chiusura della finestra.
+
 ## 3. Attese con un tempo
 | Cosa | Dove | Quando si guarda |
 |---|---|---|
