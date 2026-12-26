@@ -1,6 +1,6 @@
 # Ironhaven · Inventario e mappa
 
-**Aggiornato al [Morning del 26 dicembre](../registri/2026-12-26_06.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
+**Aggiornato al [Noon del 26 dicembre](../registri/2026-12-26_10.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
 
 Questa è la versione operativa del documento 12. Il [documento 05 originale](../fonti/05.md) conserva la situazione del Morning del 23. Le informazioni datate restano riferimenti storici. Controllare le schede e le cronache successive prima di assegnare un lavoro.
 
@@ -173,6 +173,13 @@ Grande caverna dentro un vulcano, zona **Volcanic Mouth**, angolo sud-est (🎭 
 - I **pezzi della nave** vanno tutti a Baldrik (a gruppi, nei turni di sonno): `13b` e `23`, paragrafo 7.
 
 ## 3. Scorte
+
+**[Noon del 26 dicembre](../registri/2026-12-26_10.md)**
+
+- **Banco di precisione** · Attrezzatura provata da Baldrik al tornio con campione conforme lasciato al banco. Iris ha custodito il nuovo lotto conforme con i sedici precedenti nel Gear. Resa nuova non specificata. I due scarti restano a parte nella scatola. Lollino ha preparato altri grezzi. Barre di acciaio da utensili prodotte alle forge elettriche da Durin e Fabbro con Drogath, riposte per grado. Grado migliore riservato. Forno grande spento.
+- **Carico di gioco** · Gromm ha scaricato un Brak pieno al laboratorio con Nyx e Varrik. Nymeris ha preparato la postazione e sistemato i corredi medici comuni, riserva di Varrik sigillata. Julia ha portato cinque giare nuove al deposito e riposto il materiale trattato in giare asciutte distinte. Quantità effettiva non narrata. Pemmican in delega a Kacia, esito aperto.
+- **Brak** · Due piastrelle lasciate sulla promenade fuori dalla corsia prima del carico, quattro pietre montate e Brak scarico dopo la consegna. Quattro piastrelle di Baldrik ancora nel Gear. La fonte resta sigillata e spenta sul Brak II con Baldrik.
+
 
 **[Morning del 26 dicembre](../registri/2026-12-26_06.md)**
 
