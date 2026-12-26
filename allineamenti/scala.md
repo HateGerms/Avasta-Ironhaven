@@ -57,7 +57,7 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 
 La valvola ausiliaria è riconosciuta. Lo schema è già nel Gear, ma le due letture della [Midnight](../registri/2026-12-25_22.md) e del [Morning](../registri/2026-12-26_06.md) hanno lasciato fuori dal racconto fluido e sigle. Cercare una dimostrazione osservabile. Vera e Aeryth danno precedenza a [Drone163 e alla scorta](decisioni.md#contatto-con-drone163). Se impegnate, Baldrik prosegue con il manuale e le prove indipendenti possibili a fonte spenta. Riunire nello stesso turno i lavori compatibili.
 
-Usare i [componenti nel Gear di Baldrik](artefatti.md) solo dopo averne verificato la compatibilità. Le [lezioni di Roger](../fonti/06.md#L58-L62) documentano le funzioni dei pezzi e la ricarica delle celle. L'applicazione alla fonte primaria resta da dimostrare. Collegamenti solo dall'esterno. Per aprire la fonte serve il sì esplicito di Davide.
+Usare i [componenti nel Gear di Baldrik](artefatti.md) solo dopo averne verificato la compatibilità. Le [lezioni di Roger](../fonti/06.md#L58-L62) documentano le funzioni dei pezzi e la ricarica delle celle. L'applicazione alla fonte primaria resta da dimostrare. Collegamenti solo dall'esterno. Per [prudenza](decisioni.md#apertura-della-fonte-per-prudenza), prima di aprire la fonte serve il sì esplicito di Davide.
 
 ### Primo lavoro del 25 dicembre
 

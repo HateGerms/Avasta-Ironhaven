@@ -31,7 +31,7 @@ Davide ha chiesto di salvare subito su GitHub e verificare ogni decisione, prefe
 
 Questa delega sostituisce l’attesa di una risposta per le decisioni operative. Resta a Davide ciò che ha riservato espressamente. Rispettare pause, progetti sospesi, limiti di accesso e interventi manuali. Se mancano dati o verifiche obbligatorie, resta un conflitto concreto o serve un permesso riservato, avvisarlo subito, fermare solo le azioni coinvolte e proseguire le altre. In pericolo immediato difendere la squadra e la casa come già previsto.
 
-**Prima accensione della fonte primaria sul Brak II.** Davide autorizza a decidere anche in sua assenza. Avvisarlo qui prima della prova e procedere al turno adatto se sono soddisfatte le condizioni del [passo 20](scala.md#passo-20-sul-brak-ii), senza attenderne la risposta. Superato il requisito della sua presenza. L’apertura della fonte richiede ancora il suo assenso.
+**Prima accensione della fonte primaria sul Brak II.** Davide autorizza a decidere anche in sua assenza. Avvisarlo qui prima della prova e procedere al turno adatto se sono soddisfatte le condizioni del [passo 20](scala.md#passo-20-sul-brak-ii), senza attenderne la risposta. Superato il requisito della sua presenza. L’apertura della fonte richiede ancora il suo assenso, come [prudenza](#apertura-della-fonte-per-prudenza) e non come suo ordine.
 
 ## Progetti tecnologici e ritmo di Avasta
 
@@ -117,7 +117,7 @@ Criteri: niente turni interi per trasporti, pulizie, viveri, bende o letture di 
 
 **26 dicembre 2026 · Davide, Dublino.** «Ok, salva il piano su GitHub e procedi col passo 20 appena Baldrik ha finito il lavoro sui sabot.»
 
-Dal resoconto del Noon verificare a ogni giro l'esito dell'[incarico di Baldrik](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Appena conclusa la sua parte, assegnargli la fonte del Brak II nel primo turno utile secondo il [piano approvato](scala.md#passo-20-sul-brak-ii). Iris può proseguire il lotto in parallelo. Vera traduce lo schema con Baldrik quando lo consente la [missione Drone163](#contatto-con-drone163), con Aeryth sempre di scorta alle visite. Restano validi l'[avviso in chat prima di accendere](#autonomia-in-assenza-di-davide) e il sì esplicito di Davide per aprire la fonte.
+Dal resoconto del Noon verificare a ogni giro l'esito dell'[incarico di Baldrik](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Appena conclusa la sua parte, assegnargli la fonte del Brak II nel primo turno utile secondo il [piano approvato](scala.md#passo-20-sul-brak-ii). Iris può proseguire il lotto in parallelo. Vera traduce lo schema con Baldrik quando lo consente la [missione Drone163](#contatto-con-drone163), con Aeryth sempre di scorta alle visite. Restano validi l'[avviso in chat prima di accendere](#autonomia-in-assenza-di-davide) e, per [prudenza](#apertura-della-fonte-per-prudenza), il sì esplicito di Davide per aprire la fonte.
 
 ## Piano dal Noon del 26 al Pre-dawn del 27
 
@@ -164,3 +164,7 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 ## Consultazione di Claude solo su richiesta
 
 **26 dicembre 2026 · Davide, Dublino.** «Si ma non serve che ti consulti con Claude.» Sospesa l’automazione «Ironhaven · Chat con Claude». ChatGPT gestisce i turni e svolge la revisione critica in autonomia, senza controllare la chat di Claude, scrivergli o aspettare un suo parere. Solo Davide può chiedere una consultazione per un caso specifico. Una richiesta singola non riattiva i controlli periodici. Restano invariati gli orari dei turni e l’incarico separato di Claude sulle pull request.
+
+## Apertura della fonte per prudenza
+
+**26 dicembre 2026 · Davide, Dublino, 16:14.** «No beh puoi scrivere che è una prudenza.» Il sì di Davide prima di aprire la fonte primaria non viene da un suo ordine. È una cautela scritta da Claude la sera del 23 dicembre nel documento della fonte ([fonti/07.md](../fonti/07.md), sezione 6, riga segnata 💡: «niente si apre senza il sì di Davide»), poi ripresa nelle voci del 24 e del 25 come se fosse sua. Resta valida come prudenza: prima di aprire la fonte chiedere a Davide. Non cambia l’[accensione](#autonomia-in-assenza-di-davide) dopo i controlli con avviso in chat. I rischi grossi restano comunque decisioni di Davide.
