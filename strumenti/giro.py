@@ -1,14 +1,14 @@
 """Confronta le caselle lette dal sito. Nessun accesso di rete o invio autonomo."""
 from copy import deepcopy
 from datetime import datetime, timedelta
-from hashlib import sha1
+from hashlib import sha1, sha256
 import json
 import re
 from zoneinfo import ZoneInfo
 
 import mandato as controllo_mandato
 import scala
-from strategie import valida, verifica_critica
+from strategie import valida, verifica_critica, verifica_confronti, verifica_lavori
 from gear import confronta, impronte, verifica_ripresa
 from check import ORDINE, TURNI, MARGINE, check, espandi
 
@@ -17,6 +17,7 @@ ORE = (2, 6, 10, 14, 18, 22)
 FORMATO = "%Y-%m-%d_%H"
 # Chiave del turno risolto a Dublino. I piani precedenti restano immutati.
 CRITICA_DA = "2026-12-26_10"
+RIESAME_DA = "2026-12-26_14"
 
 
 class Conflitto(ValueError):
@@ -233,6 +234,38 @@ def _riserva_nostra(riserva, n):
     return riserva["prima"][n][1] == ""
 
 
+def _impronta_bozza(turno, prima, dopo, strategie, mandato):
+    # La squadra va rivalutata nel suo insieme anche se cambia un solo incarico.
+    dati = json.dumps([turno, prima, dopo, strategie, mandato], sort_keys=True, ensure_ascii=False)
+    return sha256(dati.encode("utf-8")).hexdigest()
+
+
+def apri_revisione(turno, prima, blocchi, mandato):
+    """Concludere la stesura prima di compilare confronti e sintesi. Nessun invio."""
+    destinazioni = obiettivi(turno)
+    _griglia(prima)
+    if not isinstance(blocchi, list) or len(blocchi) != len(destinazioni):
+        raise ValueError("Occorre una bozza per ogni destinazione")
+    dopo, strategie = deepcopy(prima), {}
+    for i, (dest, b) in enumerate(zip(destinazioni, blocchi)):
+        if "critica" in b:
+            raise ValueError(f"{dest}: aprire il riesame prima di scrivere la sintesi critica")
+        testi = espandi(b["testi"])
+        invariati = {n for n in ORDINE if testi[n] == prima[n][i]}
+        strategie[dest] = valida(b, invariati=invariati)
+        for n in ORDINE:
+            dopo[n][i] = testi[n]
+    verifica_lavori(destinazioni, prima, dopo, strategie, mandato)
+    return dict(bozza=_impronta_bozza(turno, prima, dopo, strategie, mandato),
+                confronti={dest: {n: dict(alternativa="", motivo="") for n in ORDINE}
+                           for dest in destinazioni})
+
+
+def _riesame_dovuto(turno, rettifica):
+    # Il piano Noon è già immutabile. Un'eventuale nuova rettifica è distinta.
+    return turno >= RIESAME_DA or (turno == CRITICA_DA and rettifica)
+
+
 def _verifica(p, *, nuovo=False):
     if p.get("versione") not in (1, 2, 3, 4) or p["destinazioni"] != obiettivi(p["turno"]):
         raise ValueError("Piano o destinazioni non validi")
@@ -243,10 +276,19 @@ def _verifica(p, *, nuovo=False):
             raise ValueError("Revisione strategica incompleta nel piano")
     elif "strategie" in p:
         raise ValueError("Versione del piano non coerente con le strategie")
+    riesame = _riesame_dovuto(p["turno"], "rettifica" in p) or "riesame" in p
     if p["turno"] >= CRITICA_DA or "critica" in p:
-        verifica_critica(p.get("critica"), p["destinazioni"])
+        verifica_critica(p.get("critica"), p["destinazioni"], riesame=riesame)
     for chiave in ("prima", "dopo"):
         _griglia(p[chiave])
+    if riesame:
+        r = p.get("riesame")
+        if not isinstance(r, dict) or set(r) != {"bozza", "confronti"}:
+            raise ValueError("Riesame separato mancante, usare apri_revisione sulla bozza completa")
+        if r["bozza"] != _impronta_bozza(p["turno"], p["prima"], p["dopo"], p["strategie"], p["mandato"]):
+            raise ValueError("Bozza cambiata, ripetere il riesame degli undici")
+        verifica_confronti(r["confronti"], p["destinazioni"], p["dopo"])
+        verifica_lavori(p["destinazioni"], p["prima"], p["dopo"], p["strategie"], p["mandato"])
     if p["versione"] >= 3:
         controllo_mandato.verifica(p, nuovo=nuovo)
     elif "mandato" in p:
@@ -277,7 +319,7 @@ def _verifica(p, *, nuovo=False):
 
 
 def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riserva=None, riletti=None,
-         rettifica=None, precedenti=None):
+         rettifica=None, precedenti=None, riesame=None):
     """Riserva dopo il Pre-dawn oppure rettifica esplicita di un piano già verificato."""
     if (rettifica is None) != (precedenti is None) or (rettifica is not None and riserva is not None):
         raise Conflitto("Separare riesame della riserva e rettifica con provenienza")
@@ -314,6 +356,8 @@ def crea(turno, prima, blocchi, dove, lettura, rilettura, *, mandato=None, riser
              dopo=dopo, verificati=[], gear=impronte(gear))
     if turno >= CRITICA_DA:
         p["critica"] = {dest: deepcopy(b.get("critica")) for dest, b in zip(destinazioni, blocchi)}
+    if _riesame_dovuto(turno, rettifica is not None) or riesame is not None:
+        p["riesame"] = deepcopy(riesame)
     if rettifica is not None:
         p["rettifica"] = deepcopy(rettifica)
     _verifica(p, nuovo=True)

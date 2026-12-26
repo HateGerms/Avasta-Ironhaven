@@ -9,7 +9,7 @@ from supporto_scala import prepara_scala, letti
 from mandato import assegna, obbligatorie, obiettivi as voci, raccogli
 
 from check import CASA, ORDINE
-from giro import crea, obiettivi, ricarica
+from giro import apri_revisione, crea, obiettivi, ricarica
 from strategie import indice, integra, prepara, valida
 
 
@@ -59,6 +59,71 @@ class Strategie(unittest.TestCase):
         self.assertIn("I14", fonti["Julia"]["produzione"])
         self.assertIn("E40", indice()["esplorazione"])
         self.assertIn("scala", indice()["tecnologia"])
+
+    def riesame(self):
+        return apri_revisione(self.turno, self.orig, [self.b], self.mandato)
+
+    def test_riordino_anche_con_delega_e_ripiego(self):
+        self.testi["Aeryth"] = ("Through the speaking tube have Arzazi twist dry cord at his gate post. "
+                                "At the bench set the existing insulated copper leads apart in matched pairs "
+                                "if they are ready, otherwise sort the ceramic spacers into matched sets.")
+        with self.assertRaises(ValueError) as err:
+            self.riesame()
+        self.assertIn("Aeryth: solo riordino", str(err.exception))
+        self.assertIn("Aeryth: ripiego", str(err.exception))
+        self.testi["Aeryth"] = "At the upper forge terrace sort the test leads by size."
+        with self.assertRaisesRegex(ValueError, "solo riordino"):
+            self.riesame()
+
+    def test_ripiego_valutato_separatamente(self):
+        for ripiego in ("prepare hardwood winding reels and set them beside the bench for the next run",
+                        "wait at the table", "sort the spare tools", "clean the workbench"):
+            self.testi["Julia"] = f"If ready stock is available draw copper wire, otherwise {ripiego}."
+            with self.subTest(ripiego=ripiego), self.assertRaisesRegex(ValueError, "Julia: ripiego"):
+                self.riesame()
+        self.testi["Julia"] = "If stock is ready draw wire. If it is late sort the tools."
+        self.s["Julia"].update(attivita=["attesa"], prova="stock is ready", ripiego="sort the tools")
+        with self.assertRaisesRegex(ValueError, "Julia: ripiego"):
+            self.riesame()
+
+    def test_risultato_con_faccenda_o_sonno_e_ripiego_produttivo(self):
+        self.testi["Aeryth"] = "Sort the spacers by size. Assemble the insulated switch and test it."
+        self.testi["Julia"] = "If ready stock is available draw wire, otherwise cut and test two new reels."
+        self.testi["Nymeris"] = "Put away your tools and sleep until dawn."
+        self.testi["Vera"] = "Have Kacia sort the fruit while you assemble the new shelves and sort the pegs."
+        self.testi["Drogath"] = "Haul the new bricks and stack each sort on its own rack."
+        self.testi["Gromm"] = "Carry the new coolant trough and fit its new supports."
+        self.riesame()
+
+    def test_sostegni_rinforzati_e_ripetizione_con_nuovo_fatto(self):
+        self.testi["Varrik"] = "At the dry trough guide Gromm in seating the reinforced supports."
+        self.testi["Gromm"] = "Steady the empty trough and seat the supports on the pad."
+        self.testi["Iris"] = "Repeat the already completed assembly."
+        for n in ("Varrik", "Gromm", "Iris"):
+            self.s[n]["ripresa"] = "N01"
+        self.mandato["fonti"]["N01"] = "Iris reports a cracked joint in the assembly."
+        with self.assertRaises(ValueError) as err:
+            self.riesame()
+        for n in ("Varrik", "Gromm"):
+            self.assertIn(f"{n}: sostegni", str(err.exception))
+            self.s[n]["ripresa"] = "N02"
+        del self.s["Iris"]["ripresa"]
+        self.mandato["fonti"]["N02"] = "Varrik reports that the zinc trough has shifted."
+        with self.assertRaisesRegex(ValueError, "Iris: lavoro già documentato"):
+            self.riesame()
+        self.s["Iris"]["ripresa"] = "N01"
+        self.riesame()
+
+    def test_testo_preservato_e_testo_comune(self):
+        t = "Sort the spare tools by size."
+        self.testi["Nyx"] = t
+        self.orig["Nyx"][0] = t
+        self.riesame()
+        del self.testi["Nyx"], self.testi["Aeryth"]
+        self.testi["Nyx+Aeryth"] = t
+        with self.assertRaisesRegex(ValueError, "Aeryth: solo riordino") as err:
+            self.riesame()
+        self.assertNotIn("Nyx", str(err.exception))
 
     def test_oro_e_platino_in_un_rilievo(self):
         piano = self.piano()

@@ -64,7 +64,12 @@ def _lista(valore):
 CAMPI_CRITICA = ("squadra", "dipendenze", "deleghe", "ostacolo", "richiami", "alternativa", "esito")
 
 
-def verifica_critica(critiche, destinazioni):
+def _generica(testo):
+    return bool(re.fullmatch(r"(?:va bene|tutto ok|nessun (?:rilievo|problema)|nessuna alternativa|"
+                             r"nessuna criticità|come sopra|da verificare|nessun cambiamento)(?: \w+){0,2}", testo))
+
+
+def verifica_critica(critiche, destinazioni, *, riesame=False):
     """Controlla la documentazione della revisione. Il gestore valuta fatti e scelte."""
     if not isinstance(critiche, dict) or set(critiche) != set(destinazioni):
         raise ValueError("Revisione critica richiesta per ogni destinazione del piano")
@@ -77,8 +82,9 @@ def verifica_critica(critiche, destinazioni):
         for campo in CAMPI_CRITICA:
             valore = note[campo]
             testo = " ".join(re.findall(r"\w+", valore.casefold())) if isinstance(valore, str) else ""
-            if (not _nota(testo) or " " not in testo
-                    or testo in {"n a", "tutto ok", "come sopra", "da verificare", "nessun problema"}):
+            if (not _nota(testo) or " " not in testo or testo == "n a"
+                    or (riesame and _generica(testo))
+                    or testo in {"tutto ok", "come sopra", "da verificare", "nessun problema"}):
                 raise ValueError(f"{dest}: motivare la revisione critica nel campo {campo}")
             if testo in normalizzate:
                 raise ValueError(f"{dest}: nota duplicata nella revisione critica per {campo}")
@@ -86,6 +92,117 @@ def verifica_critica(critiche, destinazioni):
         if tuple(normalizzate) in viste:
             raise ValueError(f"{dest}: valutare separatamente Pre-dawn e Morning nella revisione critica")
         viste.add(tuple(normalizzate))
+
+
+def _parole(testo):
+    return " ".join(re.findall(r"[^\W\d_]+", testo.casefold()))
+
+
+def verifica_confronti(confronti, destinazioni, dopo):
+    """Un confronto per persona anche per i testi comuni e le caselle da conservare."""
+    if not isinstance(confronti, dict) or set(confronti) != set(destinazioni):
+        raise ValueError("Riesame richiesto per ogni destinazione")
+    precedenti = set()
+    for i, dest in enumerate(destinazioni):
+        gruppo = confronti[dest]
+        if not isinstance(gruppo, dict) or set(gruppo) != set(ORDINE):
+            raise ValueError(f"{dest}: servono i confronti degli undici")
+        viste = set()
+        for nome in ORDINE:
+            r = gruppo[nome]
+            if not isinstance(r, dict) or set(r) != {"alternativa", "motivo"}:
+                raise ValueError(f"{dest} {nome}: indicare alternativa e motivo della scelta")
+            for campo, valore in r.items():
+                testo = _parole(valore) if isinstance(valore, str) else ""
+                if not _nota(testo) or len(set(testo.split())) < 3 or _generica(testo):
+                    raise ValueError(f"{dest} {nome}: precisare {campo} nel confronto")
+            alternativa, motivo = _parole(r["alternativa"]), _parole(r["motivo"])
+            if not isinstance(dopo[nome][i], str):
+                raise ValueError(f"{dest} {nome}: manca il testo da confrontare")
+            if alternativa in (motivo, _parole(dopo[nome][i])):
+                raise ValueError(f"{dest} {nome}: descrivere una scelta diversa e il suo costo")
+            coppia = tuple(re.sub(r"\b" + nome.casefold() + r"\b", "*", s) for s in (alternativa, motivo))
+            if coppia in viste:
+                raise ValueError(f"{dest} {nome}: confronto duplicato, valutare il contributo individuale")
+            viste.add(coppia)
+        if frozenset(viste) in precedenti:
+            raise ValueError(f"{dest}: ripetere i confronti per la seconda destinazione")
+        precedenti.add(frozenset(viste))
+
+
+# Segnali circoscritti. Una faccenda accessoria o una delega non identificano
+# il risultato personale. Evitare di classificare automaticamente i casi dubbi.
+_RIORDINO = re.compile(r"\b(?:(?<!each )sort|tidy|organize|organise|reorder|rearrange|straighten|"
+                       r"put away|set [^.!?]{1,60} apart|arrange [^.!?]{1,55} by (?:size|type|grade))\b")
+_RIPIEGO = re.compile(r"\b(?:wait|stand by|do nothing|stay idle|pass the time|tidy up|sweep|"
+                      r"(?:count|check) (?:the )?(?:stock|inventory)|clean (?:your |the )?(?:work)?bench|"
+                      r"prepare (?:the |spare |hardwood |wooden |winding )*(?:reels|spools))\b")
+_AZIONE = re.compile(r"\b(?:make|build|cut|shape|forge(?! terrace)|cast|produce|craft|weave|spin|draw|pull|"
+                     r"finish|fill|pack into|assemble|connect|wire up|fit|install|mount|repair|restore|"
+                     r"replace|wind|solder|insulate|test(?! (?:leads|cables|bench))|calibrate|prove|measure|"
+                     r"extract|gather|mine|harvest|teach|translate|escort|guard|patrol|protect|treat|heal|"
+                     r"sleep|rest(?! of)|travel|scout|hunt|deliver|sew|stitch|bake|brew|smelt|drive|train)\b")
+_DELEGA = re.compile(r"\b(?:have|tell|ask|send|order) (?:kacia|aron|arzazi|fabbro|lollino)\b"
+                     r"[^.!?]*?(?=[.!?]|$|\bwhile you\b|, then\b)")
+
+
+def _gia_fatto(testo):
+    # Inventario, vasca dello zinco, Afternoon 24. Non inferire che sia la vasca
+    # della fonte. Un intervento nuovo deve avere un riscontro nel mandato.
+    vasca = (re.search(r"\b(?:dry|empty|zinc) (?:trough|vat)\b", testo)
+             and re.search(r"\b(?:seat|seating|reseat|level|reinforce|reinforcing)\b", testo)
+             and re.search(r"\bsupports?\b", testo))
+    ripetizione = re.search(r"\b(?:redo|repeat|rebuild|remake|reassemble|recheck|refit)\b"
+                            r"[^.!?]{0,60}\b(?:already (?:finished|completed|installed|tested|reinforced)|"
+                            r"previously completed)\b", testo)
+    if vasca:
+        return "sostegni della vasca"
+    if ripetizione:
+        return "lavoro già documentato"
+
+
+def _problemi(testo, scheda, fonti):
+    t = testo.casefold()
+    fatto = _gia_fatto(t)
+    if fatto:
+        fonte = scheda.get("ripresa")
+        estratto = fonti.get(fonte, "") if isinstance(fonte, str) and re.fullmatch(r"[NR]\d{2,}", fonte) else ""
+        if not isinstance(estratto, str) or not estratto.strip() or (fatto == "sostegni della vasca" and not re.search(
+                r"\b(?:vasca|vasche|trough|tank|vat|sostegn[oi]|supports?)\b", estratto, re.I)):
+            yield f"{fatto}, indicare in ripresa il nuovo fatto N o la richiesta R pertinente"
+    rami = re.split(r"\b(?:otherwise|or else|if not|failing that),?\s+", t)
+    if len(rami) == 1 and "attesa" in scheda["attivita"]:
+        # E17 può avere una formulazione diversa da «otherwise».
+        frase = scheda.get("ripiego")
+        if not _nota(frase):
+            raise ValueError("Ripiego E17 mancante")
+        frase = frase.casefold().strip()
+        punto = t.rfind(frase)
+        if punto < 1:
+            raise ValueError("Ripiego E17 assente dopo la condizione")
+        rami = [t[:punto], t[punto:]]
+    for i, ramo in enumerate(rami):
+        lavoro = _DELEGA.sub("", ramo)
+        if _AZIONE.search(lavoro):
+            continue
+        if _RIORDINO.search(lavoro) or (i and _RIPIEGO.search(lavoro)):
+            yield "ripiego senza risultato" if i else "solo riordino come lavoro principale"
+
+
+def verifica_lavori(destinazioni, prima, dopo, strategie, mandato):
+    """Controllare entrambi i rami dei nuovi testi. Mai bloccare una casella preservata."""
+    if not isinstance(mandato, dict) or not isinstance(mandato.get("fonti"), dict):
+        raise ValueError("Serve il mandato con le fonti per il riesame")
+    errori = []
+    for i, dest in enumerate(destinazioni):
+        for nome in ORDINE:
+            t = dopo[nome][i]
+            if t == prima[nome][i]:
+                continue
+            for problema in _problemi(t, strategie[dest][nome], mandato["fonti"]):
+                errori.append(f"{dest} {nome}: {problema}")
+    if errori:
+        raise ValueError("\n".join(errori))
 
 
 def _obiettivi(nome, r):

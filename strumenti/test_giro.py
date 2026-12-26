@@ -11,7 +11,7 @@ from supporto_scala import prepara_scala, letti
 from mandato import assegna, raccogli
 
 from check import CASA, ORDINE, TURNI, check, espandi, stampa
-from giro import (avanzamento, ricarica, registra_vuota, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
+from giro import (apri_revisione, avanzamento, ricarica, registra_vuota, DUBLINO, Conflitto, concluso, conferma, crea, leggi, obiettivi,
                   prossima, riprendi)
 
 
@@ -72,6 +72,100 @@ class TestAvasta(unittest.TestCase):
             "esito": "Confermo i due lavori paralleli per avere la frutta pronta.",
         }
 
+    @staticmethod
+    def riesame(t, prima, blocchi, mandato):
+        bozza = [{k: v for k, v in b.items() if k != "critica"} for b in blocchi]
+        r = apri_revisione(t, prima, bozza, mandato)
+        beni = "mele pere arance noci pane sale farina uova latte patate cipolle".split()
+        for i, gruppo in enumerate(r["confronti"].values()):
+            for nome, bene in zip(ORDINE, beni):
+                gruppo[nome] = dict(alternativa=f"Portare le ceste di {bene} alla cucina",
+                                    motivo="Manca il ripiano in dispensa" if i == 0 else "La cucina ha ancora frutta")
+        return r
+
+    def test_riesame_completo_prima_di_approvare(self):
+        t = "2026-12-26_14"
+        prepara_scala(self, t)
+        b = self.blocco(self.testi)
+        r = self.riesame(t, self.orig, [b], self.mandato)
+        b["critica"] = self.critica()
+        def piano(riesame):
+            return crea(t, self.orig, [b], self.zone, *self.letture(t), mandato=self.mandato,
+                        riletti=letti(), riesame=riesame)
+        with self.assertRaisesRegex(ValueError, "prima di scrivere"):
+            apri_revisione(t, self.orig, [b], self.mandato)
+        with self.assertRaisesRegex(ValueError, "Riesame separato"):
+            piano(None)
+        for formula in ("va bene 0", "nessun rilievo squadra"):
+            b["critica"]["squadra"] = formula
+            with self.assertRaisesRegex(ValueError, "critica"):
+                piano(r)
+        b["critica"] = self.critica()
+        p = piano(r)
+        for nome in ORDINE:
+            incompleto = deepcopy(r)
+            del incompleto["confronti"]["2026-12-26_18"][nome]
+            with self.subTest(nome=nome), self.assertRaisesRegex(ValueError, "undici"):
+                piano(incompleto)
+        gruppo = r["confronti"]["2026-12-26_18"]
+        gruppo["Julia"] = gruppo["Iris"]
+        with self.assertRaisesRegex(ValueError, "duplicato"):
+            piano(r)
+        gruppo["Julia"] = dict(alternativa="Va bene anche così", motivo="Buona scelta di lavoro")
+        with self.assertRaisesRegex(ValueError, "alternativa"):
+            piano(r)
+        # Le modifiche in memoria non cambiano la copia salvata.
+        self.assertNotEqual(p["riesame"], r)
+        b["testi"]["Nyx"] += " Keep the door clear."
+        with self.assertRaisesRegex(ValueError, "Bozza cambiata"):
+            piano(p["riesame"])
+
+    def test_riesame_rifiuta_riordino_anche_con_note_complete(self):
+        t = "2026-12-26_14"
+        prepara_scala(self, t)
+        self.testi["Aeryth"] = "Sort as many ceramic spacers as you can by size. Lay out the matched sets on the shelf."
+        b = self.blocco(self.testi)
+        # Simula una bozza arrivata da una copia priva del controllo sul lavoro.
+        with patch("giro.verifica_lavori"):
+            r = self.riesame(t, self.orig, [b], self.mandato)
+            b["critica"] = self.critica()
+            p = crea(t, self.orig, [b], self.zone, *self.letture(t), mandato=self.mandato,
+                     riletti=letti(), riesame=r)
+        with self.assertRaisesRegex(ValueError, "Aeryth: solo riordino"):
+            crea(t, self.orig, [b], self.zone, *self.letture(t), mandato=self.mandato,
+                 riletti=letti(), riesame=r)
+        with self.assertRaisesRegex(ValueError, "Aeryth: solo riordino"):
+            ricarica(p, "1"*40, None, letture=self.letture(t))
+        with self.assertRaisesRegex(ValueError, "Aeryth: solo riordino"):
+            prossima(p, "Vera", self.orig["Vera"], t, ora=self.ora.replace(day=26, hour=14))
+
+    def test_riesame_in_ripresa_e_prima_della_scrittura(self):
+        t = "2026-12-26_14"
+        prepara_scala(self, t)
+        b = self.blocco(self.testi)
+        r = self.riesame(t, self.orig, [b], self.mandato)
+        b["critica"] = self.critica()
+        p = crea(t, self.orig, [b], self.zone, *self.letture(t), mandato=self.mandato,
+                 riletti=letti(), riesame=r)
+        copia = ricarica(leggi(json.dumps(p)), "1"*40, None, letture=self.letture(t))
+        self.assertEqual(p, copia)
+        for campo in ("testi", "strategie", "mandato", "prima", "riesame"):
+            errato = deepcopy(copia)
+            if campo == "testi":
+                errato["dopo"]["Nyx"][0] += " Keep the door clear."
+            elif campo == "strategie":
+                errato["strategie"]["2026-12-26_18"]["Julia"]["scelta"] = "Una nuova strategia"
+            elif campo == "mandato":
+                errato["mandato"]["fonti"]["P"] = "Lavoro diverso"
+            elif campo == "prima":
+                errato["prima"]["Nyx"][0] = errato["dopo"]["Nyx"][0]
+            else:
+                del errato["riesame"]
+            with self.subTest(campo=campo), self.assertRaisesRegex(ValueError, "riesame|Riesame"):
+                ricarica(errato, "1"*40, None, letture=self.letture(t))
+            with self.subTest(campo=campo), self.assertRaisesRegex(ValueError, "riesame|Riesame"):
+                prossima(errato, "Vera", self.orig["Vera"], t, ora=self.ora.replace(day=26, hour=14))
+
     def test_critica_dal_giro_del_noon_non_dalla_destinazione(self):
         self.id = "2026-12-26_06"
         prepara_scala(self, self.id)
@@ -113,6 +207,8 @@ class TestAvasta(unittest.TestCase):
         critica = dict(self.critica(), esito="Solo Durin cambia frutta come richiesto, ceste già pronte.")
         rettifica = self.correggi(p, critica=critica)
         riletta = self.rileggi(rettifica, [self.coppia(p)])
+        self.assertNotIn("riesame", p)
+        self.assertEqual(set(riletta["riesame"]["confronti"][dest]), set(ORDINE))
         self.assertEqual(riletta["critica"][dest], critica)
         self.assertEqual(p["critica"][dest], self.critica())
         del copia["critica"]
@@ -132,8 +228,10 @@ class TestAvasta(unittest.TestCase):
                               alternativa="La squadra riposerebbe meno anticipando le consegne.",
                               esito="Solo Nyx riempie le ceste già disponibili.")
         m = assegna(raccogli([], []), dict(self.mandato["decisioni"], P=["Iris", 2, "fruit"]))
+        r = self.riesame(t, self.orig, [pre, morn], m)
         def piano_notte():
-            return crea(t, self.orig, [pre, morn], self.zone, *self.letture(t), mandato=m, riletti=letti())
+            return crea(t, self.orig, [pre, morn], self.zone, *self.letture(t), mandato=m,
+                        riletti=letti(), riesame=r)
         with self.assertRaisesRegex(ValueError, "2026-12-27_06.*critica"):
             piano_notte()
         morn["critica"] = deepcopy(pre["critica"])
@@ -141,6 +239,13 @@ class TestAvasta(unittest.TestCase):
             piano_notte()
         morn["critica"] = self.critica()
         self.assertEqual(piano_notte()["critica"], dict(zip(obiettivi(t), [pre["critica"], morn["critica"]])))
+        prima, seconda = obiettivi(t)
+        r["confronti"][seconda] = deepcopy(r["confronti"][prima])
+        with self.assertRaisesRegex(ValueError, "seconda destinazione"):
+            piano_notte()
+        del r["confronti"][seconda]
+        with self.assertRaisesRegex(ValueError, "ogni destinazione"):
+            piano_notte()
 
     def test_gundren_alleato_nominabile_senza_delega_o_casella(self):
         self.assertTrue(self.controlla())
@@ -492,8 +597,9 @@ class TestAvasta(unittest.TestCase):
         fonti = raccogli(["Modifica la consegna di prova"], [])
         m = assegna(fonti, dict(base["mandato"]["decisioni"], R01=["vincolo", "Solo i cambi indicati"]))
         t = base["turno"]
+        rsm = self.riesame(t, prima, blocchi, m) if critica else None
         return crea(t, prima, blocchi, self.zone, *self.letture(t), mandato=m,
-                    riletti=letti(), rettifica=r, precedenti=catena)
+                    riletti=letti(), rettifica=r, precedenti=catena, riesame=rsm)
 
     def rileggi(self, p, catena, stato=None, archivio=False):
         file = self.file_github(p)

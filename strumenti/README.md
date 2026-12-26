@@ -90,7 +90,21 @@ Dopo la stesura `crea` verifica le strategie prima del controllo ordinario. Se l
 
 [Davide, 26 dicembre 2026](../allineamenti/decisioni.md#revisione-critica-obbligatoria-a-ogni-giro) · Dal giro delle 10:35 di Dublino, chiave risolta `2026-12-26_10`, a ogni giro e per ogni destinazione. La prima verifica riguarda l’Afternoon del 26 in base ai resoconti del Noon. La regola resta attiva oltre il piano temporaneo.
 
-All’inizio confrontare gli esiti reali con le previsioni. Dopo la stesura, prima di `giro.crea`, rileggere insieme gli undici testi, le deleghe e gli impegni già presi. Confrontare la bozza con la migliore alternativa praticabile a parità di obiettivo, tempo, materiali e vincoli. Per ciascuno usare le note esistenti `scelta` e `riscontro` per motivare il contributo e il risultato osservabile. Includere chi riposa, chi è di scorta e chi ha già un ordine valido.
+**Dal giro delle 14:35 del 26 dicembre** (chiave risolta `2026-12-26_14`) e per ogni nuova rettifica, inclusa un’eventuale rettifica del Noon del 26, eseguire due fasi distinte. Il gestore attivo svolge entrambe. Il secondo parere resta solo su esplicita richiesta di Davide per il singolo caso.
+
+1. **Stesura.** Confrontare gli esiti reali con le previsioni. Preparare mandato, strategie e testi di tutti gli undici per le destinazioni previste. Lasciare fuori `critica`. Chiamare `riesame = giro.apri_revisione(turno, prima, blocchi, incarichi)`. La funzione controlla la bozza, ne registra l’impronta e restituisce i confronti vuoti. Nessuna casella viene scritta.
+2. **Critica.** Ripartire dai resoconti, inventario e decisioni. Leggere i testi insieme senza basarsi sulle giustificazioni appena scritte. Cercare un motivo concreto per bocciare ogni incarico. Togliendo mentalmente le faccende e il lavoro delegato, che cosa produrrà quella persona? Serve adesso? Chi può farlo meglio? Verificare anche il ripiego, i compiti già conclusi e il contributo di ciascun aiutante. Un oggetto con nome simile può appartenere a un altro impianto.
+
+Per ogni nome breve in `riesame["confronti"][destinazione]` completare `alternativa` (migliore impiego praticabile nello stesso tempo) e `motivo` (fatto decisivo, cosa si guadagna o si perde). Usare frasi brevi e specifiche. Esempio ipotetico in un piano di prova.
+
+```python
+riesame["confronti"][destinazione]["Nyx"] = {
+    "alternativa": "Tessere un altro tratto di mantello",
+    "motivo": "Il filato è esaurito, produrre matasse rimette in moto il telaio",
+}
+```
+
+Per chi riposa confrontare attività brevi compatibili col sonno. Per una scorta obbligatoria confrontare coperture ammesse. Se una casella è protetta motivare il vincolo e indicare la migliore alternativa consentita, anche per il prossimo turno utile. Rispettare i testi invariati. Ogni confronto deve essere individuale anche nei viaggi comuni. Alla Midnight compilare separatamente i due gruppi di undici. Se l’alternativa prevale, correggere e riesaminare. Solo dopo i confronti completare la sintesi di squadra.
 
 Per l’intera squadra inserire **una sola sintesi per destinazione** in `blocco["critica"]`, accanto a `strategie` e `testi`. Usare un dizionario con le sette chiavi della tabella. Per ciascuna scrivere una breve frase distinta e concreta. Il controllo respinge risposte di una parola, note duplicate e formule come «tutto ok». Se un problema è assente, citare il fatto che permette di escluderlo.
 
@@ -104,12 +118,13 @@ Per l’intera squadra inserire **una sola sintesi per destinazione** in `blocco
 | `alternativa` | Indicare almeno una diversa distribuzione o sequenza concreta e il suo effetto sulle priorità. Per un ordine da preservare valutare solo opzioni consentite. |
 | `esito` | Quale scelta si conferma o si corregge e perché? Indicare il vantaggio atteso o il vincolo decisivo. Non inventare una modifica se la bozza regge. |
 
-Risolvere i conflitti prima dell’approvazione. Aggiornare le assegnazioni interessate, il mandato, le strategie e i testi collegati, quindi ripetere la revisione e i controlli. Riportare nel registro una riga per destinazione con alternativa, esito e motivo. Le note restano fuori dalle caselle di gioco.
+Risolvere i conflitti prima dell’approvazione. Se cambiano mandato, letture iniziali delle caselle, strategie o testi, togliere le sintesi dalla bozza, riaprire il riesame e rifare confronti e controlli. Non copiare la valutazione precedente. Riportare nel registro una riga per destinazione con alternativa, esito e motivo. Le note restano fuori dalle caselle di gioco.
 
 - **Midnight** · Una revisione per il Pre-dawn e una distinta per il Morning. Alle 02:35 rivalutare il Morning sugli imprevisti effettivi e preservare la riserva valida.
 - **Rettifica** · Ripetere la revisione sull’insieme degli undici rispettando il perimetro autorizzato. Conservare i testi estranei alla modifica.
-- **Ripresa** · Rileggere `piano["critica"][destinazione]` e verificare che la scelta resti compatibile con le letture attuali. In caso di conflitto seguire la procedura di ripresa e proteggere le modifiche manuali. Mai rigenerare un piano avviato.
-- **Controllo automatico** · `giro.crea`, `ricarica` e `prossima` verificano presenza e struttura delle note. Se una revisione manca o è incompleta, completarla prima di approvare la bozza. Il gestore valuta il merito delle scelte. I piani anteriori alla decorrenza restano leggibili senza integrazioni retroattive.
+- **Ripresa** · Rileggere `piano["critica"][destinazione]` e, dalla nuova decorrenza, `piano["riesame"]["confronti"][destinazione]`. Verificare che la scelta resti compatibile con le letture attuali. In caso di conflitto seguire la procedura di ripresa e proteggere le modifiche manuali. Mai rigenerare un piano avviato.
+- **Controllo automatico** · `giro.crea`, `ricarica` e `prossima` controllano la corrispondenza della bozza, i confronti e le sette voci. I piani storici conservano i requisiti originari. Per i nuovi testi il controllo cerca riordini senza altro lavoro, ripieghi vuoti come l’attesa o i rocchetti lasciati per il futuro e ripetizioni riconoscibili, inclusi i sostegni della vasca già rinforzata. Verificare il motivo di ogni blocco. Un nuovo danno o una richiesta pertinente può giustificare la ripresa di un lavoro concluso. In quel caso citare in `strategie[nome]["ripresa"]` la relativa chiave N o R del mandato e motivarla nel confronto. Restano validi i blocchi della scala sui passi chiusi o bloccati. Una casella già presente e conservata identica non viene riscritta per effetto di questi controlli.
+- **Limiti** · Le verifiche riconoscono solo alcune formulazioni e non decidono se una fonte giustifica davvero un incarico. Valutare sempre il merito, inclusi i casi senza segnalazioni. Se il controllo interpreta male un ordine utile, precisare il risultato reale nel testo e ripetere la verifica.
 
 ### Prima di approvare il testo
 
@@ -145,10 +160,12 @@ Dalla cartella `strumenti`, usare le funzioni seguenti con i dati acquisiti. I n
 
 ```python
 import json
-from giro import leggi, crea, ricarica, prossima, conferma, avanzamento, concluso
+from giro import apri_revisione, leggi, crea, ricarica, prossima, conferma, avanzamento, concluso
 
+riesame = apri_revisione(turno, prima, blocchi, incarichi)
+# Compilare i confronti nel riesame e poi la sintesi critica in ciascun blocco.
 piano = crea(turno, prima, blocchi, dove, lettura, rilettura,
-             mandato=incarichi, riserva=riserva, riletti=riletti)
+             mandato=incarichi, riserva=riserva, riletti=riletti, riesame=riesame)
 testo_piano = json.dumps(piano, ensure_ascii=False, indent=2) + "\n"
 ```
 
@@ -188,8 +205,10 @@ testo_verifiche = json.dumps(avanzamento(p, sha_file_piano), ensure_ascii=False,
 ultimo, conferme = precedenti[-1]
 modifica = dict(piano=ultimo["sha"], verifiche=conferme["sha"],
                 direttiva=sha_decisione, richiesta=chiave_r, caselle=caselle)
+riesame = giro.apri_revisione(turno, prima, blocchi, incarichi)
+# Rifare i confronti e le sintesi rispettando le caselle protette.
 nuovo = giro.crea(turno, prima, blocchi, dove, lettura, rilettura,
-                  mandato=incarichi, riletti=riletti,
+                  mandato=incarichi, riletti=riletti, riesame=riesame,
                   rettifica=modifica, precedenti=precedenti)
 ```
 
