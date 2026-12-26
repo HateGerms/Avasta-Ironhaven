@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [26/12/26 · 02](../registri/2026-12-26_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [26/12/26 · 06](../registri/2026-12-26_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 27 macchinari registrati. 15 in rotazione, 12 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -11,9 +11,9 @@
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
 - **26/12 · Officina meccanica** · Trapano a colonna, Horizontal boring machine, Motorized grinding stand · con specialista
-- **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill, Bench shear · con specialista
+- **27/12 · Formatura dei metalli** · Motorized crank press, Older DC motor driven automated rolling mill, Motorized trip hammer · con specialista
 - **28/12 · Sollevamento sulla terrazza** · Geared capstan winch 8 a 1, Gantry crane · con specialista
-- **29/12 · Formatura dei metalli** · Motorized trip hammer, Screw press, Wire drawing bench · con specialista
+- **29/12 · Formatura dei metalli** · Screw press, Wire drawing bench, Bench shear · con specialista
 
 ## Macchinari segnalati come assenti
 
@@ -67,8 +67,8 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 02](../registri/2026-12-26_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Spento al Pre-dawn secondo Durin |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 02](../registri/2026-12-26_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Spento e chiuso durante raffreddamento delle sei giare, ripiano pulito |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Spento secondo Varrik |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 31/12/26 | Affiancato | Freddo, scaricato e spento da Varrik |
 
 ### Sollevamento sulla terrazza
 
@@ -85,8 +85,8 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 29/12/26 | Affiancato | Upper forge terrace |
-| [Bench shear](../fonti/05.md#L67) · cesoia | ? | — | 27/12/26 | Affiancato | Motore 5 |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 27/12/26 | Affiancato | Upper forge terrace |
+| [Bench shear](../fonti/05.md#L67) · cesoia | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 29/12/26 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 29/12/26 | Affiancato | Fabbro ha prolungato il cavo |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 10](../registri/2026-12-24_10.md) | — | 27/12/26 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 27/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |

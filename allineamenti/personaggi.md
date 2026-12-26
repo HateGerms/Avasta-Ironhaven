@@ -2,7 +2,9 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [Midnight del 25 dicembre](../registri/2026-12-25_22.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+**Ultimo turno verificato** · [Morning del 26 dicembre](../registri/2026-12-26_06.md) · Usare [08](../fonti/08.md#L25-L35) per razza, tratti e precedenti. Il ruolo attuale dipende dal riscontro più recente. Nessun incarico a chi è assente.
+
+**[Morning del 26 dicembre](../registri/2026-12-26_06.md)** · Tutti Healthy a Ironhaven. Vera e Aeryth in cucina dopo i preparativi, nessuna nuova visita a Drone163. Aeryth ha accudito Doghdba e Zippy. Arzazi alle sbarre, corda non confermata. Kacia ha prelevato le porzioni al Frost, Aron ha distanziato le pelli, Lollino ha curato la cesoia e Fabbro ha affiancato Durin per lo zinco. Nyx riposa in Room 3 come previsto. Gromm risulta nella cuccetta in Zone C benché Baldrik lo riporti al Brak. [Posizioni degli undici](../registri/2026-12-26_06.md#riscontri-e-discrepanze).
 
 **[Midnight del 25 dicembre](../registri/2026-12-25_22.md)** · Tutti Healthy. Vera e Aeryth a Zone D dopo il saluto senza risposta. Segnale Home confermato nel piano. Aron ha riferito sui due forni e ha ricevuto da Iris la riga personale. Kacia ha porzionato al Frost, Arzazi ha tenuto i cancelli e ritorto la corda. Lollino ha assistito Iris al banco, Fabbro ha lavorato allo zinco e allo smistamento con Durin.
 

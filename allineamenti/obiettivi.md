@@ -2,11 +2,13 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Ultimo turno verificato** · [2026-12-24_10](../registri/2026-12-24_10.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).
+**Ultimo turno verificato** · [Morning del 26 dicembre](../registri/2026-12-26_06.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).
+
+**Riscontro [Morning del 26 dicembre](../registri/2026-12-26_06.md)** · Sedici sabot conformi nel Gear di Iris, linea pronta. Riserva di polvere di gioco separata, quantità ancora ignota. Due piastrelle sul Brak, carico interno di Baldrik completo. Fonte del Brak II spenta e sigillata, funzione da chiarire. Vera e Aeryth hanno preparato la visita successiva. Aron ha ricevuto i cacciaviti e la riga. Due forni verificati su due alla Midnight, limite tre. Filato fine esaurito. [Attese](../attese.md).
 
 **Riscontro [Morning del 25 dicembre](../registri/2026-12-25_06.md)** · Tutti a Ironhaven. Casi e sabot custoditi da Iris. Culla disponibile, fonte spenta sulla promenade. Priorità al trasferimento del bottino del primo Brak a Baldrik e allo studio esterno della fonte. Alla lettura del Morning le consegne del Brak II erano ferme. Aron ha ricevuto il primo lotto di utensili e attende i due cacciaviti. Le scelte riservate e i progetti sospesi restano in attesa.
 
-**Davide, 25 dicembre 2026, Dublino, dopo il Noon.** Il Volt resta per ora a Varrik secondo Gear. Superato il blocco del Morning. Restano da consegnare le lamiere a Iris e il Brak II con la fonte primaria a Baldrik, escludendo il Volt e le quattro lampade. [Attese](../attese.md).
+**Davide, 25 dicembre 2026, Dublino, dopo il Noon.** Il Volt resta per ora a Varrik secondo Gear. Superato il blocco del Morning. Consegne concluse all’[Evening del 25](../registri/2026-12-25_18.md). Sei lamiere a Iris e Brak II con la fonte primaria a Baldrik. Volt e quattro lampade esclusi. [Attese](../attese.md).
 
 ## Priorità dopo il rientro
 
@@ -28,7 +30,7 @@ Sviluppare Ironhaven fino a rendere autonome raccolta, scavo, fusione ed esplora
 - 1 completato con la stazione di ricarica. Roger è partito.
 - **2 e 6 · Ripresa autorizzata da [Davide il 25 dicembre 2026, Dublino](decisioni.md#progetti-tecnologici-e-ritmo-di-avasta).** Il gestore incaricato, ChatGPT o Claude, guida lo sviluppo in tutti i rami con la squadra di Ironhaven e la [scala tecnologica](scala.md), senza attendere Roger. Per il **2** proseguire il catalogo dei pezzi della nave e degli artefatti, distinguendo le funzioni dimostrate da quelle da accertare. Per il **6** proseguire lo sviluppo del laboratorio secondo le necessità dei progetti. Per ogni nuovo progetto vale la [procedura delle schede](../strumenti/scala.md). [Proposta precedente, punto 4](../storico/00d-istruzioni-progetto-correzioni-22-dicembre.md).
 - 3 impiegare gli artefatti a casa, un uso nuovo alla volta. 4 ricaricare le celle, poi riprodurle. 5 prevenire le scorte a zero. Nuovo pemmican e fibra di bast arrivata, quantità da verificare. Vasca rivestita e seconda prova ad acqua riuscita al Noon del 24.
-- 7 sette e i due carri con Drone163 e la fonte sono a Volcanic Mouth, ancora fuori da Ironhaven. Nyx è a Cliffs Foot senza tracce di Reptile. Valgono le istruzioni attuali. Le precedenti fasi di esplorazione sono chiuse.
+- 7 Rientro concluso, Nyx e gli altri dieci sono a Ironhaven con i due carri. Drone163 è nella strong room presso Gate 2. Ricerca di Reptile e fasi di esplorazione precedenti chiuse.
 - **8–10 sospesi** per conferma di Davide del 25 dicembre 2026. Riprodurre i pezzi alieni, scegliere la macchina di punta e riprendere L.U.N.A. richiedono una nuova decisione di Davide. L'androide resta sospeso. I motori alieni restano riservati.
 
 ## Preparazione a lungo termine
