@@ -1,10 +1,12 @@
 # Ironhaven · Inventario e mappa
 
-**Aggiornato al [turno Afternoon del 26 dicembre](../registri/2026-12-26_14.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
+**Aggiornato al [turno Evening del 26 dicembre](../registri/2026-12-26_18.md)** · [Manutenzione di Aron](manutenzione.md) · [Scorte e Gear](../stato.md) · [Attese](../attese.md)
 
 Questa è la versione operativa del documento 12. Il [documento 05 originale](../fonti/05.md) conserva la situazione del Morning del 23. Le informazioni datate restano riferimenti storici. Controllare le schede e le cronache successive prima di assegnare un lavoro.
 
 **Manutenzione per postazioni.** Il [registro di Aron](manutenzione.md) seleziona solo i macchinari completi. I componenti e le dotazioni restano documentati qui. Ogni macchina conta una sola volta nel resoconto.
+
+**[Evening del 26 dicembre](../registri/2026-12-26_18.md)** · Nel Gear di Aeryth comando remoto con pulsante a ritorno e cavo marcato, provato a mano con capi isolati. Nel Gear di Varrik protezione in legno sagomata, Volt e lampade. Baldrik conserva schema annotato e Brak II con la fonte ancora chiusa e spenta. Sul banco di Aron cassetta provata dal manico, spazzola e oliatore. In terrazza grezzi dei ricambi da tornio già raffreddati. Iris conserva i lotti approvati senza un totale nuovo. Nel deposito un nuovo vaso sigillato della riserva di gioco, in laboratorio il secondo vaso etichettato e al telaio la stoffa estesa. Brak scarico e due piastrelle ancora fuori corsia da un turno precedente.
 
 **[Morning del 26 dicembre](../registri/2026-12-26_06.md)** · Quattro piastrelle nel Gear di Baldrik e due sul Brak di Gromm. Zaino e sacco pieni. Brak II con Baldrik, fonte chiusa e spenta. Un Volt e quattro lampade nel Gear di Varrik. [Custodia e carichi](artefatti.md).
 
