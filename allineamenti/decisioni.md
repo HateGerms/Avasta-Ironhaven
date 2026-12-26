@@ -148,3 +148,7 @@ Alla Midnight valutare separatamente Pre-dawn e Morning. Alle 02:35 conservare l
 ## Qualità di tutto il lotto
 
 **26 dicembre 2026 · Davide, Dublino, 13:50.** «Esatto. Allora applica e modifica.» Dalla rettifica dell’Afternoon del 26 e nei giri successivi, chiedere la massima qualità per ogni pezzo del lotto, con un riferimento positivo quando utile. Evitare di suggerire al narratore difetti, scarti o fasce di qualità e di chiedere di cercarli o separare i pezzi migliori. Se un difetto emerge spontaneamente, registrarlo e intervenire solo quando serve. I fatti già osservati restano nei registri e si richiamano negli ordini solo per un intervento necessario. Restano le prove funzionali, la sicurezza e le separazioni per materiali, destinazione e proprietà. Correggere le prime caselle interessate ancora aperte, preservando gli interventi manuali.
+
+## Visita di Thiggak e del suo gruppo
+
+**26 dicembre 2026 · Davide, Dublino, 13:52.** «Thiggak and his crew are visitind Ironhaven maybe they will be in for the upcoming turn. Che siano accolti e gli venga offerto cibo e un tour di Ironhaven.» All’arrivo accogliere Thiggak e il suo gruppo, offrire loro un pasto e accompagnarli in visita. La presenza è possibile già all’Afternoon del 26 e va verificata. Se la visita slitta, mantenere aperto il richiamo. Resta il riserbo sugli spazi e sulle attività riservate. Applicare insieme alla rettifica sulla qualità.
