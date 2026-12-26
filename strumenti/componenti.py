@@ -16,6 +16,10 @@ VISTA = "allineamenti/componenti.md"
 CAMPI = ("id", "chi", "gruppo", "nome")
 PER_SERA = {"Baldrik": 3, "Varrik": 1}  # due o tre per sera a Baldrik, senza elenchi; il Volt a Varrik
 TURNO = re.compile(r"^\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)$")
+# Nei blocchi passano solo lettere, numeri, spazi e . , ' ! ?: il trattino e le parentesi del Gear vanno tolti.
+# Il Volt si nomina sempre come dice la direttiva, coi suoi tre pezzi alieni.
+BLOCCO = {"volt": "the Volt, your portable alien power plant, with its sealed alien power cell block, "
+                  "power distribution control unit and stabilizer control unit"}
 ID = re.compile(r"^[a-z0-9_]+$")
 
 
@@ -82,6 +86,14 @@ def controlla_diario(cat, eventi):
         precedente = e["turno"]
 
 
+def nel_blocco(r):
+    """Il nome del Gear nella forma che i blocchi accettano."""
+    if r["id"] in BLOCCO:
+        return BLOCCO[r["id"]]
+    testo = re.sub(r"[^A-Za-z0-9 .,'!?]", " ", r["nome"].replace("-", " "))
+    return re.sub(r"\s+", " ", testo).strip(" ,.")
+
+
 def stato(cat, eventi):
     ultimo = {r["id"]: (None, "") for r in cat}
     for e in eventi:
@@ -118,6 +130,9 @@ def vista(cat, eventi):
         "**Prossimo Pre-dawn** · " + " · ".join(
             f"{chi}: " + "; ".join(f"«{r['nome']}»" for r in prossimi(cat, eventi, chi)) for chi in PER_SERA),
         "",
+        "**Nei blocchi** · " + " · ".join(
+            f"{chi}: " + "; ".join(nel_blocco(r) for r in prossimi(cat, eventi, chi)) for chi in PER_SERA),
+        "",
         "| Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |",
         "|---|---|---|---|---|",
     ]
@@ -148,7 +163,7 @@ def aggiorna(radice=RADICE, evento=None, controlla=False):
             with open(radice / DIARIO, "a", encoding="utf-8") as f:
                 f.write(json.dumps(evento, ensure_ascii=False, sort_keys=True) + "\n")
         (radice / VISTA).write_text(testo, encoding="utf-8")
-    return {chi: [r["nome"] for r in prossimi(cat, eventi, chi)] for chi in PER_SERA}
+    return {chi: [nel_blocco(r) for r in prossimi(cat, eventi, chi)] for chi in PER_SERA}
 
 
 def main(argv=None):
