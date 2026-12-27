@@ -1,57 +1,59 @@
-"""Confronto locale di due osservazioni indipendenti delle schede aperte."""
-import hashlib
+"""Lettura delle schede (Davide, 27 dicembre 2026): una lettura sola dalla pagina aperta, salvata per
+intero in letture/<turno>.json e confrontata col turno prima. Nessun accesso al gioco."""
 import json
-import re
+from pathlib import Path
+
 from check import ORDINE
 
-
-def _voci(scheda, nome, turno):
-    if not isinstance(scheda, dict) or scheda.get("turno") != turno or scheda.get("nome") != nome:
-        raise ValueError(f"{nome}: scheda o fase non corrispondente")
-    if scheda.get("completo") is not True:
-        raise ValueError(f"{nome}: Gear non verificato per intero")
-    voci = scheda.get("voci")
-    if not isinstance(voci, list) or not voci and scheda.get("vuoto_esplicito") is not True:
-        raise ValueError(f"{nome}: Gear assente o vuoto da verificare")
-    valori = []
-    for riga in voci:
-        if not isinstance(riga, str):
-            raise ValueError(f"{nome}: voce illeggibile")
-        valore = " ".join(riga.split())
-        if not valore or re.fullmatch(r"(loading|caricamento|show more|mostra altro|\.{3}|…)[ .…]*", valore, re.I):
-            raise ValueError(f"{nome}: caricamento o sezione incompleta")
-        valori.append(valore)
-    return valori
+RADICE = Path(__file__).resolve().parents[1]
+CAMPI = {"nome", "salute", "luogo", "zona", "prima", "seconda", "voci", "scene"}
 
 
-def confronta(turno, lettura, rilettura):
-    """Il chiamante raccoglie le due serie dal sito senza riutilizzare i dati."""
-    if lettura is rilettura:
-        raise ValueError("Manca una seconda lettura")
-    for serie in (lettura, rilettura):
-        if not isinstance(serie, dict) or set(serie) != set(ORDINE):
-            raise ValueError("Servono due letture per tutti gli undici personaggi")
-    risultato = {}
-    for nome in ORDINE:
-        if lettura[nome] is rilettura[nome]:
-            raise ValueError(f"{nome}: manca una seconda lettura")
-        a = _voci(lettura[nome], nome, turno)
-        b = _voci(rilettura[nome], nome, turno)
+def pulisci(v):
+    return [" ".join(s.split()) for s in v if " ".join(s.split())]
+
+
+def controlla(letture, precedente=None):
+    """Errori che impediscono di usare la lettura; avvisi da guardare a mano."""
+    errori, avvisi = [], []
+    if set(letture) != set(ORDINE):
+        errori.append("Mancano personaggi: " + ", ".join(sorted(set(ORDINE) - set(letture))))
+    for n in ORDINE:
+        s = letture.get(n)
+        if not isinstance(s, dict) or CAMPI - set(s):
+            errori.append(f"{n}: lettura incompleta")
+            continue
+        if not s["nome"] or s["nome"].split()[0] != n:
+            errori.append(f"{n}: scheda di un altro personaggio ({s['nome']})")
+        if not s["voci"]:
+            errori.append(f"{n}: Gear vuoto o non caricato")
+        if precedente and n in precedente:
+            prima = len(precedente[n].get("voci") or [])
+            if prima and len(s["voci"]) < prima / 2:
+                errori.append(f"{n}: Gear sceso da {prima} a {len(s['voci'])} voci, rileggere la scheda")
+        if not s["scene"]:
+            avvisi.append(f"{n}: nessuna scena del turno risolto")
+    return errori, avvisi
+
+
+def differenze(precedente, attuale):
+    """Per ciascuno: voci entrate e uscite dal Gear rispetto al turno prima."""
+    out = {}
+    for n in ORDINE:
+        a = set(pulisci((precedente.get(n) or {}).get("voci") or []))
+        b = set(pulisci((attuale.get(n) or {}).get("voci") or []))
         if a != b:
-            raise ValueError(f"{nome}: Gear discordante, riaprire la scheda e verificare")
-        risultato[nome] = b
-    return risultato
+            out[n] = {"entrate": sorted(b - a), "uscite": sorted(a - b)}
+    return out
 
 
-def impronte(gear):
-    """Conserva una firma di confronto per nome senza ricopiare l'inventario nel piano."""
-    return {n: hashlib.sha256(json.dumps(gear[n], ensure_ascii=False,
-            separators=(",", ":")).encode("utf-8")).hexdigest() for n in ORDINE}
+def salva(turno, letture):
+    f = RADICE / "letture" / f"{turno}.json"
+    f.parent.mkdir(exist_ok=True)
+    f.write_text(json.dumps(letture, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return f
 
 
-def verifica_ripresa(piano, lettura, rilettura):
-    attuale = impronte(confronta(piano["turno"], lettura, rilettura))
-    cambiati = [n for n in ORDINE if piano.get("gear", {}).get(n) != attuale[n]]
-    if cambiati:
-        raise ValueError("Gear diverso dal piano, riesaminare prima di procedere: " + ", ".join(cambiati))
-    return True
+def carica(turno):
+    f = RADICE / "letture" / f"{turno}.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None

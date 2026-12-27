@@ -5,8 +5,8 @@ Mondo **Atlas** · Ora di Dublino · Repository privato `HateGerms/Avasta-Ironha
 ## 1. Memoria operativa
 
 - **Nuova chat.** Leggere [gestore attivo](operativa/gestore.md), [direttive](fonti/00.md), [preferenze](fonti/01.md), [decisioni di Davide](allineamenti/decisioni.md), [stato vivo](stato.md), [attese](attese.md) e l'ultimo [registro](registri/). Verificare chiave, fase, aggiornamenti successivi e piani interrotti. Le domande richiedono solo lettura. Le direttive chiare si salvano e si verificano subito.
-- **Scelta del lavoro.** Anche per un esempio in chat, consultare [strategie](strumenti/strategie.md) e [lezioni approvate](allineamenti/strategie.md). Leggere tutte le fonti pertinenti prima di decidere.
-- **Giro autorizzato.** Seguire la [procedura del turno](operativa/giro.md) nella sola chat assegnata. Prima di ogni gruppo di ordini rileggere integralmente [04 · Controlli, modelli e doti](fonti/04.md) e [11 · Produzione e deleghe](fonti/11.md). Per le verifiche usare [strumenti](strumenti/README.md).
+- **Scelta del lavoro.** Partire dai [progetti aperti](allineamenti/progetti.md) e da [scorte e rese](allineamenti/scorte.md). Le regole dei prompt sono in [04](fonti/04.md); le vecchie strategie sono in [archivio](storico/strumenti-2026-12-27/).
+- **Giro autorizzato.** Seguire la [procedura di una pagina](operativa/giro.md) nella sola chat assegnata, con gli [strumenti](strumenti/README.md) che restano (Davide, [27 dicembre](allineamenti/decisioni.md#sistema-degli-ordini-semplificato)).
 
 Per i fatti prevalgono la scheda, poi la cronaca, poi il registro più recente e infine i riepiloghi. Conservare e segnalare le divergenze. Le decisioni più recenti di Davide prevalgono sulle precedenti nel loro ambito. Con dati insufficienti fermare le scritture interessate e avvisare Davide.
 
@@ -14,7 +14,7 @@ Per i fatti prevalgono la scheda, poi la cronaca, poi il registro più recente e
 
 L'[indice per attività](specialistica/README.md) indica quali sezioni leggere per ciascun lavoro e dove aggiornare i dati. Controllare le modifiche in [allineamenti](allineamenti/). Le informazioni recenti prevalgono sugli esempi.
 
-[Inventario](allineamenti/inventario.md) · [Persone](allineamenti/personaggi.md) · [Artefatti](allineamenti/artefatti.md) · [Tecnologia](allineamenti/scala.md) · [Aron](allineamenti/manutenzione.md) · [Segnalazioni](allineamenti/segnalazioni.md)
+[Inventario](allineamenti/inventario.md) · [Persone](allineamenti/personaggi.md) · [Artefatti](allineamenti/artefatti.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Storia della scala](allineamenti/scala.md) · [Aron](allineamenti/manutenzione.md) · [Segnalazioni](allineamenti/segnalazioni.md)
 
 ## 3. Storico
 

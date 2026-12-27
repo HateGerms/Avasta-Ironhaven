@@ -1,3 +1,5 @@
+> **Dal 27 dicembre 2026** il giro segue la [procedura di una pagina](../operativa/giro.md); i collegamenti sotto agli strumenti vecchi puntano a file ora in [archivio](../storico/strumenti-2026-12-27/).
+
 # Configurazione del giro di Ironhaven
 
 [Configurazione salvata](backup.json) · [Procedura sul sito](../strumenti/accesso.md) · [Salvataggio e recupero](../strumenti/README.md) · [Bilancio](../strumenti/bilancio.md)

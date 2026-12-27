@@ -1,5 +1,7 @@
 # Avanzamento tecnologico
 
+**Dal 27 dicembre 2026 è storia.** I progetti si seguono nella [tabella dei progetti](progetti.md); questa pagina e [progetti.json](progetti.json) non si aggiornano più a ogni turno ([decisione](decisioni.md#sistema-degli-ordini-semplificato)).
+
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
 [Schede dei progetti](progetti.json) · [Metodo e controlli](../strumenti/scala.md) · [Scala di riferimento](../fonti/07.md)
