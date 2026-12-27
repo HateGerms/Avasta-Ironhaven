@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [27/12/26 · 06](../registri/2026-12-27_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [27/12/26 · 14](../registri/2026-12-27_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -10,9 +10,9 @@
 
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
-- **27/12 · Upper forge terrace** · Lathe bed boring machine · guardare e oliare, senza riparazioni
-- **28/12 · Upper forge terrace** · Deep hole barrel boring rig · guardare e oliare, senza riparazioni
-- **29/12 · Upper forge terrace** · Mechanical rifling bench · guardare e oliare, senza riparazioni
+- **27/12 · Upper forge terrace** · Deep hole barrel boring rig · guardare e oliare, senza riparazioni
+- **28/12 · Upper forge terrace** · Mechanical rifling bench · guardare e oliare, senza riparazioni
+- **29/12 · Upper forge terrace** · Lathe bed boring machine · guardare e oliare, senza riparazioni
 - **30/12 · Fonderia** · Motorized trip hammer
 
 ## Dimenticate fuori casa
@@ -22,9 +22,9 @@ Da abbinare a un'uscita con scorta che va già da quelle parti. Prima le meno ci
 - Stamp mill · Eastern slope · ultima menzione ?
 - Magma power plant · Magma adit. Potenza ignota · ultima menzione 18/11/26
 - Eastern brick kiln · Vicino al magma adit. Tre mole da verificare · ultima menzione 17/12/26 · 10
-- Great power plant · Eastern slope. In funzione nell'ultima verifica · ultima menzione 19/12/26 · 14
 - Great Magma Furnace · Eastern slope · ultima menzione 22/12/26 · 22
 - Storta di ferro del carbone · Storta vuota. Fabbro ha riportato il carbone nell'Afternoon · ultima menzione 23/12/26 · 18
+- Great power plant · Aron mandato a guardarla all'Afternoon del 27: uscito armato col respiratore, esito non narrato · ultima menzione 27/12/26 · 14
 
 ### Incarichi senza esito
 
@@ -63,7 +63,7 @@ Energia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Great power plant](../fonti/05.md#L59) ★ · centrale | 19/12/26 · 14 | — | Vincolo | Scorta | Eastern slope. In funzione nell'ultima verifica |
+| [Great power plant](../fonti/05.md#L59) ★ · centrale | [27/12/26 · 14](../registri/2026-12-27_14.md) | — | Vincolo | Scorta | Aron mandato a guardarla all'Afternoon del 27: uscito armato col respiratore, esito non narrato |
 
 ### Centrale del magma adit
 
@@ -111,7 +111,7 @@ Fonderia, Upper forge terrace
 |---|---|---|---|---|---|
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 30/12/26 | Affiancato | Upper forge terrace |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [26/12/26 · 18](../registri/2026-12-26_18.md) | — | 14/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | [27/12/26 · 06](../registri/2026-12-27_06.md) | — | 18/01/27 | Affiancato | Affidata ad Aron al Morning del 27 da Baldrik, pulizia e olio, esito non narrato |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 18/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 10](../registri/2026-12-24_10.md) | — | 08/01/27 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 03/01/27 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
 | [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 04/01/27 | Affiancato | Julia alla pressa a vite, Morning del 23 |
@@ -123,9 +123,9 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Pompa del vuoto](../fonti/05.md#L82) · vuoto | ? | — | Vincolo | Sospeso | Tenuta da verificare |
-| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 28/12/26 | Verifica | Pronta con viti, lunette e barra in sede, manca il giunto di trascinamento del motore |
-| [Lathe bed boring machine](../fonti/05.md#L81) · boring | 07/12/26 | — | 27/12/26 | Specialista | Conferma da rinnovare |
-| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 29/12/26 | Specialista | Non montato in terrazza secondo Aron |
+| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 27/12/26 | Verifica | Pronta con viti, lunette e barra in sede, manca il giunto di trascinamento del motore |
+| [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 14](../registri/2026-12-27_14.md) | — | 29/12/26 | Specialista | Ad Aron per l'Evening del 27: guardare e oliare |
+| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 28/12/26 | Specialista | Non montato in terrazza secondo Aron |
 
 ### Fonderia del pendio est
 
