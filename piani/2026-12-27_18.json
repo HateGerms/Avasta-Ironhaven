@@ -67,7 +67,9 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [],
+  "Baldrik": [
+   1
+  ],
   "Durin": [
    1
   ]
@@ -120,7 +122,8 @@
    "perche": "Davide, 27 dicembre 19:34, dopo aver letto le quattro voci della scheda di Baldrik: «Dagli la 1 e la 4», cioè «one recharged rectangular, sealed power-cell block» e «one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)». Nel testo le due celle si chiamano «your sealed rectangular power cell block» e «the rectangular auxiliary power cell block you share with Drogath and Gromm»: «recharged» e «unpowered» restano fuori, perché di carica e ricarica nei prompt non si scrive.",
    "prima": {
     "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 1 of the 3 rectangular auxiliary power cell blocks from your hauling sack, keeping it in that sack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
-   }
+   },
+   "verifica": "casella corretta e riletta dal server alle 19:35 di Dublino, identica"
   }
  ]
 }

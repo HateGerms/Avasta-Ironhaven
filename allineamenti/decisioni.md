@@ -297,7 +297,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 | Varrik | 1 Place-Memory Stone | 1 → 0 |
 | Aeryth | 2 Frozen Embers (erano 3: Davide, 19:25) | 9 → 7 |
 | Aeryth | 1 Talking Stone (voce condivisa con Nymeris) | 3 → 2 |
-| Baldrik | 1 dei 3 blocchi ausiliari del sacco; la seconda batteria aspetta la risposta di Davide (solo doppioni: 19:26) | ausiliari nel sacco 3 → 2 |
+| Baldrik | la cella sigillata ricaricata e l'ausiliaria scarica condivisa con Drogath e Gromm, voci 1 e 4 della sua scheda (Davide, 19:34) | le due voci escono; restano 2 attive e il sacco intatto, 1 + 3 |
 
 **Seguito, stessa sera.**
 
@@ -309,6 +309,8 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **19:25.** «Diamogli due Frozen Embers e due Boiling Stones. Invece che tre.» Corretti alle 19:26 gli ordini di Varrik e Aeryth, riletti dal server.
 
 - **19:26.** «Ok di batterie voglio dargli qualcosa che non sia unico. Quindi doppioni.» La cella rettangolare del sacco è una sola: tolta dall'ordine di Baldrik alle 19:28, riletto dal server. Resta 1 delle 3 ausiliarie. I doppioni fra le celle sono le 3 ausiliarie del sacco e le 2 attive: chiesto a Davide se la seconda batteria è un'altra ausiliaria o una delle due attive. Finché non risponde ne passa una sola.
+
+- **19:32-19:34.** «Dimmi esattamente cosa compare nell'inventario. Per le batterie aliene.» Lette a Davide le quattro voci di Baldrik, numerate; risposta: «Dagli la 1 e la 4», cioè 📜 "one recharged rectangular, sealed power-cell block" e 📜 "one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)". Ordine di Baldrik corretto alle 19:35 e riletto dal server. Nel testo le due celle si chiamano 📝 "your sealed rectangular power cell block" e 📝 "the rectangular auxiliary power cell block you share with Drogath and Gromm": di carica e ricarica nei prompt non si scrive. Se la consegna riesce, lo studio di Baldrik prima del sonno non nomina più la cella sigillata.
 
 **Fatto alle 19:20-19:21**: i tre ordini corretti sul sito e riletti dal server, identici al [piano](../piani/2026-12-27_18.json). La consegna è il primo ordine di ognuno, sulla upper forge terrace, con le stesse parole: 📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away". Il ripiego c'è perché Gundren non si vede dal Morning del 25: se non è in casa gli oggetti restano a noi. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase è superata da questa decisione. Nell'ordine di Baldrik è uscito il montaggio della barra di Iris nella perforatrice, che dipendeva da una consegna dello stesso turno: si rimette al Morning del 28.
 
