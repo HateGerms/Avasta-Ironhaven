@@ -1,0 +1,55 @@
+{
+ "turno": "2026-12-27_14",
+ "destinazioni": [
+  "2026-12-27_18"
+ ],
+ "testi": {
+  "Vera": [
+   "Ask Kacia Binva to keep combing hibiscus bast fibre for the spinning wheel while you work. At the motorized spinning wheel in the textile corner in Zone D, as a fast learner, spin bast thread from the hibiscus bast fibre Kacia Binva combed this afternoon, skein after skein, as many as you can, the way Nyx spun it. At the end tell Kacia Binva aloud how many skeins of bast thread you spun."
+  ],
+  "Nyx": [
+   "Take empty hauling sacks from the quartermaster hall in Zone D to the deep geothermal pools in the secondary tubes. With your directional sense of smell alert for danger, scrape the white saltpeter crust from the walls into the sacks with your steel digging pick, as much as you can, as you did last night. Stack the full sacks beside the pools for Gromm, counting them aloud as you stack them."
+  ],
+  "Iris": [
+   "At the precision assembly bench on the upper forge terrace tell Fabbro to keep pouring, rolling and cutting brass primer cup blanks for you all shift at the electric arc forges, his first job. With your elven precision press and finish brass primer cups and anvils for the 64 brass cases of 14.50 mm, each checked in your gauges, as many as you can, adding them to the lidded box at your bench. At the end tell Baldrik aloud how many primer cups and anvils the box holds in all."
+  ],
+  "Julia": [
+   "In Zone D tell Lollino to keep coiling lidded clay jars all shift, his first job. At your workbench on the upper forge terrace check the varnish on the windings of the eleventh electric motor, and if it has cured, fit its commutator, brushes, bearings, pulley and switch until it runs true under power, otherwise wind the coils of a twelfth motor. At the end tell Kacia Binva aloud how many finished motors stand ready."
+  ],
+  "Varrik": [
+   "Through the speaking tube tell Aron, back from the eastern slope, to look over and oil the lathe bed boring machine on the upper forge terrace, his first job. Then at the wire drawing bench pull more fine copper wire from Durin's fourteen copper ingots through the dies and insulate it with resin varnish and a tight bast wrapping into trunk line for the selector telephone, as much as you can. At the end tell Aeryth aloud how many meters you made."
+  ],
+  "Aeryth": [
+   "Take the forty meters of trunk line left on the spool and Varrik's seventy five new meters from the wire drawing bench. With your elven precision, taking telephone sets from your bench, fit one at Kacia's hall on the line you laid there, then lay trunk line from the switchboard to the chemistry laboratory and to the gate by the strong room and fit a set at each, until a call turned on the switchboard rings in each station. Tell Varrik aloud which stations answer."
+  ],
+  "Drogath": [
+   "At the old ore workings with your great troll strength dig all shift at the malachite copper vein Durin marked, with your massive high carbon steel troll pick, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of copper ore you dug."
+  ],
+  "Nymeris": [
+   "In the chemistry laboratory tell Arzazi to check the black powder grains on the copper shelves of the warm rock niche and, if they are dry, to sieve them into the lidded jars Julia brought you and tell Kacia Binva aloud how many pounds he jarred. Then turn your 4.5 pounds of potash and your hypochlorite into clean potassium chlorate crystals for the primers, as much as you can, keeping them in a covered basin, and tell Kacia Binva aloud how many ounces you made."
+  ],
+  "Gromm": [
+   "With the Brak, your hovering cart, haul all shift between the old ore workings and the big arc furnace on the upper forge terrace, bringing first the load of copper ore Drogath left staged at the vein and then every load he digs, up the inclined skid way to the big arc furnace for Durin. At the end tell Kacia Binva aloud how many loads of copper ore you brought."
+  ],
+  "Baldrik": [
+   "At your workbench on the upper forge terrace make a motor drive coupling for the deep hole barrel boring rig and fit it until the rig turns true under power, making first any tool still missing. Then assemble the mechanical rifling bench beside it until its cutter head draws a clean rifling stroke down a test bar. At the end tell Iris aloud what the two machines still lack."
+  ],
+  "Durin": [
+   "At the big arc furnace on the upper forge terrace smelt the two heaps of malachite copper ore Gromm brought into clean copper ingots, and every load he brings this evening, as many as you can, for the telephone wire. At the end tell Varrik aloud how many copper ingots you poured."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ }
+}
