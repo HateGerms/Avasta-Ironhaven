@@ -321,6 +321,75 @@
           "prova": "Una capsula con un attrezzo piccolo va dal laboratorio all'officina e torna"
         }
       ]
+    },
+    "25": {
+      "nome": "Telefono a selettore",
+      "origine": "Davide, 27 dicembre 2026, 01:17-01:21: «Ci farebbe comodo un sistema per parlare a distanza». Scelto il telefono a selettore, senza centralinista; posta pneumatica in pausa",
+      "obiettivo": "Parlare a voce fra sei punti della base: terrazza della forgia, sala di Kacia in Zone D, laboratorio, cancello con la strong room, postazione di Aron, imbocco dei tunnel secondari",
+      "responsabile": "Aeryth",
+      "materiali": "Filo di rame isolato dal banco di trafilatura a motore e dalle bobine di Varrik, granuli di carbone, lamierino di ferro per le membrane, magneti, campanelli, legno e lamiera per le scatole. Quantità di filo da verificare",
+      "attrezzi": "Banco di trafilatura a motore, banco di precisione, cesoia a motore, forge elettriche",
+      "sequenza": "Apparecchi, selettori e cavo in parallelo; poi posa e collaudo. Corrente da una batteria galvanica; per la prima prova quella di Durin",
+      "sblocca": "Rapporti, conteggi e richieste fra i punti senza spostare nessuno; i numeri detti al telefono entrano nelle cronache",
+      "collaudo": "Da ogni punto si chiama un altro punto girando la manopola, squilla solo lì e si parla a voce",
+      "passi": [
+        {
+          "id": "25.1",
+          "pezzo": "Sei apparecchi con microfono a granuli di carbone, auricolare a magnete e campanello",
+          "funzione": "Parlare, sentire e ricevere la chiamata",
+          "base": "Aeryth fa lavori elettrici di precisione, filo e contatti in officina",
+          "dopo": [],
+          "chi": "Aeryth",
+          "quando": "Morning del 27",
+          "prova": "Due apparecchi collegati a banco: si sente la voce e squilla il campanello"
+        },
+        {
+          "id": "25.2",
+          "pezzo": "Sei selettori a manopola coi nomi dei punti e scatole degli apparecchi",
+          "funzione": "Scegliere chi chiamare senza centralinista",
+          "base": "Banco di precisione e cesoia a motore",
+          "dopo": [],
+          "chi": "Iris con Fabbro",
+          "quando": "Quando i sabot lasciano un turno libero, in parallelo a 25.1",
+          "prova": "Ogni manopola chiude un solo contatto per posizione"
+        },
+        {
+          "id": "25.3",
+          "pezzo": "Cavo a sette fili isolati per tutto il percorso",
+          "funzione": "Una linea per punto più il ritorno comune",
+          "base": "Banco di trafilatura a motore, bobine di filo isolato di Varrik",
+          "dopo": [],
+          "chi": "Varrik",
+          "quando": "In parallelo a 25.1",
+          "prova": "Ogni filo passa corrente da un capo all'altro senza toccare gli altri"
+        },
+        {
+          "id": "25.4",
+          "pezzo": "Posa del cavo e montaggio dei sei apparecchi",
+          "funzione": "Collegare i sei punti",
+          "base": "Percorsi interni già noti, tubo parlante come traccia fra terrazza e Zone D",
+          "dopo": [
+            "25.1",
+            "25.2",
+            "25.3"
+          ],
+          "chi": "Varrik con Drogath",
+          "quando": "Appena pronti apparecchi, selettori e cavo",
+          "prova": "Ogni apparecchio montato al suo punto"
+        },
+        {
+          "id": "25.5",
+          "pezzo": "Collaudo della rete",
+          "funzione": "Verificare chiamate e voce fra tutti i punti",
+          "base": "Rete posata",
+          "dopo": [
+            "25.4"
+          ],
+          "chi": "Aeryth con Kacia in Zone D",
+          "quando": "Dopo la posa",
+          "prova": "Da ogni punto si chiama un altro punto girando la manopola, squilla solo lì e si parla a voce"
+        }
+      ]
     }
   },
   "ultimo": {

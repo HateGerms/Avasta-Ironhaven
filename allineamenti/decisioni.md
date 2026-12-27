@@ -228,3 +228,9 @@ Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ric
 7. **Peso** · procedura di una pagina e meno della metà dei programmi: restano `check.py`, `gear.py`, `giro.py` ridotto, `manutenzione.py` e `componenti.py`; gli altri vanno in archivio in `storico/`. Una regola nuova solo se lo stesso errore capita due volte; se entra una riga nella procedura, ne esce un'altra. Tolta anche la protezione delle modifiche manuali di Davide (23:51).
 
 Fino alla riscrittura dei file, i giri si fanno a mano coi passi nuovi. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.
+
+## Telefono a selettore e posta pneumatica in pausa
+
+**27 dicembre 2026 · Davide, Dublino, 01:17-01:21.** «Ci farebbe comodo un sistema per parlare a distanza.» Fra linea comune, telefono a selettore e radio a voce, Davide sceglie il telefono («più punti», «qualcosa di più effettivo») e scarta la radio «anche perché ci sono cose in ballo, centrale etc.». Alla proposta di Claude di mettere in pausa la posta pneumatica per tenere pochi progetti aperti, visto che il telefono ne copre gran parte dei messaggi: «Ok».
+
+Nuovo [progetto 25](scala.md), telefono a selettore fra sei punti: terrazza della forgia, sala di Kacia, laboratorio, cancello con la strong room, postazione di Aron, imbocco dei tunnel secondari. Ogni punto ha la sua linea in un cavo a sette fili e una manopola coi nomi dei punti; squilla solo il punto chiamato. Responsabile Aeryth. La posta pneumatica (progetto 24) è in pausa: la ruota e la cassa del ventilatore di Aeryth restano pronte per la ripresa.

@@ -101,6 +101,26 @@ Mandare piccoli oggetti fra laboratorio, officina e magazzino in capsule dentro 
 | 24.3 Capsule di cuoio e lamiera con guarnizione | Contenere gli oggetti nel tubo | ⏳ da fare | Cuoio di Aron e lamiera della terrazza | Aron con Lollino · In parallelo ai tubi | La capsula scorre nel tubo senza incastrarsi |
 | 24.4 Posa dei tubi e stazioni con sportello | Collegare laboratorio di Zone D, upper forge terrace e magazzino | ⏳ da fare | Percorso da misurare lungo lo skid way e lo speaking tube · 24.1 · 24.2 · 24.3 | Varrik con Drogath · Quando tubi, ventilatore e capsule sono pronti | Una capsula con un attrezzo piccolo va dal laboratorio all'officina e torna |
 
+### 25. Telefono a selettore
+
+Parlare a voce fra sei punti della base: terrazza della forgia, sala di Kacia in Zone D, laboratorio, cancello con la strong room, postazione di Aron, imbocco dei tunnel secondari
+
+- **Origine** · Davide, 27 dicembre 2026, 01:17-01:21: «Ci farebbe comodo un sistema per parlare a distanza». Scelto il telefono a selettore, senza centralinista; posta pneumatica in pausa
+- **Responsabile** · Aeryth
+- **Materiali** · Filo di rame isolato dal banco di trafilatura a motore e dalle bobine di Varrik, granuli di carbone, lamierino di ferro per le membrane, magneti, campanelli, legno e lamiera per le scatole. Quantità di filo da verificare
+- **Attrezzi e postazioni** · Banco di trafilatura a motore, banco di precisione, cesoia a motore, forge elettriche
+- **Ordine e alternative** · Apparecchi, selettori e cavo in parallelo; poi posa e collaudo. Corrente da una batteria galvanica; per la prima prova quella di Durin
+- **Sblocca** · Rapporti, conteggi e richieste fra i punti senza spostare nessuno; i numeri detti al telefono entrano nelle cronache
+- **Collaudo finale** · Da ogni punto si chiama un altro punto girando la manopola, squilla solo lì e si parla a voce
+
+| Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
+|---|---|---|---|---|---|
+| 25.1 Sei apparecchi con microfono a granuli di carbone, auricolare a magnete e campanello | Parlare, sentire e ricevere la chiamata | ⏳ da fare | Aeryth fa lavori elettrici di precisione, filo e contatti in officina | Aeryth · Morning del 27 | Due apparecchi collegati a banco: si sente la voce e squilla il campanello |
+| 25.2 Sei selettori a manopola coi nomi dei punti e scatole degli apparecchi | Scegliere chi chiamare senza centralinista | ⏳ da fare | Banco di precisione e cesoia a motore | Iris con Fabbro · Quando i sabot lasciano un turno libero, in parallelo a 25.1 | Ogni manopola chiude un solo contatto per posizione |
+| 25.3 Cavo a sette fili isolati per tutto il percorso | Una linea per punto più il ritorno comune | ⏳ da fare | Banco di trafilatura a motore, bobine di filo isolato di Varrik | Varrik · In parallelo a 25.1 | Ogni filo passa corrente da un capo all'altro senza toccare gli altri |
+| 25.4 Posa del cavo e montaggio dei sei apparecchi | Collegare i sei punti | ⏳ da fare | Percorsi interni già noti, tubo parlante come traccia fra terrazza e Zone D · 25.1 · 25.2 · 25.3 | Varrik con Drogath · Appena pronti apparecchi, selettori e cavo | Ogni apparecchio montato al suo punto |
+| 25.5 Collaudo della rete | Verificare chiamate e voce fra tutti i punti | ⏳ da fare | Rete posata · 25.4 | Aeryth con Kacia in Zone D · Dopo la posa | Da ogni punto si chiama un altro punto girando la manopola, squilla solo lì e si parla a voce |
+
 <!-- Fine scala aggiornata -->
 
 ## Passo 20 sul Brak II
