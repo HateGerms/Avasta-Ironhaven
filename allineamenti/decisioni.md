@@ -214,3 +214,17 @@ Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a
 - **Fabbro** · unico fabbro d'officina, un pezzo grosso a turno: parti dei binari con Durin oppure grezzi dei sabot per Iris. Una sola delega a turno; se lo vogliono entrambi, prima i sabot.
 
 Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ricevono il lavoro.
+
+## Sistema degli ordini semplificato
+
+**27 dicembre 2026 · Davide, Dublino, 23:49-01:02.** Davide chiede a Claude un'analisi del sistema per produrre gli ordini e approva punto per punto la semplificazione proposta:
+
+1. **Controllo dei prompt** · alleggerito, vedi [sopra](#controllo-dei-prompt-alleggerito). Gli abitanti si nominano ancora a ogni turno per due o tre giorni, perché il narratore impari i mestieri nuovi; poi si prova a nominarne uno solo una volta al giorno.
+2. **Lettura delle schede** · una lettura sola dalla pagina aperta, che controlla di essere completa. Il Gear si salva per intero a ogni turno e si confronta col turno prima: se crolla si rilegge, e le differenze dicono cosa è cambiato.
+3. **Registri e stato** · registro corto per turno (ordine, cosa è successo, cosa cambia nel Gear, numeri, una riga per abitante); stato in una pagina con posizioni, progetti, scorte e decisioni in attesa; attese solo con data o condizione. Tolti voto di efficienza, previsioni per personaggio e punteggio cumulato; resta il segno per ordine (riuscito, in parte, no).
+4. **Motivazioni scritte** · tolte mandato, strategie, riesame e critica con i loro programmi. Restano la lista di ciò che scade, quattro domande sull'insieme degli ordini (qualità degli ordini), un piano semplice coi soli testi salvato prima di scrivere, e il «chi fa cosa» per Davide.
+5. **Progetti** · una tabella dei progetti con obiettivo, pezzi grossi, chi li fa in parallelo, scorte e stato. Aspetta solo ciò che dipende davvero da un altro pezzo. Tre o quattro progetti aperti insieme. La riga vale come scheda del progetto.
+6. **Misure** · chi consegna dice quanti pezzi porta; rapporto di Kacia al Pre-dawn; tabella delle scorte e tabella delle rese per turno, come le tarature di novembre. Il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto. Davide: «Proviamo».
+7. **Peso** · procedura di una pagina e meno della metà dei programmi: restano `check.py`, `gear.py`, `giro.py` ridotto, `manutenzione.py` e `componenti.py`; gli altri vanno in archivio in `storico/`. Una regola nuova solo se lo stesso errore capita due volte; se entra una riga nella procedura, ne esce un'altra. Tolta anche la protezione delle modifiche manuali di Davide (23:51).
+
+Fino alla riscrittura dei file, i giri si fanno a mano coi passi nuovi. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.

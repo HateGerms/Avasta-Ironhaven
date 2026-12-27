@@ -23,5 +23,18 @@
   "Baldrik": "Before you sleep, polish and study your sealed power cell block and your two active alien power cell blocks, whose energy is beyond any dynamo, and use your Light Glass plate to see which of them holds the most heat. Record what you learn in your Alien Machine Handbook and keep the cells in your pack. Then go to your own sleeping place and sleep until dawn.",
   "Durin": "At the loading bay at the foot of the skid way, with your structural intuition, tell Gromm aloud how many paces long the mine route is and how many three meter rail lengths it needs, from your measured paces and grades. Then go to your own sleeping place and sleep until dawn."
  },
- "scritti": []
+ "scritti": [
+  "Vera",
+  "Nyx",
+  "Iris",
+  "Julia",
+  "Varrik",
+  "Aeryth",
+  "Drogath",
+  "Nymeris",
+  "Gromm",
+  "Baldrik",
+  "Durin"
+ ],
+ "verifica": "Undici prime caselle salvate e rilette dal server il 27 dicembre alle 01:12 di Dublino, testi identici. Seconde caselle non toccate."
 }
