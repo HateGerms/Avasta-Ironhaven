@@ -42,6 +42,6 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni. Vasi co
 
 ## In attesa di Davide
 
-- **Binari** · Circa 4 km di rotaia sono troppi per la forgia: proposta di fare la spola col Brak e tenere i binari per dopo.
+- **Gundren** · Quali oggetti passargli, da chi e quando.
 - Strumento ad ago, maglio con la Repeated Motion Stone, primo drone, missione Dire Jungle.
 - Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori.
