@@ -11,7 +11,7 @@
    "Ask Kacia Binva to keep combing hibiscus bast fibre for the spinning wheel. At the motorized spinning wheel in the textile corner in Zone D, with your fast reflexes, spin bast thread from the combed fibre, skein after skein, as many as you can. At the end tell Kacia Binva aloud how many skeins of bast thread you spun."
   ],
   "Iris": [
-   "At the precision assembly bench on the upper forge terrace tell Fabbro to forge a tool steel blank for a long boring bar at the electric arc forges, his first job. With your elven precision finish the last four brass primer cups and anvils for the 64 brass cases. Then turn the long boring bar and its cutter head for the deep hole barrel boring rig with guide bushings for the 14.50 mm bore, as far as you can, and tell Baldrik aloud what is ready."
+   "At the precision assembly bench on the upper forge terrace tell Fabbro to forge a tool steel blank for a long boring bar at the electric arc forges, his first job. With your elven precision finish the last four brass primer cups and anvils for the 64 brass cases. Then turn the long boring bar and its cutter head for the deep hole barrel boring rig, for the 14.50 mm bore, as far as you can, and tell Baldrik aloud what is ready."
   ],
   "Julia": [
    "Through the speaking tube tell Aron to oil the deep hole barrel boring rig and its new motor coupling on the upper forge terrace, his first job, then ask him aloud how the lathe bed boring machine, the rig and the great power plant on the eastern slope stand. Then at your workbench wind the coils of a twelfth DC electric motor on the laminations and copper wire there, as far as you can this shift, and tell Kacia Binva aloud how far it has come."
@@ -32,13 +32,13 @@
    "With the Brak, your hovering cart, bring the native iron from the loading bay up the inclined skid way to the electric arc forges on the upper forge terrace for Durin. Then bring the three sacks of saltpeter crust Nyx left at the deep geothermal pools to Nymeris in the chemistry laboratory. Then haul with the Brak for Drogath, bringing every load of native iron from the old ore workings to the loading bay, and tell Kacia Binva aloud how many loads you brought."
   ],
   "Baldrik": [
-   "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, your recharged rectangular sealed power cell block and your unpowered rectangular auxiliary power cell block, keeping them in your pack if he is away. Then make and fit the coolant oil feed line of the deep hole barrel boring rig, as far as you can, and tell Iris aloud what the boring rig still lacks."
+   "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, your recharged rectangular sealed power cell block and your unpowered rectangular auxiliary power cell block, keeping them in your pack if he is away. Then make and fit the coolant oil feed line of the deep hole barrel boring rig and make its guide bushings for the 14.50 mm bore, as far as you can, and tell Iris aloud what the boring rig still lacks."
   ],
   "Durin": [
    "At the electric arc forges on the upper forge terrace forge from the native iron Gromm brings two straight solid steel bars, each as long as a rifle barrel, for the deep hole barrel boring rig to bore. Then from what is left of that native iron forge thin soft iron laminations for Julia's electric motors, as many as you can. At the end tell Baldrik aloud what you forged."
   ]
  },
- "note": "Midnight del 27 scritta e riletta dal server alle 18:38 di Dublino; alle 19:20 corrette Varrik, Aeryth e Baldrik per la consegna a Gundren Ironskin decisa da Davide. Seconde caselle vuote. Pre-dawn e Morning al giro delle 22:35. Alle 21:50 Baldrik: tolto il controllo del banco di rigatura, resta la linea d olio della perforatrice (vedi correzioni).",
+ "note": "Midnight del 27 scritta e riletta dal server alle 18:38 di Dublino; alle 19:20 corrette Varrik, Aeryth e Baldrik per la consegna a Gundren Ironskin decisa da Davide. Seconde caselle vuote. Pre-dawn e Morning al giro delle 22:35. Alle 21:47 Baldrik: tolto il controllo del banco di rigatura, resta la linea d olio della perforatrice (vedi correzioni). Alle 21:53 le boccole guida della perforatrice passano da Iris a Baldrik, col sì di Davide.",
  "riletti": {
   "Vera": [
    1
@@ -150,15 +150,28 @@
    "verifica": "due caselle corrette e rilette dal server alle 21:21 di Dublino, identiche; il sito si è ricaricato a metà, dopo il salvataggio di Baldrik, e le funzioni di sito.js sono state reinstallate"
   },
   {
-   "ora": "2026-12-27T21:50Z",
+   "ora": "2026-12-27T21:47Z",
    "chi": [
     "Baldrik"
    ],
-   "perche": "Ratiba ha rimesso il banco di rigatura dov era (21:17). L ordine «controlla e olia il banco» era un ipotesi sullo stato del banco, non verificata: tolto. Resta la linea d olio della perforatrice, che segue il lavoro di Iris e Aron. Davide, 21:44: «Guarda che hai tempo». Le regole del checker bloccanti restano solo quelle decise da Davide per questa consegna (parole di carica; Gundren nella stessa frase di oggetti alieni).",
+   "perche": "Davide, 27 dicembre 21:43-21:44: chiede se l'ordine fosse pensato o messo per coprire il buco, poi «Guarda che hai tempo». Tolto «controlla e olia il banco»: era un'ipotesi di Claude, lo stato del banco non è verificato. Resta la linea d'olio della perforatrice.",
    "prima": {
     "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, your recharged rectangular sealed power cell block and your unpowered rectangular auxiliary power cell block, keeping them in your pack if he is away. Then check and oil the mechanical rifling bench on the terrace. Then make and fit the coolant oil feed line of the deep hole barrel boring rig, as far as you can, and tell Iris aloud what the two machines still lack."
    },
-   "verifica": "casella riscritta alle 21:50 di Dublino e riletta dal server: 406 caratteri, hash 911783100, identica al piano"
+   "verifica": "casella riscritta verso le 21:47 di Dublino e riletta dal server: 406 caratteri, hash 911783100, identica al piano"
+  },
+  {
+   "ora": "2026-12-27T21:53Z",
+   "chi": [
+    "Iris",
+    "Baldrik"
+   ],
+   "perche": "Davide, 27 dicembre 21:51-21:52: chiede con che cosa è stato completato l'ordine di Baldrik, visto che del banco non si sa se esiste; alla proposta delle boccole guida risponde «Forza». Le boccole per il foro da 14,50 mm, che Baldrik all'Evening dà per mancanti, passano da Iris a lui; a Iris restano coppette, barra lunga e testa.",
+   "prima": {
+    "Iris": "At the precision assembly bench on the upper forge terrace tell Fabbro to forge a tool steel blank for a long boring bar at the electric arc forges, his first job. With your elven precision finish the last four brass primer cups and anvils for the 64 brass cases. Then turn the long boring bar and its cutter head for the deep hole barrel boring rig with guide bushings for the 14.50 mm bore, as far as you can, and tell Baldrik aloud what is ready.",
+    "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, your recharged rectangular sealed power cell block and your unpowered rectangular auxiliary power cell block, keeping them in your pack if he is away. Then make and fit the coolant oil feed line of the deep hole barrel boring rig, as far as you can, and tell Iris aloud what the boring rig still lacks."
+   },
+   "verifica": "due caselle riscritte e rilette dal server alle 21:53 di Dublino; tutte e undici uguali al piano, seconde caselle vuote"
   }
  ]
 }
