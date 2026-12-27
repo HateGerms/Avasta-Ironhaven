@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [27/12/26 · 02](../registri/2026-12-27_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [27/12/26 · 06](../registri/2026-12-27_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -89,10 +89,10 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 18](../registri/2026-12-26_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 11/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
-| [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 16/01/27 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
-| [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 18/01/27 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 12/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [26/12/26 · 18](../registri/2026-12-26_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 10/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
+| [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 15/01/27 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
+| [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 17/01/27 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [26/12/26 · 06](../registri/2026-12-26_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 11/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
 
 ### Sollevamento sulla terrazza
 
@@ -110,8 +110,8 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 30/12/26 | Affiancato | Upper forge terrace |
-| [Bench shear](../fonti/05.md#L67) · cesoia | [26/12/26 · 18](../registri/2026-12-26_18.md) | — | 15/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 09/01/27 | Affiancato | Fabbro ha prolungato il cavo |
+| [Bench shear](../fonti/05.md#L67) · cesoia | [26/12/26 · 18](../registri/2026-12-26_18.md) | — | 14/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [27/12/26 · 06](../registri/2026-12-27_06.md) | — | 18/01/27 | Affiancato | Affidata ad Aron al Morning del 27 da Baldrik, pulizia e olio, esito non narrato |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [24/12/26 · 10](../registri/2026-12-24_10.md) | — | 08/01/27 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 03/01/27 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
 | [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 04/01/27 | Affiancato | Julia alla pressa a vite, Morning del 23 |
@@ -150,11 +150,11 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [26/12/26 · 22](../registri/2026-12-26_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 13/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [26/12/26 · 22](../registri/2026-12-26_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 12/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
 | [Milling machine](../fonti/05.md#L66) ★ · fresa | [24/12/26 · 22](../registri/2026-12-24_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 06/01/27 | Affiancato | Ispezionata e oliata, in ordine |
-| [Horizontal boring machine](../fonti/05.md#L67) · alesa | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 14/01/27 | Affiancato | Pulita, oliata e in ordine secondo il rapporto di Aron |
+| [Horizontal boring machine](../fonti/05.md#L67) · alesa | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 13/01/27 | Affiancato | Pulita, oliata e in ordine secondo il rapporto di Aron |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 02/01/27 | Affiancato | Completato e provato |
-| [Motorized grinding stand](../fonti/05.md#L74) · mola | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 17/01/27 | Affiancato | Motore 7 |
+| [Motorized grinding stand](../fonti/05.md#L74) · mola | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 16/01/27 | Affiancato | Motore 7 |
 
 ### Banco di ricarica
 
@@ -162,7 +162,7 @@ Banchi della terrazza
 
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Stazione di ricarica e prova](../fonti/05.md#L79) ★ · stazione | [25/12/26 · 06](../registri/2026-12-25_06.md) | — | 10/01/27 | Specialista | Usata al Morning sotto il controllo di Baldrik per i due Ray Gun di Gundren, interruttore assicurato dopo |
+| [Stazione di ricarica e prova](../fonti/05.md#L79) ★ · stazione | [25/12/26 · 06](../registri/2026-12-25_06.md) | — | 09/01/27 | Specialista | Usata al Morning sotto il controllo di Baldrik per i due Ray Gun di Gundren, interruttore assicurato dopo |
 
 ### Robotica
 

@@ -8,21 +8,25 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 
 | Voce | Quanto | Fonte | Per cosa |
 |---|---|---|---|
-| Polvere nera | niente in dispensa; i vasi della riserva di gioco in laboratorio, totale ignoto | Kacia a Nymeris, Pre-dawn del 27; Julia e Nymeris, Evening del 26 | Munizioni |
-| Salnitro raffinato | due lotti nei vasi etichettati di Nymeris, peso ignoto; niente sfuso in dispensa | Kacia a Nymeris, Pre-dawn del 27; Nymeris, Evening del 26 | Polvere |
-| Crosta di salnitro grezza | 4 sacchi, circa 130 libbre, alle pozze; al Morning Gromm li porta a Nymeris | Nyx, Pre-dawn del 27 | Salnitro |
+| Polvere nera | una carica di prova da 4 libbre in asciugatura nella nicchia calda di Zone D; niente in dispensa; vasi della riserva di gioco in laboratorio, totale ignoto | Julia e Arzazi, Morning del 27; Kacia, Pre-dawn del 27 | Munizioni |
+| Salnitro raffinato | 38 libbre macinate nel magazine vault; due lotti sigillati sullo scaffale del laboratorio, peso ignoto; circa metà delle 130 libbre nuove in bacinelle coperte | Nymeris a Kacia, Morning del 27 | Polvere |
+| Crosta di salnitro grezza | circa metà delle 130 libbre ancora nei sacchi al laboratorio | Nymeris, Morning del 27 | Salnitro |
 | Zolfo | pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 27; inventario | Polvere, inneschi |
 | Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
 | Potassa | esaurita | Noon del 23 | Inneschi |
 | Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 | Antisettico, inneschi |
-| Sabot armor piercing | 38 approvati | Iris a Baldrik e Gear di Iris, Pre-dawn del 27 | Munizioni |
+| Sabot armor piercing | 53 approvati, 2 fuori misura nella cassetta del banco | Iris a Baldrik e Gear di Iris, Morning del 27 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
 | Cartucce armor piercing pronte | Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4 | Gear, 26 dicembre | Difesa |
-| Vasi col coperchio vuoti | finiti; le giare asciutte di Julia sono in cottura dal Pre-dawn del 27 | Kacia a Nymeris, Pre-dawn del 27; Julia | Salnitro, antisettico, polvere |
+| Vasi col coperchio vuoti | 7 crudi sulla rastrelliera in Zone D; le giare di Julia cotte dal Pre-dawn, da scaricare al Noon | Vera a Kacia, Morning del 27 | Salnitro, antisettico, polvere |
 | Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
 | Motori elettrici | dodici, il decimo di scorta e destinato al filatoio | Inventario | Filatoio, argano |
 | Viveri | razioni per 10-14 giorni | Kacia a Nymeris, Pre-dawn del 27 | Tutti |
+
+| Ferro nativo | 1 carico del Brak alla baia di carico, 1 in arrivo | Gromm e Drogath, Morning del 27 | Acciaio |
+| Filo di bast | prima matassa dal filatoio a motore | Varrik, Morning del 27 | Tela, bende |
+| Apparecchi del telefono | 1 coppia che funziona | Aeryth, Morning del 27 | Telefono |
 
 **Carenze dette da Kacia al Pre-dawn del 27** · pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
 
@@ -35,6 +39,11 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Sabot, Iris al banco con Lollino | sei in un turno | Midnight del 25 |
 | Salnitro, Nymeris | un carico di crosta raffinato per turno | Afternoon ed Evening del 26 |
 | Crosta di salnitro, Nyx alle pozze | 4 sacchi, circa 130 libbre | Pre-dawn del 27 |
+| Salnitro, Nymeris sulla piastra a un fuoco | circa 65 libbre di crosta per turno, in due cotte | Morning del 27 |
+| Sabot, Iris coi grezzi di Fabbro | 15 buoni e 2 scarti per turno | Morning del 27 |
+| Vasi col coperchio, Vera con Lollino | 7 per turno | Morning del 27 |
+| Ferro nativo, Drogath scava e Gromm porta col Brak | 2 carichi del Brak per turno, a due chilometri | Morning del 27 |
+| Polvere, Arzazi con Julia | una carica da 4 libbre nel turno di scuola | Morning del 27 |
 | Antisettico, Nymeris alla cella | quattro recipienti pieni in un turno | Midnight del 26 |
 | Bossoli, una persona alla pressa | circa 150 | tarature di novembre |
 | Palle perforanti, Kacia | circa 100 | tarature di novembre |

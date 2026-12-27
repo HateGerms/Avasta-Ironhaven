@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-**Ultimo aggiornamento** · Pre-dawn del 27 dicembre (`2026-12-27_02`), con gli ordini del Morning.
+**Ultimo aggiornamento** · Morning del 27 dicembre (`2026-12-27_06`), con gli ordini del Noon.
 
 ## 1. Munizioni armor piercing
 
@@ -14,15 +14,15 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | 4 sacchi, circa 130 libbre, alle pozze. Morning del 27: Gromm li porta a Nymeris |
-| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Due lotti in vasi etichettati, peso ignoto. Morning del 27: raffina i quattro sacchi e dice il peso a Kacia |
-| Polvere, un lotto al giorno | Arzazi, dopo un turno con Julia | Salnitro, zolfo, carbone | Morning del 27: Julia insegna ad Arzazi, che lascia il cancello. In dispensa non c'è polvere |
-| Sabot | Iris al banco di precisione, grezzi di Fabbro | Lamiere di lega dalla nave | 38 approvati; ne servono 64 per i bossoli pronti. Morning del 27: Iris con Fabbro |
+| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | I quattro sacchi sono al laboratorio. Prossima raccolta di Nyx al Pre-dawn |
+| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Metà del carico nuovo raffinata al Morning. Noon del 27: finisce l'altra metà e macina i cristalli. 38 libbre macinate nel magazine vault |
+| Polvere, un lotto al giorno | Arzazi, dopo un turno con Julia | Salnitro, zolfo, carbone | Arzazi ha lasciato il cancello e ha fatto bene una carica da 4 libbre. Noon del 27: lotto vero con Julia nel magazine vault |
+| Sabot | Iris al banco di precisione, grezzi di Fabbro | Lamiere di lega dalla nave | 53 approvati su 64. Noon del 27: Iris con Fabbro, dovrebbe chiudere |
 | Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | 64 validi contati |
 | Inneschi | Banco di caricamento | Clorato di potassio: ipoclorito di nuovo pronto, potassa esaurita | Fermi finché manca la potassa |
 | Montaggio delle cartucce | Iris o Julia al banco di caricamento | Tutti i pezzi sopra | Da fare quando ci sono inneschi |
 
-**Scorte da tenere** · vasi col coperchio (finiti: al Morning del 27 Vera e Lollino ne fanno di nuovi), zolfo, carbone, potassa.
+**Scorte da tenere** · vasi col coperchio (7 crudi di Vera e Lollino, giare cotte di Julia da scaricare al Noon; Lollino continua), zolfo, carbone, potassa.
 
 ## 2. Fonte primaria del Brak II
 
@@ -31,14 +31,14 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
 | Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo |
-| Circuito di raffreddamento provato | Baldrik | Pompa del liquido di raffreddamento nel Gear di Baldrik, acqua | Morning del 27: prova a banco con acqua, fonte spenta e chiusa, per sapere che cosa manca |
+| Circuito di raffreddamento provato | Baldrik | Tubi di rame, interruttore di comando, collegamento al circuito alieno | La pompa gira e manda acqua a getto regolare, alimentata dal quadro attraverso il regolatore alieno. Noon del 27: tubi e interruttore |
 | Comando a distanza | Aeryth | — | Pronto: pulsante, cavo e protezione nel Gear di Aeryth |
 | Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Al collaudo |
 | Riparo e appoggio protetto | Durin | Acciaio, piastrelle | Da fare prima del collaudo |
 
 ## 3. Binari della miniera
 
-> **In attesa di decisione.** Al Morning del 27 parte intanto il minerale: Durin legge la roccia e segna le vene, Drogath scava, Gromm fa la spola col Brak.
+> **In attesa di decisione.** Intanto il minerale: vene segnate da Durin (ferro nativo, rame, galena, grafite; niente calcare), due carichi di ferro col Brak al Morning del 27. Al Noon Drogath al ferro, Durin al rame, Gromm fa la spola.
 
 **Obiettivo** · Carrelli ribaltabili su rotaie dal fronte di scavo alla promenade, tirati da un argano elettrico: un carico pieno arriva ai piedi dello skid way senza portarlo a spalle.
 
@@ -60,8 +60,8 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Telaio e ruota | Julia | — | Pronti, al suo banco |
 | Fuso e rocchetto | Varrik | — | Pronti, nel suo Gear |
 | Cinghia | Varrik | Cordino di bast ritorto | Al posto del cuoio, che manca: banda di trasmissione in cordino, montata con la ruota |
-| Montaggio col motore e posa | Varrik | Decimo motore di scorta, provato | Morning del 27: nell'angolo tessile di Zone D, fino a far girare il fuso sotto corrente |
-| Prima filatura | Nyx con Julia | Fibra: Kacia la pettina al Morning del 27 | Dopo la posa |
+| Montaggio col motore e posa | Varrik | — | Fatto al Morning del 27: nell'angolo tessile di Zone D, sul ramo elettrico di Zone D, il fuso gira dritto |
+| Prima filatura | Nyx | Fibra di ibisco pettinata da Kacia | Prima matassa di Varrik al Morning. Noon del 27: Nyx fila quante matasse può |
 
 ## 5. Telefono a selettore
 
@@ -69,7 +69,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Sei apparecchi con microfono, auricolare e campanello | Aeryth | Granuli di carbone, lamierino di ferro, magneti, filo | Morning del 27: prima coppia, finché la voce passa da un apparecchio all'altro |
+| Sei apparecchi con microfono, auricolare e campanello | Aeryth, Vera | Granuli di carbone, lamierino, magneti, filo | La prima coppia funziona. Noon del 27: Vera ne fa una seconda al banco di Aeryth |
 | Sei selettori a manopola e scatole | Iris con Fabbro | Banco di precisione, cesoia | Da fare quando i sabot lasciano un turno |
 | Cavo a sette fili | Varrik | Filo isolato dal banco di trafilatura | Da fare |
 | Posa e montaggio | Varrik con Drogath | I tre pezzi sopra | Dopo apparecchi, selettori e cavo |
