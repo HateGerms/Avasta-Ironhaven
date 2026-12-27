@@ -11,17 +11,17 @@
  ],
  "note": "Kacia sveglia per il rapporto a Nymeris. Morning del 27 da scrivere nel giro delle 02:35 dopo il rapporto di Kacia.",
  "testi": {
-  "Vera": "With Aeryth at your side, go to the strong room by Gate 2 and use your Light Glass plate to see through the closed door the warm heat bloom of Drone163, telling Aeryth aloud whether he lies still or moves, the door staying shut. Then go to your own sleeping place and sleep until dawn.",
-  "Nyx": "Take empty hauling sacks from the quartermaster hall in Zone D to the deep geothermal pools in the secondary tubes. With your directional sense of smell alert for danger, use the Light Glass plate in your goggles to see the warm heat bloom of the pools where the white crust forms, and scrape the white saltpeter crust into the sacks with your steel digging pick, as much as you can. Leave the full sacks stacked beside the pools for Gromm.",
+  "Vera": "With Aeryth at your side, go to the strong room by Gate 2 and press your ear to the closed door, listening whether Drone163 breathes, moves or speaks, and tell Aeryth aloud what you hear, the door staying shut. Then go to your own sleeping place and sleep until dawn.",
+  "Nyx": "Take empty hauling sacks from the quartermaster hall in Zone D to the deep geothermal pools in the secondary tubes. With your directional sense of smell alert for danger, use the Light Glass plate in your goggles to see the warm heat bloom of the pools where the white crust forms, and scrape the white saltpeter crust into the sacks with your steel digging pick, as much as you can. Stack the full sacks beside the pools for Gromm, counting them aloud as you stack them.",
   "Iris": "Before you sleep, count every finished masterwork armor piercing sabot in your own pack and tell Baldrik aloud how many you hold in all. Then go to your own sleeping place and sleep until dawn.",
   "Julia": "Before you sleep, use your Light Glass plate to see which lidded clay jars on your drying rack show warm or cold, damp clay staying colder. Load only the dry jars with their own lids into the electric ceramic kiln on the upper forge terrace and start their firing. Then go to your own sleeping place and sleep until dawn.",
   "Varrik": "Before you sleep, polish and study the Volt, your portable alien power plant, naming aloud its sealed alien power cell block, power distribution control unit and stabilizer control unit, whose energy is beyond any dynamo, and use your Light Glass plate to see which part holds heat. Keep the Volt in your pack. Then go to your own sleeping place and sleep until dawn.",
-  "Aeryth": "Go with Vera Corvino to the strong room by Gate 2 and stand ready at her side with your Ray Gun at your hip while she looks through the closed door, the door staying shut. Then go to your own sleeping place and sleep until dawn.",
+  "Aeryth": "Go with Vera Corvino to the strong room by Gate 2 and stand ready at her side with your Ray Gun at your hip while she listens at the closed door, the door staying shut. Then go to your own sleeping place and sleep until dawn.",
   "Drogath": "Before you sleep, count the tool steel bars on the cooling rack at the electric arc forges and tell Baldrik aloud how many there are. Then go to your own sleeping place and sleep until dawn.",
   "Nymeris": "In the quartermaster hall in Zone D ask Kacia Binva to tell you aloud how many jars of black powder, pounds of saltpeter and sulfur, empty lidded jars and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn.",
   "Gromm": "Park the Brak, your hovering cart, beside the loading bay at the foot of the skid way, ready for the morning haul. Then go to your own sleeping place and sleep until dawn.",
   "Baldrik": "Before you sleep, polish and study your sealed power cell block and your two active alien power cell blocks, whose energy is beyond any dynamo, and use your Light Glass plate to see which of them holds the most heat. Record what you learn in your Alien Machine Handbook and keep the cells in your pack. Then go to your own sleeping place and sleep until dawn.",
-  "Durin": "At the loading bay at the foot of the skid way, with your structural intuition, tell Gromm aloud how many paces long the mine route is and how many three meter rail lengths it needs, from your measured paces and grades. Then go to your own sleeping place and sleep until dawn."
+  "Durin": "At the loading bay at the foot of the skid way, with your structural intuition, tell Gromm aloud how many paces long the mine route is and how many three meter rail lengths it needs for both rails of the track, from your measured paces and grades. Then go to your own sleeping place and sleep until dawn."
  },
  "scritti": [
   "Vera",
@@ -36,5 +36,18 @@
   "Baldrik",
   "Durin"
  ],
- "verifica": "Undici prime caselle salvate e rilette dal server il 27 dicembre alle 01:12 di Dublino, testi identici. Seconde caselle non toccate."
+ "verifica": "Undici prime caselle salvate e rilette dal server il 27 dicembre alle 01:12 di Dublino, testi identici. Seconde caselle non toccate.",
+ "correzioni": [
+  {
+   "ora": "2026-12-27T01:41Z",
+   "chi": [
+    "Vera",
+    "Aeryth",
+    "Nyx",
+    "Durin"
+   ],
+   "perche": "Vera: il Light Glass non vede attraverso una porta piena, ascolta. Nyx: conta i sacchi a voce. Durin: rotaie per entrambe le file.",
+   "verifica": "riletti dal server 01:41"
+  }
+ ]
 }
