@@ -2,13 +2,13 @@
 
 # Configurazione del giro di Ironhaven
 
-[Configurazione salvata](backup.json) · [Procedura sul sito](../strumenti/accesso.md) · [Salvataggio e recupero](../strumenti/README.md) · [Bilancio](../strumenti/bilancio.md)
+[Configurazione salvata](backup.json) · [Procedura sul sito](../storico/strumenti-2026-12-27/accesso.md) · [Salvataggio e recupero](../strumenti/README.md) · [Bilancio](../storico/strumenti-2026-12-27/bilancio.md)
 
 Il file JSON conserva le istruzioni e le impostazioni del giro ChatGPT al momento del salvataggio. L'esecuzione rimane nel pianificatore di ChatGPT. Un cambiamento al file da solo non modifica la programmazione. Il calendario è espresso nel fuso Europe/Dublin.
 
 Il giro segue la [procedura corrente](../operativa/giro.md) e consulta le [schede specialistiche](../specialistica/README.md) per attività. Prima di un ripristino verificare anche questi percorsi e l'[indice](../README.md). Il [testo precedente al riordino](../storico/riordino-2026-12-24/automazione/backup.json) resta per confronto.
 
-L'aggiornamento della [scala e delle schede](../strumenti/scala.md) si esegue a ogni turno risolto. Per i nuovi piani usare la versione 4 con i riferimenti alla coppia verificata su GitHub. Conservare queste istruzioni anche dopo un ripristino.
+L'aggiornamento della [scala e delle schede](../storico/strumenti-2026-12-27/scala.md) si esegue a ogni turno risolto. Per i nuovi piani usare la versione 4 con i riferimenti alla coppia verificata su GitHub. Conservare queste istruzioni anche dopo un ripristino.
 
 ## Verifica delle istruzioni brevi
 
