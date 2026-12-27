@@ -323,5 +323,6 @@ Al giro delle 22:35: controllare sulle tre schede che cosa è uscito dal Gear, l
 
 - Una macchina che Aron, o chi la cerca, dice che non c'è si segna come assenza con `manutenzione.py` (campo `assenze`): esce dalla rotazione e Aron va avanti col resto della lista.
 - A Davide: dove sta, quando è stata finita e l'ultimo uso, con data e turno, e il testo in inglese per Ratiba ([segnalazioni](segnalazioni.md)). Il messaggio lo manda Davide.
+- **20:20.** «Però non solo per macchine che non esistono. Anche problemi con inventario o cose che smettono di funzionare come dovrebbero.» La stessa strada vale per questi casi: a Davide il fatto preciso, dove e da quando, con data e turno, e il testo per Ratiba.
 - Primo caso: il mechanical rifling bench della upper forge terrace (Aron, Midnight del 26). L'assenza si registra al giro delle 22:35, nella riga di Aron del turno 2026-12-27_22, con la frase di Aron del 26 nel registro.
 

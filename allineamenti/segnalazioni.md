@@ -4,6 +4,8 @@
 
 Davide ha autorizzato il 24 dicembre 2026 un messaggio privato su Discord a **Ratiba**, developer di Avasta, per ogni sparizione documentata. L'assistente del giro gestisce l'invio. Il programma di manutenzione tiene traccia degli episodi senza collegarsi a Discord.
 
+**Dal 27 dicembre 2026** ([decisione di Davide](decisioni.md#macchine-non-trovate)) · Il messaggio lo manda Davide: chi fa il giro prepara il testo in inglese e in markdown e glielo dà, e non apre Discord. Si segnalano le macchine non trovate, i problemi con l'inventario e le cose che smettono di funzionare come dovrebbero. Ciò che non si trova si segna e si va avanti col resto della lista. I passi sull'invio qui sotto restano come storia.
+
 ## Verifica a ogni giro, anche alla ripresa
 
 1. Confrontare le assenze aperte nel registro di Aron e le righe qui sotto con le cronache del turno e le eventuali conferme successive. Aprire una sola riga per la prima dichiarazione esplicita di Aron che un macchinario intero manca o non esiste nel reparto controllato. Usare la chiave del registro di manutenzione. Se non ci sono casi da trattare, lasciare Discord chiuso.
