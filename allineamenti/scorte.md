@@ -8,21 +8,23 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 
 | Voce | Quanto | Fonte | Per cosa |
 |---|---|---|---|
-| Polvere della riserva di gioco | almeno due vasi, totale ignoto | Julia e Nymeris, Evening del 26 | Munizioni |
-| Salnitro raffinato | due lotti in vasi, peso ignoto | Nymeris, Evening del 26 | Polvere |
-| Crosta di salnitro grezza | ignoto | Nyx, Pre-dawn del 27 | Salnitro |
-| Zolfo | ignoto | da chiedere a Kacia | Polvere, inneschi |
-| Carbone | ignoto | da chiedere a Kacia | Polvere |
+| Polvere nera | niente in dispensa; i vasi della riserva di gioco in laboratorio, totale ignoto | Kacia a Nymeris, Pre-dawn del 27; Julia e Nymeris, Evening del 26 | Munizioni |
+| Salnitro raffinato | due lotti nei vasi etichettati di Nymeris, peso ignoto; niente sfuso in dispensa | Kacia a Nymeris, Pre-dawn del 27; Nymeris, Evening del 26 | Polvere |
+| Crosta di salnitro grezza | 4 sacchi, circa 130 libbre, alle pozze; al Morning Gromm li porta a Nymeris | Nyx, Pre-dawn del 27 | Salnitro |
+| Zolfo | pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 27; inventario | Polvere, inneschi |
+| Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
 | Potassa | esaurita | Noon del 23 | Inneschi |
 | Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 | Antisettico, inneschi |
-| Sabot armor piercing | sedici più lotti, totale ignoto | Gear di Iris; conteggio al Pre-dawn del 27 | Munizioni |
+| Sabot armor piercing | 38 approvati | Iris a Baldrik e Gear di Iris, Pre-dawn del 27 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
 | Cartucce armor piercing pronte | Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4 | Gear, 26 dicembre | Difesa |
-| Vasi col coperchio vuoti | nessuno libero in laboratorio | Nymeris, Midnight del 26 | Salnitro, antisettico, polvere |
-| Acciaio da utensili | ignoto | conteggio di Drogath al Pre-dawn del 27 | Rotaie, utensili, selettori |
+| Vasi col coperchio vuoti | finiti; le giare asciutte di Julia sono in cottura dal Pre-dawn del 27 | Kacia a Nymeris, Pre-dawn del 27; Julia | Salnitro, antisettico, polvere |
+| Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
 | Motori elettrici | dodici, il decimo di scorta e destinato al filatoio | Inventario | Filatoio, argano |
-| Viveri | 32 pacchi di pemmican, 20 di carne secca e tre porzioni al Noon del 25, poi altro pemmican | Kacia | Tutti |
+| Viveri | razioni per 10-14 giorni | Kacia a Nymeris, Pre-dawn del 27 | Tutti |
+
+**Carenze dette da Kacia al Pre-dawn del 27** · pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
 
 ## Rese per turno
 
@@ -32,6 +34,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Troll con un carro che fa la spola | 4800-5600 libbre | tarature di novembre, carro di King |
 | Sabot, Iris al banco con Lollino | sei in un turno | Midnight del 25 |
 | Salnitro, Nymeris | un carico di crosta raffinato per turno | Afternoon ed Evening del 26 |
+| Crosta di salnitro, Nyx alle pozze | 4 sacchi, circa 130 libbre | Pre-dawn del 27 |
 | Antisettico, Nymeris alla cella | quattro recipienti pieni in un turno | Midnight del 26 |
 | Bossoli, una persona alla pressa | circa 150 | tarature di novembre |
 | Palle perforanti, Kacia | circa 100 | tarature di novembre |

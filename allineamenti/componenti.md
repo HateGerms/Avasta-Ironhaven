@@ -4,14 +4,12 @@
 
 **Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano.
 
-**Prossimo Pre-dawn** · Baldrik: «one recharged rectangular, sealed power-cell block»; «two active rectangular alien power-cell blocks»; «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks» · Varrik: «VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp)»
+**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)»; «heavy cylindrical power-routing component packed with layered circuitry» · Varrik: «VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp)»
 
-**Nei blocchi** · Baldrik: one recharged rectangular, sealed power cell block; two active rectangular alien power cell blocks; heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks · Varrik: the Volt, your portable alien power plant, with its sealed alien power cell block, power distribution control unit and stabilizer control unit
+**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; one unpowered rectangular auxiliary power cell block shared with Drogath and Gromm; heavy cylindrical power routing component packed with layered circuitry · Varrik: the Volt, your portable alien power plant, with its sealed alien power cell block, power distribution control unit and stabilizer control unit
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
-| one recharged rectangular, sealed power-cell block | Baldrik | Energia | mai | — |
-| two active rectangular alien power-cell blocks | Baldrik | Energia | mai | — |
 | heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks | Baldrik | Energia | mai | — |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Baldrik | Energia | mai | — |
 | heavy cylindrical power-routing component packed with layered circuitry | Baldrik | Energia | mai | — |
@@ -57,4 +55,6 @@
 | spool of micro-YBCO conductive mesh | Baldrik | Cavi | mai | — |
 | short Niobium conduit lengths | Baldrik | Cavi | mai | — |
 | smooth sealed cylindrical alien component | Baldrik | Altro | mai | — |
-| VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp) | Varrik | Volt | mai | — |
+| one recharged rectangular, sealed power-cell block | Baldrik | Energia | 2026-12-27_02 | lucidata coi terminali, fredda al tatto da scollegata, riposta nello zaino |
+| two active rectangular alien power-cell blocks | Baldrik | Energia | 2026-12-27_02 | lucidate coi terminali, fredde al tatto da scollegate, riposte nello zaino |
+| VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp) | Varrik | Volt | 2026-12-27_02 | lucidato, tre parti nominate a voce, freddo da spento, riposto nello zaino |

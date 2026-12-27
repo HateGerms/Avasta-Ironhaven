@@ -38,18 +38,40 @@
    "Go with Drogath through the secondary tubes to the old ore workings and with your structural intuition read the stone for the richest veins you can find of native iron, copper, lead, graphite and limestone, in that order, marking each with a sign of your white chalk and setting Drogath to dig at the first. Then tell Gromm aloud at the workings what each marked vein holds and how thick it runs. When done, mark with your chalk every stretch of weak roof in the old ore workings."
   ]
  },
- "note": "",
+ "note": "Morning del 27 scritto e riletto dal server alle 02:57 di Dublino; seconde caselle vuote.",
  "riletti": {
-  "Vera": [],
-  "Nyx": [],
-  "Iris": [],
-  "Julia": [],
-  "Varrik": [],
-  "Aeryth": [],
-  "Drogath": [],
-  "Nymeris": [],
-  "Gromm": [],
-  "Baldrik": [],
-  "Durin": []
+  "Vera": [
+   1
+  ],
+  "Nyx": [
+   1
+  ],
+  "Iris": [
+   1
+  ],
+  "Julia": [
+   1
+  ],
+  "Varrik": [
+   1
+  ],
+  "Aeryth": [
+   1
+  ],
+  "Drogath": [
+   1
+  ],
+  "Nymeris": [
+   1
+  ],
+  "Gromm": [
+   1
+  ],
+  "Baldrik": [
+   1
+  ],
+  "Durin": [
+   1
+  ]
  }
 }
