@@ -202,3 +202,15 @@ Il montacarichi a contrappeso con le Heavy Pebbles, scelto anche lui, cade: fra 
 In `strumenti/check.py` cade il blocco «rapporto a voce di routine»: un conteggio detto a voce in coda a un lavoro («tell Kacia Binva aloud how many…») passa di nuovo. Tolti quattro avvisi che non bloccavano: i due sulle doti di razza, che si contraddicevano, quello sui caratteri liberi con tre frasi e i promemoria finali sui vecchi documenti 02a, 10 e 12. Restano tutti gli altri blocchi, compresi «try to», sonno, turno pieno, Gear, viaggi, artefatti e munizioni. Le doti di razza e gli strumenti importanti, come la Light Glass, si scrivono negli ordini quando servono: lo ricorda chi scrive, non più un avviso. Autotest 46 casi, 174 test.
 
 Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a mano sulle caselle non serve («Non lo farò mai. O quasi mai. Quindi inutile»): si toglie da `strumenti/giro.py` quando si riscrive quella parte.
+
+## Mestieri degli abitanti
+
+**27 dicembre 2026 · Davide, Dublino, 00:31-00:47.** Sulle deleghe: «Se gli diamo lavori corti, tanto valeva che li facessimo noi. Il caso di Fabbro è buono. Ci ha fatto risparmiare un turno.» Una delega vale quando l'abitante fa un lavoro che costerebbe un turno a uno dei nostri. Su Aron, alla domanda di Claude se venga prima la manutenzione o vasi, cinghia e tubi: «Manutenzione.» Poi: «Se tu dovessi redistribuire tutto. Tranne Aron che ci [sta] bene a manutenzione, cosa faresti.» Davide approva uno per uno i mestieri proposti da Claude, ognuno con un prodotto che si conta e in coppia con uno dei nostri:
+
+- **Aron** · manutenzione delle macchine, prima di tutto.
+- **Kacia** · magazzino, viveri, conti e cuoio. Chi consegna un lotto o un carico dice quanti pezzi porta, in coda al proprio ordine. Una volta al giorno il rapporto: al Pre-dawn Nymeris le chiede i totali delle scorte che contano e cosa sta finendo, poi la manda a dormire e dorme (Davide: «qualcuno può usare le azioni brevi del Pre-dawn per sentire il report di Kacia, compreso quello che manca, e poi mandarla a nanna e dormire lui/lei stesso»). Nel controllo dei prompt Kacia va indicata sveglia per quel turno. Se il narratore la dà già addormentata, il rapporto passa in coda alla Midnight.
+- **Arzazi** · polvere. Lascia la porta, impara da Julia in un turno, poi un lotto al giorno che Kacia conta. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
+- **Lollino** · ceramica e muratura: vasi col coperchio, tubi della posta pneumatica, tramoggia dei binari, al forno da ceramica in terrazza, in coppia con Varrik. I grezzi dei sabot per Iris passano a Fabbro.
+- **Fabbro** · unico fabbro d'officina, un pezzo grosso a turno: parti dei binari con Durin oppure grezzi dei sabot per Iris. Una sola delega a turno; se lo vogliono entrambi, prima i sabot.
+
+Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ricevono il lavoro.
