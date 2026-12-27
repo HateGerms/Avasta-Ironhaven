@@ -167,6 +167,9 @@ Legenda: ✅ confermato nei resoconti · 🗣 detto da Davide · ❓ da verifica
 **Effetti degli artefatti**: frasi lunghe e corte in `13b` (sezione dell'11 dicembre, giorno) e nello script, che segnala l'artefatto senza la sua frase. Solo l'effetto visto da quel personaggio, mai gonfiato; niente numeri; solo quando l'artefatto lavora, non quando si porta o torna nello zaino. Per il Ray Gun solo se c'è spazio.
 
 ## Light Glass
+
+> **Nerf del 27 dicembre 2026** 🗣 (Davide, 02:46: «È un nerf»). Dal Pre-dawn del 27 il Light Glass rende chiaro il buio ma non mostra più il calore: quattro racconti su quattro (Baldrik, Varrik, Julia, Nyx), compreso quello di Nyx con le parole provate e il vapore delle pozze. Nessun ordine conta più sul calore visto con la lente. Ciò che segue descrive com'era prima e resta per storia. [Decisione](../allineamenti/decisioni.md#nerf-del-light-glass).
+
 **Light Glass** 🗣 (11 dic, 14:57-15:01):
 - Si ordina con verbo e scopo: **"Use your Light Glass plate to see…"**, e il calore è la cosa da vedere; mai come descrizione appesa a un'altra frase ("through your Light Glass plate showing…"). `L1`
 - **Per le elfe solo il calore**: "le elfe vedono già al buio", il buio reso chiaro doppia la vista notturna e il narratore sceglie il doppione. Regola generale: l'effetto di un artefatto si scrive solo se dà qualcosa che la dote di razza non dà già, e un effetto solo per frase. `L2`
