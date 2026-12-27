@@ -316,3 +316,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Fatto alle 19:20-19:21**: i tre ordini corretti sul sito e riletti dal server, identici al [piano](../piani/2026-12-27_18.json). La consegna è il primo ordine di ognuno, sulla upper forge terrace, con le stesse parole: 📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away". Il ripiego c'è perché Gundren non si vede dal Morning del 25: se non è in casa gli oggetti restano a noi. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase è superata da questa decisione. Nell'ordine di Baldrik è uscito il montaggio della barra di Iris nella perforatrice, che dipendeva da una consegna dello stesso turno: si rimette al Morning del 28.
 
 Al giro delle 22:35: controllare sulle tre schede che cosa è uscito dal Gear, leggere nelle tre cronache se Gundren c'era, aggiornare la [tabella degli artefatti](artefatti.md) e dirlo a Davide. Ciò che non è passato si riordina solo col suo sì.
+
+## Macchine non trovate
+
+**27 dicembre 2026 · Davide, Dublino, 19:44-19:48.** «Se manca qualche stazione di lavoro, e secondo te c'era, dimmi che scrivo a Ratiba su Discord (è il developer). Ma ho bisogno di sapere esattamente quando era stata fatta e dove si trova. Oppure l'ultima volta che è stata usata, con data e turno.» Poi: «Ovviamente che venga flaggato come non trovato: a questo serve la manutenzione, a ricordare al narratore che li abbiamo. Quello che non si trova flaggalo e andare avanti col resto della lista. Ti farò sapere cosa dice Ratiba.»
+
+- Una macchina che Aron, o chi la cerca, dice che non c'è si segna come assenza con `manutenzione.py` (campo `assenze`): esce dalla rotazione e Aron va avanti col resto della lista.
+- A Davide: dove sta, quando è stata finita e l'ultimo uso, con data e turno, e il testo in inglese per Ratiba ([segnalazioni](segnalazioni.md)). Il messaggio lo manda Davide.
+- Primo caso: il mechanical rifling bench della upper forge terrace (Aron, Midnight del 26). L'assenza si registra al giro delle 22:35, nella riga di Aron del turno 2026-12-27_22, con la frase di Aron del 26 nel registro.
+
