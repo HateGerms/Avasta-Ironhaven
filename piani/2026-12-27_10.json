@@ -1,0 +1,55 @@
+{
+ "turno": "2026-12-27_10",
+ "destinazioni": [
+  "2026-12-27_14"
+ ],
+ "testi": {
+  "Vera": [
+   "At Aeryth's workbench on the upper forge terrace, as a fast learner, build the fifth and sixth telephone sets exactly like your pair, each with a carbon granule microphone, an iron diaphragm earpiece with its magnet and coil, a bell and a springy copper hook switch, and fit hook switches to your first pair too. Work until your new sets speak clearly to each other by wire, then tell Aeryth aloud how many working telephone sets with hook switches there are now."
+  ],
+  "Nyx": [
+   "First ask Kacia Binva to comb more hibiscus bast fibre for the spinning wheel. Then at the upright bast twining frame loom in the textile corner in Zone D, with your fast reflexes, weave your seven skeins of bast thread into plain bast cloth for clean bandages, as much as you can. At the end tell Kacia Binva aloud how many arm lengths of bast cloth you wove."
+  ],
+  "Iris": [
+   "At the precision assembly bench on the upper forge terrace tell Fabbro to cut brass strip into primer cup blanks for you all shift, rolling more brass strip first if the stores run short, his first job. With your elven precision press and finish brass primer cups and anvils for the 64 brass cases of 14.50 mm, each checked in your gauges, as many as you can, keeping them in a lidded box at your bench. At the end tell Baldrik aloud how many primer cups and anvils you made."
+  ],
+  "Julia": [
+   "In Zone D tell Lollino to keep coiling lidded clay jars like Vera's all shift, his first job. Then at your workbench on the upper forge terrace begin a new DC electric motor like the ten you made before, winding its coils on the laminations and copper wire at your bench, as far as you can this shift. At the end tell Kacia Binva aloud how far the new motor has come."
+  ],
+  "Varrik": [
+   "Through the speaking tube tell Aron to look over the great power plant on the eastern slope, the Great Boiler, the Great Turbine and the Great Dynamo, as his first job. Then at the wire drawing bench on the upper forge terrace pull more fine copper wire through the dies and insulate it with resin varnish and a tight bast wrapping into trunk line for the selector telephone, as much as you can. At the end tell Aeryth aloud how many meters you made."
+  ],
+  "Aeryth": [
+   "Mount your switchboard on the wall of the upper forge terrace beside the speaking tube and fit hook switches to your first pair of sets. With your elven precision pace the route of a trunk line from the switchboard to each of the other five stations, Kacia's hall, the chemistry laboratory, the gate by the strong room, Aron's post and the mouth of the secondary tubes, laying Varrik's seventy meters toward the nearest. Tell Varrik aloud how many meters each route needs."
+  ],
+  "Drogath": [
+   "At the old ore workings with your great troll strength dig all shift at the malachite copper vein Durin marked, with your massive high carbon steel troll pick, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of copper ore you dug."
+  ],
+  "Nymeris": [
+   "Gather with Arzazi the cold wood ash from the hearths of Zone D and the wood chip burner at Inner Siege Gate 2. In the chemistry laboratory leach the ash with clean water through your gravity filter and boil the lye down on your hotplate into dry potash, as much as you can, keeping it in a covered basin for the potassium chlorate of the primers. At the end tell Kacia Binva aloud how many pounds of potash you made."
+  ],
+  "Gromm": [
+   "With the Brak, your hovering cart, bring the copper ore heap from the loading bay up the inclined skid way to the big arc furnace on the upper forge terrace for Durin. Then with your great troll strength haul with the Brak all shift between the old ore workings and the big arc furnace, bringing every load of copper ore Drogath digs. At the end tell Kacia Binva aloud how many loads of copper ore lie by the big arc furnace."
+  ],
+  "Baldrik": [
+   "At your workbench on the upper forge terrace fit your copper hoses, gaskets and control switch onto your coolant pump unit and run it in a closed loop of clean water until no joint leaks, the primary power source shut and off, then put the coolant pump unit back in your pack. Then build from steel plate and ceramic tiles, making the plate at the electric arc forges first if none lies ready, a blast shield on its own stand for the first test of the primary power source."
+  ],
+  "Durin": [
+   "Go up to the big arc furnace on the upper forge terrace and smelt the malachite copper ore heap Gromm brings from the loading bay into clean copper ingots, as many as you can, for the telephone wire. At the end tell Varrik aloud how many copper ingots you poured."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ }
+}
