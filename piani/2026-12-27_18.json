@@ -32,7 +32,7 @@
    "With the Brak, your hovering cart, bring the native iron from the loading bay up the inclined skid way to the electric arc forges on the upper forge terrace for Durin. Then bring the three sacks of saltpeter crust Nyx left at the deep geothermal pools to Nymeris in the chemistry laboratory. Then haul with the Brak for Drogath, bringing every load of native iron from the old ore workings to the loading bay, and tell Kacia Binva aloud how many loads you brought."
   ],
   "Baldrik": [
-   "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, the rectangular alien power cell block and 1 of the 3 rectangular auxiliary power cell blocks from your hauling sack, keeping them in that sack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
+   "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 1 of the 3 rectangular auxiliary power cell blocks from your hauling sack, keeping it in that sack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
   ],
   "Durin": [
    "At the electric arc forges on the upper forge terrace forge from the native iron Gromm brings the bed frame and pull rod of the mechanical rifling bench for Baldrik, true and square, as far as you can. Then from what is left of that native iron forge thin soft iron laminations for Julia's electric motors, as many as you can. At the end tell Baldrik aloud what you forged."
@@ -67,9 +67,7 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
@@ -102,6 +100,16 @@
     "Aeryth": "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 3 Frozen Embers and 1 Talking Stone, keeping them in your pack if he is away. Then with your elven precision lay Varrik's trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it. Then lay the remaining line toward the mouth of the secondary tubes and tell Varrik aloud how many meters it lacks."
    },
    "verifica": "due caselle corrette e rilette dal server alle 19:26 di Dublino, identiche"
+  },
+  {
+   "ora": "2026-12-27T19:28Z",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 27 dicembre 19:26: «Ok di batterie voglio dargli qualcosa che non sia unico. Quindi doppioni.» Tolta subito la cella rettangolare del sacco, che è una sola; resta 1 delle 3 ausiliarie. La seconda batteria (un'altra ausiliaria o una delle due attive) aspetta la risposta di Davide.",
+   "prima": {
+    "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, the rectangular alien power cell block and 1 of the 3 rectangular auxiliary power cell blocks from your hauling sack, keeping them in that sack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
+   }
   }
  ]
 }
