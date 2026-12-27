@@ -5,7 +5,7 @@ Mondo **Atlas** · Ora di Dublino · Repository privato `HateGerms/Avasta-Ironha
 ## 1. Memoria operativa
 
 - **Nuova chat.** Leggere [gestore attivo](operativa/gestore.md), [direttive](fonti/00.md), [preferenze](fonti/01.md), [decisioni di Davide](allineamenti/decisioni.md), [stato vivo](stato.md), [attese](attese.md) e l'ultimo [registro](registri/). Verificare chiave, fase, aggiornamenti successivi e piani interrotti. Le domande richiedono solo lettura. Le direttive chiare si salvano e si verificano subito.
-- **Scelta del lavoro.** Partire dai [progetti aperti](allineamenti/progetti.md) e da [scorte e rese](allineamenti/scorte.md). Le regole dei prompt sono in [04](fonti/04.md); le vecchie strategie sono in [archivio](storico/strumenti-2026-12-27/).
+- **Scelta del lavoro.** Partire dai [progetti aperti](allineamenti/progetti.md) e da [scorte e rese](allineamenti/scorte.md). Le regole dei prompt sono nel [nucleo](fonti/04.md), da rileggere a ogni giro, e nelle [regole per situazione](fonti/04-situazioni.md); le vecchie strategie sono in [archivio](storico/strumenti-2026-12-27/).
 - **Giro autorizzato.** Seguire la [procedura di una pagina](operativa/giro.md) nella sola chat assegnata, con gli [strumenti](strumenti/README.md) che restano (Davide, [27 dicembre](allineamenti/decisioni.md#sistema-degli-ordini-semplificato)).
 
 Per i fatti prevalgono la scheda, poi la cronaca, poi il registro più recente e infine i riepiloghi. Conservare e segnalare le divergenze. Le decisioni più recenti di Davide prevalgono sulle precedenti nel loro ambito. Con dati insufficienti fermare le scritture interessate e avvisare Davide.

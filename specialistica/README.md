@@ -2,7 +2,7 @@
 
 [Indice generale](../README.md) · [Giro](../operativa/giro.md) · [Origini e revisioni](../storico/riordino-2026-12-24/README.md)
 
-Consultare ogni riga pertinente, anche quando lo stesso ordine copre più attività. Per gli ordini si parte dai [progetti aperti](../allineamenti/progetti.md) e da [scorte e rese](../allineamenti/scorte.md); 04 e 11 si consultano per l'attività coinvolta ([Davide, 27 dicembre](../allineamenti/decisioni.md#sistema-degli-ordini-semplificato)). Verificare anche la parte iniziale dell'inventario, gli ultimi dati sugli artefatti, l'avanzamento tecnologico, la squadra, gli obiettivi e l'eventuale missione. Aprire i dettagli quando incidono sulla scelta o c'è un dubbio.
+Consultare ogni riga pertinente, anche quando lo stesso ordine copre più attività. Per gli ordini si parte dai [progetti aperti](../allineamenti/progetti.md) e da [scorte e rese](../allineamenti/scorte.md); il [nucleo delle regole](../fonti/04.md) e le regole in breve di [11](../fonti/11.md) si rileggono a ogni giro, le [regole per situazione](../fonti/04-situazioni.md) quando il turno le richiede ([Davide, 27 dicembre](../allineamenti/decisioni.md#lettura-delle-regole-a-ogni-giro)). Verificare anche la parte iniziale dell'inventario, gli ultimi dati sugli artefatti, l'avanzamento tecnologico, la squadra, gli obiettivi e l'eventuale missione. Aprire i dettagli quando incidono sulla scelta o c'è un dubbio.
 
 | Quando serve | Dati correnti | Approfondimento |
 |---|---|---|
