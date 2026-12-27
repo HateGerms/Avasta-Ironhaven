@@ -67,8 +67,12 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [],
-  "Durin": []
+  "Baldrik": [
+   1
+  ],
+  "Durin": [
+   1
+  ]
  },
  "correzioni": [
   {
@@ -133,7 +137,7 @@
    "verifica": "casella corretta e riletta dal server alle 19:36 di Dublino, identica"
   },
   {
-   "ora": "2026-12-27T21:20Z",
+   "ora": "2026-12-27T21:21Z",
    "chi": [
     "Baldrik",
     "Durin"
@@ -142,7 +146,8 @@
    "prima": {
     "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, your recharged rectangular sealed power cell block and your unpowered rectangular auxiliary power cell block, keeping them in your pack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks.",
     "Durin": "At the electric arc forges on the upper forge terrace forge from the native iron Gromm brings the bed frame and pull rod of the mechanical rifling bench for Baldrik, true and square, as far as you can. Then from what is left of that native iron forge thin soft iron laminations for Julia's electric motors, as many as you can. At the end tell Baldrik aloud what you forged."
-   }
+   },
+   "verifica": "due caselle corrette e rilette dal server alle 21:21 di Dublino, identiche; il sito si è ricaricato a metà, dopo il salvataggio di Baldrik, e le funzioni di sito.js sono state reinstallate"
   }
  ]
 }

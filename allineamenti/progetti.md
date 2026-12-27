@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-**Ultimo aggiornamento** · Evening del 27 dicembre (`2026-12-27_18`), con gli ordini della Midnight. Inneschi: 60 coppette d'ottone, 16 once di clorato; alla Midnight la miscela d'innesco e le ultime quattro coppette. Polvere: 12 libbre nei vasi. Telefono: rispondono sala di Kacia, laboratorio e cancello; alla Midnight il posto di Aron. Binari in pausa per decisione di Davide: si va col Brak. Fonte: decide Claude, collegamento della pompa al Morning del 28. Officina delle canne: perforatrice col motore 8 che gira; banco di rigatura da costruire, alla Midnight Durin e Baldrik.
+**Ultimo aggiornamento** · Evening del 27 dicembre (`2026-12-27_18`), con gli ordini della Midnight. Inneschi: 60 coppette d'ottone, 16 once di clorato; alla Midnight la miscela d'innesco e le ultime quattro coppette. Polvere: 12 libbre nei vasi. Telefono: rispondono sala di Kacia, laboratorio e cancello; alla Midnight il posto di Aron. Binari in pausa per decisione di Davide: si va col Brak. Fonte: decide Claude, collegamento della pompa al Morning del 28. Officina delle canne: perforatrice col motore 8 che gira; banco di rigatura rimesso al suo posto da Ratiba il 27 sera (era un errore del gioco): alla Midnight Baldrik lo controlla e fa la linea d'olio della perforatrice, Durin forgia due barre da forare.
 
 ## 1. Munizioni armor piercing
 
