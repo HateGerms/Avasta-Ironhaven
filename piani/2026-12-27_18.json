@@ -67,7 +67,9 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [],
+  "Baldrik": [
+   1
+  ],
   "Durin": [
    1
   ]
@@ -109,7 +111,8 @@
    "perche": "Davide, 27 dicembre 19:26: «Ok di batterie voglio dargli qualcosa che non sia unico. Quindi doppioni.» Tolta subito la cella rettangolare del sacco, che è una sola; resta 1 delle 3 ausiliarie. La seconda batteria (un'altra ausiliaria o una delle due attive) aspetta la risposta di Davide.",
    "prima": {
     "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, the rectangular alien power cell block and 1 of the 3 rectangular auxiliary power cell blocks from your hauling sack, keeping them in that sack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
-   }
+   },
+   "verifica": "casella corretta e riletta dal server alle 19:28 di Dublino, identica"
   }
  ]
 }

@@ -42,5 +42,6 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni. Vasi co
 
 ## In attesa di Davide
 
+- **Gundren, seconda batteria** · Un'altra ausiliaria o una delle due attive (solo doppioni). Nell'ordine di Baldrik per ora c'è una sola ausiliaria; si può cambiare fino alle 22 del 27.
 - Strumento ad ago, maglio con la Repeated Motion Stone, primo drone, missione Dire Jungle.
 - Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori.

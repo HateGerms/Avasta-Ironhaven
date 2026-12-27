@@ -297,7 +297,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 | Varrik | 1 Place-Memory Stone | 1 → 0 |
 | Aeryth | 2 Frozen Embers (erano 3: Davide, 19:25) | 9 → 7 |
 | Aeryth | 1 Talking Stone (voce condivisa con Nymeris) | 3 → 2 |
-| Baldrik | 1 blocco cella rettangolare non ausiliario e 1 dei 3 ausiliari, dal sacco | nel sacco 1 + 3 → 0 + 2 |
+| Baldrik | 1 dei 3 blocchi ausiliari del sacco; la seconda batteria aspetta la risposta di Davide (solo doppioni: 19:26) | ausiliari nel sacco 3 → 2 |
 
 **Seguito, stessa sera.**
 
@@ -307,6 +307,8 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **19:20.** «Fai solo i loro tre testi. Se sono solo tre personaggi. Ci pensiamo dopo agli altri.» Corretti solo Varrik, Aeryth e Baldrik; gli altri otto ordini della Midnight restano quelli delle 18:38.
 
 - **19:25.** «Diamogli due Frozen Embers e due Boiling Stones. Invece che tre.» Corretti alle 19:26 gli ordini di Varrik e Aeryth, riletti dal server.
+
+- **19:26.** «Ok di batterie voglio dargli qualcosa che non sia unico. Quindi doppioni.» La cella rettangolare del sacco è una sola: tolta dall'ordine di Baldrik alle 19:28, riletto dal server. Resta 1 delle 3 ausiliarie. I doppioni fra le celle sono le 3 ausiliarie del sacco e le 2 attive: chiesto a Davide se la seconda batteria è un'altra ausiliaria o una delle due attive. Finché non risponde ne passa una sola.
 
 **Fatto alle 19:20-19:21**: i tre ordini corretti sul sito e riletti dal server, identici al [piano](../piani/2026-12-27_18.json). La consegna è il primo ordine di ognuno, sulla upper forge terrace, con le stesse parole: 📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away". Il ripiego c'è perché Gundren non si vede dal Morning del 25: se non è in casa gli oggetti restano a noi. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase è superata da questa decisione. Nell'ordine di Baldrik è uscito il montaggio della barra di Iris nella perforatrice, che dipendeva da una consegna dello stesso turno: si rimette al Morning del 28.
 
