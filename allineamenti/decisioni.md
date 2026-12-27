@@ -275,3 +275,33 @@ Dal Pre-dawn del 27 il Light Glass vale come vista al buio e basta: nessun ordin
 1. **Fonte primaria** · «Fai come vuoi. Voglio una cosa funzionante.» Le tappe del collaudo le decide Claude, gestore; si cerca una fonte che funzioni. Piano di Claude: al Morning del 28 collegare la pompa al circuito di raffreddamento alieno a fonte chiusa e spenta; poi la prima accensione in un turno a parte, dietro lo scudo, con chi ha i pezzi e un osservatore.
 2. **Binari** · «OK ramo di Brak.» Binari in pausa; il minerale si porta col Brak, in spola fra le vecchie coltivazioni e la terrazza.
 3. **Gundren** · «Ti devi chiedere di passare alcuni oggetti a Gundren.» Domanda aperta: quali oggetti passare a Gundren, da chi e quando. Nel Gear di Drogath c'è il Ray Gun «designated for Gundren»; la deep hole barrel boring rig era nata per lui (Morning del 17). Gundren non si vede dal 25 dicembre: prima va trovato.
+
+## Oggetti a Gundren
+
+**27 dicembre 2026 · Davide, Dublino, 19:06.** «Ok diamo a Gundren: 4 Perturbing Stones, 4 Soft Metal Sheets, 3 Boiling Stones, 3 Jumping Stones, 3 Repeated Motion Stones, 1 Delayed Metal sheet, 2 Observed Stones, 3 Frozen Embers, 1 coppia di Repelling Twins, 1 Place-Memory Stone, 1 Talking Stone. Però dimmi chi le dà a lui, che controllo gli inventari sul sito.» **19:08.** «Poi gli diamo anche due batteries, di quelle che ne abbiamo 4 uguali.»
+
+Vale per questa lista e basta: per questi oggetti supera il limite «niente pezzi alieni a Gundren» del 17 e 19 dicembre ([06](../fonti/06.md)). Il Ray Gun «designated for Gundren» di Drogath non è nella lista e resta a Drogath.
+
+Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](artefatti.md)). Si prende dalle voci singole, facili da controllare prima e dopo; dallo zaino condiviso delle elfe solo la Talking Stone.
+
+| Chi | Che cosa | Sulla sua scheda, prima → dopo |
+|---|---|---|
+| Varrik | 4 Perturbing Stones | 12 → 8 |
+| Varrik | 4 Soft Metal Sheets | 14 → 10 |
+| Varrik | 3 Boiling Stones | 11 → 8 |
+| Varrik | 3 Jumping Stones | 6 → 3 |
+| Varrik | 3 Repeated Motion Stones | 5 → 2 |
+| Varrik | 1 Delayed Metal sheet | 7 → 6 |
+| Varrik | 2 Observed Stones | 6 → 4 |
+| Varrik | 1 coppia di Repelling Twins | 2 → 1 |
+| Varrik | 1 Place-Memory Stone | 1 → 0 |
+| Aeryth | 3 Frozen Embers | 9 → 6 |
+| Aeryth | 1 Talking Stone (voce condivisa con Nymeris) | 3 → 2 |
+| Baldrik | 2 batterie, dal sacco | 3 → 1 blocchi ausiliari |
+
+Aperto con Davide:
+
+1. **Quali batterie.** Claude intende i quattro 📜 "rectangular auxiliary power-cell blocks" di Baldrik: tre nel sacco, uno scarico condiviso con Drogath e Gromm. L'altra lettura sono i quattro blocchi cella non ausiliari della stessa scheda: uno sigillato ricaricato, due attivi, uno nel sacco. In tutti e due i casi consegna Baldrik.
+2. **Quando.** La consegna si fa di persona e Gundren non si vede dal Morning del 25. Non al Pre-dawn del 28, dove Varrik passa il Volt a Baldrik.
+
+Dopo la consegna: controllare le tre schede e aggiornare la [tabella degli artefatti](artefatti.md).
