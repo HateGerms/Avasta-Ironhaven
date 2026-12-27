@@ -5,8 +5,6 @@
 
 **Evening risolto** · Undici esiti confrontati col piano effettivo e undici ordini Midnight confermati. [Registro](registri/2026-12-26_18.md).
 
-**Dal giro delle 10:35 del 26 al Pre-dawn del 27 incluso** · Rileggere il [piano degli undici](allineamenti/Ironhaven_26-27_dicembre_2026.md) e adattarlo agli esiti. Rivalutare Drone163 a ogni giro, diradando le visite se tace. Alla Midnight un solo rapporto di Aron. Al termine del Pre-dawn chiudere questo richiamo, mantenendo le attese aperte e i marcatori.
-
 ## 3. Attese con un tempo
 | Cosa | Dove | Quando si guarda |
 |---|---|---|

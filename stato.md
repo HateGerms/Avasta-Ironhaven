@@ -4,7 +4,7 @@
 
 [Registro](registri/2026-12-26_18.md) · [Attese e richiami](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md) · [Indice per attività](specialistica/README.md)
 
-**Priorità** · Fino al Pre-dawn del 27 applicare il [piano degli undici](allineamenti/Ironhaven_26-27_dicembre_2026.md) ai fatti verificati. Baldrik e Vera chiariscono fluido e funzione della fonte. Iris segue i sabot armor piercing e la qualità dell’intero lotto. Rapporto unico di Aron e primi passi di filatoio e trasporto. Proteggere le scorte di gioco e mediche, ospiti solo nelle aree comuni di Zone D. Proseguire tessili e manutenzione.
+**Priorità** · Fino al Pre-dawn del 27 applicare il [piano degli undici](storico/Ironhaven_26-27_dicembre_2026.md) ai fatti verificati. Baldrik e Vera chiariscono fluido e funzione della fonte. Iris segue i sabot armor piercing e la qualità dell’intero lotto. Rapporto unico di Aron e primi passi di filatoio e trasporto. Proteggere le scorte di gioco e mediche, ospiti solo nelle aree comuni di Zone D. Proseguire tessili e manutenzione.
 
 **Prossimo turno** · Midnight del 26 alle 22:00 di Dublino. [Piano](piani/2026-12-26_18.json) e [verifiche](piani/2026-12-26_18.verifiche.json) delle 11 prime caselle. Preservare le [rettifiche delle 21:01](operativa/gestore.md#consegna-a-claude-del-26-dicembre) per Nymeris e Aeryth e gli altri nove ordini. Seconde intatte. Dopo i resoconti preparare Pre-dawn e Morning nelle due caselle previste.
 

@@ -131,7 +131,7 @@ Dal resoconto del Noon verificare a ogni giro l'esito dell'[incarico di Baldrik]
 
 **26 dicembre 2026 · Davide, Dublino.** «Sì, aggiorna il piano su GitHub e il markdown e applicalo dal giro delle 10:35 in base ai resoconti del Noon.»
 
-Dal giro delle 10:35 del 26 leggere il [piano rivisto degli undici](Ironhaven_26-27_dicembre_2026.md) prima di assegnare i lavori. Confrontare gli esiti con la [rettifica del Noon](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Adattare le assegnazioni a ogni giro dall’Afternoon del 26 al Pre-dawn del 27 incluso. La traccia scade prima del Morning del 27 anche se le due caselle vengono preparate insieme. Restano valide le decisioni permanenti e le consegne aperte.
+Dal giro delle 10:35 del 26 leggere il [piano rivisto degli undici](../storico/Ironhaven_26-27_dicembre_2026.md) prima di assegnare i lavori. Confrontare gli esiti con la [rettifica del Noon](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Adattare le assegnazioni a ogni giro dall’Afternoon del 26 al Pre-dawn del 27 incluso. La traccia scade prima del Morning del 27 anche se le due caselle vengono preparate insieme. Restano valide le decisioni permanenti e le consegne aperte.
 
 Baldrik passa al [passo 20](#passo-20-dopo-i-sabot-di-baldrik) appena confermata la sua prova per Iris. Vera traduce quando il contatto con Drone163 lo consente. Diradare le visite in caso di silenzio e riprendere subito il dialogo se risponde, sempre con scorta. Restano validi i [vincoli di accensione e apertura](#autonomia-in-assenza-di-davide). Mulino da valutare sugli esiti, filatoio rinviato. Nessuno dei due è assegnato.
 
@@ -227,10 +227,16 @@ Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ric
 6. **Misure** · chi consegna dice quanti pezzi porta; rapporto di Kacia al Pre-dawn; tabella delle scorte e tabella delle rese per turno, come le tarature di novembre. Il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto. Davide: «Proviamo».
 7. **Peso** · procedura di una pagina e meno della metà dei programmi: restano `check.py`, `gear.py`, `giro.py` ridotto, `manutenzione.py` e `componenti.py`; gli altri vanno in archivio in `storico/`. Una regola nuova solo se lo stesso errore capita due volte; se entra una riga nella procedura, ne esce un'altra. Tolta anche la protezione delle modifiche manuali di Davide (23:51).
 
-Fino alla riscrittura dei file, i giri si fanno a mano coi passi nuovi. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.
+Riscrittura fatta il 27 dicembre alle 01:33: `giro.py` ridotto è diventato `piano.py`, la procedura è [operativa/giro.md](../operativa/giro.md) e gli altri programmi sono in `storico/strumenti-2026-12-27/`. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.
 
 ## Telefono a selettore e posta pneumatica in pausa
 
 **27 dicembre 2026 · Davide, Dublino, 01:17-01:21.** «Ci farebbe comodo un sistema per parlare a distanza.» Fra linea comune, telefono a selettore e radio a voce, Davide sceglie il telefono («più punti», «qualcosa di più effettivo») e scarta la radio «anche perché ci sono cose in ballo, centrale etc.». Alla proposta di Claude di mettere in pausa la posta pneumatica per tenere pochi progetti aperti, visto che il telefono ne copre gran parte dei messaggi: «Ok».
 
 Nuovo [progetto 25](scala.md), telefono a selettore fra sei punti: terrazza della forgia, sala di Kacia, laboratorio, cancello con la strong room, postazione di Aron, imbocco dei tunnel secondari. Ogni punto ha la sua linea in un cavo a sette fili e una manopola coi nomi dei punti; squilla solo il punto chiamato. Responsabile Aeryth. La posta pneumatica (progetto 24) è in pausa: la ruota e la cassa del ventilatore di Aeryth restano pronte per la ripresa.
+
+## Pulizia dei documenti dopo la semplificazione
+
+**27 dicembre 2026 · Davide, Dublino, 01:46-01:48.** Alla domanda «niente di obsoleto rimasto?» Claude elenca i documenti che descrivono ancora il sistema vecchio e chiede se pulirli; Davide: «Y». Aggiornati i file 00, 01, 04 e 11, la pagina del gestore, l'indice per attività, le lezioni e la copia dell'automazione. Il [piano fisso del 26-27 dicembre](../storico/Ironhaven_26-27_dicembre_2026.md) va in archivio, a Pre-dawn scritto. Nel file 04 i tredici passi del giro lasciano il posto alla procedura di una pagina e restano in [archivio](../storico/strumenti-2026-12-27/giro-del-batch-04.md); le regole provate restano tutte, da consultare per attività e non più da rileggere per intero a ogni giro.
+
+**26 dicembre 2026 · Davide, Dublino, 23:32.** Decade la regola «mai mostrare ad altri giocatori testi che dicono dov'è la base, e mai "Ironhaven" nei testi per loro»: «Ormai è obsoleto». Restano in gioco il riserbo con gli ospiti su terrazza, ambienti privati e tecnologia aliena, e la frase per l'estraneo incontrato fuori (file 04).

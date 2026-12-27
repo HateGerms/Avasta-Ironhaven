@@ -12,7 +12,7 @@
 
 ## Priorità dopo il rientro
 
-**[Davide, 26 dicembre](decisioni.md#piano-dal-noon-del-26-al-pre-dawn-del-27)** · Dal giro delle 10:35 al Pre-dawn del 27 incluso vale il [piano rivisto](Ironhaven_26-27_dicembre_2026.md). Adeguare i lavori agli esiti effettivi. Durin e Drogath alle barre, Fabbro agli attrezzi di Aron, Lollino con Iris. Nymeris segue il laboratorio e Julia è l’unica responsabile del nuovo lotto di polvere di gioco. Nyx lavora senza pesi, Gromm cura i carichi. Per lo studio iniziale della fonte bastano Baldrik e Vera quando libera. Aeryth e Nymeris intervengono al collaudo.
+**[Davide, 26 dicembre](decisioni.md#piano-dal-noon-del-26-al-pre-dawn-del-27)** · Dal giro delle 10:35 al Pre-dawn del 27 incluso vale il [piano rivisto](../storico/Ironhaven_26-27_dicembre_2026.md). Adeguare i lavori agli esiti effettivi. Durin e Drogath alle barre, Fabbro agli attrezzi di Aron, Lollino con Iris. Nymeris segue il laboratorio e Julia è l’unica responsabile del nuovo lotto di polvere di gioco. Nyx lavora senza pesi, Gromm cura i carichi. Per lo studio iniziale della fonte bastano Baldrik e Vera quando libera. Aeryth e Nymeris intervengono al collaudo.
 
 **Davide, 25 dicembre 2026, Dublino, dopo l’Evening.** Dal prossimo giro autorizzato, finire i sabot e aumentare la riserva di polvere da sparo in gioco. Cercare una soluzione ripetibile che dia più scorta in meno turni. Tenere separati i due risultati. Valutare i progressi dalle cronache e dal Gear, senza impegnare un turno in un nuovo conteggio già confermato. Proseguono in parallelo il [contatto con Drone163](decisioni.md#contatto-con-drone163), con Vera e scorta in allerta, e gli altri lavori aperti. Rispettare le pause e le [attese](../attese.md).
 

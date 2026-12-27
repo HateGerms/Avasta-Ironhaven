@@ -1,6 +1,6 @@
 # Lezioni confermate e approvate
 
-Integrazioni all'[indice delle strategie](../storico/strumenti-2026-12-27/strategie.md). Qui entrano solo metodi confermati da un risultato di gioco e approvati espressamente da Davide. Le proposte e i risultati ancora incerti rimangono nel rispettivo registro. Per ogni nuova riga usare il codice di un'attività esistente, una sola indicazione concreta, il collegamento al registro con il personaggio e la decisione datata di Davide. Verificare sempre entrambe le fonti.
+L'[indice delle strategie](../storico/strumenti-2026-12-27/strategie.md) è in archivio dal 27 dicembre; queste lezioni restano. Qui entrano solo metodi confermati da un risultato di gioco e approvati espressamente da Davide. Le proposte e i risultati ancora incerti rimangono nel rispettivo registro. Per ogni nuova riga usare il codice di un'attività esistente, una sola indicazione concreta, il collegamento al registro con il personaggio e la decisione datata di Davide. Verificare sempre entrambe le fonti.
 
 | Attività | Indicazione adottata | Riscontro in partita | Approvazione |
 | --- | --- | --- | --- |
@@ -10,3 +10,5 @@ Integrazioni all'[indice delle strategie](../storico/strumenti-2026-12-27/strate
 | produzione | A ogni turno ogni personaggio fa avanzare un obiettivo; faccende e controlli stanno al massimo in una riga dentro quel lavoro. | Al [Morning del 26](../registri/2026-12-26_06.md) Aeryth sgombra il corridoio per una visita che non avviene e Nymeris rilegge i registri senza ottenere cifre: due turni interi senza prodotto | Davide, 2026-12-26 08:22 |
 | passaggio | Un trasferimento fra i nostri che non serve al turno non occupa un turno intero: sta in una riga dentro un lavoro, oppure si rimanda. | Al [Morning del 26](../registri/2026-12-26_06.md) le due piastrelle restano a Gromm, che dorme; il piano del Noon gli ridava lo stesso ordine per un turno intero | Davide, 2026-12-26 08:22 |
 | delega | Una carenza segnalata da Kacia va con una riga a chi fa quel mestiere, viveri a Kacia e corde ad Arzazi; se torna sempre si costruisce una macchina, e un personaggio la segue solo se è urgente. | Al [Morning del 26](../registri/2026-12-26_06.md) Julia tesse tela da bende e Nymeris ne ricava medicazioni, col filato di Nyx previsto al Noon: tre personaggi per qualche benda | Davide, 2026-12-26 08:22 |
+
+**27 dicembre 2026** · Due righe sono superate dai [mestieri degli abitanti](decisioni.md#mestieri-degli-abitanti) e dal [sistema semplificato](decisioni.md#sistema-degli-ordini-semplificato): «misura», perché ora chi consegna dice a voce quanti pezzi porta e Kacia fa il rapporto al Pre-dawn; e «delega» nella parte sulle corde ad Arzazi, che ora fa la polvere.

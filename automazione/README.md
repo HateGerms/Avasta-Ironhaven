@@ -1,4 +1,4 @@
-> **Dal 27 dicembre 2026** il giro segue la [procedura di una pagina](../operativa/giro.md); i collegamenti sotto agli strumenti vecchi puntano a file ora in [archivio](../storico/strumenti-2026-12-27/).
+> **Copia del giro di ChatGPT, sospeso dal 26 dicembre 2026.** Il gestore attivo è in [gestore](../operativa/gestore.md). Il testo salvato in `backup.json` descrive la procedura precedente: prima di un ripristino va riscritto sulla [procedura di una pagina](../operativa/giro.md). I collegamenti agli strumenti vecchi puntano all'[archivio](../storico/strumenti-2026-12-27/).
 
 # Configurazione del giro di Ironhaven
 
@@ -8,7 +8,7 @@ Il file JSON conserva le istruzioni e le impostazioni del giro ChatGPT al moment
 
 Il giro segue la [procedura corrente](../operativa/giro.md) e consulta le [schede specialistiche](../specialistica/README.md) per attività. Prima di un ripristino verificare anche questi percorsi e l'[indice](../README.md). Il [testo precedente al riordino](../storico/riordino-2026-12-24/automazione/backup.json) resta per confronto.
 
-L'aggiornamento della [scala e delle schede](../storico/strumenti-2026-12-27/scala.md) si esegue a ogni turno risolto. Per i nuovi piani usare la versione 4 con i riferimenti alla coppia verificata su GitHub. Conservare queste istruzioni anche dopo un ripristino.
+A ogni turno risolto si aggiornano la [tabella dei progetti](../allineamenti/progetti.md) e le [scorte](../allineamenti/scorte.md). Conservare queste istruzioni anche dopo un ripristino.
 
 ## Verifica delle istruzioni brevi
 
