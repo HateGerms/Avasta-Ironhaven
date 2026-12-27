@@ -15,7 +15,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
 | Potassa | esaurita | Noon del 23 | Inneschi |
 | Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 | Antisettico, inneschi |
-| Sabot armor piercing | 53 approvati, 2 fuori misura nella cassetta del banco | Iris a Baldrik e Gear di Iris, Morning del 27 | Munizioni |
+| Sabot armor piercing | 69 approvati, più 4 fuori misura nella scatola del banco | Iris a Baldrik e Gear, Noon del 27 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
 | Cartucce armor piercing pronte | Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4 | Gear, 26 dicembre | Difesa |
 | Vasi col coperchio vuoti | 7 crudi sulla rastrelliera in Zone D; le giare di Julia cotte dal Pre-dawn, da scaricare al Noon | Vera a Kacia, Morning del 27 | Salnitro, antisettico, polvere |
@@ -52,3 +52,5 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Filo rivestito, Julia | circa 150 metri | tarature di novembre |
 | Motore elettrico, Julia | due turni: avvolgimento e vernice, poi montaggio; in parallelo ne porta avanti più d'uno | dicembre, motori dal settimo al nono |
 | Viaggio da Ironhaven al confine di Cliffs Foot | un'ora e tre quarti a piedi | tarature di novembre |
+
+**Noon del 27** · Polvere nera: 4 libbre del Morning più 8 del Noon, in asciugatura nella nicchia calda di Zone D. Salnitro: 38 libbre dal carico nuovo, macinate e sigillate, più 38 macinate nel magazine vault prima. Giare cotte col coperchio: 8 al laboratorio di Nymeris; 7 crude sulla rastrelliera e altre di Lollino. Filo di bast: 7 matasse. Linea telefonica isolata: 70 metri. Minerale alla baia di carico: 4 carichi di ferro nativo, 1 di rame; mezzo carico di rame alle vecchie coltivazioni. Apparecchi del telefono: 4.

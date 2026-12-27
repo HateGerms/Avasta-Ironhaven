@@ -1,14 +1,14 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-27_06 · Morning del 27 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-27_10 · Noon del 27 dicembre 2026 · Atlas
 
-[Registro](registri/2026-12-27_06.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
+[Registro](registri/2026-12-27_10.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
 
 Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://github.com/HateGerms/Avasta-Ironhaven/blob/ac9b4da/stato.md) resta nella cronologia.
 
 **Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
 
-**Prossimo turno** · Noon del 27 alle 10:00 di Dublino. [Ordini](piani/2026-12-27_06.json) scritti e riletti dal server alle 09:17, seconde caselle vuote.
+**Prossimo turno** · Afternoon del 27 alle 14:00 di Dublino. [Ordini](piani/2026-12-27_10.json) scritti e riletti dal server alle 10:50, seconde caselle vuote.
 
 ## Posizioni
 
@@ -18,11 +18,11 @@ Undici Healthy in Volcanic Mouth. In terrazza Iris, Aeryth e Baldrik. In Zone D 
 
 Cinque aperti, dettaglio nella [tabella](allineamenti/progetti.md).
 
-- **Munizioni armor piercing** · 53 sabot su 64 bossoli. Arzazi ha lasciato il cancello e ha fatto la prima carica di polvere, 4 libbre. Salnitro: 38 libbre macinate nel magazine vault, metà del carico nuovo raffinata. Inneschi fermi senza potassa.
+- **Munizioni armor piercing** · 69 sabot, più dei 64 bossoli. Polvere: 12 libbre in asciugatura, Arzazi ne fa un lotto al giorno. Salnitro: 38 libbre nuove macinate. Inneschi: all'Afternoon Iris fa coppette e incudinette, Nymeris la potassa dalla cenere.
 - **Fonte primaria del Brak II** · Chiusa e spenta, l'apertura resta col sì di Davide. La pompa del liquido di raffreddamento gira e manda acqua: mancano tubi, interruttore e collegamento al circuito alieno.
 - **Binari** · Circa 1340 rotaie da tre metri: rotaie ferme, decisione di Davide in attesa. Minerale in corso: vene di ferro nativo, rame, galena e grafite segnate, due carichi di ferro col Brak a turno.
 - **Filatoio a motore** · Montato e funzionante nell'angolo tessile di Zone D, prima matassa fatta. Al Noon fila Nyx.
-- **Telefono a selettore** · La prima coppia di apparecchi parla da un capo all'altro della terrazza. Mancano selettore, ganci, bobine d'induzione e linea isolata: al Noon Aeryth al selettore, Varrik al filo, Vera a una seconda coppia.
+- **Telefono a selettore** · 4 apparecchi, centralino a sei contatti che chiama, 70 metri di linea isolata. All'Afternoon Vera fa il quinto e il sesto, Aeryth monta il centralino e misura le linee, Varrik fa altra linea, Durin fonde il rame.
 
 In pausa: posta pneumatica.
 
@@ -38,7 +38,7 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni. Vasi co
 - **Gundren** · Alleato autonomo, posizione incerta, nessuna delega. Il Ray Gun destinato a lui è ancora nel Gear di Drogath.
 - **Light Glass** · Nerfato dal Pre-dawn del 27: solo vista al buio. Al suo posto doti di razza e abilità dei personaggi ([decisione](allineamenti/decisioni.md#nerf-del-light-glass)).
 - **Aron** · Rapporto della Midnight del 26 ricevuto: tornio e alesatrice in ordine, perforatrice per canne senza giunto del motore, banco di rigatura non montato.
-- **Stazione di ricarica** · Prima carica ordinata al Noon del 27: la cella ausiliaria di Baldrik. Poi ogni due giorni.
+- **Stazione di ricarica** · Prima carica fatta al Noon del 27: la cella ausiliaria di Baldrik, poi riposta nello zaino. Prossima al Noon del 29, il Volt di Varrik.
 
 ## In attesa di Davide
 

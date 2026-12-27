@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-**Ultimo aggiornamento** · Morning del 27 dicembre (`2026-12-27_06`), con gli ordini del Noon.
+**Ultimo aggiornamento** · Noon del 27 dicembre (`2026-12-27_10`), con gli ordini dell'Afternoon. Sabot 69, oltre i 64 bossoli: chiusi. Polvere 12 libbre. Inneschi: coppette d'ottone a Iris e potassa a Nymeris dall'Afternoon. Telefono: 4 apparecchi, centralino a sei contatti che chiama, 70 metri di linea. Rame: Durin lo fonde al big arc furnace. Pompa con tubi e interruttore: prova in circuito chiuso e scudo all'Afternoon.
 
 ## 1. Munizioni armor piercing
 
