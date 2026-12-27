@@ -67,7 +67,9 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [],
+  "Baldrik": [
+   1
+  ],
   "Durin": [
    1
   ]
@@ -124,14 +126,15 @@
    "verifica": "casella corretta e riletta dal server alle 19:35 di Dublino, identica"
   },
   {
-   "ora": "2026-12-27T19:37Z",
+   "ora": "2026-12-27T19:36Z",
    "chi": [
     "Baldrik"
    ],
    "perche": "Davide, 27 dicembre 19:36: «No. In questo caso, puoi dirlo. Per la precisione dello scambio.» Le due celle si chiamano con le parole della scheda, «recharged» e «unpowered» comprese. La REGOLA del controllo sulle parole di carica è superata da questa decisione, solo per questa consegna.",
    "prima": {
     "Baldrik": "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, your sealed rectangular power cell block and the rectangular auxiliary power cell block you share with Drogath and Gromm, keeping them in your pack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
-   }
+   },
+   "verifica": "casella corretta e riletta dal server alle 19:36 di Dublino, identica"
   }
  ]
 }
