@@ -306,7 +306,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **19:15.** «Dui batteria diamogli una ausiliaria e una di quelle che ha Baldrik.» Fra le quattro non ausiliarie Claude ha scelto quella del sacco (📜 "one rectangular alien power-cell block"); le due attive e quella sigillata ricaricata restano a Baldrik. Detto a Davide, che può cambiarla prima delle 22.
 - **19:20.** «Fai solo i loro tre testi. Se sono solo tre personaggi. Ci pensiamo dopo agli altri.» Corretti solo Varrik, Aeryth e Baldrik; gli altri otto ordini della Midnight restano quelli delle 18:38.
 
-- **19:25.** «Diamogli due Frozen Embers e due Boiling Stones. Invece che tre.» Corretti alle 19:27 gli ordini di Varrik e Aeryth, riletti dal server.
+- **19:25.** «Diamogli due Frozen Embers e due Boiling Stones. Invece che tre.» Corretti alle 19:26 gli ordini di Varrik e Aeryth, riletti dal server.
 
 **Fatto alle 19:20-19:21**: i tre ordini corretti sul sito e riletti dal server, identici al [piano](../piani/2026-12-27_18.json). La consegna è il primo ordine di ognuno, sulla upper forge terrace, con le stesse parole: 📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away". Il ripiego c'è perché Gundren non si vede dal Morning del 25: se non è in casa gli oggetti restano a noi. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase è superata da questa decisione. Nell'ordine di Baldrik è uscito il montaggio della barra di Iris nella perforatrice, che dipendeva da una consegna dello stesso turno: si rimette al Morning del 28.
 
