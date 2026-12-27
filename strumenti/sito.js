@@ -1,0 +1,122 @@
+// Funzioni da incollare nella pagina di avasta-new-god.com (browser integrato o cloud) per il giro.
+// Vivono in window finché la pagina non si ricarica: la navigazione fra le schede si fa
+// cliccando i collegamenti del sito, così restano. Provate il 26-27 dicembre 2026.
+//
+//   await window.__L('Durin')                      legge una scheda dalla pagina aperta
+//   await window.__scrivi('Durin', testo)          scrive la prima casella vuota e la rilegge
+//   await window.__correggi('Durin', vecchio, nuovo)  cambia una prima casella già scritta
+//   await window.__server('Durin')                 rilegge le caselle dal server
+//
+// Il Gear si prende solo da __L: l'HTML scaricato con fetch lo dà incompleto.
+// Mentre il turno è in calcolo le caselle sono bloccate e __L dà inCalcolo: true.
+
+(() => {
+window.__IDS = {
+  Vera: '6831d465-d1ac-4a6e-a41f-33b7958363ca',
+  Nyx: '028dac3d-9b71-441d-a311-40058e5a6ce0',
+  Iris: '21be3dc1-f17f-4e50-8001-28741d9a051d',
+  Julia: 'bf0f2773-b4cc-4d89-b2f5-b92886872a0b',
+  Varrik: 'a377bcb5-7a6b-4f80-a8d7-14b69d05f544',
+  Aeryth: '20968717-84c9-4fb5-b726-e9a13650acd5',
+  Drogath: '37adc389-3844-4bf8-9817-db054b35fcd2',
+  Nymeris: '546a37e9-80a8-48de-96f8-b8dfdd6f4062',
+  Gromm: 'b5d38b6b-e4e2-4197-bb64-6526560c56da',
+  Baldrik: '0b87eca1-308c-41b4-9fcf-c5947a830017',
+  Durin: '991ca651-d551-45ab-9eb0-4ab85dfc4776',
+};
+
+window.asideH = () => [...document.querySelectorAll('aside')].find(a => a.querySelector('h1'));
+window.__tx = e => ((e && (e.innerText || e.textContent)) || '').trim();
+const PRIMA = 'Edit instruction for the coming turn';
+const SECONDA = 'Edit optional instruction for the following turn';
+
+// Va alla scheda cliccando il collegamento del sito. Il collegamento alla zona (?view=zone) non va toccato.
+window.__vai = async (id) => {
+  const dove = '/dashboard/characters/' + id;
+  if (location.pathname !== dove) {
+    const trova = () => document.querySelector(`a[href="${dove}"], a[href="${dove}#instructions"]`);
+    let a = trova();
+    if (!a) { document.querySelector('a[href="/dashboard"]').click(); for (let i = 0; i < 40 && !trova(); i++) await new Promise(r => setTimeout(r, 300)); a = trova(); }
+    a.click();
+    for (let i = 0; i < 40 && location.pathname !== dove; i++) await new Promise(r => setTimeout(r, 250));
+  }
+  for (let i = 0; i < 40; i++) { const as = asideH(); if (as && document.querySelectorAll('main article').length > 3 && location.pathname === dove && !location.search) break; await new Promise(r => setTimeout(r, 300)); }
+  await new Promise(r => setTimeout(r, 500));
+};
+
+// Legge la scheda: salute, posto, zona, caselle, Gear completo e le scene dell'ultimo turno.
+window.__L = async (nome) => {
+  const tx = window.__tx;
+  await window.__vai(window.__IDS[nome]);
+  const as = asideH();
+  if (!as || tx(as.querySelector('h1')).split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
+  const sez = t => { const h = [...as.querySelectorAll('h2')].find(h => tx(h).toUpperCase() === t); return h ? h.nextElementSibling : null; };
+  const g = sez('GEAR'), lo = sez('LOCATION'), ist = sez('INSTRUCTIONS');
+  const voci = g ? [...g.children].map(tx).filter(Boolean) : [];
+  const bt = l => { const b = as.querySelector(`button[aria-label="${l}"]`); return b ? tx(b) : null; };
+  const arts = [...document.querySelectorAll('main article')];
+  const eTurno = a => { const h = a.querySelector('h3'); return h && /\d{4} ·/.test(tx(h)) ? tx(h) : null; };
+  const teste = arts.map((a, i) => [i, eTurno(a)]).filter(x => x[1]);
+  const ult = teste[teste.length - 1];
+  return {
+    nome: tx(as.querySelector('h1')), salute: tx(sez('HEALTH')), luogo: lo ? tx(lo.querySelector('p') || lo) : null, zona: tx(sez('ZONE')),
+    prima: bt(PRIMA), seconda: bt(SECONDA), inCalcolo: ist ? /being calculated/i.test(tx(ist)) : null,
+    turno: ult ? ult[1] : null, intestazione: ult ? tx(arts[ult[0]]) : null,
+    voci, scene: ult ? arts.slice(ult[0] + 1).map(tx).filter(Boolean) : [],
+  };
+};
+
+// Scrive la prima casella, solo se è vuota, e la rilegge dalla pagina.
+window.__scrivi = async (nome, testo) => {
+  await window.__vai(window.__IDS[nome]);
+  let aside = asideH();
+  if (!aside || aside.querySelector('h1').innerText.trim().split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
+  let ta = aside.querySelector('textarea');
+  if (!ta) {
+    const ed = aside.querySelector(`button[aria-label="${PRIMA}"]`);
+    if (ed) return {nome, errore: 'casella gia piena', uguale: ed.innerText.trim() === testo};
+    const give = [...aside.querySelectorAll('button')].find(b => /new instructions/i.test(b.innerText));
+    if (!give) return {nome, errore: 'nessun pulsante'};
+    give.click();
+    for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
+  }
+  if (!ta || ta.value) return {nome, errore: 'textarea assente o non vuota'};
+  Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, testo);
+  ta.dispatchEvent(new Event('input', {bubbles: true}));
+  await new Promise(r => setTimeout(r, 300));
+  [...aside.querySelectorAll('button')].find(b => b.innerText.trim() === 'Save').click();
+  let letto = null;
+  for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 300)); const as = asideH(); if (!as) continue; const ed = as.querySelector(`button[aria-label="${PRIMA}"]`); if (ed && !as.querySelector('textarea')) { letto = ed.innerText.trim(); break; } }
+  return {nome, ok: letto === testo, len: (letto || '').length};
+};
+
+// Cambia una prima casella già scritta, solo se il testo attuale è quello atteso.
+window.__correggi = async (nome, vecchio, testo) => {
+  await window.__vai(window.__IDS[nome]);
+  let aside = asideH();
+  if (!aside || aside.querySelector('h1').innerText.trim().split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
+  const ed = aside.querySelector(`button[aria-label="${PRIMA}"]`);
+  if (!ed) return {nome, errore: 'nessuna casella da modificare'};
+  if (ed.innerText.trim() !== vecchio) return {nome, errore: 'testo attuale diverso', attuale: ed.innerText.trim().slice(0, 80)};
+  ed.click();
+  let ta; for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
+  if (!ta) return {nome, errore: 'textarea assente'};
+  Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, testo);
+  ta.dispatchEvent(new Event('input', {bubbles: true}));
+  await new Promise(r => setTimeout(r, 300));
+  const sv = [...aside.querySelectorAll('button')].find(b => b.innerText.trim() === 'Save');
+  if (!sv) return {nome, errore: 'Save assente'};
+  sv.click();
+  let letto = null;
+  for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 300)); const as = asideH(); if (!as) continue; const e2 = as.querySelector(`button[aria-label="${PRIMA}"]`); if (e2 && !as.querySelector('textarea')) { letto = e2.innerText.trim(); break; } }
+  return {nome, ok: letto === testo, len: (letto || '').length};
+};
+
+// Rilegge le caselle dal server, senza passare dalla pagina aperta. Vale per i testi, non per il Gear.
+window.__server = async (nome) => {
+  const h = await fetch('/dashboard/characters/' + window.__IDS[nome], {cache: 'no-store'}).then(x => x.text());
+  const d = new DOMParser().parseFromString(h, 'text/html');
+  const bt = l => { const b = d.querySelector(`button[aria-label="${l}"]`); return b ? b.textContent.trim() : null; };
+  return {nome, prima: bt(PRIMA), seconda: bt(SECONDA)};
+};
+})();
