@@ -1,0 +1,55 @@
+{
+ "turno": "2026-12-27_06",
+ "destinazioni": [
+  "2026-12-27_10"
+ ],
+ "testi": {
+  "Vera": [
+   "At Aeryth's workbench on the upper forge terrace, as a fast learner, build a second pair of telephone sets exactly like Aeryth's first pair, each with a carbon granule microphone, an iron diaphragm earpiece with its magnet and coil, and a bell, sifting the carbon granules fine as she did. Work until your own voice passes clearly by wire from one of your sets to the other, then tell Aeryth aloud how many working telephone sets there are now."
+  ],
+  "Nyx": [
+   "At the motorized spinning wheel in the textile corner in Zone D, with your fast reflexes, spin bast thread from the combed fibre Kacia Binva laid ready, skein after skein, as many as you can. At the end tell Kacia Binva aloud how many skeins of bast thread you spun."
+  ],
+  "Iris": [
+   "At the precision assembly bench on the upper forge terrace tell Fabbro to keep cutting and roughing out sabot blanks of Aluminum Lithium alloy for you all shift, his first job. With your elven precision finish masterwork armor piercing sabots for the 14.50 mm cases, each checked in your gauges, as many as you can. At the end count them into your pack and tell Baldrik aloud how many sabots you now hold in all."
+  ],
+  "Julia": [
+   "Unload the fired lidded jars from the cooled electric ceramic kiln on the upper forge terrace and bring them to Nymeris in the chemistry laboratory, telling Kacia Binva aloud how many you brought. In Zone D tell Lollino to coil more lidded clay jars like Vera's all shift, his first job. Then with Arzazi make black powder in the magazine vault as you taught him, from the refined saltpeter, as much as you safely can, and tell Kacia Binva aloud how many pounds you two made."
+  ],
+  "Varrik": [
+   "Through the speaking tube tell Aron to keep the wire drawing bench and its motor oiled while you work. At the wire drawing bench on the upper forge terrace pull fine copper wire through the dies and insulate it with resin varnish and a tight bast wrapping into trunk line for the selector telephone, as much as you can, winding it on spools. At the end tell Aeryth aloud how many meters of insulated trunk line you made."
+  ],
+  "Aeryth": [
+   "At your workbench on the upper forge terrace build the selector switchboard for the telephone, with a rotary selector for six stations, a hook switch for each set and induction coils, making first any tool still missing. With your elven precision test it with your first pair of sets until either set rings the other through the switchboard, then tell Varrik aloud what the switchboard still lacks."
+  ],
+  "Drogath": [
+   "At the old ore workings with your great troll strength dig all shift at the native iron seam Durin marked, with your massive high carbon steel troll pick, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads you dug."
+  ],
+  "Nymeris": [
+   "In the chemistry laboratory refine all the remaining white saltpeter crust in its sacks into clean saltpeter crystals as you did this morning, batch after batch, keeping them in covered basins, and tell Kacia Binva aloud how many pounds of refined saltpeter the new load gave in all. Then grind the new crystals fine for black powder as you did for the magazine vault, as much as you can, sealing them in covered basins for Julia and Arzazi."
+  ],
+  "Gromm": [
+   "Bring the second load of native iron with the Brak, your hovering cart, to the loading bay at the foot of the skid way. Then with your great troll strength haul with the Brak all shift between the old ore workings and the loading bay, keeping the iron ore and the copper ore in separate heaps. At the end tell Kacia Binva aloud how many loads of iron and how many of copper lie at the loading bay."
+  ],
+  "Baldrik": [
+   "At the charging station on the upper forge terrace, the big arc furnace cold, set your unpowered rectangular auxiliary power cell block, whose energy is beyond any dynamo, to charge, admiring aloud the alien stabilizer and regulator box that feeds it, and at the end of the shift put the auxiliary power cell block back in your pack. Meanwhile at your workbench make copper hoses with greased gaskets and a control switch for your coolant pump unit, the primary power source shut and off."
+  ],
+  "Durin": [
+   "At the old ore workings with your structural intuition dig the malachite copper vein you marked with your high carbon steel pick, as much as you can, loading Gromm's hovering cart when he comes and keeping clear of the weak roof you marked. At the end tell Gromm aloud how many loads of copper ore you dug."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ }
+}
