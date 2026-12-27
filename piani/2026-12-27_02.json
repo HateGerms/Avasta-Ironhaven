@@ -1,0 +1,55 @@
+{
+ "turno": "2026-12-27_02",
+ "destinazioni": [
+  "2026-12-27_06"
+ ],
+ "testi": {
+  "Vera": [
+   "On the upper forge terrace tell Lollino that from today his trade is ceramics and masonry, and go with him to Julia's drying rack in Zone D. As a fast learner coil with Lollino lidded clay jars exactly like the jars Julia left drying there, each with its own lid, as many as you can, and stand them on the drying rack. At the end tell Kacia Binva aloud how many new lidded clay jars stand there."
+  ],
+  "Nyx": [
+   "Show Gromm the four full sacks of white saltpeter crust when he comes to the pools. Then walk to your own sleeping place and sleep until noon."
+  ],
+  "Iris": [
+   "At the precision assembly bench on the upper forge terrace tell Fabbro to cut and rough out sabot blanks of Aluminum Lithium alloy for you all shift, his first job today. With your elven precision finish masterwork armor piercing sabots for the 14.50 mm cases, each checked in your gauges, starting with any blanks already at your bench, as many as you can. At the end count them into your pack and tell Baldrik aloud how many sabots you now hold in all."
+  ],
+  "Julia": [
+   "Bring Arzazi from the inner gate, telling him that from today his trade is black powder and that the bars, the wire alarms, Doghdba and Zippy keep the gate without him. Teach Arzazi to make black powder as you make it, from the refined saltpeter in Nymeris's labeled jars and the ground stores in the magazine vault, until he makes one batch of grains right himself, spreads them thin on the copper shelves of the warm rock niche in Zone D and tells Kacia Binva aloud how many pounds he made."
+  ],
+  "Varrik": [
+   "Carry the masterwork hardwood frame and spoked drive wheel of the motorized spinning wheel from Julia's workbench on the upper forge terrace, with the spare tenth electric motor, down to the textile corner in Zone D. Mount there your tool steel spindle and hardwood bobbin, the motor with its pulley and switch and a driving band of twisted bast cord, until the spindle spins true under power. Then prove it by spinning a first skein of bast thread from the fibre in Kacia's stores."
+  ],
+  "Aeryth": [
+   "At your workbench on the upper forge terrace begin the first pair of telephone sets for the selector telephone, each with a carbon granule microphone, an iron diaphragm earpiece with its magnet and coil, and a bell, drawing more copper wire first if the stores run short and making first any tool still missing. With your elven precision work until your own voice passes clearly by wire from one set to the other across the terrace, then tell Iris aloud what the pair still lacks."
+  ],
+  "Drogath": [
+   "Go with Durin through the secondary tubes to the old ore workings with your massive high carbon steel troll pick and your braided root hauling harness. With your great troll strength dig all shift at the vein Durin marks first with his chalk sign, loading Gromm's hovering cart full each time Gromm brings it. At the end of the shift tell Gromm aloud how many full loads you dug."
+  ],
+  "Nymeris": [
+   "In the dining and quartermaster hall in Zone D ask Kacia Binva to comb and lay ready all her bast fibre for the motorized spinning wheel, as much as she can. In the chemistry laboratory set out your vats and filters, and when Gromm brings the four full sacks of white saltpeter crust refine all of it into clean saltpeter crystals as you did with the two earlier loads, keeping them in covered vessels. Then tell Kacia Binva aloud how many pounds of refined saltpeter you now hold in all."
+  ],
+  "Gromm": [
+   "Take the Brak, your hovering cart, through the secondary tubes to the pools, load the four full sacks of white saltpeter crust Nyx shows you and bring them to Nymeris in the chemistry laboratory, telling Nymeris aloud how many sacks you bring. Then with your great troll strength haul with the Brak all shift for Drogath at the old ore workings, bringing every full load of ore to the loading bay at the foot of the skid way. At the end tell Kacia Binva aloud how many loads you brought."
+  ],
+  "Baldrik": [
+   "Through the speaking tube tell Aron to clean and oil the wire drawing bench and its motor first, then every machine on his round. At your workbench bench test your unpowered cylindrical coolant pump unit with clean water in a basin, the primary power source staying shut and off, making first any tool still missing, until clean water runs steadily through the pump. Then tell Iris aloud what the pump does and what it still lacks, and put the coolant pump unit back in your pack."
+  ],
+  "Durin": [
+   "Go with Drogath through the secondary tubes to the old ore workings and with your structural intuition read the stone for the richest veins you can find of native iron, copper, lead, graphite and limestone, in that order, marking each with a sign of your white chalk and setting Drogath to dig at the first. Then tell Gromm aloud at the workings what each marked vein holds and how thick it runs. When done, mark with your chalk every stretch of weak roof in the old ore workings."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ }
+}

@@ -33,7 +33,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo |
 | Circuito di raffreddamento provato | Baldrik con Varrik | Pompa del liquido di raffreddamento nel Gear di Baldrik, acqua, tubi | Da fare: prova a banco con acqua, fonte spenta e chiusa |
 | Comando a distanza | Aeryth | — | Pronto: pulsante, cavo e protezione nel Gear di Aeryth |
-| Controllo termico all'avvio | Nymeris col Light Glass | — | Al collaudo |
+| Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Al collaudo |
 | Riparo e appoggio protetto | Durin | Acciaio, piastrelle | Da fare prima del collaudo |
 
 ## 3. Binari della miniera
