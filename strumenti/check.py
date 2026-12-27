@@ -85,8 +85,8 @@ RITORNO = (r"\b(Mist Stones?|Repel Stones?|Repeated Motion Stones?|Soft Metal Sh
 # 16 dic, 20:33 (Davide; obiettivo 3 di 25; 02a 13, impianti fissi): un artefatto puo' restare montato in un impianto di casa che ha un nome suo.
 IMPIANTI = []
 # frase d'effetto di ogni artefatto usato (11 dic, 10:16-10:33): segno che deve esserci, frase lunga / corta (tabella in 13b)
+CALORE_LENTE = r"heat bloom|orange glow|warm or cold|\bheat\b|\bwarm\w*|hot spots?|hot plumes?|hot swelling|runs? hot|running hot|cools? unevenly|raw sores?"
 EFFETTI = {
- r"Light Glass": (r"heat bloom|orange glow|warm or cold|\bheat\b|hot spots?|hot plumes?|hot swelling|runs? hot|running hot|cools? unevenly|raw sores?", "Use your Light Glass plate to see the warm heat bloom of every alien / ogni frase del controllo termico in 02a3 (hot spot, hot plume, runs hot, hot swelling, cools unevenly)"),
  r"Mist Stone": (r"\bhid(e|es|ing|den)\b", "whose freezing green cloud hides your shape and heat from every eye / hidden from every eye in its green cloud"),
  r"Repel Stones?": (r"blast doors|gliding above the ground|hovering", "which held massive blast doors hovering / nel Brak basta la forma piena: 'that four Repel Stones hold gliding above the ground' (02a F)"),
  r"Repeated Motion Stones?": (r"on its own", "which after one push drives itself forward again and again on its own / that moves again on its own"),
@@ -281,8 +281,11 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
                 if _usi:
                     probs.append(f"REGOLA: {nome.replace('?', '')} senza il suo effetto, se lo si usa ('{frase}', 02d 27)")
         if re.search(r"Light Glass", t):
+            # 27 dic, 02:46 (Davide: "E' un nerf"): dal Pre-dawn del 27 la lente rende chiaro il buio e non mostra piu' il calore
+            if any(re.search(r"Light Glass", f) and re.search(CALORE_LENTE, f, re.I) for f in fr):
+                probs.append("REGOLA: Light Glass nerfato: non mostra piu' il calore, solo vista al buio; usare doti di razza e abilita' (Davide, 27 dic, 02:46)")
             if any(n in ELFI for n in nomi_k) and re.search(r"\b(making|make|makes|turning|turns) (the )?dark\w* (\w+ )?(bright|glow)|dark (areas|spaces|rooms?) (appear|look|glow)", t, re.I):
-                probs.append("REGOLA: Light Glass che rende chiaro il buio a un'elfa: doppia la vista notturna; per le elfe solo il calore (Davide, 11 dic, 14:57)")
+                probs.append("REGOLA: Light Glass che rende chiaro il buio a un'elfa: doppia la vista notturna; dopo il nerf del 27 dic alle elfe la lente non da' niente (Davide, 11 dic, 14:57)")
         m = re.search(RITORNO, t)
         if m and re.search(r"\bthe Brak\b", t) and m.group(0).startswith("Repel"):
             m = None          # 02a F: le quattro pietre restano nelle tasche degli angoli del Brak
@@ -429,10 +432,6 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         if ("Nyx" in nomi_k and not re.search(r"sense of smell|smelling|sniffing", t, re.I)
                 and re.search(r"\b(stores|jars|hides|tanning|must|dishes|cell|gas|vent|vents|fissure|crack|cracks|water|spring|insulation|grease)\b", t, re.I)):
             nota += " | NOTA: Nyx in una faccenda dove il fiuto dice qualcosa: 'with your directional sense of smell' (02a D, 15 dic)"
-        if (re.search(r"\b(check|checks|checking|inspect|inspects|inspecting|test|tests|testing|find (every|the) (leak|fault|crack)|leaks?|cools?|cooling|overheat\w*|runs? hot|hot spots?)\b", t, re.I)
-                and not re.search(r"Light Glass", t)
-                and any(_n in LIGHT_GLASS for _n in nomi_k)):
-            nota += " | NOTA: controlla o prova qualcosa e ha una Light Glass: un guasto che scalda si vede senza smontare (02a D, 15 dic)"
         # 14 dic, 10:44-10:46 (Davide: "Hai delle Direttive? Durin puo' fare molte cose"): turno pieno e lavoro vero, come REGOLA
         _veglia = bool(re.search(r"\b(keep watch|stand guard|on guard|watch from|watch until|fire on sight)\b", t, re.I))
         _esente = bool(re.search(r"\bsleep\b", t, re.I)) or bool(vg) or _veglia
@@ -590,11 +589,11 @@ def autotest():
         ({"Nyx": "Go east to Volcanic Mouth."}, dict(turno="Evening", dove={"Nyx": "Wild Shore"}), "non risulta un confine"),
         ({"Nyx": "Go east to Dire Jungle, gathering resin from every tree you pass."}, dict(turno="Evening", dove={"Nyx": "Bright Jungle"}), "dentro la frase del viaggio"),
         ({"Nyx": "Fill your woven bark basket with shells. Then go east to Bright Jungle."}, dict(turno="Evening", dove={"Nyx": "Wild Shore"}), "lavoro prima del salto"),
-        ({"Aeryth": "Staying in Inside Crashed UFO, look through your Light Glass plate and call what you see."}, dict(turno="Noon"), "Light Glass senza"),
+        ({"Aeryth": "Staying in Inside Crashed UFO, look through your Light Glass plate and call what you see."}, dict(turno="Noon"), "la Light Glass si ordina con verbo e scopo"),
         ({"Aeryth": "Staying in Inside Crashed UFO, hide in the green cloud of your Mist Stone."}, dict(turno="Noon"), "deve tornarci"),
         ({"Durin": "With your structural intuition read the lower deck and lead the team on."}, dict(turno="Noon", dove={"Durin": "Inside Crashed UFO"}), "Staying in Inside Crashed UFO"),
         ({"Varrik": "Forge three light steel shields for Kacia Binva, Arzazi and Aron."}, dict(turno="Afternoon"), "turno non pieno"),
-        ({"Aeryth": "Use your Light Glass plate from the gate apron on the strong room, telling Vera aloud whether the door is shut. Then wire alarm bells in Zone D to the contact switches of both gates, as many as you can."}, dict(turno="Evening"), "senza il suo effetto"),
+        ({"Aeryth": "Use your Light Glass plate to see the warm heat bloom of Drone163 through the strong room door, telling Vera aloud whether he moves. Then wire alarm bells in Zone D to the contact switches of both gates, as many as you can."}, dict(turno="Evening"), "Light Glass nerfato"),
         ({"Varrik": "Keeping your alien pieces in your pack, count every kind of salvage on the inner apron. Then forge for each of Kacia Binva, Arzazi and Aron a light round steel shield with a leather arm strap and a steel tipped spear. Then hang a caged electric lamp outside the bars of the strong room, as many as you can."}, dict(turno="Afternoon"), "col manico"),
         ({"Durin": "Ask Kacia Binva in Zone D to set out at dusk a tray of roast goat, fish, fruit, seeds and a pinch of salt for the strong room. Then with your structural intuition read the deep tubes for the pale bauxite and mark the richest seam with chalk for Drogath and Gromm. Then read the muscovite pegmatite intrusion where the fluorite and molybdenite lie and mark with chalk the cassiterite, the heavy black tin stone."}, dict(turno="Afternoon", dove={"Durin": CASA}), "nessun lavoro che produce"),
         ({"Drogath": "Staying in Inside Crashed UFO, load your Gatling gun with forty rounds."}, dict(turno="Noon"), "armor piercing"),
@@ -637,7 +636,7 @@ def autotest():
                 falliti += 1
                 print(f"AUTOTEST FALLITO: atteso '{atteso}' per {P}\n{buf.getvalue()}")
     buoni = {"Gromm": "With your great troll strength lift and hold every heavy piece for Baldrik, Iris and Julia at the new metal lathe on the upper forge terrace as they show you, carrying from the terrace stores the motor, the steel and the tools they ask for.",
-             "Aeryth": "Staying in Inside Crashed UFO, follow Durin room by room behind Ironcrown's Aegis, hidden from every eye in the green cloud of the Mist Stone in your gloved left hand. With elven precision, hearing and night vision, reading the light and air shimmer through your Light Glass plate showing every warm heat bloom, call every alien you see to Nymeris and fire your Ray Gun that melts clean through anything in your bare right hand from the shield's edge. Wrap the Mist Stone in your pack.",
+             "Aeryth": "Staying in Inside Crashed UFO, follow Durin room by room behind Ironcrown's Aegis, hidden from every eye in the green cloud of the Mist Stone in your gloved left hand. With elven precision, hearing and night vision, reading the light and air shimmer, call every alien you see to Nymeris and fire your Ray Gun that melts clean through anything in your bare right hand from the shield's edge. Wrap the Mist Stone in your pack.",
              "Nyx": "Go east to Dire Jungle, your directional sense of smell and fast reflexes keeping you clear of the swamp pools and of every danger."}
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
@@ -663,7 +662,7 @@ def autotest():
     # 17 dic, 03:28: la veglia di Nyx con la Mist Stone nel ciondolo (02a2 V11) non chiede il ritorno nello zaino
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        _controlla_testi({"Nyx": "Walk the wall and the ash slope from cover to cover within call until dawn, hidden in the green cloud of the Mist Stone in your open chest locket, your Ray Gun that melts anything a valley away ready in your bare hand. With your directional sense of smell and night vision, use the Light Glass plate in your goggles to see every warm heat bloom, name aloud to Durin every beast and stranger and which way it comes from, and wake him at any that comes on. At dawn snap your chest locket shut."}, turno="Pre-dawn")
+        _controlla_testi({"Nyx": "Walk the wall and the ash slope from cover to cover within call until dawn, hidden in the green cloud of the Mist Stone in your open chest locket, your Ray Gun that melts anything a valley away ready in your bare hand. With your directional sense of smell and night vision, name aloud to Durin every beast and stranger and which way it comes from, and wake him at any that comes on. At dawn snap your chest locket shut."}, turno="Pre-dawn")
     if "deve tornarci" in buf.getvalue() or "contenitore senza" in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: il ciondolo di Nyx viene segnalato\n" + buf.getvalue())
