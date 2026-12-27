@@ -35,13 +35,12 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni. Vasi co
 - **Abitanti** · Aron manutenzione, Kacia magazzino, viveri, conti e cuoio, Arzazi polvere (ha lasciato il cancello al Morning del 27), Lollino ceramica e muratura, Fabbro fucina ([mestieri](allineamenti/decisioni.md#mestieri-degli-abitanti)). Si nominano a ogni turno fino al 29 dicembre circa.
 - **Drone163** · Nella strong room, porta chiusa. Al Pre-dawn del 27 respiro regolare, nessuna parola. Visite rade, sempre Vera con una scorta.
 - **Ospiti** · Thiggak, Kaldrak, Littletoe e Black Rose accolti il 26 in Zone D, partenza non narrata. Riserbo su terrazza, ambienti privati e tecnologia aliena.
-- **Gundren** · Alleato autonomo, non si vede dal Morning del 25 dicembre. Il Ray Gun destinato a lui è nel Gear di Drogath e ci resta. Davide ha deciso di passargli undici tipi di artefatti e due batterie: consegnano Varrik, Aeryth e Baldrik ([lista](allineamenti/decisioni.md#oggetti-a-gundren)).
+- **Gundren** · Alleato autonomo, non si vede dal Morning del 25 dicembre. Il Ray Gun destinato a lui è nel Gear di Drogath e ci resta. Davide ha deciso di passargli undici tipi di artefatti e due celle: la consegna è nella Midnight del 27, da Varrik, Aeryth e Baldrik sulla terrazza ([lista](allineamenti/decisioni.md#oggetti-a-gundren)). Esito da leggere al giro delle 22:35.
 - **Light Glass** · Nerfato dal Pre-dawn del 27: solo vista al buio. Al suo posto doti di razza e abilità dei personaggi ([decisione](allineamenti/decisioni.md#nerf-del-light-glass)).
 - **Aron** · Rapporto della Midnight del 26 ricevuto: tornio e alesatrice in ordine, perforatrice per canne senza giunto del motore, banco di rigatura non montato.
 - **Stazione di ricarica** · Prima carica fatta al Noon del 27: la cella ausiliaria di Baldrik, poi riposta nello zaino. Prossima al Noon del 29, il Volt di Varrik.
 
 ## In attesa di Davide
 
-- **Gundren** · In che turno fare la consegna, e quali batterie intende (ausiliarie o no).
 - Strumento ad ago, maglio con la Repeated Motion Stone, primo drone, missione Dire Jungle.
 - Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori.

@@ -297,11 +297,15 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 | Varrik | 1 Place-Memory Stone | 1 → 0 |
 | Aeryth | 3 Frozen Embers | 9 → 6 |
 | Aeryth | 1 Talking Stone (voce condivisa con Nymeris) | 3 → 2 |
-| Baldrik | 2 batterie, dal sacco | 3 → 1 blocchi ausiliari |
+| Baldrik | 1 blocco cella rettangolare non ausiliario e 1 dei 3 ausiliari, dal sacco | nel sacco 1 + 3 → 0 + 2 |
 
-Aperto con Davide:
+**Seguito, stessa sera.**
 
-1. **Quali batterie.** Claude intende i quattro 📜 "rectangular auxiliary power-cell blocks" di Baldrik: tre nel sacco, uno scarico condiviso con Drogath e Gromm. L'altra lettura sono i quattro blocchi cella non ausiliari della stessa scheda: uno sigillato ricaricato, due attivi, uno nel sacco. In tutti e due i casi consegna Baldrik.
-2. **Quando.** La consegna si fa di persona e Gundren non si vede dal Morning del 25. Non al Pre-dawn del 28, dove Varrik passa il Volt a Baldrik.
+- **19:10-19:12.** «Lo facciamo al Pre-dawn» · «No» · «Hai ragione già troppe cose al predawn. Facciamolo ora.» La consegna va nella Midnight del 27, che si risolve alle 22.
+- **19:13.** «Una cosa, non serve nominare gli effetti degli oggetti per questo caso. Solo i nomi.»
+- **19:15.** «Dui batteria diamogli una ausiliaria e una di quelle che ha Baldrik.» Fra le quattro non ausiliarie Claude ha scelto quella del sacco (📜 "one rectangular alien power-cell block"); le due attive e quella sigillata ricaricata restano a Baldrik. Detto a Davide, che può cambiarla prima delle 22.
+- **19:20.** «Fai solo i loro tre testi. Se sono solo tre personaggi. Ci pensiamo dopo agli altri.» Corretti solo Varrik, Aeryth e Baldrik; gli altri otto ordini della Midnight restano quelli delle 18:38.
 
-Dopo la consegna: controllare le tre schede e aggiornare la [tabella degli artefatti](artefatti.md).
+**Fatto alle 19:20-19:21**: i tre ordini corretti sul sito e riletti dal server, identici al [piano](../piani/2026-12-27_18.json). La consegna è il primo ordine di ognuno, sulla upper forge terrace, con le stesse parole: 📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away". Il ripiego c'è perché Gundren non si vede dal Morning del 25: se non è in casa gli oggetti restano a noi. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase è superata da questa decisione. Nell'ordine di Baldrik è uscito il montaggio della barra di Iris nella perforatrice, che dipendeva da una consegna dello stesso turno: si rimette al Morning del 28.
+
+Al giro delle 22:35: controllare sulle tre schede che cosa è uscito dal Gear, leggere nelle tre cronache se Gundren c'era, aggiornare la [tabella degli artefatti](artefatti.md) e dirlo a Davide. Ciò che non è passato si riordina solo col suo sì.
