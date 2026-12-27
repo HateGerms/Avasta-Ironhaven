@@ -1,14 +1,14 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-27_10 · Noon del 27 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-27_14 · Afternoon del 27 dicembre 2026 · Atlas
 
-[Registro](registri/2026-12-27_10.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
+[Registro](registri/2026-12-27_14.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
 
 Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://github.com/HateGerms/Avasta-Ironhaven/blob/ac9b4da/stato.md) resta nella cronologia.
 
 **Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
 
-**Prossimo turno** · Afternoon del 27 alle 14:00 di Dublino. [Ordini](piani/2026-12-27_10.json) scritti e riletti dal server alle 10:50, seconde caselle vuote.
+**Prossimo turno** · Evening del 27 alle 18:00 di Dublino. [Ordini](piani/2026-12-27_14.json) scritti e riletti dal server alle 14:39, seconde caselle vuote.
 
 ## Posizioni
 
@@ -18,11 +18,11 @@ Undici Healthy in Volcanic Mouth. In terrazza Iris, Aeryth e Baldrik. In Zone D 
 
 Cinque aperti, dettaglio nella [tabella](allineamenti/progetti.md).
 
-- **Munizioni armor piercing** · 69 sabot, più dei 64 bossoli. Polvere: 12 libbre in asciugatura, Arzazi ne fa un lotto al giorno. Salnitro: 38 libbre nuove macinate. Inneschi: all'Afternoon Iris fa coppette e incudinette, Nymeris la potassa dalla cenere.
-- **Fonte primaria del Brak II** · Chiusa e spenta, l'apertura resta col sì di Davide. La pompa del liquido di raffreddamento gira e manda acqua: mancano tubi, interruttore e collegamento al circuito alieno.
+- **Munizioni armor piercing** · 69 sabot e 64 bossoli. Polvere: 12 libbre, all'Evening Arzazi la mette nei vasi se è asciutta. Inneschi: 28 coppette d'ottone con incudinetta e 167 di rame, 4,5 libbre di potassa; all'Evening Nymeris fa il clorato di potassio.
+- **Fonte primaria del Brak II** · Chiusa e spenta. Pompa con tubi e interruttore provata senza perdite; scudo d'acciaio e ceramica pronto accanto al banco di Baldrik. Resta il collegamento al circuito alieno e il primo collaudo: aspettano il sì di Davide.
 - **Binari** · Circa 1340 rotaie da tre metri: rotaie ferme, decisione di Davide in attesa. Minerale in corso: vene di ferro nativo, rame, galena e grafite segnate, due carichi di ferro col Brak a turno.
 - **Filatoio a motore** · Montato e funzionante nell'angolo tessile di Zone D, prima matassa fatta. Al Noon fila Nyx.
-- **Telefono a selettore** · 4 apparecchi, centralino a sei contatti che chiama, 70 metri di linea isolata. All'Afternoon Vera fa il quinto e il sesto, Aeryth monta il centralino e misura le linee, Varrik fa altra linea, Durin fonde il rame.
+- **Telefono a selettore** · 6 apparecchi con gancio, centralino al muro accanto al tubo acustico, linea fino alla sala di Kacia. All'Evening Aeryth monta gli apparecchi alla sala di Kacia, al laboratorio e al cancello; mancano poi 110 metri per il posto di Aron e l'imbocco dei tunnel.
 
 In pausa: posta pneumatica.
 

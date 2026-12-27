@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-**Ultimo aggiornamento** · Noon del 27 dicembre (`2026-12-27_10`), con gli ordini dell'Afternoon. Sabot 69, oltre i 64 bossoli: chiusi. Polvere 12 libbre. Inneschi: coppette d'ottone a Iris e potassa a Nymeris dall'Afternoon. Telefono: 4 apparecchi, centralino a sei contatti che chiama, 70 metri di linea. Rame: Durin lo fonde al big arc furnace. Pompa con tubi e interruttore: prova in circuito chiuso e scudo all'Afternoon.
+**Ultimo aggiornamento** · Afternoon del 27 dicembre (`2026-12-27_14`), con gli ordini dell'Evening. Inneschi: 28 coppette d'ottone con incudinetta, 167 di rame nella nicchia calda, 4,5 libbre di potassa; all'Evening il clorato di potassio. Telefono: 6 apparecchi con gancio, centralino al muro, linea fino alla sala di Kacia, misure delle altre: laboratorio 38 m, cancello 58, posto di Aron 64, tunnel 46. Rame: 14 lingotti. Fonte: pompa provata senza perdite, scudo pronto; resta il collegamento al circuito alieno e il primo collaudo, che aspetta il sì di Davide. Officina delle canne: all'Evening giunto della perforatrice e banco di rigatura.
 
 ## 1. Munizioni armor piercing
 
