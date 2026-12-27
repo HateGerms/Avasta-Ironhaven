@@ -288,14 +288,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 |---|---|---|
 | Varrik | 4 Perturbing Stones | 12 → 8 |
 | Varrik | 4 Soft Metal Sheets | 14 → 10 |
-| Varrik | 3 Boiling Stones | 11 → 8 |
+| Varrik | 2 Boiling Stones (erano 3: Davide, 19:25) | 11 → 9 |
 | Varrik | 3 Jumping Stones | 6 → 3 |
 | Varrik | 3 Repeated Motion Stones | 5 → 2 |
 | Varrik | 1 Delayed Metal sheet | 7 → 6 |
 | Varrik | 2 Observed Stones | 6 → 4 |
 | Varrik | 1 coppia di Repelling Twins | 2 → 1 |
 | Varrik | 1 Place-Memory Stone | 1 → 0 |
-| Aeryth | 3 Frozen Embers | 9 → 6 |
+| Aeryth | 2 Frozen Embers (erano 3: Davide, 19:25) | 9 → 7 |
 | Aeryth | 1 Talking Stone (voce condivisa con Nymeris) | 3 → 2 |
 | Baldrik | 1 blocco cella rettangolare non ausiliario e 1 dei 3 ausiliari, dal sacco | nel sacco 1 + 3 → 0 + 2 |
 
@@ -305,6 +305,8 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **19:13.** «Una cosa, non serve nominare gli effetti degli oggetti per questo caso. Solo i nomi.»
 - **19:15.** «Dui batteria diamogli una ausiliaria e una di quelle che ha Baldrik.» Fra le quattro non ausiliarie Claude ha scelto quella del sacco (📜 "one rectangular alien power-cell block"); le due attive e quella sigillata ricaricata restano a Baldrik. Detto a Davide, che può cambiarla prima delle 22.
 - **19:20.** «Fai solo i loro tre testi. Se sono solo tre personaggi. Ci pensiamo dopo agli altri.» Corretti solo Varrik, Aeryth e Baldrik; gli altri otto ordini della Midnight restano quelli delle 18:38.
+
+- **19:25.** «Diamogli due Frozen Embers e due Boiling Stones. Invece che tre.» Corretti alle 19:27 gli ordini di Varrik e Aeryth, riletti dal server.
 
 **Fatto alle 19:20-19:21**: i tre ordini corretti sul sito e riletti dal server, identici al [piano](../piani/2026-12-27_18.json). La consegna è il primo ordine di ognuno, sulla upper forge terrace, con le stesse parole: 📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away". Il ripiego c'è perché Gundren non si vede dal Morning del 25: se non è in casa gli oggetti restano a noi. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase è superata da questa decisione. Nell'ordine di Baldrik è uscito il montaggio della barra di Iris nella perforatrice, che dipendeva da una consegna dello stesso turno: si rimette al Morning del 28.
 
