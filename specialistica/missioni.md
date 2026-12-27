@@ -4,7 +4,7 @@
 
 ## Prima di partire
 
-Controllare autorizzazione, data e obiettivo della missione, persone presenti, carichi, ritorno e zone adiacenti. Una missione o una nuova uscita richiedono una decisione di Davide. Per ogni viaggio applicare 04 e la [strategia di viaggio](../strumenti/strategie.md). Usare le regole del turno risolto e verificare la destinazione sulle schede.
+Controllare autorizzazione, data e obiettivo della missione, persone presenti, carichi, ritorno e zone adiacenti. Una missione o una nuova uscita richiedono una decisione di Davide. Per ogni viaggio applicare 04 e la [strategia di viaggio](../storico/strumenti-2026-12-27/strategie.md). Usare le regole del turno risolto e verificare la destinazione sulle schede.
 
 Mappa, da nord a sud: Overlook Plateau, UFO Crash Site (dentro la nave: Inside Crashed UFO), Cliffs Foot, Volcanic Mouth (Ironhaven).
 

@@ -4,7 +4,7 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-[Schede dei progetti](progetti.json) · [Metodo e controlli](../strumenti/scala.md) · [Scala di riferimento](../fonti/07.md)
+[Schede dei progetti](progetti.json) · [Metodo e controlli](../storico/strumenti-2026-12-27/scala.md) · [Scala di riferimento](../fonti/07.md)
 
 ## Stato per turno
 

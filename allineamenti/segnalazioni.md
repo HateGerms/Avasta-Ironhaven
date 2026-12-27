@@ -1,6 +1,6 @@
 # Macchinari che Aron dichiara assenti
 
-[Manutenzione](manutenzione.md) · [Inventario](inventario.md) · [Come registrare il riscontro](../strumenti/manutenzione.md) · [Accesso](../strumenti/accesso.md)
+[Manutenzione](manutenzione.md) · [Inventario](inventario.md) · [Come registrare il riscontro](../strumenti/manutenzione.md) · [Accesso](../storico/strumenti-2026-12-27/accesso.md)
 
 Davide ha autorizzato il 24 dicembre 2026 un messaggio privato su Discord a **Ratiba**, developer di Avasta, per ogni sparizione documentata. L'assistente del giro gestisce l'invio. Il programma di manutenzione tiene traccia degli episodi senza collegarsi a Discord.
 
