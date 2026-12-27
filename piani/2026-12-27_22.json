@@ -50,18 +50,51 @@
    "At the electric arc forges on the upper forge terrace tell Fabbro to heat and hammer tungsten steel bar with you all shift, his first job. With your structural intuition forge from it straight round blanks for Iris's sub caliber penetrators, all alike and close to finished size, as many as you can, and lay them to cool beside the motorized lathe. At the end tell Varrik aloud how many penetrator blanks lie ready."
   ]
  },
- "note": "Pre-dawn (prima casella) e Morning (seconda casella) del 28, scritti al giro delle 22:35 del 27. Al Pre-dawn dormono Arzazi, Aron, Lollino e Fabbro; Kacia sveglia per il rapporto a Nymeris. Il Morning di Baldrik usa il Volt, che riceve da Varrik al Pre-dawn: se il passaggio non riesce si corregge al giro delle 02:35.",
+ "note": "Pre-dawn (prima casella) e Morning (seconda casella) del 28, scritti al giro delle 22:35 del 27. Al Pre-dawn dormono Arzazi, Aron, Lollino e Fabbro; Kacia sveglia per il rapporto a Nymeris. Il Morning di Baldrik usa il Volt, che riceve da Varrik al Pre-dawn: se il passaggio non riesce si corregge al giro delle 02:35. Ventidue caselle scritte e rilette dal server verso le 22:45 di Dublino, impronte uguali al piano.",
  "riletti": {
-  "Vera": [],
-  "Nyx": [],
-  "Iris": [],
-  "Julia": [],
-  "Varrik": [],
-  "Aeryth": [],
-  "Drogath": [],
-  "Nymeris": [],
-  "Gromm": [],
-  "Baldrik": [],
-  "Durin": []
+  "Vera": [
+   1,
+   2
+  ],
+  "Nyx": [
+   1,
+   2
+  ],
+  "Iris": [
+   1,
+   2
+  ],
+  "Julia": [
+   1,
+   2
+  ],
+  "Varrik": [
+   1,
+   2
+  ],
+  "Aeryth": [
+   1,
+   2
+  ],
+  "Drogath": [
+   1,
+   2
+  ],
+  "Nymeris": [
+   1,
+   2
+  ],
+  "Gromm": [
+   1,
+   2
+  ],
+  "Baldrik": [
+   1,
+   2
+  ],
+  "Durin": [
+   1,
+   2
+  ]
  }
 }

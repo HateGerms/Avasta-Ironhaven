@@ -18,5 +18,5 @@
 ## Catalogo
 
 - Una riga per voce del Gear: `id` stabile, `chi` (Baldrik o Varrik), `gruppo`, `nome` copiato esatto dalla scheda.
-- Un componente nuovo nel Gear si aggiunge in fondo. Uno che cambia nome sulla scheda si aggiorna nel `nome` mantenendo l'ID. Uno consumato o passato ad altri si toglie dal catalogo solo se non compare più nel diario; altrimenti resta e si segna nella nota dell'evento.
+- Un componente nuovo nel Gear si aggiunge in fondo. Uno che cambia nome sulla scheda si aggiorna nel `nome` mantenendo l'ID. Uno passato ad altri prende nel campo `chi` il nome di chi lo ha avuto (oggi solo Gundren) e resta in pagina fuori dalla rotazione. Uno consumato si toglie solo se non compare nel diario.
 - `python3 strumenti/componenti.py --controlla` verifica catalogo, diario e pagina senza scrivere.

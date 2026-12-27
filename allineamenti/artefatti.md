@@ -2,28 +2,28 @@
 
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
-**Conteggio degli artefatti del 27 dicembre 2026** · Dalle undici schede lette alle 18:34 e rilette alle 19:00 di Dublino, identiche voce per voce ([lettura](../letture/2026-12-27_18.json)). I totali tornano col [censimento del 15 dicembre](../fonti/06.md) più i sedici artefatti trovati da Varrik il 22: otto tipi sono saliti di due ciascuno (Soft Metal, Boiling, Light Glass, Perturbing, Delayed Metal, Jumping, Observed, Repeated Motion).
+**Conteggio degli artefatti del 27 dicembre 2026, dopo la Midnight** · Dalle undici schede lette dalle 22:36 di Dublino ([lettura](../letture/2026-12-27_22.json)), dopo la [consegna a Gundren](decisioni.md#oggetti-a-gundren): 24 artefatti in meno rispetto all'Evening, contando una coppia di Repelling Twins come uno. Prima della consegna i totali tornavano col [censimento del 15 dicembre](../fonti/06.md) più i sedici artefatti trovati da Varrik il 22: otto tipi sono saliti di due ciascuno (Soft Metal, Boiling, Light Glass, Perturbing, Delayed Metal, Jumping, Observed, Repeated Motion).
 
 | Artefatto | Quanti | Chi li tiene |
 |---|---|---|
 | Ray Gun | 56 | Julia 20, Iris 20, Aeryth 6, Nymeris 2, Gromm 2, uno a testa Vera, Nyx, Varrik, Drogath (📜 "designated for Gundren"), Baldrik, Durin |
-| Perturbing Stones | 24 | Varrik 12, zaino delle elfe 9, Durin 2, Julia 1 |
-| Soft Metal Sheets | 22 | Varrik 14, elfe 6, Durin 2 |
-| Boiling Stones | 19 | Varrik 11, elfe 5, Durin 2, Nyx 1 |
-| Jumping Stones | 19 | elfe 9, Varrik 6, Durin 2, Julia 2 |
-| Repeated Motion Stones | 19 | elfe 12, Varrik 5, Durin 2 |
+| Perturbing Stones | 20 | Varrik 8, zaino delle elfe 9, Durin 2, Julia 1 |
+| Soft Metal Sheets | 18 | Varrik 10, elfe 6, Durin 2 |
+| Boiling Stones | 17 | Varrik 9, elfe 5, Durin 2, Nyx 1 |
+| Jumping Stones | 16 | elfe 9, Varrik 3, Durin 2, Julia 2 |
+| Repeated Motion Stones | 16 | elfe 12, Varrik 2, Durin 2 |
 | Light Glass | 18 | elfe 5 nello zaino più una nell'elmo di ciascuna, Varrik 4, Durin 2, una a testa Vera, Nyx (occhiali), Iris, Julia, Baldrik |
-| Delayed Metal sheets | 15 più una crepata | Varrik 7, elfe 6 più la crepata, Durin 2 |
-| Observed Stones | 12 | Varrik 6, elfe 3, Durin 2, Julia 1 |
-| Frozen Embers | 12 | Aeryth 9, Iris 1, Nyx 1, una fissa nel Frost |
+| Delayed Metal sheets | 14 più una crepata | Varrik 6, elfe 6 più la crepata, Durin 2 |
+| Observed Stones | 10 | Varrik 4, elfe 3, Durin 2, Julia 1 |
+| Frozen Embers | 10 | Aeryth 7, Iris 1, Nyx 1, una fissa nel Frost |
 | Heavy Pebbles | 10 | Drogath |
 | Repel Stones | 10 | quattro nel Brak, quattro nel Brak II, Durin 2 |
-| Repelling Twins | 9 coppie | elfe 5, Varrik 2, Julia 1, Durin 1 |
-| Place-Memory Stones | 5 | elfe 3, Varrik 1, Julia 1 |
+| Repelling Twins | 8 coppie | elfe 5, Varrik 1, Julia 1, Durin 1 |
+| Place-Memory Stones | 4 | elfe 3, Julia 1 |
 | Shrieking Stones | 5 | elfe |
 | Light Stones | 5 | elfe 3 nel panno, 2 nelle lanterne di Aeryth |
 | Bent-Space Lens | 4 | elfe 2, Nymeris 1, Nyx 1 |
-| Talking Stones | 4 | elfe 3, Julia 1 |
+| Talking Stones | 3 | elfe 2, Julia 1 |
 | Mist Stones | 3 | Nyx, Aeryth, Nymeris |
 | Wind Sphere con la Slow-Falling Dust | 1 | Aeryth, nel sacco legato |
 | Thirty-Six-Sided Cube, Three-Sided Plate, Untrue Mirror | 1 ciascuno | Vera, elfe, Julia |
@@ -32,7 +32,7 @@ Dove le schede ingannano chi conta:
 
 - Lo zaino condiviso delle elfe sta su due schede. Valgono i numeri di Aeryth, che tornano col censimento. Quelli di Nymeris sono più bassi (per esempio 3 Light Glass contro 5, 2 coppie di Repelling Twins contro 5).
 - Le quattro Repel Stones del Brak II non sono scritte in nessuna scheda: Baldrik ha il carro, ma la voce non nomina le pietre. Sulle schede se ne leggono sei.
-- La dodicesima Frozen Ember è fissa nel Frost e non è in nessuna scheda.
+- Una Frozen Ember è fissa nel Frost e non è in nessuna scheda.
 - La Wind Sphere compare due volte sulla scheda di Aeryth, nello zaino e nel sacco con la polvere, ma è una sola.
 - Molte voci non hanno la parola "artifact": le Light Glass di Vera, Iris, Baldrik e Durin, il cubo di Vera, la Bent-Space Lens e la Boiling Stone di Nyx, i Delayed Metal e i Soft Metal di Durin. Si cerca per nome.
 - La lanterna L.U.N.A. di Durin è nostra, non aliena. Le barre emettitrici di Julia e Aeryth sono pezzi di nave.

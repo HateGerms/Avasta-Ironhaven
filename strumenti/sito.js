@@ -4,6 +4,7 @@
 //
 //   await window.__L('Durin')                      legge una scheda dalla pagina aperta
 //   await window.__scrivi('Durin', testo)          scrive la prima casella vuota e la rilegge
+//   await window.__scrivi2('Durin', testo)         scrive la seconda casella vuota (Morning, dopo la Midnight)
 //   await window.__correggi('Durin', vecchio, nuovo)  cambia una prima casella già scritta
 //   await window.__server('Durin')                 rilegge le caselle dal server
 //
@@ -87,6 +88,29 @@ window.__scrivi = async (nome, testo) => {
   [...aside.querySelectorAll('button')].find(b => b.innerText.trim() === 'Save').click();
   let letto = null;
   for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 300)); const as = asideH(); if (!as) continue; const ed = as.querySelector(`button[aria-label="${PRIMA}"]`); if (ed && !as.querySelector('textarea')) { letto = ed.innerText.trim(); break; } }
+  return {nome, ok: letto === testo, len: (letto || '').length};
+};
+
+// Scrive la seconda casella, solo se è vuota. Il pulsante compare quando la prima è piena.
+window.__scrivi2 = async (nome, testo) => {
+  await window.__vai(window.__IDS[nome]);
+  const aside = asideH();
+  if (!aside || aside.querySelector('h1').innerText.trim().split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
+  const gia = aside.querySelector(`button[aria-label="${SECONDA}"]`);
+  if (gia) return {nome, errore: 'seconda gia piena', uguale: gia.innerText.trim() === testo};
+  const add = aside.querySelector('button[aria-label="Add optional instruction for the following turn"]');
+  if (!add) return {nome, errore: 'pulsante seconda assente'};
+  add.click();
+  let ta; for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
+  if (!ta || ta.value) return {nome, errore: 'textarea assente o non vuota'};
+  Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, testo);
+  ta.dispatchEvent(new Event('input', {bubbles: true}));
+  await new Promise(r => setTimeout(r, 300));
+  const sv = [...aside.querySelectorAll('button')].find(b => b.innerText.trim() === 'Save');
+  if (!sv) return {nome, errore: 'Save assente'};
+  sv.click();
+  let letto = null;
+  for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 300)); const as = asideH(); if (!as) continue; const e2 = as.querySelector(`button[aria-label="${SECONDA}"]`); if (e2 && !as.querySelector('textarea')) { letto = e2.innerText.trim(); break; } }
   return {nome, ok: letto === testo, len: (letto || '').length};
 };
 

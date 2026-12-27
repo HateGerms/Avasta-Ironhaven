@@ -8,12 +8,16 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 
 | Voce | Quanto | Fonte | Per cosa |
 |---|---|---|---|
-| Polvere nera | una carica di prova da 4 libbre in asciugatura nella nicchia calda di Zone D; niente in dispensa; vasi della riserva di gioco in laboratorio, totale ignoto | Julia e Arzazi, Morning del 27; Kacia, Pre-dawn del 27 | Munizioni |
+| Polvere nera | 12 libbre in vasi sigillati nel magazine vault; vasi della vecchia riserva, totale ignoto | Nymeris, Midnight del 27 | Munizioni |
+| Miscela d'innesco | 28 once, umida, in bacinella coperta al laboratorio | Nymeris a Kacia, Midnight del 27 | Inneschi |
+| Inneschi di rame caricati | 167 nella nicchia calda | Nymeris, Evening del 27 | Prime cartucce |
+| Coppette d'innesco d'ottone con incudinetta | 64, nella scatola di Iris | Iris, Midnight del 27 | Cartucce |
+| Penetratori di tungsteno | 36 nella cassa imbottita di Iris, da ricontare al Pre-dawn del 28 | [archivio](../fonti/07.md), 22 dicembre | Cartucce |
 | Salnitro raffinato | 38 libbre macinate nel magazine vault; due lotti sigillati sullo scaffale del laboratorio, peso ignoto; circa metà delle 130 libbre nuove in bacinelle coperte | Nymeris a Kacia, Morning del 27 | Polvere |
-| Crosta di salnitro grezza | circa metà delle 130 libbre ancora nei sacchi al laboratorio | Nymeris, Morning del 27 | Salnitro |
+| Crosta di salnitro grezza | 3 sacchi, circa 95 libbre, al laboratorio | Gromm, Midnight del 27 | Salnitro |
 | Zolfo | pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 27; inventario | Polvere, inneschi |
 | Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
-| Potassa | esaurita | Noon del 23 | Inneschi |
+| Potassa | usata per il clorato all'Evening del 27; resto ignoto | Nymeris | Inneschi |
 | Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 | Antisettico, inneschi |
 | Sabot armor piercing | 69 approvati, più 4 fuori misura nella scatola del banco | Iris a Baldrik e Gear, Noon del 27 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
@@ -21,12 +25,13 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Vasi col coperchio vuoti | 7 crudi sulla rastrelliera in Zone D; le giare di Julia cotte dal Pre-dawn, da scaricare al Noon | Vera a Kacia, Morning del 27 | Salnitro, antisettico, polvere |
 | Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
-| Motori elettrici | dodici, il decimo di scorta e destinato al filatoio | Inventario | Filatoio, argano |
+| Motori elettrici | 11 finiti secondo Julia, il dodicesimo in asciugatura | Julia a Kacia, Midnight del 27 | Macchine |
 | Viveri | razioni per 10-14 giorni | Kacia a Nymeris, Pre-dawn del 27 | Tutti |
 
-| Ferro nativo | 1 carico del Brak alla baia di carico, 1 in arrivo | Gromm e Drogath, Morning del 27 | Acciaio |
-| Filo di bast | prima matassa dal filatoio a motore | Varrik, Morning del 27 | Tela, bende |
-| Apparecchi del telefono | 1 coppia che funziona | Aeryth, Morning del 27 | Telefono |
+| Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 1 alla baia di carico, 2 in arrivo | Gromm e Drogath, Midnight del 27 | Acciaio |
+| Filo di bast | 8 matasse | Nyx a Kacia, Midnight del 27 | Tela, bende |
+| Tela di bast | 5 braccia di Vera, più le 6 di Nyx dell'Afternoon | Vera a Kacia, Midnight del 27 | Bende |
+| Linea telefonica isolata | 65 metri nuovi al banco di Varrik | Varrik ad Aeryth, Midnight del 27 | Telefono |
 
 **Carenze dette da Kacia al Pre-dawn del 27** · pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
 
@@ -50,6 +55,11 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Cartucce caricate, Nymeris | circa 100 in mezzo turno | tarature di novembre |
 | Lamiera al maglio, un nano con tre troll | 300-500 libbre | tarature di novembre |
 | Filo rivestito, Julia | circa 150 metri | tarature di novembre |
+| Filo di bast, Vera o Nyx al filatoio a motore | 6-8 matasse | Evening e Midnight del 27 |
+| Tela di bast, Vera al telaio | 5 braccia da 6 matasse | Midnight del 27 |
+| Linea telefonica isolata, Varrik | 65-75 metri | Noon-Midnight del 27 |
+| Penetratori di tungsteno, Iris al tornio | 5-7 | 21-22 dicembre |
+| Miscela d'innesco, Nymeris | 28 once da 16 di clorato | Midnight del 27 |
 | Motore elettrico, Julia | due turni: avvolgimento e vernice, poi montaggio; in parallelo ne porta avanti più d'uno | dicembre, motori dal settimo al nono |
 | Viaggio da Ironhaven al confine di Cliffs Foot | un'ora e tre quarti a piedi | tarature di novembre |
 
@@ -58,3 +68,5 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 **Afternoon del 27** · Coppette d'innesco d'ottone con incudinetta: 28 nella scatola di Iris; nella nicchia calda anche 167 coppette d'innesco di rame (Nymeris le vede). Potassa grezza: 4,5 libbre. Stoffa di bast per bende: 6 braccia, a Kacia. Apparecchi del telefono: 6 con gancio. Linea isolata: 75 metri nuovi più 40 avanzati sulla bobina; stesi 30 metri fino alla sala di Kacia. Lingotti di rame: 14. Rame grezzo: 2 mucchi accanto al big arc furnace, 1 carico pronto alla vena.
 
 **Evening del 27** · Polvere nera: 12 libbre in vasi sigillati ed etichettati, alla Midnight nel magazine vault. Clorato di potassio: 16 once. Coppette d'ottone con incudinetta: 60. Crosta di salnitro: 3 sacchi, circa 95 libbre, alle pozze. Filo di bast: 6 matasse di Vera. Motori: 11 finiti (l'ottavo ora sulla deep hole barrel boring rig). Linea isolata: 72 metri nuovi, 19 avanzati; stazioni del telefono che rispondono: sala di Kacia, laboratorio, cancello. Lingotti di rame: 20 in più (34 in tutto prima del filo). Rame: un carico pronto alla vena.
+
+**Midnight del 27** · Ferro nativo: 4 carichi portati al big arc furnace, 3 nuovi scavati da Drogath, 1 già alla baia. Due barre d'acciaio da forare e 14 lamierini di Durin. Polvere: le 12 libbre nel magazine vault.

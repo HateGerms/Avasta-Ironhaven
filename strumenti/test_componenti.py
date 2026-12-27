@@ -36,6 +36,13 @@ class TestComponenti(unittest.TestCase):
             self.assertEqual([r["id"] for r in c.prossimi(cat, ev, "Baldrik")], ["c", "d", "a"])
             self.assertEqual([r["id"] for r in c.prossimi(cat, ev, "Varrik")], ["volt"])
 
+    def test_componente_passato_a_gundren_esce_dalla_rotazione(self):
+        with tempfile.TemporaryDirectory() as d:
+            radice = prepara(d, [("a", "Gundren", "Energia", "one sealed power-cell block"), *RIGHE[1:]])
+            cat, ev = c.catalogo(radice), c.diario(radice)
+            self.assertNotIn("a", [r["id"] for r in c.prossimi(cat, ev, "Baldrik", 9)])
+            self.assertIn("| one sealed power-cell block | Gundren |", c.vista(cat, ev))
+
     def test_evento_aggiunto_e_pagina_allineata(self):
         with tempfile.TemporaryDirectory() as d:
             radice = prepara(d, RIGHE)

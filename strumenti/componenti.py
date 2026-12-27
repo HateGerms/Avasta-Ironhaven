@@ -15,6 +15,7 @@ DIARIO = "allineamenti/componenti.jsonl"
 VISTA = "allineamenti/componenti.md"
 CAMPI = ("id", "chi", "gruppo", "nome")
 PER_SERA = {"Baldrik": 3, "Varrik": 1}  # due o tre per sera a Baldrik, senza elenchi; il Volt a Varrik
+USCITI = ("Gundren",)  # componenti passati ad altri: restano nel catalogo ma fuori dalla rotazione
 TURNO = re.compile(r"^\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)$")
 # Nei blocchi passano solo lettere, numeri, spazi e . , ' ! ?: il trattino e le parentesi del Gear vanno tolti.
 # Il Volt si nomina sempre come dice la direttiva, coi suoi tre pezzi alieni.
@@ -37,7 +38,7 @@ def catalogo(radice=RADICE):
     for r in righe:
         esigi(ID.match(r["id"] or ""), f"{CATALOGO}: ID non valido {r['id']!r}")
         esigi(r["id"] not in visti, f"{CATALOGO}: ID ripetuto {r['id']}")
-        esigi(r["chi"] in PER_SERA, f"{CATALOGO}: {r['id']}: chi deve essere uno fra {', '.join(PER_SERA)}")
+        esigi(r["chi"] in (*PER_SERA, *USCITI), f"{CATALOGO}: {r['id']}: chi deve essere uno fra {', '.join((*PER_SERA, *USCITI))}")
         esigi((r["nome"] or "").strip() and (r["gruppo"] or "").strip(), f"{CATALOGO}: {r['id']}: nome e gruppo obbligatori")
         visti.add(r["id"])
     esigi(righe, f"{CATALOGO}: catalogo vuoto")
@@ -137,7 +138,7 @@ def vista(cat, eventi):
         "|---|---|---|---|---|",
     ]
     ordine = sorted(range(len(cat)), key=lambda i: (
-        list(PER_SERA).index(cat[i]["chi"]), st[cat[i]["id"]][0] is not None, st[cat[i]["id"]][0] or "", i))
+        (*PER_SERA, *USCITI).index(cat[i]["chi"]), st[cat[i]["id"]][0] is not None, st[cat[i]["id"]][0] or "", i))
     for i in ordine:
         r = cat[i]
         t, v = st[r["id"]]

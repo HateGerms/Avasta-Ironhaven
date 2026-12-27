@@ -1,8 +1,8 @@
 id,chi,gruppo,nome
-cella_ricaricata,Baldrik,Energia,"one recharged rectangular, sealed power-cell block"
+cella_ricaricata,Gundren,Energia,"one recharged rectangular, sealed power-cell block"
 celle_attive,Baldrik,Energia,two active rectangular alien power-cell blocks
 sacco_celle,Baldrik,Energia,heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks
-cella_ausiliaria,Baldrik,Energia,one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)
+cella_ausiliaria,Gundren,Energia,one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)
 instradamento,Baldrik,Energia,heavy cylindrical power-routing component packed with layered circuitry
 condensatori,Baldrik,Energia,cylindrical tantalum-jacketed capacitor capsules
 motori_piccoli,Baldrik,Motori,"four small, heavy cylindrical motors"

@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-**Ultimo aggiornamento** · Evening del 27 dicembre (`2026-12-27_18`), con gli ordini della Midnight. Inneschi: 60 coppette d'ottone, 16 once di clorato; alla Midnight la miscela d'innesco e le ultime quattro coppette. Polvere: 12 libbre nei vasi. Telefono: rispondono sala di Kacia, laboratorio e cancello; alla Midnight il posto di Aron. Binari in pausa per decisione di Davide: si va col Brak. Fonte: decide Claude, collegamento della pompa al Morning del 28. Officina delle canne: perforatrice col motore 8 che gira; banco di rigatura rimesso al suo posto da Ratiba il 27 sera (era un errore del gioco): alla Midnight Baldrik fa la linea d'olio e le boccole guida della perforatrice, senza toccare il banco, Iris la barra lunga e la testa, Durin forgia due barre da forare.
+**Ultimo aggiornamento** · Midnight del 27 dicembre (`2026-12-27_22`), con gli ordini di Pre-dawn e Morning del 28.
 
 ## 1. Munizioni armor piercing
 
@@ -14,31 +14,35 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | I quattro sacchi sono al laboratorio. Prossima raccolta di Nyx al Pre-dawn |
-| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Metà del carico nuovo raffinata al Morning. Noon del 27: finisce l'altra metà e macina i cristalli. 38 libbre macinate nel magazine vault |
-| Polvere, un lotto al giorno | Arzazi, dopo un turno con Julia | Salnitro, zolfo, carbone | Arzazi ha lasciato il cancello e ha fatto bene una carica da 4 libbre. Noon del 27: lotto vero con Julia nel magazine vault |
-| Sabot | Iris al banco di precisione, grezzi di Fabbro | Lamiere di lega dalla nave | 53 approvati su 64. Noon del 27: Iris con Fabbro, dovrebbe chiudere |
-| Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | 64 validi contati |
-| Inneschi | Banco di caricamento | Clorato di potassio: ipoclorito di nuovo pronto, potassa esaurita | Fermi finché manca la potassa |
-| Montaggio delle cartucce | Iris o Julia al banco di caricamento | Tutti i pezzi sopra | Da fare quando ci sono inneschi |
+| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | 3 sacchi, circa 95 libbre, al laboratorio dalla Midnight |
+| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Macinato nel magazine vault e nei vasi. Morning del 28: raffina i 3 sacchi |
+| Polvere, un lotto al giorno | Arzazi | Salnitro, zolfo, carbone | 12 libbre in vasi sigillati nel magazine vault. Morning del 28: un altro lotto |
+| Penetratori di tungsteno | Iris al tornio; dal Morning del 28 grezzi di Durin con Fabbro e utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia** |
+| Sabot | Iris | Lamiere di lega dalla nave | ✅ 69 approvati |
+| Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | ✅ 64 validi |
+| Inneschi di rame | — | — | 167 caricati il 23 dicembre, nella nicchia calda; la sede dei bossoli è su quella misura |
+| Inneschi d'ottone | Nymeris | Miscela umida (28 once), 64 coppette con incudinetta di Iris | Morning del 28: caricarli e metterli ad asciugare |
+| Montaggio delle cartucce | Julia con Lollino al banco di caricamento | Tutti i pezzi sopra | Al Pre-dawn del 28 si prepara il banco, **al Morning il primo lotto**, fino a 36 |
+| Prova di un colpo | Da decidere | Una cartuccia finita | Al proofing bunker, dopo il primo lotto |
 
-**Scorte da tenere** · vasi col coperchio (7 crudi di Vera e Lollino, giare cotte di Julia da scaricare al Noon; Lollino continua), zolfo, carbone, potassa.
+**Scorte da tenere** · vasi col coperchio (crudi di Vera e Lollino sulla rastrelliera, cottura dal Pre-dawn del 28), zolfo, carbone, potassa.
 
 ## 2. Fonte primaria del Brak II
 
-**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato. L'apertura della fonte resta col sì di Davide, per prudenza.
+**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato. L'apertura della fonte resta col sì di Davide, per prudenza. Prima di accendere si avvisa Davide in chat.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
 | Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo |
-| Circuito di raffreddamento provato | Baldrik | Tubi di rame, interruttore di comando, collegamento al circuito alieno | La pompa gira e manda acqua a getto regolare, alimentata dal quadro attraverso il regolatore alieno. Noon del 27: tubi e interruttore |
-| Comando a distanza | Aeryth | — | Pronto: pulsante, cavo e protezione nel Gear di Aeryth |
-| Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Al collaudo |
-| Riparo e appoggio protetto | Durin | Acciaio, piastrelle | Da fare prima del collaudo |
+| Pompa del raffreddamento | Baldrik | — | ✅ Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik |
+| Collegamento della pompa al circuito alieno | Baldrik | Brak II sulla Central Promenade, fonte chiusa e spenta | Morning del 28, con acqua; la pompa gira col Volt, che Baldrik riceve al Pre-dawn |
+| Comando a distanza | Aeryth | — | ✅ Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte |
+| Scudo d'acciaio e ceramica | Baldrik | — | ✅ Accanto al banco di Baldrik. Morning del 28: Gromm lo porta davanti al Brak II |
+| Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Alla prima accensione, turno a parte, big arc furnace spento, abitanti lontani |
 
 ## 3. Binari della miniera
 
-> **In attesa di decisione.** Intanto il minerale: vene segnate da Durin (ferro nativo, rame, galena, grafite; niente calcare), due carichi di ferro col Brak al Morning del 27. Al Noon Drogath al ferro, Durin al rame, Gromm fa la spola.
+> **In pausa** per decisione di Davide (27 dicembre, 18:35): il minerale si porta col Brak. Vene segnate da Durin alle vecchie coltivazioni: ferro nativo, rame, galena, grafite; niente calcare.
 
 **Obiettivo** · Carrelli ribaltabili su rotaie dal fronte di scavo alla promenade, tirati da un argano elettrico: un carico pieno arriva ai piedi dello skid way senza portarlo a spalle.
 
@@ -53,15 +57,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 ## 4. Filatoio a motore
 
-**Obiettivo** · Il filatoio gira col suo motore nell'angolo tessile e Nyx fila con quello.
-
-| Pezzo | Chi | Serve | Stato |
-|---|---|---|---|
-| Telaio e ruota | Julia | — | Pronti, al suo banco |
-| Fuso e rocchetto | Varrik | — | Pronti, nel suo Gear |
-| Cinghia | Varrik | Cordino di bast ritorto | Al posto del cuoio, che manca: banda di trasmissione in cordino, montata con la ruota |
-| Montaggio col motore e posa | Varrik | — | Fatto al Morning del 27: nell'angolo tessile di Zone D, sul ramo elettrico di Zone D, il fuso gira dritto |
-| Prima filatura | Nyx | Fibra di ibisco pettinata da Kacia | Prima matassa di Varrik al Morning. Noon del 27: Nyx fila quante matasse può |
+**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Rende 6-8 matasse di filo di bast per turno; al telaio 6 matasse fanno 5 braccia di tela. Serve per bende e tela, che Kacia dà per carenti.
 
 ## 5. Telefono a selettore
 
@@ -69,17 +65,27 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Sei apparecchi con microfono, auricolare e campanello | Aeryth, Vera | Granuli di carbone, lamierino, magneti, filo | La prima coppia funziona. Noon del 27: Vera ne fa una seconda al banco di Aeryth |
-| Sei selettori a manopola e scatole | Iris con Fabbro | Banco di precisione, cesoia | Da fare quando i sabot lasciano un turno |
-| Cavo a sette fili | Varrik | Filo isolato dal banco di trafilatura | Da fare |
-| Posa e montaggio | Varrik con Drogath | I tre pezzi sopra | Dopo apparecchi, selettori e cavo |
-| Collaudo | Aeryth con Kacia | Batteria galvanica, per la prima prova quella di Durin | Dopo la posa |
+| Sei apparecchi con gancio | Vera e Aeryth | — | ✅ Fatti all'Afternoon del 27 |
+| Centralino a selettore | Aeryth | — | ✅ Sulla parete accanto al tubo acustico |
+| Sala di Kacia, laboratorio, cancello, Aron | Aeryth | — | ✅ Rispondono |
+| Imbocco dei tunnel secondari | Aeryth | 19 metri di linea: Varrik ne ha 65 nuovi | Morning del 28: linea, apparecchio e prova di tutte le stazioni |
+
+## 6. Officina delle canne
+
+**Obiettivo** · Forare e rigare canne da 14,50 mm a macchina.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Deep hole barrel boring rig | Baldrik, Iris | — | Motore 8, cinghia, linea d'olio, boccole guida ✅; barra lunga tornita. Morning del 28: Iris finisce la testa e allinea la barra |
+| Barre da forare | Durin | — | ✅ Due, dritte, lunghe come una canna |
+| Mechanical rifling bench | Aron per la visita | — | Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Nel racconto non è ancora ricomparso: al Morning del 28 Aron lo pulisce e dice come sta. Fino ad allora nessun lavoro ci conta |
+| Prima canna forata | Baldrik o Durin | Perforatrice pronta | Dal Noon del 28 |
 
 ## In pausa e in coda
 
 - **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.
 - **Attrezzi di Aron** · mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire.
-- **Motori** · ne serve almeno uno nuovo per l'argano dei binari. Julia li fa in due turni l'uno, con filo e lamierini pronti.
+- **Motori** · undici finiti, il dodicesimo avvolto e verniciato, da montare quando è asciutto; 14 lamierini di Durin per il tredicesimo.
 - **In attesa di Davide** · strumento ad ago, maglio con la Repeated Motion Stone, primo drone, missione Dire Jungle.
 
 ## Lavori fissi di ogni giorno
@@ -87,5 +93,5 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 - **Aron** · manutenzione, rapporto alla Midnight.
 - **Kacia** · totali delle scorte e carenze al Pre-dawn, a Nymeris.
 - **Baldrik e Varrik** · prima di dormire, componenti alieni e Volt ([componenti](componenti.md)).
-- **Stazione di ricarica** · una carica ogni due giorni, alternando una cella di Baldrik e il Volt; prima carica al Noon del 27.
+- **Stazione di ricarica** · una carica ogni due giorni, alternando una cella di Baldrik e il Volt; prima carica al Noon del 27, prossima al Noon del 29.
 - **Drone163** · visite rade, sempre con scorta, porta chiusa.

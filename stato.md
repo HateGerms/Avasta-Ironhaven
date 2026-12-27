@@ -1,43 +1,43 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-27_18 · Evening del 27 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-27_22 · Midnight del 27 dicembre 2026 · Atlas
 
-[Registro](registri/2026-12-27_18.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
+[Registro](registri/2026-12-27_22.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
 
 Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://github.com/HateGerms/Avasta-Ironhaven/blob/ac9b4da/stato.md) resta nella cronologia.
 
 **Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
 
-**Prossimo turno** · Midnight del 27 alle 22:00 di Dublino. [Ordini](piani/2026-12-27_18.json) scritti e riletti dal server alle 18:38. Al giro delle 22:35 Pre-dawn e Morning, col Volt da Varrik a Baldrik.
+**Prossimo turno** · Pre-dawn del 28 alle 02:00 di Dublino, poi Morning alle 06:00. [Ordini](piani/2026-12-27_22.json) di tutti e due scritti e riletti dal server verso le 22:45. Al giro delle 02:35 si guarda se il Volt è passato a Baldrik: il suo Morning ci conta.
 
 ## Posizioni
 
-Undici Healthy in Volcanic Mouth. In terrazza Iris, Aeryth e Baldrik. In Zone D Vera, Julia, Varrik all'angolo tessile e Nymeris. Alle vecchie coltivazioni, a due chilometri nei tunnel secondari, Durin e Drogath; Gromm in spola col Brak. Nyx dorme in Zone B, Room 3, stanco dopo la notte.
+Undici Healthy in Volcanic Mouth. In terrazza Iris, Varrik, Aeryth, Baldrik e Durin, con Gundren al suo banco. In Zone D Vera e Nyx all'angolo tessile, Julia, Nymeris al laboratorio, Gromm alla baia di carico. Drogath alle vecchie coltivazioni, a due chilometri nei tunnel secondari: al Pre-dawn Gromm lo riporta a casa.
 
 ## Progetti
 
-Cinque aperti, dettaglio nella [tabella](allineamenti/progetti.md).
+Dettaglio nella [tabella](allineamenti/progetti.md).
 
-- **Munizioni armor piercing** · 69 sabot e 64 bossoli. Polvere: 12 libbre in vasi sigillati, alla Midnight nel magazine vault. Inneschi: 60 coppette d'ottone, 16 once di clorato di potassio; alla Midnight le ultime quattro coppette e la miscela d'innesco.
-- **Fonte primaria del Brak II** · Chiusa e spenta. Pompa provata senza perdite, scudo pronto. Davide: «fai come vuoi, voglio una cosa funzionante». Al Morning del 28 il collegamento della pompa a fonte spenta, poi la prima accensione dietro lo scudo.
-- **Binari** · In pausa per decisione di Davide (18:35): il minerale si porta col Brak.
-- **Filatoio a motore** · Montato e funzionante nell'angolo tessile di Zone D, prima matassa fatta. Al Noon fila Nyx.
-- **Telefono a selettore** · Rispondono sala di Kacia, laboratorio e cancello. Alla Midnight il posto di Aron e la linea verso i tunnel.
+- **Munizioni armor piercing** · Ci sono 69 sabot, 64 bossoli, 36 penetratori, 167 inneschi di rame caricati e 12 libbre di polvere: al Morning del 28 il primo lotto di cartucce. Mancano 28 penetratori per arrivare a 64.
+- **Fonte primaria del Brak II** · Chiusa e spenta. Al Morning del 28 pompa collegata al circuito alieno e fatta girare col Volt, scudo davanti al carro; poi la prima accensione, in un turno a parte, avvisando prima Davide.
+- **Officina delle canne** · Perforatrice con motore, linea d'olio, boccole e barra lunga; al Morning la testa di taglio. Banco di rigatura rimesso da Ratiba, da rivedere nel racconto: ci va Aron al Morning.
+- **Telefono a selettore** · Rispondono sala di Kacia, laboratorio, cancello e Aron. Mancano 19 metri fino ai tunnel: al Morning.
+- **Filatoio a motore** · Finito, in uso.
 
-In pausa: posta pneumatica.
+In pausa: binari della miniera (si porta col Brak), posta pneumatica.
 
 ## Scorte
 
-Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni. Vasi col coperchio: 7 crudi, più le giare cotte da scaricare. Mancano pelli e cuoio, bende, tela e stoffa, tendini, legna stagionata; niente calcare alle vecchie coltivazioni.
+Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni al Pre-dawn del 27. Vasi col coperchio crudi sulla rastrelliera, cottura dal Pre-dawn del 28. Mancano pelli e cuoio, tendini, legna stagionata: vengono solo da fuori. Bende e tela in lavorazione.
 
 ## Persone e vincoli
 
 - **Abitanti** · Aron manutenzione, Kacia magazzino, viveri, conti e cuoio, Arzazi polvere (ha lasciato il cancello al Morning del 27), Lollino ceramica e muratura, Fabbro fucina ([mestieri](allineamenti/decisioni.md#mestieri-degli-abitanti)). Si nominano a ogni turno fino al 29 dicembre circa.
 - **Drone163** · Nella strong room, porta chiusa. Al Pre-dawn del 27 respiro regolare, nessuna parola. Visite rade, sempre Vera con una scorta.
 - **Ospiti** · Thiggak, Kaldrak, Littletoe e Black Rose accolti il 26 in Zone D, partenza non narrata. Riserbo su terrazza, ambienti privati e tecnologia aliena.
-- **Gundren** · Alleato autonomo, non si vede dal Morning del 25 dicembre. Il Ray Gun destinato a lui è nel Gear di Drogath e ci resta. Davide ha deciso di passargli undici tipi di artefatti e due celle: la consegna è nella Midnight del 27, da Varrik, Aeryth e Baldrik sulla terrazza ([lista](allineamenti/decisioni.md#oggetti-a-gundren)). Esito da leggere al giro delle 22:35.
+- **Gundren** · Alleato autonomo. Alla Midnight del 27 era al suo banco in terrazza, sul telaio della sua armatura; ha ricevuto tutti gli oggetti decisi da Davide ([esito](registri/2026-12-27_22.md)). Il Ray Gun destinato a lui resta nel Gear di Drogath.
 - **Light Glass** · Nerfato dal Pre-dawn del 27: solo vista al buio. Al suo posto doti di razza e abilità dei personaggi ([decisione](allineamenti/decisioni.md#nerf-del-light-glass)).
-- **Aron** · Rapporto della Midnight del 26 ricevuto: tornio e alesatrice in ordine, perforatrice per canne senza giunto del motore, banco di rigatura non montato.
+- **Aron** · Rapporto della Midnight del 27: centrale grande in ordine, lathe bed boring machine e horizontal boring machine spazzolate e oliate, perforatrice per canne da completare.
 - **Stazione di ricarica** · Prima carica fatta al Noon del 27: la cella ausiliaria di Baldrik, poi riposta nello zaino. Prossima al Noon del 29, il Volt di Varrik.
 
 ## In attesa di Davide
