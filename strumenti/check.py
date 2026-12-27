@@ -32,6 +32,7 @@ CATFOLK = ["Nyx"]                                   # "Directional sense of smel
 # 15 dic, 14:20 (Davide): una Light Glass a testa a tutti i nostri non troll. Niente ai troll, agli abitanti, ai personaggi di altri giocatori.
 LIGHT_GLASS = [n for n in ORDINE if n not in ESECUTORI]
 # Doti di razza, con le parole della scheda (02a parte D). Per ogni razza: (quando serve, parola da trovare, che cosa scrivere)
+# Dal 27 dic 2026 (Davide, 00:10) e' solo un riferimento per chi scrive: l'avviso automatico e' tolto, le doti si scrivono quando servono.
 DOTI = {
     "troll":   [(r"\b(lift|lifts|lifting|carry|carries|carrying|haul|hauls|hauling|hold|holds|holding|force|forces|break|breaks|breaking|swing|swings|pull|pulls|drag|drags)\b", r"troll strength", "with your great troll strength")],
     "nano":    [(r"\b(read|reads|reading|build|builds|building|cut|cuts|cutting|bore|bores|boring|mine|mines|mining|vein|veins|seam|seams|wall|walls|rock|stone)\b", r"structural intuition", "with your structural intuition")],
@@ -43,13 +44,6 @@ DOTI = {
                  (r"\b(fire|fires|firing|dodge|spring|leap|leaps)\b", r"fast reflexes", "and fast reflexes")],
     "umano":   [(r"\b(learn|learns|learning|teach|teaches|teaching|study|studies|studying|record|records|recording|write|writes|writing)\b", r"fast learner", "as a fast learner")],
 }
-def _razza(n):
-    if n in ESECUTORI: return "troll"
-    if n in NANI: return "nano"
-    if n in ELFI: return "elfo"
-    if n in CATFOLK: return "catfolk"
-    if n in UMANI: return "umano"
-    return None
 # regola fissa (11 dic, 00:48): i catfolk dormono al Morning e lavorano al Pre-dawn
 SONNO_DI = {n: "Morning" for n in CATFOLK}
 PEZZI_ALIENI = []                                   # regola ritirata il 15 dic alle 20:45 (Davide)
@@ -116,7 +110,6 @@ COSTRUISCE = (r"\b(build|building|make|making|forge|forging|fit|fitting|assemble
               r"wind|winding|mill|milling|grind|grinding|rivet|riveting|weld|welding)\b")
 LINT = [
  (r"\b(rest|rests|resting|sleep|sleeps|sleeping|nap|to bed|night off)\b", "riposo o sonno fuori dal Pre-dawn: serve un lavoro vero", "nonpredawn"),
- (r"\btell (Kacia|Aeryth|Durin|Baldrik)\b[^.]*\b(how many|what|aloud)\b", "rapporto a voce di routine", None),
  (r"\bask \w+ the way\b", "strada chiesta invece che scritta", None),
  (r"\bhow many hours\b|\bhow long\b", "richiesta di tempi", None),
  (r"\b(north|south|east|west|northeast|northwest|southeast|southwest)(ward|wards|ern)?\b", "parola di direzione (rischio cambio di zona)", "direction"),
@@ -455,8 +448,6 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         if not _esente and not _aperto and len(t) <= 380:
             if len(fr) < 3:
                 probs.append(f"REGOLA: turno non pieno, {len(fr)} frase/i e {495 - len(t)} caratteri liberi: un altro ordine (seguito di un lavoro avviato) o un 'as much as you can' (00b; 14 dic 10:46)")
-            else:
-                nota += f" | NOTA: tre frasi ma {495 - len(t)} caratteri liberi: gli ordini riempiono il turno?"
         if not _esente and not _fuori and not re.match(r"Staying in ", t):
             _senza_deleghe = re.sub(r"\b(?:[Aa]sk|[Tt]ell|[Hh]ave|[Gg]et)\s+(?:[A-Z][\w']*\s+)+(?:in [A-Z][\w ]{0,30}? )?to\b[^.]*?(?=, and |\.|$)", " ", t)
             if not re.search(PRODUCE, _senza_deleghe, re.I):
@@ -509,21 +500,8 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
             probs.append("REGOLA: frase vecchia del Ray Gun. Dal 15 dicembre e' 'that melts clean through anything', o 'that melts anything a valley away' per uno sparo lungo (Davide, 15 dic 13:55) (13b)")
         if re.search(r"\bRay Guns?\b", t) and not re.search(r"that melts|crater|punches", t, re.I) and len(t) <= 465:
             nota += " | NOTA: c'e' spazio per l'effetto del Ray Gun: 'that melts clean through anything', o 'that melts anything a valley away' se lo sparo e' lungo (13b, 15 dic)"
-        _viste = set()
-        for _n in nomi_k:
-            _rz = _razza(_n)
-            if not _rz:
-                continue
-            for _quando, _parola, _come in DOTI[_rz]:
-                if _come in _viste:
-                    continue
-                if re.search(_quando, t, re.I) and not re.search(_parola, t, re.I):
-                    _viste.add(_come)
-                    nota += f" | NOTA: dote di razza non scritta dove serve: '{_come}' (02a parte D, parole della scheda)"
         if re.search(r"Light Glass", t) and not re.search(r"\buse (your|the) Light Glass plate( in your goggles)? to (see|find|look)", t, re.I):
             nota += " | NOTA: la Light Glass si ordina con verbo e scopo, 'Use your Light Glass plate to see...' (Davide, 11 dic, 15:00)"
-        if re.search(r"\bnight vision\b", t, re.I) and not re.match(r"Staying in ", t) and not vg and re.search(r"\b(lathe|bench|forge|furnace|workshop|mill|kiln)\b", t, re.I):
-            nota += " | NOTA: vista al buio in un lavoro d'officina: una dote si scrive solo se serve all'azione (02a D)"
         if solo_con_altro and not lavoro_v:
             nota += " | NOTA: viaggio da solo con altro nella frase: va bene solo cio' che non costa tempo (che cosa porta, 'taking first' di cose gia' pronte, come si muove, che cosa osserva) (02e 29)"
         fuori = bool(vg) or bool(dove and any(dove.get(n) not in (None, CASA) for n in nomi_k))
@@ -542,9 +520,6 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         print("NOTTE: dopo questi resoconti si consegnano insieme Pre-dawn e Morning")
     if tn.startswith("noon") or tn.startswith("morn"):
         print("MATTINA: la lista delle cose in attesa e' andata a Davide oggi, in poche righe?")
-    print("REGOLE: spuntare ogni blocco sui sedici principi di 02a, sui modelli di 02a2 e su doti e artefatti di 02a3; 02b, 02c, 02d e 02e per il perche' e nei dubbi.")
-    print("ATTESE: rileggere il documento 10 (cose in attesa). Cio che scade in questo turno va in un prompt, dentro un ordine di lavoro, con etichetta e posto.")
-    print("INVENTARIO: rileggere il documento 12 (che cosa c'e', a che cosa serve, dove sta) e aggiornarlo dopo ogni giro di resoconti.")
     return ok
 
 
@@ -692,7 +667,14 @@ def autotest():
     if "deve tornarci" in buf.getvalue() or "contenitore senza" in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: il ciondolo di Nyx viene segnalato\n" + buf.getvalue())
-    print("AUTOTEST OK: " + str(len(casi) + len(note) + 4) + " casi" if not falliti else f"AUTOTEST: {falliti} casi falliti, lo script non e' affidabile")
+    # 27 dic, 00:10 (Davide): il conteggio detto a voce in coda a un lavoro non e' piu' bloccato
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        esito = _controlla_testi({"Gromm": "With your great troll strength haul the full bast sacks of white saltpeter crust on the Brak, your hovering cart, from the deep geothermal pools to the chemistry laboratory door, as many as you can, and tell Kacia Binva aloud how many sacks you stacked there."}, turno="Morning", dove={"Gromm": CASA})
+    if not esito or "rapporto a voce" in buf.getvalue():
+        falliti += 1
+        print("AUTOTEST FALLITO: il conteggio a voce in coda a un lavoro viene bloccato\n" + buf.getvalue())
+    print("AUTOTEST OK: " + str(len(casi) + len(note) + 5) + " casi" if not falliti else f"AUTOTEST: {falliti} casi falliti, lo script non e' affidabile")
     return not falliti
 
 

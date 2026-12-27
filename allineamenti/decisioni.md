@@ -194,3 +194,11 @@ Il montacarichi a contrappeso con le Heavy Pebbles, scelto anche lui, cade: fra 
 **26 dicembre 2026 · Davide nella chat con ChatGPT, Dublino.** «Sì, passa la gestione a Claude e sospendi la tua automazione.» Claude è il gestore designato per gli undici. Questa decisione sostituisce la conferma di ChatGPT come gestore delle 21:05. Restano gli specialisti della PR #11 e un unico piano per tutti.
 
 «Avasta · Turni di Ironhaven» sospesa alle 21:17 di Dublino, con verifica nel pianificatore. Anche «Ironhaven · Chat con Claude» resta sospesa. La [consegna](../operativa/gestore.md#consegna-a-claude-del-26-dicembre) segue l’Evening già chiuso e conserva la rettifica delle 21:01. A Claude spetta completare i controlli, registrare il subentro e attivare il suo unico giro. Nessuna riattivazione automatica di ChatGPT.
+
+## Controllo dei prompt alleggerito
+
+**27 dicembre 2026 · Davide, Dublino, 00:03-00:10.** Rivedendo con Claude il controllo dei prompt: «Allora togli pure quello che devi togliere. A me basta che ti ricorderai di usare le razziali quando servono oppure gli utensili importanti. Per esempio il light glass può essere usato per molte cose.»
+
+In `strumenti/check.py` cade il blocco «rapporto a voce di routine»: un conteggio detto a voce in coda a un lavoro («tell Kacia Binva aloud how many…») passa di nuovo. Tolti quattro avvisi che non bloccavano: i due sulle doti di razza, che si contraddicevano, quello sui caratteri liberi con tre frasi e i promemoria finali sui vecchi documenti 02a, 10 e 12. Restano tutti gli altri blocchi, compresi «try to», sonno, turno pieno, Gear, viaggi, artefatti e munizioni. Le doti di razza e gli strumenti importanti, come la Light Glass, si scrivono negli ordini quando servono: lo ricorda chi scrive, non più un avviso. Autotest 46 casi, 174 test.
+
+Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a mano sulle caselle non serve («Non lo farò mai. O quasi mai. Quindi inutile»): si toglie da `strumenti/giro.py` quando si riscrive quella parte.
