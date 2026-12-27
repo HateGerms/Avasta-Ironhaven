@@ -17,10 +17,10 @@
    "Through the speaking tube tell Aron to oil the deep hole barrel boring rig and its new motor coupling on the upper forge terrace, his first job, then ask him aloud how the lathe bed boring machine, the rig and the great power plant on the eastern slope stand. Then at your workbench wind the coils of a twelfth DC electric motor on the laminations and copper wire there, as far as you can this shift, and tell Kacia Binva aloud how far it has come."
   ],
   "Varrik": [
-   "At the wire drawing bench on the upper forge terrace pull more fine copper wire from Durin's copper ingots through the dies and insulate it with resin varnish and a tight bast wrapping into trunk line for the selector telephone, as much as you can, winding it on spools. At the end tell Aeryth aloud how many meters you made."
+   "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 4 Perturbing Stones, 4 Soft Metal Sheets, 3 Boiling Stones, 3 Jumping Stones, 3 Repeated Motion Stones, 1 Delayed Metal sheet, 2 Observed Stones, 1 pair of Repelling Twins and 1 Place Memory Stone, keeping them in your pack if he is away. Then pull and insulate more trunk line from Durin's copper ingots, as much as you can, and tell Aeryth aloud how many meters you made."
   ],
   "Aeryth": [
-   "Take the nineteen meters left on the spool and Varrik's seventy two new meters from the wire drawing bench. With your elven precision lay trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it, then lay the remaining line toward the mouth of the secondary tubes. Tell Varrik aloud how many meters the line to the tubes still lacks."
+   "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 3 Frozen Embers and 1 Talking Stone, keeping them in your pack if he is away. Then with your elven precision lay Varrik's trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it. Then lay the remaining line toward the mouth of the secondary tubes and tell Varrik aloud how many meters it lacks."
   ],
   "Drogath": [
    "At the old ore workings with your great troll strength dig all shift at the native iron seam Durin marked, with your massive high carbon steel troll pick, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of native iron you dug."
@@ -32,7 +32,7 @@
    "With the Brak, your hovering cart, bring the native iron from the loading bay up the inclined skid way to the electric arc forges on the upper forge terrace for Durin. Then bring the three sacks of saltpeter crust Nyx left at the deep geothermal pools to Nymeris in the chemistry laboratory. Then haul with the Brak for Drogath, bringing every load of native iron from the old ore workings to the loading bay, and tell Kacia Binva aloud how many loads you brought."
   ],
   "Baldrik": [
-   "At your workbench on the upper forge terrace make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, and fit them to the bed frame and pull rod Durin forges for you, as far as you can. Then fit the long boring bar Iris turns into the deep hole barrel boring rig until it bores a clean trial hole down a test bar. At the end tell Iris aloud what the two machines still lack."
+   "At your workbench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, the rectangular alien power cell block and 1 of the 3 rectangular auxiliary power cell blocks from your hauling sack, keeping them in that sack if he is away. Then make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, as far as you can, and tell Iris aloud what that bench still lacks."
   ],
   "Durin": [
    "At the electric arc forges on the upper forge terrace forge from the native iron Gromm brings the bed frame and pull rod of the mechanical rifling bench for Baldrik, true and square, as far as you can. Then from what is left of that native iron forge thin soft iron laminations for Julia's electric motors, as many as you can. At the end tell Baldrik aloud what you forged."
@@ -52,12 +52,8 @@
   "Julia": [
    1
   ],
-  "Varrik": [
-   1
-  ],
-  "Aeryth": [
-   1
-  ],
+  "Varrik": [],
+  "Aeryth": [],
   "Drogath": [
    1
   ],
@@ -67,11 +63,25 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
- }
+ },
+ "correzioni": [
+  {
+   "ora": "2026-12-27T19:35Z",
+   "chi": [
+    "Varrik",
+    "Aeryth",
+    "Baldrik"
+   ],
+   "perche": "Davide, 27 dicembre 19:06-19:15: consegna a Gundren Ironskin nella Midnight (lista in allineamenti/decisioni.md, Oggetti a Gundren); solo i nomi degli oggetti, senza effetti. La REGOLA del controllo su oggetto alieno e Gundren nella stessa frase e' superata da questa decisione. Baldrik: tolto il montaggio della barra di Iris, che dipendeva da una consegna dello stesso turno.",
+   "prima": {
+    "Varrik": "At the wire drawing bench on the upper forge terrace pull more fine copper wire from Durin's copper ingots through the dies and insulate it with resin varnish and a tight bast wrapping into trunk line for the selector telephone, as much as you can, winding it on spools. At the end tell Aeryth aloud how many meters you made.",
+    "Aeryth": "Take the nineteen meters left on the spool and Varrik's seventy two new meters from the wire drawing bench. With your elven precision lay trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it, then lay the remaining line toward the mouth of the secondary tubes. Tell Varrik aloud how many meters the line to the tubes still lacks.",
+    "Baldrik": "At your workbench on the upper forge terrace make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, and fit them to the bed frame and pull rod Durin forges for you, as far as you can. Then fit the long boring bar Iris turns into the deep hole barrel boring rig until it bores a clean trial hole down a test bar. At the end tell Iris aloud what the two machines still lack."
+   }
+  }
+ ]
 }
