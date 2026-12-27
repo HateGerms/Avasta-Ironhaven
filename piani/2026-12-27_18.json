@@ -17,10 +17,10 @@
    "Through the speaking tube tell Aron to oil the deep hole barrel boring rig and its new motor coupling on the upper forge terrace, his first job, then ask him aloud how the lathe bed boring machine, the rig and the great power plant on the eastern slope stand. Then at your workbench wind the coils of a twelfth DC electric motor on the laminations and copper wire there, as far as you can this shift, and tell Kacia Binva aloud how far it has come."
   ],
   "Varrik": [
-   "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 4 Perturbing Stones, 4 Soft Metal Sheets, 3 Boiling Stones, 3 Jumping Stones, 3 Repeated Motion Stones, 1 Delayed Metal sheet, 2 Observed Stones, 1 pair of Repelling Twins and 1 Place Memory Stone, keeping them in your pack if he is away. Then pull and insulate more trunk line from Durin's copper ingots, as much as you can, and tell Aeryth aloud how many meters you made."
+   "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 4 Perturbing Stones, 4 Soft Metal Sheets, 2 Boiling Stones, 3 Jumping Stones, 3 Repeated Motion Stones, 1 Delayed Metal sheet, 2 Observed Stones, 1 pair of Repelling Twins and 1 Place Memory Stone, keeping them in your pack if he is away. Then pull and insulate more trunk line from Durin's copper ingots, as much as you can, and tell Aeryth aloud how many meters you made."
   ],
   "Aeryth": [
-   "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 3 Frozen Embers and 1 Talking Stone, keeping them in your pack if he is away. Then with your elven precision lay Varrik's trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it. Then lay the remaining line toward the mouth of the secondary tubes and tell Varrik aloud how many meters it lacks."
+   "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 2 Frozen Embers and 1 Talking Stone, keeping them in your pack if he is away. Then with your elven precision lay Varrik's trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it. Then lay the remaining line toward the mouth of the secondary tubes and tell Varrik aloud how many meters it lacks."
   ],
   "Drogath": [
    "At the old ore workings with your great troll strength dig all shift at the native iron seam Durin marked, with your massive high carbon steel troll pick, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of native iron you dug."
@@ -52,12 +52,8 @@
   "Julia": [
    1
   ],
-  "Varrik": [
-   1
-  ],
-  "Aeryth": [
-   1
-  ],
+  "Varrik": [],
+  "Aeryth": [],
   "Drogath": [
    1
   ],
@@ -89,6 +85,18 @@
     "Baldrik": "At your workbench on the upper forge terrace make for the mechanical rifling bench its helical twist guide, its indexing plate and its rifling cutter head, making first any tool still missing, and fit them to the bed frame and pull rod Durin forges for you, as far as you can. Then fit the long boring bar Iris turns into the deep hole barrel boring rig until it bores a clean trial hole down a test bar. At the end tell Iris aloud what the two machines still lack."
    },
    "verifica": "tre caselle corrette e rilette dal server alle 19:21 di Dublino, identiche; le altre otto invariate, seconde caselle vuote"
+  },
+  {
+   "ora": "2026-12-27T19:26Z",
+   "chi": [
+    "Varrik",
+    "Aeryth"
+   ],
+   "perche": "Davide, 27 dicembre 19:25: «Diamogli due Frozen Embers e due Boiling Stones. Invece che tre.»",
+   "prima": {
+    "Varrik": "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 4 Perturbing Stones, 4 Soft Metal Sheets, 3 Boiling Stones, 3 Jumping Stones, 3 Repeated Motion Stones, 1 Delayed Metal sheet, 2 Observed Stones, 1 pair of Repelling Twins and 1 Place Memory Stone, keeping them in your pack if he is away. Then pull and insulate more trunk line from Durin's copper ingots, as much as you can, and tell Aeryth aloud how many meters you made.",
+    "Aeryth": "At the wire drawing bench on the upper forge terrace give Gundren Ironskin, your ally, to keep in his own pack, 3 Frozen Embers and 1 Talking Stone, keeping them in your pack if he is away. Then with your elven precision lay Varrik's trunk line from the switchboard to Aron's post and fit a telephone set there from your bench until a call turned on the switchboard rings it. Then lay the remaining line toward the mouth of the secondary tubes and tell Varrik aloud how many meters it lacks."
+   }
   }
  ]
 }
