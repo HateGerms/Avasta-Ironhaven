@@ -1,14 +1,14 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-27_14 · Afternoon del 27 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-27_18 · Evening del 27 dicembre 2026 · Atlas
 
-[Registro](registri/2026-12-27_14.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
+[Registro](registri/2026-12-27_18.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
 
 Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://github.com/HateGerms/Avasta-Ironhaven/blob/ac9b4da/stato.md) resta nella cronologia.
 
 **Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
 
-**Prossimo turno** · Evening del 27 alle 18:00 di Dublino. [Ordini](piani/2026-12-27_14.json) scritti e riletti dal server alle 14:39, seconde caselle vuote.
+**Prossimo turno** · Midnight del 27 alle 22:00 di Dublino. [Ordini](piani/2026-12-27_18.json) scritti e riletti dal server alle 18:38. Al giro delle 22:35 Pre-dawn e Morning, col Volt da Varrik a Baldrik.
 
 ## Posizioni
 
@@ -18,11 +18,11 @@ Undici Healthy in Volcanic Mouth. In terrazza Iris, Aeryth e Baldrik. In Zone D 
 
 Cinque aperti, dettaglio nella [tabella](allineamenti/progetti.md).
 
-- **Munizioni armor piercing** · 69 sabot e 64 bossoli. Polvere: 12 libbre, all'Evening Arzazi la mette nei vasi se è asciutta. Inneschi: 28 coppette d'ottone con incudinetta e 167 di rame, 4,5 libbre di potassa; all'Evening Nymeris fa il clorato di potassio.
-- **Fonte primaria del Brak II** · Chiusa e spenta. Pompa con tubi e interruttore provata senza perdite; scudo d'acciaio e ceramica pronto accanto al banco di Baldrik. Resta il collegamento al circuito alieno e il primo collaudo: aspettano il sì di Davide.
-- **Binari** · Circa 1340 rotaie da tre metri: rotaie ferme, decisione di Davide in attesa. Minerale in corso: vene di ferro nativo, rame, galena e grafite segnate, due carichi di ferro col Brak a turno.
+- **Munizioni armor piercing** · 69 sabot e 64 bossoli. Polvere: 12 libbre in vasi sigillati, alla Midnight nel magazine vault. Inneschi: 60 coppette d'ottone, 16 once di clorato di potassio; alla Midnight le ultime quattro coppette e la miscela d'innesco.
+- **Fonte primaria del Brak II** · Chiusa e spenta. Pompa provata senza perdite, scudo pronto. Davide: «fai come vuoi, voglio una cosa funzionante». Al Morning del 28 il collegamento della pompa a fonte spenta, poi la prima accensione dietro lo scudo.
+- **Binari** · In pausa per decisione di Davide (18:35): il minerale si porta col Brak.
 - **Filatoio a motore** · Montato e funzionante nell'angolo tessile di Zone D, prima matassa fatta. Al Noon fila Nyx.
-- **Telefono a selettore** · 6 apparecchi con gancio, centralino al muro accanto al tubo acustico, linea fino alla sala di Kacia. All'Evening Aeryth monta gli apparecchi alla sala di Kacia, al laboratorio e al cancello; mancano poi 110 metri per il posto di Aron e l'imbocco dei tunnel.
+- **Telefono a selettore** · Rispondono sala di Kacia, laboratorio e cancello. Alla Midnight il posto di Aron e la linea verso i tunnel.
 
 In pausa: posta pneumatica.
 
@@ -35,7 +35,7 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni. Vasi co
 - **Abitanti** · Aron manutenzione, Kacia magazzino, viveri, conti e cuoio, Arzazi polvere (ha lasciato il cancello al Morning del 27), Lollino ceramica e muratura, Fabbro fucina ([mestieri](allineamenti/decisioni.md#mestieri-degli-abitanti)). Si nominano a ogni turno fino al 29 dicembre circa.
 - **Drone163** · Nella strong room, porta chiusa. Al Pre-dawn del 27 respiro regolare, nessuna parola. Visite rade, sempre Vera con una scorta.
 - **Ospiti** · Thiggak, Kaldrak, Littletoe e Black Rose accolti il 26 in Zone D, partenza non narrata. Riserbo su terrazza, ambienti privati e tecnologia aliena.
-- **Gundren** · Alleato autonomo, posizione incerta, nessuna delega. Il Ray Gun destinato a lui è ancora nel Gear di Drogath.
+- **Gundren** · Alleato autonomo, non si vede dal 25 dicembre. Il Ray Gun destinato a lui è nel Gear di Drogath. Davide vuole passargli alcuni oggetti: quali, è da chiedergli.
 - **Light Glass** · Nerfato dal Pre-dawn del 27: solo vista al buio. Al suo posto doti di razza e abilità dei personaggi ([decisione](allineamenti/decisioni.md#nerf-del-light-glass)).
 - **Aron** · Rapporto della Midnight del 26 ricevuto: tornio e alesatrice in ordine, perforatrice per canne senza giunto del motore, banco di rigatura non montato.
 - **Stazione di ricarica** · Prima carica fatta al Noon del 27: la cella ausiliaria di Baldrik, poi riposta nello zaino. Prossima al Noon del 29, il Volt di Varrik.

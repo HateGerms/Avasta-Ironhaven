@@ -267,3 +267,11 @@ Dal Pre-dawn del 27 il Light Glass vale come vista al buio e basta: nessun ordin
 **13:38.** «Puoi anche romanzarla in questo caso. Possiamo dedicare un turno ad ammirare le parti del Volt, prima di consegnarlo.» L'Evening di Varrik è tutto per il Volt: con Baldrik accanto lo ammira pezzo per pezzo e ne nomina a voce i tre pezzi alieni, poi glielo consegna.
 
 **13:39.** «Se non sbaglio Varrik aveva un compito prima di andare a dormire.» Lo studio del Volt prima del sonno è già suo: l'ammirazione e la consegna vanno lì, nella cosa breve del Pre-dawn del 28, scritta al giro delle 22:35. L'Evening di Varrik resta lavoro vero. Dopo il passaggio Varrik non ha più componenti da studiare prima di dormire.
+
+## Fonte, binari e Gundren
+
+**27 dicembre 2026 · Davide, Dublino, 18:35.** Alle domande di Claude:
+
+1. **Fonte primaria** · «Fai come vuoi. Voglio una cosa funzionante.» Le tappe del collaudo le decide Claude, gestore; si cerca una fonte che funzioni. Piano di Claude: al Morning del 28 collegare la pompa al circuito di raffreddamento alieno a fonte chiusa e spenta; poi la prima accensione in un turno a parte, dietro lo scudo, con chi ha i pezzi e un osservatore.
+2. **Binari** · «OK ramo di Brak.» Binari in pausa; il minerale si porta col Brak, in spola fra le vecchie coltivazioni e la terrazza.
+3. **Gundren** · «Ti devi chiedere di passare alcuni oggetti a Gundren.» Domanda aperta: quali oggetti passare a Gundren, da chi e quando. Nel Gear di Drogath c'è il Ray Gun «designated for Gundren»; la deep hole barrel boring rig era nata per lui (Morning del 17). Gundren non si vede dal 25 dicembre: prima va trovato.

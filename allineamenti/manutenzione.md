@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [27/12/26 · 14](../registri/2026-12-27_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [27/12/26 · 18](../registri/2026-12-27_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **4**.
 
@@ -10,9 +10,9 @@
 
 Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
 
-- **27/12 · Upper forge terrace** · Deep hole barrel boring rig · guardare e oliare, senza riparazioni
-- **28/12 · Upper forge terrace** · Mechanical rifling bench · guardare e oliare, senza riparazioni
-- **29/12 · Upper forge terrace** · Lathe bed boring machine · guardare e oliare, senza riparazioni
+- **27/12 · Upper forge terrace** · Lathe bed boring machine · guardare e oliare, senza riparazioni
+- **28/12 · Upper forge terrace** · Deep hole barrel boring rig · guardare e oliare, senza riparazioni
+- **29/12 · Upper forge terrace** · Mechanical rifling bench · guardare e oliare, senza riparazioni
 - **30/12 · Fonderia** · Motorized trip hammer
 
 ## Dimenticate fuori casa
@@ -123,9 +123,9 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Pompa del vuoto](../fonti/05.md#L82) · vuoto | ? | — | Vincolo | Sospeso | Tenuta da verificare |
-| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 27/12/26 | Verifica | Pronta con viti, lunette e barra in sede, manca il giunto di trascinamento del motore |
-| [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 14](../registri/2026-12-27_14.md) | — | 29/12/26 | Specialista | Ad Aron per l'Evening del 27: guardare e oliare |
-| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 28/12/26 | Specialista | Non montato in terrazza secondo Aron |
+| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [27/12/26 · 18](../registri/2026-12-27_18.md) | — | 28/12/26 | Verifica | Baldrik all'Evening del 27: giunto d'acciaio, puleggia a gradini e motore 8 su basamento di legno, cinghia di cuoio; gira sotto corrente. Mancano barra lunga, testa di taglio, bussole e linea d'olio |
+| [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 18](../registri/2026-12-27_18.md) | — | 27/12/26 | Specialista | Guardato e oliato da Aron all'Evening del 27, ripulito dalla polvere di basalto |
+| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [27/12/26 · 18](../registri/2026-12-27_18.md) | — | 29/12/26 | Specialista | Non esiste ancora: Baldrik ha solo misurato e tracciato; mancano telaio, guida elicoidale, piastra divisoria, tirante e testa di rigatura |
 
 ### Fonderia del pendio est
 
