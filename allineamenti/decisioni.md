@@ -259,3 +259,7 @@ Da verificare in due o tre giorni sul segno per ordine: se gli errori di formula
 Dal Pre-dawn del 27 il Light Glass vale come vista al buio e basta: nessun ordine conta sul calore visto con la lente, e la prova sul forno di Julia non si fa. Le regole e le frasi d'effetto di prima restano in [04-situazioni](../fonti/04-situazioni.md#light-glass) e nel [registro degli artefatti](../fonti/06.md) con l'avviso in testa. Per le elfe e per Nyx, che al buio vedono già, la lente non aggiunge niente.
 
 **02:48.** Sul controllo termico della fonte primaria, che era affidato a Nymeris con la lente: «Niente. Si useranno le razziali o le abilità di personaggio.» Dove serviva il Light Glass si usano le doti di razza e le abilità dei personaggi.
+
+## Il Volt torna a Baldrik
+
+**27 dicembre 2026 · Davide, Dublino, 13:35.** «Possiamo ridare il Volt a Baldrik? Elencando i pezzi che contiene?» Supera l'assegnazione del 25 dicembre («per ora il Volt portatile resta assegnato a Varrik»). Il passaggio va negli ordini dell'Evening del 27, nei due blocchi con le stesse parole: Varrik dà a Baldrik «the Volt, your portable alien power plant built to be carried on a pack frame», coi pezzi della scheda (sealed alien power cell block, power distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, filament lamp), «to keep in his own pack». Dopo il passaggio lo studio del Volt prima del sonno passa a Baldrik ([componenti](componenti.md)).
