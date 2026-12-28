@@ -75,6 +75,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Centralino a selettore | Aeryth | — | ✅ Sulla parete accanto al tubo acustico |
 | Sala di Kacia, laboratorio, cancello, Aron | Aeryth | — | ✅ Rispondono |
 | Imbocco dei tunnel secondari | Aeryth | 19 metri di linea: Varrik ne ha 65 nuovi | ✅ Morning del 28: linea stesa, sesto apparecchio montato, suona. Alla prova rispondono Kacia e Nymeris; cancello, Aron e imbocco muti perché non c'era nessuno. **Progetto finito** |
+| Uso negli ordini | Chi è in terrazza, dal centralino | — | Dall'Evening del 28 deleghe e conti a distanza per telefono ([Davide, 28 dicembre 12:45](decisioni.md#telefono-al-posto-del-tubo-acustico)) |
 
 ## 6. Officina delle canne
 

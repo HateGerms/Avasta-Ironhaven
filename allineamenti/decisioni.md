@@ -400,3 +400,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Davide, 03:37.** «Smettiamo di produrre i sabot per il momento. Recuperiamo i materiali.» **Produzione dei sabot sospesa** finché Davide non la riapre: nessun ordine a Iris, Lollino o Fabbro per farne, nemmeno con le lamiere della nave. Claude legge «i materiali» come quelli della lega alluminio-litio: gli ordini approvati per il Noon restano. I 69 sabot già fatti restano al banco e si usano per le cartucce; penetratori, bossoli, inneschi, polvere e montaggio vanno avanti, perché Davide ha fermato solo i sabot.
 - **Davide, 03:43-03:44.** Prima toglie alcuni lavori di oggi, poi: «Ritiro tutto. Avevi gia un piano buono. Tuttavia vanno implementate le cose che mancano per la lega. Quindi gli ordini che mi hai dato non vanno bene». **Il programma del 28 resta com'era**, con la fonte di energia prioritaria (03:43: «Si procede con la fonte di energia. È prioritaria.»). **Ritirati i tre ordini della lega** approvati alle 03:36: davano per pronti pezzi che mancano. Prima si costruiscono le attrezzature della lega.
 - **Davide, 03:46.** «libera quelli che stanno producendo i sabot e gli altri componenti (tranne la polvere)». **Sospesi per ora sabot, penetratori, inneschi, bossoli e montaggio delle cartucce**; la polvere continua, col salnitro. Chi si libera fa le attrezzature della lega. Corretti sul sito i Morning di Julia, Varrik, Durin e Nymeris ([piano](../piani/2026-12-27_22.json)).
+
+## Telefono al posto del tubo acustico
+
+**Davide, 28 dicembre 2026, 12:45 di Dublino.** «Ok i telefoni funzionano, li stiamo usando?»; alla proposta di far passare le deleghe per il telefono dall'Evening: «Certo.»
+
+- Dall'Evening del 28 **le deleghe e i conti a distanza passano per il telefono a selettore**, non più per il tubo acustico. Chi è sulla upper forge terrace chiama dal centralino (📜 "the six-station rotary selector switchboard") la stazione dove sta l'abitante: Kacia's hall, the chemistry laboratory, the gate by the strong room, Aron's post, the mouth of the secondary tubes.
+- Chi è nello stesso posto dell'abitante gli parla a voce, come prima.
+- Provato finora solo dal centralino verso le stazioni (📜 "a call turned on the switchboard rings it"). Una chiamata da un'altra stazione è da provare. Se la cronaca mostra che una chiamata non passa, per quel caso si torna al tubo e lo si annota.
+- [Frase modello](../fonti/04-situazioni.md) `E16b`, passata da check.py.
