@@ -86,7 +86,8 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 - **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.
 - **Attrezzi di Aron** · mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire.
 - **Motori** · undici finiti, il dodicesimo avvolto e verniciato, da montare quando è asciutto; 14 lamierini di Durin per il tredicesimo.
-- **In attesa di Davide** · strumento ad ago, maglio con la Repeated Motion Stone, primo drone, missione Dire Jungle.
+- **Vasca dello zinco e suo strumento ad ago** · sospesi ([Davide, 28 dicembre 02:11](decisioni.md#vasca-dello-zinco-sospesa)). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata.
+- **Idee non scelte** · maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta.
 
 ## Lavori fissi di ogni giorno
 

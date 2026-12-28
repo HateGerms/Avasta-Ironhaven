@@ -376,3 +376,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Si rigenera dai file del giro con `strumenti/pagina.py` e si aggiorna a ogni giro, passo 8.
 - La seconda proposta, lo stesso conto dei cinque giorni per tutto ciò che il narratore può dimenticare (oggetti su nessuna scheda, manuali, animali, stanze), resta un'idea: non decisa.
 
+## Vasca dello zinco sospesa
+
+**Davide, 28 dicembre 2026, 02:07-02:11 di Dublino.** «Strumento ad ago aspetta me?»; «non ne abbiamo già fatti?»; «Lo usiamo lo zinco?»; «Velocizzerebbe?»; alla proposta di Claude: «Ok».
+
+- La **vasca dello zinco** e il suo **strumento ad ago** per correnti forti (ordine a Iris della notte del 23, mai costruito) sono **sospesi**. Lo zinco per l'ottone viene dalla storta dello zinco, che funziona; la vasca è costruita e a tenuta, mai usata, e non accorcia la linea delle munizioni. Si riprende solo se serve zinco più puro o la zincatura del ferro.
+- Strumenti ad ago che ci sono già: tre sul quadro principale (16 dicembre), il galvanometro con la scala, quello della stazione di Roger (Morning del 18). Per le letture alle prove della fonte si usa uno di questi.
+- Il **maglio con la Repeated Motion Stone** e il **primo drone** sono proposte di Claude del 26 dicembre non scelte: restano idee, non aspettano una risposta. La missione nella Dire Jungle resta una scelta di Davide, senza domande aperte.
+- La sezione «In attesa di Davide» di `stato.md` tiene solo le domande davvero aperte: da oggi è vuota.

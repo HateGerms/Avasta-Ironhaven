@@ -46,9 +46,6 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 10-14 giorni al Pre-d
 
 ## In attesa di Davide
 
-- Strumento ad ago del quadro.
-- Maglio con la Repeated Motion Stone.
-- Primo drone.
-- Missione nella Dire Jungle.
+Niente in attesa (28 dicembre, 02:11).
 
 Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori. Questo elenco compare in cima alla [pagina per il telefono](operativa/pagina.md): una voce per riga.
