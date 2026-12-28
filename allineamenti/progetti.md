@@ -37,7 +37,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Pompa del raffreddamento | Baldrik | — | ✅ Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik |
 | Collegamento della pompa al circuito alieno | Baldrik | Brak II sulla Central Promenade, fonte chiusa e spenta | Morning del 28, con acqua; la pompa gira col Volt, che Baldrik riceve al Pre-dawn |
 | Comando a distanza | Aeryth | — | ✅ Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte |
-| Strumento ad ago per le prove | Aeryth | Rame per lo shunt, galvanometro del quadro per la scala | Noon del 28 ([Davide, 02:14](decisioni.md#vasca-dello-zinco-sospesa)); finito prima della prima accensione |
+| Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | Noon del 28 ([Davide, 02:14](decisioni.md#vasca-dello-zinco-sospesa)); finito prima della prima accensione |
 | Scudo d'acciaio e ceramica | Baldrik | — | ✅ Accanto al banco di Baldrik. Morning del 28: Gromm lo porta davanti al Brak II |
 | Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Alla prima accensione, turno a parte, big arc furnace spento, abitanti lontani |
 
