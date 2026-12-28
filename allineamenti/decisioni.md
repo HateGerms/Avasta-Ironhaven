@@ -418,4 +418,4 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Tutta la polvere nera a Gundren** Ironskin, l'alleato, quando si può: i vasi del magazine vault, i 2 vasi portati da Aeryth al banco di caricamento, la libbra grossa e i lotti finiti. Claude legge «tutto» come tutta la polvere nera, non le cartucce già caricate nei Gear, né il salnitro, lo zolfo o gli inneschi.
 - Consegna con la frase già riuscita il 27 (📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away"), da chi è sulla upper forge terrace accanto al suo banco. Chi porta i vasi dice a voce quanti sono. Se Gundren non c'è, i vasi restano a chi li porta e si riprova al turno dopo.
 - Corretto sul sito l'Afternoon di Nymeris ([piano](../piani/2026-12-28_10.json)).
-- Arzazi resta senza mestiere fisso dopo la polvere: lo decide Davide.
+- **Davide, 13:26.** «Ok» alla proposta di Claude: **dall'Evening del 28 Arzazi lavora con Lollino ai mattoni refrattari** per la cella dell'alluminio, coi mestieri degli abitanti ([lega](progetti.md)). Delega da chi è sulla upper forge terrace accanto a Lollino, o per telefono.

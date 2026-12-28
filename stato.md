@@ -36,7 +36,7 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 12-14 giorni al Pre-d
 
 ## Persone e vincoli
 
-- **Abitanti** · Aron manutenzione, Kacia magazzino, viveri, conti e cuoio, Arzazi polvere fino al 28 dicembre, poi mestiere da decidere con Davide (ha lasciato il cancello al Morning del 27; al Noon del 28 il narratore gli fa aprire i cancelli a Nyx e Gromm, poi macina lo zolfo), Lollino ceramica e muratura, Fabbro fucina ([mestieri](allineamenti/decisioni.md#mestieri-degli-abitanti)). Si nominano a ogni turno fino al 29 dicembre circa.
+- **Abitanti** · Aron manutenzione, Kacia magazzino, viveri, conti e cuoio, Arzazi polvere fino al 28 dicembre, dall'Evening del 28 mattoni refrattari con Lollino (ha lasciato il cancello al Morning del 27; al Noon del 28 il narratore gli fa aprire i cancelli a Nyx e Gromm, poi macina lo zolfo), Lollino ceramica e muratura, Fabbro fucina ([mestieri](allineamenti/decisioni.md#mestieri-degli-abitanti)). Si nominano a ogni turno fino al 29 dicembre circa.
 - **Drone163** · Nella strong room, porta chiusa. Al Pre-dawn del 27 respiro regolare, nessuna parola. Visite rade, sempre Vera con una scorta.
 - **Ospiti** · Thiggak, Kaldrak, Littletoe e Black Rose accolti il 26 in Zone D, partenza non narrata. Riserbo su terrazza, ambienti privati e tecnologia aliena.
 - **Gundren** · Alleato autonomo. Alla Midnight del 27 era al suo banco in terrazza, sul telaio della sua armatura; ha ricevuto tutti gli oggetti decisi da Davide ([esito](registri/2026-12-27_22.md)). Il Ray Gun destinato a lui resta nel Gear di Drogath.
@@ -47,7 +47,6 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 12-14 giorni al Pre-d
 
 ## In attesa di Davide
 
-- Arzazi senza mestiere fisso dopo la polvere (28 dicembre 13:19): che lavoro gli diamo?
 - Messaggio a Ratiba: Aron dice che maglio a motore e Mark II Cavern Dynamo non esistono (Noon del 28). Testo pronto in [segnalazioni](allineamenti/segnalazioni.md). Per la Mark II mancano il posto preciso e un ultimo uso datato: la mandi lo stesso insieme al maglio?
 
 Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori. Questo elenco compare in cima alla [pagina per il telefono](operativa/pagina.md): una voce per riga.
