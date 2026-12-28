@@ -380,7 +380,8 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 **Davide, 28 dicembre 2026, 02:07-02:11 di Dublino.** «Strumento ad ago aspetta me?»; «non ne abbiamo già fatti?»; «Lo usiamo lo zinco?»; «Velocizzerebbe?»; alla proposta di Claude: «Ok».
 
-- La **vasca dello zinco** e il suo **strumento ad ago** per correnti forti (ordine a Iris della notte del 23, mai costruito) sono **sospesi**. Lo zinco per l'ottone viene dalla storta dello zinco, che funziona; la vasca è costruita e a tenuta, mai usata, e non accorcia la linea delle munizioni. Si riprende solo se serve zinco più puro o la zincatura del ferro.
-- Strumenti ad ago che ci sono già: tre sul quadro principale (16 dicembre), il galvanometro con la scala, quello della stazione di Roger (Morning del 18). Per le letture alle prove della fonte si usa uno di questi.
+- La **vasca dello zinco** è **sospesa**. Il suo strumento ad ago per correnti forti (ordine a Iris della notte del 23) non è mai stato costruito. Lo zinco per l'ottone viene dalla storta dello zinco, che funziona; la vasca è costruita e a tenuta, mai usata, e non accorcia la linea delle munizioni. Si riprende solo se serve zinco più puro o la zincatura del ferro.
+- Strumenti ad ago che ci sono già: tre sul quadro principale (16 dicembre), il galvanometro con la scala, quello della stazione di Roger (Morning del 18).
+- **Strumento per la fonte.** Claude aveva scritto che per le letture alle prove della fonte bastava uno di questi. Davide, 02:14: «No costruiamone uno.» Si costruisce uno strumento ad ago nuovo per le prove della fonte del Brak II: Aeryth, al Noon del 28, finito prima della prima accensione.
 - Il **maglio con la Repeated Motion Stone** e il **primo drone** sono proposte di Claude del 26 dicembre non scelte: restano idee, non aspettano una risposta. La missione nella Dire Jungle resta una scelta di Davide, senza domande aperte.
 - La sezione «In attesa di Davide» di `stato.md` tiene solo le domande davvero aperte: da oggi è vuota.

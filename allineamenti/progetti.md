@@ -37,6 +37,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Pompa del raffreddamento | Baldrik | — | ✅ Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik |
 | Collegamento della pompa al circuito alieno | Baldrik | Brak II sulla Central Promenade, fonte chiusa e spenta | Morning del 28, con acqua; la pompa gira col Volt, che Baldrik riceve al Pre-dawn |
 | Comando a distanza | Aeryth | — | ✅ Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte |
+| Strumento ad ago per le prove | Aeryth | Rame per lo shunt, galvanometro del quadro per la scala | Noon del 28 ([Davide, 02:14](decisioni.md#vasca-dello-zinco-sospesa)); finito prima della prima accensione |
 | Scudo d'acciaio e ceramica | Baldrik | — | ✅ Accanto al banco di Baldrik. Morning del 28: Gromm lo porta davanti al Brak II |
 | Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Alla prima accensione, turno a parte, big arc furnace spento, abitanti lontani |
 
@@ -86,7 +87,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 - **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.
 - **Attrezzi di Aron** · mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire.
 - **Motori** · undici finiti, il dodicesimo avvolto e verniciato, da montare quando è asciutto; 14 lamierini di Durin per il tredicesimo.
-- **Vasca dello zinco e suo strumento ad ago** · sospesi ([Davide, 28 dicembre 02:11](decisioni.md#vasca-dello-zinco-sospesa)). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata.
+- **Vasca dello zinco** · sospesa ([Davide, 28 dicembre 02:11](decisioni.md#vasca-dello-zinco-sospesa)). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata.
 - **Idee non scelte** · maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta.
 
 ## Lavori fissi di ogni giorno

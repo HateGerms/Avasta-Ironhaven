@@ -19,7 +19,7 @@ Undici Healthy in Volcanic Mouth. In terrazza Iris, Varrik, Aeryth, Baldrik e Du
 Dettaglio nella [tabella](allineamenti/progetti.md).
 
 - **Munizioni armor piercing** · Ci sono 69 sabot, 64 bossoli, 36 penetratori, 167 inneschi di rame caricati e 12 libbre di polvere: al Morning del 28 il primo lotto di cartucce. Mancano 28 penetratori per arrivare a 64.
-- **Fonte primaria del Brak II** · Chiusa e spenta. Al Morning del 28 pompa collegata al circuito alieno e fatta girare col Volt, scudo davanti al carro; poi la prima accensione, in un turno a parte, avvisando prima Davide.
+- **Fonte primaria del Brak II** · Chiusa e spenta. Al Morning del 28 pompa collegata al circuito alieno e fatta girare col Volt, scudo davanti al carro. Al Noon Aeryth costruisce lo strumento ad ago per le prove. Poi la prima accensione, in un turno a parte, avvisando prima Davide.
 - **Officina delle canne** · Perforatrice con motore, linea d'olio, boccole e barra lunga; al Morning la testa di taglio. Banco di rigatura rimesso da Ratiba: per Davide vale come trovato e funzionante, i lavori ci possono contare.
 - **Telefono a selettore** · Rispondono sala di Kacia, laboratorio, cancello e Aron. Mancano 19 metri fino ai tunnel: al Morning.
 - **Filatoio a motore** · Finito, in uso.
