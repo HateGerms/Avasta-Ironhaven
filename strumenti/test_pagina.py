@@ -1,4 +1,4 @@
-"""Prove della pagina «Ironhaven oggi»: i dati che il giro mantiene e i turni di notte."""
+"""Prove della pagina «Atlas oggi»: i dati che il giro mantiene e i turni di notte."""
 import json
 from pathlib import Path
 import re
