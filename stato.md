@@ -25,7 +25,7 @@ Dettaglio nella [tabella](allineamenti/progetti.md).
 - **Filatoio a motore** · Finito, in uso.
 
 - **Caccia grossa** · Noon del 28, solo Nyx e Gromm, verso il box canyon; al ritorno legna secca ([decisione](allineamenti/decisioni.md#caccia-grossa-del-28)).
-- **Fibra d'ibisco** · Afternoon del 28, Nyx e Gromm la cercano vicino alle mura ([decisione](allineamenti/decisioni.md#fibra-dibisco-vicino-casa)).
+- **Fibra d'ibisco** · Al Noon del 28 Nymeris chiede ad Arzazi dove l'ha presa il 24; all'Afternoon Nyx e Gromm vanno a prenderla, se è vicino alle mura ([decisione](allineamenti/decisioni.md#fibra-dibisco-vicino-casa)).
 
 In pausa: binari della miniera (si porta col Brak), posta pneumatica.
 
