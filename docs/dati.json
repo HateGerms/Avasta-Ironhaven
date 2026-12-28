@@ -785,8 +785,7 @@
  ],
  "tocca": [
   "La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.",
-  "Le due canne da 14,50 mm sono rigate: che cosa farne.",
-  "Ratiba: le due correzioni chieste alle 21:28 sono sulle schede, confermate dalla lettura della Midnight, Brak II con le quattro Repel Stones e zaino delle elfe allineato con 4 Light Glass plates. I casi si chiudono quando Davide riferisce la sua risposta."
+  "Le due canne da 14,50 mm sono rigate: che cosa farne."
  ],
  "scala": [
   {
@@ -1508,15 +1507,14 @@
  "ratiba": {
   "domande": [],
   "messaggi": [],
-  "mandati": [
-   "Zaino condiviso delle elfe con numeri diversi sulle due schede",
-   "Le quattro Repel Stones del Brak II non sono in nessun Gear"
-  ],
+  "mandati": [],
   "aperti": [],
   "risolti": [
    "Mechanical rifling bench",
    "Motorized trip hammer",
-   "Mark II Cavern Dynamo col banco di batterie al piombo"
+   "Mark II Cavern Dynamo col banco di batterie al piombo",
+   "Zaino condiviso delle elfe con numeri diversi sulle due schede",
+   "Le quattro Repel Stones del Brak II non sono in nessun Gear"
   ]
  }
 }

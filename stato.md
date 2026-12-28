@@ -49,6 +49,5 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 12-14 giorni al Pre-d
 
 - La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.
 - Le due canne da 14,50 mm sono rigate: che cosa farne.
-- Ratiba: le due correzioni chieste alle 21:28 sono sulle schede, confermate dalla lettura della Midnight, Brak II con le quattro Repel Stones e zaino delle elfe allineato con 4 Light Glass plates. I casi si chiudono quando Davide riferisce la sua risposta ([segnalazioni](allineamenti/segnalazioni.md)).
 
 Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori. Questo elenco compare in cima alla [pagina per il telefono](operativa/pagina.md): una voce per riga.
