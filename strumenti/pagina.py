@@ -1,31 +1,27 @@
-"""Pagina «Ironhaven oggi» per il telefono di Davide. Elaborazione locale, senza rete.
+"""I dati della pagina «Ironhaven oggi». Elaborazione locale, senza rete.
 
-Davide, 28 dicembre 2026, 02:02: una pagina da aprire dal telefono con chi fa cosa, i numeri, le decisioni che
-aspettano lui, le macchine in scadenza e una ricerca su tutti gli zaini. Si rigenera a ogni giro con
-`python3 strumenti/pagina.py` e si aggiorna come nuova versione dell'artefatto (operativa/pagina.md).
+La pagina è fissa e sta su git, in pagina/: index.html, pagina.css, pagina.js e i dipinti in arte/ (stile dell'Atlante
+di Davide, 28 dicembre 2026). A ogni turno cambia solo pagina/dati.json, che questo programma riscrive dai file del
+giro: registro, piano, letture, stato, attese, progetti, scorte, segnalazioni, manutenzione (operativa/pagina.md).
 
-Lo stile è quello dell'Atlante di Davide (28 dicembre, 16:19): i suoi dipinti stanno in strumenti/arte, i colori e le
-cornici in pagina.css, i tocchi in pagina.js. In testa la mappa con le persone dove sono adesso; poi i sei turni o una
-persona sola, i messaggi per Ratiba, gli obiettivi a pezzi, il magazzino.
+    python3 strumenti/pagina.py            riscrive pagina/dati.json
+    python3 strumenti/pagina.py --unica    in più pagina/unica.html, un file solo da guardare senza pubblicare niente
 
-`--unica` scrive un file solo, coi dipinti dentro, da guardare senza l'artefatto.
+Se i dati hanno un guasto il file non si tocca: la pagina resta al turno prima e lo dice da sola.
 """
 import base64
 import csv
 from datetime import datetime, timedelta
-import html
 import json
 from pathlib import Path
 import re
-import shutil
 import sys
 from zoneinfo import ZoneInfo
 
 import manutenzione as m
 
 RADICE = Path(__file__).resolve().parents[1]
-QUI = Path(__file__).resolve().parent
-USCITA = RADICE / "pagina" / "index.html"
+PAGINA = Path(__file__).resolve().parents[1] / "pagina"  # la pagina fissa: non segue RADICE nelle prove
 DUBLINO = ZoneInfo("Europe/Dublin")
 TURNO = re.compile(r"\d{4}-\d\d-\d\d_\d\d")
 ORDINE = ["Vera", "Nyx", "Iris", "Julia", "Varrik", "Aeryth", "Drogath", "Nymeris", "Gromm", "Baldrik", "Durin"]
@@ -81,18 +77,15 @@ def quando(t):
     return datetime(int(t[:4]), int(t[5:7]), int(t[8:10]), int(t[-2:]), tzinfo=DUBLINO)
 
 
-def riga(testo):
-    """Una riga di markdown in HTML: via i collegamenti e i segni, grassetto e codice tenuti."""
+def pulito(testo):
+    """Una riga di markdown senza collegamenti né segni: resta il **grassetto**, che la pagina sa leggere."""
     testo = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", testo)
-    testo = re.sub(r"[📜📝🗣]\s*", "", testo)
-    testo = html.escape(testo.strip(), quote=False)
-    testo = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", testo)
-    return re.sub(r"`([^`]+)`", r"<code>\1</code>", testo)
+    return re.sub(r"[📜📝🗣]\s*", "", testo).strip()
 
 
 def piano_testo(testo):
     """Solo le parole, senza markdown: per i titoli brevi e la ricerca."""
-    return re.sub(r"<[^>]+>", "", html.unescape(riga(testo)))
+    return re.sub(r"\*\*|`", "", pulito(testo))
 
 
 def celle(r):
@@ -248,58 +241,12 @@ def dati():
                 scadute=m.scadute(beni, tm), domani=domani)
 
 
-# --- la pagina ---
-
-CDN = "https://cdn.jsdelivr.net/npm/@fontsource/"
-CARATTERI = "".join(f'<link rel="stylesheet" href="{CDN}{x}.css">\n' for x in (
-    "cinzel@5.3.1/latin-600", "cinzel@5.3.1/latin-700", "alegreya@5.3.1/latin-400", "alegreya@5.3.1/latin-400-italic",
-    "alegreya@5.3.1/latin-500-italic", "alegreya-sans@5.3.1/latin-400", "alegreya-sans@5.3.1/latin-500", "alegreya-sans@5.3.1/latin-700"))
-FRECCIA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="{}"/></svg>'
-RIPRISTINO = ("<script type=\"module\">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>")
-
-
-UNICA = False
-
-
-def arte(nome):
-    """Il dipinto: un file accanto alla pagina, oppure dentro la pagina con --unica."""
-    if UNICA:
-        return "data:image/webp;base64," + base64.b64encode((QUI / "arte" / f"{nome}.webp").read_bytes()).decode()
-    return f"arte/{nome}.webp"
-
-
-def e(testo):
-    return html.escape(testo, quote=False)
-
-
-def oro(testo):
-    return f'<span class="oro">{testo}</span>'
-
-
-def voce(davanti, sommario, dentro, classe=""):
-    prima = f"<b>{davanti}</b>" if davanti else ""
-    return f'<details class="voce{" " + classe if classe else ""}"><summary>{prima}<span>{sommario}</span></summary><div>{dentro}</div></details>'
-
-
-def quadro(classe, scena, corpo):
-    return (f'<article class="quadro {classe}"><img class="scena" src="{arte(scena)}" alt="" width="720" height="343" loading="lazy">'
-            f'<div class="corpo">{corpo}</div></article>')
-
+# --- i dati della pagina ---
 
 def luogo(d, n):
     """La chiave del posto sulla mappa e le parole della scheda."""
     detto = (d["lettura"].get(n) or {}).get("luogo") or ""
     return next((v for k, v in POSTI if k in detto.lower()), ""), detto
-
-
-def esito(r, testa):
-    """Una riga d'esito: il segno, chi o quando, che lavoro era e il numero; dentro, il racconto."""
-    c, parola = ESITI.get(r["Segno"].strip(), ("parte", "da leggere"))
-    numeri = piano_testo(r.get("Numeri", "")).strip("— ")
-    corto = in_breve(piano_testo(r.get("Ordine", "")), 80) + (f": {numeri}" if numeri else "")
-    bollo = f'<span class="bollo">{parola}</span> ' if c != "ok" else ""
-    return voce(f'<span class="segno {c}"></span><span class="solo-voce">{parola}</span>', f"{testa} {bollo}{e(corto)}",
-                f"<p>{riga(r.get('Che cosa è successo', ''))}</p>", c)
 
 
 def ordine(d, n, i):
@@ -308,104 +255,12 @@ def ordine(d, n, i):
     return (d["piano"].get("in_breve", {}).get(n) or [""] * (i + 1))[i] or "", testo
 
 
-def pannello_ordini(d, i, t):
-    righe = []
-    for k, n in enumerate(ORDINE, 1):
-        it, testo = ordine(d, n, i)
-        if testo:
-            righe.append(voce(k, f'<span class="nome">{n}</span> {e(it)}', f'<p lang="en">{e(testo)}</p>'))
-    return (f"<h2>{oro('Ordini')}</h2>" f'<p class="sotto">{fase(t)}. Per cambiarne uno dimmi il numero.</p>'
-            + "".join(righe))
-
-
-def pannello_esiti(d, t):
-    tutti, chiave = d["esiti"][t], {k: i for i, k in enumerate(ESITI)}
-    conta = {k: sum(r["Segno"].strip() == k for r in tutti) for k in ESITI}
-    parole = [f"{conta[k]} {p if conta[k] == 1 else q}" for k, p, q in (("✅", "riuscito", "riusciti"), ("⚠️", "in parte", "in parte"),
-                                                                       ("❌", "non riuscito", "non riusciti")) if conta[k]]
-    return (f"<h2>{oro(fase(t))}</h2>" f'<p class="sotto">{int(t[8:10])} {MESI[int(t[5:7]) - 1]}: {", ".join(parole)}.</p>'
-            + "".join(esito(r, f'<span class="nome">{r["Chi"]}</span>') for r in sorted(tutti, key=lambda r: chiave.get(r["Segno"].strip(), 1))))
-
-
-def scheda(d, k, n):
-    """Una persona: dov'è, che cosa fa adesso, com'è andata negli ultimi turni, lo zaino."""
-    dove, detto = luogo(d, n)
-    pezzi = [f'<div class="capo"><span>{e(LUOGHI[dove][0] if dove else detto or "Posto non letto")}</span><span>{k} di {len(ORDINE)}</span></div>',
-             f"<h3>{oro(n)}</h3>"]
-    for i, t in d["prossimi"]:
-        it, testo = ordine(d, n, i)
-        if testo:
-            pezzi.append(f'<h4>{fase(t)}, alle {int(t[-2:])}:00</h4><p class="ordine">{e(it)}</p>' + voce("", "Il testo inglese", f'<p lang="en">{e(testo)}</p>', "largo"))
-    righe = "".join(esito(r, f'<span class="quando">{fase(t)}</span>') for t in reversed(d["passati"]) for r in d["esiti"][t] if r["Chi"] == n)
-    if righe:
-        pezzi.append("<h4>Com'è andata</h4>" + righe)
-    quante = len((d["lettura"].get(n) or {}).get("voci") or [])
-    pezzi.append(voce("", f"Lo zaino, {quante} voci", '<ul class="dettagli zaino" lang="en"></ul>', "largo"))
-    pezzi.append('<button type="button" class="torna">Torna a tutti</button>')
-    return f'<article class="scheda" id="scheda-{n}" hidden>{"".join(pezzi)}</article>'
-
-
-def mappa(d):
-    gruppi, altrove = {}, []
-    for n in ORDINE:
-        dove, detto = luogo(d, n)
-        gruppi.setdefault(dove, []).append(n) if dove else altrove.append(f"{n}, {detto or 'posto non letto'}")
-    targhe = "".join(
-        f'<div class="gente {k}" style="left:{x / 11.22:.1f}%;top:{y / 14.02:.1f}%;width:{w / 11.22:.1f}%">' + "".join(
-            f'<button type="button" data-chi="{n}" aria-pressed="false" aria-label="{n}, {e(nome)}">{n}</button>' for n in gruppi[k]) + "</div>"
-        for k, (nome, x, y, w) in LUOGHI.items() if k in gruppi)
-    return (f'<figure class="mappa"><img src="{arte("mappa")}" width="1122" height="1402" alt="La mappa di Ironhaven, dipinta, con le persone dove sono adesso">'
-            f"{targhe}</figure>"), altrove
-
-
-def obiettivo(p):
-    per = {k: [x for x in p["pezzi"] if x["segno"] == k] for k in ("fatto", "adesso", "manca", "fermo")}
-    fatti, tutti = len(per["fatto"]), len(p["pezzi"])
-    lingotti = "".join(f'<i class="{x["segno"]}"></i>' for k in per for x in per[k])
-    elenco = "".join(f'<h4 class="{k}">{titolo}</h4><ul>' + "".join(f'<li class="{k}">{riga(x["nome"])}</li>' for x in per[k]) + "</ul>"
-                     for k, titolo in (("adesso", "Si lavora adesso"), ("manca", "Da fare"), ("fermo", "Fermo")) if per[k])
-    tutto = f"<p>{riga(p['obiettivo'])}</p>" + '<ul class="dettagli">' + "".join(
-        f'<li><strong>{riga(x["nome"])}:</strong> {riga(x["testo"])}</li>' for k in ("adesso", "manca", "fermo", "fatto") for x in per[k]) + "</ul>"
-    scena = next(v for k, v in SCENE if k in p["titolo"].lower())
-    return quadro("meta", scena, f'<h3>{oro(riga(p["titolo"]))}</h3><p class="conto">{fatti} pezzi pronti su {tutti}</p>'
-                  f'<div class="lingotti" role="img" aria-label="{fatti} pronti, {len(per["adesso"])} in lavorazione, {len(per["manca"])} da fare">{lingotti}</div>'
-                  f'<div class="pezzi">{elenco}</div>' + voce("", "Tutti i pezzi, uno per uno", tutto, "largo"))
-
-
-def posta(d):
-    """La sezione per Ratiba: messaggi pronti da copiare, casi mandati, aperti e risolti."""
-    casi, corpo = d["ratiba"], []
-    pronti = [c for c in casi if c["tipo"] == "da mandare" and c["testo"]]
-    if pronti:
-        corpo.append(f"<h3>{oro('Da mandare')}</h3>")
-        for x in d["aspettano"][0]:
-            x = re.sub(r"^Messaggio a Ratiba:\s*|\s*Testo pronto in (\[[^\]]+\]\([^)]*\)|[^.]*)\.", "", x)
-            corpo.append(f'<p class="domanda">{riga(x[:1].upper() + x[1:])}</p>')
-        for k, c in enumerate(pronti, 1):
-            corpo.append(f'<button type="button" class="copia" data-copia="messaggio{k}">Copia il messaggio</button>' + voce(
-                "", "Leggi il messaggio", f'<textarea id="messaggio{k}" readonly lang="en" aria-label="Messaggio per Ratiba">{e(piano_testo(c["testo"]))}</textarea>'))
-    for tipo, titolo, segno_ in (("mandato", "Mandati, aspetto la risposta", "mandato"), ("aperto", "Ancora aperti", "manca"), ("risolto", "Risolti", "fatto")):
-        nomi = [c["nome"] for c in casi if c["tipo"] == tipo]
-        if nomi:
-            corpo.append(f"<h3>{titolo}</h3>" + '<ul class="pezzi">' + "".join(f'<li class="{segno_}">{riga(n)}</li>' for n in nomi) + "</ul>")
-    return (f'<section id="ratiba"><h2>{oro("Per Ratiba")}</h2><p class="sotto">Le cose che nel gioco mancano o non tornano.</p>'
-            + quadro("posta", "cancello", "".join(corpo) or "<p>Niente da segnalare.</p>") + "</section>")
-
-
-def magazzino(d):
-    per = {}
-    for r in d["scorte"]:
-        per.setdefault(r.get("Gruppo") or "Altro", []).append(r)
-    corpo = ['<div class="cerca"><label for="cerca" class="solo-voce">Dove sta una cosa, nelle scorte o negli zaini</label>'
-             '<input type="search" id="cerca" placeholder="Cerca nelle scorte e negli zaini" autocomplete="off"></div>'
-             '<p id="conto" aria-live="polite"></p><ul id="trovati"></ul>']
-    if d["finendo"]:
-        corpo.append(f'<p class="finendo"><b>Sta finendo:</b> {riga(d["finendo"])}.</p>')
-    for g in sorted(per, key=lambda g: GRUPPI.index(g) if g in GRUPPI else 99):
-        corpo.append(voce("", "Grezzo, da lavorare" if g == "Grezzo" else g, "".join(
-            f'<details class="voce scorta"><summary><span>{riga(r["Voce"])}</span><span>{e(quantita(r["Quanto"]))}</span></summary>'
-            f'<div><p>{riga(r["Quanto"])}</p><p>{riga(r["Fonte"])}</p></div></details>' for r in per[g]), "gruppo"))
-    return f'<section id="magazzino"><h2>{oro("Magazzino")}</h2>' + quadro("dispensa", "dispensa", "".join(corpo)) + "</section>"
+def esito(r):
+    """Una riga d'esito: il segno, che lavoro era col numero, e il racconto."""
+    c, parola = ESITI.get(r["Segno"].strip(), ("parte", "da leggere"))
+    numeri = piano_testo(r.get("Numeri", "")).strip("— ")
+    corto = in_breve(piano_testo(r.get("Ordine", "")), 80) + (f": {numeri}" if numeri else "")
+    return dict(chi=r["Chi"], segno=c, parola=parola, corto=corto, racconto=pulito(r.get("Che cosa è successo", "")))
 
 
 def resto(d):
@@ -421,71 +276,94 @@ def resto(d):
                                          for t in sorted({x["turno"] for x in d["programma"]})]),
               (f"Macchine vive, {fatte} su {tutte}", [(a, ", ".join(b) if b else "nessuna") for a, b in (
                   ("Scadute in casa", casa), ("Scadono domani", d["domani"]), ("Scadute fuori dalle mura", lontane))])]
-    return f'<section id="resto" class="resto"><h2>{oro("Il resto")}</h2>' + "".join(voce("", titolo, '<ul class="dettagli">' + "".join(
-        f"<li><strong>{riga(a)}:</strong> {riga(b)}</li>" for a, b in righe) + "</ul>", "gruppo") for titolo, righe in gruppi) + "</section>"
+    return [dict(titolo=titolo, righe=[[pulito(a), pulito(b)] for a, b in righe]) for titolo, righe in gruppi]
 
 
-def pagina(d):
+def foglio(d):
+    """Tutto ciò che la pagina mostra, in parole semplici: è il contenuto di pagina/dati.json."""
     t = d["turno"]
     prossimo = d["prossimi"][0][1] if d["prossimi"] else (quando(t) + timedelta(hours=4)).strftime("%Y-%m-%d_%H")
-    giro = quando(t) + timedelta(hours=4, minutes=35)
-    feriti = [f"{n}, {(d['lettura'].get(n) or {}).get('salute')}" for n in ORDINE
-              if (d["lettura"].get(n) or {}).get("salute") not in (None, "Healthy")]
-    figura, altrove = mappa(d)
-    fuori = ["<!DOCTYPE html>", '<html lang="it">', "<head>", '<meta charset="utf-8">',
-             '<meta name="viewport" content="width=device-width, initial-scale=1">', "<title>Ironhaven oggi</title>",
-             '<meta name="claude:search" content="Pagina di stato di una partita al gioco Avasta, per il telefono. In testa una mappa '
-             'dipinta della cittadella con le persone dove sono adesso, da toccare; poi gli ordini e gli esiti dei sei turni della '
-             'giornata, i messaggi per lo sviluppatore, gli obiettivi con i pezzi pronti e quelli che mancano, il magazzino con una '
-             'ricerca. Notte blu, cornici di rame, lettere d\'oro.">',
-             CARATTERI + "<style>\n" + (QUI / "pagina.css").read_text(encoding="utf-8") + "</style>", "</head>", "<body>",
-             f'<div class="atlante">{figura}<main>']
-    # a che punto è la giornata
-    pronti = sum(c["tipo"] == "da mandare" and bool(c["testo"]) for c in d["ratiba"])
-    avvisi = [f'<a href="#ratiba">{"Un messaggio" if pronti == 1 else f"{pronti} messaggi"} per Ratiba</a>'] if pronti else []
-    if d["aspettano"][1]:
-        n = len(d["aspettano"][1])
-        avvisi.append(f'<a href="#tocca">{"Una decisione tua" if n == 1 else f"{n} decisioni tue"}</a>')
-    fuori.append(f'<header class="stato" id="stato" data-nome="{fase(prossimo)}" data-turno="{quando(prossimo).isoformat()}" data-giro="{giro.isoformat()}" '
-                 f'data-oragiro="{giro:%H:%M}" data-orafine="{giro + timedelta(minutes=40):%H:%M}"><h1 class="solo-voce">Ironhaven oggi</h1>'
-                 f'<p id="turno">{oro(fase(prossimo))}</p><p id="tra">alle {int(prossimo[-2:])}:00</p>'
-                 f'<p class="salute">{e("Da curare: " + "; ".join(feriti)) if feriti else "Tutti e undici in salute"} dopo {con_articolo(t)}.'
-                 f'{e(" Fuori dalla mappa: " + "; ".join(altrove) + ".") if altrove else ""}</p>'
-                 + (f'<nav class="avvisi" aria-label="Tocca a te">{"".join(avvisi)}</nav>' if avvisi else "") + "</header>")
-    # le persone e i sei turni
-    fuori.append('<section id="giornata" style="margin-top:0"><div class="guida" id="guida">'
-                 f'<button type="button" id="prima" aria-label="Persona prima">{FRECCIA.format("M20 12H4m7-7-7 7 7 7")}</button>'
-                 '<div><select id="persona" aria-label="Scegli una persona"><option value="">Tutti e undici</option>'
-                 + "".join(f'<option value="{n}">{n}</option>' for n in ORDINE) + "</select></div>"
-                 f'<button type="button" id="dopo" aria-label="Persona dopo">{FRECCIA.format("M4 12h16m-7-7 7 7-7 7")}</button></div>')
-    schede = [(x, f"{sum(y['Segno'].strip() == '✅' for y in d['esiti'][x])} su {len(d['esiti'][x])}", "", pannello_esiti(d, x)) for x in d["passati"]]
-    schede += [(x, "in arrivo", "arriva", pannello_ordini(d, i, x)) for i, x in d["prossimi"]]
-    scelta = d["prossimi"][0][1] if d["prossimi"] else t
-    fuori.append('<div id="tutti"><div class="turni" role="tablist" aria-label="I turni della giornata">' + "".join(
-        f'<button type="button" role="tab" id="t{x[-2:]}" aria-controls="p{x[-2:]}" aria-selected="{str(x == scelta).lower()}"'
-        f'{"" if x == scelta else " tabindex=-1"} class="{c}"><b>{int(x[-2:])}</b><span>{fase(x)}</span><i>{sotto}</i></button>' for x, sotto, c, _ in schede) + "</div>")
-    fuori.extend(f'<div role="tabpanel" id="p{x[-2:]}" aria-labelledby="t{x[-2:]}"{"" if x == scelta else " hidden"}>{corpo}</div>' for x, _, _, corpo in schede)
-    fuori.append("</div>")
-    fuori.extend(scheda(d, k, n) for k, n in enumerate(ORDINE, 1))
-    fuori.append("</section>")
-    if d["aspettano"][1]:
-        fuori.append(f'<section id="tocca"><h2>{oro("Tocca a te")}</h2><ul class="dettagli">' + "".join(f"<li>{riga(x)}</li>" for x in d["aspettano"][1]) + "</ul></section>")
-    fuori.append(posta(d))
-    attivi = [p for p in d["progetti"] if p["tipo"] == "attivo"]
-    fuori.append(f'<section id="obiettivi"><h2>{oro("Obiettivi")}</h2>' + "".join(obiettivo(p) for p in attivi) + "</section>")
-    fuori.extend([magazzino(d), resto(d), "<footer>Dipinti dall'Atlante di Ironhaven. Le targhe dicono dove erano alla fine dell'ultimo turno letto.</footer></main></div>"])
-    cose = [[n, v] for n in ORDINE for v in ((d["lettura"].get(n) or {}).get("voci") or [])]
-    cose += [["Magazzino", piano_testo(r["Voce"]) + ": " + piano_testo(r["Quanto"])] for r in d["scorte"]]
-    fuori.extend(['<script type="application/json" id="cose">' + json.dumps(cose, ensure_ascii=False).replace("</", "<\\/") + "</script>",
-                  "<script>\n" + (QUI / "pagina.js").read_text(encoding="utf-8") + "</script>", RIPRISTINO, "</body>", "</html>"])
-    return "\n".join(fuori) + "\n"
+    persone = []
+    for n in ORDINE:
+        scheda, (dove, detto) = d["lettura"].get(n) or {}, luogo(d, n)
+        ordini = [dict(turno=x, it=it, en=en) for x, (it, en) in ((x, ordine(d, n, i)) for i, x in d["prossimi"]) if en]
+        persone.append(dict(nome=n, luogo=dove, posto=detto, salute=scheda.get("salute") or "", ordini=ordini, zaino=scheda.get("voci") or []))
+    giorno = lambda x: f"{int(x[8:10])} {MESI[int(x[5:7]) - 1]}"
+    turni = [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=False, esiti=[esito(r) for r in d["esiti"][x]]) for x in d["passati"]]
+    turni += [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=True, esiti=[]) for _, x in d["prossimi"]]
+    casi = d["ratiba"]
+    messaggi = [piano_testo(c["testo"]) for c in casi if c["tipo"] == "da mandare" and c["testo"]]
+    domande = [re.sub(r"^Messaggio a Ratiba:\s*|\s*Testo pronto in (\[[^\]]+\]\([^)]*\)|[^.]*)\.", "", x) for x in d["aspettano"][0]]
+    per = {}
+    for r in d["scorte"]:
+        per.setdefault(r.get("Gruppo") or "Altro", []).append(
+            dict(voce=pulito(r["Voce"]), poco=quantita(r["Quanto"]), quanto=pulito(r["Quanto"]), fonte=pulito(r["Fonte"])))
+    return dict(
+        turno=dict(id=t, nome=fase(t), con_articolo=con_articolo(t)),
+        prossimo=dict(id=prossimo, nome=fase(prossimo), quando=quando(prossimo).isoformat(),
+                      giro=(quando(t) + timedelta(hours=4, minutes=35)).isoformat()),
+        luoghi={k: dict(nome=nome, sinistra=round(x / 11.22, 1), alto=round(y / 14.02, 1), largo=round(w / 11.22, 1))
+                for k, (nome, x, y, w) in LUOGHI.items()},
+        persone=persone, turni=turni, tocca=[pulito(x) for x in d["aspettano"][1]],
+        ratiba=dict(domande=[pulito(x[:1].upper() + x[1:]) for x in domande] if messaggi else [], messaggi=messaggi,
+                    **{chiave: [pulito(c["nome"]) for c in casi if c["tipo"] == tipo]
+                       for chiave, tipo in (("mandati", "mandato"), ("aperti", "aperto"), ("risolti", "risolto"))}),
+        obiettivi=[dict(titolo=pulito(p["titolo"]), scena=next(v for k, v in SCENE if k in p["titolo"].lower()), obiettivo=pulito(p["obiettivo"]),
+                        pezzi=[dict(nome=pulito(x["nome"]), segno=x["segno"], testo=pulito(x["testo"])) for x in p["pezzi"]])
+                   for p in d["progetti"] if p["tipo"] == "attivo"],
+        magazzino=dict(finendo=pulito(d["finendo"]),
+                       gruppi=[dict(nome=g, voci=per[g]) for g in sorted(per, key=lambda g: GRUPPI.index(g) if g in GRUPPI else 99)]),
+        resto=resto(d))
+
+
+def controlla(f):
+    """Che cosa non va nei dati, in parole. Lista vuota: la pagina li può mostrare."""
+    guasti = []
+    if [p["nome"] for p in f["persone"]] != ORDINE:
+        guasti.append("le persone non sono le undici, nell'ordine di sempre")
+    guasti += [f"{p['nome']}: il posto «{p['luogo']}» non è fra i luoghi della mappa" for p in f["persone"] if p["luogo"] and p["luogo"] not in f["luoghi"]]
+    if not 1 <= len(f["turni"]) <= 6 or not all(TURNO.fullmatch(x["id"]) for x in f["turni"]):
+        guasti.append("i turni non sono fra uno e sei, o uno ha un nome sbagliato")
+    conosciuti = {x["id"] for x in f["turni"]}
+    guasti += [f"{p['nome']}: ordine per un turno che la pagina non mostra, {o['turno']}" for p in f["persone"] for o in p["ordini"] if o["turno"] not in conosciuti]
+    for chiave in ("quando", "giro"):
+        try:
+            datetime.fromisoformat(f["prossimo"][chiave])
+        except (KeyError, TypeError, ValueError):
+            guasti.append(f"prossimo.{chiave} non è una data")
+    guasti += [f"esito di {r['chi']}, {x['id']}: segno «{r['segno']}»" for x in f["turni"] for r in x["esiti"] if r["segno"] not in ("ok", "parte", "no")]
+    for o in f["obiettivi"]:
+        if not (PAGINA / "arte" / f"{o['scena']}.webp").is_file():
+            guasti.append(f"obiettivo «{o['titolo']}»: manca il dipinto pagina/arte/{o['scena']}.webp")
+        guasti += [f"obiettivo «{o['titolo']}», pezzo «{x['nome']}»: segno «{x['segno']}»" for x in o["pezzi"] if x["segno"] not in SEGNI.values()]
+    return guasti
+
+
+def unica(f):
+    """La pagina in un file solo, con stile, dati e dipinti dentro: per guardarla senza pubblicare niente."""
+    dipinto = lambda n: "data:image/webp;base64," + base64.b64encode((PAGINA / "arte" / f"{n}.webp").read_bytes()).decode()
+    h = (PAGINA / "index.html").read_text(encoding="utf-8")
+    foglio_stile, programma_ = '<link rel="stylesheet" href="pagina.css">', '<script type="module" src="pagina.js"></script>'
+    assert h.count(foglio_stile) == 1 and h.count(programma_) == 1, "index.html non ha più le righe di pagina.css e pagina.js"
+    h = re.sub(r'src="arte/(\w+)\.webp"', lambda mm: f'src="{dipinto(mm.group(1))}"', h)
+    h = h.replace(foglio_stile, "<style>\n" + (PAGINA / "pagina.css").read_text(encoding="utf-8") + "</style>")
+    scene = {o["scena"]: dipinto(o["scena"]) for o in f["obiettivi"]}
+    return h.replace(programma_, '<script type="application/json" id="dati">' + json.dumps(f, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+                     "<script>self.ARTE=" + json.dumps(scene) + "</script>\n"
+                     '<script type="module">\n' + (PAGINA / "pagina.js").read_text(encoding="utf-8") + "</script>")
+
+
+def scrivi(con_unica=False):
+    f = foglio(dati())
+    guasti = controlla(f)
+    if guasti:
+        sys.exit("pagina/dati.json non toccato, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
+    (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("pagina/dati.json:", f["turno"]["id"], "risolto,", f["prossimo"]["id"], "in arrivo,", (PAGINA / "dati.json").stat().st_size, "byte")
+    if con_unica:
+        (PAGINA / "unica.html").write_text(unica(f), encoding="utf-8")
+        print("pagina/unica.html:", (PAGINA / "unica.html").stat().st_size, "byte")
 
 
 if __name__ == "__main__":
-    UNICA = "--unica" in sys.argv
-    USCITA.parent.mkdir(exist_ok=True)
-    fine = USCITA.with_name("unica.html") if UNICA else USCITA
-    fine.write_text(pagina(dati()), encoding="utf-8")
-    if not UNICA:
-        shutil.copytree(QUI / "arte", USCITA.parent / "arte", dirs_exist_ok=True)
-    print(fine, fine.stat().st_size, "byte")
+    scrivi("--unica" in sys.argv)

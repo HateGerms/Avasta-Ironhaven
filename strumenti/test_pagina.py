@@ -50,47 +50,66 @@ class Pagina(unittest.TestCase):
 
     def test_oggi(self):
         d = P.dati()
-        h = P.pagina(d)
-        self.assertEqual(h.count('role="tab"'), 6)
-        self.assertEqual(h.count('class="voce scorta"'), len(d["scorte"]))
-        self.assertEqual(h.count('aria-selected="true"'), 1)
+        f = P.foglio(d)
+        self.assertEqual(P.controlla(f), [])
+        self.assertEqual(len(f["turni"]), 6)
+        self.assertEqual(sum(len(g["voci"]) for g in f["magazzino"]["gruppi"]), len(d["scorte"]))
+        json.dumps(f)
 
-    def test_ognuno_ha_la_sua_scheda_ed_e_sulla_mappa_o_fuori(self):
-        d = P.dati()
-        h, (figura, altrove) = P.pagina(d), P.mappa(d)
-        for n in P.ORDINE:
-            with self.subTest(chi=n):
-                self.assertEqual(h.count(f'id="scheda-{n}"'), 1)
-                self.assertEqual(figura.count(f'data-chi="{n}"') + sum(x.startswith(n + ",") for x in altrove), 1)
+    def test_ognuno_e_sulla_mappa_o_fuori(self):
+        f = P.foglio(P.dati())
+        self.assertEqual([p["nome"] for p in f["persone"]], P.ORDINE)
+        for p in f["persone"]:
+            with self.subTest(chi=p["nome"]):
+                self.assertTrue(p["luogo"] in f["luoghi"] or (p["luogo"] == "" and p["posto"]))
 
-    def test_chi_e_fuori_dalle_mura_si_legge_sotto_la_mappa(self):
+    def test_chi_e_fuori_dalle_mura_resta_senza_luogo_col_posto_scritto(self):
         d = P.dati()
         d["lettura"]["Nyx"] = {**d["lettura"]["Nyx"], "luogo": "Box canyon, two hours north"}
-        self.assertIn("Fuori dalla mappa: Nyx, Box canyon, two hours north.", P.pagina(d))
+        nyx = P.foglio(d)["persone"][1]
+        self.assertEqual((nyx["luogo"], nyx["posto"]), ("", "Box canyon, two hours north"))
 
-    def test_ogni_messaggio_da_mandare_si_copia(self):
+    def test_ogni_messaggio_da_mandare_e_nei_dati(self):
         d = P.dati()
-        pronti = [c for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
-        h = P.pagina(d)
-        self.assertEqual(h.count("data-copia="), len(pronti))
-        for c in pronti:
-            self.assertIn(P.e(P.piano_testo(c["testo"])), h)
+        pronti = [P.piano_testo(c["testo"]) for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
+        self.assertEqual(P.foglio(d)["ratiba"]["messaggi"], pronti)
 
-    def test_i_dipinti_ci_sono(self):
-        for f in re.findall(r'src="(arte/[^"]+)"', P.pagina(P.dati())):
-            self.assertTrue((P.QUI / f).is_file(), f)
+    def test_un_guasto_si_dice_e_non_passa(self):
+        f = P.foglio(P.dati())
+        f["persone"][0]["luogo"] = "luna"
+        f["obiettivi"][0]["scena"] = "dipinto-che-non-c-e"
+        f["prossimo"]["giro"] = "domani"
+        self.assertEqual(len(P.controlla(f)), 3)
+
+    def test_la_pagina_fissa_ha_i_suoi_pezzi(self):
+        h = (P.PAGINA / "index.html").read_text(encoding="utf-8")
+        for f in ["pagina.css", "pagina.js"] + re.findall(r'src="(arte/[^"]+)"', h):
+            self.assertTrue((P.PAGINA / f).is_file(), f)
+        js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
+        for i in set(re.findall(r"\$\('([\w-]+)'\)", js)) - {"dati"}:
+            self.assertIn(f'id="{i}"', h, f"pagina.js cerca #{i}, che in index.html non c'è")
+        self.assertIn("Ironhaven oggi", P.unica(P.foglio(P.dati())))
 
     def test_dopo_la_midnight_arrivano_due_turni(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
-        self.assertEqual([x for _, x in d["prossimi"]], ["2026-12-28_02", "2026-12-28_06"])
-        self.assertEqual(len(d["passati"]), 4)
-        self.assertIn('data-turno="2026-12-28T02:00:00+00:00" data-giro="2026-12-28T02:35:00+00:00"', P.pagina(d))
+        f = P.foglio(d)
+        self.assertEqual([x["id"] for x in f["turni"] if x["arriva"]], ["2026-12-28_02", "2026-12-28_06"])
+        self.assertEqual(len([x for x in f["turni"] if not x["arriva"]]), 4)
+        self.assertEqual((f["prossimo"]["quando"], f["prossimo"]["giro"]), ("2026-12-28T02:00:00+00:00", "2026-12-28T02:35:00+00:00"))
+        self.assertEqual(P.controlla(f), [])
 
     def test_dopo_il_predawn_resta_il_morning(self):
         d = self.fino_a("2026-12-28_02", "2026-12-27_22")
         piano = json.loads((self.finta / "piani/2026-12-27_22.json").read_text(encoding="utf-8"))
         self.assertEqual(d["prossimi"], [(1, "2026-12-28_06")])
-        self.assertIn(P.e(piano["testi"]["Durin"][1]), P.pagina(d))
+        durin = P.foglio(d)["persone"][-1]
+        self.assertEqual([(o["turno"], o["en"]) for o in durin["ordini"]], [("2026-12-28_06", piano["testi"]["Durin"][1])])
+
+
+class SuGit(unittest.TestCase):
+    def test_dati_json_e_quello_dei_file_del_giro(self):
+        scritto = json.loads((P.PAGINA / "dati.json").read_text(encoding="utf-8"))
+        self.assertEqual(scritto, json.loads(json.dumps(P.foglio(P.dati()))), "rifare con: python3 strumenti/pagina.py")
 
 
 if __name__ == "__main__":

@@ -18,7 +18,7 @@ strong{color:var(--perg);font-weight:700}
 .oro{background:linear-gradient(#fff3cf 8%,#efbe78 46%,#b67a35 74%,#ecb868);-webkit-background-clip:text;background-clip:text;color:transparent}
 .solo-voce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 main>section,.stato{padding-inline:max(16px,4vw)}
-main>section{margin-top:44px}
+main>section{margin-top:44px}#giornata{margin-top:0}
 
 /* titoli incisi, con i filetti e i rombi */
 h2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;font:600 25px/1.15 var(--inciso);letter-spacing:.03em;text-align:center}

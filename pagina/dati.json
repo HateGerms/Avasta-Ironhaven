@@ -1,0 +1,1623 @@
+{
+ "turno": {
+  "id": "2026-12-28_14",
+  "nome": "Afternoon",
+  "con_articolo": "l'Afternoon"
+ },
+ "prossimo": {
+  "id": "2026-12-28_18",
+  "nome": "Evening",
+  "quando": "2026-12-28T18:00:00+00:00",
+  "giro": "2026-12-28T18:35:00+00:00"
+ },
+ "luoghi": {
+  "forgia": {
+   "nome": "Upper Forge Terrace",
+   "sinistra": 29.4,
+   "alto": 30.3,
+   "largo": 57.0
+  },
+  "sala": {
+   "nome": "Common Hall, Zone D",
+   "sinistra": 49.6,
+   "alto": 44.0,
+   "largo": 50.1
+  },
+  "laboratorio": {
+   "nome": "Chemistry Lab",
+   "sinistra": 61.5,
+   "alto": 55.6,
+   "largo": 17.8
+  },
+  "telaio": {
+   "nome": "Textile Corner",
+   "sinistra": 76.6,
+   "alto": 55.6,
+   "largo": 18.7
+  },
+  "piazza": {
+   "nome": "Central Promenade",
+   "sinistra": 32.1,
+   "alto": 55.3,
+   "largo": 30.3
+  },
+  "conceria": {
+   "nome": "Tannery",
+   "sinistra": 61.5,
+   "alto": 67.3,
+   "largo": 28.5
+  },
+  "miniera": {
+   "nome": "Mines",
+   "sinistra": 2.7,
+   "alto": 74.5,
+   "largo": 35.7
+  },
+  "cancello": {
+   "nome": "Inner Siege Gate",
+   "sinistra": 33.0,
+   "alto": 69.2,
+   "largo": 29.8
+  },
+  "centrale": {
+   "nome": "Power Plant & Foundry",
+   "sinistra": 78.4,
+   "alto": 23.6,
+   "largo": 21.0
+  },
+  "reggia": {
+   "nome": "Ironcrown Sanctum",
+   "sinistra": 1.1,
+   "alto": 30.9,
+   "largo": 25.8
+  },
+  "alloggi": {
+   "nome": "Living Quarters, Zone B",
+   "sinistra": 1.1,
+   "alto": 47.5,
+   "largo": 57.0
+  },
+  "alcova": {
+   "nome": "Guardians' Alcove",
+   "sinistra": 1.1,
+   "alto": 60.1,
+   "largo": 44.6
+  }
+ },
+ "persone": [
+  {
+   "nome": "Vera",
+   "luogo": "sala",
+   "posto": "Ironhaven, Zone D",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Sente il forno dei vasi e, se è freddo, lo scarica; Lollino ci cuoce i primi mattoni e poi ne pressa altri con Arzazi. Porta i 16 vasi al laboratorio e impara da Julia a far andare le due celle della soda.",
+     "en": "On the upper forge terrace feel the electric ceramic kiln, and if it has cooled unload its sixteen fired lidded jars, otherwise leave it shut. Tell Lollino to fire his driest fire bricks in the emptied kiln, then to press more with Arzazi all shift. Then carry the fired jars to the chemistry laboratory in Zone D and as a fast learner learn from Julia to run the two diaphragm brine cells and boil their lye down to strong caustic soda lye as she does, until you run them alone."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "sharp-edged flint knife",
+    "coarse loose leaf pouch with two twisted frond-spine shoulder straps",
+    "8.2 meters of three-ply braided vine cord",
+    "Thirty-Six-Sided Cube",
+    "leather-bound Alien Language Handbook of scraped hide pages",
+    "light steel helmet with cured leather liner and chin strap",
+    "Light Glass plate",
+    "alien Ray Gun",
+    "bound bark-parchment Lexicon of the alien tongue",
+    "spare travel pack",
+    "heavy bast-cloth chemical respirator mask",
+    "hammered copper speaking horn",
+    "clay-lined canteen filled with pure water",
+    "solid pemmican cakes",
+    "woven bast-and-leather cloak",
+    "thick bound bedroll",
+    "small hand-stitched white teddy bear holding a cookie",
+    "hand-sized lodestone fragment"
+   ]
+  },
+  {
+   "nome": "Nyx",
+   "luogo": "sala",
+   "posto": "Ironhaven, Zone D",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Kacia mette a macerare i 14 fasci d'ibisco e fa pemmican. Lui alla conceria: scarna la pelle del cinghiale e lavora le pelli già asciutte.",
+     "en": "In Zone D ask Kacia Binva to set the fourteen bundles of hibiscus stems to ret in water for bast fibre, her first job, then to make pemmican from the boar fat. At the leather workshop flesh the fresh giant boar hide with your steel skinning knife and lay it to tan beside the salted hides. Then with your directional sense of smell pick out the tanned hides cured dry on the frames and work them soft into finished leather, as many as you can, and tell Kacia Binva aloud how many you stacked."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "sharp-edged flint flake knife",
+    "4.5-foot green hardwood spear fitted with a sharpened socketed steel spear point",
+    "alien Ray Gun",
+    "custom-fitted activated charcoal respirator mask",
+    "cured hair-on feral goat hide knife sheath",
+    "cured hair-on feral goat hide tool belt with loops",
+    "cured hair-on feral goat hide waterskin with resin-sealed seams, filled with fresh water",
+    "alien Bent-Space Lens",
+    "steel skinning knife",
+    "belt-looped flat medical pouch of cured hair-on feral goat fur holding two tightly stoppered clay vials of sodium hypochlorite antiseptic solution",
+    "belt-looped fire pouch of cured hair-on feral goat fur holding a forged fire steel, two sharp flint flakes, and dry palm tinder",
+    "belt-looped exploration pouch of cured hair-on feral goat fur holding six small leather sample bags, a tallow-and-resin-treated leather notebook, and three sticks of chalk (one partially used)",
+    "goat-leather bag packed with solid pemmican cakes and travel rations",
+    "20-meter coil of fine two-ply fishing line",
+    "steel awl",
+    "small steel hatchet on a seasoned hardwood haft",
+    "compact steel digging pick on a seasoned hardwood haft",
+    "custom hair-on goat-hide backpack with crossing chest straps",
+    "Light Glass plate fitted into round dark-quartz goggles with a threaded screw-zoom barrel",
+    "Mist Stone housed inside a fur-and-leather-insulated hinged steel chest locket with a thumb lever, worn on a linked steel wire chain",
+    "pair of thick fur-lined leather gloves with belt loops",
+    "cured goat-leather belt holster for alien Ray Gun",
+    "compact sewing-and-fishing wallet holding bone needles, tallow-waxed thread, and bone fish hooks",
+    "compact, fur-lined leather bedroll",
+    "dry-cloth-wrapped Boiling Stone",
+    "cloth-wrapped Frozen Ember",
+    "small hand-stitched white teddy bear holding a small cookie"
+   ]
+  },
+  {
+   "nome": "Iris",
+   "luogo": "forgia",
+   "posto": "Ironhaven, upper forge terrace",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Finisce di forare la seconda canna, poi riga la prima al banco di rigatura.",
+     "en": "On the upper forge terrace finish boring the second barrel at the deep hole barrel boring rig and prove it with your hardened 14.50mm tool steel plug gauge. Then with your elven precision rifle the first bored barrel at the mechanical rifling bench, drawing its hook cutter on the spiral guide through the bore under cutting oil until even grooves run true from breech to muzzle, making first any cutter still missing. Then tell Durin aloud how many barrels stand bored and how many rifled."
+    }
+   ],
+   "zaino": [
+    "sharp unhafted 3.5-inch flint flake knife",
+    "rounded river cobble hammerstone",
+    "two flint nodules (one flaked)",
+    "small coarse open-work bark basket with braided shoulder strap containing gathered empty bivalve and limpet shells, sun-dried seaweed, and a folded broad leaf holding tree resin",
+    "woven bast and leather cloak",
+    "activated charcoal respirator mask",
+    "fully stocked first-aid pouch",
+    "partially depleted clay-lined canteen of pure cool condensation water",
+    "bound fern bedroll",
+    "shattered tungsten-core and steel-core armor-piercing slug fragments and loose metallic hull splinters",
+    "twenty alien ray guns wrapped in dry bast-cloth",
+    "bark-parchment with Great Turbine main steam valve dimensions, shaft clearances, belt drive lengths, and earthquake damage notes",
+    "Light Glass plate",
+    "cloth-wrapped Frozen Ember",
+    "stitched bark-parchment Alien Phrase Handbook",
+    "hardened steel thread pitch gauge riveted in a small steel case",
+    "hooked remnant of an Aluminum-Lithium alloy strut",
+    "tiny hand-stitched white teddy bear holding a little cookie",
+    "hardened 14.50mm tool-steel plug gauge"
+   ]
+  },
+  {
+   "nome": "Julia",
+   "luogo": "sala",
+   "posto": "Ironhaven, Zone D (near cooking hearth)",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Le due celle della soda tutto il turno e la lezione a Vera; intanto finisce il dodicesimo motore, per il mulino di Durin.",
+     "en": "In the chemistry laboratory in Zone D run both diaphragm brine cells all shift on strong brine, and when Vera brings the fired jars teach her to run the two diaphragm brine cells and boil their lye down to strong caustic soda lye as you do, until she runs them alone. Meanwhile at your workbench finish your twelfth electric motor for Durin's ball mill, with its belt pulley and switch, until it runs true on the bench. Then tell Kacia Binva aloud how many jars of strong lye stand full."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "one fist-sized flint nodule",
+    "smooth river cobble hammerstone",
+    "several 3-to-4-inch sharp flint flakes",
+    "solid hardwood spear with a four-sided tapered point",
+    "heavy iron hand-axe (shared with Nymeris Moonveil)",
+    "iron practice shortblade (shared with Nymeris Moonveil)",
+    "travel pack",
+    "nineteen handheld alien ray guns, each wrapped in dry bast-cloth, and one unwrapped handheld alien ray gun",
+    "one pair of alien artifact 'Repelling Twins' - two matching fragments violently refuse to approach within roughly one meter of each other",
+    "two alien artifact 'Jumping Stones' - when pushed, the object never crosses the intervening space and instead appears approximately ten centimeters farther along its path",
+    "one alien artifact 'Perturbing Stone' - every few minutes the fragment produces a brief invisible impulse that nudges nearby loose objects in random directions",
+    "one alien artifact 'Observed Stone' - a small angular object appears to have a different shape whenever someone stops looking at it and looks back",
+    "one alien artifact 'Talking Stone' - a cracked black object reproduces nearby sounds exactly one hour after they originally occurred",
+    "one alien artifact 'Place-Memory Stone' - after remaining somewhere for several hours, the fragment begins slowly pulling itself back toward that location whenever removed",
+    "bark-parchment schematics",
+    "inert thermal emitter bar",
+    "one alien artifact 'Untrue Mirror' - a dark reflective shard that shows the surrounding area with small objects, openings, figures, or structures that are not actually present and change between observations",
+    "bundle of inert alien emitter bars",
+    "one pair of thick fur-lined mittens",
+    "one fur-lined snow hood",
+    "one alien artifact Light Glass plate",
+    "one pair of fur-lined snow mittens",
+    "small hand-stitched white teddy bear holding a cookie"
+   ]
+  },
+  {
+   "nome": "Varrik",
+   "luogo": "forgia",
+   "posto": "Ironhaven, upper forge terrace",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Porta a Gundren tutta la polvere nera: i vasi del vault e i due del banco di caricamento. Poi scende al Brak II coi cavi e l'interruttore e li monta.",
+     "en": "With your portable electric hand lamp go through the fallback tube to the spark proof magazine vault and give Gundren Ironskin, your ally, on the upper forge terrace, to keep in his own pack, every jar of black powder from its shelves and the two on the loading bench, telling him aloud how many, keeping them on the loading bench if he is away. Then carry your two heavy output cables and double pole knife switch down to the Brak II on the Central Promenade and bolt them on as Baldrik leads."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "3-inch sharp cortical flint flake",
+    "heavy 4-foot seasoned deadwood branch",
+    "bark-paper logbook with drawing charcoal",
+    "one-handed masterwork dwarven high-carbon steel war axe with a straw-yellow tempered bearded cutting bit, rear armor-piercing spike, and dense ironwood handle",
+    "stitched waterproof bedroll of oiled feral goat hide",
+    "reinforced leather travel pack with sturdy shoulder straps",
+    "two partially filled plugged river-cane canteens",
+    "partially consumed supply of smoked fish and wild boar jerky",
+    "heavy steel pickaxe on stout hardwood handle",
+    "steel spade on stout hardwood handle",
+    "small steel felling hatchet on stout hardwood handle",
+    "flint-and-tinder fire striker in a sealed pouch",
+    "heavy spare hammers, picks, chisels, and saws",
+    "fresh bundles of marsh willow-herb, feverfew, and sweet marsh mint",
+    "woven hauling sack",
+    "partially used 20 meters of rope",
+    "torches",
+    "toasted plateau rodent meat",
+    "dried spiny rock lizard meat",
+    "copper spyglass with ground quartz lens",
+    "heavy cloak treated with Project Shadowveil, with a thermal burn hole through the left shoulder",
+    "environmental protective gear: wet cloth respirator, charcoal mask, goggles, heat gloves, and thick boots",
+    "two shuttered electric hand-lamps (shared with Gromm)",
+    "portable electric hand-lamp",
+    "one single-shot bolt-action long-range rifle loaded with 1 armor-piercing cartridge, with sights dialed to 70 meters",
+    "one sheet-steel gravity magazine loaded with 8 armor-piercing centerfire metallic cartridges",
+    "six-day supply of dense pemmican and dried meat",
+    "tungsten-steel salvage kit (insulated-handle cold chisels, wedges, pry levers, custom wrenches, diamond-tipped scribers, hand drills, and saw-wire)",
+    "partially used heavy spools of insulated copper wire",
+    "one alien Ray Gun",
+    "ten folded alien artifact 'Soft Metal Sheets'",
+    "nine alien artifact 'Boiling Stones' wrapped in dry heavy cloth",
+    "multi-terminal switch box with insulated copper trigger wires",
+    "four dismantled single-shot bolt-action long-range rifles",
+    "five Aluminum-Lithium alloy rifle stands",
+    "four alien artifact 'Light Glass plates'",
+    "eight alien artifact 'Perturbing Stones'",
+    "six alien artifact 'Delayed Metal sheets'",
+    "three alien artifact 'Jumping Stones' wrapped in cloth",
+    "one pair of alien artifact 'Repelling Twins' wrapped in cloth",
+    "four alien artifact 'Observed Stones' wrapped in cloth",
+    "two alien artifact 'Repeated Motion Stones'",
+    "two 2.5-meter metallic conduit catch poles with Silica Aerogel-padded alloy forks",
+    "75-pound Silica Aerogel-backed ceramic push-shield on Aluminum-Lithium alloy runners with thermally ablated, scorched, and pitted outer ceramic tiles",
+    "four caged electric lamps with polished copper reflectors and insulated cords",
+    "small padded tin box containing sixteen tested tin fuse strips",
+    "mica-lined junction box with two extension cords",
+    "small hand-stitched white teddy bear holding a tiny cookie"
+   ]
+  },
+  {
+   "nome": "Aeryth",
+   "luogo": "forgia",
+   "posto": "Ironhaven, upper forge terrace",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Al Brak II collega quadro di comando, comando a distanza e strumento ad ago, e prova gli interblocchi. Fonte spenta.",
+     "en": "On the Central Promenade in Zone D, the primary power source on the Brak II shut and off, wire with your elven precision as Baldrik leads your wired control box to his coolant pump unit and Varrik's double pole knife switch, your remote control assembly to its terminals with its paired cable paid out behind the blast shield, and your heavy current ammeter into the output circuit. Then prove each interlock with a lamp while the coolant pump runs until each opens the output."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "heat-treated resin-coated hardwood bow ('Moonreaver') with resin-waterproofed composite sinew and root string",
+    "bundle of hardwood arrows tipped with knapped flint and quartz and fletched with cycad leaflets",
+    "sharp flint flake",
+    "custom feral goat rawhide armor vest bound with braided roots",
+    "travel bundle containing a wet clay-lined bark canteen and a bound fern-and-cycad bedroll",
+    "damp cloth respirator",
+    "two socketed wrought-iron broadhead arrows on aerodynamic hardwood shafts",
+    "tailored hooded elven ranger cloak with a singed edge, crafted from prime nanny-goat pelt, white alum-tawed leather, and cured Megalania throat-and-belly skin with split shoulder gussets and braided leather ties, stippled with a cured non-reflective disruptive mineral camouflage of sulfur, bauxite, chalk, and charcoal",
+    "15 waterproof AP paper cartridges with copper-jacketed steel-core bullets",
+    "bark-parchment range card inscribed with atmospheric dope and ballistic adjustments",
+    "charcoal stylus",
+    "six 5-round stripper clips loaded with 30 armor-piercing centerfire metallic cartridges with copper-jacketed steel-core bullets",
+    "ruined flint pick with tip worn down to a blunt stub",
+    "bark-parchment blueprint for a 4-pit massive carbon production battery",
+    "alkaline-activated charcoal mask",
+    "copper spyglass with ground quartz lenses (shared with Baldrik Runeforg and Varrik Deepvein)",
+    "expedition travel pack containing dense pemmican travel rations and sealed water canteens",
+    "A 20m hemp hauling rope secured with a timber hitch and two half-hitches around the base of a 1.3m hexagonal basalt column at the upper crest of the western breccia chute (120m west of camp), with its working end hanging slack over the sheer upper lip into the upper throat of the chute. (shared with Baldrik Runeforg, Varrik Deepvein, and Nymeris Moonveil)",
+    "expedition traveler's pack heavily laden with dense rations, fresh sealed water canteens, and leftover thick rigging cordage",
+    "wire solenoid triggers for the mortars and spare parts",
+    "Masterwork Copper-Tube Spyglass (6.8x magnification, hermetically sealed with amber resin)",
+    "protective goggles",
+    "pair of heat-resistant gloves",
+    "four days' worth of dense pemmican-style travel rations and sterilized water in clay-lined canteens",
+    "inert metallic-composite alien emitter bar secured to webbing",
+    "six alien Ray Guns",
+    "spring-steel close helm domed for elven ears with soft leather lining, activated charcoal mouth filter, clear quartz left lens, and integrated 4x-32x magnification folded-prism periscopic right optic with a thumb-slide holding the alien artifact 'Light Glass plate' (a smoky transparent fragment that makes dark areas appear brightly illuminated without creating any actual light)",
+    "1 abandoned alien artifact 'Bent-Space Lens' recovered from the North sector (shared with Nymeris Moonveil)",
+    "salvaged alien artifacts packed into personal travel packs: 5 Boiling Stones wrapped in dry cloth, 5 cloth-wrapped Shrieking Stones, 1 cloth-muffled Wind Sphere, 6 Soft Metal Sheets, 6 Delayed Metal sheets, 1 cracked Delayed Metal sheet, 3 Place-Memory Stones, 3 cloth-wrapped Observed Stones, 5 Light Glass plates, 12 Repeated Motion Stones, 9 wedged Perturbing Stones, 1 Three-Sided Plate, 9 Jumping Stones, and 1 Bent-Space Lens (shared with Nymeris Moonveil)",
+    "5 pairs of abandoned alien artifact 'Repelling Twins' wrapped separately in thick cloth (shared with Nymeris Moonveil)",
+    "2 abandoned alien artifact 'Talking Stone' muffled in heavy cloth (shared with Nymeris Moonveil)",
+    "7 abandoned alien artifact 'Frozen Embers' - glowing blue grains located in the East that register as an extreme localized cold hazard, capable of freezing moisture.",
+    "alien artifact 'Wind Sphere' and gathered alien artifact 'Slow-Falling Dust' enclosed together in a tight tied sack",
+    "1 abandoned alien artifact 'Mist Stone' enclosed in a hinged steel chest locket with a secure clasp, lined with insulating fur and leather trimmings",
+    "hand-shuttered signal lamp with a ground quartz lens, metal-and-wood lamp housing, and hinged hand shutter",
+    "Alien Cube Handbook stitched from bark parchment",
+    "3 alien artifact 'Light Stones' - translucent shards emitting pale blue light, wrapped in dark cloth (shared with Nymeris Moonveil)",
+    "two shuttered steel hand lanterns, each fitted with a padded internal seat holding an alien artifact 'Light Stone' behind a thumb-operated hinged metal shutter",
+    "weighted cordage casting net loaded with small metal scrap along the rim",
+    "tiny hand-stitched white teddy bear holding a little cookie",
+    "masterwork remote control assembly with spring-loaded push switch, masterwork carved hardwood protective guard, and marked paired cable with insulated and disconnected free ends",
+    "heavy-current moving-needle ammeter (rolled nickel-chromium shunt ribbon, heavy copper terminal clamps, fine-wire copper sensing coil, magnetized steel needle, clear muscovite mica window, calibrated up to 60 amperes)",
+    "wired control box for the primary power source (ceramic-lined hardwood chassis, removable-key authorization switch, spring-loaded stop button, electromagnetic clapper relays, and labeled terminals for remote control assembly, coolant pump, and output switch"
+   ]
+  },
+  {
+   "nome": "Drogath",
+   "luogo": "miniera",
+   "posto": "Ironhaven, secondary geological tubes (old ore workings)",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Carica il Brak a ogni viaggio di Gromm, galena prima e poi grafite; fra un carico e l'altro scava ferro. Torna a casa con l'ultimo carico.",
+     "en": "At the old ore workings with your great troll strength load Gromm's hovering cart full each time he comes down, your galena first, then your graphite. Between loads dig native iron at the vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked. With Gromm's last load walk home beside his hovering cart to the loading bay at the foot of the inclined skid way in Zone D."
+    }
+   ],
+   "zaino": [
+    "braided root hauling harness fitted with a heavy clip-on leather-and-bark shoulder pad liner",
+    "wet clay-lined bark canteen (shared with camp)",
+    "sharp flint pieces",
+    "dense hand-held basalt cobble",
+    "1.8-meter composite troll greatsword (high-carbon steel edges, wrought-iron core, fullered blade, rawhide-and-bast-bound hardwood grip, and peened octagonal iron pommel)",
+    "Nymeris's masterwork twined bast-mesh and chamois-leather bolstered elven undergarment doublet and breeches",
+    "Heavy-Duty Slate-Black & Russet Dyed Bast-Canvas Surcoat and Breeches scaled for trolls (worn over padded undergarments and under plate harness)",
+    "Baldrik's masterwork 'Skull-Crag' hinged-visor skeletal full-face helm",
+    "Baldrik's masterwork hinged clam-shell wrought-iron forearm bracers",
+    "Baldrik's masterwork articulated wrought-iron leg harness (tooth-trimmed thigh-cuisses, spiked winged poleyns, and hinged schynbalds with cured Megalania-hide straps)",
+    "Baldrik's masterwork articulated wrought-iron plate harness (gorget, breastplate, backplate, pauldrons, and faulds)",
+    "heavy stone hand-tools",
+    "heavy forged-iron crowbar",
+    "massive high-carbon steel troll-pick with drifted hardwood haft eye",
+    "alkaline-activated charcoal mask",
+    "heavy iron shovel",
+    "heavy bast-canvas and goat-pelt travel cloak treated with Shadowveil camouflage, with a singed edge from thermal fire",
+    "expedition traveler's pack containing four days of dense pemmican-style travel rations and sealed clay-lined canteens of sterilized water",
+    "140-pound Gatling gun fitted with a 40-round sheet-steel gravity magazine loaded with 25 armor-piercing cartridges",
+    "two single-shot bolt-action long-range rifles zeroed to 635 meters",
+    "heavy pouch containing 40 flawless 14.50mm armor-piercing centerfire metallic cartridges",
+    "alien Ray Gun (designated for Gundren)",
+    "ten alien artifact 'Heavy Pebbles'",
+    "thick bound bedroll",
+    "heavy Silica Aerogel-backed ceramic push-shield with fresh thermal scorch pits on its front face",
+    "small hand-stitched white teddy bear holding a cookie"
+   ]
+  },
+  {
+   "nome": "Nymeris",
+   "luogo": "sala",
+   "posto": "Ironhaven, Zone D (quartermaster storage area)",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Manda Arzazi ai mattoni con Lollino. Poi in terrazza costruisce filtro e vasche per l'allumina, accanto al recipiente a pressione.",
+     "en": "In the chemistry laboratory tell Arzazi to go up and press fire bricks with Lollino on the upper forge terrace all shift, his new job in place of the black powder, and to set them to dry beside the others. Then build on the upper forge terrace beside Durin's steel pressure digester a bast cloth filter frame over a settling tub to strain the red mud from its hot liquor, and a lidded cooling tub where the white alumina settles, making first any part still missing."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "custom feral goat rawhide vest",
+    "custom hooded elven ranger cloak (tailored from prime nanny-goat pelt, white alum-tawed leather, and cured Megalania throat-and-belly skin with split shoulder gussets and deep cowl, treated with Project Shadowveil volcanic disruptive mineral camouflage)",
+    "sharp flint flake",
+    "sharp quartz flake",
+    "Stormpiercer (heat-treated hardwood bow with resin-sealed tendon and root cord)",
+    "bundle of hardwood arrows with flint and quartz points and cycad fletching (partly used)",
+    "two socketed wrought-iron broadhead arrows",
+    "clay-lined bark canteen filled with sterilized water (partly used)",
+    "bound fern-and-cycad bedroll",
+    "improvised wet cloth respirator",
+    "ballistic range card",
+    "carrying sling",
+    "five heavy bast-cloth chemical respirator masks with fresh activated charcoal filters",
+    "flask of sodium-hypochlorite antiseptic solution",
+    "clean bast-cloth bandages (partly used)",
+    "two expedition medical kits packed in cord-lashed bast-cloth pouches (containing penicillin-laced bast pads, carved wooden splints, and sodium-hypochlorite antiseptic, partly used)",
+    "freshly severed creeping spurge shoots wrapped in damp bast cloth",
+    "two heavy woven carrying sacks (shared with Julia Morrowind)",
+    "heavy iron hand-axe",
+    "iron practice shortblade",
+    "twenty meters of rolled cordage (partly used, shared with Julia Morrowind)",
+    "two partially used first-aid pouches",
+    "stiff wooden splints",
+    "clean cloth bandages",
+    "cured meat and roots (partly used)",
+    "small white quartz pieces wrapped in damp bast cloth (partly used)",
+    "dark obsidian nodule wrapped in damp bast cloth",
+    "crumbly yellow sulfur crust sample wrapped in damp bast cloth",
+    "heavy basket of smoked fish (partly used)",
+    "travel pack containing sixty pounds of dried meat and sealed water canteens",
+    "spare activated charcoal filters",
+    "custom-stitched bast-and-leather filter muzzle with fresh activated charcoal filter",
+    "A 20m hemp hauling rope secured with a timber hitch and two half-hitches around the base of a 1.3m hexagonal basalt column at the upper crest of the western breccia chute (120m west of camp), with its working end hanging slack over the sheer upper lip into the upper throat of the chute. (shared with Aeryth Moonveil, Baldrik Runeforg, and Varrik Deepvein)",
+    "expedition traveler's pack containing dense rations, fresh sealed water canteens, and thick rigging cordage (partly used)",
+    "comprehensive first-aid kit stocked with rigid wooden splints, clean bast bandages, sulfur-antiseptic hard soap, and fresh penicillin",
+    "five days of dense pemmican-style travel rations and sealed clay-lined canteens of sterilized water (partly used)",
+    "one masterwork 6.8x copper-tube spyglass",
+    "4 armor-piercing centerfire metallic cartridges in pouches and boxes",
+    "two alien Ray Guns",
+    "one alien artifact 'Bent-Space Lens' - light passing near a clear fragment curves visibly, while straight objects viewed behind it appear displaced without ordinary optical distortion",
+    "kitsune-faced alien aluminum-lithium alloy close helm (finished in obsidian-black mineral paste, featuring hollow acoustic fox ears, an integrated alkaline-activated charcoal filter muzzle, a clear quartz left eye lens, and a front-mounted right eye-port slide holding the alien artifact 'Light Glass plate' (a smoky transparent fragment that makes dark areas appear brightly illuminated without creating any actual light) backed by a threaded brass telescoping quartz zoom optic)",
+    "3 alien artifact 'Light Stones' - translucent shards emitting pale blue light, wrapped in dark cloth (shared with Aeryth Moonveil)",
+    "1 abandoned alien artifact 'Bent-Space Lens' recovered from the North sector (shared with Aeryth Moonveil)",
+    "1 cracked abandoned alien artifact 'Delayed Metal sheet' (shared with Aeryth Moonveil)",
+    "2 pairs of abandoned alien artifact 'Repelling Twins' wrapped in thick cloth (shared with Aeryth Moonveil)",
+    "1 abandoned alien artifact 'Talking Stone' muffled in heavy cloth (shared with Aeryth Moonveil)",
+    "1 abandoned alien artifact 'Boiling Stone' wrapped in dry cloth (shared with Aeryth Moonveil)",
+    "1 abandoned alien artifact 'Jumping Stone' (shared with Aeryth Moonveil)",
+    ".45 caliber tube-fed lever-action rifle",
+    "wrapped salvaged alien artifacts: 4 Boiling Stones, 5 cloth-wrapped Shrieking Stones, 1 cloth-muffled Wind Sphere, 5 Soft Metal Sheets, 5 Delayed Metal sheets, 3 Place-Memory Stones (exerting a steady pull toward their prior chambers), 3 Observed Stones, 3 Light Glass plates, 11 Repeated Motion Stones, 8 wedged Perturbing Stones, 1 Three-Sided Plate, 8 Jumping Stones, and 1 Bent-Space Lens (shared with Aeryth Moonveil)",
+    "1 abandoned alien artifact 'Talking Stone' - actively reproducing the structural groans and wreckage shifting sounds delayed by exactly one hour, masking current acoustic signatures. (shared with Aeryth Moonveil)",
+    "compact leather-bound Alien Sound Handbook with bast-fiber pages",
+    "Mist Stone",
+    "stack of neatly cut and folded clean bast-cloth dressing pads (partly used)",
+    "two cord-lashed bast-cloth pouches packed with three stoppered clay jars of sodium-hypochlorite antiseptic, stiff wooden splints, and folded clean bast-cloth dressing pads",
+    "small hand-stitched white teddy bear holding a cookie"
+   ]
+  },
+  {
+   "nome": "Gromm",
+   "luogo": "sala",
+   "posto": "Ironhaven, Zone D (quartermaster storage hall)",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Porta a casa col Brak galena e grafite, alla baia di carico, e all'ultimo viaggio riporta Drogath.",
+     "en": "With the Brak, your hovering cart, go to the old ore workings and bring home Drogath's three loads of galena first, then his four loads of graphite, to the loading bay at the foot of the inclined skid way in Zone D, as many loads as you can, Drogath loading the Brak full each time. With your last load bring Drogath home beside the Brak. Then stack the galena and the graphite there in two separate heaps, dry and clear of the skid way."
+    }
+   ],
+   "zaino": [
+    "colossal two-handed war maul with a grooved 60-pound stone head lashed to a hardwood haft ('Worldbreaker')",
+    "completed articulated wrought-iron front and back torso plate harness with central bosses, sliding thoracic and lumbar lames, cured Megalania-hide straps, and iron buckles, fitted over his padded cycad-and-hardwood lamellar backing",
+    "heavy clip-on leather-and-bark shoulder pad liner",
+    "1.8-meter composite high-carbon steel-edged and wrought-iron-core troll greatsword with rawhide-and-bast-bound hardwood grip and octagonal iron pommel",
+    "Aeryth's masterwork quilted bark-cloth and xerophyte-padded elven undergarment set",
+    "Durin's masterwork 'Iron Fang' enclosed wrought-iron barbute-greathelm",
+    "pair of Durin's masterwork fluted wrought-iron forearm bracers",
+    "pair of Durin's masterwork articulated wrought-iron leg harnesses comprising fluted schynbalds, winged poleyns, and thigh-cuisses secured with cured Megalania-hide straps and wrought-iron buckles",
+    "empty heavy bark-tanned goat-leather quartermaster pouch",
+    "flint pick",
+    "newly forged high-carbon steel troll-pick",
+    "heavy wrought-iron crowbar",
+    "fitted cup-mask of heavy bast-cloth and alum-tawed leather with an alkaline-activated charcoal filter",
+    "heavy iron axe",
+    "massive tailored Shadowveil cloak with singed edges",
+    "travel pack containing pemmican and partially consumed water canteens",
+    "expedition traveler's pack laden with dense rations, fresh sealed water canteens, and thick rigging cordage",
+    "empty nickel-chromium steel back-frame fitted with cured Megalania-hide straps",
+    "masterwork padded leather hauling harness",
+    "heavy cushioned sacks containing 36 fully assembled ready-to-fire 80mm mortar rounds (shared with Drogath)",
+    "pair of heavy heat gloves",
+    "wet cloth respirator",
+    "shuttered electric hand-lamp",
+    "140-pound Gatling gun made of dark nickel-chromium steel fitted with a 40-round sheet-steel gravity magazine loaded with armor-piercing centerfire metallic cartridges",
+    "two alien Ray Guns",
+    "iron shovel",
+    "several watertight clay-lined bins",
+    "several heavy woven bast-canvas hauling sacks",
+    "hovering Repel Cart 'BRAK' (name chiseled into its side rail) fitted with four Repel Stones",
+    "thick bound bedroll",
+    "heavy Silica Aerogel-backed ceramic push-shield with black surface scorch marks and pits",
+    "small hand-stitched white teddy bear holding a cookie"
+   ]
+  },
+  {
+   "nome": "Baldrik",
+   "luogo": "sala",
+   "posto": "Ironhaven, Zone D",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Guida Varrik e Aeryth nel montaggio di cavi, interruttore, quadro e strumento sulla fonte, spenta; fa girare la pompa col Volt per la prova degli interblocchi.",
+     "en": "On the Central Promenade, the primary power source on the Brak II shut and off, lead Varrik and Aeryth in fitting Varrik's heavy output cabling and double pole knife switch, Aeryth's wired control box with safety interlocks, remote control assembly and heavy current ammeter in the circuit. Drive your coolant pump unit with the Volt, your portable alien power plant built to be carried on a pack frame, while Aeryth proves each interlock, until all stands wired and ready, still shut and off."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "sharp flint flake",
+    "quartz chunks (partly used)",
+    "clay-lined bark canteen filled with pure water (partly used)",
+    "cycad-frond bedroll",
+    "heavy bark-tanned goat-leather smithing apron",
+    "notched iron authorization key",
+    "pristine cleaved metallic galena crystal faces",
+    "alkaline-activated charcoal mask",
+    "flint pick",
+    "heavy forging tools",
+    "detailed bark-parchment schematic of the Great Pour architectural and thermodynamic sequence",
+    "heavy iron crowbar",
+    "heavy iron shovel",
+    "heavy tungsten-alloyed steel dwarven mining pick",
+    "travel pack",
+    "Project Shadowveil disruptive-camouflage cloak",
+    "heavy field tool kit containing steel wrenches, chisels, pry bars, and a saw blade",
+    "copper spyglass with ground quartz lens (shared with Varrik)",
+    "A 20m hemp hauling rope secured with a timber hitch and two half-hitches around the base of a 1.3m hexagonal basalt column at the upper crest of the western breccia chute (120m west of camp), with its working end hanging slack over the sheer upper lip into the upper throat of the chute. (shared with expedition)",
+    "expedition traveler's pack with rations (partly used), sealed water canteen, and thick rigging cordage",
+    "masterwork copper-tube spyglass",
+    "heavy bast-canvas tool roll containing hammers, tungsten-steel hand drills (one bit heat-warped), and chisels",
+    "portable capstan winch",
+    "four small, heavy cylindrical motors",
+    "cluster of glasslike sensor lenses backed with complex, layered circuitry",
+    "intact alien control unit housing",
+    "heavy cylindrical power-routing component packed with layered circuitry",
+    "loose slab of impact-resistant layered ceramic with a shallow ground divot",
+    "heavy chunk of Zinc-Nickel superalloy with a clean drilled hole through it",
+    "multiple coiled meters of snapped Niobium and YBCO conductive mesh cabling",
+    "assorted fragments of loose exotic composites",
+    "collection of scavenged metallic debris including shattered slug fragments and loose hull splinters",
+    "precision bolt-action long-range rifle",
+    "sheet-steel gravity magazine containing 36 armor-piercing 14.50mm centerfire metallic cartridges",
+    "one alien Ray Gun",
+    "snapped YBCO conductive mesh trunk lines",
+    "inert routing node pieces",
+    "unpowered sensory sub-panels",
+    "unbroken layered circuitry strips",
+    "a piece of chalk (partly used)",
+    "Light Glass plate",
+    "three small cylindrical motor-regulator units",
+    "bark-parchment sketch of the alien power-distribution and stabilizer circuit annotated with plain-word coolant name, power source function, and pre-startup return flow path",
+    "heavy stabilizer-gimbal actuator housing",
+    "unpowered cylindrical coolant pump unit fitted with two tin-soldered flanged copper inlet and outlet pipes, tallow-greased bast-leather gaskets, a terminal clamping bracket, and a wired ceramic-handled toggle control switch (tested leak-free in closed-loop water)",
+    "cylindrical valve-actuator assembly",
+    "unpowered cylindrical actuator-motor housing",
+    "two active rectangular alien power-cell blocks",
+    "stitched bark-parchment book titled 'Alien Machine Handbook'",
+    "rectangular control-unit module",
+    "sound layered control-unit housing",
+    "dense cylindrical relay assembly",
+    "thick spools of micro-YBCO mesh",
+    "smooth sealed cylindrical alien component",
+    "fragmented piece of exotic layered alien circuitry",
+    "glassy routing prisms and layered circuitry shards",
+    "intact layered circuitry cluster",
+    "dense cylindrical motor component",
+    "mixed sensor prisms and small cylindrical components",
+    "intact cylindrical motor unit",
+    "sensor panel with glassy prisms",
+    "small cylindrical actuator motor",
+    "intact sensor sub-panel",
+    "compact layered sensor-and-relay module",
+    "glassy-prism optical routing assembly",
+    "layered sensor-and-monitor sub-panel",
+    "compact layered control-unit housing",
+    "sensor-and-routing sub-panel",
+    "unpowered cylindrical relay unit",
+    "cloth-wrapped glassy routing prisms",
+    "Share in the Ironhaven upper forge terrace's older DC-motor-driven automated rolling mill (heavy iron rollers, interchangeable flat and grooved dies; a fixed machine that stays on the terrace)",
+    "small hand-stitched white teddy bear holding a cookie",
+    "cylindrical air-circulation motor unit",
+    "cylindrical tantalum-jacketed capacitor capsules",
+    "short Niobium conduit lengths",
+    "cylindrical relay-regulator unit",
+    "three cloth-wrapped glassy-prism optical assemblies",
+    "spool of micro-YBCO conductive mesh",
+    "heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks",
+    "hovering cart BRAK II loaded with the closed unpowered primary power source and remaining salvaged Aluminum-Lithium alloy struts (parked on the Central Promenade in Zone D)",
+    "layered environmental-control unit housing",
+    "layered control-unit housing",
+    "four sound ceramic bulkhead tiles",
+    "VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp)"
+   ]
+  },
+  {
+   "nome": "Durin",
+   "luogo": "forgia",
+   "posto": "Ironhaven, upper forge terrace",
+   "salute": "Healthy",
+   "ordini": [
+    {
+     "turno": "2026-12-28_18",
+     "it": "Chiama Aron per telefono: una cinghia per il mulino. Con Fabbro costruisce il mulino a sfere per la bauxite.",
+     "en": "At the six station rotary selector switchboard on the upper forge terrace ring Aron's post and tell Aron by telephone to stitch a drive belt for your ball mill from cured hide, or from doubled bast cloth if leather runs short, his first job. Tell Fabbro to forge with you. Then with your structural intuition build at the electric arc forges a motorized ball mill for the bauxite, a riveted steel drum on trunnions in a steel frame, hard steel balls inside, starting with the drum and frame."
+    }
+   ],
+   "zaino": [
+    "basic clothing",
+    "heavy flint spear",
+    "sharp flint flake",
+    "sharp quartz flake",
+    "masterwork keeled royal breastplate and backplate with three-lame articulated faulds, five-lame pauldrons, hinged vambraces, and couters lined with padded alum-tawed leather",
+    "crowned royal great-helm ('Ironcrown’s Regalia') with detachable seven-peaked runic iron crown and padded arming cap",
+    "masterwork articulated dwarven royal leg harness and sabatons (cuisses, winged poleyns, keeled runic schynbalds, and four-lame sabatons) lined with alum-tawed goat leather and secured with reptile-hide straps",
+    "masterwork single-handed dwarven war-axe ('Ironcrown's Wrath') with forge-welded high-carbon steel bearded bit, rear armor-piercing poll spike, runic fluting, and langet-reinforced leather-wrapped hardwood haft",
+    "royal hooded cloak made of dense dark hair-on billy-goat pelt lined with vegetable-tanned leather, trimmed in Megalania belly scales, and fastened with a Pulmonoscorpius chitin toggle clasp",
+    "masterwork articulated wrought-iron royal gorget lined with alum-tawed goat leather and padded with beaten inner bark fiber, secured with a bark-tanned leather strap and wrought-iron D-buckle",
+    "roughly 40-pound masterwork all-metal dwarven royal shield ('Ironcrown's Aegis') forged from 21.5 pounds of consolidated wrought iron with interlocking convex plates, reinforced U-channel rims, a faceted octagonal boss chased with a seven-peak mountain and anvil motif, padded inner bark lining, soft white alum-tawed goat leather backing, and bark-tanned goat-hide forearm straps with a wrought-iron D-buckle, faced with Silica Aerogel leveling insulation and layered ceramic bulkhead tiles, reinforced over its scorched and pitted outer face with six ceramic bulkhead tiles with fresh thermal scorch pits lashed with salvaged YBCO conductive mesh",
+    "masterwork five-lame wrought-iron royal gauntlets with fluted knuckle-gads and flared wrist cuffs, lined with soft white alum-tawed goat leather and beaten inner-bark padding",
+    "damp cloth respirator",
+    "notched royal iron authorization key",
+    "alkaline-activated charcoal respirator mask",
+    "rolled bark-parchment blueprints for the 500-kW continuous closed-loop magma power plant",
+    "piece of white chalk",
+    "heavy iron crowbar",
+    "sturdy flint pick",
+    "resin-torch",
+    "further depleted small pouch of rough octahedral diamonds",
+    "heavy tungsten-alloyed steel dwarven mining pick",
+    "heavy L.U.N.A. lantern",
+    "stocked first-aid pouch",
+    "heavy traveler's pack loaded with dense pemmican-style rations, a sterilized water canteen, and a thick bound bedroll",
+    "heavy iron shovel",
+    "masterwork copper-tube spyglass",
+    "Project Shadowveil disruptive-camouflage cloak",
+    "dismantled first-batch kinetic rifle",
+    "heavily depleted bundle of salvaged YBCO conductive mesh",
+    "cluster of shattered glassy sensor lenses",
+    "sheet-steel gravity magazine loaded with 9 armor-piercing rounds, and steel rifle magazines (shared with Varrik Deepvein)",
+    "2 alien artifact 'Repel Stones' - a smooth fragment avoids contact with ordinary matter and therefore hovers a few centimeters above whatever surface supports it",
+    "2 alien artifact 'Repeated Motion Stone'",
+    "2 alien artifact 'Perturbing Stone'",
+    "2 Delayed Metal sheets",
+    "2 Light Glass plates",
+    "2 alien artifact 'Jumping Stone'",
+    "1 pair of alien artifact 'Repelling Twins'",
+    "2 alien artifact 'Boiling Stone' wrapped in dry cloth",
+    "2 Soft Metal Sheets",
+    "2 alien artifact 'Observed Stone' wrapped in cloth",
+    "heavy portable galvanic firing battery",
+    "small bubbly chunks of fused silica glass wrapped in cloth",
+    "alien Ray Gun",
+    "small hand-stitched white teddy bear holding a cookie"
+   ]
+  }
+ ],
+ "turni": [
+  {
+   "id": "2026-12-27_22",
+   "nome": "Midnight",
+   "ora": 22,
+   "giorno": "27 dicembre",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Lollino ai vasi, tessere le sei matasse: 5 braccia da 6 matasse",
+     "racconto": "Tela di bast per bende, piegata e detta a Kacia"
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Filare: 8 matasse",
+     "racconto": "Fila al filatoio a motore, matasse sulla mensola asciutta"
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Ultime quattro coppette, barra lunga e testa della perforatrice: 64 coppette d'ottone con incudinetta in tutto",
+     "racconto": "Fabbro forgia il grezzo d'acciaio da utensili; barra tornita a misura, sede della testa cominciata"
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Aron alla perforatrice e rapporto, dodicesimo motore: 12º motore da montare",
+     "racconto": "Rapporto ricevuto al tubo; nucleo e bobine avvolti e verniciati, in asciugatura"
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Consegna a Gundren, altra linea isolata: 65 metri di linea",
+     "racconto": "Gundren c'era, al suo banco in terrazza"
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Consegna a Gundren, posto di Aron, linea verso i tunnel: 64 metri fino ad Aron, 27 verso i tunnel; mancano 19 metri",
+     "racconto": "Apparecchio montato da Aron, il campanello suona dal centralino; linea verso l'imbocco dei tunnel stesa finché è bastata"
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Ferro nativo alle vecchie coltivazioni: 3 carichi",
+     "racconto": "Scava da solo, lontano dal tetto debole"
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Polvere nel magazine vault, miscela d'innesco: 28 once di miscela d'innesco",
+     "racconto": "Arzazi porta le 12 libbre nel vault; miscela tenuta umida in una bacinella coperta"
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Ferro alla terrazza, sacchi di Nyx a Nymeris, spola: 4 carichi su al big arc furnace, 3 sacchi di crosta al laboratorio, 1 carico nuovo alla baia, il secondo caricato",
+     "racconto": "Tutto fatto"
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Consegna a Gundren, linea d'olio e boccole guida: Alla perforatrice mancano la testa di taglio, l'allineamento e una barra da forare",
+     "racconto": "Linea d'olio a caduta con serbatoio e rubinetto; due boccole d'acciaio e ottone montate nei sostegni"
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Due barre da forare, lamierini: 2 barre, 14 lamierini",
+     "racconto": "Barre dritte lunghe come una canna; lamierini al laminatoio"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28_02",
+   "nome": "Pre-dawn",
+   "ora": 2,
+   "giorno": "28 dicembre",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Bende, poi sonno: 66 bende",
+     "racconto": "Taglia e arrotola la tela di bast, le porta a Kacia"
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Tessere le otto matasse: 7 braccia di tela",
+     "racconto": "Al telaio nel textile corner, tela piegata sulla mensola asciutta"
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Banco di caricamento, coppette a Nymeris, poi sonno: 69 sabot, 64 bossoli, 36 penetratori",
+     "racconto": "Sabot, bossoli e cassa dei penetratori sul banco di caricamento; scatola delle coppette d'ottone sul banco di Nymeris"
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Inneschi di rame al banco, forno, poi sonno: 167 inneschi, 16 vasi in cottura",
+     "racconto": "Inneschi trovati duri e asciutti, portati al banco di caricamento; 16 vasi col coperchio nel forno da ceramica, Fabbro lo sorveglia"
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Volt a Baldrik, poi sonno: Volt nel Gear di Baldrik",
+     "racconto": "Lo lucida, nomina i tre pezzi alieni e lo consegna; Baldrik lo mette nel suo zaino"
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Polvere al banco, poi sonno: 2 vasi",
+     "racconto": "Due vasi sigillati dal magazine vault al banco di caricamento"
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Ultimo carico, poi sonno",
+     "racconto": "Carica l'ultimo ferro nativo sul Brak con Gromm"
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Rapporto di Kacia, poi sonno: vedi sotto",
+     "racconto": "Rapporto completo, Kacia mandata a dormire (scorte)"
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Riportare Drogath e il carico, poi sonno: 2 carichi di ferro alla baia",
+     "racconto": "Brak parcheggiato alla baia di carico in Zone D"
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Ricevere il Volt, componente di instradamento, poi sonno",
+     "racconto": "Volt nello zaino; componente lucidato ed esaminato senza forzare il sigillo, annotato nell'Alien Machine Handbook"
+    },
+    {
+     "chi": "Durin",
+     "segno": "parte",
+     "parola": "in parte",
+     "corto": "Barre alla perforatrice, barre di tungsteno, poi sonno: numero delle barre non detto",
+     "racconto": "Due barre accanto alla perforatrice, barre di acciaio al tungsteno alle electric arc forges; il numero lo dice a Baldrik ma il racconto non lo riporta"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28_06",
+   "nome": "Morning",
+   "ora": 6,
+   "giorno": "28 dicembre",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Filare al filatoio, Kacia pettina: 8 matasse, 9 sullo scaffale",
+     "racconto": "Otto matasse nuove accanto a quella rimasta sullo scaffale; poi torna a dormire fino alle dieci"
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Dire a Kacia la tela, poi sonno: 7 braccia di tela",
+     "racconto": "Sette braccia dette a Kacia; dorme in Zone B fino alle dieci"
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Testa di taglio e barra nella perforatrice",
+     "racconto": "Sede fresata, inserto d'acciaio al tungsteno, tempra alle forge elettriche, rettifica a 14,50 mm; barra nelle boccole di Baldrik, gira dritta sotto corrente. Dice a Durin cosa manca: staffe di bloccaggio coassiali per le barre da 95 cm, barre intestate e centrate, vasca dell'emulsione piena col pozzetto di ritorno dei trucioli"
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Cella della soda: 3 vasi di soda diluita, da concentrare",
+     "racconto": "Catodo a cesto di rete di ferro attorno al vaso poroso di Aron, bacchette di carbone, sfiato del cloro nella fumarola; quasi tre ore di corrente"
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Aron al service, coperchio del recipiente: 12 bulloni",
+     "racconto": "Aron sale e dice: «I have serviced all three machines». Flangia tornita, anello di fori, guarnizione di piombo, rubinetto di scarico e pezzi della valvola di sicurezza"
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Ultimi 19 metri e prova di tutte le stazioni: 6 stazioni collegate",
+     "racconto": "Sesto apparecchio all'imbocco dei tunnel secondari, suona. Rispondono Kacia e Nymeris; cancello, postazione di Aron e imbocco muti perché non c'era nessuno"
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Rame alle vecchie coltivazioni: 3 carichi di rame",
+     "racconto": "Scavato lontano dal tetto debole"
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Arzazi alla polvere, salnitro, giare d'acido: 22 libbre raffinate; 7 giare d'acido, una un po' scarsa",
+     "racconto": "Arzazi mandato al magazine vault per un altro lotto. Lavorate circa 70 libbre di crosta, ne restano 25 nell'ultimo sacco; la carica della camera di piombo è bruciata fino in fondo"
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Scudo davanti al Brak II, spola del rame: 2 carichi alla baia, 1 alla vena",
+     "racconto": "Scudo in piedi davanti al Brak II; due carichi alla baia di carico, il terzo pronto alla vena verso le dieci"
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Pompa sul circuito alieno, col Volt",
+     "racconto": "Pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; una perdita stretta, poi l'acqua gira senza una goccia. Dice a Vera cosa manca alla prima accensione: radiatore o grande serbatoio, cavi di rame pesanti e interruttori per l'uscita, quadro di comando con interblocchi"
+    },
+    {
+     "chi": "Durin",
+     "segno": "parte",
+     "parola": "in parte",
+     "corto": "Corpo del recipiente con Fabbro, Lollino ai mattoni",
+     "racconto": "Fondo bombato, cilindro e collo da 30 cm forgiati e chiodati; restano cianfrinatura, tenuta delle giunture e prova ad acqua"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28_10",
+   "nome": "Noon",
+   "ora": 10,
+   "giorno": "28 dicembre",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "parte",
+     "parola": "in parte",
+     "corto": "Kacia alla concia, forno dei vasi, tela: 7 braccia di tela; 16 vasi nel forno",
+     "racconto": "Kacia va alla concia. Il forno da ceramica era ancora acceso e rovente coi sedici vasi dentro: Vera lo spegne e lo lascia raffreddare chiuso. Poi tesse otto matasse"
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Caccia grossa verso il box canyon: 1 cinghiale gigante",
+     "racconto": "Arzazi apre i due cancelli. Mist Stone aperta fuori; a poco più di un chilometro fiuta un cinghiale gigante adulto, lo colpisce con la lancia e Gromm lo finisce. Poi trova i tronchi secchi; ciondolo chiuso al rientro"
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Staffe, barre intestate, vasca dell'emulsione: 2 barre pronte",
+     "racconto": "Due staffe a V fresate e imbullonate, una barra da 95 cm stretta in asse; le due barre intestate e centrate all'alesatrice orizzontale; pozzetto di ritorno e serbatoio pieno di emulsione. A Durin: \"The deep-hole barrel-boring rig is complete and ready to bore\""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Cella tutto il turno, soda concentrata: 1 vaso e mezzo di soda forte",
+     "racconto": "La cella dà un altro vaso di soda diluita; i quattro vasi bolliti nel paiolo di ferro, sale schiumato"
+    },
+    {
+     "chi": "Varrik",
+     "segno": "parte",
+     "parola": "in parte",
+     "corto": "Aron al service, utensile sagomato: 1 penetratore di prova",
+     "racconto": "Aron torna e dice che il maglio a motore e la Mark II Cavern Dynamo non esistono; ha oliato invece Great Turbine, Great Dynamo e la seconda turbina a vapore al pendio est, poi è sceso ad aiutare Kacia. Utensile sagomato e fermo fatti: un penetratore tornito in una passata passa i calibri di Iris"
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Strumento ad ago della fonte: fino a 60 ampere",
+     "racconto": "Nastro di nichel-cromo laminato al laminatoio, morsetti di rame, bobina, ago, finestra di mica; scala segnata contro lo strumento del quadro principale. Nel suo zaino, sulla scheda"
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Grafite alle vecchie coltivazioni: 4 carichi di grafite",
+     "racconto": "Scavato tutto il turno lontano dal tetto debole, carichi contati a voce"
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Posto della fibra, zolfo, salnitro, acido: 8 libbre raffinate da 25 di crosta",
+     "racconto": "Arzazi: \"along the cooler western and northwestern margins near the goat runs and box-canyon approach trails\"; ripetuto a Kacia. Arzazi macina lo zolfo. Ultimo sacco di crosta finito, camera di piombo ricaricata e accesa"
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Caccia grossa, legna, tutto a Kacia: 1 cinghiale, 1 carro di legna; 3 carichi di rame alla baia",
+     "racconto": "Prima porta alla baia di carico il terzo carico di rame. Finisce il cinghiale con lo spadone, lo carica sul Brak, taglia legna secca fino a riempire il carro. Legna accanto a dispensa e focolare, cinghiale ai ganci del Drying House"
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Montanti di lega, radiatore: 4 montanti; radiatore da 3,5 litri",
+     "racconto": "Sul Brak II restano quattro montanti. Radiatore di rame con otto tubi fra due collettori, flange per la pompa; due giunti rifatti, poi tiene asciutto"
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Recipiente a pressione con Fabbro: 18 mattoni di Lollino",
+     "racconto": "Giunture cianfrinate, seconda prova ad acqua asciutta, coperchio a dodici bulloni con guarnizione, rubinetto e corpo della valvola, sostegno a quattro gambe. A Varrik: mancano molla o contrappeso tarato sulla valvola, un riscaldamento sotto il sostegno e la prima carica"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28_14",
+   "nome": "Afternoon",
+   "ora": 14,
+   "giorno": "28 dicembre",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "parte",
+     "parola": "in parte",
+     "corto": "Kacia al cinghiale, forno dei vasi, carne: cinghiale macellato, pesi non detti",
+     "racconto": "Kacia scuoia e macella; Vera taglia e sala con lei, carne nella cella del Frozen Ember, tendini appesi, grasso nel calderone del sego; Aron porta la pelle alla conceria. **Il forno dei vasi non compare: non l'ha guardato.** Baldrik le dice cosa manca alla prima accensione"
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Fibra d'ibisco con Gromm: 7 macchie",
+     "racconto": "Arzazi non è al cancello: aprono loro. Mist Stone aperta fuori, nessun pericolo; sette macchie di ibisco selvatico nelle fessure umide lungo le piste delle capre; ciondolo chiuso al rientro, lo dice a Kacia"
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Prima canna forata: 1 canna forata, 1 a metà",
+     "racconto": "Calibro a tampone tornito e temprato; prima barra da 95 cm forata da parte a parte, il calibro passa liscio; la seconda a metà a fine turno. A Durin: \"One barrel stands bored and proved, while the second is roughly halfway bored in the rig\""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Cella tutto il turno, seconda cella: 3 vasi di soda forte",
+     "racconto": "Seconda cella costruita (tazza porosa cotta nelle braci, rete di ferro, bacchette di grafite, secondo tubo di sfiato) e messa in parallelo: girano tutte e due. Soda bollita nel paiolo di ferro"
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Aron al service, cavi e interruttore: 20 metri di cavo",
+     "racconto": "Al tubo. Aron fa gantry crane, \"the terrace cooling trough and racks\" e zinc retort, \"noting the cracked seals\", poi scende in Zone D. Due cavi a trefoli isolati da 10 metri coi capicorda; interruttore a coltello a due poli su base di ceramica e basalto"
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Quadro di comando: 3 interblocchi",
+     "racconto": "Telaio di legno foderato di ceramica, chiave estraibile, pulsante d'arresto a molla, relè; ogni interblocco provato con la lampada. Nello zaino, sulla scheda"
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Galena alle vecchie coltivazioni: 3 carichi di galena",
+     "racconto": "Scavata tutto il turno lontano dal tetto debole, contata a voce; ammucchiata accanto ai 4 carichi di grafite e a 1 di rame"
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Arzazi ai lotti di polvere, acido forte: 2 giare e mezza di acido forte",
+     "racconto": "Arzazi mandato a sigillare i lotti asciutti e a portarli nel vault: esito e libbre non narrati. Bacinella foderata di lamiera di piombo con cappa verso la fumarola; sette giare bollite"
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Fibra d'ibisco con Nyx: 14 fasci",
+     "racconto": "1,2 chilometri a nord-ovest; di guardia con lo spadone, poi taglia con l'ascia; Brak pieno; a Kacia in Zone D"
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Radiatore sul circuito: circuito asciutto",
+     "racconto": "Radiatore imbullonato sul telaio del Brak II accanto alla pompa, 3,5 litri d'acqua, aria spurgata; pompa col Volt, un bullone stretto, tutto asciutto. A Vera: \"The first start of the primary power source still requires its heavy output cabling and double-pole switch, the wired control box with safety interlocks and remote control assembly, and the heavy-current ammeter in the circuit\""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "parola": "riuscito",
+     "corto": "Valvola, riscaldatore, prova a vapore: 20 mattoni di Lollino",
+     "racconto": "Con Fabbro: leva, fulcro e contrappeso sulla valvola; riscaldatore di filo al nichel-cromo su basalto e mica in gabbia d'acciaio, con interruttore e fusibile. Prova a vapore da dietro la roccia: la valvola si alza, giunture asciutte"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28_18",
+   "nome": "Evening",
+   "ora": 18,
+   "giorno": "28 dicembre",
+   "arriva": true,
+   "esiti": []
+  }
+ ],
+ "tocca": [],
+ "ratiba": {
+  "domande": [
+   "Aron dice che maglio a motore e Mark II Cavern Dynamo non esistono (Noon del 28). Per la Mark II mancano il posto preciso e un ultimo uso datato: la mandi lo stesso insieme al maglio?"
+  ],
+  "messaggi": [
+   "Hi Ratiba, two more work stations seem to have gone missing in Ironhaven (account HateBugs, world Atlas). 1) Motorized trip hammer. Where: upper forge terrace, Ironhaven, Volcanic Mouth, by the main forge hearth. Built: in use since November, motorized by Nov 18. Last used: Dec 11 (Morning), Baldrik forging the bed bars, bearing blocks and spindle blank of the metal lathe; before that Dec 10 (Midnight) and Dec 4 (Morning). Now: on Dec 28 (Noon) Aron says \"No motorized trip hammer existed on the terrace\". 2) Mark II Cavern Dynamo, with its lead battery bank. Where: in the Ironhaven cavern. Built: before Nov 9 (Evening), when it powered our first electric motor. Now: on Dec 28 (Noon) Aron says \"no Mark II Cavern Dynamo existed in the cavern\". Could you check whether they're still recorded there? Thanks!"
+  ],
+  "mandati": [],
+  "aperti": [
+   "Zaino condiviso delle elfe con numeri diversi sulle due schede",
+   "Le quattro Repel Stones del Brak II non sono in nessun Gear"
+  ],
+  "risolti": [
+   "Mechanical rifling bench"
+  ]
+ },
+ "obiettivi": [
+  {
+   "titolo": "Fonte primaria del Brak II",
+   "scena": "fonte",
+   "obiettivo": "Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato. L'apertura della fonte resta col sì di Davide, per prudenza. Prima di accendere si avvisa Davide in chat.",
+   "pezzi": [
+    {
+     "nome": "Nome del fluido e funzione della fonte",
+     "segno": "fatto",
+     "testo": "Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo"
+    },
+    {
+     "nome": "Pompa del raffreddamento",
+     "segno": "fatto",
+     "testo": "Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik"
+    },
+    {
+     "nome": "Collegamento della pompa al circuito alieno",
+     "segno": "fatto",
+     "testo": "Morning del 28: pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; gira col Volt senza perdite"
+    },
+    {
+     "nome": "Radiatore del raffreddamento",
+     "segno": "fatto",
+     "testo": "Afternoon del 28: imbullonato sul telaio del Brak II accanto alla pompa, flangia su flangia; 3,5 litri d'acqua, aria spurgata, la pompa gira col Volt e ogni giunto è asciutto"
+    },
+    {
+     "nome": "Cavi pesanti e interruttori dell'uscita",
+     "segno": "fatto",
+     "testo": "Afternoon del 28: due cavi a trefoli isolati da 10 metri coi capicorda imbullonati e un interruttore a coltello a due poli su base di ceramica e basalto, sul banco di Varrik. Evening: li porta al Brak II e li monta"
+    },
+    {
+     "nome": "Quadro di comando con interblocchi",
+     "segno": "fatto",
+     "testo": "Afternoon del 28: chiave estraibile, pulsante d'arresto a molla, relè che dà l'uscita solo con la pompa in moto; ogni interblocco provato con la lampada. Sulla scheda di Aeryth: \"wired control box for the primary power source\". Evening: lo collega a pompa, interruttore e comando a distanza"
+    },
+    {
+     "nome": "Montaggio al Brak II",
+     "segno": "adesso",
+     "testo": "Baldrik, Afternoon del 28: \"The first start of the primary power source still requires its heavy output cabling and double-pole switch, the wired control box with safety interlocks and remote control assembly, and the heavy-current ammeter in the circuit\". Evening del 28: si montano, a fonte chiusa e spenta, e si provano gli interblocchi con la pompa sul Volt"
+    },
+    {
+     "nome": "Comando a distanza",
+     "segno": "fatto",
+     "testo": "Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte"
+    },
+    {
+     "nome": "Strumento ad ago per le prove",
+     "segno": "fatto",
+     "testo": "Noon del 28: \"heavy-current moving-needle ammeter … calibrated up to 60 amperes\", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale"
+    },
+    {
+     "nome": "Scudo d'acciaio e ceramica",
+     "segno": "fatto",
+     "testo": "In piedi davanti al Brak II sulla Central Promenade dal Morning del 28"
+    },
+    {
+     "nome": "Prima accensione",
+     "segno": "manca",
+     "testo": "**Alla Midnight del 28 se il montaggio dell'Evening riesce**, turno a parte: da dietro lo scudo, le quattro lampade di Varrik come carico di prova, strumento ad ago in circuito, big arc furnace spento, abitanti lontani. Controllo con doti di razza e abilità, senza la lente (Davide, 27 dicembre)"
+    }
+   ]
+  },
+  {
+   "titolo": "Lega alluminio-litio",
+   "scena": "fonderia",
+   "obiettivo": "Lega alluminio-litio prodotta in casa, in lastre (Davide, 28 dicembre). Prima le attrezzature, poi i materiali.",
+   "pezzi": [
+    {
+     "nome": "Cella della soda",
+     "segno": "fatto",
+     "testo": "**Due celle** in funzione dall'Afternoon del 28, in parallelo; **3 vasi di soda forte**. Evening: Julia insegna a Vera a far andare le celle e a bollire la soda, così torna ai motori"
+    },
+    {
+     "nome": "Recipiente a pressione, dalla bauxite all'allumina",
+     "segno": "fatto",
+     "testo": "**Finito** all'Afternoon del 28: leva e contrappeso sulla valvola, riscaldatore di filo al nichel-cromo su basalto e mica sotto il sostegno, con interruttore e fusibile; alla prova a vapore la valvola si alza e le giunture restano asciutte. Manca solo la carica: bauxite macinata e soda forte"
+    },
+    {
+     "nome": "Mattoni refrattari",
+     "segno": "adesso",
+     "testo": "Lotto del Morning del 28, numero non detto; 18 al Noon; **20 all'Afternoon**, ad asciugare accanto agli altri. Evening: ancora tutto il turno in due, e i più asciutti in cottura nel forno dei vasi se Vera lo scarica"
+    },
+    {
+     "nome": "Mulino a sfere per la bauxite",
+     "segno": "adesso",
+     "testo": "Evening del 28: tamburo d'acciaio chiodato su perni in un telaio, cominciando da tamburo e telaio; Julia finisce il dodicesimo motore con puleggia e interruttore; Aron cuce la cinghia. Alla Midnight motore e cinghia sul mulino"
+    },
+    {
+     "nome": "Grafite per le celle",
+     "segno": "fatto",
+     "testo": "4 carichi scavati al Noon del 28, alle vecchie coltivazioni. Evening: Gromm li porta alla baia di carico dopo la galena"
+    },
+    {
+     "nome": "Recipiente chiuso di piombo, per la criolite",
+     "segno": "manca",
+     "testo": "Da fare. Acido ✅: **2 giare e mezza di acido forte** dall'Afternoon del 28, concentrato in una bacinella foderata di lamiera di piombo con la cappa verso la fumarola. Piombo: **3 carichi di galena** scavati da Drogath all'Afternoon; all'Evening Gromm li porta alla baia di carico, poi vanno fusi. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite"
+    },
+    {
+     "nome": "Filtro e vasche per l'allumina",
+     "segno": "adesso",
+     "testo": "Evening del 28: accanto al recipiente a pressione un telaio con la tela di bast sopra una vasca di decantazione, per togliere il fango rosso dal liquido caldo, e una vasca col coperchio dove si deposita l'allumina bianca. Poi serve dove calcinarla"
+    },
+    {
+     "nome": "Cella grande dell'alluminio",
+     "segno": "manca",
+     "testo": "Da fare"
+    },
+    {
+     "nome": "Minerale di litio",
+     "segno": "manca",
+     "testo": "Mai trovato in casa, da cercare"
+    },
+    {
+     "nome": "Cella piccola del litio",
+     "segno": "manca",
+     "testo": "Da fare"
+    }
+   ]
+  },
+  {
+   "titolo": "Officina delle canne",
+   "scena": "officina",
+   "obiettivo": "Forare e rigare canne da 14,50 mm a macchina.",
+   "pezzi": [
+    {
+     "nome": "Deep hole barrel boring rig",
+     "segno": "fatto",
+     "testo": "**Completa e pronta a forare** (Iris a Durin, Noon del 28): motore 8, cinghia, linea d'olio, boccole guida, testa di taglio a 14,50 mm, barra lunga, due staffe a V coassiali, pozzetto di ritorno e serbatoio pieno di emulsione"
+    },
+    {
+     "nome": "Barre da forare",
+     "segno": "fatto",
+     "testo": "Due, dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28)"
+    },
+    {
+     "nome": "Mechanical rifling bench",
+     "segno": "fatto",
+     "testo": "Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare"
+    },
+    {
+     "nome": "Prima canna forata",
+     "segno": "fatto",
+     "testo": "Afternoon del 28: prima barra forata da parte a parte a 14,50 mm, il calibro a tampone passa liscio; la seconda a metà. Evening: finisce la seconda"
+    },
+    {
+     "nome": "Rigatura",
+     "segno": "adesso",
+     "testo": "Evening del 28: Iris riga la prima canna, fresa a uncino sulla guida a spirale, con l'olio da taglio. Poi la seconda"
+    }
+   ]
+  }
+ ],
+ "magazzino": {
+  "finendo": "cuoio e pelli finite, vasi cotti, tendini e carbone",
+  "gruppi": [
+   {
+    "nome": "Per costruire",
+    "voci": [
+     {
+      "voce": "Vasi col coperchio vuoti",
+      "poco": "8 cotti al Pre-dawn del 28",
+      "quanto": "8 cotti al Pre-dawn del 28, meno quelli della soda forte; 43 crudi; 16 cotti ancora nel forno, spento dal Noon del 28: all'Afternoon nessuno l'ha aperto",
+      "fonte": "Kacia a Nymeris, Pre-dawn del 28; Vera, Noon del 28"
+     },
+     {
+      "voce": "Acciaio da utensili",
+      "poco": "24 barre sulla rastrelliera accanto alle forge elettriche",
+      "quanto": "24 barre sulla rastrelliera accanto alle forge elettriche",
+      "fonte": "Drogath a Baldrik, Pre-dawn del 27"
+     },
+     {
+      "voce": "Filo di rame isolato",
+      "poco": "bobine di Varrik in parte usate",
+      "quanto": "bobine di Varrik in parte usate",
+      "fonte": "Gear di Varrik"
+     },
+     {
+      "voce": "Motori elettrici",
+      "poco": "11 finiti secondo Julia",
+      "quanto": "11 finiti secondo Julia, il dodicesimo in asciugatura",
+      "fonte": "Julia a Kacia, Midnight del 27"
+     },
+     {
+      "voce": "Filo di bast",
+      "poco": "1 matassa sullo scaffale",
+      "quanto": "1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28",
+      "fonte": "Vera, Noon del 28"
+     },
+     {
+      "voce": "Tela di bast",
+      "poco": "14 braccia sulla mensola asciutta",
+      "quanto": "14 braccia sulla mensola asciutta: 7 di Nyx e 7 di Vera; la tela di prima è diventata 66 bende",
+      "fonte": "Nyx, Morning del 28; Vera, Noon del 28"
+     },
+     {
+      "voce": "Linea telefonica isolata",
+      "poco": "65 metri nuovi meno i 19 stesi al Morning del 28",
+      "quanto": "65 metri nuovi meno i 19 stesi al Morning del 28",
+      "fonte": "Aeryth, Morning del 28"
+     },
+     {
+      "voce": "Montanti di lega alluminio-litio",
+      "poco": "4 sul Brak II",
+      "quanto": "4 sul Brak II",
+      "fonte": "Baldrik a Kacia, Noon del 28"
+     },
+     {
+      "voce": "Pezzi della fonte",
+      "poco": "2 cavi a trefoli isolati da 10 metri coi capicorda e 1 interruttore a coltello a due poli",
+      "quanto": "2 cavi a trefoli isolati da 10 metri coi capicorda e 1 interruttore a coltello a due poli, sul banco di Varrik; quadro di comando, comando a distanza e strumento ad ago nello zaino di Aeryth",
+      "fonte": "Varrik e Aeryth, Afternoon del 28"
+     }
+    ]
+   },
+   {
+    "nome": "Chimica",
+    "voci": [
+     {
+      "voce": "Salnitro raffinato",
+      "poco": "circa 26 libbre secondo Kacia al Pre-dawn del 28",
+      "quanto": "circa 26 libbre secondo Kacia al Pre-dawn del 28, più 22 raffinate al Morning e 8 al Noon; meno i lotti di polvere di Arzazi",
+      "fonte": "Kacia e Nymeris, 28 dicembre"
+     },
+     {
+      "voce": "Acido solforico forte",
+      "poco": "2 giare di caolino piene e una a metà",
+      "quanto": "2 giare di caolino piene e una a metà, tappate, sulla rastrelliera: sono le 7 giare diluite concentrate; camera di piombo accesa dal Noon del 28",
+      "fonte": "Nymeris a Kacia, Afternoon del 28"
+     },
+     {
+      "voce": "Soda caustica forte",
+      "poco": "3 vasi pieni",
+      "quanto": "3 vasi pieni; due celle in funzione",
+      "fonte": "Julia a Kacia, Afternoon del 28"
+     },
+     {
+      "voce": "Zolfo",
+      "poco": "pani di zolfo in dispensa",
+      "quanto": "pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre)",
+      "fonte": "Kacia a Nymeris, Pre-dawn del 27; inventario"
+     },
+     {
+      "voce": "Carbone",
+      "poco": "ignoto",
+      "quanto": "ignoto, non chiesto al Pre-dawn",
+      "fonte": "—"
+     },
+     {
+      "voce": "Potassa",
+      "poco": "usata per il clorato all'Evening del 27",
+      "quanto": "usata per il clorato all'Evening del 27; resto ignoto",
+      "fonte": "Nymeris"
+     },
+     {
+      "voce": "Ipoclorito",
+      "poco": "fiaschetta e tre vasetti di Nymeris pieni",
+      "quanto": "fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto",
+      "fonte": "Nymeris, Midnight del 26"
+     }
+    ]
+   },
+   {
+    "nome": "Viveri e casa",
+    "voci": [
+     {
+      "voce": "Viveri",
+      "poco": "razioni per 12-14 giorni",
+      "quanto": "razioni per 12-14 giorni, più la carne salata del cinghiale",
+      "fonte": "Kacia a Nymeris, Pre-dawn del 28; Vera, Afternoon del 28"
+     },
+     {
+      "voce": "Cinghiale gigante",
+      "poco": "Macellato",
+      "quanto": "Macellato: carne salata nella cella del Frozen Ember, ai ganci e sulle mensole; tendini appesi ad asciugare; grasso nel calderone del sego; pelle alla conceria. Pesi non detti",
+      "fonte": "Vera, Afternoon del 28"
+     },
+     {
+      "voce": "Legna secca",
+      "poco": "un carro del Brak pieno",
+      "quanto": "un carro del Brak pieno, accanto a dispensa e focolare",
+      "fonte": "Gromm a Kacia, Noon del 28"
+     }
+    ]
+   },
+   {
+    "nome": "Armi e munizioni",
+    "voci": [
+     {
+      "voce": "Polvere nera",
+      "poco": "12 libbre in vasi",
+      "quanto": "12 libbre in vasi (2 portati da Aeryth al banco di caricamento), più circa 1 libbra grossa e riserve nel vault; all'Afternoon del 28 Arzazi mandato a sigillare nel vault i lotti asciutti, libbre non dette",
+      "fonte": "Kacia a Nymeris, Pre-dawn del 28; Nymeris, Afternoon del 28"
+     },
+     {
+      "voce": "Miscela d'innesco",
+      "poco": "28 once",
+      "quanto": "28 once, umida, in bacinella coperta al laboratorio",
+      "fonte": "Nymeris a Kacia, Midnight del 27"
+     },
+     {
+      "voce": "Inneschi di rame caricati",
+      "poco": "167",
+      "quanto": "167, duri e asciutti, sul banco di caricamento",
+      "fonte": "Julia, Pre-dawn del 28"
+     },
+     {
+      "voce": "Coppette d'innesco d'ottone con incudinetta",
+      "poco": "64",
+      "quanto": "64, nella scatola di Iris",
+      "fonte": "Iris, Midnight del 27"
+     },
+     {
+      "voce": "Penetratori di tungsteno",
+      "poco": "36 nella cassa imbottita",
+      "quanto": "36 nella cassa imbottita, sul banco di caricamento",
+      "fonte": "Iris a Baldrik, Pre-dawn del 28"
+     },
+     {
+      "voce": "Sabot armor piercing",
+      "poco": "69 sul banco di caricamento",
+      "quanto": "69 sul banco di caricamento, più 4 fuori misura nella scatola del banco",
+      "fonte": "Iris, Pre-dawn del 28"
+     },
+     {
+      "voce": "Bossoli da 14,50 mm",
+      "poco": "64 validi",
+      "quanto": "64 validi",
+      "fonte": "Iris"
+     },
+     {
+      "voce": "Cartucce armor piercing pronte",
+      "poco": "Drogath 40 da 14,50 mm più 25 nella Gatling",
+      "quanto": "Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4",
+      "fonte": "Gear, 26 dicembre"
+     },
+     {
+      "voce": "Canne da 14,50 mm",
+      "poco": "1 forata e provata col calibro a tampone",
+      "quanto": "1 forata e provata col calibro a tampone, 1 forata a metà nella perforatrice",
+      "fonte": "Iris a Durin, Afternoon del 28"
+     }
+    ]
+   },
+   {
+    "nome": "Grezzo",
+    "voci": [
+     {
+      "voce": "Crosta di salnitro grezza",
+      "poco": "finita",
+      "quanto": "finita: l'ultimo sacco lavorato al Noon del 28",
+      "fonte": "Nymeris, Noon del 28"
+     },
+     {
+      "voce": "Ferro nativo",
+      "poco": "4 carichi al big arc furnace",
+      "quanto": "4 carichi al big arc furnace, in parte usati da Durin; 1 alla baia di carico, 2 in arrivo",
+      "fonte": "Gromm e Drogath, Midnight del 27"
+     },
+     {
+      "voce": "Rame grezzo",
+      "poco": "3 carichi alla baia di carico",
+      "quanto": "3 carichi alla baia di carico, 1 alle vecchie coltivazioni",
+      "fonte": "Gromm, Noon del 28; Drogath, Afternoon del 28"
+     },
+     {
+      "voce": "Grafite",
+      "poco": "4 carichi alle vecchie coltivazioni",
+      "quanto": "4 carichi alle vecchie coltivazioni; all'Evening del 28 Gromm li porta alla baia di carico dopo la galena",
+      "fonte": "Drogath, Noon del 28"
+     },
+     {
+      "voce": "Galena",
+      "poco": "3 carichi alle vecchie coltivazioni",
+      "quanto": "3 carichi alle vecchie coltivazioni, accanto alla grafite; all'Evening del 28 Gromm li porta alla baia di carico",
+      "fonte": "Drogath, Afternoon del 28"
+     },
+     {
+      "voce": "Fasci d'ibisco",
+      "poco": "14 fasci di steli da 7 macchie",
+      "quanto": "14 fasci di steli da 7 macchie, in Zone D; all'Evening del 28 Kacia li mette a macerare",
+      "fonte": "Gromm a Kacia, Afternoon del 28"
+     },
+     {
+      "voce": "Mattoni refrattari crudi",
+      "poco": "38 contati",
+      "quanto": "38 contati (18 al Noon, 20 all'Afternoon del 28) più il lotto del Morning, numero non detto, ad asciugare sulla terrazza",
+      "fonte": "Durin, Noon e Afternoon del 28"
+     }
+    ]
+   }
+  ]
+ },
+ "resto": [
+  {
+   "titolo": "Fermi e in coda",
+   "righe": [
+    [
+     "Munizioni armor piercing",
+     "**Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Dalle 13:19 ferma anche la polvere: si finiscono i lotti cominciati e tutta la polvere nera va a Gundren."
+    ],
+    [
+     "Binari della miniera",
+     "**In pausa** per decisione di Davide (27 dicembre, 18:35): il minerale si porta col Brak. Vene segnate da Durin alle vecchie coltivazioni: ferro nativo, rame, galena, grafite; niente calcare."
+    ],
+    [
+     "Posta pneumatica",
+     "in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte."
+    ],
+    [
+     "Attrezzi di Aron",
+     "mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire."
+    ],
+    [
+     "Motori",
+     "undici finiti; il dodicesimo lo finisce Julia all'Evening del 28, per il mulino a sfere; 14 lamierini di Durin per il tredicesimo."
+    ],
+    [
+     "Vasca dello zinco",
+     "sospesa (Davide, 28 dicembre 02:11). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata."
+    ],
+    [
+     "Idee non scelte",
+     "maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta."
+    ]
+   ]
+  },
+  {
+   "titolo": "Finiti",
+   "righe": [
+    [
+     "Telefono a selettore",
+     "Da ognuno dei sei punti si chiama un altro punto girando la manopola, squilla solo lì e si parla a voce. Punti: terrazza della forgia, sala di Kacia, laboratorio, cancello con la strong room, postazione di Aron, imbocco dei tunnel secondari."
+    ],
+    [
+     "Filatoio a motore",
+     "**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Rende 6-8 matasse di filo di bast per turno; al telaio 6 matasse fanno 5 braccia di tela. Serve per bende e tela, che Kacia dà per carenti."
+    ]
+   ]
+  },
+  {
+   "titolo": "Controlli in programma",
+   "righe": [
+    [
+     "Midnight del 28 dicembre",
+     "Collaudo della fonte; Telefono negli ordini; Polvere nera a Gundren; Arzazi ai mattoni; Lega alluminio-litio; Cinghiale della caccia grossa; Forno dei vasi; Prima canna forata"
+    ],
+    [
+     "Noon del 29 dicembre",
+     "stazione di ricarica"
+    ],
+    [
+     "Evening del 29 dicembre",
+     "Fibra d'ibisco"
+    ],
+    [
+     "Pre-dawn del 30 dicembre",
+     "console di L.U.N.A."
+    ],
+    [
+     "Afternoon del 30 dicembre",
+     "centrale grande; Macchine da far nominare"
+    ]
+   ]
+  },
+  {
+   "titolo": "Macchine vive, 22 su 29",
+   "righe": [
+    [
+     "Scadute in casa",
+     "nessuna"
+    ],
+    [
+     "Scadono domani",
+     "nessuna"
+    ],
+    [
+     "Scadute fuori dalle mura",
+     "Stamp mill, Magma power plant, Eastern brick kiln, Great Magma Furnace, Storta di ferro del carbone"
+    ]
+   ]
+  }
+ ]
+}
