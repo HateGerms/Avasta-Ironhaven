@@ -376,6 +376,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Si rigenera dai file del giro con `strumenti/pagina.py` e si aggiorna a ogni giro, passo 8.
 - La seconda proposta, lo stesso conto dei cinque giorni per tutto ciò che il narratore può dimenticare (oggetti su nessuna scheda, manuali, animali, stanze), resta un'idea: non decisa.
 
+**Davide, 28 dicembre 2026, 15:51-16:44 di Dublino: pagina rifatta, viva e su git.**
+
+- **15:51.** «Mi chiedo se Ironhaven oggi può essere più utile e fatta un po' meglio.» Sulla prima prova (16:19): «Che schifo di UI. Bella l'idea di creare la sezione per Ratiba. Ma gialla?? Non ha stile.» Lo stile da seguire è quello dell'Atlante di Ironhaven che gli ha fatto ChatGPT: i suoi dipinti, notte blu, cornici di rame, lettere d'oro. La sezione «Per Ratiba» resta.
+- **16:36.** «Serve un qualcosa che sia aggiornabile ad ogni turno calcolato, senza ricostruirlo da zero o costare troppi crediti. Quindi la base deve essere forte.» E: «forse è meglio che esista su git, così può essere consultato o modificato anche da ChatGPT […] una pagina html viva salvata su git.»
+- **16:39.** «Ma chi se ne frega se la vedono tutti»: la pagina non ha bisogno di restare segreta. Detto della pagina; il repo resta privato finché non dice altro.
+- **16:43, «Ok»** alla proposta di Claude: **pagina fissa su git, in `pagina/`, e accanto un file di dati, `pagina/dati.json`, che il giro riscrive a ogni turno** con `strumenti/pagina.py`. Si costruisce sul ramo `claude/ironhaven-oggi`; la pagina in uso e `main` cambiano solo col suo sì.
+- **16:44.** Davide chiede anche a ChatGPT una prova di pagina viva, per vedere che idee gli dà.
+
 ## Vasca dello zinco sospesa
 
 **Davide, 28 dicembre 2026, 02:07-02:11 di Dublino.** «Strumento ad ago aspetta me?»; «non ne abbiamo già fatti?»; «Lo usiamo lo zinco?»; «Velocizzerebbe?»; alla proposta di Claude: «Ok».
