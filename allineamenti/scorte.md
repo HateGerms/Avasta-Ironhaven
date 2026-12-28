@@ -2,7 +2,7 @@
 
 [Progetti](progetti.md) · [Stato](../stato.md) · [Inventario completo](inventario.md)
 
-Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Il grezzo non si conta più (Davide, [28 dicembre](decisioni.md#che-cosa-si-conta-i-materiali-pronti)): per minerale, crosta e steli si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «ignoto». Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto.
+Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «ignoto». Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto.
 
 ## Scorte
 

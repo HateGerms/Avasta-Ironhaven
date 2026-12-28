@@ -424,9 +424,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 **Davide, 28 dicembre 2026, 15:19-15:24 di Dublino.** «Abbiamo questo sistema che dichiariamo quanto abbiamo tutte le volte. […] se invece di dichiarare tutto così dichiarassimo solo i prodotti finali rilevanti?» Poi: «Se faccio i mattoni, i mattoni sono quello che costruisce tante cose. Quindi ha senso contarli. Per i minerali, contano quanti lingotti ho in magazzino». Alla proposta di farne una regola dall'Evening: «Certo».
 
-- **Si contano a voce** i materiali pronti, quelli che stanno in magazzino e servono a costruire: mattoni, lingotti, lamiere, barre, filo, cuoio finito, tela, vasi cotti, soda e acido forti. E i prodotti finiti: canne, cartucce, motori, macchine.
-- **Non si contano** il grezzo e i passaggi in mezzo: carichi di minerale, crosta, soda diluita, pezzi ad asciugare che si ricontano da cotti, fasci di steli. Il rame si conta in lingotti, non in carichi di malachite.
-- Il numero si dice una volta, quando il materiale è pronto. I totali li dà Kacia al Pre-dawn, che dice anche cosa sta finendo, grezzo compreso, senza numeri.
+**Regola generale** (Davide, 15:27: «puoi mettere questa regola generale?»). **A voce si conta solo ciò che è pronto: si prende dal magazzino e si usa così com'è, per costruire altro o come prodotto finito. Ciò che va ancora lavorato non si conta.** Vale per qualsiasi materiale e per qualsiasi progetto, anche nuovo.
+
+- **La domanda da farsi**: si può prendere dal magazzino e usare così com'è? Se sì si conta, se no no.
+- **Esempi, non un elenco chiuso.** Sì: mattoni cotti, lingotti, lamiere, filo, cuoio finito, vasi cotti, soda e acido forti, canne, motori. No: carichi di minerale, crosta, soda diluita, fasci di steli, pezzi ancora ad asciugare.
+- Il numero si dice una volta, quando la cosa è pronta. I totali li dà Kacia al Pre-dawn, che dice anche cosa sta finendo, grezzo compreso, senza numeri.
 - Lo spazio liberato nell'ordine va al lavoro.
 - Restano le eccezioni di sempre: un numero che decide il turno dopo, e una consegna a qualcuno.
 - Corretti sul sito gli Evening di Gromm e Drogath ([piano](../piani/2026-12-28_14.json)). Sostituisce, nei [mestieri](#mestieri-degli-abitanti) e nelle misure del 27 dicembre, «chi consegna un lotto o un carico dice quanti pezzi porta».
