@@ -55,6 +55,31 @@ class Pagina(unittest.TestCase):
         self.assertEqual(h.count('class="voce scorta"'), len(d["scorte"]))
         self.assertEqual(h.count('aria-selected="true"'), 1)
 
+    def test_ognuno_ha_la_sua_scheda_ed_e_sulla_mappa_o_fuori(self):
+        d = P.dati()
+        h, (figura, altrove) = P.pagina(d), P.mappa(d)
+        for n in P.ORDINE:
+            with self.subTest(chi=n):
+                self.assertEqual(h.count(f'id="scheda-{n}"'), 1)
+                self.assertEqual(figura.count(f'data-chi="{n}"') + sum(x.startswith(n + ",") for x in altrove), 1)
+
+    def test_chi_e_fuori_dalle_mura_si_legge_sotto_la_mappa(self):
+        d = P.dati()
+        d["lettura"]["Nyx"] = {**d["lettura"]["Nyx"], "luogo": "Box canyon, two hours north"}
+        self.assertIn("Fuori dalla mappa: Nyx, Box canyon, two hours north.", P.pagina(d))
+
+    def test_ogni_messaggio_da_mandare_si_copia(self):
+        d = P.dati()
+        pronti = [c for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
+        h = P.pagina(d)
+        self.assertEqual(h.count("data-copia="), len(pronti))
+        for c in pronti:
+            self.assertIn(P.e(P.piano_testo(c["testo"])), h)
+
+    def test_i_dipinti_ci_sono(self):
+        for f in re.findall(r'src="(arte/[^"]+)"', P.pagina(P.dati())):
+            self.assertTrue((P.QUI / f).is_file(), f)
+
     def test_dopo_la_midnight_arrivano_due_turni(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
         self.assertEqual([x for _, x in d["prossimi"]], ["2026-12-28_02", "2026-12-28_06"])

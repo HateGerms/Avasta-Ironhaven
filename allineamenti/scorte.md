@@ -39,7 +39,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Cinghiale gigante | Macellato: carne salata nella cella del Frozen Ember, ai ganci e sulle mensole; tendini appesi ad asciugare; grasso nel calderone del sego; pelle alla conceria. Pesi non detti | Vera, Afternoon del 28 | Viveri, pemmican, cuoio, tendini | Viveri e casa |
 | Fasci d'ibisco | 14 fasci di steli da 7 macchie, in Zone D; all'Evening del 28 Kacia li mette a macerare | Gromm a Kacia, Afternoon del 28 | Fibra di bast, filo, tela | Grezzo |
 | Legna secca | un carro del Brak pieno, accanto a dispensa e focolare | Gromm a Kacia, Noon del 28 | Focolare, cucina | Viveri e casa |
-| Mattoni refrattari crudi | 38 contati (18 al Noon, 20 all'Afternoon del 28) più il lotto del Morning, numero non detto, ad asciugare sulla terrazza | Durin, Noon e Afternoon del 28 | Cella dell'alluminio | Per costruire |
+| Mattoni refrattari crudi | 38 contati (18 al Noon, 20 all'Afternoon del 28) più il lotto del Morning, numero non detto, ad asciugare sulla terrazza | Durin, Noon e Afternoon del 28 | Cella dell'alluminio | Grezzo |
 | Montanti di lega alluminio-litio | 4 sul Brak II | Baldrik a Kacia, Noon del 28 | Sabot, quando Davide riapre | Per costruire |
 | Canne da 14,50 mm | 1 forata e provata col calibro a tampone, 1 forata a metà nella perforatrice | Iris a Durin, Afternoon del 28 | Rigatura | Armi e munizioni |
 | Pezzi della fonte | 2 cavi a trefoli isolati da 10 metri coi capicorda e 1 interruttore a coltello a due poli, sul banco di Varrik; quadro di comando, comando a distanza e strumento ad ago nello zaino di Aeryth | Varrik e Aeryth, Afternoon del 28 | Prima accensione della fonte | Per costruire |
