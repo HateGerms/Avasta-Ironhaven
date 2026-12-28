@@ -1,6 +1,12 @@
 {
- "titolo": "Ironhaven oggi",
- "slug": "360110c9-dce6-4d7c-819d-57f48af8f153",
- "url": "https://claude.ai/artifact/7fnPQqUDm8KRoejrtXvN1Q",
- "creata": "2026-12-28T02:06Z"
+ "titolo": "Atlas oggi",
+ "url": "https://hategerms.github.io/Avasta-Ironhaven/",
+ "dove": "GitHub Pages, ramo main; la pagina sta in docs/",
+ "dal": "2026-12-28T17:49Z",
+ "prima": {
+  "titolo": "Ironhaven oggi",
+  "slug": "360110c9-dce6-4d7c-819d-57f48af8f153",
+  "url": "https://claude.ai/artifact/7fnPQqUDm8KRoejrtXvN1Q",
+  "creata": "2026-12-28T02:06Z"
+ }
 }

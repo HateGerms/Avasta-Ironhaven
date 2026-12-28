@@ -389,6 +389,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Le prove le fanno Claude e ChatGPT, e Davide sceglie. Quella di Claude è «Atlas oggi» sul ramo `claude/ironhaven-oggi`.
 - **17:14, lo stile.** Davide manda la prova di ChatGPT e chiede: «possiamo fare qualcosa su questo stile?» «Atlas oggi» prende quello stile (chiaro, testata blu notte, righe coi conti, dettagli che si aprono toccando) e ci aggiunge macchine e Ratiba, che in quella prova mancavano. I testi restano quelli che il programma ricava dai file del giro, senza righe scritte a mano a ogni turno.
 - **17:33-17:41, dove sta.** «Metti quell'interruttore»; «se la tieni qui dentro a Claude che senso ha averla fatta su GitHub?»; «Fallo pubblico». **La pagina si apre da GitHub, come sito, e non più da dentro Claude**: sta nella cartella `docs/` di `main`, servita da GitHub Pages, e si aggiorna da sola quando il giro porta `docs/dati.json` su `main`. **Il repo diventa pubblico per decisione di Davide**; visibilità e Pages le accende lui dalle impostazioni del repo. Nuova pagina e nuovo programma sono su `main` da adesso ([come funziona](../operativa/pagina.md)).
+- **17:47-17:49.** Davide ha reso pubblico il repo e acceso il sito: «Atlas oggi» si apre da <https://hategerms.github.io/Avasta-Ironhaven/>.
 
 ## Vasca dello zinco sospesa
 
