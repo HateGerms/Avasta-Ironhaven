@@ -1323,8 +1323,8 @@
   }
  ],
  "macchine": {
-  "vive": 22,
-  "tutte": 29,
+  "vive": 24,
+  "tutte": 31,
   "voci": [
    {
     "nome": "Great power plant",
@@ -1527,6 +1527,20 @@
     "zona": "Banchi della terrazza",
     "stato": "viva",
     "dettaglio": "ancora 4 giorni",
+    "ratiba": ""
+   },
+   {
+    "nome": "Filatoio a motore",
+    "zona": "Zone D",
+    "stato": "viva",
+    "dettaglio": "ancora 5 giorni",
+    "ratiba": ""
+   },
+   {
+    "nome": "Centralino del telefono",
+    "zona": "Upper forge terrace",
+    "stato": "viva",
+    "dettaglio": "ancora 5 giorni",
     "ratiba": ""
    }
   ]

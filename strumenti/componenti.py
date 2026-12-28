@@ -14,7 +14,7 @@ CATALOGO = "allineamenti/componenti.csv"
 DIARIO = "allineamenti/componenti.jsonl"
 VISTA = "allineamenti/componenti.md"
 CAMPI = ("id", "chi", "gruppo", "nome")
-PER_SERA = {"Baldrik": 3, "Varrik": 1}  # due o tre per sera a Baldrik, senza elenchi; il Volt a Varrik
+PER_SERA = {"Baldrik": 3, "Varrik": 1}  # due o tre per sera a Baldrik, senza elenchi; uno a Varrik quando il Volt è suo
 USCITI = ("Gundren",)  # componenti passati ad altri: restano nel catalogo ma fuori dalla rotazione
 TURNO = re.compile(r"^\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)$")
 # Nei blocchi passano solo lettere, numeri, spazi e . , ' ! ?: il trattino e le parentesi del Gear vanno tolti.
@@ -118,6 +118,8 @@ def _cella(s):
 
 def vista(cat, eventi):
     st = stato(cat, eventi)
+    con_pezzi = [chi for chi in PER_SERA if prossimi(cat, eventi, chi)]  # chi non ha componenti non compare
+    del_volt = next((r["chi"] for r in cat if r["id"] == "volt"), None)
     righe = [
         "# Componenti alieni da lucidare ed esaminare",
         "",
@@ -126,13 +128,14 @@ def vista(cat, eventi):
         "**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, "
         "Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik "
         "capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da "
-        "`python3 strumenti/componenti.py`: non modificarla a mano.",
+        "`python3 strumenti/componenti.py`: non modificarla a mano."
+        + (f" Il Volt lo esamina chi lo ha nel Gear: ora {del_volt}, fra i suoi componenti." if del_volt else ""),
         "",
         "**Prossimo Pre-dawn** · " + " · ".join(
-            f"{chi}: " + "; ".join(f"«{r['nome']}»" for r in prossimi(cat, eventi, chi)) for chi in PER_SERA),
+            f"{chi}: " + "; ".join(f"«{r['nome']}»" for r in prossimi(cat, eventi, chi)) for chi in con_pezzi),
         "",
         "**Nei blocchi** · " + " · ".join(
-            f"{chi}: " + "; ".join(nel_blocco(r) for r in prossimi(cat, eventi, chi)) for chi in PER_SERA),
+            f"{chi}: " + "; ".join(nel_blocco(r) for r in prossimi(cat, eventi, chi)) for chi in con_pezzi),
         "",
         "| Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |",
         "|---|---|---|---|---|",
@@ -175,7 +178,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     evento = json.loads(a.evento.read_text(encoding="utf-8")) if a.evento else None
     for chi, nomi in aggiorna(RADICE, evento, a.controlla).items():
-        print(f"{chi}: " + "; ".join(nomi))
+        if nomi:
+            print(f"{chi}: " + "; ".join(nomi))
 
 
 if __name__ == "__main__":

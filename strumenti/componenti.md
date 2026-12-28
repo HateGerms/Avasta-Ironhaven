@@ -2,12 +2,12 @@
 
 [Pagina dei componenti](../allineamenti/componenti.md) · [Catalogo](../allineamenti/componenti.csv) · [Diario](../allineamenti/componenti.jsonl) · [Attese](../attese.md)
 
-**Davide, 26 dicembre 2026.** 18:51: prima di dormire Baldrik lucida e analizza i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. 19:37: una piccola lista, come quella della manutenzione di Aron, per tenere traccia. Lo scopo è che il narratore non dimentichi i pezzi alieni.
+**Davide, 26 dicembre 2026.** 18:51: prima di dormire Baldrik lucida e analizza i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. 19:37: una piccola lista, come quella della manutenzione di Aron, per tenere traccia. Lo scopo è che il narratore non dimentichi i pezzi alieni. Dal Pre-dawn del 28 dicembre il Volt è di Baldrik ed entra fra i suoi componenti: il programma lo prende dal catalogo.
 
 ## Al giro della Midnight
 
-1. Dalla radice eseguire `python3 strumenti/componenti.py`. Stampa i tre componenti di Baldrik da più tempo non esaminati, prima quelli mai esaminati, e il Volt per Varrik, già nella forma che i blocchi accettano: senza trattini né parentesi, e il Volt col suo nome della direttiva. Se i nomi sono lunghi bastano due componenti.
-2. Nel blocco del sonno del Pre-dawn di Baldrik mettere una riga prima di dormire: lucidare ed esaminare quei componenti, col nome della scheda, e scrivere nell'Alien Machine Handbook ciò che capisce. Per Varrik la stessa cosa col Volt, «the Volt, your portable alien power plant», nominandone i pezzi alieni. Niente elenchi lunghi: la riga non deve togliere spazio al resto del blocco.
+1. Dalla radice eseguire `python3 strumenti/componenti.py`. Stampa i tre componenti di Baldrik da più tempo non esaminati, prima quelli mai esaminati, col Volt fra questi per chi lo ha nel Gear, già nella forma che i blocchi accettano: senza trattini né parentesi, e il Volt col suo nome della direttiva. Se i nomi sono lunghi bastano due componenti.
+2. Nel blocco del sonno del Pre-dawn di Baldrik mettere una riga prima di dormire: lucidare ed esaminare quei componenti, col nome della scheda, e scrivere nell'Alien Machine Handbook ciò che capisce. Quando tocca al Volt, va col suo nome, «the Volt, your portable alien power plant», nominandone i pezzi alieni. Niente elenchi lunghi: la riga non deve togliere spazio al resto del blocco.
 
 ## Dopo i resoconti del Pre-dawn
 

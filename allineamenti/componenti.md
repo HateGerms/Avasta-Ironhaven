@@ -2,11 +2,11 @@
 
 [Attese](../attese.md) · [Procedura](../strumenti/componenti.md) · [Catalogo](componenti.csv) · [Diario](componenti.jsonl)
 
-**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano.
+**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano. Il Volt lo esamina chi lo ha nel Gear: ora Baldrik, fra i suoi componenti.
 
-**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «cylindrical tantalum-jacketed capacitor capsules»; «four small, heavy cylindrical motors» · Varrik: 
+**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «cylindrical tantalum-jacketed capacitor capsules»; «four small, heavy cylindrical motors»
 
-**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; cylindrical tantalum jacketed capacitor capsules; four small, heavy cylindrical motors · Varrik: 
+**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; cylindrical tantalum jacketed capacitor capsules; four small, heavy cylindrical motors
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|

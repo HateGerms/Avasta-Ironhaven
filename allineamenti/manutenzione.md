@@ -2,19 +2,20 @@
 
 **Aggiornato al [28/12/26 · 18](../registri/2026-12-28_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**12 postazioni** · 31 macchinari registrati. 21 in rotazione, 10 con vincoli. Macchinari verificati da Aron con riscontro documentato · **14**.
+**14 postazioni** · 33 macchinari registrati. 23 in rotazione, 10 con vincoli. Macchinari verificati da Aron con riscontro documentato · **14**.
 
 **Lo scopo è far ammettere al narratore che le macchine esistono** (Davide, 28 dicembre 2026). Una macchina che il narratore nomina, in qualunque cronaca, vale come controllata. Dopo 5 giorni senza una menzione torna fra quelle da far nominare.
 
 ## Confermate dal narratore
 
-Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi 5 giorni, da chiunque venga. **22 su 29 confermate.** Fuori conto i progetti sospesi.
+Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi 5 giorni, da chiunque venga. **24 su 31 confermate.** Fuori conto i progetti sospesi.
 
 - **Energia** · 2 su 4 · da far nominare: Magma power plant, Mark II Cavern Dynamo (assenza segnalata)
 - **Fonderia** · 5 su 6 · da far nominare: Motorized trip hammer (assenza segnalata)
 - **Pendio est** · 0 su 4 · da far nominare: Storta di ferro del carbone, Great Magma Furnace, Stamp mill, Eastern brick kiln
-- **Upper forge terrace** · 14 su 14
+- **Upper forge terrace** · 15 su 15
 - **Banchi della terrazza** · 1 su 1
+- **Zone D** · 1 su 1
 
 ## Scadenze
 
@@ -22,7 +23,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · Stamp mill (fuori casa) · ultima menzione ignota; Magma power plant (fuori casa) · 23/11; Eastern brick kiln (fuori casa) · 22/12; Great Magma Furnace (fuori casa) · 27/12; Storta di ferro del carbone (fuori casa) · 28/12
 - **Scadono domani, 29/12** · nessuna
-- **Poi** · Cooling beds · 31/12; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Great power plant (fuori casa) · 02/01; Forno da ceramica elettrico · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Mechanical rifling bench · 02/01; Tornio a vite madre · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01
+- **Poi** · Cooling beds · 31/12; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Great power plant (fuori casa) · 02/01; Centralino del telefono · 02/01; Forno da ceramica elettrico · 02/01; Filatoio a motore · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Mechanical rifling bench · 02/01; Tornio a vite madre · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01
 
 **Proposta per Aron** · Pendio est · Stamp mill, Eastern brick kiln, Great Magma Furnace. Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte. Sono fuori casa: Aron ci va da solo, senza scorta.
 
@@ -185,6 +186,22 @@ Banchi della terrazza
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Automa MK.1](../fonti/05.md#L83) · automa | 13/12/26 | — | Vincolo | Sospeso | Equilibrio irrisolto, progetto fermo |
+
+### Angolo tessile
+
+Zone D
+
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
+|---|---|---|---|---|---|
+| [Filatoio a motore](../registri/2026-12-27_06.md) · filatoio | [28/12/26 · 06](../registri/2026-12-28_06.md) | — | 02/01/27 | Aron | Angolo tessile di Zone D, col decimo motore. Il narratore lo chiama motorized spinning wheel |
+
+### Telefono
+
+Upper forge terrace
+
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
+|---|---|---|---|---|---|
+| [Centralino del telefono](../registri/2026-12-27_14.md) ★ · centralino | [28/12/26 · 18](../registri/2026-12-28_18.md) | — | 02/01/27 | Aron | Sei stazioni, sulla parete accanto al tubo acustico. Il narratore lo chiama six-station rotary selector switchboard |
 
 ★ Macchinario prioritario.
 
