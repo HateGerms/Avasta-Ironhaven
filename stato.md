@@ -1,14 +1,14 @@
 # Ironhaven · Stato vivo
 
-**Ultimo turno verificato** · 2026-12-27_22 · Midnight del 27 dicembre 2026 · Atlas
+**Ultimo turno verificato** · 2026-12-28_02 · Pre-dawn del 28 dicembre 2026 · Atlas
 
-[Registro](registri/2026-12-27_22.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
+[Registro](registri/2026-12-28_02.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Attese](attese.md) · [Decisioni](allineamenti/decisioni.md) · [Gestore](operativa/gestore.md)
 
 Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://github.com/HateGerms/Avasta-Ironhaven/blob/ac9b4da/stato.md) resta nella cronologia.
 
 **Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
 
-**Prossimo turno** · Pre-dawn del 28 alle 02:00 di Dublino, poi Morning alle 06:00. [Ordini](piani/2026-12-27_22.json) di tutti e due scritti e riletti dal server verso le 22:45. Al giro delle 02:35 si guarda se il Volt è passato a Baldrik: il suo Morning ci conta.
+**Prossimo turno** · Morning del 28 alle 06:00 di Dublino, ordini sul sito e riletti dal server. Al giro delle 06:35 si scrive il Noon: caccia grossa di Nyx e Gromm con la legna, Nymeris chiede ad Arzazi dove ha preso la fibra, Aeryth comincia lo strumento ad ago per la fonte.
 
 ## Posizioni
 

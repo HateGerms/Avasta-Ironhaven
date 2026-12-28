@@ -8,18 +8,18 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 
 | Voce | Quanto | Fonte | Per cosa |
 |---|---|---|---|
-| Polvere nera | 12 libbre in vasi sigillati nel magazine vault; vasi della vecchia riserva, totale ignoto | Nymeris, Midnight del 27 | Munizioni |
+| Polvere nera | 12 libbre in vasi (2 portati da Aeryth al banco di caricamento), più circa 1 libbra grossa e riserve nel vault | Kacia a Nymeris, Pre-dawn del 28 | Munizioni |
 | Miscela d'innesco | 28 once, umida, in bacinella coperta al laboratorio | Nymeris a Kacia, Midnight del 27 | Inneschi |
-| Inneschi di rame caricati | 167 nella nicchia calda | Nymeris, Evening del 27 | Prime cartucce |
+| Inneschi di rame caricati | 167, duri e asciutti, sul banco di caricamento | Julia, Pre-dawn del 28 | Prime cartucce |
 | Coppette d'innesco d'ottone con incudinetta | 64, nella scatola di Iris | Iris, Midnight del 27 | Cartucce |
-| Penetratori di tungsteno | 36 nella cassa imbottita di Iris, da ricontare al Pre-dawn del 28 | [archivio](../fonti/07.md), 22 dicembre | Cartucce |
+| Penetratori di tungsteno | 36 nella cassa imbottita, sul banco di caricamento | Iris a Baldrik, Pre-dawn del 28 | Cartucce |
 | Salnitro raffinato | 38 libbre macinate nel magazine vault; due lotti sigillati sullo scaffale del laboratorio, peso ignoto; circa metà delle 130 libbre nuove in bacinelle coperte | Nymeris a Kacia, Morning del 27 | Polvere |
 | Crosta di salnitro grezza | 3 sacchi, circa 95 libbre, al laboratorio | Gromm, Midnight del 27 | Salnitro |
 | Zolfo | pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 27; inventario | Polvere, inneschi |
 | Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
 | Potassa | usata per il clorato all'Evening del 27; resto ignoto | Nymeris | Inneschi |
 | Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 | Antisettico, inneschi |
-| Sabot armor piercing | 69 approvati, più 4 fuori misura nella scatola del banco | Iris a Baldrik e Gear, Noon del 27 | Munizioni |
+| Sabot armor piercing | 69 sul banco di caricamento, più 4 fuori misura nella scatola del banco | Iris, Pre-dawn del 28 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
 | Cartucce armor piercing pronte | Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4 | Gear, 26 dicembre | Difesa |
 | Vasi col coperchio vuoti | 7 crudi sulla rastrelliera in Zone D; le giare di Julia cotte dal Pre-dawn, da scaricare al Noon | Vera a Kacia, Morning del 27 | Salnitro, antisettico, polvere |
@@ -70,3 +70,5 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 **Evening del 27** · Polvere nera: 12 libbre in vasi sigillati ed etichettati, alla Midnight nel magazine vault. Clorato di potassio: 16 once. Coppette d'ottone con incudinetta: 60. Crosta di salnitro: 3 sacchi, circa 95 libbre, alle pozze. Filo di bast: 6 matasse di Vera. Motori: 11 finiti (l'ottavo ora sulla deep hole barrel boring rig). Linea isolata: 72 metri nuovi, 19 avanzati; stazioni del telefono che rispondono: sala di Kacia, laboratorio, cancello. Lingotti di rame: 20 in più (34 in tutto prima del filo). Rame: un carico pronto alla vena.
 
 **Midnight del 27** · Ferro nativo: 4 carichi portati al big arc furnace, 3 nuovi scavati da Drogath, 1 già alla baia. Due barre d'acciaio da forare e 14 lamierini di Durin. Polvere: le 12 libbre nel magazine vault.
+
+**Pre-dawn del 28** · Rapporto di Kacia a Nymeris: polvere 12 libbre in vasi più circa 1 libbra grossa; salnitro raffinato circa 26 libbre, 3 sacchi di crosta; zolfo macinato finito, grezzo e pani in Zone D; vasi col coperchio 8 cotti, 43 crudi, 16 in forno; pelli salate (Megalania, capra, cinghiale gigante) e 6 salate più 4 conciate alla conceria; 66 bende nuove di Vera; viveri per 12-14 giorni. Stanno finendo cuoio e pelli finite, vasi cotti, legna stagionata, tendini, zolfo macinato e carbone. Tela di bast: 7 braccia di Nyx. Ferro nativo: 2 carichi alla baia di carico. Coppette d'ottone: 64 sul banco di Nymeris.

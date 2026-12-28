@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [27/12/26 · 22](../registri/2026-12-27_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [28/12/26 · 02](../registri/2026-12-28_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **8**.
 
@@ -22,7 +22,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · Stamp mill (fuori casa) · ultima menzione ignota; Motorized trip hammer · ultima menzione ignota; Seconda turbina · 16/11; Magma power plant (fuori casa) · 23/11; Mark II Cavern Dynamo · 12/12; Eastern brick kiln (fuori casa) · 22/12; Great Magma Furnace (fuori casa) · 27/12; Trapano a colonna · 27/12; Motorized crank press · 28/12; Storta di ferro del carbone (fuori casa) · 28/12; Screw press · 28/12
 - **Scadono domani, 29/12** · Gantry crane
-- **Poi** · Cooling beds · 31/12; Motorized grinding stand · 31/12; Storta dello zinco · 31/12; Horizontal boring machine · 01/01; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Great power plant (fuori casa) · 01/01; Forno da ceramica elettrico · 01/01; Bench shear · 01/01; Milling machine · 01/01; Older DC motor driven automated rolling mill · 01/01; Deep hole barrel boring rig · 01/01; Mechanical rifling bench · 01/01; Stazione di ricarica e prova · 01/01; Tornio a vite madre · 01/01; Wire drawing bench · 01/01
+- **Poi** · Cooling beds · 31/12; Motorized grinding stand · 31/12; Storta dello zinco · 31/12; Horizontal boring machine · 01/01; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Great power plant (fuori casa) · 01/01; Bench shear · 01/01; Milling machine · 01/01; Older DC motor driven automated rolling mill · 01/01; Mechanical rifling bench · 01/01; Stazione di ricarica e prova · 01/01; Tornio a vite madre · 01/01; Forno da ceramica elettrico · 02/01; Deep hole barrel boring rig · 02/01; Wire drawing bench · 02/01
 
 **Proposta per Aron** · Fonderia · Motorized trip hammer. Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte.
 
@@ -101,7 +101,7 @@ Fonderia
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [27/12/26 · 22](../registri/2026-12-27_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 31/12/26 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [27/12/26 · 10](../registri/2026-12-27_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [28/12/26 · 02](../registri/2026-12-28_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 02/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
 
 ### Sollevamento sulla terrazza
 
@@ -120,7 +120,7 @@ Fonderia, Upper forge terrace
 |---|---|---|---|---|---|
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | ignota | Affiancato | Upper forge terrace |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 01/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 01/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [28/12/26 · 02](../registri/2026-12-28_02.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 02/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 28/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
 | [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 28/12/26 | Affiancato | Julia alla pressa a vite, Morning del 23 |
@@ -132,7 +132,7 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Pompa del vuoto](../fonti/05.md#L82) · vuoto | ? | — | Vincolo | Sospeso | Tenuta da verificare |
-| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Verifica | Baldrik alla Midnight del 27: linea d'olio a caduta con serbatoio e rubinetto, due boccole guida da 14,50 mm nei sostegni; barra lunga tornita da Iris. Mancano testa di taglio, allineamento e una barra da forare |
+| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [28/12/26 · 02](../registri/2026-12-28_02.md) | — | 02/01/27 | Verifica | Baldrik alla Midnight del 27: linea d'olio a caduta con serbatoio e rubinetto, due boccole guida da 14,50 mm nei sostegni; barra lunga tornita da Iris. Mancano testa di taglio, allineamento e una barra da forare |
 | [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 01/01/27 | Specialista | Spazzolato e oliato |
 | [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Specialista | Rimesso dov'era da Ratiba il 27 dicembre (Davide, 21:17) |
 

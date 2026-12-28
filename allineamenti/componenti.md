@@ -4,14 +4,13 @@
 
 **Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano.
 
-**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «heavy cylindrical power-routing component packed with layered circuitry»; «cylindrical tantalum-jacketed capacitor capsules» · Varrik: «VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp)»
+**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «cylindrical tantalum-jacketed capacitor capsules»; «four small, heavy cylindrical motors» · Varrik: 
 
-**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; heavy cylindrical power routing component packed with layered circuitry; cylindrical tantalum jacketed capacitor capsules · Varrik: the Volt, your portable alien power plant, with its sealed alien power cell block, power distribution control unit and stabilizer control unit
+**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; cylindrical tantalum jacketed capacitor capsules; four small, heavy cylindrical motors · Varrik: 
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
 | heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks | Baldrik | Energia | mai | — |
-| heavy cylindrical power-routing component packed with layered circuitry | Baldrik | Energia | mai | — |
 | cylindrical tantalum-jacketed capacitor capsules | Baldrik | Energia | mai | — |
 | four small, heavy cylindrical motors | Baldrik | Motori | mai | — |
 | three small cylindrical motor-regulator units | Baldrik | Motori | mai | — |
@@ -55,6 +54,7 @@
 | short Niobium conduit lengths | Baldrik | Cavi | mai | — |
 | smooth sealed cylindrical alien component | Baldrik | Altro | mai | — |
 | two active rectangular alien power-cell blocks | Baldrik | Energia | 2026-12-27_02 | lucidate coi terminali, fredde al tatto da scollegate, riposte nello zaino |
-| VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp) | Varrik | Volt | 2026-12-27_02 | lucidato, tre parti nominate a voce, freddo da spento, riposto nello zaino |
+| heavy cylindrical power-routing component packed with layered circuitry | Baldrik | Energia | 2026-12-28_02 | lucidato ed esaminato da Baldrik: involucro, geometria dei contatti e circuiti visibili, sigillo non forzato; annotato nell'Alien Machine Handbook |
+| VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp) | Baldrik | Volt | 2026-12-28_02 | lucidato da Varrik accanto a Baldrik, tre parti nominate a voce, consegnato a Baldrik che lo ripone nello zaino |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Gundren | Energia | mai | — |
 | one recharged rectangular, sealed power-cell block | Gundren | Energia | 2026-12-27_02 | lucidata coi terminali, fredda al tatto da scollegata, riposta nello zaino |
