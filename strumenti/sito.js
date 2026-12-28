@@ -6,6 +6,7 @@
 //   await window.__scrivi('Durin', testo)          scrive la prima casella vuota e la rilegge
 //   await window.__scrivi2('Durin', testo)         scrive la seconda casella vuota (Morning, dopo la Midnight)
 //   await window.__correggi('Durin', vecchio, nuovo)  cambia una prima casella già scritta
+//   await window.__correggi2('Durin', vecchio, nuovo) cambia una seconda casella già scritta
 //   await window.__server('Durin')                 rilegge le caselle dal server
 //
 // Il Gear si prende solo da __L: l'HTML scaricato con fetch lo dà incompleto.
@@ -133,6 +134,29 @@ window.__correggi = async (nome, vecchio, testo) => {
   sv.click();
   let letto = null;
   for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 300)); const as = asideH(); if (!as) continue; const e2 = as.querySelector(`button[aria-label="${PRIMA}"]`); if (e2 && !as.querySelector('textarea')) { letto = e2.innerText.trim(); break; } }
+  return {nome, ok: letto === testo, len: (letto || '').length};
+};
+
+// Cambia la seconda casella già scritta, solo se il testo attuale è quello atteso.
+window.__correggi2 = async (nome, vecchio, testo) => {
+  await window.__vai(window.__IDS[nome]);
+  const aside = asideH();
+  if (!aside || aside.querySelector('h1').innerText.trim().split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
+  const ed = aside.querySelector(`button[aria-label="${SECONDA}"]`);
+  if (!ed) return {nome, errore: 'nessuna seconda casella da modificare'};
+  if (ed.innerText.trim() !== vecchio) return {nome, errore: 'testo attuale diverso', attuale: ed.innerText.trim().slice(0, 80)};
+  ed.click();
+  let ta; for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
+  if (!ta) return {nome, errore: 'textarea assente'};
+  if (ta.value.trim() !== vecchio) return {nome, errore: 'la textarea non mostra la seconda casella', mostra: ta.value.slice(0, 60)};
+  Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, testo);
+  ta.dispatchEvent(new Event('input', {bubbles: true}));
+  await new Promise(r => setTimeout(r, 300));
+  const sv = [...aside.querySelectorAll('button')].find(b => b.innerText.trim() === 'Save');
+  if (!sv) return {nome, errore: 'Save assente'};
+  sv.click();
+  let letto = null;
+  for (let i = 0; i < 30; i++) { await new Promise(r => setTimeout(r, 300)); const as = asideH(); if (!as) continue; const e2 = as.querySelector(`button[aria-label="${SECONDA}"]`); if (e2 && !as.querySelector('textarea')) { letto = e2.innerText.trim(); break; } }
   return {nome, ok: letto === testo, len: (letto || '').length};
 };
 
