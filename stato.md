@@ -8,7 +8,7 @@ Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://gi
 
 **Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
 
-**Prossimo turno** · Morning del 28 alle 06:00 di Dublino, ordini sul sito e riletti dal server. Al giro delle 06:35 si scrive il Noon: caccia grossa di Nyx e Gromm con la legna, Nymeris chiede ad Arzazi dove ha preso la fibra, Aeryth comincia lo strumento ad ago per la fonte, Julia fa la soda caustica, Drogath e Durin cercano il minerale di litio per la lega dei sabot ([testi approvati](piani/2026-12-28_06.approvati.json)).
+**Prossimo turno** · Morning del 28 alle 06:00 di Dublino, ordini sul sito e riletti dal server. Al giro delle 06:35 si scrive il Noon: caccia grossa di Nyx e Gromm con la legna, Nymeris chiede ad Arzazi dove ha preso la fibra, Aeryth comincia lo strumento ad ago per la fonte; chi è libero comincia le attrezzature che mancano per la lega alluminio-litio ([progetto](allineamenti/progetti.md)).
 
 ## Posizioni
 
