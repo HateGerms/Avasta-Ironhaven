@@ -342,7 +342,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 28 dicembre 2026, 00:21-00:22 di Dublino.** «Prendiamone ancora»; a Wild Shore, Dire Jungle o domanda ad Arzazi: «No, cerchiamola e andiamo a prenderla vicino casa».
 
 - Si cerca l'ibisco selvatico, o un'altra pianta da fibra di corteccia, **dentro Volcanic Mouth, vicino alle mura**. Niente viaggi in altre regioni.
-- **00:23.** «Anzi hai ragione, chiediamo ad Arzazi.» **Prima al Noon del 28** Nymeris, che lo ha al laboratorio, chiede ad Arzazi dove ha preso la fibra di corteccia portata a Kacia il 24 e se ne cresce ancora, e se lo fa dire a voce.
+- **00:23.** «Anzi hai ragione, chiediamo ad Arzazi.» **Prima al Noon del 28** Nymeris, che lo ha al laboratorio, chiede ad Arzazi dove ha preso la fibra di corteccia portata a Kacia il 24, e se lo fa dire a voce. **00:24:** «Non chiedere se ce n'è ancora»: solo il posto.
 - **Poi all'Afternoon del 28**, dopo la caccia grossa del Noon, se il posto è vicino alle mura in Volcanic Mouth: Nyx e Gromm ci vanno; se Arzazi non lo sa, Nyx la cerca vicino alle mura; se è lontano, si torna da Davide. Gli stessi della caccia, gli stessi della caccia ([«Troppi»](#caccia-grossa-del-28)). Nyx cerca col fiuto, Mist Stone accesa fuori; Gromm taglia gli steli e li porta col Brak a Kacia, che li mette a macerare per la fibra. Se non trovano niente, Nyx dice a Kacia dove ha cercato, e si torna da Davide.
 - Si sa: l'ibisco è sicuro a Wild Shore (tre regioni), solo ipotesi nella Dire Jungle; il 19 dicembre Kacia diceva la fibra finita, il 24 Arzazi ne ha portata altra da un posto ignoto.
 
