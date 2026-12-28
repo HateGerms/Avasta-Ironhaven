@@ -385,3 +385,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Strumento per la fonte.** Claude aveva scritto che per le letture alle prove della fonte bastava uno di questi. Davide, 02:14: «No costruiamone uno.» Si costruisce uno strumento ad ago nuovo per le prove della fonte del Brak II: Aeryth, al Noon del 28, finito prima della prima accensione.
 - Il **maglio con la Repeated Motion Stone** e il **primo drone** sono proposte di Claude del 26 dicembre non scelte: restano idee, non aspettano una risposta. La missione nella Dire Jungle resta una scelta di Davide, senza domande aperte.
 - La sezione «In attesa di Davide» di `stato.md` tiene solo le domande davvero aperte: da oggi è vuota.
+
+## Trecento colpi coi materiali ideali
+
+**Davide, 28 dicembre 2026, 02:24-02:32 di Dublino.** Sugli inneschi: «meglio ottone o rame per i sabot?», poi «*ottone». Alla proposta di cambiare subito il Morning di Julia: «No. Aspetta.» Poi: «Dobbiamo arrivare a 300 sabot completi con i penetratori e tutto. Dei materiali ideali.»
+
+- **Obiettivo nuovo della linea delle munizioni: 300 colpi completi**, ognuno col materiale migliore per il suo pezzo. Claude lo legge come 300 cartucce finite (sabot, penetratore, bossolo, innesco, polvere).
+- Stato alla Midnight del 27: 69 sabot di lega alluminio-litio (Gear di Iris), 36 penetratori d'acciaio al tungsteno temprato (22 dicembre), 64 bossoli d'ottone, 64 coppette d'innesco d'ottone con incudinetta da caricare, 167 inneschi di rame caricati il 23.
+- Errore di Claude annotato: le 64 coppette d'ottone furono ordinate a Iris il 27 senza aver trovato i 167 inneschi di rame già pronti. Con «materiali ideali» l'innesco giusto resta quello d'ottone; quelli di rame sono riserva.
+- Da decidere con Davide: materiale dei penetratori (oggi acciaio al tungsteno; più denso sarebbe una lega di tungsteno o il carburo col cobalto, lavorazione nuova), polvere (oggi nera), quante cartucce di prova montare coi pezzi vecchi.

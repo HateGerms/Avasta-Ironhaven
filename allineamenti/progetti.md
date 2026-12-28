@@ -10,7 +10,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 ## 1. Munizioni armor piercing
 
-**Obiettivo** · Cartucce armor piercing complete e contate, e una riserva di polvere che si rifà ogni giorno. **Priorità di Davide**, 25 dicembre.
+**Obiettivo** · **300 colpi completi**, sabot con penetratore e tutto il resto, **dei materiali ideali** ([Davide, 28 dicembre 02:32](decisioni.md#trecento-colpi-coi-materiali-ideali)), e una riserva di polvere che si rifà ogni giorno. **Priorità di Davide**, 25 dicembre. Al 28 dicembre: 69 sabot, 36 penetratori d'acciaio al tungsteno, 64 bossoli d'ottone, 64 coppette d'ottone da caricare, 167 inneschi di rame.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
