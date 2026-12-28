@@ -167,4 +167,18 @@ window.__server = async (nome) => {
   const bt = l => { const b = d.querySelector(`button[aria-label="${l}"]`); return b ? b.textContent.trim() : null; };
   return {nome, prima: bt(PRIMA), seconda: bt(SECONDA)};
 };
+
+// Impronta di un testo, uguale a gear.hh in Python: serve a confrontare pagina e file senza copiare il testo.
+window.__hh = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (Math.imul(h, 31) + s.charCodeAt(i)) >>> 0; return h; };
+const PUL = s => s.split(/\s+/).filter(Boolean).join(' ');
+
+// Legge tutti e undici in background in window.__R; si guarda window.__Rfine finché è true.
+window.__leggiTutti = () => {
+  window.__R = {}; window.__Rfine = false; window.__Rerr = null;
+  (async () => { try { for (const n of Object.keys(window.__IDS)) window.__R[n] = await window.__L(n); } catch (e) { window.__Rerr = String(e); } window.__Rfine = true; })();
+  return 'avviato';
+};
+
+// Per ciascuno: [voci, impronta delle impronte in ordine, impronta delle impronte ordinate, impronta della prima casella].
+window.__impronte = () => { const o = {}; for (const n of Object.keys(window.__R)) { const s = window.__R[n]; const hv = s.voci.map(v => window.__hh(PUL(v))); o[n] = [hv.length, window.__hh(hv.join(',')), window.__hh(hv.slice().sort((a, b) => a - b).join(',')), window.__hh(s.prima || '')]; } return JSON.stringify(o); };
 })();

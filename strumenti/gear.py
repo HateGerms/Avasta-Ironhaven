@@ -57,3 +57,25 @@ def salva(turno, letture):
 def carica(turno):
     f = RADICE / "letture" / f"{turno}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def hh(s):
+    """Impronta di un testo, uguale a window.__hh di sito.js (unità UTF-16, moltiplicatore 31, 32 bit)."""
+    h = 0
+    for ch in s:
+        o = ord(ch)
+        unita = (0xD800 + ((o - 0x10000) >> 10), 0xDC00 + ((o - 0x10000) & 0x3FF)) if o > 0xFFFF else (o,)
+        for u in unita:
+            h = (h * 31 + u) & 0xFFFFFFFF
+    return h
+
+
+def impronte(letture, testi_prima=None):
+    """Come window.__impronte: [voci, impronta in ordine, impronta ordinata, impronta della prima casella]."""
+    out = {}
+    for n, s in letture.items():
+        hv = [hh(v) for v in pulisci(s.get("voci") or [])]
+        prima = (testi_prima or {}).get(n, s.get("prima") or "")
+        out[n] = [len(hv), hh(",".join(map(str, hv))), hh(",".join(map(str, sorted(hv)))), hh(prima or "")]
+    return out
+
