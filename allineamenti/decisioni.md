@@ -337,3 +337,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **00:16.** «E visto che ci sono prendono legna.» Al ritorno Gromm taglia legna secca caduta con la sua heavy iron axe e la carica sul Brak con la preda, quanta ci sta; Nyx col fiuto trova i tronchi asciutti. Prima la caccia, poi la legna.
 - Al Noon Drogath scava il rame senza spola, Gromm non c'è.
 
+## Fibra d'ibisco vicino casa
+
+**Davide, 28 dicembre 2026, 00:21-00:22 di Dublino.** «Prendiamone ancora»; a Wild Shore, Dire Jungle o domanda ad Arzazi: «No, cerchiamola e andiamo a prenderla vicino casa».
+
+- Si cerca l'ibisco selvatico, o un'altra pianta da fibra di corteccia, **dentro Volcanic Mouth, vicino alle mura**. Niente viaggi in altre regioni.
+- **Afternoon del 28**, dopo la caccia grossa del Noon: Nyx e Gromm, gli stessi della caccia ([«Troppi»](#caccia-grossa-del-28)). Nyx cerca col fiuto, Mist Stone accesa fuori; Gromm taglia gli steli e li porta col Brak a Kacia, che li mette a macerare per la fibra. Se non trovano niente, Nyx dice a Kacia dove ha cercato, e si torna da Davide.
+- Si sa: l'ibisco è sicuro a Wild Shore (tre regioni), solo ipotesi nella Dire Jungle; il 19 dicembre Kacia diceva la fibra finita, il 24 Arzazi ne ha portata altra da un posto ignoto.
+
