@@ -23,7 +23,7 @@
   ],
   "Varrik": [
    "Before you sleep, at Baldrik's workbench on the upper forge terrace with Baldrik at your side, polish and admire the Volt, your portable alien power plant whose energy is beyond any dynamo, naming aloud in wonder each alien part. Then give Baldrik the Volt, built to be carried on a pack frame, with its alien power cell block, alien power distribution control unit and alien stabilizer control unit, to keep in his own pack. Then go to your own sleeping place and sleep until dawn.",
-   "Through the speaking tube tell Aron to clean and oil the mechanical rifling bench on the upper forge terrace, his first job, and to tell you aloud how it stands. Then at your workbench make a hardened form tool and a stop for the motorized lathe that cut a tungsten steel penetrator to its finished shape in one pass, and prove them on a tungsten steel bar until a penetrator passes Iris's go and no go gauges. At the end tell Durin aloud how the form tool cuts."
+   "Through the speaking tube tell Aron to do the maintenance of the mechanical rifling bench on the upper forge terrace, his first job, and to tell you aloud when it is done. Then at your workbench make a hardened form tool and a stop for the motorized lathe that cut a tungsten steel penetrator to its finished shape in one pass, and prove them on a tungsten steel bar until a penetrator passes Iris's go and no go gauges. At the end tell Durin aloud how the form tool cuts."
   ],
   "Aeryth": [
    "Before you sleep, go through the fallback tube to the spark proof magazine vault, where your elven eyes see clearly in the dark, and carry two sealed clay jars of black powder from its shelves up to the loading bench on the upper forge terrace, setting them there side by side for Julia. Then go to your own sleeping place and sleep until dawn.",
@@ -96,5 +96,18 @@
    1,
    2
   ]
- }
+ },
+ "correzioni": [
+  {
+   "ora": "2026-12-28T01:12Z",
+   "chi": [
+    "Varrik"
+   ],
+   "perche": "Seconda casella (Morning). Claude ha preso «Maintenance va bene» di Davide (01:11) per un sì e ha cambiato la frase su Aron e il banco di rigatura: «do the maintenance of ... and to tell you aloud when it is done» al posto di «clean and oil ... how it stands». Davide alle 01:12: parlava solo della parola. La frase resta sul sito finché Davide non decide che cosa dare ad Aron al Morning; se non risponde, al giro delle 02:35 la macchina successiva della lista, con «service».",
+   "prima": {
+    "Varrik": "Through the speaking tube tell Aron to clean and oil the mechanical rifling bench on the upper forge terrace, his first job, and to tell you aloud how it stands. Then at your workbench make a hardened form tool and a stop for the motorized lathe that cut a tungsten steel penetrator to its finished shape in one pass, and prove them on a tungsten steel bar until a penetrator passes Iris's go and no go gauges. At the end tell Durin aloud how the form tool cuts."
+   },
+   "verifica": "seconda casella riletta dal server alle 01:12 di Dublino: 472 caratteri, impronta 4281505922; prima casella intatta"
+  }
+ ]
 }

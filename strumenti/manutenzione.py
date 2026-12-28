@@ -295,6 +295,34 @@ def calendario(beni, eventi):
     return date_visita
 
 
+def confermate(beni, t):
+    """Davide, 28 dicembre 2026, 01:20: lo scopo è far ammettere al narratore che le macchine esistono;
+    se le nomina, è come se le avessimo controllate. Per zona: (nominate di recente, da far nominare)."""
+    d = max(AVVIO, giorno(t) + timedelta(days=t.endswith("_22")))
+    zone = {}
+    for k, b in beni.items():
+        if macchina(b) and b["accesso"] != "Sospeso":
+            zone.setdefault(b["settore"], ([], []))[0 if viva(b, d) and not b["assenza"] else 1].append(k)
+    return zone
+
+
+def sezione_confermate(beni, t):
+    zone = confermate(beni, t)
+    fatte = sum(len(v[0]) for v in zone.values())
+    tutte = sum(len(v[0]) + len(v[1]) for v in zone.values())
+    linee = ["## Confermate dal narratore", "",
+             "Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. "
+             f"Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi {FRESCA} giorni, "
+             f"da chiunque venga. **{fatte} su {tutte} confermate.** Fuori conto i progetti sospesi.", ""]
+    for settore, (ok, resto) in zone.items():
+        riga = f"- **{settore}** · {len(ok)} su {len(ok) + len(resto)}"
+        if resto:
+            riga += " · da far nominare: " + ", ".join(
+                beni[k]["bene"] + (" (assenza segnalata)" if beni[k]["assenza"] else "") for k in resto)
+        linee.append(riga)
+    return linee
+
+
 def data(s):
     if not s or s == "?":
         return "—" if not s else "?"
@@ -323,6 +351,8 @@ def rapporto(beni, eventi):
              "Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.",
              "", "## Prossimi controlli", "",
              "Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.", ""]
+    i = linee.index("## Prossimi controlli")
+    linee[i:i] = sezione_confermate(beni, t) + [""]
     for d in sorted(set(agenda.values()))[:4]:
         obiettivi = [beni[k] for k, data_visita in agenda.items() if data_visita == d]
         nomi = ", ".join(b["bene"] for b in obiettivi)

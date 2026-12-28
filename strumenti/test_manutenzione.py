@@ -71,6 +71,14 @@ class Manutenzione(unittest.TestCase):
         self.assertEqual(len(a), 35)
         self.assertEqual(a["argano"], date(2026, 12, 25))
 
+    def test_nominata_dal_narratore_vale_come_controllata(self):
+        self.assertIn("**0 su 36 confermate.**", self.pagina.read_text(encoding="utf-8"))
+        vista = self.giro("06", citati=["tornio"])
+        self.assertIn("## Confermate dal narratore", vista)
+        self.assertIn("**1 su 36 confermate.**", vista)
+        self.assertIn("- **Lavorazioni** · 1 su 2 · da far nominare: fresa", vista)
+        self.assertFalse(self.stato()["tornio"]["controllo"])
+
     def test_menzione_delega_e_ispezione_sono_distinte(self):
         self.giro("06", citati=["tornio"])
         self.giro("10", incarichi=["tornio", "fresa"])
