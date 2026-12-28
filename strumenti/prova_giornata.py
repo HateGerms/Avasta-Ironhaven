@@ -9,9 +9,11 @@ terminale come li chiama il giro: lettura leggera e `gear.py ricomponi`, `manute
 due caselle a testa, che scorrono quando il turno gira. Nei primi sei turni mette alla prova i casi storti, ognuno
 nella sua fase: giro interrotto e ripreso, casella non salvata, caselle scambiate, scheda senza turno, intestazioni
 perse, ordine corretto con e senza riga in italiano, casella in più scritta a mano da Davide e poi adottata, server
-che non rilegge un personaggio, `--dopo` sbagliato. Dopo ogni turno della giornata, e intorno al cambio del mese,
+che non rilegge un personaggio, `--dopo` sbagliato. Se nel diario di Aron ci sono macchine segnate assenti, al primo
+turno le chiude come dopo una risposta dello sviluppatore, e guarda che valgano come nominate (Davide, 28 dicembre). Dopo ogni turno della giornata, e intorno al cambio del mese,
 rifà tutte le prove, l'autotest di check.py e i controlli di manutenzione, componenti e pagina.
 """
+import csv
 import json
 import re
 import shutil
@@ -27,6 +29,7 @@ shutil.copytree(VERA, COPIA, ignore=shutil.ignore_patterns(".git", "__pycache__"
 sys.path.insert(0, str(COPIA / "strumenti"))
 import gear   # noqa: E402  (quelli della copia)
 import piano  # noqa: E402
+import manutenzione  # noqa: E402
 from check import ORDINE  # noqa: E402
 
 assert gear.RADICE == COPIA and piano.RADICE == COPIA, "la prova deve lavorare sulla copia"
@@ -155,8 +158,17 @@ def leggi_schede(turno, girati, piena):
     return citati
 
 
-def registra(turno, citati, richieste):
-    """Passi 3 e 7: registro corto, diario di Aron, stato."""
+def macchine_del_diario():
+    """Le macchine come le ricostruisce il diario di Aron: catalogo più eventi."""
+    with (COPIA / "allineamenti" / "beni.csv").open(encoding="utf-8", newline="") as f:
+        elenco = list(csv.DictReader(f))
+    eventi = [json.loads(r) for r in (COPIA / "allineamenti" / "aron.jsonl").read_text(encoding="utf-8").splitlines() if r.strip()]
+    return manutenzione.ricostruisci(elenco, eventi)
+
+
+def registra(turno, citati, richieste, chiudi=False):
+    """Passi 3 e 7: registro corto, diario di Aron, stato. `chiudi`: le assenze aperte si chiudono, come dopo una
+    risposta dello sviluppatore."""
     fase, g, mese = FASI[turno[-2:]], int(turno[8:10]), MESI[int(turno[5:7]) - 1]
     righe = [f"# {fase} del {g} {mese} {turno[:4]}", "", f"Registro di prova del turno {turno}: giro simulato.", "",
              "| Chi | Ordine | Che cosa è successo | Numeri | Segno |", "|---|---|---|---|---|"]
@@ -165,13 +177,26 @@ def registra(turno, citati, richieste):
     if turno.endswith("_22"):
         evento["rapporto"] = "ricevuto"
         righe += ["", f"Rapporto Aron [ricevuto] {evento['nota']}"]
+    assenti = sorted(k for k, b in macchine_del_diario().items() if b["assenza"]) if chiudi else []
+    if assenti:  # rimesse dallo sviluppatore: valgono come trovate e funzionanti, cioè chiuse e nominate nello stesso evento
+        evento["chiarite"] = {k: "Prova, rimessa dallo sviluppatore" for k in assenti}
+        evento["citati"] = sorted(set(citati) | set(assenti))
+        evento["stati"] = {k: "Prova, rimessa dallo sviluppatore: vale come trovata e funzionante" for k in assenti}
+        righe += [""] + [f"Chiusura assenza [{k}] Prova, rimessa dallo sviluppatore" for k in assenti]
     (COPIA / "registri" / f"{turno}.md").write_text("\n".join(righe) + "\n", encoding="utf-8")
     rc, o = giro("strumenti/manutenzione.py", "--evento", file_json("aron.json", evento))
     dico(f"evento del diario di Aron ({turno})", rc == 0, o)
+    if assenti:
+        dopo = macchine_del_diario()
+        da_nominare = manutenzione.scadute(dopo, turno)
+        dico("le macchine rimesse dallo sviluppatore non sono più assenti e valgono come nominate: Aron non ci deve andare",
+             not any(b["assenza"] for b in dopo.values()) and not any(k in da_nominare for k in assenti)
+             and all(manutenzione.viva(dopo[k], manutenzione.oggi(turno)) for k in assenti), [assenti, da_nominare[:6]])
     stato = COPIA / "stato.md"
     testo, quante = re.subn(r"(\*\*Ultimo turno verificato\*\* · )\d{4}-\d\d-\d\d_\d\d", r"\g<1>" + turno, stato.read_text(encoding="utf-8"))
     assert quante == 1
     stato.write_text(testo, encoding="utf-8")
+    return assenti
 
 
 def scrivi_ordini(turno, piena):
@@ -288,7 +313,7 @@ def prove(turno):
     return f"{fatte.group(1) if fatte else '?'} prove {'a posto' if rc == 0 else 'CON ERRORI'}, autotest {'a posto' if rc2 == 0 else 'NO'}, manutenzione {'a posto' if rc3 == 0 else 'NO'}, componenti {'a posto' if rc4 == 0 else 'NO'}"
 
 
-def un_turno(turno, piena, con_prove):
+def un_turno(turno, piena, con_prove, primo=False):
     """Il sito calcola il turno, poi il giro delle :35."""
     girati = {n: caselle[n][0] for n in ORDINE}
     assert all(girati.values()), f"{turno}: qualcuno è senza ordine"
@@ -302,7 +327,7 @@ def un_turno(turno, piena, con_prove):
             if turno in p.get("destinazioni", []):
                 in_breve = {n: v[p["destinazioni"].index(turno)] for n, v in (p.get("in_breve") or {}).items() if len(v) > p["destinazioni"].index(turno)}
     citati = leggi_schede(turno, girati, piena)
-    registra(turno, citati, in_breve)
+    chiuse = registra(turno, citati, in_breve, chiudi=primo)
     if turno.endswith("_02"):
         al_predawn(turno, piena)
     else:
@@ -312,6 +337,11 @@ def un_turno(turno, piena, con_prove):
     attesi = [piu(turno)] + ([piu(turno, 8)] if turno.endswith("_22") else [])
     arrivano = [t["id"] for t in dati["turni"] if t["arriva"]]
     dico(f"pagina aggiornata dopo {turno}", rc == 0 and dati["turno"]["id"] == turno and arrivano == attesi and "@" not in json.dumps(dati["ratiba"]), o[-300:])
+    if chiuse:
+        voci = dati["macchine"]["voci"]
+        rimesse = [v for v in voci if v["nome"] in [macchine_del_diario()[k]["bene"] for k in chiuse]]
+        dico("sulla pagina le macchine rimesse sono «a posto», non più «non trovate» né da far nominare",
+             len(rimesse) == len(chiuse) and all(v["stato"] == "viva" for v in rimesse) and not any(v["stato"] == "assente" for v in voci), rimesse)
     riga = prove(turno) if con_prove else "controlli della pagina e dei piani"
     print(f"{turno} {FASI[turno[-2:]]:<9} · {riga}" + (" · casi storti provati" if piena else ""))
 
@@ -326,7 +356,7 @@ if __name__ == "__main__":
     print(f"Copia di prova in {COPIA}. Ultimo turno vero: {risolto}. Il gioco e il repo vero non si toccano.")
     while True:
         cambio = turno.endswith(("-01_02", "-01_06")) or (turno.endswith("_22") and piu(turno)[8:10] == "01")  # i tre giri a cavallo del mese
-        un_turno(turno, piena=fatti_turni < 6, con_prove=fatti_turni < 6 or cambio)
+        un_turno(turno, piena=fatti_turni < 6, con_prove=fatti_turni < 6 or cambio, primo=fatti_turni == 0)
         fatti_turni += 1
         if fatti_turni >= 6 and ("--corta" in sys.argv or turno.endswith("-01_10") or fatti_turni > 240):
             break

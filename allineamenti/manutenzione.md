@@ -47,7 +47,7 @@ Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 
 [Verifica delle prove e stato dei messaggi a Ratiba](segnalazioni.md)
 
 - **Mark II Cavern Dynamo** · [2026-12-28_10.mark2](../registri/2026-12-28_10.md) · Ultima menzione precedente 07/12/26. Verificare data di costruzione o uso e luogo.
-- **Motorized trip hammer** · [2026-12-28_10.maglio](../registri/2026-12-28_10.md) · Ultima menzione precedente ?. Verificare data di costruzione o uso e luogo.
+- **Motorized trip hammer** · [2026-12-28_10.maglio](../registri/2026-12-28_10.md) · Ultima menzione precedente 11/12/26 · 06. Verificare data di costruzione o uso e luogo.
 
 ## Riscontri agli incarichi di Aron
 
@@ -124,7 +124,7 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | Da chiarire | Affiancato | Upper forge terrace · **Assenza segnalata** 28/12/26 · 10 |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | 11/12/26 · 06 | — | Da chiarire | Affiancato | Upper forge terrace · **Assenza segnalata** 28/12/26 · 10 |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 01/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [28/12/26 · 14](../registri/2026-12-28_14.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 02/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [28/12/26 · 10](../registri/2026-12-28_10.md) | — | 02/01/27 | Affiancato | In uso per la lamiera di piombo |

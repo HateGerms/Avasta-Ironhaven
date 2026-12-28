@@ -172,6 +172,12 @@ def progetti():
     return fuori, coda
 
 
+def partito(stato):
+    """Vero se lo stato dice che il messaggio è partito: «inviato il 28», «Mandato da Davide». Con una negazione
+    davanti («non inviato», «non ancora mandato») no."""
+    return bool(re.search(r"\b(inviat|mandat)[oa]\b", stato, re.I)) and not re.search(r"\bnon\b[^.;:,]{0,25}\b(inviat|mandat)[oa]\b", stato, re.I)
+
+
 def ratiba():
     """I casi per il developer: da mandare, mandati, risolti. Lo dice la riga del registro in segnalazioni.md."""
     casi, visti = [], set()
@@ -186,7 +192,7 @@ def ratiba():
             else:
                 continue
             tipo = ("risolto" if chiusa.lower().startswith("chius") else
-                    "mandato" if re.search(r"\b(inviat|mandat)[oa]\b", stato) else "da mandare" if "Testo" in r or testo else "aperto")
+                    "mandato" if partito(stato) else "da mandare" if "Testo" in r or testo else "aperto")
             casi.append(dict(nome=nome, tipo=tipo, chiave=chiave, testo=testo if testo not in visti else ""))
             visti.add(testo)
     return casi
@@ -292,7 +298,7 @@ def macchine(d, casi):
             stato, dettaglio = ("domani", "scade domani") if giorni == 1 else ("viva", f"ancora {giorni} giorni")
         else:
             stato = "fuori" if b["accesso"] in m.FUORI else "scaduta"
-            dettaglio = "mai nominata" if giorni is None else "scaduta oggi" if giorni == 0 else "scaduta da ieri" if giorni == -1 else f"scaduta da {-giorni} giorni"
+            dettaglio = "ultima menzione ignota" if giorni is None else "scaduta oggi" if giorni == 0 else "scaduta da ieri" if giorni == -1 else f"scaduta da {-giorni} giorni"
         voci.append(dict(nome=b["bene"], zona=b["settore"], stato=stato, dettaglio=dettaglio, ratiba=per_ratiba.get(k, "") if b["assenza"] else ""))
     return dict(vive=sum(v["stato"] in ("viva", "domani") for v in voci), tutte=len(voci), voci=voci)
 

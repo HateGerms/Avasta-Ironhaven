@@ -68,6 +68,9 @@ class Pagina(unittest.TestCase):
                      "| Corda | Gear | Doppia | aperto, da verificare | |\n", encoding="utf-8")
         self.assertEqual([(c["nome"], c["tipo"]) for c in P.ratiba()], [("Zaino", "da mandare"), ("Carro", "mandato"), ("Lente", "risolto"), ("Corda", "aperto")])
         self.assertEqual(P.foglio(P.dati())["ratiba"]["messaggi"], ["Hi Ratiba, one thing.\n**Email:** [account email]"])
+        for stato, atteso in (("inviato il 28 dicembre", True), ("Inviato da Davide", True), ("MANDATA ieri", True), ("testo dato a Davide; inviato da Davide il 28", True),
+                              ("non inviato", False), ("Non ancora mandato", False), ("testo dato a Davide, che lo invia lui", False), ("aperto, da mandare", False)):
+            self.assertEqual(P.partito(stato), atteso, stato)
 
     def test_una_macchina_non_trovata_porta_la_sua_segnalazione(self):
         d = P.dati()
