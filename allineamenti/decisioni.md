@@ -209,7 +209,7 @@ Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a
 
 - **Aron** · manutenzione delle macchine, prima di tutto.
 - **Kacia** · magazzino, viveri, conti e cuoio. Chi consegna un lotto o un carico dice quanti pezzi porta, in coda al proprio ordine. (Dal 28 dicembre [solo i materiali pronti](#che-cosa-si-conta-i-materiali-pronti).) Una volta al giorno il rapporto: al Pre-dawn Nymeris le chiede i totali delle scorte che contano e cosa sta finendo, poi la manda a dormire e dorme (Davide: «qualcuno può usare le azioni brevi del Pre-dawn per sentire il report di Kacia, compreso quello che manca, e poi mandarla a nanna e dormire lui/lei stesso»). Nel controllo dei prompt Kacia va indicata sveglia per quel turno. Se il narratore la dà già addormentata, il rapporto passa in coda alla Midnight.
-- **Arzazi** · polvere. Lascia la porta, impara da Julia in un turno, poi un lotto al giorno che Kacia conta. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
+- **Arzazi** · polvere. (Dal 28 dicembre [mattoni refrattari con Lollino](#polvere-nera-basta-produrla-tutta-a-gundren).) Lascia la porta, impara da Julia in un turno, poi un lotto al giorno che Kacia conta. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
 - **Lollino** · ceramica e muratura: vasi col coperchio, tubi della posta pneumatica, tramoggia dei binari, al forno da ceramica in terrazza, in coppia con Varrik. I grezzi dei sabot per Iris passano a Fabbro.
 - **Fabbro** · unico fabbro d'officina, un pezzo grosso a turno: parti dei binari con Durin oppure grezzi dei sabot per Iris. Una sola delega a turno; se lo vogliono entrambi, prima i sabot.
 
@@ -416,7 +416,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - **Niente più lotti di polvere nera.** Si finiscono quelli già cominciati: all'Afternoon del 28 Arzazi sigilla i lotti asciutti della nicchia calda e li porta nel magazine vault; un lotto ancora umido si sigilla quando è asciutto. Niente più crosta di salnitro raccolta per la polvere. Lo zolfo serve ancora per l'acido.
 - **Tutta la polvere nera a Gundren** Ironskin, l'alleato, quando si può: i vasi del magazine vault, i 2 vasi portati da Aeryth al banco di caricamento, la libbra grossa e i lotti finiti. Claude legge «tutto» come tutta la polvere nera, non le cartucce già caricate nei Gear, né il salnitro, lo zolfo o gli inneschi.
-- Consegna con la frase già riuscita il 27 (📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away"), da chi è sulla upper forge terrace accanto al suo banco. Chi porta i vasi dice a voce quanti sono. Se Gundren non c'è, i vasi restano a chi li porta e si riprova al turno dopo.
+- Consegna con la frase già riuscita il 27 (📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away"), da chi è sulla upper forge terrace accanto al suo banco. Chi porta i vasi dice a voce quanti sono. Se Gundren non c'è, i vasi restano sul banco di caricamento, non nello zaino di chi li porta, e si riprova al turno dopo (corretto al giro delle 14:35: Varrik poi va a lavorare accanto alla fonte).
 - Corretto sul sito l'Afternoon di Nymeris ([piano](../piani/2026-12-28_10.json)).
 - **Davide, 13:26.** «Ok» alla proposta di Claude: **dall'Evening del 28 Arzazi lavora con Lollino ai mattoni refrattari** per la cella dell'alluminio, coi mestieri degli abitanti ([lega](progetti.md)). Delega da chi è sulla upper forge terrace accanto a Lollino, o per telefono.
 
@@ -431,4 +431,4 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Il numero si dice una volta, quando la cosa è pronta. I totali li dà Kacia al Pre-dawn, che dice anche cosa sta finendo, grezzo compreso, senza numeri.
 - Lo spazio liberato nell'ordine va al lavoro.
 - Restano le eccezioni di sempre: un numero che decide il turno dopo, e una consegna a qualcuno.
-- Corretti sul sito gli Evening di Gromm e Drogath ([piano](../piani/2026-12-28_14.json)). Sostituisce, nei [mestieri](#mestieri-degli-abitanti) e nelle misure del 27 dicembre, «chi consegna un lotto o un carico dice quanti pezzi porta».
+- Corretti sul sito gli Evening di Gromm, Drogath e Nymeris ([piano](../piani/2026-12-28_14.json)). I mattoni si contano cotti, quando escono dal forno. Sostituisce, nei [mestieri](#mestieri-degli-abitanti) e nelle misure del 27 dicembre, «chi consegna un lotto o un carico dice quanti pezzi porta».

@@ -28,7 +28,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
 | Motori elettrici | 11 finiti secondo Julia, il dodicesimo in asciugatura | Julia a Kacia, Midnight del 27 | Macchine |
-| Viveri | razioni per 10-14 giorni | Kacia a Nymeris, Pre-dawn del 27 | Tutti |
+| Viveri | razioni per 12-14 giorni, più la carne salata del cinghiale | Kacia a Nymeris, Pre-dawn del 28; Vera, Afternoon del 28 | Tutti |
 
 | Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 1 alla baia di carico, 2 in arrivo | Gromm e Drogath, Midnight del 27 | Acciaio |
 | Filo di bast | 1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28 | Vera, Noon del 28 | Tela, bende |

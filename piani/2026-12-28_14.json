@@ -26,7 +26,7 @@
    "At the old ore workings with your great troll strength load Gromm's hovering cart full each time he comes down, your galena first, then your graphite. Between loads dig native iron at the vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked. With Gromm's last load walk home beside his hovering cart to the loading bay at the foot of the inclined skid way in Zone D."
   ],
   "Nymeris": [
-   "In the chemistry laboratory tell Arzazi to go up and press fire bricks with Lollino on the upper forge terrace all shift, his new job in place of the black powder, and to tell Durin aloud at the end how many they pressed. Then build there beside Durin's steel pressure digester a bast cloth filter frame over a settling tub to strain the red mud from its hot liquor, and a lidded cooling tub where the white alumina settles, making first any part still missing."
+   "In the chemistry laboratory tell Arzazi to go up and press fire bricks with Lollino on the upper forge terrace all shift, his new job in place of the black powder, and to set them to dry beside the others. Then build on the upper forge terrace beside Durin's steel pressure digester a bast cloth filter frame over a settling tub to strain the red mud from its hot liquor, and a lidded cooling tub where the white alumina settles, making first any part still missing."
   ],
   "Gromm": [
    "With the Brak, your hovering cart, go to the old ore workings and bring home Drogath's three loads of galena first, then his four loads of graphite, to the loading bay at the foot of the inclined skid way in Zone D, as many loads as you can, Drogath loading the Brak full each time. With your last load bring Drogath home beside the Brak. Then stack the galena and the graphite there in two separate heaps, dry and clear of the skid way."
@@ -122,6 +122,17 @@
     "Drogath": "At the old ore workings with your great troll strength load Gromm's hovering cart full each time he comes down, your galena first, then your graphite. Between loads dig native iron at the vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked, counting each load aloud. With Gromm's last load walk home beside his hovering cart to the loading bay at the foot of the inclined skid way in Zone D."
    },
    "verifica": "due prime caselle rilette dal server, testo identico al piano; seconde caselle vuote"
+  },
+  {
+   "ora": "2026-12-28T15:33Z",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "Prima casella (Evening). Regola generale sui conteggi (Davide, 15:27): i mattoni pressati sono ancora da cuocere, quindi non si contano; Arzazi li mette ad asciugare. Nominato il posto dove costruire filtro e vasche.",
+   "prima": {
+    "Nymeris": "In the chemistry laboratory tell Arzazi to go up and press fire bricks with Lollino on the upper forge terrace all shift, his new job in place of the black powder, and to tell Durin aloud at the end how many they pressed. Then build there beside Durin's steel pressure digester a bast cloth filter frame over a settling tub to strain the red mud from its hot liquor, and a lidded cooling tub where the white alumina settles, making first any part still missing."
+   },
+   "verifica": "prima casella riletta dal server, testo identico al piano; seconda casella vuota"
   }
  ]
 }

@@ -12,11 +12,11 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 > **Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Dalle 13:19 ferma anche la polvere: si finiscono i lotti cominciati e tutta la polvere nera va a Gundren.
 
-**Obiettivo** · **300 colpi completi**, sabot con penetratore e tutto il resto, **coi materiali che il gioco usa già**: sabot di lega alluminio-litio della nave, bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera ([Davide, 28 dicembre 03:06](decisioni.md#trecento-colpi-coi-materiali-ideali)), e una riserva di polvere che si rifà ogni giorno. **Priorità di Davide**, 25 dicembre. Al 28 dicembre: 69 sabot, 36 penetratori d'acciaio al tungsteno, 64 bossoli d'ottone, 64 coppette d'ottone da caricare, 167 inneschi di rame.
+**Obiettivo** · **300 colpi completi**, sabot con penetratore e tutto il resto, **coi materiali che il gioco usa già**: sabot di lega alluminio-litio [prodotta in casa](#7-lega-alluminio-litio) (Davide, 28 dicembre 03:29), bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera ([Davide, 28 dicembre 03:06](decisioni.md#trecento-colpi-coi-materiali-ideali)). La polvere che c'è va tutta a Gundren (Davide, 28 dicembre 13:19): da dove prenderla si decide quando Davide riapre. **Priorità di Davide**, 25 dicembre. Al 28 dicembre: 69 sabot, 36 penetratori d'acciaio al tungsteno, 64 bossoli d'ottone, 64 coppette d'ottone da caricare, 167 inneschi di rame.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | **Finita** al Noon del 28: Nymeris ha lavorato l'ultimo sacco da 25 libbre. Altra crosta alle pozze con Nyx di notte |
+| Crosta di salnitro | — | — | ⏹️ **Non si raccoglie più** (Davide, 28 dicembre 13:19). Finita al Noon del 28: Nymeris ha lavorato l'ultimo sacco da 25 libbre |
 | Salnitro raffinato | — | — | ⏹️ Non serve più per la polvere (Davide, 28 dicembre 13:19). Resta in magazzino |
 | Polvere nera | Arzazi | — | ⏹️ **Produzione chiusa** (Davide, 28 dicembre 13:19): si finiscono i lotti cominciati e tutta la polvere va a Gundren ([decisione](decisioni.md#polvere-nera-basta-produrla-tutta-a-gundren)). Afternoon del 28: Arzazi mandato a sigillare i lotti asciutti nel magazine vault, esito non narrato. Evening: Varrik porta a Gundren i vasi del vault e i due del banco di caricamento |
 | Penetratori di tungsteno | Iris al tornio; fermi dal 28 dicembre; al Noon del 28 solo l'utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia**. Noon del 28 ✅: utensile sagomato e fermo di Varrik, un penetratore in una passata sola passa i calibri di Iris. Produzione ferma finché Davide non riapre |
@@ -27,7 +27,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Montaggio delle cartucce | Julia con Lollino al banco di caricamento | Tutti i pezzi sopra | Banco pronto dal Pre-dawn del 28; **montaggio fermo**, primo lotto fino a 36 quando Davide riapre |
 | Prova di un colpo | Da decidere | Una cartuccia finita | Al proofing bunker, dopo il primo lotto |
 
-**Scorte da tenere** · vasi col coperchio (crudi di Vera e Lollino sulla rastrelliera, cottura dal Pre-dawn del 28), zolfo, carbone, potassa.
+**Scorte da tenere** · vasi col coperchio (crudi di Vera e Lollino sulla rastrelliera, cottura dal Pre-dawn del 28), zolfo per l'acido. Carbone e potassa solo quando Davide riapre.
 
 ## 2. Fonte primaria del Brak II
 
