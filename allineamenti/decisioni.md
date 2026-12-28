@@ -383,6 +383,8 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **16:39.** «Ma chi se ne frega se la vedono tutti»: la pagina non ha bisogno di restare segreta. Detto della pagina; il repo resta privato finché non dice altro.
 - **16:43, «Ok»** alla proposta di Claude: **pagina fissa su git, in `pagina/`, e accanto un file di dati, `pagina/dati.json`, che il giro riscrive a ogni turno** con `strumenti/pagina.py`. Si costruisce sul ramo `claude/ironhaven-oggi`; la pagina in uso e `main` cambiano solo col suo sì.
 - **16:44.** Davide chiede anche a ChatGPT una prova di pagina viva, per vedere che idee gli dà.
+- **16:56-16:59, che cosa deve essere.** La prova con la mappa non gli è piaciuta: «è sovrabbondante di immagini», «non mi interessa sapere esattamente dove sono i personaggi nella mappina […] anche perché tra un po' noi lasceremo Ironhaven. Quindi si può anche chiamare Atlas oggi». **È un resoconto**: «lo apro, devi ragionare cosa sono le cose che mi interessa vedere. Per esempio, come è andato il turno», poi serve «per avere un rinfresco di quello che sta succedendo». Vuole: gli esiti dei turni col riepilogo, come erano; le aspettative e che cosa è stato fatto nei turni precedenti; una sezione con la **scala tecnologica**, «quali passi mancano e quando vengono fatti»; le segnalazioni per Ratiba; **una pagina con la manutenzione**, dove una macchina che non si trova è una segnalazione per Ratiba. «Abbastanza bellino, però senza esagerare con immagini e funzioni», e aggiornata a ogni turno «nella maniera più cheap possibile»: «il programma di base deve essere lì».
+- Le prove le fanno Claude e ChatGPT, e Davide sceglie. Quella di Claude è «Atlas oggi» sul ramo `claude/ironhaven-oggi`.
 
 ## Vasca dello zinco sospesa
 
