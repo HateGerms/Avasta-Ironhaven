@@ -180,12 +180,13 @@ def ratiba():
             if "Testo" in r:
                 nome, stato, chiusa = r["Macchinario e reparto"].split(",")[0], r["Stato e data dell'invio"], r["Chiusura e fonte"]
                 testo, chiave = r["Testo"] if r["Testo"].startswith("Hi ") else "", r.get("Primo turno.ID", "").rpartition(".")[2]
-            elif "Fatto, con date e turni" in r:
-                nome, stato, chiusa, testo, chiave = r["Caso"], r["Stato"], r["Stato"], "", ""
+            elif "Fatto, con date e turni" in r:  # gli altri casi: inventario, cose che non vanno; il testo sta in «Messaggio»
+                nome, stato, chiusa, chiave = r["Caso"], r["Stato"], r["Stato"], ""
+                testo = r.get("Messaggio", "") if r.get("Messaggio", "").startswith("Hi ") else ""
             else:
                 continue
             tipo = ("risolto" if chiusa.lower().startswith("chius") else
-                    "mandato" if re.search(r"\b(inviat|mandat)[oa]\b", stato) else "da mandare" if "Testo" in r else "aperto")
+                    "mandato" if re.search(r"\b(inviat|mandat)[oa]\b", stato) else "da mandare" if "Testo" in r or testo else "aperto")
             casi.append(dict(nome=nome, tipo=tipo, chiave=chiave, testo=testo if testo not in visti else ""))
             visti.add(testo)
     return casi

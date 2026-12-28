@@ -847,7 +847,7 @@
    "prossimo": true,
    "corto": "Midnight del 28 Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace",
    "ora": "Midnight del 28 Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace; al giro delle 22:35 quali ha fatto, poi magma power plant e storta del carbone",
-   "finora": "Afternoon del 28: Aron fa il service a gantry crane e zinc retort, confermate fino al 2 gennaio; i cooling beds li chiama \"the terrace cooling trough and racks\", non contati, scadono il 31. Aggiunge \"noting the cracked seals\" senza dire di quale macchina: detto a Davide, nessun intervento ordinato. In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme big arc furnace, capstan winch, lathe bed boring machine, bench shear e stazione di ricarica (il rifling bench, nominato all'Evening del 28, scade il 2): al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. Maglio a motore e Mark II Cavern Dynamo assenti. Fuori dalle mura: alla"
+   "finora": "Afternoon del 28: Aron fa il service a gantry crane e zinc retort, confermate fino al 2 gennaio; i cooling beds li chiama \"the terrace cooling trough and racks\", non contati, scadono il 31. Aggiunge \"noting the cracked seals\" senza dire di quale macchina: detto a Davide, nessun intervento ordinato. In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme big arc furnace, capstan winch, lathe bed boring machine, bench shear e stazione di ricarica (il rifling bench, nominato all'Evening del 28, scade il 2): al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. Maglio a motore e Mark II Cavern Dynamo: rimesse da Ratiba il 28 dicembre (Davide, 20:42), da far nominare. Fuori dalle mura: alla"
   }
  ],
  "tocca": [],
@@ -1345,7 +1345,7 @@
     "zona": "Energia",
     "stato": "assente",
     "dettaglio": "Aron non la trova: Noon del 28 dicembre",
-    "ratiba": "da mandare"
+    "ratiba": "risolto"
    },
    {
     "nome": "Seconda turbina",
@@ -1380,7 +1380,7 @@
     "zona": "Fonderia",
     "stato": "assente",
     "dettaglio": "Aron non la trova: Noon del 28 dicembre",
-    "ratiba": "da mandare"
+    "ratiba": "risolto"
    },
    {
     "nome": "Storta dello zinco",
@@ -1547,18 +1547,18 @@
  },
  "ratiba": {
   "domande": [
-   "Aron dice che maglio a motore e Mark II Cavern Dynamo non esistono (Noon del 28). Per la Mark II mancano il posto preciso e un ultimo uso datato: la mandi lo stesso insieme al maglio?"
+   "Due casi d'inventario. Lo zaino condiviso delle elfe ha numeri diversi sulle schede di Aeryth e di Nymeris; le quattro Repel Stones del Brak II non sono in nessun Gear."
   ],
   "messaggi": [
-   "Hi Ratiba, two more work stations seem to have gone missing in Ironhaven. Could you check whether they're still recorded there? Thanks!\n\n**Account:** HateBugs\n**Email:** [account email]\n**World:** Atlas\n\n**1. Motorized trip hammer**\n- Where: upper forge terrace, Ironhaven, Volcanic Mouth, by the main forge hearth\n- Built: in use since November, motorized by Nov 18\n- Last used: Dec 11 (Morning), Baldrik forging the bed bars, bearing blocks and spindle blank of the metal lathe; before that Dec 10 (Midnight) and Dec 4 (Morning)\n- Now: on Dec 28 (Noon) Aron says \"No motorized trip hammer existed on the terrace\"\n\n**2. Mark II Cavern Dynamo, with its lead battery bank**\n- Where: in the Ironhaven cavern\n- Built: before Nov 9 (Evening), when it powered our first electric motor\n- Now: on Dec 28 (Noon) Aron says \"no Mark II Cavern Dynamo existed in the cavern\""
+   "Hi Ratiba, thanks a lot for fixing the trip hammer and the Mark II dynamo! While checking our inventory I found one more thing. Could you have a look? Thanks!\n\n**Account:** HateBugs\n**Email:** [account email]\n**World:** Atlas\n\n**Shared artifacts of Aeryth Moonveil and Nymeris Moonveil show different counts**\n- Where: Ironhaven, Volcanic Mouth. Gear of Aeryth (\"shared with Nymeris Moonveil\") and Gear of Nymeris (\"shared with Aeryth Moonveil\").\n- What: the same shared items have different numbers on the two sheets.\n- Light Glass plates: Aeryth 5, Nymeris 3\n- Repeated Motion Stones: Aeryth 12, Nymeris 11\n- Perturbing Stones: Aeryth 9, Nymeris 8\n- Soft Metal Sheets: Aeryth 6, Nymeris 5\n- Delayed Metal sheets: Aeryth 6, Nymeris 5\n- Repelling Twins: Aeryth 5 pairs, Nymeris 2 pairs\n- Since: already different on Dec 15, still the same today, Dec 28 (Evening).\n- By our own count Aeryth's numbers are the right ones.",
+   "Hi Ratiba, one more inventory question, about our second hovering cart. Could you check whether its four Repel Stones are still recorded? Thanks!\n\n**Account:** HateBugs\n**Email:** [account email]\n**World:** Atlas\n\n**Hovering cart BRAK II: its four Repel Stones are on no Gear**\n- Where: BRAK II, parked on the Central Promenade in Zone D, Ironhaven, Volcanic Mouth. It is listed on Baldrik Runeforg's Gear.\n- Built: frame finished on Dec 19 (Evening). On Dec 19 (Midnight) Durin Ironcrown fixed four Repel Stones into its corner pockets and the cart floated \"a couple of centimeters above the stone\".\n- What happened: Durin's Gear went from 6 Repel Stones to 2, but the BRAK II entry has never named the four stones, since Dec 20.\n- Now, Dec 28 (Evening): the entry still calls it a \"hovering cart\" but names no Repel Stones. Our first cart, on Gromm's Gear, is listed as \"fitted with four Repel Stones\"."
   ],
   "mandati": [],
-  "aperti": [
-   "Zaino condiviso delle elfe con numeri diversi sulle due schede",
-   "Le quattro Repel Stones del Brak II non sono in nessun Gear"
-  ],
+  "aperti": [],
   "risolti": [
-   "Mechanical rifling bench"
+   "Mechanical rifling bench",
+   "Motorized trip hammer",
+   "Mark II Cavern Dynamo col banco di batterie al piombo"
   ]
  }
 }

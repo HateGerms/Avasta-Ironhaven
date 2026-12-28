@@ -59,6 +59,16 @@ class Pagina(unittest.TestCase):
         self.assertEqual(P.messaggio("Hi Ratiba, one thing.<br><br>**Account:** HateBugs<br>- Where: terrace"),
                          "Hi Ratiba, one thing.\n\n**Account:** HateBugs\n- Where: terrace")
 
+    def test_anche_un_caso_che_non_e_una_macchina_porta_il_suo_messaggio(self):
+        f = self.finta / "allineamenti" / "segnalazioni.md"
+        f.write_text("| Caso | Dove | Fatto, con date e turni | Stato | Messaggio |\n|---|---|---|---|---|\n"
+                     "| Zaino | Gear | Numeri diversi | aperto, testo dato a Davide | Hi Ratiba, one thing.<br>**Email:** [account email] |\n"
+                     "| Carro | Promenade | Pietre non segnate | inviato il 29 dicembre | Hi Ratiba, another thing. |\n"
+                     "| Lente | Gear | Sparita | Chiuso il 30 dicembre | Hi Ratiba, a third thing. |\n"
+                     "| Corda | Gear | Doppia | aperto, da verificare | |\n", encoding="utf-8")
+        self.assertEqual([(c["nome"], c["tipo"]) for c in P.ratiba()], [("Zaino", "da mandare"), ("Carro", "mandato"), ("Lente", "risolto"), ("Corda", "aperto")])
+        self.assertEqual(P.foglio(P.dati())["ratiba"]["messaggi"], ["Hi Ratiba, one thing.\n**Email:** [account email]"])
+
     def test_una_macchina_non_trovata_porta_la_sua_segnalazione(self):
         d = P.dati()
         k = next(iter(P.m.seguite(d["beni"])))
