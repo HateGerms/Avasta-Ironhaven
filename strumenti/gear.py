@@ -1,12 +1,15 @@
 """Lettura delle schede (Davide, 27 dicembre 2026): una lettura sola dalla pagina aperta, salvata per
 intero in letture/<turno>.json e confrontata col turno prima. Nessun accesso al gioco.
 
+    python3 strumenti/gear.py sito                  # la riga che riattiva sito.js dalla memoria del browser
+    python3 strumenti/gear.py sito --intero         # sito.js da incollare, quando la riga risponde «manca» o «diverso»
     python3 strumenti/gear.py impronte              # ciò che si passa a window.__compatta(...) nella pagina
     python3 strumenti/gear.py ricomponi TURNO FILE  # dalla lettura leggera alla lettura intera: controlla e salva
 
 Dalla pagina arriva solo ciò che il workspace non ha già (Davide, 28 dicembre 2026): le cronache, e il Gear di chi
 l'ha cambiato. Il resto si riprende dal turno prima e dai piani, e deve tornare con l'impronta presa nella pagina.
 """
+import hashlib
 import json
 import re
 import sys
@@ -240,6 +243,48 @@ def ricomponi(c, base, testi):
     return letture, guai, avvisi
 
 
+# --- sito.js nella pagina: sta nella memoria del browser e si riattiva con una riga (Davide, 28 dicembre 2026) ---
+# Il gioco non lascia scaricare file da fuori né eseguire un testo con eval, ma lascia tenere il programma in
+# localStorage e rimetterlo nella pagina come <script>. Prima di riattivarlo si controlla che sia quello del repo.
+
+CHIAVE_SITO = "claude_sito_js"
+_SHA_JS = ("[...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))]"
+           ".map(b => b.toString(16).padStart(2, '0')).join('')")
+
+
+def programma_del_sito():
+    """sito.js senza le righe vuote e di solo commento: è il testo che va nella pagina."""
+    testo = (RADICE / "strumenti" / "sito.js").read_text(encoding="utf-8")
+    return "\n".join(r.rstrip() for r in testo.splitlines() if r.strip() and not r.lstrip().startswith("//"))
+
+
+def _in_memoria(programma):
+    """Il testo tenuto in localStorage: ciò che rende toString() della funzione incollata, pronto a girare."""
+    return "(function () {\n" + programma + "\n})();"
+
+
+def impronta_del_sito():
+    return hashlib.sha256(_in_memoria(programma_del_sito()).encode("utf-8")).hexdigest()
+
+
+def riga_del_sito():
+    """La riga corta da eseguire nella pagina: riattiva il programma dalla memoria del browser se è quello del repo.
+    Risponde «pronto»; «manca» o «diverso» vogliono sito_intero()."""
+    return ("(async () => { const t = localStorage.getItem('" + CHIAVE_SITO + "'); if (!t) return 'manca'; "
+            "const h = " + _SHA_JS + "; if (h !== '" + impronta_del_sito() + "') return 'diverso'; "
+            "const s = document.createElement('script'); s.textContent = t; document.head.appendChild(s); s.remove(); "
+            "return typeof window.__L === 'function' && typeof window.__compatta === 'function' ? 'pronto' : 'non caricato'; })()")
+
+
+def sito_intero():
+    """Il programma da incollare per intero: gira, e se la copia è uguale a quella del repo resta nella memoria
+    del browser per i giri dopo. Un errore di copia si vede subito: risponde «copia diversa dal repo»."""
+    return ("window.__sito = function () {\n" + programma_del_sito() + "\n};\n"
+            "(async () => { const t = '(' + window.__sito.toString() + ')();'; const h = " + _SHA_JS + "; "
+            "if (h !== '" + impronta_del_sito() + "') return 'copia diversa dal repo'; "
+            "window.__sito(); localStorage.setItem('" + CHIAVE_SITO + "', t); return 'installato'; })()")
+
+
 def _json(argomento):
     """Un file, oppure il JSON stesso; anche scritto due volte, come lo rende lo strumento del browser."""
     v = Path(argomento).read_text(encoding="utf-8") if not argomento.lstrip().startswith(("{", '"')) else argomento
@@ -250,7 +295,9 @@ def _json(argomento):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if a[:1] == ["impronte"]:
+    if a[:1] == ["sito"]:
+        print(sito_intero() if "--intero" in a else riga_del_sito())
+    elif a[:1] == ["impronte"]:
         print(json.dumps(base_per_la_pagina(a[1] if len(a) > 1 else None), separators=(",", ":")))
     elif a[:1] == ["ricomponi"] and len(a) == 3:
         turno, c = a[1], _json(a[2])

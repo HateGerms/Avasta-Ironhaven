@@ -254,6 +254,42 @@ class TestLetturaLeggera(unittest.TestCase):
             self.assertEqual(letture, vera, turno)
             self.assertLess(len(json.dumps(leggera)), 0.7 * len(json.dumps(vera)), turno)
 
+    def test_il_programma_del_sito_si_riattiva_solo_se_e_quello_del_repo(self):
+        import hashlib
+        p = gear.programma_del_sito()
+        intero = (gear.RADICE / "strumenti" / "sito.js").read_text(encoding="utf-8")
+        self.assertLess(len(p), len(intero))
+        self.assertFalse([r for r in p.splitlines() if not r.strip() or r.lstrip().startswith("//")])
+        for nome in ("__L", "__scrivi", "__scrivi2", "__correggi", "__correggi2", "__server", "__leggiTutti", "__compatta", "__serverImpronte"):
+            self.assertIn(f"window.{nome} = ", p)
+        atteso = hashlib.sha256(("(function () {\n" + p + "\n})();").encode("utf-8")).hexdigest()
+        self.assertEqual(gear.impronta_del_sito(), atteso)
+        riga, tutto = gear.riga_del_sito(), gear.sito_intero()
+        self.assertLess(len(riga), 700)
+        for testo in (riga, tutto):
+            self.assertIn(atteso, testo)
+            self.assertIn(gear.CHIAVE_SITO, testo)
+            self.assertNotIn("eval(", testo)
+        self.assertTrue(tutto.startswith("window.__sito = function () {\n" + p + "\n};\n"))
+
+    def test_se_sito_js_cambia_cambia_l_impronta(self):
+        vera = gear.RADICE
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "strumenti").mkdir()
+            testo = (vera / "strumenti" / "sito.js").read_text(encoding="utf-8")
+            try:
+                gear.RADICE = Path(d)
+                (Path(d) / "strumenti" / "sito.js").write_text(testo, encoding="utf-8")
+                prima = gear.impronta_del_sito()
+                (Path(d) / "strumenti" / "sito.js").write_text(testo.replace("'Save'", "'Salva'"), encoding="utf-8")
+                dopo = gear.impronta_del_sito()
+                (Path(d) / "strumenti" / "sito.js").write_text("// un commento in più\n" + testo, encoding="utf-8")
+                col_commento = gear.impronta_del_sito()
+            finally:
+                gear.RADICE = vera
+        self.assertNotEqual(prima, dopo)
+        self.assertEqual(prima, col_commento)  # i commenti non entrano nella pagina
+
     def test_pagina_e_workspace_fanno_lo_stesso_conto(self):
         js = (gear.RADICE / "strumenti" / "sito.js").read_text(encoding="utf-8")
         for pezzo in ("window.__compatta", "window.__serverImpronte", "window.__imp", "window.__testa", f"const FRASE = '{gear.FRASE}'"):

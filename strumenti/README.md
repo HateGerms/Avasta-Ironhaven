@@ -10,7 +10,7 @@ Dal 27 dicembre 2026 restano cinque programmi e le funzioni per il sito (Davide,
 | `gear.py` | Lettura delle schede: dalla lettura leggera della pagina alla lettura intera in `letture/` (`impronte`, `ricomponi`), controllo che sia il turno giusto e completa, differenze col turno prima. |
 | `piano.py` | Testi degli ordini in `piani/`, righe delle attese che scadono col da farsi per intero, spunta delle caselle con ciò che il server restituisce (`segna-tutti`), che cosa manca per chiudere (`manca`). |
 | `manutenzione.py` | Macchine da tenere vive nel racconto: diario, macchine nominate nelle cronache (`--nomi`), scadenze a cinque giorni e proposta per Aron. Metodo in [manutenzione.md](manutenzione.md). |
-| `sito.js` | Funzioni da incollare nella pagina del sito: leggere una scheda col Gear completo o tutte in background, darne la lettura leggera, scrivere o correggere le due caselle, rileggere le caselle dal server come testi o come impronte. |
+| `sito.js` | Funzioni per la pagina del sito, riattivate dalla memoria del browser: leggere una scheda col Gear completo o tutte in background, darne la lettura leggera, scrivere o correggere le due caselle, rileggere le caselle dal server come testi o come impronte. |
 | `componenti.py` | Rotazione dei componenti alieni prima del sonno; il Volt segue chi lo ha nel Gear. Metodo in [componenti.md](componenti.md). |
 
 Prove: `python3 -m unittest discover -s strumenti -p 'test_*.py'`.
@@ -19,7 +19,7 @@ Prove: `python3 -m unittest discover -s strumenti -p 'test_*.py'`.
 
 Il browser non passa file al workspace: quello che si legge nella pagina arriva solo come risultato di uno strumento, e per salvarlo bisogna riscriverlo. Perciò dalla pagina esce solo ciò che il workspace non ha già (28 dicembre 2026): le cronache, e il Gear di chi l'ha cambiato. Il resto si riprende dal turno prima e dai piani, e deve tornare con l'impronta presa nella pagina (`window.__hh` in `sito.js`, `gear.hh` in Python: stesso conto). La lettura salvata in `letture/` resta intera, com'era.
 
-1. Aprire la scheda di un personaggio e solo dopo incollare `sito.js`: dalla dashboard il primo clic ricarica la pagina e le funzioni si perdono. Nella pagina `window.__leggiTutti()`, poi aspettare `window.__Rfine`: legge una scheda alla volta, in background, così lo strumento non va in timeout.
+1. Aprire la scheda di un personaggio e solo dopo [riattivare `sito.js`](#mettere-sitojs-nella-pagina): dalla dashboard il primo clic ricarica la pagina e le funzioni si perdono. Nella pagina `window.__leggiTutti()`, poi aspettare `window.__Rfine`: legge una scheda alla volta, in background, così lo strumento non va in timeout.
 2. Nel workspace `python3 strumenti/gear.py impronte`: stampa le impronte del Gear dell'ultima lettura salvata. Nella pagina `window.__compatta(<quel JSON>)`.
 3. Il risultato in un file, poi `python3 strumenti/gear.py ricomponi <turno> <file>`: ricompone la lettura intera, la controlla, la salva e dice che cosa è entrato e uscito dal Gear.
 4. Il programma non salva, e dice perché, se una scheda mostra un altro turno o è ancora in calcolo (aspettare e rifare dal punto 1), se manca la salute, se non c'è nessuna cronaca, se un ordine girato o una casella non sono in nessun piano, se un Gear non torna. Negli ultimi tre casi dice quale testo prendere dalla pagina (`window.__R.<Nome>.<campo>`) e in quale voce del file metterlo: col testo intero quella voce vale così com'è.
@@ -33,4 +33,12 @@ Provata sul sito il 28 dicembre alle 19:40 di Dublino: 22 mila caratteri al post
 
 Dopo aver scritto le caselle: `window.__serverImpronte()` nella pagina, e il risultato a `python3 strumenti/piano.py segna-tutti piani/<turno risolto>.json '<risultato>'`. Le caselle si rileggono dal server, non dalla pagina aperta; si spunta solo ciò che torna uguale al piano, e il programma risponde «completo» oppure l'elenco di ciò che manca. Al giro del Pre-dawn, per rileggere il Morning scritto alla Midnight, si aggiunge `--dopo <turno del Pre-dawn>`. Un ordine cambiato dopo la spunta torna da rileggere: `piano.correggi` tiene il testo di prima in `correzioni`.
 
-Il sito non lascia leggere file da fuori (`fetch` verso GitHub bloccato, provato il 28 dicembre): `sito.js` si incolla, e gli ordini si scrivono con `__scrivi` come sempre.
+## Mettere sito.js nella pagina
+
+La pagina del gioco dimentica le funzioni a ogni ricarica, e il sito non lascia scaricare file da fuori né eseguire un testo con `eval`. Lascia però tenere il programma nella memoria del browser e rimetterlo nella pagina. Perciò (Davide, 28 dicembre 2026, 19:17):
+
+1. Nella pagina, la riga che stampa `python3 strumenti/gear.py sito`: prende il programma dalla memoria del browser, controlla con l'impronta che sia quello del repo e lo riattiva. Risponde «pronto». Dopo ogni ricarica della pagina basta rifarla.
+2. Se risponde «manca» o «diverso» (memoria svuotata, altro browser, `sito.js` cambiato nel repo), si incolla per intero ciò che stampa `python3 strumenti/gear.py sito --intero`: risponde «installato» e lo rimette in memoria. Se risponde «copia diversa dal repo», nella copia c'è un errore: si rifà, niente è stato attivato.
+3. Se nemmeno questo va, si incolla `sito.js` così com'è, come fino al 28 dicembre.
+
+In memoria va `sito.js` senza le righe di commento, sotto la chiave `claude_sito_js` del sito del gioco, nel browser dell'app sul computer di Davide. Le funzioni sono le stesse: cambia solo come arrivano nella pagina. Provato sul sito il 28 dicembre alle 20:00 di Dublino.

@@ -1,6 +1,8 @@
-// Funzioni da incollare nella pagina di avasta-new-god.com (browser integrato o cloud) per il giro.
+// Funzioni per la pagina di avasta-new-god.com (browser integrato o cloud) per il giro.
 // Vivono in window finché la pagina non si ricarica: la navigazione fra le schede si fa
 // cliccando i collegamenti del sito, così restano. Provate il 26-27 dicembre 2026.
+// Dal 28 dicembre stanno nella memoria del browser e si riattivano con la riga di `python3 strumenti/gear.py sito`;
+// se questo file cambia (i commenti non contano), la riga risponde «diverso» e si incolla `gear.py sito --intero`.
 //
 //   await window.__L('Durin')                      legge una scheda dalla pagina aperta
 //   await window.__scrivi('Durin', testo)          scrive la prima casella vuota e la rilegge
