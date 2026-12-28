@@ -797,13 +797,13 @@
   },
   {
    "titolo": "stazione di ricarica",
-   "chi": "Baldrik; Varrik col Volt",
+   "chi": "Baldrik, che ha anche il Volt",
    "origine": "Noon del 22",
    "turno": "2026-12-29_10",
    "entro": "Entro il Noon del 29 dicembre",
    "prossimo": false,
    "corto": "Prima carica fatta al Noon del 27 (cella ausiliaria di Baldrik)",
-   "ora": "Prima carica fatta al Noon del 27 (cella ausiliaria di Baldrik); la prossima tocca al Volt di Varrik, una riga dentro il lavoro di chi è al banco. Dopo ogni carica spostare la scadenza di due giorni",
+   "ora": "Prima carica fatta al Noon del 27 (cella ausiliaria di Baldrik); la prossima tocca al Volt, ora di Baldrik, una riga dentro il lavoro di chi è al banco. Dopo ogni carica spostare la scadenza di due giorni",
    "finora": ""
   },
   {

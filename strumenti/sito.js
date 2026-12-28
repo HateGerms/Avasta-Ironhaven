@@ -8,6 +8,9 @@
 //   await window.__correggi('Durin', vecchio, nuovo)  cambia una prima casella già scritta
 //   await window.__correggi2('Durin', vecchio, nuovo) cambia una seconda casella già scritta
 //   await window.__server('Durin')                 rilegge le caselle dal server
+//   window.__leggiTutti()                          legge tutti e undici in background: aspettare window.__Rfine
+//   window.__compatta(base)                        la lettura leggera, per `gear.py ricomponi` (base: `gear.py impronte`)
+//   await window.__serverImpronte()                le caselle di tutti rilette dal server, per `piano.py segna-tutti`
 //
 // Il Gear si prende solo da __L: l'HTML scaricato con fetch lo dà incompleto.
 // Mentre il turno è in calcolo le caselle sono bloccate e __L dà inCalcolo: true.

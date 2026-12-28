@@ -29,7 +29,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
 | Motori elettrici | 12 finiti: il dodicesimo gira dritto al banco di Julia, con puleggia, interruttore e portafusibile; alla Midnight va sul mulino a sfere | Julia, Evening del 28 | Macchine |
 | Viveri | razioni per 12-14 giorni, più la carne salata del cinghiale | Kacia a Nymeris, Pre-dawn del 28; Vera, Afternoon del 28 | Tutti |
-| Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 1 alla baia di carico, 2 in arrivo | Gromm e Drogath, Midnight del 27 | Acciaio |
+| Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 2 alla baia di carico | Gromm, Pre-dawn del 28 | Acciaio |
 | Filo di bast | 1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28 | Vera, Noon del 28 | Tela, bende |
 | Tela di bast | 14 braccia sulla mensola asciutta: 7 di Nyx e 7 di Vera; la tela di prima è diventata 66 bende | Nyx, Morning del 28; Vera, Noon del 28 | Bende |
 | Linea telefonica isolata | 65 metri nuovi meno i 19 stesi al Morning del 28 | Aeryth, Morning del 28 | Telefono finito |
