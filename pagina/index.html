@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-forma="schede" data-aspetto="notte">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ironhaven oggi</title>
-<meta name="claude:search" content="Pagina di stato di una partita al gioco Avasta, per il telefono. In testa una mappa dipinta della cittadella con le persone dove sono adesso, da toccare; poi gli ordini e gli esiti dei sei turni della giornata, i messaggi per lo sviluppatore, gli obiettivi con i pezzi pronti e quelli che mancano, il magazzino con una ricerca. Notte blu, cornici di rame, lettere d'oro.">
+<title>Atlas oggi</title>
+<meta name="claude:search" content="Resoconto di una partita al gioco Avasta, per il telefono. In cima com'è andato l'ultimo turno, con gli esiti di ciascuno; poi le attese, la scala tecnologica con i passi fatti e quelli che mancano, le macchine da tenere vive e i messaggi per lo sviluppatore. Sobria, senza immagini: notte blu e lettere d'oro, oppure pergamena.">
 <!-- Questa pagina è fissa. A ogni turno cambia solo dati.json, che scrive strumenti/pagina.py. Come funziona: operativa/pagina.md -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.3.1/latin-600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.3.1/latin-700.css">
@@ -17,72 +17,67 @@
 <link rel="stylesheet" href="pagina.css">
 </head>
 <body>
-<div class="atlante">
-<figure class="mappa" id="mappa"><img src="arte/mappa.webp" width="1122" height="1402" alt="La mappa di Ironhaven, dipinta, con le persone dove sono adesso"></figure>
-<main>
 
-<header class="stato">
-<h1 class="solo-voce">Ironhaven oggi</h1>
-<p id="turno"></p>
-<p id="tra">Leggo i dati…</p>
+<!-- Solo per la prova: Davide sceglie forma e aspetto, poi questa riga si toglie. -->
+<div class="prova" id="prova">
+<span>Prova: scegli</span>
+<div role="group" aria-label="Forma"><button type="button" data-forma="schede">A schede</button><button type="button" data-forma="colonna">In colonna</button></div>
+<div role="group" aria-label="Aspetto"><button type="button" data-aspetto="notte">Notte</button><button type="button" data-aspetto="pergamena">Pergamena</button></div>
+</div>
+
+<header class="testata">
+<h1 class="insegna"><span>Atlas oggi</span></h1>
+<p class="ora"><span class="oro" id="turno"></span> <span id="tra">Leggo i dati…</span></p>
 <p class="salute" id="salute"></p>
 <nav class="avvisi" id="avvisi" aria-label="Tocca a te" hidden></nav>
 </header>
 
-<section id="giornata">
-<div class="guida" id="guida">
-<button type="button" id="prima" aria-label="Persona prima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
-<div><select id="persona" aria-label="Scegli una persona"><option value="">Tutti e undici</option></select></div>
-<button type="button" id="dopo" aria-label="Persona dopo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
-</div>
-<div id="tutti">
-<div class="turni" id="turni" role="tablist" aria-label="I turni della giornata"></div>
-<div id="pannelli"></div>
-</div>
-<div id="schede"></div>
+<nav class="sezioni" id="sezioni" aria-label="Le parti del resoconto">
+<button type="button" data-va="turni">Turni</button>
+<button type="button" data-va="attese">Attese</button>
+<button type="button" data-va="scala">Scala</button>
+<button type="button" data-va="macchine">Macchine</button>
+<button type="button" data-va="ratiba">Ratiba</button>
+</nav>
+
+<main>
+<section id="tocca" class="sempre" hidden>
+<h2><span class="oro">Tocca a te</span></h2>
+<ul class="righe" id="decisioni"></ul>
 </section>
 
-<section id="tocca" hidden>
-<h2><span class="oro">Tocca a te</span></h2>
-<ul class="dettagli" id="decisioni"></ul>
+<section id="turni">
+<h2 class="solo-voce">I turni</h2>
+<div class="turni" id="lista-turni" role="tablist" aria-label="I turni della giornata"></div>
+<div id="pannelli"></div>
+</section>
+
+<section id="attese">
+<h2><span class="oro">Le attese</span></h2>
+<p class="sotto">Che cosa ci aspettiamo, e che cosa è successo finora.</p>
+<div id="elenco-attese"></div>
+</section>
+
+<section id="scala">
+<h2><span class="oro">Scala tecnologica</span></h2>
+<p class="sotto">I passi fatti, quello in corso e quelli che mancano.</p>
+<div id="mete"></div>
+</section>
+
+<section id="macchine">
+<h2><span class="oro">Le macchine</span></h2>
+<p class="sotto" id="vive"></p>
+<div id="elenco-macchine"></div>
 </section>
 
 <section id="ratiba">
 <h2><span class="oro">Per Ratiba</span></h2>
 <p class="sotto">Le cose che nel gioco mancano o non tornano.</p>
-<article class="quadro posta">
-<img class="scena" src="arte/cancello.webp" alt="" width="720" height="343" loading="lazy">
-<div class="corpo" id="posta"></div>
-</article>
+<div class="posta" id="posta"></div>
 </section>
-
-<section id="obiettivi">
-<h2><span class="oro">Obiettivi</span></h2>
-<div id="mete"></div>
-</section>
-
-<section id="magazzino">
-<h2><span class="oro">Magazzino</span></h2>
-<article class="quadro dispensa">
-<img class="scena" src="arte/dispensa.webp" alt="" width="720" height="343" loading="lazy">
-<div class="corpo">
-<div class="cerca"><label for="cerca" class="solo-voce">Dove sta una cosa, nelle scorte o negli zaini</label><input type="search" id="cerca" placeholder="Cerca nelle scorte e negli zaini" autocomplete="off"></div>
-<p id="conto" aria-live="polite"></p>
-<ul id="trovati"></ul>
-<p class="finendo" id="finendo" hidden></p>
-<div id="scorte"></div>
-</div>
-</article>
-</section>
-
-<section id="resto" class="resto">
-<h2><span class="oro">Il resto</span></h2>
-<div id="altro"></div>
-</section>
-
-<footer>Dipinti dall'Atlante di Ironhaven. Le targhe dicono dove erano alla fine dell'ultimo turno letto.</footer>
 </main>
-</div>
+
+<footer id="piede"></footer>
 <script type="module" src="pagina.js"></script>
 </body>
 </html>

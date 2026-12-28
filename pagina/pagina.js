@@ -1,106 +1,123 @@
-// Ironhaven oggi. La pagina è fissa: tutto ciò che cambia a ogni turno sta in dati.json, scritto da strumenti/pagina.py.
-// Qui i dati si dispongono soltanto. Nei testi di dati.json vale il **grassetto**; tutto il resto è testo semplice.
+// Atlas oggi, il resoconto. La pagina è fissa: tutto ciò che cambia a ogni turno sta in dati.json, scritto da
+// strumenti/pagina.py. Qui i dati si dispongono soltanto. Nei testi di dati.json vale il **grassetto**.
 
 const $ = i => document.getElementById(i);
 const sicuro = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const ricco = s => sicuro(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>');
 const oro = s => `<span class="oro">${s}</span>`;
-const arte = n => self.ARTE?.[n] ?? `arte/${n}.webp`;
+const tanti = (n, uno, molti) => `${n} ${n === 1 ? uno : molti}`;
 const voce = (davanti, sommario, dentro, classe = '') =>
   `<details class="voce ${classe}"><summary>${davanti ? `<b>${davanti}</b>` : ''}<span>${sommario}</span></summary><div>${dentro}</div></details>`;
-const quadro = (classe, scena, corpo) =>
-  `<article class="quadro ${classe}"><img class="scena" src="${arte(scena)}" alt="" width="720" height="343" loading="lazy"><div class="corpo">${corpo}</div></article>`;
 
 let D;  // i dati del turno
 
-// --- i pezzi della pagina ---
+// --- i turni: com'è andata, e che cosa arriva ---
 
-function esito(r, testa) {
+function esito(r) {
   const bollo = r.segno === 'ok' ? '' : `<span class="bollo">${sicuro(r.parola)}</span> `;
   return voce(`<span class="segno ${r.segno}"></span><span class="solo-voce">${sicuro(r.parola)}</span>`,
-    `${testa} ${bollo}${sicuro(r.corto)}`, `<p>${ricco(r.racconto)}</p>`, r.segno);
+    `<span class="nome">${sicuro(r.chi)}</span> ${bollo}${sicuro(r.chiesto)}${r.numeri ? `<span class="numeri">${sicuro(r.numeri)}</span>` : ''}`,
+    `<p>${ricco(r.racconto)}</p>`, r.segno);
 }
 
 function pannello(t) {
-  if (t.arriva)
-    return `<h2>${oro('Ordini')}</h2><p class="sotto">${sicuro(t.nome)}. Per cambiarne uno dimmi il numero.</p>` + D.persone.map((p, k) => {
-      const o = p.ordini.find(x => x.turno === t.id);
-      return o ? voce(k + 1, `<span class="nome">${sicuro(p.nome)}</span> ${sicuro(o.it)}`, `<p lang="en">${sicuro(o.en)}</p>`) : '';
-    }).join('');
-  const parole = [['riuscito', 'riusciti'], ['in parte', 'in parte'], ['non riuscito', 'non riusciti']].map(([uno, tanti]) => {
-    const n = t.esiti.filter(r => r.parola === uno).length;
-    return n ? `${n} ${n === 1 ? uno : tanti}` : '';
-  }).filter(Boolean);
-  const peso = {no: 0, parte: 1, ok: 2};
-  return `<h2>${oro(sicuro(t.nome))}</h2><p class="sotto">${sicuro(t.giorno)}: ${parole.join(', ')}.</p>` +
-    [...t.esiti].sort((a, b) => peso[a.segno] - peso[b.segno]).map(r => esito(r, `<span class="nome">${sicuro(r.chi)}</span>`)).join('');
-}
-
-function scheda(p, k) {
-  const posto = D.luoghi[p.luogo]?.nome ?? (p.posto || 'Posto non letto');
-  let h = `<div class="capo"><span>${sicuro(posto)}</span><span>${k} di ${D.persone.length}</span></div><h3>${oro(sicuro(p.nome))}</h3>`;
-  for (const o of p.ordini) {
-    const t = D.turni.find(x => x.id === o.turno);
-    h += `<h4>${sicuro(t.nome)}, alle ${t.ora}:00</h4><p class="ordine">${sicuro(o.it)}</p>` + voce('', 'Il testo inglese', `<p lang="en">${sicuro(o.en)}</p>`, 'largo');
+  if (t.arriva) {
+    const attese = t.id === D.prossimo.id ? D.attese.filter(a => a.prossimo) : [];
+    return `<div class="rapporto"><p class="giorno">In arrivo, ${sicuro(t.giorno)}</p><h3>${oro(sicuro(t.nome))}</h3><p class="conto">Si calcola alle ${t.ora}:00.</p>` +
+      (attese.length ? `<h4>Ci aspettiamo</h4><ul class="righe">${attese.map(a => `<li><strong>${ricco(a.titolo)}:</strong> ${sicuro(a.corto)}</li>`).join('')}</ul>` +
+        '<button type="button" class="altre" data-va="attese">Tutte le attese</button>' : '') +
+      '<h4>Gli ordini</h4>' + D.persone.map((p, k) => {
+        const o = p.ordini.find(x => x.turno === t.id);
+        return o ? voce(k + 1, `<span class="nome">${sicuro(p.nome)}</span> ${sicuro(o.it)}`, `<p lang="en">${sicuro(o.en)}</p>`) : '';
+      }).join('') + '<p class="nota">Per cambiarne uno dimmi il numero.</p></div>';
   }
-  const andata = D.turni.filter(t => !t.arriva).reverse()
-    .flatMap(t => t.esiti.filter(r => r.chi === p.nome).map(r => esito(r, `<span class="quando">${sicuro(t.nome)}</span>`))).join('');
-  if (andata) h += `<h4>Com'è andata</h4>${andata}`;
-  h += voce('', `Lo zaino, ${p.zaino.length} voci`, `<ul class="dettagli zaino" lang="en">${p.zaino.map(v => `<li>${sicuro(v)}</li>`).join('')}</ul>`, 'largo');
-  return `<article class="scheda" id="scheda-${sicuro(p.nome)}" hidden>${h}<button type="button" class="torna">Torna a tutti</button></article>`;
+  const n = q => t.esiti.filter(r => r.segno === q).length;
+  const conto = [`${tanti(n('ok'), 'riuscito', 'riusciti')} su ${t.esiti.length}`, n('parte') ? `${n('parte')} in parte` : '',
+    n('no') ? tanti(n('no'), 'non riuscito', 'non riusciti') : ''].filter(Boolean).join(', ');
+  const storti = t.esiti.filter(r => r.segno !== 'ok'), peso = {no: 0, parte: 1, ok: 2};
+  return `<div class="rapporto"><p class="giorno">${sicuro(t.giorno)}</p><h3>${oro(sicuro(t.nome))}</h3><p class="conto">${conto}.</p>` +
+    `<div class="punti" role="img" aria-label="${conto}">${t.esiti.map(r => `<span class="segno ${r.segno}"></span>`).join('')}</div>` +
+    (storti.length ? `<div class="sapere"><h4>Da sapere</h4><ul>${storti.map(r =>
+      `<li class="${r.segno}"><span class="nome">${sicuro(r.chi)}</span> <span class="bollo">${sicuro(r.parola)}</span>${ricco(r.nota)}</li>`).join('')}</ul></div>` : '') +
+    '<h4>Uno per uno</h4>' + [...t.esiti].sort((a, b) => peso[a.segno] - peso[b.segno]).map(esito).join('') + '</div>';
 }
 
-function targhe() {
-  return Object.entries(D.luoghi).map(([k, l]) => {
-    const qui = D.persone.filter(p => p.luogo === k);
-    return qui.length ? `<div class="gente ${k}" style="left:${l.sinistra}%;top:${l.alto}%;width:${l.largo}%">` + qui.map(p =>
-      `<button type="button" data-chi="${sicuro(p.nome)}" aria-pressed="false" aria-label="${sicuro(p.nome)}, ${sicuro(l.nome)}">${sicuro(p.nome)}</button>`).join('') + '</div>' : '';
-  }).join('');
+// --- le attese, per scadenza ---
+
+function attese() {
+  const gruppi = {};
+  for (const a of D.attese) (gruppi[a.entro] ??= []).push(a);
+  const pezzo = (etichetta, testo) => testo ? `<span class="etichetta">${etichetta}</span><p>${ricco(testo)}</p>` : '';
+  return Object.entries(gruppi).map(([entro, v]) => `<h4>${sicuro(entro)}</h4>` + v.map(a =>
+    voce('', `<span class="titolo">${ricco(a.titolo)}</span><span>${sicuro(a.corto)}</span>`,
+      `<p>${ricco(a.ora)}</p>` + pezzo('Finora', a.finora) + pezzo('Da dove nasce', a.origine) + pezzo('Chi e dove', a.chi), 'largo attesa')).join('')).join('');
 }
+
+// --- la scala tecnologica ---
+
+function meta(p) {
+  const per = k => p.pezzi.filter(x => x.segno === k), fatti = per('fatto');
+  const lingotti = ['fatto', 'adesso', 'manca', 'fermo'].flatMap(per).map(x => `<i class="${x.segno}"></i>`).join('');
+  const passo = (x, senza) => `<li class="${x.segno}">` + voce('',
+    `<span class="quando">${sicuro(x.quando || senza)}</span><span class="passo">${ricco(x.nome)}</span>${sicuro(x.corto)}`, `<p>${ricco(x.testo)}</p>`, 'largo') + '</li>';
+  const gradini = (fatti.length ? '<li class="fatto">' + voce('', `<span class="passo">${tanti(fatti.length, 'passo fatto', 'passi fatti')}</span>`,
+    `<ul class="fatti">${fatti.map(x => `<li><span>${ricco(x.nome)}</span><i>${sicuro(x.quando)}</i></li>`).join('')}</ul>`, 'largo') + '</li>' : '') +
+    per('adesso').map(x => passo(x, 'in corso')).join('') + per('manca').map(x => passo(x, 'da programmare')).join('') + per('fermo').map(x => passo(x, 'fermo')).join('');
+  const conto = `${tanti(fatti.length, 'passo fatto', 'passi fatti')} su ${p.pezzi.length}`;
+  return `<article class="meta"><h3>${oro(ricco(p.titolo))}</h3><p class="conto">${conto}</p>` +
+    `<div class="lingotti" role="img" aria-label="${conto}, ${per('adesso').length} in corso">${lingotti}</div><ol class="gradini">${gradini}</ol></article>`;
+}
+
+function scala() {
+  const di = tipo => D.scala.filter(p => p.tipo === tipo);
+  const gruppo = (titolo, righe) => righe.length ? voce('', `${titolo}, ${righe.length}`,
+    `<ul class="righe">${righe.map(([a, b]) => `<li><strong>${ricco(a)}:</strong> ${ricco(b)}</li>`).join('')}</ul>`, 'largo gruppo') : '';
+  return di('attivo').map(meta).join('') + gruppo('Fermi', di('fermo').map(p => [p.titolo, p.nota])) +
+    gruppo('In coda', D.coda.map(x => [x.titolo, x.testo])) + gruppo('Finiti', di('finito').map(p => [p.titolo, p.obiettivo || p.nota]));
+}
+
+// --- le macchine da tenere vive nel racconto ---
+
+function macchine() {
+  const v = D.macchine.voci, di = stato => v.filter(x => x.stato === stato);
+  const perRatiba = {mandato: 'Segnalata a Ratiba, aspetto la risposta.', risolto: 'Segnalata a Ratiba, risolta.'};
+  const riga = x => `<li class="${x.stato}"><b>${sicuro(x.nome)}</b>` + (x.stato === 'assente'
+    ? `<i>non trovata</i><em>${sicuro(x.dettaglio)}. ${perRatiba[x.ratiba] ?? '<button type="button" class="verso" data-va="ratiba">Da segnalare a Ratiba</button>'}</em>`
+    : `<i>${sicuro(x.dettaglio)}</i>`) + '</li>';
+  const blocco = ([stato, titolo]) => di(stato).length ? `<h4>${titolo}</h4><ul class="macchine">${di(stato).map(riga).join('')}</ul>` : '';
+  return [['assente', 'Non trovate'], ['scaduta', 'Da far nominare, in casa'], ['domani', 'Scadono domani'], ['fuori', 'Da far nominare, fuori dalle mura']].map(blocco).join('') +
+    voce('', `Le altre ${di('viva').length}, a posto`, `<ul class="macchine">${di('viva').map(riga).join('')}</ul>`, 'largo gruppo');
+}
+
+// --- per Ratiba ---
 
 function posta() {
   const r = D.ratiba;
   let h = '';
   if (r.messaggi.length) {
-    h += `<h3>${oro('Da mandare')}</h3>` + r.domande.map(x => `<p class="domanda">${ricco(x)}</p>`).join('');
+    h += '<h4>Da mandare</h4>' + r.domande.map(x => `<p class="domanda">${ricco(x)}</p>`).join('');
     r.messaggi.forEach((m, k) => {
       h += `<button type="button" class="copia" data-copia="messaggio${k + 1}">Copia il messaggio</button>` +
-        voce('', 'Leggi il messaggio', `<textarea id="messaggio${k + 1}" readonly lang="en" aria-label="Messaggio per Ratiba">${sicuro(m)}</textarea>`);
+        voce('', 'Leggi il messaggio', `<textarea id="messaggio${k + 1}" readonly lang="en" aria-label="Messaggio per Ratiba">${sicuro(m)}</textarea>`, 'largo');
     });
   }
   for (const [chiave, titolo, segno] of [['mandati', 'Mandati, aspetto la risposta', 'mandato'], ['aperti', 'Ancora aperti', 'manca'], ['risolti', 'Risolti', 'fatto']])
-    if (r[chiave].length) h += `<h3>${titolo}</h3><ul class="pezzi">${r[chiave].map(n => `<li class="${segno}">${ricco(n)}</li>`).join('')}</ul>`;
+    if (r[chiave].length) h += `<h4>${titolo}</h4><ul class="casi">${r[chiave].map(n => `<li class="${segno}">${ricco(n)}</li>`).join('')}</ul>`;
   return h || '<p>Niente da segnalare.</p>';
 }
 
-function obiettivo(p) {
-  const per = Object.fromEntries(['fatto', 'adesso', 'manca', 'fermo'].map(k => [k, p.pezzi.filter(x => x.segno === k)]));
-  const lingotti = Object.values(per).flat().map(x => `<i class="${x.segno}"></i>`).join('');
-  const elenco = [['adesso', 'Si lavora adesso'], ['manca', 'Da fare'], ['fermo', 'Fermo']].filter(([k]) => per[k].length).map(([k, titolo]) =>
-    `<h4 class="${k}">${titolo}</h4><ul>${per[k].map(x => `<li class="${k}">${ricco(x.nome)}</li>`).join('')}</ul>`).join('');
-  const tutto = `<p>${ricco(p.obiettivo)}</p><ul class="dettagli">` + ['adesso', 'manca', 'fermo', 'fatto'].flatMap(k => per[k])
-    .map(x => `<li><strong>${ricco(x.nome)}:</strong> ${ricco(x.testo)}</li>`).join('') + '</ul>';
-  return quadro('meta', p.scena, `<h3>${oro(ricco(p.titolo))}</h3><p class="conto">${per.fatto.length} pezzi pronti su ${p.pezzi.length}</p>` +
-    `<div class="lingotti" role="img" aria-label="${per.fatto.length} pronti, ${per.adesso.length} in lavorazione, ${per.manca.length} da fare">${lingotti}</div>` +
-    `<div class="pezzi">${elenco}</div>` + voce('', 'Tutti i pezzi, uno per uno', tutto, 'largo'));
-}
-
 function disegna() {
-  $('turno').innerHTML = oro(sicuro(D.prossimo.nome));
+  $('turno').textContent = D.prossimo.nome;
   const feriti = D.persone.filter(p => p.salute && p.salute !== 'Healthy').map(p => `${p.nome}, ${p.salute}`);
-  const altrove = D.persone.filter(p => !D.luoghi[p.luogo]).map(p => `${p.nome}, ${p.posto || 'posto non letto'}`);
-  $('salute').textContent = (feriti.length ? `Da curare: ${feriti.join('; ')}` : 'Tutti e undici in salute') + ` dopo ${D.turno.con_articolo}.` +
-    (altrove.length ? ` Fuori dalla mappa: ${altrove.join('; ')}.` : '');
-  const avvisi = [], nm = D.ratiba.messaggi.length, nd = D.tocca.length;
-  if (nm) avvisi.push(`<a href="#ratiba">${nm === 1 ? 'Un messaggio' : `${nm} messaggi`} per Ratiba</a>`);
-  if (nd) avvisi.push(`<a href="#tocca">${nd === 1 ? 'Una decisione tua' : `${nd} decisioni tue`}</a>`);
-  $('avvisi').innerHTML = avvisi.join('');
-  $('avvisi').hidden = !avvisi.length;
+  $('salute').textContent = (feriti.length ? `Da curare: ${feriti.join('; ')}` : 'Tutti e undici in salute') + ` dopo ${D.turno.con_articolo}.`;
+  const nm = D.ratiba.messaggi.length;
+  $('avvisi').innerHTML = nm ? `<button type="button" data-va="ratiba">${nm === 1 ? 'Un messaggio' : `${nm} messaggi`} per Ratiba</button>` : '';
+  $('avvisi').hidden = !nm;
+  $('decisioni').innerHTML = D.tocca.map(x => `<li>${ricco(x)}</li>`).join('');
+  $('tocca').hidden = !D.tocca.length;
 
-  $('mappa').insertAdjacentHTML('beforeend', targhe());
-  $('persona').insertAdjacentHTML('beforeend', D.persone.map(p => `<option value="${sicuro(p.nome)}">${sicuro(p.nome)}</option>`).join(''));
-  const scelto = (D.turni.find(t => t.arriva) ?? D.turni.at(-1)).id;
-  $('turni').innerHTML = D.turni.map(t => {
+  const scelto = D.turni.some(t => t.id === D.turno.id) ? D.turno.id : D.turni[0].id;  // si apre sull'ultimo turno risolto
+  $('lista-turni').innerHTML = D.turni.map(t => {
     const ora = t.id.slice(-2), qui = t.id === scelto;
     const sotto = t.arriva ? 'in arrivo' : `${t.esiti.filter(r => r.segno === 'ok').length} su ${t.esiti.length}`;
     return `<button type="button" role="tab" id="t${ora}" aria-controls="p${ora}" aria-selected="${qui}"${qui ? '' : ' tabindex="-1"'} class="${t.arriva ? 'arriva' : ''}">` +
@@ -108,27 +125,23 @@ function disegna() {
   }).join('');
   $('pannelli').innerHTML = D.turni.map(t =>
     `<div role="tabpanel" id="p${t.id.slice(-2)}" aria-labelledby="t${t.id.slice(-2)}"${t.id === scelto ? '' : ' hidden'}>${pannello(t)}</div>`).join('');
-  $('schede').innerHTML = D.persone.map((p, k) => scheda(p, k + 1)).join('');
 
-  $('decisioni').innerHTML = D.tocca.map(x => `<li>${ricco(x)}</li>`).join('');
-  $('tocca').hidden = !nd;
+  $('elenco-attese').innerHTML = attese();
+  $('mete').innerHTML = scala();
+  $('vive').textContent = `${D.macchine.vive} su ${D.macchine.tutte} nominate negli ultimi cinque giorni.`;
+  $('elenco-macchine').innerHTML = macchine();
   $('posta').innerHTML = posta();
-  $('mete').innerHTML = D.obiettivi.map(obiettivo).join('');
-  if (D.magazzino.finendo) {
-    $('finendo').innerHTML = `<b>Sta finendo:</b> ${ricco(D.magazzino.finendo)}.`;
-    $('finendo').hidden = false;
-  }
-  $('scorte').innerHTML = D.magazzino.gruppi.map(g => voce('', g.nome === 'Grezzo' ? 'Grezzo, da lavorare' : sicuro(g.nome), g.voci.map(r =>
-    `<details class="voce scorta"><summary><span>${ricco(r.voce)}</span><span>${sicuro(r.poco)}</span></summary><div><p>${ricco(r.quanto)}</p><p>${ricco(r.fonte)}</p></div></details>`).join(''), 'gruppo')).join('');
-  $('altro').innerHTML = D.resto.map(g => voce('', sicuro(g.titolo),
-    `<ul class="dettagli">${g.righe.map(([a, b]) => `<li><strong>${ricco(a)}:</strong> ${ricco(b)}</li>`).join('')}</ul>`, 'gruppo')).join('');
+  const ultimo = D.turni.find(t => t.id === D.turno.id);
+  $('piede').textContent = `Resoconto dopo ${D.turno.con_articolo}${ultimo ? ` del ${ultimo.giorno}` : ''}. Si aggiorna a ogni giro.`;
 }
 
 // --- i tocchi ---
 
 function avvia(prima = {}) {
   // Ciò che stavi guardando torna com'era quando il giro aggiorna la pagina.
-  const stato = {persona: D.persone.some(p => p.nome === prima.persona) ? prima.persona : '', cerca: typeof prima.cerca === 'string' ? prima.cerca : ''};
+  const parti = [...document.querySelectorAll('.sezioni button')], corpo = document.documentElement.dataset;
+  const stato = {sezione: parti.some(b => b.dataset.va === prima.sezione) ? prima.sezione : 'turni',
+    forma: ['schede', 'colonna'].includes(prima.forma) ? prima.forma : corpo.forma, aspetto: ['notte', 'pergamena'].includes(prima.aspetto) ? prima.aspetto : corpo.aspetto};
   self.claude?.hot?.snapshot?.(() => stato);
 
   // A che punto è la giornata: si ricalcola da sola finché la pagina è aperta.
@@ -141,10 +154,25 @@ function avvia(prima = {}) {
     if (n < T) testo = 'fra ' + [h ? h + (h > 1 ? ' ore' : ' ora') : '', r || !h ? r + (r === 1 ? ' minuto' : ' minuti') : ''].filter(Boolean).join(' e ');
     else if (n < G) testo = `in calcolo sul sito, il giro parte alle ${oragiro}`;
     else if (n - G < 40 * 6e4) testo = `risolto: il giro delle ${oragiro} aggiorna la pagina entro le ${orafine}`;
-    else testo = `il giro delle ${oragiro} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat`;
+    else testo = `risolto, ma il giro delle ${oragiro} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat`;
     $('tra').textContent = testo;
   };
   dico(); setInterval(dico, 3e4);
+
+  // Le parti del resoconto: a schede se ne vede una alla volta, in colonna ci si salta.
+  const va = (id, scorri) => {
+    const parte = parti.find(b => b.dataset.va === id);
+    if (parte) {
+      stato.sezione = id;
+      parti.forEach(b => b.setAttribute('aria-current', b === parte));
+      document.querySelectorAll('main > section').forEach(s => s.classList.toggle('qui', s.id === id));
+    }
+    if (!scorri) return;
+    const dove = corpo.forma === 'schede' && parte ? $('sezioni') : $(id), liscio = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
+    if (dove !== $('sezioni') || $('sezioni').getBoundingClientRect().top <= 0) dove.scrollIntoView({behavior: liscio, block: 'start'});
+  };
+  document.addEventListener('click', e => { const b = e.target.closest('[data-va]'); if (b) va(b.dataset.va, true); });
+  va(stato.sezione);
 
   // I sei turni.
   const tasti = [...document.querySelectorAll('[role=tab]')];
@@ -154,22 +182,6 @@ function avvia(prima = {}) {
     t.onkeydown = e => { const d = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (d) { e.preventDefault(); const x = tasti[(i + d + tasti.length) % tasti.length]; apri(x); x.focus(); } };
   });
 
-  // Una persona alla volta: dalla mappa, dal menu o con le frecce.
-  const scelta = $('persona'), nomi = [...document.querySelectorAll('.gente button')];
-  const mostra = (n, vai) => {
-    scelta.value = stato.persona = n;
-    $('tutti').hidden = n !== '';
-    document.querySelectorAll('.scheda').forEach(x => x.hidden = x.id !== 'scheda-' + n);
-    nomi.forEach(x => x.setAttribute('aria-pressed', x.dataset.chi === n));
-    if (vai) $('guida').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start'});
-  };
-  scelta.onchange = () => mostra(scelta.value);
-  nomi.forEach(x => x.onclick = () => mostra(x.dataset.chi, true));
-  const passo = d => { const o = scelta.options; mostra(o[(scelta.selectedIndex + d + o.length) % o.length].value); };
-  $('prima').onclick = () => passo(-1); $('dopo').onclick = () => passo(1);
-  document.querySelectorAll('.torna').forEach(x => x.onclick = () => mostra('', true));
-  if (stato.persona) mostra(stato.persona);
-
   // Messaggi da copiare.
   document.querySelectorAll('[data-copia]').forEach(b => b.onclick = async () => {
     const t = $(b.dataset.copia);
@@ -177,24 +189,14 @@ function avvia(prima = {}) {
     catch { t.closest('details').open = true; t.focus(); t.select(); b.textContent = 'Tieni premuto sul testo e copia'; }
   });
 
-  // Dove sta una cosa: zaini e magazzino insieme.
-  const semplice = s => s.replace(/\*\*|`/g, '');
-  const cose = [...D.persone.flatMap(p => p.zaino.map(v => [p.nome, v])),
-    ...D.magazzino.gruppi.flatMap(g => g.voci.map(r => ['Magazzino', `${semplice(r.voce)}: ${semplice(r.quanto)}`]))];
-  const campo = $('cerca'), lista = $('trovati'), conto = $('conto');
-  const cerca = () => {
-    const parole = (stato.cerca = campo.value).toLowerCase().split(/\s+/).filter(Boolean);
-    lista.textContent = '';
-    if (!parole.length) { conto.textContent = ''; return; }
-    const trovati = cose.filter(z => parole.every(p => z[1].toLowerCase().includes(p)));
-    conto.textContent = trovati.length ? trovati.length + (trovati.length === 1 ? ' voce' : ' voci') : 'Niente con queste parole. Negli zaini i nomi sono in inglese, per esempio light stone.';
-    for (const [chi, v] of trovati.slice(0, 60)) {
-      const li = document.createElement('li'), n = document.createElement('span');
-      n.className = 'nome'; n.textContent = chi; li.append(n, ' ' + v); lista.append(li);
-    }
+  // Solo per la prova: forma e aspetto a scelta.
+  const scelte = [...document.querySelectorAll('.prova button')];
+  const vesti = () => {
+    corpo.forma = stato.forma; corpo.aspetto = stato.aspetto;
+    scelte.forEach(b => b.setAttribute('aria-pressed', b.dataset.forma === stato.forma || b.dataset.aspetto === stato.aspetto));
   };
-  campo.addEventListener('input', cerca);
-  campo.value = stato.cerca; cerca();
+  scelte.forEach(b => b.onclick = () => { Object.assign(stato, b.dataset); vesti(); });
+  vesti();
 }
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---
@@ -205,6 +207,6 @@ try {
   const caldo = self.claude?.hot;
   caldo?.ready ? caldo.ready(avvia) : avvia(caldo?.data ?? {});
 } catch (errore) {
-  $('tra').textContent = 'Non riesco a leggere i dati della pagina. Riprova fra poco, o scrivi «pagina» in chat.';
+  $('tra').textContent = 'Non riesco a leggere i dati. Riprova fra poco, o scrivi «pagina» in chat.';
   console.error(errore);
 }

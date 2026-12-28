@@ -1,15 +1,14 @@
-"""I dati della pagina «Ironhaven oggi». Elaborazione locale, senza rete.
+"""I dati della pagina «Atlas oggi», il resoconto per il telefono di Davide. Elaborazione locale, senza rete.
 
-La pagina è fissa e sta su git, in pagina/: index.html, pagina.css, pagina.js e i dipinti in arte/ (stile dell'Atlante
-di Davide, 28 dicembre 2026). A ogni turno cambia solo pagina/dati.json, che questo programma riscrive dai file del
-giro: registro, piano, letture, stato, attese, progetti, scorte, segnalazioni, manutenzione (operativa/pagina.md).
+La pagina è fissa e sta su git, in pagina/: index.html, pagina.css, pagina.js. A ogni turno cambia solo
+pagina/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, stato, attese, progetti,
+segnalazioni, manutenzione (operativa/pagina.md).
 
     python3 strumenti/pagina.py            riscrive pagina/dati.json
     python3 strumenti/pagina.py --unica    in più pagina/unica.html, un file solo da guardare senza pubblicare niente
 
 Se i dati hanno un guasto il file non si tocca: la pagina resta al turno prima e lo dice da sola.
 """
-import base64
 import csv
 from datetime import datetime, timedelta
 import json
@@ -30,25 +29,8 @@ MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", 
         "novembre", "dicembre"]
 # Il segno all'inizio di ogni «Stato» in progetti.md.
 SEGNI = {"✅": "fatto", "🔄": "adesso", "⬜": "manca", "⏸": "fermo", "⏹": "fermo"}
-# La colonna «Gruppo» di scorte.md, nell'ordine in cui la pagina li mostra.
-GRUPPI = ["Per costruire", "Chimica", "Viveri e casa", "Armi e munizioni", "Grezzo"]
 ESITI = {"❌": ("no", "non riuscito"), "⚠️": ("parte", "in parte"), "✅": ("ok", "riuscito")}
 ARTICOLI = {"Midnight": "la ", "Afternoon": "l'", "Evening": "l'"}
-# Dove mettere le targhe sulla mappa: parola nel posto letto dalla scheda -> luogo; vale la prima parola che si trova.
-# Luogo -> nome, poi sinistra, alto e larghezza del gruppo in pixel del dipinto (1122 x 1402), sotto il cartello dipinto.
-POSTI = [("chemistry", "laboratorio"), ("laborator", "laboratorio"), ("textile", "telaio"), ("leather", "conceria"), ("tannery", "conceria"),
-         ("drying house", "sala"), ("promenade", "piazza"), ("loading bay", "piazza"), ("ore workings", "miniera"), ("secondary", "miniera"),
-         ("gatehouse", "cancello"), ("siege gate", "cancello"), ("eastern slope", "centrale"), ("power plant", "centrale"),
-         ("forge terrace", "forgia"), ("zone a", "reggia"), ("zone b", "alloggi"), ("zone c", "alcova"), ("zone d", "sala"),
-         ("hearth", "sala"), ("quartermaster", "sala"), ("residential", "sala")]
-LUOGHI = {"forgia": ("Upper Forge Terrace", 330, 425, 640), "sala": ("Common Hall, Zone D", 556, 617, 562),
-          "laboratorio": ("Chemistry Lab", 690, 779, 200), "telaio": ("Textile Corner", 860, 779, 210),
-          "piazza": ("Central Promenade", 360, 775, 340), "conceria": ("Tannery", 690, 944, 320),
-          "miniera": ("Mines", 30, 1045, 400), "cancello": ("Inner Siege Gate", 370, 970, 334),
-          "centrale": ("Power Plant & Foundry", 880, 331, 236), "reggia": ("Ironcrown Sanctum", 12, 433, 290),
-          "alloggi": ("Living Quarters, Zone B", 12, 666, 640), "alcova": ("Guardians' Alcove", 12, 842, 500)}
-# La scena dipinta di ogni obiettivo, dalla parola nel titolo.
-SCENE = [("fonte", "fonte"), ("canne", "officina"), ("lega", "fonderia"), ("", "officina")]
 
 
 # --- lettura dei file del giro ---
@@ -79,8 +61,12 @@ def quando(t):
 
 def pulito(testo):
     """Una riga di markdown senza collegamenti né segni: resta il **grassetto**, che la pagina sa leggere."""
-    testo = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", testo)
-    return re.sub(r"[📜📝🗣]\s*", "", testo).strip()
+    testo = re.sub(r"\[([^\]]+)\]\([^)]*\)", "\x00\\1", testo)
+    testo = re.sub(r"\s*\(\x00[^()]*\)", "", testo)  # una parentesi che comincia con un rimando è una nota per chi fa il giro
+    testo = re.sub(r"[📜📝🗣]\s*", "", testo.replace("\x00", ""))
+    for segno_, parola in (("✅", "✓"), ("⚠️", "in parte"), ("❌", "non riuscito"), ("❗", "")):
+        testo = testo.replace(segno_, parola)
+    return re.sub(r"  +", " ", testo).strip()
 
 
 def piano_testo(testo):
@@ -135,11 +121,6 @@ def in_breve(testo, limite=110):
     return primo if len(primo) <= limite else primo[:limite - 1].rsplit(" ", 1)[0] + "…"
 
 
-def quantita(testo):
-    """Il numero della scorta senza il resto: fino a parentesi, virgola, punto e virgola o due punti."""
-    return re.split(r"\s\(|[;:,](?=\s)", piano_testo(testo))[0].strip()
-
-
 def esiti(t):
     for tab in tabelle(leggi(f"registri/{t}.md")):
         if tab and "Segno" in tab[0]:
@@ -188,14 +169,14 @@ def ratiba():
         for r in tab:
             if "Testo" in r:
                 nome, stato, chiusa = r["Macchinario e reparto"].split(",")[0], r["Stato e data dell'invio"], r["Chiusura e fonte"]
-                testo = r["Testo"] if r["Testo"].startswith("Hi ") else ""
+                testo, chiave = r["Testo"] if r["Testo"].startswith("Hi ") else "", r.get("Primo turno.ID", "").rpartition(".")[2]
             elif "Fatto, con date e turni" in r:
-                nome, stato, chiusa, testo = r["Caso"], r["Stato"], r["Stato"], ""
+                nome, stato, chiusa, testo, chiave = r["Caso"], r["Stato"], r["Stato"], "", ""
             else:
                 continue
             tipo = ("risolto" if chiusa.lower().startswith("chius") else
                     "mandato" if re.search(r"\b(inviat|mandat)[oa]\b", stato) else "da mandare" if "Testo" in r else "aperto")
-            casi.append(dict(nome=nome, tipo=tipo, testo=testo if testo not in visti else ""))
+            casi.append(dict(nome=nome, tipo=tipo, chiave=chiave, testo=testo if testo not in visti else ""))
             visti.add(testo)
     return casi
 
@@ -206,13 +187,15 @@ def aspettano():
     return [x for x in righe if "Ratiba" in x], [x for x in righe if "Ratiba" not in x]
 
 
-def programma():
+def attese():
+    """Le righe di attese.md con una scadenza: che cosa, chi, da dove nasce, entro quando e che cosa ci si aspetta."""
     fuori = []
     for r in leggi("attese.md").splitlines():
-        mm = re.match(r"^\| \*\*(.+?)\*\*", r)
-        q = re.search(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]\s*(.*?)\s*\|?\s*$", r)
-        if mm and q:
-            fuori.append(dict(titolo=mm.group(1), turno=q.group(1)))
+        c = celle(r) if r.startswith("|") else [""]
+        titolo, q = re.match(r"\*\*(.+?)\*\*", c[0]), re.match(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]\s*(.*)$", c[-1])
+        if titolo and q:
+            chi, origine = (c[1], c[2]) if len(c) == 4 else ("", "")
+            fuori.append(dict(titolo=titolo.group(1), chi=chi.strip("—- "), origine=origine, turno=q.group(1), testo=q.group(2)))
     return sorted(fuori, key=lambda x: x["turno"])
 
 
@@ -226,28 +209,14 @@ def dati():
     with (RADICE / "allineamenti" / "beni.csv").open(encoding="utf-8", newline="") as f:
         elenco = list(csv.DictReader(f))
     eventi = [json.loads(r) for r in leggi("allineamenti/aron.jsonl").splitlines() if r.strip()]
-    beni = m.ricostruisci(elenco, eventi)
-    tm = eventi[-1]["turno"]
-    oggi = m.oggi(tm)
-    domani = [beni[k]["bene"] for k, b in m.seguite(beni).items()
-              if not b["assenza"] and m.scadenza(b) and (m.scadenza(b) - oggi).days == 1]
-    finendo = re.search(r"Stanno finendo ([^.]+)\.", sezione(leggi("stato.md"), "Scorte"))
-    scorte = (tabelle(sezione(leggi("allineamenti/scorte.md"), "Scorte")) or [[]])[0]
     lavori, coda = progetti()
     recenti = passati[-(6 - max(len(prossimi), 1)):]
     return dict(turno=t, piano=piano, prossimi=prossimi, passati=recenti, esiti={x: esiti(x) for x in recenti}, lettura=lettura,
-                progetti=lavori, coda=coda, scorte=scorte, finendo=finendo.group(1) if finendo else "",
-                aspettano=aspettano(), ratiba=ratiba(), programma=programma(), zone=m.confermate(beni, tm), beni=beni,
-                scadute=m.scadute(beni, tm), domani=domani)
+                progetti=lavori, coda=coda, aspettano=aspettano(), ratiba=ratiba(), attese=attese(),
+                beni=m.ricostruisci(elenco, eventi), oggi=m.oggi(eventi[-1]["turno"]))
 
 
 # --- i dati della pagina ---
-
-def luogo(d, n):
-    """La chiave del posto sulla mappa e le parole della scheda."""
-    detto = (d["lettura"].get(n) or {}).get("luogo") or ""
-    return next((v for k, v in POSTI if k in detto.lower()), ""), detto
-
 
 def ordine(d, n, i):
     """L'ordine di un personaggio per la casella i: la riga in italiano e il testo inglese."""
@@ -256,64 +225,93 @@ def ordine(d, n, i):
 
 
 def esito(r):
-    """Una riga d'esito: il segno, che lavoro era col numero, e il racconto."""
+    """Una riga d'esito: che cosa si era chiesto, com'è andata, il numero, e per ciò che non è riuscito la frase da sapere."""
     c, parola = ESITI.get(r["Segno"].strip(), ("parte", "da leggere"))
-    numeri = piano_testo(r.get("Numeri", "")).strip("— ")
-    corto = in_breve(piano_testo(r.get("Ordine", "")), 80) + (f": {numeri}" if numeri else "")
-    return dict(chi=r["Chi"], segno=c, parola=parola, corto=corto, racconto=pulito(r.get("Che cosa è successo", "")))
+    racconto = pulito(r.get("Che cosa è successo", ""))
+    forte = re.findall(r"\*\*(.+?)\*\*", racconto)
+    return dict(chi=r["Chi"], segno=c, parola=parola, chiesto=piano_testo(r.get("Ordine", "")), numeri=piano_testo(r.get("Numeri", "")).strip("— "),
+                racconto=racconto, nota="" if c == "ok" else " ".join(forte) if forte else in_breve(piano_testo(racconto), 160))
 
 
-def resto(d):
-    fermi, finiti = ([p for p in d["progetti"] if p["tipo"] == x] for x in ("fermo", "finito"))
-    beni = d["beni"]
-    fatte = sum(len(v[0]) for v in d["zone"].values())
-    tutte = fatte + sum(len(v[1]) for v in d["zone"].values())
-    casa = [beni[k]["bene"] for k in d["scadute"] if beni[k]["accesso"] not in m.FUORI]
-    lontane = [beni[k]["bene"] for k in d["scadute"] if beni[k]["accesso"] in m.FUORI]
-    gruppi = [("Fermi e in coda", [(p["titolo"], p["pausa"]) for p in fermi] + [(x["titolo"], x["testo"]) for x in d["coda"]]),
-              ("Finiti", [(p["titolo"], p["obiettivo"] or p["nota"]) for p in finiti]),
-              ("Controlli in programma", [(turno_in_parole(t), "; ".join(x["titolo"] for x in d["programma"] if x["turno"] == t))
-                                         for t in sorted({x["turno"] for x in d["programma"]})]),
-              (f"Macchine vive, {fatte} su {tutte}", [(a, ", ".join(b) if b else "nessuna") for a, b in (
-                  ("Scadute in casa", casa), ("Scadono domani", d["domani"]), ("Scadute fuori dalle mura", lontane))])]
-    return [dict(titolo=titolo, righe=[[pulito(a), pulito(b)] for a, b in righe]) for titolo, righe in gruppi]
+def momento(testo, fatto, prossimo):
+    """Il turno a cui le parole legano un passo: quando è stato fatto, oppure il primo turno previsto da adesso in poi."""
+    base, visti = quando(prossimo).replace(tzinfo=None), []
+    for mm in re.finditer(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del (\d{1,2})\b", testo):
+        giorni = []
+        for mesi in (-1, 0, 1):  # il mese non è scritto: vale il giorno più vicino a oggi
+            anno, mese = divmod(base.year * 12 + base.month - 1 + mesi, 12)
+            try:
+                giorni.append(datetime(anno, mese + 1, int(mm.group(2))))
+            except ValueError:
+                pass
+        vicino = min(giorni, key=lambda x: abs(x - base))
+        visti.append((f"{vicino:%Y-%m-%d}_" + next(k for k, v in FASI.items() if v == mm.group(1)), mm.group(0)))
+    if fatto:
+        return visti[0][1] if visti else ""
+    return min((x for x in visti if x[0] >= prossimo), default=("", ""))[1]
+
+
+def passo(x, prossimo):
+    """Un gradino della scala: nome, segno, quando, e in una riga che cosa si fa (per ciò che manca, da quel turno in poi)."""
+    testo, q = pulito(x["testo"]), momento(x["testo"], x["segno"] == "fatto", prossimo)
+    da = re.search(rf"(?:^|[.;]\s+){re.escape(q)}[^:.;]{{0,30}}:\s*", testo) if q and x["segno"] != "fatto" else None
+    riga = piano_testo(testo[da.end():] if da else testo)
+    return dict(nome=pulito(x["nome"]), segno=x["segno"], quando=q, corto=in_breve(riga[:1].upper() + riga[1:], 130), testo=testo)
+
+
+def macchine(d, casi):
+    """Le macchine che il narratore deve continuare a nominare: viva, in scadenza, scaduta, fuori dalle mura, non trovata."""
+    oggi, per_ratiba, voci = d["oggi"], {c["chiave"]: c["tipo"] for c in casi if c["chiave"]}, []
+    for k, b in m.seguite(d["beni"]).items():
+        scade = m.scadenza(b)
+        giorni = (scade - oggi).days if scade else None
+        if b["assenza"]:
+            stato, dettaglio = "assente", f"Aron non la trova: {turno_in_parole(b['assenza'])}"
+        elif m.viva(b, oggi):
+            stato, dettaglio = ("domani", "scade domani") if giorni == 1 else ("viva", f"ancora {giorni} giorni")
+        else:
+            stato = "fuori" if b["accesso"] in m.FUORI else "scaduta"
+            dettaglio = "mai nominata" if giorni is None else "scaduta oggi" if giorni == 0 else "scaduta da ieri" if giorni == -1 else f"scaduta da {-giorni} giorni"
+        voci.append(dict(nome=b["bene"], zona=b["settore"], stato=stato, dettaglio=dettaglio, ratiba=per_ratiba.get(k, "") if b["assenza"] else ""))
+    return dict(vive=sum(v["stato"] in ("viva", "domani") for v in voci), tutte=len(voci), voci=voci)
 
 
 def foglio(d):
     """Tutto ciò che la pagina mostra, in parole semplici: è il contenuto di pagina/dati.json."""
     t = d["turno"]
     prossimo = d["prossimi"][0][1] if d["prossimi"] else (quando(t) + timedelta(hours=4)).strftime("%Y-%m-%d_%H")
+    giorno = lambda x: f"{int(x[8:10])} {MESI[int(x[5:7]) - 1]}"
     persone = []
     for n in ORDINE:
-        scheda, (dove, detto) = d["lettura"].get(n) or {}, luogo(d, n)
         ordini = [dict(turno=x, it=it, en=en) for x, (it, en) in ((x, ordine(d, n, i)) for i, x in d["prossimi"]) if en]
-        persone.append(dict(nome=n, luogo=dove, posto=detto, salute=scheda.get("salute") or "", ordini=ordini, zaino=scheda.get("voci") or []))
-    giorno = lambda x: f"{int(x[8:10])} {MESI[int(x[5:7]) - 1]}"
+        persone.append(dict(nome=n, salute=(d["lettura"].get(n) or {}).get("salute") or "", ordini=ordini))
     turni = [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=False, esiti=[esito(r) for r in d["esiti"][x]]) for x in d["passati"]]
     turni += [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=True, esiti=[]) for _, x in d["prossimi"]]
+    # le attese: che cosa è successo finora e che cosa ci si aspetta dal turno che arriva
+    etichetta, aspettative = f"{fase(prossimo)} del {int(prossimo[8:10])}", []
+    for a in d["attese"]:
+        testo = pulito(a["testo"])
+        i = testo.find(etichetta)
+        ora = re.sub(rf"^{etichetta}[^:.;]{{0,30}}:\s*", "", testo[i:]) if i >= 0 else testo
+        aspettative.append(dict(titolo=pulito(a["titolo"]), chi=pulito(a["chi"]), origine=pulito(a["origine"]), turno=a["turno"],
+                                entro=f"Entro {con_articolo(a['turno'])} del {giorno(a['turno'])}", prossimo=i >= 0,
+                                corto=in_breve(piano_testo(ora[:1].upper() + ora[1:]), 150), ora=ora[:1].upper() + ora[1:],
+                                finora=testo[:i].strip() if i > 0 else ""))
     casi = d["ratiba"]
     messaggi = [piano_testo(c["testo"]) for c in casi if c["tipo"] == "da mandare" and c["testo"]]
     domande = [re.sub(r"^Messaggio a Ratiba:\s*|\s*Testo pronto in (\[[^\]]+\]\([^)]*\)|[^.]*)\.", "", x) for x in d["aspettano"][0]]
-    per = {}
-    for r in d["scorte"]:
-        per.setdefault(r.get("Gruppo") or "Altro", []).append(
-            dict(voce=pulito(r["Voce"]), poco=quantita(r["Quanto"]), quanto=pulito(r["Quanto"]), fonte=pulito(r["Fonte"])))
+    scala = [dict(titolo=pulito(p["titolo"]), tipo=p["tipo"], obiettivo=pulito(p["obiettivo"]), nota=pulito(p["pausa"] or p["nota"]),
+                  pezzi=[passo(x, prossimo) for x in p["pezzi"]]) for p in d["progetti"]]
     return dict(
         turno=dict(id=t, nome=fase(t), con_articolo=con_articolo(t)),
         prossimo=dict(id=prossimo, nome=fase(prossimo), quando=quando(prossimo).isoformat(),
                       giro=(quando(t) + timedelta(hours=4, minutes=35)).isoformat()),
-        luoghi={k: dict(nome=nome, sinistra=round(x / 11.22, 1), alto=round(y / 14.02, 1), largo=round(w / 11.22, 1))
-                for k, (nome, x, y, w) in LUOGHI.items()},
-        persone=persone, turni=turni, tocca=[pulito(x) for x in d["aspettano"][1]],
+        persone=persone, turni=turni, tocca=[pulito(x) for x in d["aspettano"][1]], attese=aspettative,
+        scala=scala, coda=[dict(titolo=pulito(x["titolo"]), testo=pulito(x["testo"])) for x in d["coda"]],
+        macchine=macchine(d, casi),
         ratiba=dict(domande=[pulito(x[:1].upper() + x[1:]) for x in domande] if messaggi else [], messaggi=messaggi,
                     **{chiave: [pulito(c["nome"]) for c in casi if c["tipo"] == tipo]
-                       for chiave, tipo in (("mandati", "mandato"), ("aperti", "aperto"), ("risolti", "risolto"))}),
-        obiettivi=[dict(titolo=pulito(p["titolo"]), scena=next(v for k, v in SCENE if k in p["titolo"].lower()), obiettivo=pulito(p["obiettivo"]),
-                        pezzi=[dict(nome=pulito(x["nome"]), segno=x["segno"], testo=pulito(x["testo"])) for x in p["pezzi"]])
-                   for p in d["progetti"] if p["tipo"] == "attivo"],
-        magazzino=dict(finendo=pulito(d["finendo"]),
-                       gruppi=[dict(nome=g, voci=per[g]) for g in sorted(per, key=lambda g: GRUPPI.index(g) if g in GRUPPI else 99)]),
-        resto=resto(d))
+                       for chiave, tipo in (("mandati", "mandato"), ("aperti", "aperto"), ("risolti", "risolto"))}))
 
 
 def controlla(f):
@@ -321,9 +319,10 @@ def controlla(f):
     guasti = []
     if [p["nome"] for p in f["persone"]] != ORDINE:
         guasti.append("le persone non sono le undici, nell'ordine di sempre")
-    guasti += [f"{p['nome']}: il posto «{p['luogo']}» non è fra i luoghi della mappa" for p in f["persone"] if p["luogo"] and p["luogo"] not in f["luoghi"]]
     if not 1 <= len(f["turni"]) <= 6 or not all(TURNO.fullmatch(x["id"]) for x in f["turni"]):
         guasti.append("i turni non sono fra uno e sei, o uno ha un nome sbagliato")
+    if not any(not x["arriva"] and x["esiti"] for x in f["turni"]):
+        guasti.append("nessun turno risolto con i suoi esiti: il resoconto sarebbe vuoto")
     conosciuti = {x["id"] for x in f["turni"]}
     guasti += [f"{p['nome']}: ordine per un turno che la pagina non mostra, {o['turno']}" for p in f["persone"] for o in p["ordini"] if o["turno"] not in conosciuti]
     for chiave in ("quando", "giro"):
@@ -332,24 +331,19 @@ def controlla(f):
         except (KeyError, TypeError, ValueError):
             guasti.append(f"prossimo.{chiave} non è una data")
     guasti += [f"esito di {r['chi']}, {x['id']}: segno «{r['segno']}»" for x in f["turni"] for r in x["esiti"] if r["segno"] not in ("ok", "parte", "no")]
-    for o in f["obiettivi"]:
-        if not (PAGINA / "arte" / f"{o['scena']}.webp").is_file():
-            guasti.append(f"obiettivo «{o['titolo']}»: manca il dipinto pagina/arte/{o['scena']}.webp")
-        guasti += [f"obiettivo «{o['titolo']}», pezzo «{x['nome']}»: segno «{x['segno']}»" for x in o["pezzi"] if x["segno"] not in SEGNI.values()]
+    guasti += [f"scala, «{o['titolo']}», passo «{x['nome']}»: segno «{x['segno']}»" for o in f["scala"] for x in o["pezzi"] if x["segno"] not in SEGNI.values()]
+    guasti += [f"scala, «{o['titolo']}»: tipo «{o['tipo']}»" for o in f["scala"] if o["tipo"] not in ("attivo", "fermo", "finito")]
+    guasti += [f"macchina «{v['nome']}»: stato «{v['stato']}»" for v in f["macchine"]["voci"] if v["stato"] not in ("viva", "domani", "scaduta", "fuori", "assente")]
     return guasti
 
 
 def unica(f):
-    """La pagina in un file solo, con stile, dati e dipinti dentro: per guardarla senza pubblicare niente."""
-    dipinto = lambda n: "data:image/webp;base64," + base64.b64encode((PAGINA / "arte" / f"{n}.webp").read_bytes()).decode()
+    """La pagina in un file solo, con stile e dati dentro: per guardarla senza pubblicare niente."""
     h = (PAGINA / "index.html").read_text(encoding="utf-8")
-    foglio_stile, programma_ = '<link rel="stylesheet" href="pagina.css">', '<script type="module" src="pagina.js"></script>'
-    assert h.count(foglio_stile) == 1 and h.count(programma_) == 1, "index.html non ha più le righe di pagina.css e pagina.js"
-    h = re.sub(r'src="arte/(\w+)\.webp"', lambda mm: f'src="{dipinto(mm.group(1))}"', h)
+    foglio_stile, programma = '<link rel="stylesheet" href="pagina.css">', '<script type="module" src="pagina.js"></script>'
+    assert h.count(foglio_stile) == 1 and h.count(programma) == 1, "index.html non ha più le righe di pagina.css e pagina.js"
     h = h.replace(foglio_stile, "<style>\n" + (PAGINA / "pagina.css").read_text(encoding="utf-8") + "</style>")
-    scene = {o["scena"]: dipinto(o["scena"]) for o in f["obiettivi"]}
-    return h.replace(programma_, '<script type="application/json" id="dati">' + json.dumps(f, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-                     "<script>self.ARTE=" + json.dumps(scene) + "</script>\n"
+    return h.replace(programma, '<script type="application/json" id="dati">' + json.dumps(f, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
                      '<script type="module">\n' + (PAGINA / "pagina.js").read_text(encoding="utf-8") + "</script>")
 
 

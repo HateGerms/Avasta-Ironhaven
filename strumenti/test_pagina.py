@@ -17,11 +17,6 @@ class Dati(unittest.TestCase):
                 with self.subTest(progetto=mm.group(2), pezzo=r["Pezzo"]):
                     self.assertTrue(r["Stato"].startswith(tuple(P.SEGNI)), "lo Stato comincia con ✅ 🔄 ⬜ ⏸️ o ⏹️")
 
-    def test_ogni_scorta_ha_il_gruppo(self):
-        for r in P.tabelle(P.sezione(P.leggi("allineamenti/scorte.md"), "Scorte"))[0]:
-            with self.subTest(voce=r["Voce"]):
-                self.assertIn(r.get("Gruppo"), P.GRUPPI)
-
     def test_la_riga_vuota_non_spezza_la_tabella(self):
         t = P.tabelle("| A | B |\n|---|---|\n| 1 | 2 |\n\n| 3 | 4 |\n\nfine\n\n| C |\n|---|\n| 5 |\n")
         self.assertEqual([[r.get("A") for r in t[0]], [r.get("C") for r in t[1]]], [["1", "3"], ["5"]])
@@ -53,42 +48,60 @@ class Pagina(unittest.TestCase):
         f = P.foglio(d)
         self.assertEqual(P.controlla(f), [])
         self.assertEqual(len(f["turni"]), 6)
-        self.assertEqual(sum(len(g["voci"]) for g in f["magazzino"]["gruppi"]), len(d["scorte"]))
+        self.assertEqual(len(f["attese"]), len(d["attese"]))
+        self.assertEqual(f["macchine"]["tutte"], len(P.m.seguite(d["beni"])))
         json.dumps(f)
-
-    def test_ognuno_e_sulla_mappa_o_fuori(self):
-        f = P.foglio(P.dati())
-        self.assertEqual([p["nome"] for p in f["persone"]], P.ORDINE)
-        for p in f["persone"]:
-            with self.subTest(chi=p["nome"]):
-                self.assertTrue(p["luogo"] in f["luoghi"] or (p["luogo"] == "" and p["posto"]))
-
-    def test_chi_e_fuori_dalle_mura_resta_senza_luogo_col_posto_scritto(self):
-        d = P.dati()
-        d["lettura"]["Nyx"] = {**d["lettura"]["Nyx"], "luogo": "Box canyon, two hours north"}
-        nyx = P.foglio(d)["persone"][1]
-        self.assertEqual((nyx["luogo"], nyx["posto"]), ("", "Box canyon, two hours north"))
 
     def test_ogni_messaggio_da_mandare_e_nei_dati(self):
         d = P.dati()
         pronti = [P.piano_testo(c["testo"]) for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
         self.assertEqual(P.foglio(d)["ratiba"]["messaggi"], pronti)
 
+    def test_una_macchina_non_trovata_porta_la_sua_segnalazione(self):
+        d = P.dati()
+        k = next(iter(P.m.seguite(d["beni"])))
+        d["beni"][k]["assenza"] = "2026-12-28_10"
+        voce = next(v for v in P.macchine(d, [dict(chiave=k, tipo="mandato")])["voci"] if v["nome"] == d["beni"][k]["bene"])
+        self.assertEqual((voce["stato"], voce["ratiba"], voce["dettaglio"]), ("assente", "mandato", "Aron non la trova: Noon del 28 dicembre"))
+
+    def test_un_passo_dice_quando(self):
+        dopo = "2026-12-28_18"
+        self.assertEqual(P.momento('Baldrik, Afternoon del 28: "x". Evening del 28: si montano', False, dopo), "Evening del 28")
+        self.assertEqual(P.momento("Afternoon del 28: imbullonato. Evening: lo provano", True, dopo), "Afternoon del 28")
+        self.assertEqual(P.momento("Da fare", False, dopo), "")
+        self.assertEqual(P.momento("Pre-dawn del 1: collaudo", False, "2026-12-31_22"), "Pre-dawn del 1")
+        p = P.passo(dict(nome="Montaggio", segno="adesso", testo='Baldrik, Afternoon del 28: "x". Evening del 28: si montano i pezzi; poi la prova'), dopo)
+        self.assertEqual((p["quando"], p["corto"]), ("Evening del 28", "Si montano i pezzi"))
+
+    def test_un_attesa_dice_che_cosa_ci_si_aspetta_dal_turno_che_arriva(self):
+        d = self.fino_a("2026-12-28_14", "2026-12-28_14")
+        d["attese"] = [dict(titolo="Forno dei vasi", chi="Vera", origine="Kacia", turno="2026-12-28_22",
+                            testo="Spento al Noon del 28 ([registro](registri/x.md)). Evening del 28: Vera lo scarica; poi i mattoni."),
+                       dict(titolo="Centrale", chi="", origine="", turno="2026-12-30_14", testo="un controllo ogni tanto")]
+        forno, centrale = P.foglio(d)["attese"]
+        self.assertEqual((forno["entro"], forno["prossimo"], forno["corto"], forno["finora"]),
+                         ("Entro la Midnight del 28 dicembre", True, "Vera lo scarica", "Spento al Noon del 28."))
+        self.assertEqual((centrale["prossimo"], centrale["corto"]), (False, "Un controllo ogni tanto"))
+
+    def test_chi_non_riesce_ha_la_frase_da_sapere(self):
+        riga = {"Chi": "Vera", "Ordine": "Forno", "Numeri": "—", "Segno": "⚠️", "Che cosa è successo": "Sala la carne. **Il forno non compare.** Poi dorme"}
+        self.assertEqual(P.esito(riga)["nota"], "Il forno non compare.")
+        self.assertEqual(P.esito({**riga, "Segno": "✅"})["nota"], "")
+
     def test_un_guasto_si_dice_e_non_passa(self):
         f = P.foglio(P.dati())
-        f["persone"][0]["luogo"] = "luna"
-        f["obiettivi"][0]["scena"] = "dipinto-che-non-c-e"
         f["prossimo"]["giro"] = "domani"
+        f["scala"][0]["pezzi"][0]["segno"] = "forse"
+        f["macchine"]["voci"][0]["stato"] = "rotta"
         self.assertEqual(len(P.controlla(f)), 3)
 
     def test_la_pagina_fissa_ha_i_suoi_pezzi(self):
         h = (P.PAGINA / "index.html").read_text(encoding="utf-8")
-        for f in ["pagina.css", "pagina.js"] + re.findall(r'src="(arte/[^"]+)"', h):
-            self.assertTrue((P.PAGINA / f).is_file(), f)
         js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
+        self.assertTrue((P.PAGINA / "pagina.css").is_file())
         for i in set(re.findall(r"\$\('([\w-]+)'\)", js)) - {"dati"}:
             self.assertIn(f'id="{i}"', h, f"pagina.js cerca #{i}, che in index.html non c'è")
-        self.assertIn("Ironhaven oggi", P.unica(P.foglio(P.dati())))
+        self.assertIn("Atlas oggi", P.unica(P.foglio(P.dati())))
 
     def test_dopo_la_midnight_arrivano_due_turni(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
