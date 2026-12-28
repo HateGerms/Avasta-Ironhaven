@@ -1546,14 +1546,12 @@
   ]
  },
  "ratiba": {
-  "domande": [
-   "Due casi d'inventario. Lo zaino condiviso delle elfe ha numeri diversi sulle schede di Aeryth e di Nymeris; le quattro Repel Stones del Brak II non sono in nessun Gear."
+  "domande": [],
+  "messaggi": [],
+  "mandati": [
+   "Zaino condiviso delle elfe con numeri diversi sulle due schede",
+   "Le quattro Repel Stones del Brak II non sono in nessun Gear"
   ],
-  "messaggi": [
-   "Hi Ratiba, thanks a lot for fixing the trip hammer and the Mark II dynamo! While checking our inventory I found one more thing. Could you have a look? Thanks!\n\n**Account:** HateBugs\n**Email:** [account email]\n**World:** Atlas\n\n**Shared artifacts of Aeryth Moonveil and Nymeris Moonveil show different counts**\n- Where: Ironhaven, Volcanic Mouth. Gear of Aeryth (\"shared with Nymeris Moonveil\") and Gear of Nymeris (\"shared with Aeryth Moonveil\").\n- What: the same shared items have different numbers on the two sheets.\n- Light Glass plates: Aeryth 5, Nymeris 3\n- Repeated Motion Stones: Aeryth 12, Nymeris 11\n- Perturbing Stones: Aeryth 9, Nymeris 8\n- Soft Metal Sheets: Aeryth 6, Nymeris 5\n- Delayed Metal sheets: Aeryth 6, Nymeris 5\n- Repelling Twins: Aeryth 5 pairs, Nymeris 2 pairs\n- Since: already different on Dec 15, still the same today, Dec 28 (Evening).\n- By our own count Aeryth's numbers are the right ones.",
-   "Hi Ratiba, one more inventory question, about our second hovering cart. Could you check whether its four Repel Stones are still recorded? Thanks!\n\n**Account:** HateBugs\n**Email:** [account email]\n**World:** Atlas\n\n**Hovering cart BRAK II: its four Repel Stones are on no Gear**\n- Where: BRAK II, parked on the Central Promenade in Zone D, Ironhaven, Volcanic Mouth. It is listed on Baldrik Runeforg's Gear.\n- Built: frame finished on Dec 19 (Evening). On Dec 19 (Midnight) Durin Ironcrown fixed four Repel Stones into its corner pockets and the cart floated \"a couple of centimeters above the stone\".\n- What happened: Durin's Gear went from 6 Repel Stones to 2, but the BRAK II entry has never named the four stones, since Dec 20.\n- Now, Dec 28 (Evening): the entry still calls it a \"hovering cart\" but names no Repel Stones. Our first cart, on Gromm's Gear, is listed as \"fitted with four Repel Stones\"."
-  ],
-  "mandati": [],
   "aperti": [],
   "risolti": [
    "Mechanical rifling bench",

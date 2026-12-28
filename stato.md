@@ -47,6 +47,6 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 12-14 giorni al Pre-d
 
 ## In attesa di Davide
 
-- Messaggio a Ratiba: due casi d'inventario. Lo zaino condiviso delle elfe ha numeri diversi sulle schede di Aeryth e di Nymeris; le quattro Repel Stones del Brak II non sono in nessun Gear. Testo pronto in [segnalazioni](allineamenti/segnalazioni.md).
+Niente, al 28 dicembre sera. I due messaggi d'inventario per Ratiba, zaino condiviso delle elfe e Repel Stones del Brak II, li ha mandati Davide alle 21:28: si aspetta la risposta ([segnalazioni](allineamenti/segnalazioni.md)).
 
 Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori. Questo elenco compare in cima alla [pagina per il telefono](operativa/pagina.md): una voce per riga.
