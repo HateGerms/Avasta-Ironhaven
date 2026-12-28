@@ -142,6 +142,10 @@ LINT = [
 ]
 
 
+# «if it is already finished, go straight on to…»: la frase di ripiego, per un pezzo che la cronaca lascia in dubbio
+RIPIEGO = r"\bif (?:it|they|this|that|[a-z' ]{1,40}?) (?:is|are) already (?:finished|done|built|made|completed?)\b"
+
+
 def _frasi(t):
     return [x for x in re.split(r'(?<=[.!?])\s+', t.replace("L.U.N.A.", "LUNA").strip()) if x]
 
@@ -515,6 +519,12 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
                 nota += " | NOTA: fuori casa senza attenzione ai pericoli (11 dic, 12:02): zona conosciuta, bastano poche parole ('your senses keeping you clear of every danger')"
         ok &= not probs
         print(f"{k:8s} len={len(t):3d} frasi={len(fr)} {'OK' if not probs else ' | '.join(probs)}{nota}")
+    # Davide, 28 dicembre 2026, 18:37: la frase di ripiego va bene, purché non la si usi di continuo.
+    ripieghi = [k for k, t in P.items() if re.search(RIPIEGO, t, re.I)]
+    if len(ripieghi) > 1:
+        print(f"FRASE DI RIPIEGO in {len(ripieghi)} ordini ({', '.join(ripieghi)}): al massimo in uno per giro, e mai due turni di fila "
+              "sullo stesso pezzo. Con più casi dubbi si rileggono le cronache e lo si dice a Davide (28 dic)")
+        ok = False
     if not tn.startswith("pre") or ecc:
         print("SONNO (riga da scrivere a Davide in cima al batch): " + ("NON CONSEGNARE, sonno fuori regola per " + ", ".join(bloc) if bloc else "eccezioni: " + "; ".join(ecc) if ecc else "regola rispettata, nessuno dorme fuori dal Pre-dawn"))
     if tn.startswith("mid"):
@@ -585,6 +595,8 @@ def autotest():
     _A_IRIS = "Take the Frozen Ember Aeryth gives you to keep in your own pack. Then turn lathe tool blanks from chromium steel on the new metal lathe, as many as you can."
     casi = [
         ({"Julia": "Ask Roger to check the workbench."}, dict(turno="Noon"), "Roger è assente"),
+        ({"Iris": "Rifle the second barrel on the mechanical rifling bench. If it is already finished, go straight on to the third, all shift.",
+          "Durin": "Brace the ball mill frame with Fabbro. If the frame is already done, go straight on to forging the steel balls, as many as you can."}, dict(turno="Noon"), "FRASE DI RIPIEGO in 2 ordini"),
         ({"Varrik": "Through the speaking tube tell Aron to service the screw press on the upper forge terrace, his first job, and to tell you aloud how it stands."}, dict(turno="Noon"), "manutenzione di Aron"),
         ({"Julia": "Through the speaking tube ask Aron aloud how the lathe bed boring machine and the great power plant stand."}, dict(turno="Noon"), "manutenzione di Aron"),
         ({"Iris": "Ask Drone 43 to inspect the charging station."}, dict(turno="Noon"), "Roger è assente"),
@@ -678,7 +690,13 @@ def autotest():
     if not esito or "rapporto a voce" in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: il conteggio a voce in coda a un lavoro viene bloccato\n" + buf.getvalue())
-    print("AUTOTEST OK: " + str(len(casi) + len(note) + 5) + " casi" if not falliti else f"AUTOTEST: {falliti} casi falliti, lo script non e' affidabile")
+    buf = io.StringIO()  # una frase di ripiego sola, in un ordine solo, passa
+    with contextlib.redirect_stdout(buf):
+        _controlla_testi({"Iris": "Rifle the second barrel on the mechanical rifling bench. If it is already finished, go straight on to the third, all shift."}, turno="Noon")
+    if "FRASE DI RIPIEGO" in buf.getvalue():
+        falliti += 1
+        print("AUTOTEST FALLITO: una sola frase di ripiego viene bloccata\n" + buf.getvalue())
+    print("AUTOTEST OK: " + str(len(casi) + len(note) + 6) + " casi" if not falliti else f"AUTOTEST: {falliti} casi falliti, lo script non e' affidabile")
     return not falliti
 
 

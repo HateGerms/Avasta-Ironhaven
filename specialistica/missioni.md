@@ -16,6 +16,15 @@ La decisione del 23 dicembre di rientrare prevale sul vecchio piano di ricerca. 
 - [Missione e mappa della nave](../fonti/10.md) e [riferimenti precedenti](../fonti/02.md). Le fasi passate, comprese le prove su Roger, non assegnano compiti.
 - [Conoscenze ricevute da Roger](../storico/22-roger-piano.md). Resta possibile consultare gli insegnamenti documentati e gli oggetti effettivamente presenti, senza richiedere la collaborazione di chi è partito.
 
+## Caccia grossa
+
+Precedente del [28 dicembre](../allineamenti/decisioni.md#caccia-grossa-del-28), coi paletti di Davide; una caccia nuova la decide lui.
+
+- **Solo Nyx e Gromm** (a quattro: «Troppi»), di giorno, dentro Volcanic Mouth, a circa un chilometro dalle mura.
+- Nyx guida col fiuto, Mist Stone accesa appena fuori e chiusa al rientro, lancia; la preda più grande che fiuta. Gromm di scorta con lo spadone: la finisce e la porta a Kacia col Brak. **Niente Ray Gun sulla preda**: rovina la pelliccia.
+- Al ritorno Gromm carica sul Brak anche legna secca caduta, quanta ce ne sta. Prima la caccia, poi la legna.
+- Serve a pelle intera, tendini, grasso e carne.
+
 ## Condizioni di incontro
 
 - Con estranei o giocatori vicini (la vecchia regola di proteggere l'ubicazione della base è superata: Davide, 26 dicembre), tenere carri e zaini al sicuro, gli estranei dove siano visibili e davanti alla protezione, senza aggredirli se non è necessario. Bloccare un furto senza ferire il responsabile. L'alleato Gundren è esente dalla sorveglianza. Le decisioni su nuovi rapporti o conflitti spettano a Davide.
