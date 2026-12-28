@@ -19,12 +19,12 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | 3 sacchi, circa 95 libbre, al laboratorio dalla Midnight |
 | Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Macinato nel magazine vault e nei vasi. Morning del 28: raffina i 3 sacchi |
 | Polvere, un lotto al giorno | Arzazi | Salnitro, zolfo, carbone | 12 libbre in vasi sigillati nel magazine vault. Morning del 28: un altro lotto |
-| Penetratori di tungsteno | Iris al tornio; dal Morning del 28 grezzi di Durin con Fabbro e utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia** |
+| Penetratori di tungsteno | Iris al tornio; fermi dal 28 dicembre; al Noon del 28 solo l'utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia** |
 | Sabot | Iris | Lamiere di lega dalla nave; poi lega alluminio-litio prodotta in casa (Davide, 28 dicembre, 03:29) | ⏸️ **Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. 69 già fatti sul banco di caricamento. Lamiere rimaste sul Brak II da contare, non da tagliare |
 | Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | ✅ 64 validi |
 | Inneschi di rame | — | — | 167 caricati il 23 dicembre, nella nicchia calda; la sede dei bossoli è su quella misura |
-| Inneschi d'ottone | Nymeris | Miscela umida (28 once), 64 coppette con incudinetta di Iris | Morning del 28: caricarli e metterli ad asciugare |
-| Montaggio delle cartucce | Julia con Lollino al banco di caricamento | Tutti i pezzi sopra | Al Pre-dawn del 28 si prepara il banco, **al Morning il primo lotto**, fino a 36 |
+| Inneschi d'ottone | Nymeris | Miscela umida (28 once), 64 coppette con incudinetta di Iris | Fermi: coppette da caricare quando Davide riapre |
+| Montaggio delle cartucce | Julia con Lollino al banco di caricamento | Tutti i pezzi sopra | Banco pronto dal Pre-dawn del 28; **montaggio fermo**, primo lotto fino a 36 quando Davide riapre |
 | Prova di un colpo | Da decidere | Una cartuccia finita | Al proofing bunker, dopo il primo lotto |
 
 **Scorte da tenere** · vasi col coperchio (crudi di Vera e Lollino sulla rastrelliera, cottura dal Pre-dawn del 28), zolfo, carbone, potassa.

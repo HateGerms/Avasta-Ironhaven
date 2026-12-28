@@ -6,7 +6,7 @@
 
 Una pagina (Davide, 27 dicembre). La [versione lunga del 26 dicembre](https://github.com/HateGerms/Avasta-Ironhaven/blob/ac9b4da/stato.md) resta nella cronologia.
 
-**Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno, in questa chat, con un promemoria programmato per turno; il vecchio task ripetuto è spento dalle 09:18 del 27.
+**Gestore** · Claude, dal 26 dicembre alle 21:30. Giro alle :35 dopo ogni turno; dal 28 dicembre alle 03:53 parte da un'altra chat del progetto, avviato da Davide, senza promemoria ([gestore](operativa/gestore.md)).
 
 **Prossimo turno** · Morning del 28 alle 06:00 di Dublino, ordini sul sito e riletti dal server. Al giro delle 06:35 si scrive il Noon: caccia grossa di Nyx e Gromm con la legna, Nymeris chiede ad Arzazi dove ha preso la fibra, Aeryth comincia lo strumento ad ago per la fonte; chi è libero comincia le attrezzature che mancano per la lega alluminio-litio ([progetto](allineamenti/progetti.md)).
 
