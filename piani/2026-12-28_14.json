@@ -23,13 +23,13 @@
    "On the Central Promenade in Zone D, the primary power source on the Brak II shut and off, wire with your elven precision as Baldrik leads your wired control box to his coolant pump unit and Varrik's double pole knife switch, your remote control assembly to its terminals with its paired cable paid out behind the blast shield, and your heavy current ammeter into the output circuit. Then prove each interlock with a lamp while the coolant pump runs until each opens the output."
   ],
   "Drogath": [
-   "At the old ore workings with your great troll strength load Gromm's hovering cart full each time he comes down, your galena first, then your graphite. Between loads dig native iron at the vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked, counting each load aloud. With Gromm's last load walk home beside his hovering cart to the loading bay at the foot of the inclined skid way in Zone D."
+   "At the old ore workings with your great troll strength load Gromm's hovering cart full each time he comes down, your galena first, then your graphite. Between loads dig native iron at the vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked. With Gromm's last load walk home beside his hovering cart to the loading bay at the foot of the inclined skid way in Zone D."
   ],
   "Nymeris": [
    "In the chemistry laboratory tell Arzazi to go up and press fire bricks with Lollino on the upper forge terrace all shift, his new job in place of the black powder, and to tell Durin aloud at the end how many they pressed. Then build there beside Durin's steel pressure digester a bast cloth filter frame over a settling tub to strain the red mud from its hot liquor, and a lidded cooling tub where the white alumina settles, making first any part still missing."
   ],
   "Gromm": [
-   "With the Brak, your hovering cart, go to the old ore workings and bring home Drogath's three loads of galena first, then his four loads of graphite, to the loading bay at the foot of the inclined skid way in Zone D, as many loads as you can, Drogath loading the Brak full each time. With your last load bring Drogath home beside the Brak. Then tell Kacia Binva aloud how many loads of galena and how many of graphite lie at the loading bay."
+   "With the Brak, your hovering cart, go to the old ore workings and bring home Drogath's three loads of galena first, then his four loads of graphite, to the loading bay at the foot of the inclined skid way in Zone D, as many loads as you can, Drogath loading the Brak full each time. With your last load bring Drogath home beside the Brak. Then stack the galena and the graphite there in two separate heaps, dry and clear of the skid way."
   ],
   "Baldrik": [
    "On the Central Promenade, the primary power source on the Brak II shut and off, lead Varrik and Aeryth in fitting Varrik's heavy output cabling and double pole knife switch, Aeryth's wired control box with safety interlocks, remote control assembly and heavy current ammeter in the circuit. Drive your coolant pump unit with the Volt, your portable alien power plant built to be carried on a pack frame, while Aeryth proves each interlock, until all stands wired and ready, still shut and off."
@@ -109,5 +109,19 @@
    "Chiama Aron per telefono: una cinghia per il mulino. Con Fabbro costruisce il mulino a sfere per la bauxite."
   ]
  },
- "correzioni": []
+ "correzioni": [
+  {
+   "ora": "2026-12-28T15:26Z",
+   "chi": [
+    "Gromm",
+    "Drogath"
+   ],
+   "perche": "Prima casella (Evening). Davide, 15:23-15:24: si contano i materiali pronti in magazzino, non il minerale grezzo. Gromm non dice più i carichi di galena e grafite e li mette in due mucchi separati; Drogath non conta più i carichi di ferro.",
+   "prima": {
+    "Gromm": "With the Brak, your hovering cart, go to the old ore workings and bring home Drogath's three loads of galena first, then his four loads of graphite, to the loading bay at the foot of the inclined skid way in Zone D, as many loads as you can, Drogath loading the Brak full each time. With your last load bring Drogath home beside the Brak. Then tell Kacia Binva aloud how many loads of galena and how many of graphite lie at the loading bay.",
+    "Drogath": "At the old ore workings with your great troll strength load Gromm's hovering cart full each time he comes down, your galena first, then your graphite. Between loads dig native iron at the vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked, counting each load aloud. With Gromm's last load walk home beside his hovering cart to the loading bay at the foot of the inclined skid way in Zone D."
+   },
+   "verifica": "due prime caselle rilette dal server, testo identico al piano; seconde caselle vuote"
+  }
+ ]
 }
