@@ -17,7 +17,7 @@ CARICO_INIZIALE = len(PROVA)
 # Davide, 26 dicembre 2026: le visite di Aron servono a tenere vive nel racconto le macchine ferme.
 FRESCA = 5  # giorni: una macchina citata di recente è già viva e non ha bisogno della visita
 ROTAZIONE = ("Aron", "Affiancato", "Specialista", "Verifica")  # Specialista e Verifica: guardare e oliare, senza riparazioni
-FUORI = ("Scorta",)  # fuori casa: solo abbinate a un'uscita con scorta, elencate a parte
+FUORI = ("Scorta",)  # fuori casa, elencate a parte: Aron ci va da solo, senza scorta (Davide, 28 dicembre 2026)
 DATI = ("id", "settore", "bene", "fonte", "menzione", "accesso", "critico", "condizione", "postazione")
 NOMI = "allineamenti/nomi.csv"  # id, modello: come il narratore chiama ogni macchina
 STORICO = {
@@ -72,7 +72,7 @@ def assegnabile(b):
 
 
 def visitabile(b):
-    """In rotazione, oppure fuori casa con la scorta: Aron può ricevere l'incarico e riferire."""
+    """In rotazione, oppure fuori casa: Aron può ricevere l'incarico e riferire."""
     return assegnabile(b) or (macchina(b) and not b["assenza"] and b["postazione"] != "Da localizzare"
                               and b["accesso"] in FUORI)
 
@@ -334,8 +334,9 @@ def scadute(beni, t):
 
 
 def proposta(beni, t, n=3):
-    """In casa: la zona della macchina scaduta da più tempo, fino a n nomi per frase."""
-    v = [k for k in scadute(beni, t) if assegnabile(beni[k])]
+    """Prima in casa, poi fuori casa: la zona della macchina scaduta da più tempo, fino a n nomi per frase."""
+    s = scadute(beni, t)
+    v = [k for k in s if assegnabile(beni[k])] or [k for k in s if visitabile(beni[k])]
     return [k for k in v if beni[k]["settore"] == beni[v[0]]["settore"]][:n] if v else []
 
 
@@ -361,7 +362,8 @@ def sezione_scadenze(beni, t):
     v = proposta(beni, t)
     if v:
         linee.extend(["", f"**Proposta per Aron** · {zona(beni, v)} · " + ", ".join(beni[k]["bene"] for k in v)
-                      + ". Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte."])
+                      + ". Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte."
+                      + (" Sono fuori casa: Aron ci va da solo, senza scorta." if beni[v[0]]["accesso"] in FUORI else "")])
     return linee
 
 
@@ -444,7 +446,7 @@ def rapporto(beni, eventi):
                    key=lambda b: (citata(b) or date.min, b["id"]))
     if fuori:
         linee.extend(["", "## Dimenticate fuori casa", "",
-                      "Da abbinare a un'uscita con scorta che va già da quelle parti. Prima le meno citate.", ""])
+                      "Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 dicembre 2026). Prima le meno citate.", ""])
         linee.extend(f"- {b['bene']} · {b['condizione']} · ultima menzione {data(b['menzione'])}" for b in fuori)
     def aperto(b):
         """Un incarico è chiuso anche quando il narratore nomina la macchina dall'incarico in poi."""
@@ -531,12 +533,15 @@ def richiami(testo_attese, beni, eventi):
     riepilogo += f" Confermate dal narratore {fatte} su {fatte + sum(len(v[1]) for v in zone.values())}."
     v = proposta(beni, t)
     if v:
-        altre = len([k for k in scadute(beni, t) if assegnabile(beni[k])]) - len(v)
+        lontane = beni[v[0]]["accesso"] in FUORI
+        altre = len([k for k in scadute(beni, t) if (visitabile if lontane else assegnabile)(beni[k])]) - len(v)
         riepilogo += f" Da far nominare · {zona(beni, v)} · " + ", ".join(beni[k]["bene"] for k in v) + "."
+        if lontane:
+            riepilogo += " Sono fuori casa: Aron ci va da solo, senza scorta."
         if altre:
-            riepilogo += f" Altre {altre} scadute in casa."
+            riepilogo += f" Altre {altre} scadute " + ("fuori casa." if lontane else "in casa.")
     else:
-        riepilogo += " Nessuna macchina scaduta in casa: Aron resta al suo mestiere."
+        riepilogo += " Nessuna macchina scaduta, né in casa né fuori: Aron fa un lavoro di progetto."
         prossime = sorted((scadenza(b), b["bene"]) for b in seguite(beni).values()
                           if assegnabile(b) and scadenza(b) and viva(b, oggi(t)))
         if prossime:

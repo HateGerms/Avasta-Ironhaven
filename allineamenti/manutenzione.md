@@ -24,9 +24,11 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 - **Scadono domani, 29/12** · nessuna
 - **Poi** · Cooling beds · 31/12; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Mechanical rifling bench · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Great power plant (fuori casa) · 02/01; Forno da ceramica elettrico · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Tornio a vite madre · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01
 
+**Proposta per Aron** · Pendio est · Stamp mill, Eastern brick kiln, Great Magma Furnace. Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte. Sono fuori casa: Aron ci va da solo, senza scorta.
+
 ## Dimenticate fuori casa
 
-Da abbinare a un'uscita con scorta che va già da quelle parti. Prima le meno citate.
+Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 dicembre 2026). Prima le meno citate.
 
 - Stamp mill · Eastern slope · ultima menzione ?
 - Magma power plant · Magma adit. Potenza ignota · ultima menzione 18/11/26

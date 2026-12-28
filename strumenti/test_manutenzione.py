@@ -331,6 +331,20 @@ class Manutenzione(unittest.TestCase):
         self.assertIn("**Proposta per Aron** · Officina · bene_79, bene_80.", vista)
         self.assertIn("| 01/11/26 | — | 06/11/26 | Specialista |", vista)
 
+    def test_fuori_casa_aron_va_da_solo_quando_in_casa_non_scade_niente(self):
+        for c in self.catalogo:
+            c["menzione"] = "2026-12-20"
+        self.catalogo[22].update(accesso="Scorta", menzione="2026-11-03")        # bene_81
+        f = io.StringIO()
+        out = csv.DictWriter(f, fieldnames=DATI)
+        out.writeheader()
+        out.writerows(self.catalogo)
+        (self.root / "allineamenti" / "beni.csv").write_text(f.getvalue(), encoding="utf-8")
+        vista = aggiorna(self.root)
+        self.assertIn("bene_81. Fino a tre nomi per frase", vista)
+        self.assertIn("Sono fuori casa: Aron ci va da solo, senza scorta.", vista)
+        self.assertIn("Aron ci va da solo, senza scorta e senza aspettare un sì di Davide", vista)
+
     def test_senza_riscontri_la_rotazione_passa_alle_successive(self):
         vecchie = {"bene_70": "2026-11-18", "bene_71": "2026-11-19", "bene_72": "2026-12-01", "bene_73": "2026-12-02"}
         for c in self.catalogo:
