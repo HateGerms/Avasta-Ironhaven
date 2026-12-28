@@ -27,7 +27,7 @@ Il browser non passa file al workspace: quello che si legge nella pagina arriva 
 
 **Se la lettura leggera non va**, si copia la lettura intera come fino al 28 dicembre: `JSON.stringify(window.__R)` a pezzi in un file, poi `gear.controlla(letture, precedente, turno)` e `gear.salva(turno, letture)`.
 
-Provata sul sito il 28 dicembre alle 19:40 di Dublino: 22 mila caratteri al posto di 60 mila, e la lettura ricomposta uguale a quella salvata dal giro dell'Evening.
+Provata sul sito il 28 dicembre verso le 19:10 di Dublino: 22 mila caratteri al posto di 60 mila, e la lettura ricomposta uguale a quella salvata dal giro dell'Evening.
 
 ## Rileggere gli ordini scritti
 
@@ -41,4 +41,4 @@ La pagina del gioco dimentica le funzioni a ogni ricarica, e il sito non lascia 
 2. Se risponde «manca» o «diverso» (memoria svuotata, altro browser, `sito.js` cambiato nel repo), si incolla per intero ciò che stampa `python3 strumenti/gear.py sito --intero`: risponde «installato» e lo rimette in memoria. Se risponde «copia diversa dal repo», nella copia c'è un errore: si rifà, niente è stato attivato.
 3. Se nemmeno questo va, si incolla `sito.js` così com'è, come fino al 28 dicembre.
 
-In memoria va `sito.js` senza le righe di commento, sotto la chiave `claude_sito_js` del sito del gioco, nel browser dell'app sul computer di Davide. Le funzioni sono le stesse: cambia solo come arrivano nella pagina. Provato sul sito il 28 dicembre alle 20:00 di Dublino.
+In memoria va `sito.js` senza le righe di commento, sotto la chiave `claude_sito_js` del sito del gioco, nel browser dell'app sul computer di Davide. Le funzioni sono le stesse: cambia solo come arrivano nella pagina. Provato sul sito il 28 dicembre verso le 19:20 di Dublino.
