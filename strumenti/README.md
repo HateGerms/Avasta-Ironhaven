@@ -27,7 +27,7 @@ Il browser non passa file al workspace: quello che si legge nella pagina arriva 
 
 **Se la lettura leggera non va**, si copia la lettura intera come fino al 28 dicembre: `JSON.stringify(window.__R)` a pezzi in un file, poi `gear.controlla(letture, precedente, turno)` e `gear.salva(turno, letture)`.
 
-Provata sul sito il 28 dicembre verso le 19:10 di Dublino: 22 mila caratteri al posto di 60 mila, e la lettura ricomposta uguale a quella salvata dal giro dell'Evening. A righe, sulle letture vere dal 26 al 28 dicembre: 19.900 caratteri in media a turno, contro 24.600 col Gear intero di chi è cambiato e 55.800 della lettura intera.
+Provata sul sito il 28 dicembre verso le 19:10 di Dublino: 22 mila caratteri al posto di 60 mila, e la lettura ricomposta uguale a quella salvata dal giro dell'Evening. A righe, sulle letture vere dal 26 al 28 dicembre: 19.900 caratteri in media a turno, contro 24.600 col Gear intero di chi è cambiato e 55.800 della lettura intera. Provata sul sito alle 22:04 dello stesso giorno.
 
 ## Rileggere gli ordini scritti
 
