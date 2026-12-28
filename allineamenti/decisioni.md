@@ -359,3 +359,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Metodo a zone, proposto da Davide (01:00-01:06), non ancora avviato**: si dice ad Aron di fare la manutenzione delle macchine di una zona e di fare rapporto a qualcuno; si segnano quelle che nomina; se non sono tutte, lo si manda alle altre macchine della zona; quando ne restano poche se ne elencano due o tre alla volta; le zone con due o tre macchine si nominano subito. Frasi viste da Davide alle 01:13.
 - **01:26.** Col conto aggiornato in casa restano da far nominare sei macchine, tre sulla terrazza: si nominano direttamente. Alla proposta per il Morning del 28 (Varrik al tubo, Aron fa «service» a motorized drill press, motorized crank press e screw press e dice quali ha fatto): «Come vuoi tu». Scritto sul sito alle 01:28. Il passaggio per zona resta per quando una zona ha molte macchine non nominate.
 
+## Pulizia del 28 dicembre
+
+**Davide, 28 dicembre 2026, 01:44 di Dublino.** «Controlla che nel progetto non siano rimasti residui di vecchie informazioni o file o qualche issue che comunque devi correggere.»
+
+- **Repo, fatto.** Tolte da [attese](../attese.md) dodici righe chiuse o superate dalle tabelle di [progetti](progetti.md) e [scorte](scorte.md): fonte e Brak II del 25, lamiere, i due rientri, sabot, polvere, fonderia, bast, ipoclorito, giare e legna, visita di Thiggak, filatoio-binari-posta. Restano nella cronologia. Riscritte sulla regola del 28 le due righe di Aron e i [criteri della manutenzione](../strumenti/manutenzione.md). Corrette le frasi che davano ancora il banco di rigatura da rivedere. File compilati fuori dal repo, con `.gitignore`. Nel controllo degli ordini una regola nuova: ad Aron niente domande sullo stato né parole di guasto.
+- **Senza PR né issue aperte.** Su GitHub restano undici rami vecchi, tutti già uniti a main.
+- **In attesa del sì di Davide**: la memoria del progetto (riga del banco, regola della manutenzione), la riga dell'automazione in [gestore](../operativa/gestore.md), i rami uniti, i due vecchi scheduled task spenti, i tre vecchi artefatti di Avasta. Le istruzioni del progetto le può cambiare solo Davide: dicono ancora che il gestore è ChatGPT, che si legge dal browser nel cloud e che la base non va mostrata.
+- **Al giro delle 02:35**: se il Volt è passato a Baldrik, aggiornare la riga «Il Volt» delle attese, il catalogo dei componenti e la nota del 25 dicembre in [artefatti](artefatti.md); aggiungere al catalogo filatoio a motore e centralino del telefono.
+

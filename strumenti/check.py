@@ -115,6 +115,9 @@ LINT = [
  (r"\b(north|south|east|west|northeast|northwest|southeast|southwest)(ward|wards|ern)?\b", "parola di direzione (rischio cambio di zona)", "direction"),
  (r"\bit is yours\b|\bis yours\b", "pronome ambiguo in un discorso riportato", None),
  (r"\b(notes?|logbook|write down|draw|sketch a)\b", "appunti o disegni", None),
+ # Davide, 28 dicembre 2026: la manutenzione serve a far nominare le macchine, non a trovare difetti
+ (r"\bAron\b[^.]*\b(how (it|they|each|the [^.]*?) stands?\b|what (it|they|each|each one) needs?\b|what he (found|finds|saw)\b|no repairs?\b|inspect\w*)",
+  "manutenzione di Aron: niente domande sullo stato ne' parole di guasto, solo 'service' e l'elenco di quelle fatte (28 dic)", None),
  (r"\bgo (down|up|back)? ?(to|into) the (crater|basin)\b|\bbasin floor\b", "meta fuori zona: aggiungere staying in ...", None),
  (r"\bmy (king|lord|queen|brother)\b|\bbig brother\b", "voce che parla: niente appellativi (02c 16)", None),
  (r"\breport anything unusual\b|\bwake \w+ if\b|\bkeep the lookout\b|\bwarn(ing)? \w+ of any\b", "frase senza effetto visibile: vincolo generico (02c 16)", None),
@@ -582,6 +585,8 @@ def autotest():
     _A_IRIS = "Take the Frozen Ember Aeryth gives you to keep in your own pack. Then turn lathe tool blanks from chromium steel on the new metal lathe, as many as you can."
     casi = [
         ({"Julia": "Ask Roger to check the workbench."}, dict(turno="Noon"), "Roger è assente"),
+        ({"Varrik": "Through the speaking tube tell Aron to service the screw press on the upper forge terrace, his first job, and to tell you aloud how it stands."}, dict(turno="Noon"), "manutenzione di Aron"),
+        ({"Julia": "Through the speaking tube ask Aron aloud how the lathe bed boring machine and the great power plant stand."}, dict(turno="Noon"), "manutenzione di Aron"),
         ({"Iris": "Ask Drone 43 to inspect the charging station."}, dict(turno="Noon"), "Roger è assente"),
         ({"Vera": "Meet Drone43 at the gatehouse."}, dict(turno="Noon"), "Roger è assente"),
         ({"Nyx": "Go east to Bright Jungle, gathering shells on the way."}, dict(turno="Afternoon", dove={"Nyx": "Wild Shore"}), "lungo la strada"),
