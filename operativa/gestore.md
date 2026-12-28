@@ -2,7 +2,7 @@
 
 [Indice](../README.md) · [Giro](giro.md) · [Decisioni](../allineamenti/decisioni.md)
 
-**Gestore attivo** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide ([passaggio](../allineamenti/decisioni.md#passaggio-a-claude-del-26-dicembre)). Unico giro automatico: «Avasta, giro di Ironhaven», alle 02:35, 06:35, 10:35, 14:35, 18:35 e 22:35, primo giro alle 22:35 del 26.
+**Gestore attivo** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide ([passaggio](../allineamenti/decisioni.md#passaggio-a-claude-del-26-dicembre)). Giri alle 02:35, 06:35, 10:35, 14:35, 18:35 e 22:35 nella chat di Davide con Claude, ognuno da un promemoria singolo; a ogni giro si controlla che ci siano quelli delle 24 ore seguenti. Il vecchio task ripetuto «Avasta, giro di Ironhaven» è spento dal 27 dicembre alle 09:18 e non si cancella: cancellarlo potrebbe cancellare la chat in cui ha girato (corretto il 28 dicembre col sì di Davide).
 
 **Altri incarichi** · ChatGPT non esegue giri e non invia ordini. «Avasta · Turni di Ironhaven» e «Ironhaven · Chat con Claude» restano sospese.
 
