@@ -27,7 +27,11 @@ window.__IDS = {
   Durin: '991ca651-d551-45ab-9eb0-4ab85dfc4776',
 };
 
-window.asideH = () => [...document.querySelectorAll('aside')].find(a => a.querySelector('h1'));
+// La pagina può tenere in fondo al body una copia nascosta della prima scheda aperta (div[hidden]): si legge solo ciò che sta fuori da [hidden].
+// Il 28 dicembre, all'Afternoon, le cronache di tutti e undici uscivano uguali a quelle di Vera, la prima scheda aperta.
+window.asideH = () => [...document.querySelectorAll('aside')].find(a => a.querySelector('h1') && !a.closest('[hidden]'));
+window.__arts = () => [...document.querySelectorAll('main article')].filter(a => !a.closest('[hidden]'));
+window.__eTurno = a => { const h = a.querySelector('h3'); return h && /\d{4} ·/.test(window.__tx(h)) ? window.__tx(h) : null; };
 window.__tx = e => ((e && (e.innerText || e.textContent)) || '').trim();
 const PRIMA = 'Edit instruction for the coming turn';
 const SECONDA = 'Edit optional instruction for the following turn';
@@ -37,14 +41,15 @@ window.__vai = async (id) => {
   const dove = '/dashboard/characters/' + id;
   const nome = Object.keys(window.__IDS).find(k => window.__IDS[k] === id);
   if (location.pathname !== dove) {
-    const trova = () => document.querySelector(`a[href="${dove}"], a[href="${dove}#instructions"]`);
+    const trova = () => [...document.querySelectorAll(`a[href="${dove}"], a[href="${dove}#instructions"]`)].find(a => !a.closest('[hidden]'));
     let a = trova();
-    if (!a) { document.querySelector('a[href="/dashboard"]').click(); for (let i = 0; i < 40 && !trova(); i++) await new Promise(r => setTimeout(r, 300)); a = trova(); }
+    if (!a) { [...document.querySelectorAll('a[href="/dashboard"]')].find(x => !x.closest('[hidden]')).click(); for (let i = 0; i < 40 && !trova(); i++) await new Promise(r => setTimeout(r, 300)); a = trova(); }
     a.click();
     for (let i = 0; i < 40 && location.pathname !== dove; i++) await new Promise(r => setTimeout(r, 250));
   }
   // Si aspetta che il pannello mostri il nome giusto: l'indirizzo cambia prima del contenuto (28 dicembre, dieci «pagina sbagliata» di fila).
-  for (let i = 0; i < 80; i++) { const as = asideH(); if (as && window.__tx(as.querySelector('h1')).split(' ')[0] === nome && document.querySelectorAll('main article').length > 3 && location.pathname === dove && !location.search) break; await new Promise(r => setTimeout(r, 300)); }
+  // e che l'ultima cronaca visibile sia la sua.
+  for (let i = 0; i < 80; i++) { const as = asideH(); const arts = window.__arts(); const teste = arts.filter(window.__eTurno); if (as && window.__tx(as.querySelector('h1')).split(' ')[0] === nome && arts.length > 3 && location.pathname === dove && !location.search && (!teste.length || window.__tx(teste[teste.length - 1]).includes(nome + ' '))) break; await new Promise(r => setTimeout(r, 300)); }
   await new Promise(r => setTimeout(r, 500));
 };
 
@@ -58,10 +63,10 @@ window.__L = async (nome) => {
   const g = sez('GEAR'), lo = sez('LOCATION'), ist = sez('INSTRUCTIONS');
   const voci = g ? [...g.children].map(tx).filter(Boolean) : [];
   const bt = l => { const b = as.querySelector(`button[aria-label="${l}"]`); return b ? tx(b) : null; };
-  const arts = [...document.querySelectorAll('main article')];
-  const eTurno = a => { const h = a.querySelector('h3'); return h && /\d{4} ·/.test(tx(h)) ? tx(h) : null; };
-  const teste = arts.map((a, i) => [i, eTurno(a)]).filter(x => x[1]);
+  const arts = window.__arts();
+  const teste = arts.map((a, i) => [i, window.__eTurno(a)]).filter(x => x[1]);
   const ult = teste[teste.length - 1];
+  if (ult && !tx(arts[ult[0]]).includes(tx(as.querySelector('h1')) + ' has entered')) return {nome, errore: 'cronaca di un altro personaggio'};
   return {
     nome: tx(as.querySelector('h1')), salute: tx(sez('HEALTH')), luogo: lo ? tx(lo.querySelector('p') || lo) : null, zona: tx(sez('ZONE')),
     prima: bt(PRIMA), seconda: bt(SECONDA), inCalcolo: ist ? /being calculated/i.test(tx(ist)) : null,
