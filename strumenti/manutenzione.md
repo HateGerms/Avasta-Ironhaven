@@ -19,7 +19,8 @@ Una riga JSON per turno in [aron.jsonl](../allineamenti/aron.jsonl). Gli identif
 | Campo | Valore e criterio |
 |---|---|
 | `turno` | Obbligatorio, data e ora in formato `AAAA-MM-GG_HH` come nel registro. |
-| `citati` | Elenco degli ID confermati nella parte fattuale del turno. Omettere gli oggetti presenti solo in una lista di lavori previsti. |
+| `citati` | Elenco degli ID confermati nella parte fattuale del turno. Omettere gli oggetti presenti solo in una lista di lavori previsti. **Tutte le macchine trovate da `manutenzione.py --nomi <turno>` nelle cronache salvate vanno qui**, da chiunque siano nominate: è la menzione che fa ripartire i cinque giorni della scadenza. |
+| `scartati` | Dizionario ID → motivo, per una macchina trovata da `--nomi` che non va contata: il narratore dice che non c'è, o parla di un altro oggetto col nome simile. Un ID non può stare in `citati` e in `scartati`. |
 | `incarichi` | Elenco degli ID affidati ad Aron nell'ordine effettivamente risolto. Inserire solo gli ID delle macchine effettivamente assegnate. Una delega senza esito resta aperta. |
 | `ispezioni` | Dizionario ID → breve esito concreto del controllo di Aron. Occorrono la menzione e il riscontro nel registro del turno. L'uso da parte di un altro personaggio non vale come ispezione di Aron. |
 | `assenze` | Dizionario ID → breve frase in cui Aron riferisce esplicitamente che manca la macchina intera. Copiare la stessa frase nel registro del turno sulla riga `Assenza Aron [id] frase`. Conservare il riferimento alla cronaca. Separare da `citati`, `ispezioni` e `guasti`. Se le cronache si contraddicono, chiarire prima di classificare o inviare. Ripetizioni dello stesso episodio mantengono la prima chiave. |
@@ -45,6 +46,8 @@ Decisione di Davide del 24 dicembre 2026, corretta il 26 dicembre alle 08:36. **
 - Tenere in `citati` i beni realmente menzionati, anche fuori rotazione. Riservare `incarichi` e `ispezioni` ai macchinari interi. Le macchine controllate di iniziativa di Aron si registrano separatamente. Le semplici menzioni, gli ordini e le prove di altri non contano come ispezioni di Aron.
 
 ## Come il diario adatta il carico
+
+**Superato dal 28 dicembre 2026.** Il limite di macchine per giorno non si usa più: vale la scadenza, ultima menzione più cinque giorni, e ad Aron si danno le scadute, fino a tre nomi per frase. I nomi inglesi con cui il narratore chiama le macchine stanno in [nomi.csv](../allineamenti/nomi.csv): una macchina nuova va aggiunta anche lì, altrimenti il programma si ferma. Il resto di questa sezione resta come storia della prova.
 
 Il limite iniziale è due. Alla Midnight il programma confronta gli ID unici delle macchine affidate ad Aron nella giornata con le ispezioni confermate dall'incarico in poi, anche se segnalano un guasto. Le verifiche aggiuntive non aumentano la copertura degli incarichi. Riferire il rapporto a Davide, con gli esiti mancanti e il nuovo limite.
 

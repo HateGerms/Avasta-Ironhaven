@@ -4,7 +4,7 @@
 
 **12 postazioni** · 31 macchinari registrati. 23 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **8**.
 
-**Prima le macchine dimenticate: una zona al giorno, fino a 1 macchinario.** Si saltano quelle citate negli ultimi 5 giorni, che il racconto ricorda già. Ogni macchina conta una volta. Alla Midnight il limite si adatta agli esiti confermati.
+**Lo scopo è far ammettere al narratore che le macchine esistono** (Davide, 28 dicembre 2026). Una macchina che il narratore nomina, in qualunque cronaca, vale come controllata. Dopo 5 giorni senza una menzione torna fra quelle da far nominare.
 
 ## Confermate dal narratore
 
@@ -16,14 +16,15 @@ Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narrat
 - **Upper forge terrace** · 11 su 14 · da far nominare: Trapano a colonna, Motorized crank press, Screw press
 - **Banchi della terrazza** · 1 su 1
 
-## Prossimi controlli
+## Scadenze
 
-Date di gioco indicative. Ogni turno può cambiare la priorità. Una delega senza esito resta aperta.
+Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 28/12/26. La data è il giorno della scadenza.
 
-- **28/12 · Upper forge terrace** · Mechanical rifling bench · guardare e oliare, senza riparazioni
-- **29/12 · Fonderia** · Motorized trip hammer
-- **30/12 · Energia** · Seconda turbina · guardare e oliare, senza riparazioni
-- **31/12 · Energia** · Mark II Cavern Dynamo · guardare e oliare, senza riparazioni
+- **Scadute, da far nominare** · Stamp mill (fuori casa) · ultima menzione ignota; Motorized trip hammer · ultima menzione ignota; Seconda turbina · 16/11; Magma power plant (fuori casa) · 23/11; Mark II Cavern Dynamo · 12/12; Eastern brick kiln (fuori casa) · 22/12; Great Magma Furnace (fuori casa) · 27/12; Trapano a colonna · 27/12; Motorized crank press · 28/12; Storta di ferro del carbone (fuori casa) · 28/12; Screw press · 28/12
+- **Scadono domani, 29/12** · Gantry crane
+- **Poi** · Cooling beds · 31/12; Motorized grinding stand · 31/12; Storta dello zinco · 31/12; Horizontal boring machine · 01/01; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Great power plant (fuori casa) · 01/01; Forno da ceramica elettrico · 01/01; Bench shear · 01/01; Milling machine · 01/01; Older DC motor driven automated rolling mill · 01/01; Deep hole barrel boring rig · 01/01; Mechanical rifling bench · 01/01; Stazione di ricarica e prova · 01/01; Tornio a vite madre · 01/01; Wire drawing bench · 01/01
+
+**Proposta per Aron** · Fonderia · Motorized trip hammer. Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte.
 
 ## Dimenticate fuori casa
 
@@ -36,28 +37,21 @@ Da abbinare a un'uscita con scorta che va già da quelle parti. Prima le meno ci
 - Storta di ferro del carbone · Storta vuota. Fabbro ha riportato il carbone nell'Afternoon · ultima menzione 23/12/26 · 18
 - Great power plant · Caldaia, turbina, pompa, dinamo grande e reostato ad acqua salata girano bene · ultima menzione 27/12/26 · 22
 
-### Incarichi senza esito
-
-- Deep hole barrel boring rig · 27/12/26 · 22
-- Mechanical rifling bench · 26/12/26 · 10
-
-**Chiedere un riscontro diretto sul posto** · Deep hole barrel boring rig
-
 ## Macchinari segnalati come assenti
 
 [Verifica delle prove e stato dei messaggi a Ratiba](segnalazioni.md)
 
 Nessuna assenza esplicita da verificare.
 
-## Come cambia il carico
+## Riscontri agli incarichi di Aron
 
-- [27/12/26 · 22](../registri/2026-12-27_22.md) · Riscontri **0/1** · Limite 1 → 1 · riprendere le voci aperte.
+- [27/12/26 · 22](../registri/2026-12-27_22.md) · Riscontri **0/1**.
   - Senza riscontro · Deep hole barrel boring rig
   - Controlli aggiuntivi · Horizontal boring machine, Lathe bed boring machine, Great power plant, Wire drawing bench
-- [26/12/26 · 22](../registri/2026-12-26_22.md) · Riscontri **0/3** · Limite 3 → 1 · riprendere le voci aperte.
+- [26/12/26 · 22](../registri/2026-12-26_22.md) · Riscontri **0/3**.
   - Senza riscontro · Lathe bed boring machine, Deep hole barrel boring rig, Mechanical rifling bench
-- [25/12/26 · 22](../registri/2026-12-25_22.md) · Riscontri **2/2** · Limite 3 → 3 · prova ridotta o rapporto parziale.
-- [24/12/26 · 22](../registri/2026-12-24_22.md) · Riscontri **2/2** · Limite 2 → 3 · provare un macchinario in più.
+- [25/12/26 · 22](../registri/2026-12-25_22.md) · Riscontri **2/2**.
+- [24/12/26 · 22](../registri/2026-12-24_22.md) · Riscontri **2/2**.
 
 ## Ultimi rapporti di fine giornata
 
@@ -76,118 +70,118 @@ Il nome rimanda alla fonte iniziale. Il collegamento sulla data rimanda al turno
 
 Energia
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Great power plant](../fonti/05.md#L59) ★ · centrale | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | Vincolo | Scorta | Caldaia, turbina, pompa, dinamo grande e reostato ad acqua salata girano bene |
+| [Great power plant](../fonti/05.md#L59) ★ · centrale | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 01/01/27 | Scorta | Caldaia, turbina, pompa, dinamo grande e reostato ad acqua salata girano bene |
 
 ### Centrale del magma adit
 
 Energia, Pendio est
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Magma power plant](../fonti/05.md#L60) ★ · mark1 | 18/11/26 | — | Vincolo | Scorta | Magma adit. Potenza ignota |
-| [Storta di ferro del carbone](../fonti/05.md#L73) · ret_carbone | [23/12/26 · 18](../storico/registri/07zzzzzg-stato-23-dicembre-sera.md) | — | Vincolo | Scorta | Storta vuota. Fabbro ha riportato il carbone nell'Afternoon |
+| [Magma power plant](../fonti/05.md#L60) ★ · mark1 | 18/11/26 | — | 23/11/26 | Scorta | Magma adit. Potenza ignota |
+| [Storta di ferro del carbone](../fonti/05.md#L73) · ret_carbone | [23/12/26 · 18](../storico/registri/07zzzzzg-stato-23-dicembre-sera.md) | — | 28/12/26 | Scorta | Storta vuota. Fabbro ha riportato il carbone nell'Afternoon |
 
 ### Dinamo della caverna
 
 Energia
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Mark II Cavern Dynamo](../fonti/05.md#L94) ★ · mark2 | 07/12/26 | — | 31/12/26 | Verifica | Ubicazione precisa da verificare |
-| [Seconda turbina](../fonti/05.md#L94) · turbina2 | 11/11/26 | — | 30/12/26 | Verifica | Progetto fermo |
+| [Mark II Cavern Dynamo](../fonti/05.md#L94) ★ · mark2 | 07/12/26 | — | 12/12/26 | Verifica | Ubicazione precisa da verificare |
+| [Seconda turbina](../fonti/05.md#L94) · turbina2 | 11/11/26 | — | 16/11/26 | Verifica | Progetto fermo |
 
 ### Forni elettrici
 
 Fonderia
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [27/12/26 · 22](../registri/2026-12-27_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 08/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
-| [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 05/01/27 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
-| [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 07/01/27 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [27/12/26 · 10](../registri/2026-12-27_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 10/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [27/12/26 · 22](../registri/2026-12-27_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
+| [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
+| [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [26/12/26 · 10](../registri/2026-12-26_10.md) | — | 31/12/26 | Affiancato | Usata da Durin e Fabbro per ottenere zinco metallico |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [27/12/26 · 10](../registri/2026-12-27_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Freddo, scaricato e spento da Varrik |
 
 ### Sollevamento sulla terrazza
 
 Fonderia, Upper forge terrace
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Gantry crane](../fonti/05.md#L62) ★ · gru | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 04/01/27 | Affiancato | Cavo di acciaio montato e provato a 2400 libbre |
-| [Geared capstan winch 8 a 1](../fonti/05.md#L75) ★ · argano | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 09/01/27 | Affiancato | Motore 9 |
+| [Gantry crane](../fonti/05.md#L62) ★ · gru | [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 29/12/26 | Affiancato | Cavo di acciaio montato e provato a 2400 libbre |
+| [Geared capstan winch 8 a 1](../fonti/05.md#L75) ★ · argano | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Affiancato | Motore 9 |
 
 ### Formatura dei metalli
 
 Fonderia, Upper forge terrace
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | 29/12/26 | Affiancato | Upper forge terrace |
-| [Bench shear](../fonti/05.md#L67) · cesoia | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 17/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 19/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
-| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 12/01/27 | Affiancato | In uso per la lamiera di piombo |
-| [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 02/01/27 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
-| [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 03/01/27 | Affiancato | Julia alla pressa a vite, Morning del 23 |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | ? | — | ignota | Affiancato | Upper forge terrace |
+| [Bench shear](../fonti/05.md#L67) · cesoia | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 01/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 01/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
+| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Affiancato | In uso per la lamiera di piombo |
+| [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [23/12/26 · 14](../storico/registri/07zzzzzf-stato-23-dicembre-pomeriggio.md) | — | 28/12/26 | Affiancato | Montata e in moto. Prodotto da verificare separatamente |
+| [Screw press](../fonti/05.md#L81) · vite | 23/12/26 · 06 | — | 28/12/26 | Affiancato | Julia alla pressa a vite, Morning del 23 |
 
 ### Officina storica
 
 Fonderia, Upper forge terrace
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Pompa del vuoto](../fonti/05.md#L82) · vuoto | ? | — | Vincolo | Sospeso | Tenuta da verificare |
-| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 18/01/27 | Verifica | Baldrik alla Midnight del 27: linea d'olio a caduta con serbatoio e rubinetto, due boccole guida da 14,50 mm nei sostegni; barra lunga tornita da Iris. Mancano testa di taglio, allineamento e una barra da forare |
-| [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 16/01/27 | Specialista | Spazzolato e oliato |
-| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 28/12/26 | Specialista | Rimesso dov'era da Ratiba il 27 dicembre (Davide, 21:17) |
+| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Verifica | Baldrik alla Midnight del 27: linea d'olio a caduta con serbatoio e rubinetto, due boccole guida da 14,50 mm nei sostegni; barra lunga tornita da Iris. Mancano testa di taglio, allineamento e una barra da forare |
+| [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 01/01/27 | Specialista | Spazzolato e oliato |
+| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Specialista | Rimesso dov'era da Ratiba il 27 dicembre (Davide, 21:17) |
 
 ### Fonderia del pendio est
 
 Pendio est
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Great Magma Furnace](../fonti/05.md#L85) ★ · magma | 22/12/26 · 22 | — | Vincolo | Scorta | Eastern slope |
-| [Stamp mill](../fonti/05.md#L85) ★ · frantoio | ? | — | Vincolo | Scorta | Eastern slope |
+| [Great Magma Furnace](../fonti/05.md#L85) ★ · magma | 22/12/26 · 22 | — | 27/12/26 | Scorta | Eastern slope |
+| [Stamp mill](../fonti/05.md#L85) ★ · frantoio | ? | — | ignota | Scorta | Eastern slope |
 
 ### Forno di mattoni
 
 Pendio est
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Eastern brick kiln](../fonti/05.md#L86) · brick | 17/12/26 · 10 | — | Vincolo | Scorta | Vicino al magma adit. Tre mole da verificare |
+| [Eastern brick kiln](../fonti/05.md#L86) · brick | 17/12/26 · 10 | — | 22/12/26 | Scorta | Vicino al magma adit. Tre mole da verificare |
 
 ### Officina meccanica
 
 Upper forge terrace
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [27/12/26 · 22](../registri/2026-12-27_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 14/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
-| [Milling machine](../fonti/05.md#L66) ★ · fresa | [27/12/26 · 18](../registri/2026-12-27_18.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 11/01/27 | Affiancato | Ispezionata e oliata, in ordine |
-| [Horizontal boring machine](../fonti/05.md#L67) · alesa | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 15/01/27 | Affiancato | Spazzolata e oliata |
-| [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 01/01/27 | Affiancato | Completato e provato |
-| [Motorized grinding stand](../fonti/05.md#L74) · mola | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 06/01/27 | Affiancato | Motore 7 |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [27/12/26 · 22](../registri/2026-12-27_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 01/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
+| [Milling machine](../fonti/05.md#L66) ★ · fresa | [27/12/26 · 18](../registri/2026-12-27_18.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 01/01/27 | Affiancato | Ispezionata e oliata, in ordine |
+| [Horizontal boring machine](../fonti/05.md#L67) · alesa | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 01/01/27 | Affiancato | Spazzolata e oliata |
+| [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | 22/12/26 · 06 | — | 27/12/26 | Affiancato | Completato e provato |
+| [Motorized grinding stand](../fonti/05.md#L74) · mola | [26/12/26 · 22](../registri/2026-12-26_22.md) | — | 31/12/26 | Affiancato | Motore 7 |
 
 ### Banco di ricarica
 
 Banchi della terrazza
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Stazione di ricarica e prova](../fonti/05.md#L79) ★ · stazione | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 13/01/27 | Specialista | Usata al Morning sotto il controllo di Baldrik per i due Ray Gun di Gundren, interruttore assicurato dopo |
+| [Stazione di ricarica e prova](../fonti/05.md#L79) ★ · stazione | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 01/01/27 | Specialista | Usata al Morning sotto il controllo di Baldrik per i due Ray Gun di Gundren, interruttore assicurato dopo |
 
 ### Robotica
 
 Banchi della terrazza
 
-| Macchinario | Menzione | Controllo di Aron | Prossima | Accesso | Stato noto |
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Automa MK.1](../fonti/05.md#L83) · automa | 13/12/26 | — | Vincolo | Sospeso | Equilibrio irrisolto, progetto fermo |
 
-★ Macchinario prioritario. La cadenza è una proposta organizzativa per la partita.
+★ Macchinario prioritario.
 
 ## Storico recente delle ispezioni
 

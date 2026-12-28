@@ -79,6 +79,48 @@ class Manutenzione(unittest.TestCase):
         self.assertIn("- **Lavorazioni** · 1 su 2 · da far nominare: fresa", vista)
         self.assertFalse(self.stato()["tornio"]["controllo"])
 
+    def test_scadenza_cinque_giorni_dopo_l_ultima_menzione(self):
+        self.giro("06", citati=["tornio"])
+        vista = aggiorna(self.root, controlla=True)
+        self.assertIn("- **Poi** · tornio · 29/12", vista)
+        self.assertIn("| [24/12/26 · 06](../registri/2026-12-24_06.md) | — | 29/12/26 | Aron |", vista)
+        self.assertIn("Giorno di riferimento 24/12/26.", vista)
+        self.assertIn("fresa · ultima menzione ignota", vista)
+
+    def scrivi_nomi_e_lettura(self, turno, scene):
+        (self.root / "allineamenti" / "nomi.csv").write_text(
+            "id,modello\n" + "".join(f"{b['id']},{b['id']}\n" for b in self.catalogo if b['id'] not in ("tornio", "fresa"))
+            + "tornio,\\blathe\\b(?![- ]bed)(?! tool)\nfresa,milling machine\n", encoding="utf-8")
+        d = self.root / "letture"
+        d.mkdir(exist_ok=True)
+        (d / (turno + ".json")).write_text(json.dumps({"Iris": {"scene": scene, "intestazione": "use the milling machine"}}),
+                                           encoding="utf-8")
+
+    def test_ricerca_dei_nomi_nelle_cronache(self):
+        from manutenzione import modelli, nominate
+        self.scrivi_nomi_e_lettura("2026-12-24_06", ["You turned the shaft on the heavy lathe's chuck. "
+                                                     "The lathe bed boring machine stood idle beside the lathe tool blanks."])
+        trovate = nominate(self.root, "2026-12-24_06", modelli(self.root))
+        self.assertEqual(set(trovate), {"tornio"})
+        self.assertEqual(len(trovate["tornio"]), 1)
+        self.assertIsNone(nominate(self.root, "2026-12-24_10", modelli(self.root)))
+
+    def test_macchina_nominata_va_citata_o_scartata(self):
+        self.scrivi_nomi_e_lettura("2026-12-24_06", ["There is no milling machine here yet. You used the lathe."])
+        with self.assertRaisesRegex(ValueError, "assenti da citati o scartati: fresa"):
+            self.giro("06", citati=["tornio"])
+        self.eventi.pop()
+        self.giro("06", citati=["tornio"], scartati={"fresa": "Il narratore dice che non c'è"})
+        self.assertEqual(self.stato()["fresa"]["menzione"], "?")
+
+    def test_nomi_csv_copre_tutte_le_macchine(self):
+        self.scrivi_nomi_e_lettura("2026-12-24_06", [])
+        p = self.root / "allineamenti" / "nomi.csv"
+        p.write_text("\n".join(r for r in p.read_text(encoding="utf-8").splitlines() if not r.startswith("fresa,")) + "\n",
+                     encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "nomi.csv col catalogo: fresa"):
+            aggiorna(self.root)
+
     def test_menzione_delega_e_ispezione_sono_distinte(self):
         self.giro("06", citati=["tornio"])
         self.giro("10", incarichi=["tornio", "fresa"])
@@ -164,7 +206,8 @@ class Manutenzione(unittest.TestCase):
 
     def test_richiamo_unico_e_localizzato(self):
         p = self.root / "attese.md"
-        self.assertIn("tornio", p.read_text())
+        self.assertIn("Confermate dal narratore 0 su 36. Da far nominare · Officina · argano, bene_63, bene_64. "
+                      "Altre 32 scadute in casa.", p.read_text())
         self.giro("06")
         self.giro("10", citati=["tornio"], ispezioni={"tornio": "Il tornio è stabile"})
         self.assertIn("Ultima verifica 24/12/26 · 10 in Lavorazioni.", p.read_text())
@@ -219,8 +262,8 @@ class Manutenzione(unittest.TestCase):
         a = calendario(self.stato(), self.eventi)
         self.assertEqual(len([k for k in a if a[k] == date(2026, 12, 25)]), 3)
         vista = aggiorna(self.root, controlla=True)
-        self.assertIn("Riscontri **2/2**", vista)
-        self.assertIn("Limite 2 → 3", vista)
+        self.assertIn("Riscontri **2/2**.", vista)
+        self.assertNotIn("Limite", vista)
         self.assertEqual(aggiorna(self.root, self.eventi[-1]), vista)
 
     def test_carico_con_parziali_e_controlli_spontanei(self):
@@ -284,7 +327,9 @@ class Manutenzione(unittest.TestCase):
         vista = aggiorna(self.root)
         self.assertIn("## Dimenticate fuori casa", vista)
         self.assertIn("- bene_81 · Stato iniziale · ultima menzione 03/11/26", vista)
-        self.assertIn("- **25/12 · Officina** · bene_79, bene_80 · guardare e oliare, senza riparazioni", vista)
+        self.assertIn("- **Scadute, da far nominare** · bene_79 · 06/11; bene_80 · 07/11; bene_81 (fuori casa) · 08/11", vista)
+        self.assertIn("**Proposta per Aron** · Officina · bene_79, bene_80.", vista)
+        self.assertIn("| 01/11/26 | — | 06/11/26 | Specialista |", vista)
 
     def test_senza_riscontri_la_rotazione_passa_alle_successive(self):
         vecchie = {"bene_70": "2026-11-18", "bene_71": "2026-11-19", "bene_72": "2026-12-01", "bene_73": "2026-12-02"}

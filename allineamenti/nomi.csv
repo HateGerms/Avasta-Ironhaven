@@ -1,0 +1,32 @@
+id,modello
+centrale,eastern slope power plant|eastern power plant|great power plant
+mark1,magma power plant
+mark2,mark ii|cavern dynamo
+turbina2,second turbine
+arco,big arc furnace|big electric arc furnace|great arc furnace
+gru,gantry crane
+letti,cooling beds?\b
+maglio,trip[- ]hammer
+ret_zinco,zinc retort
+ceramica,ceramic kiln|electric kiln
+vuoto,vacuum pump
+ret_carbone,charcoal retort|iron retort
+magma,magma furnace
+frantoio,stamp mill
+brick,brick kiln
+argano,(?<!portable )capstan winch|geared winch|geared capstan
+tornio,\blathe\b(?![- ]bed)(?! tool)
+fresa,milling machine
+alesa,horizontal boring machine
+cesoia,bench shear
+trafila,wire[- ]drawing bench|draw[- ]bench
+laminatoio,rolling mill
+trapano,drill press
+pressa,crank press
+mola,grinding stand|grinding wheel
+perforatrice,boring rig
+boring,lathe[- ]bed
+rifling,rifling bench
+vite,screw press
+stazione,charging station|charging and motor testing station
+automa,automaton
