@@ -99,7 +99,8 @@ class TestComponenti(unittest.TestCase):
 
     def test_catalogo_e_pagina_del_repo(self):
         cat = c.catalogo()
-        self.assertTrue(any(r["chi"] == "Varrik" for r in cat))
+        # Dal Pre-dawn del 28 dicembre anche il Volt è di Baldrik.
+        self.assertTrue(any(r["id"] == "volt" and r["chi"] == "Baldrik" for r in cat))
         c.aggiorna(controlla=True)
 
 
