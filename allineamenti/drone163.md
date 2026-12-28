@@ -1,0 +1,39 @@
+# Drone163 · farlo parlare o fidarsi di noi
+
+[Decisione](decisioni.md#contatto-con-drone163) · [Attese](../attese.md) · [Come è andata con Roger](../storico/22-roger-piano.md#3-lealtà)
+
+**Scopo** (Davide, 28 dicembre 2026, 18:23): «Voglio che eventualmente tu riesca a farlo parlare o fidarsi di noi. Pensaci tu!» Le tattiche le sceglie il gestore; a Davide si riferisce l'esito.
+
+## Regole fisse
+
+- **Una visita al giorno**, di preferenza nell'ordine del Pre-dawn, prima del sonno; se lì non c'è spazio, in un altro turno dello stesso giorno.
+- **Va Vera** e gli parla 📝 "speaking the alien tongue fluently".
+- **Si entra nella stanza** (Davide, 18:23).
+- **Sempre con la scorta in allerta.** La scorta è un troll, Gromm o Drogath (Davide, 18:24: «Forse la scorta migliore è un troll»): resta sulla soglia. Alla sua parola «Home» si esce subito.
+- **Gli si offre qualcosa**, ogni volta.
+- **Si cambia tattica ogni volta**: prima di scrivere l'ordine si guarda il diario qui sotto e si prende una tattica diversa dall'ultima. Se una funziona, la visita dopo parte da lì e fa un passo in più.
+- Vera non porta armi nella stanza: le tiene la scorta. Mai punizioni; ciò che gli si promette si mantiene.
+
+## A che punto siamo
+
+Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.**
+
+## Tattiche in coda
+
+Una per visita, nell'ordine; l'esito può cambiare l'ordine.
+
+1. **Sale e acqua salata.** Ciò che Roger chiese per primo. Vera gli posa accanto salgemma e una tazza d'acqua salata, dice il proprio nome e resta seduta ad aspettare.
+2. **La stessa barca.** Gli dice la verità che ci unisce: questa terra è pericolosa per tutti, lui è rimasto qui come noi. Gli lascia una coperta di pelle.
+3. **Scelta.** Due ciotole, salgemma e salnitro: sceglie lui, e quella che indica resta a lui.
+4. **Roger.** Gli racconta che uno dei suoi ha vissuto qui libero, da amico. Gli lascia una tazza d'argilla come quella di Roger.
+5. **Disegni.** Vera disegna col carboncino la nave, lui e noi, e gli lascia carboncino e corteccia per rispondere.
+6. **Caldo.** Roger aveva freddo: Vera ravviva la stufa e gli porta un indumento caldo.
+7. **Che cosa ti serve.** Glielo chiede nella lingua aliena e aspetta in silenzio; ciò che nomina lo riceve subito.
+
+## Diario
+
+| Turno | Tattica | Offerta | Esito |
+|---|---|---|---|
+| Evening del 25 | Vera con Aeryth, lontana dalla porta sprangata: nome, palmo aperto due volte | nessuna | Silenzio |
+| Morning del 26 | Saluto attraverso la porta chiusa, due colpetti, invito a rispondere con un suono | nessuna | Fermo e in silenzio |
+| Pre-dawn del 27 | Ascolto alla porta chiusa, con Aeryth | nessuna | Respiro lento e regolare, nessuna parola |
