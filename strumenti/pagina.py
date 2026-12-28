@@ -338,6 +338,15 @@ def controlla(f):
         guasti.append("i turni non sono fra uno e sei, o uno ha un nome sbagliato")
     if not any(not x["arriva"] and x["esiti"] for x in f["turni"]):
         guasti.append("nessun turno risolto con i suoi esiti: il resoconto sarebbe vuoto")
+    # dati monchi: un turno con meno di undici esiti, un ordine che manca, una salute non letta
+    for x in f["turni"]:
+        chi = [r["chi"] for r in x["esiti"]]
+        if not x["arriva"] and sorted(chi) != sorted(ORDINE):
+            guasti.append(f"{x['id']}: gli esiti sono {len(chi)}, non quelli degli undici" + (": manca " + ", ".join(n for n in ORDINE if n not in chi) if set(ORDINE) - set(chi) else ""))
+    senza = [p["nome"] for p in f["persone"] if not any(o["turno"] == f["prossimo"]["id"] and o["en"] for o in p["ordini"])]
+    if senza:
+        guasti.append(f"manca l'ordine per {f['prossimo']['id']}: " + ", ".join(senza))
+    guasti += [f"{p['nome']}: salute non letta" for p in f["persone"] if not p["salute"].strip()]
     conosciuti = {x["id"] for x in f["turni"]}
     guasti += [f"{p['nome']}: ordine per un turno che la pagina non mostra, {o['turno']}" for p in f["persone"] for o in p["ordini"] if o["turno"] not in conosciuti]
     for chiave in ("quando", "giro"):

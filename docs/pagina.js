@@ -44,7 +44,7 @@ function esiti() {
     return apre(`t${t.id}`, `turn${t.id === D.turno.id ? ' fresh' : ''}`,
       `<span class="rowtop"><span class="clock">${t.id.slice(0, 10) === D.turno.id.slice(0, 10) ? ora(t.id) : quando(t.id)}</span><span class="phase">${sicuro(t.nome)}</span>` +
       `<span class="status" aria-label="${ok} riusciti su ${N}">${barra(t.esiti.map(e => e.segno).sort((a, b) => PESO[b] - PESO[a]))}${conto(ok, N)}</span>${freccia}</span>` +
-      `<span class="brief">${storti.length ? storti.map(e => `<strong>${sicuro(e.chi)}</strong> · ${ricco(e.nota)}`).join('<br>') : 'Tutti gli incarichi sono riusciti.'}</span>`);
+      `<span class="brief">${storti.length ? storti.map(e => `<strong>${sicuro(e.chi)}</strong> · ${ricco(e.nota)}`).join('<br>') : N ? 'Tutti gli incarichi sono riusciti.' : 'Esiti non ancora registrati.'}</span>`);
   };
   return parte('esiti', titolo('esiti', 'Esiti dei turni', risolti.length === 1 ? "l'ultimo turno" : `gli ultimi ${risolti.length} turni`) +
     numeri([[quanti(tutti, 'ok'), 'riuscito', 'riusciti', ''], [quanti(tutti, 'parte'), 'in parte', 'in parte', 'parte'], [quanti(tutti, 'no'), 'non riuscito', 'non riusciti', 'no']]) +
@@ -70,7 +70,8 @@ function aspettative() {
       `${con.length ? apre(`o${t.id}`, 'inline-act', `Leggi gli ordini${freccia}`) : ''}</div></article>`;
   };
   const dopo = {};  // ciò che è già in calendario per i turni seguenti: attese con una scadenza e passi della scala con un turno
-  for (const a of D.attese.filter(a => !a.prossimo)) (dopo[a.turno] ??= []).push([a.titolo, a.corto]);
+  for (const a of D.attese) if (!a.prossimo) (dopo[a.turno] ??= []).push([a.titolo, a.corto]);
+    else if (a.turno > D.prossimo.id) (dopo[a.turno] ??= []).push([a.titolo, 'Scadenza. È già fra le attese di adesso.']);
   for (const p of D.scala.filter(p => p.tipo === 'attivo')) for (const x of p.pezzi)
     if (x.segno !== 'fatto' && x.turno > D.prossimo.id) (dopo[x.turno] ??= []).push([`${x.nome}, ${p.titolo}`, x.corto]);
   const poi = Object.keys(dopo).sort();
@@ -137,10 +138,11 @@ function ratiba() {
 
 function disegna() {
   $('prossimo').textContent = `${D.prossimo.nome} · ${ora(D.prossimo.id)}`;
-  $('tocca').innerHTML = `<b>Tocca a te</b><ul>${D.tocca.map(x => `<li>${ricco(x)}</li>`).join('')}</ul>`;
-  $('tocca').hidden = !D.tocca.length;
+  const tue = [...D.tocca.map(ricco), ...(D.ratiba.messaggi.length ? [`<a href="#ratiba">${D.ratiba.messaggi.length > 1 ? 'Messaggi' : 'Messaggio'} per Ratiba da mandare</a>`] : [])];
+  $('tocca').innerHTML = `<b>Tocca a te</b><ul>${tue.map(x => `<li>${x}</li>`).join('')}</ul>`;
+  $('tocca').hidden = !tue.length;
   $('contenuto').innerHTML = esiti() + aspettative() + scala() + macchine() + ratiba();
-  const feriti = D.persone.filter(p => p.salute && p.salute !== 'Healthy').map(p => `${p.nome}, ${p.salute}`);
+  const feriti = D.persone.filter(p => p.salute !== 'Healthy').map(p => `${p.nome}, ${p.salute || 'salute non letta'}`);
   $('origine').textContent = `Resoconto dopo ${D.turno.con_articolo} del ${quando(D.turno.id)} · ${feriti.length ? `Da curare: ${feriti.join('; ')}` : 'Tutti in salute'}`;
 }
 
@@ -148,9 +150,9 @@ function disegna() {
 
 function avvia() {
   // A che punto è la giornata: si ricalcola da sola finché la pagina è aperta.
-  const T = new Date(D.prossimo.quando), G = new Date(D.prossimo.giro);
   const orologio = d => new Intl.DateTimeFormat('it-IT', {hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Dublin'}).format(d);
   const dico = () => {
+    const T = new Date(D.prossimo.quando), G = new Date(D.prossimo.giro);
     const n = Date.now(), min = Math.ceil((T - n) / 6e4), h = Math.floor(min / 60), r = min % 60, tardi = n - G >= 40 * 6e4;
     $('tra').textContent = n < T ? `fra ${[h ? `${h} h` : '', r || !h ? `${r} min` : ''].filter(Boolean).join(' ')}`
       : n < G ? 'in calcolo sul sito' : tardi ? 'giro in ritardo' : `giro in corso fino alle ${orologio(new Date(+G + 40 * 6e4))}`;
@@ -202,6 +204,25 @@ function avvia() {
     salti.forEach((a, k) => k === i ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
   };
   addEventListener('scroll', dove, {passive: true}); addEventListener('resize', dove); dove();
+
+  // Se il giro ha scritto dati nuovi mentre la pagina era aperta, si ridisegna da sola: quando torni sulla pagina
+  // e, passata l'ora del giro, ogni due minuti. Resta aperto ciò che stavi leggendo, e resti dove eri.
+  if ($('dati')) return;  // file unico di prova: i dati sono dentro la pagina
+  let ultima = Date.now();
+  const fresca = async () => {
+    if (document.hidden || Date.now() - ultima < 5e4 || document.querySelector('.sotto')) return;
+    ultima = Date.now();
+    try {
+      const nuovi = await (await fetch('dati.json', {cache: 'no-cache'})).json();
+      if (JSON.stringify(nuovi) === JSON.stringify(D)) return;
+      const aperti = [...document.querySelectorAll('#contenuto details[open] > summary')].map(x => x.textContent), y = scrollY;
+      D = nuovi; disegna(); dico();
+      for (const x of document.querySelectorAll('#contenuto details > summary')) if (aperti.includes(x.textContent)) x.parentElement.open = true;
+      scrollTo(0, y); dove();
+    } catch {}  // rete assente: resta ciò che c'è, si riprova dopo
+  };
+  document.addEventListener('visibilitychange', fresca);
+  setInterval(() => { if (Date.now() >= new Date(D.prossimo.giro)) fresca(); }, 12e4);
 }
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---

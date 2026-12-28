@@ -188,4 +188,43 @@ window.__leggiTutti = () => {
 
 // Per ciascuno: [voci, impronta delle impronte in ordine, impronta delle impronte ordinate, impronta della prima casella].
 window.__impronte = () => { const o = {}; for (const n of Object.keys(window.__R)) { const s = window.__R[n]; const hv = s.voci.map(v => window.__hh(PUL(v))); o[n] = [hv.length, window.__hh(hv.join(',')), window.__hh(hv.slice().sort((a, b) => a - b).join(',')), window.__hh(s.prima || '')]; } return JSON.stringify(o); };
+
+// --- La lettura leggera (28 dicembre 2026): dalla pagina esce solo ciò che il workspace non ha già. ---
+// Gli stessi conti stanno in gear.py (impronta_testo, taglia_intestazione, compatta): se cambia uno, cambia l'altro.
+
+// [impronta, lunghezza] di un testo; null resta null.
+window.__imp = t => t == null ? null : [window.__hh(t), t.length];
+
+// L'intestazione di una cronaca in tre pezzi: ciò che precede l'ordine, l'impronta dell'ordine girato, ciò che lo segue.
+const FRASE = ' with the instructions ';
+window.__testa = h => {
+  if (!h) return null;
+  const k = h.indexOf(FRASE);
+  if (k < 0) return [h, null, ''];
+  const a = k + FRASE.length; let z = h.lastIndexOf('\n\n'); if (z <= a) z = h.length;
+  return [h.slice(0, a), window.__imp(h.slice(a, z)), h.slice(z)];
+};
+
+// Dopo __leggiTutti. `base` è ciò che stampa `python3 strumenti/gear.py impronte`: per ognuno l'impronta del Gear
+// già salvato. Escono per intero le cronache e il Gear di chi l'ha cambiato; caselle e ordine girato escono come
+// impronte, e `gear.py ricomponi` li riprende dai piani. Una scheda letta male esce con «errore».
+window.__compatta = (base) => {
+  const o = {_base: base._base};
+  for (const n of Object.keys(window.__IDS)) {
+    const s = window.__R && window.__R[n];
+    if (!s || s.errore) { o[n] = {nome: n, errore: (s && s.errore) || 'non letta'}; continue; }
+    const hv = s.voci.map(v => window.__hh(PUL(v)));
+    const g = [hv.length, window.__hh(hv.join(',')), window.__hh(hv.slice().sort((a, b) => a - b).join(','))], b = base[n] || [];
+    o[n] = {nome: s.nome, salute: s.salute, luogo: s.luogo, zona: s.zona, inCalcolo: s.inCalcolo, turno: s.turno,
+      p: window.__imp(s.prima), s: window.__imp(s.seconda), i: window.__testa(s.intestazione), g, scene: s.scene};
+    if (g[0] !== b[0] || g[1] !== b[1]) o[n].voci = s.voci;
+  }
+  return JSON.stringify(o);
+};
+
+// Le caselle di tutti rilette dal server, come impronte: è ciò che vuole `piano.py segna-tutti`.
+window.__serverImpronte = async () => JSON.stringify(Object.fromEntries(await Promise.all(Object.keys(window.__IDS).map(async n => {
+  const s = await window.__server(n);
+  return [n, [window.__imp(s.prima), window.__imp(s.seconda)]];
+}))));
 })();

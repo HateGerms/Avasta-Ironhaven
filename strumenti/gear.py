@@ -1,6 +1,15 @@
 """Lettura delle schede (Davide, 27 dicembre 2026): una lettura sola dalla pagina aperta, salvata per
-intero in letture/<turno>.json e confrontata col turno prima. Nessun accesso al gioco."""
+intero in letture/<turno>.json e confrontata col turno prima. Nessun accesso al gioco.
+
+    python3 strumenti/gear.py impronte              # ciò che si passa a window.__compatta(...) nella pagina
+    python3 strumenti/gear.py ricomponi TURNO FILE  # dalla lettura leggera alla lettura intera: controlla e salva
+
+Dalla pagina arriva solo ciò che il workspace non ha già (Davide, 28 dicembre 2026): le cronache, e il Gear di chi
+l'ha cambiato. Il resto si riprende dal turno prima e dai piani, e deve tornare con l'impronta presa nella pagina.
+"""
 import json
+import re
+import sys
 from pathlib import Path
 
 from check import ORDINE
@@ -13,11 +22,34 @@ def pulisci(v):
     return [" ".join(s.split()) for s in v if " ".join(s.split())]
 
 
-def controlla(letture, precedente=None):
-    """Errori che impediscono di usare la lettura; avvisi da guardare a mano."""
+MESI = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+FASI = {"02": "Pre-dawn", "06": "Morning", "10": "Noon", "14": "Afternoon", "18": "Evening", "22": "Midnight"}
+TURNO = re.compile(r"\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)")
+
+
+def etichetta(turno):
+    """Come il sito chiama un turno: 2026-12-28_14 è «Dec 28, 2026 · Afternoon»."""
+    anno, mese, giorno = map(int, turno[:10].split("-"))
+    return f"{MESI[mese - 1]} {giorno}, {anno} · {FASI[turno[-2:]]}"
+
+
+def _sciolta(scritta):
+    m = re.match(r"\s*([A-Za-z]{3})[a-z]*\.?\s+0?(\d{1,2}),?\s+(\d{4})\s*\W+\s*(.+?)\s*$", scritta or "")
+    return m and (m.group(1).lower(), int(m.group(2)), int(m.group(3)), re.sub(r"[^a-z]", "", m.group(4).lower()))
+
+
+def stesso_turno(scritta, turno):
+    """Vero se l'intestazione letta sul sito è quella del turno atteso."""
+    return bool(scritta) and _sciolta(scritta) == _sciolta(etichetta(turno))
+
+
+def controlla(letture, precedente=None, turno=None):
+    """Errori che impediscono di usare la lettura; avvisi da guardare a mano. Con `turno`, il turno appena
+    risolto, la lettura deve essere proprio la sua: una scheda ferma al turno prima o ancora in calcolo è un errore."""
     errori, avvisi = [], []
     if set(letture) != set(ORDINE):
         errori.append("Mancano personaggi: " + ", ".join(sorted(set(ORDINE) - set(letture))))
+    senza = []
     for n in ORDINE:
         s = letture.get(n)
         if not isinstance(s, dict) or CAMPI - set(s):
@@ -27,12 +59,22 @@ def controlla(letture, precedente=None):
             errori.append(f"{n}: scheda di un altro personaggio ({s['nome']})")
         if not s["voci"]:
             errori.append(f"{n}: Gear vuoto o non caricato")
+        if not (s["salute"] or "").strip():
+            errori.append(f"{n}: salute non letta")
+        if s.get("inCalcolo"):
+            errori.append(f"{n}: il turno è ancora in calcolo sul sito, aspettare e rileggere")
+        if turno and s.get("turno") and not stesso_turno(s["turno"], turno):
+            errori.append(f"{n}: la scheda mostra «{s['turno']}», non «{etichetta(turno)}»")
         if precedente and n in precedente:
             prima = len(precedente[n].get("voci") or [])
             if prima and len(s["voci"]) < prima / 2:
                 errori.append(f"{n}: Gear sceso da {prima} a {len(s['voci'])} voci, rileggere la scheda")
         if not s["scene"]:
-            avvisi.append(f"{n}: nessuna scena del turno risolto")
+            senza.append(n)
+    if len(senza) == len(ORDINE):
+        errori.append("Nessuna cronaca per nessuno: il turno non è ancora stato calcolato, oppure la pagina non è la sua")
+    else:
+        avvisi += [f"{n}: nessuna scena del turno risolto" for n in senza]
     return errori, avvisi
 
 
@@ -56,7 +98,16 @@ def salva(turno, letture):
 
 def carica(turno):
     f = RADICE / "letture" / f"{turno}.json"
-    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    if not f.exists():
+        return None
+    d = json.loads(f.read_text(encoding="utf-8"))
+    return d.get("schede", d)
+
+
+def ultima(prima_di=None):
+    """Il turno dell'ultima lettura salvata, se serve prima di un turno dato."""
+    turni = sorted(f.stem for f in (RADICE / "letture").glob("*.json") if TURNO.fullmatch(f.stem) and (not prima_di or f.stem < prima_di))
+    return turni[-1] if turni else None
 
 
 def hh(s):
@@ -79,3 +130,144 @@ def impronte(letture, testi_prima=None):
         out[n] = [len(hv), hh(",".join(map(str, hv))), hh(",".join(map(str, sorted(hv)))), hh(prima or "")]
     return out
 
+
+# --- la lettura leggera: dalla pagina arriva solo ciò che il workspace non ha già ---
+
+FRASE = " with the instructions "
+ORDINE_CAMPI = ("nome", "salute", "luogo", "zona", "prima", "seconda", "inCalcolo", "turno", "intestazione", "voci", "scene")
+
+
+def impronta_testo(testo):
+    """[impronta, lunghezza] di un testo, come window.__imp nella pagina (lunghezza in unità UTF-16). None resta None."""
+    return None if testo is None else [hh(testo), len(testo.encode("utf-16-le")) // 2]
+
+
+def taglia_intestazione(h):
+    """L'intestazione di una cronaca in tre pezzi, come window.__testa: ciò che precede l'ordine, l'impronta
+    dell'ordine girato, ciò che lo segue (l'età del turno, che cambia a ogni minuto)."""
+    if not h:
+        return None
+    k = h.find(FRASE)
+    if k < 0:
+        return [h, None, ""]
+    a, z = k + len(FRASE), h.rfind("\n\n")
+    if z <= a:
+        z = len(h)
+    return [h[:a], impronta_testo(h[a:z]), h[z:]]
+
+
+def base_per_la_pagina(turno_base=None):
+    """Ciò che si passa a window.__compatta: per ognuno l'impronta del Gear già salvato, e di quale turno è."""
+    turno_base = turno_base or ultima()
+    letture = carica(turno_base) if turno_base else None
+    if not letture:
+        raise ValueError("Nessuna lettura salvata da cui partire: la prima volta si copia la lettura intera")
+    return {"_base": turno_base, **{n: v[:3] for n, v in impronte({n: letture[n] for n in ORDINE if n in letture}).items()}}
+
+
+def compatta(letture, base):
+    """Lo stesso conto di window.__compatta, per le prove e per rifarlo a mano da una lettura intera."""
+    fuori = {"_base": base.get("_base")}
+    for n in ORDINE:
+        s = letture.get(n)
+        if not isinstance(s, dict) or s.get("errore"):
+            fuori[n] = {"nome": n, "errore": (s or {}).get("errore", "non letta")}
+            continue
+        g = impronte({n: s})[n][:3]
+        fuori[n] = dict(nome=s["nome"], salute=s["salute"], luogo=s["luogo"], zona=s["zona"], inCalcolo=s.get("inCalcolo"),
+                        turno=s.get("turno"), p=impronta_testo(s.get("prima")), s=impronta_testo(s.get("seconda")),
+                        i=taglia_intestazione(s.get("intestazione")), g=g, scene=s["scene"])
+        if g[:2] != list((base.get(n) or [])[:2]):
+            fuori[n]["voci"] = s["voci"]
+    return fuori
+
+
+def testi_dei_piani(turno, giorni=3):
+    """I testi degli ordini scritti nei piani degli ultimi giorni: [(testo, True se è il testo di prima di una
+    correzione)]. Servono a riconoscere dall'impronta l'ordine appena girato e quelli nelle caselle."""
+    limite = f"{turno[:8]}{max(int(turno[8:10]) - giorni, 0):02d}"
+    trovati = []
+    for f in sorted((RADICE / "piani").glob("*.json"), reverse=True):
+        if not TURNO.fullmatch(f.stem) or f.stem < limite:
+            continue
+        p = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(p.get("testi"), dict):
+            continue
+        trovati += [(t, False) for lista in p["testi"].values() if isinstance(lista, list) for t in lista if t]
+        trovati += [(t, True) for c in p.get("correzioni") or [] for t in (c.get("prima") or {}).values() if t]
+    return trovati
+
+
+def ricomponi(c, base, testi):
+    """Dalla lettura leggera alla lettura intera. Rende (letture, guai, avvisi): con un guaio la lettura non si usa.
+    Una voce può portare il testo intero in «prima», «seconda», «intestazione» o «voci»: vale quello."""
+    letture, guai, avvisi = {}, [], []
+
+    def dal_piano(imp, n, che, campo):
+        if imp is None:
+            return None
+        if list(imp) == [0, 0]:
+            return ""
+        uguali = [(t, vecchio) for t, vecchio in testi if impronta_testo(t) == list(imp)]
+        if not uguali:
+            guai.append(f"{n}: {che} non è in nessun piano ({imp[1]} caratteri). Aggiungere alla sua voce «{campo}» col testo di window.__R.{n}.{campo}")
+            return None
+        if all(vecchio for _, vecchio in uguali):
+            avvisi.append(f"{n}: {che} è il testo di prima di una correzione, non quello del piano")
+        return uguali[0][0]
+
+    for n in ORDINE:
+        s = c.get(n)
+        if not isinstance(s, dict) or s.get("errore"):
+            guai.append(f"{n}: {(s or {}).get('errore', 'non letta')}. Rileggerla: window.__R.{n} = await window.__L('{n}')")
+            continue
+        voci = s["voci"] if "voci" in s else ((base or {}).get(n) or {}).get("voci") or []
+        if impronte({n: {"voci": voci}})[n][:3] != list(s.get("g") or []):
+            guai.append(f"{n}: il Gear non torna con l'impronta della pagina. Aggiungere alla sua voce «voci» con window.__R.{n}.voci")
+        if "intestazione" in s:
+            intestazione = s["intestazione"]
+        elif not s.get("i"):
+            intestazione = None
+        else:
+            testa, imp, coda = s["i"]
+            ordine = dal_piano(imp, n, "l'ordine girato sul sito", "intestazione") if imp is not None else ""
+            intestazione = None if ordine is None else testa + ordine + coda
+        letture[n] = dict(
+            nome=s["nome"], salute=s["salute"], luogo=s["luogo"], zona=s["zona"],
+            prima=s["prima"] if "prima" in s else dal_piano(s.get("p"), n, "la prima casella", "prima"),
+            seconda=s["seconda"] if "seconda" in s else dal_piano(s.get("s"), n, "la seconda casella", "seconda"),
+            inCalcolo=s.get("inCalcolo"), turno=s.get("turno"), intestazione=intestazione, voci=voci, scene=s.get("scene") or [])
+    return letture, guai, avvisi
+
+
+def _json(argomento):
+    """Un file, oppure il JSON stesso; anche scritto due volte, come lo rende lo strumento del browser."""
+    v = Path(argomento).read_text(encoding="utf-8") if not argomento.lstrip().startswith(("{", '"')) else argomento
+    while isinstance(v, str):
+        v = json.loads(v)
+    return v
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[:1] == ["impronte"]:
+        print(json.dumps(base_per_la_pagina(a[1] if len(a) > 1 else None), separators=(",", ":")))
+    elif a[:1] == ["ricomponi"] and len(a) == 3:
+        turno, c = a[1], _json(a[2])
+        if not TURNO.fullmatch(turno):
+            sys.exit(f"Turno non valido: {turno}")
+        base = carica(c.get("_base")) if c.get("_base") else None
+        letture, guai, avvisi = ricomponi(c, base, testi_dei_piani(turno))
+        errori, da_guardare = ([], []) if guai else controlla(letture, base, turno)
+        if guai or errori:
+            sys.exit("Lettura non salvata:\n- " + "\n- ".join(guai + errori))
+        print(salva(turno, letture))
+        for x in avvisi + da_guardare:
+            print("avviso ·", x)
+        cambi = differenze(base or {}, letture)
+        for n, d in cambi.items():
+            print(f"{n} · entrate: {'; '.join(d['entrate']) or '—'} · uscite: {'; '.join(d['uscite']) or '—'}")
+        if not cambi:
+            print("Gear: nessuna voce cambiata")
+    else:
+        print(__doc__)
