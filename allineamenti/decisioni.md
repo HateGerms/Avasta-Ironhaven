@@ -83,6 +83,8 @@ Per ora il Volt portatile resta assegnato a Varrik. Per l'equipaggiamento fa fed
 
 Superato il silenzio per questa missione dal primo turno utile, compresa la finestra Evening ancora aperta se rettificabile. Restano la porta chiusa, la custodia e il divieto di offerte di cibo e acqua. Nessuna estensione automatica dei privilegi di Roger. Distinguere il primo scambio dalla fiducia e lasciare a Davide la decisione di togliere la scorta. Le altre missioni chiuse rimangono tali.
 
+**Davide, 28 dicembre 2026, 18:20 di Dublino.** «Ricordati che l'alieno in cattività va controllato una volta al giorno. Se c'è spazio, al Pre-dawn prima di andare a dormire. Ci si parla anche in lingua aliena fluente.» Drone163 si controlla **una volta al giorno**: di preferenza nell'ordine del Pre-dawn, prima del sonno; se lì non c'è spazio, in un altro turno dello stesso giorno. Chi va gli parla anche, 📝 "speaking the alien tongue fluently". Supera «diradare, salvo risposta». Claude tiene il resto com'era, finché Davide non dice altro: Vera con una scorta, porta chiusa, niente offerte di cibo o acqua. La riga in [attese](../attese.md) porta `[ogni Pre-dawn]`, così il giro della Midnight la trova dovuta.
+
 ## Ripresa del 25 dicembre
 
 **25 dicembre 2026 · Davide, Dublino, dopo l’Evening.** «Attiva». Revocata la pausa dei turni. Riprendere il giro dell’Evening per la Midnight nella finestra utile e continuare con l’unica automazione già attiva. Invariati gestore, progetti sospesi, riserve e limiti di accesso.

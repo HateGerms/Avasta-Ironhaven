@@ -37,7 +37,7 @@ Numeri nella [tabella](allineamenti/scorte.md). Viveri per 12-14 giorni al Pre-d
 ## Persone e vincoli
 
 - **Abitanti** · Aron manutenzione, Kacia magazzino, viveri, conti e cuoio, Arzazi dall'Evening del 28 ai mattoni refrattari con Lollino (prima la polvere; al cancello non c'è più, apre chi esce), Lollino ceramica e muratura, Fabbro fucina ([mestieri](allineamenti/decisioni.md#mestieri-degli-abitanti)). Si nominano a ogni turno fino al 29 dicembre circa.
-- **Drone163** · Nella strong room, porta chiusa. Al Pre-dawn del 27 respiro regolare, nessuna parola. Visite rade, sempre Vera con una scorta.
+- **Drone163** · Nella strong room, porta chiusa. Al Pre-dawn del 27 respiro regolare, nessuna parola. Dal 28 dicembre un controllo al giorno, al Pre-dawn se c'è spazio, parlandogli nella lingua aliena (Davide, 18:20); sempre Vera con una scorta.
 - **Ospiti** · Thiggak, Kaldrak, Littletoe e Black Rose accolti il 26 in Zone D, partenza non narrata. Riserbo su terrazza, ambienti privati e tecnologia aliena.
 - **Gundren** · Alleato autonomo. Visto l'ultima volta alla Midnight del 27 al suo banco in terrazza. All'Evening del 28 riceve la polvere nera; se non c'è, i vasi restano sul banco di caricamento. Il Ray Gun destinato a lui resta nel Gear di Drogath.
 - **Light Glass** · Nerfato dal Pre-dawn del 27: solo vista al buio ([decisione](allineamenti/decisioni.md#nerf-del-light-glass)).
