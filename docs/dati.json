@@ -1,14 +1,14 @@
 {
  "turno": {
-  "id": "2026-12-28_18",
-  "nome": "Evening",
-  "con_articolo": "l'Evening"
- },
- "prossimo": {
   "id": "2026-12-28_22",
   "nome": "Midnight",
-  "quando": "2026-12-28T22:00:00+00:00",
-  "giro": "2026-12-28T22:35:00+00:00"
+  "con_articolo": "la Midnight"
+ },
+ "prossimo": {
+  "id": "2026-12-29_02",
+  "nome": "Pre-dawn",
+  "quando": "2026-12-29T02:00:00+00:00",
+  "giro": "2026-12-29T02:35:00+00:00"
  },
  "persone": [
   {
@@ -16,9 +16,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Kacia mette a macerare i 14 fasci d'ibisco e fa pemmican. Vera manda avanti da sola le due celle della soda tutto il turno e conta i vasi di soda forte.",
-     "en": "In Zone D ask Kacia Binva to set the fourteen bundles of hibiscus stems to ret in water for bast fibre, her first job, then to make pemmican from the boar fat. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full."
+     "turno": "2026-12-29_02",
+     "it": "Prima visita a Drone163: entra con Drogath sulla soglia, gli offre sale e acqua salata e gli dice il suo nome; poi dorme.",
+     "en": "From the Zone D stores take rock salt and a cup of salted water. With Drogath alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed on his bed and, speaking the alien tongue fluently, with your calm, empathy and xenophilic heart tell him your name, set both beside him and sit near him until he takes them, telling Drogath aloud all he does. Then take back your Ray Gun, go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Kacia alle pelli nel tannino; Vera manda le due celle della soda.",
+     "en": "In Zone D tell Kacia Binva to turn the eight hides in the bark tannin liquor basin at the leather workshop and strengthen the liquor, her first job. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
     }
    ]
   },
@@ -27,9 +32,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Alla conceria tira fuori dal bagno le pelli conciate e le stende sui telai. Poi dalle quattro pelli finite cuce grembiuli e guanti lunghi per chi lavora con la soda calda.",
-     "en": "At the leather workshop with your directional sense of smell pick out of the bark tannin liquor basin every hide that is tanned through and stretch each on the drying frames in the warm draft. Then from your four finished leathers cut and sew with your steel awl and tallow waxed thread long greased aprons and elbow gauntlets against hot caustic lye for the crew of Durin's steel pressure digester, as many sets as the leather gives. At the end tell Kacia Binva aloud how many sets hang ready."
+     "turno": "2026-12-29_02",
+     "it": "Porta su i due completi per la soda, poi fa filo e corda coi tendini del cinghiale.",
+     "en": "Carry your two lye protective sets from the leather workshop up to Durin's steel pressure digester on the upper forge terrace and hang them beside it. Then in Zone D, with your night vision and fast reflexes, pound the dried giant boar sinews hanging in the warm air, split them into fine strands and twist them into sewing thread and strong cord all shift, as much as you can, starting with the driest and coiling each length on the dry shelf for Kacia Binva."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Dice a Kacia quanto filo di tendine ha fatto, poi dorme fino a mezzogiorno.",
+     "en": "Tell Kacia Binva aloud how many coils of sinew thread and cord you twisted. Then walk to your own sleeping place and sleep until noon."
     }
    ]
   },
@@ -38,9 +48,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Riga la seconda canna al banco di rigatura. Poi al tornio fa un manometro per il recipiente a pressione di Durin.",
-     "en": "On the upper forge terrace with your elven precision rifle the second bored barrel at the mechanical rifling bench as you rifled the first, its hook cutter on the spiral guide under cutting oil, until even grooves run true from breech to muzzle. Then make at the motorized lathe a spring and piston pressure gauge with needle and dial for Durin's steel pressure digester, threaded into its lid and marked against its lever safety valve. At the end tell Durin aloud how many barrels stand rifled."
+     "turno": "2026-12-29_02",
+     "it": "Olia e ripone le due canne rigate, poi dorme.",
+     "en": "Before you sleep, oil the bores of your two rifled 14.50 mm barrels and lay them wrapped in oiled cloth on the rack beside the mechanical rifling bench on the upper forge terrace. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Fabbro fonde la galena in lingotti di piombo; Iris taglia la grafite in anodi e lastre per la cella dell'alluminio.",
+     "en": "At the electric arc forges on the upper forge terrace tell Fabbro to smelt the galena heaped there with native iron in clay crucibles and pour lead ingots all shift, his first job. Then with your elven precision saw and turn the black baked graphite beside the motorized lathe into carbon anode rods on threaded steel hangers and flat cathode slabs for the floor of the aluminium cell, as many as you can. At the end tell Nymeris aloud how many lead ingots Fabbro poured."
     }
    ]
   },
@@ -49,9 +64,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Manda Aron, da solo, a fare il service a stamp mill, eastern brick kiln e Great Magma Furnace sul pendio est. Dà a Drogath il dodicesimo motore per il mulino e comincia il tredicesimo.",
-     "en": "In Zone D tell Aron to hand Drogath the drive belt he stitched for Durin's ball mill, then to go alone to the eastern slope and service the stamp mill, the eastern brick kiln and the Great Magma Furnace, his first job, and to tell you aloud at the end which he serviced. Have Drogath carry your twelfth electric motor with its belt pulley and switch up to Durin's ball mill. Then at your workbench wind a thirteenth electric motor on Durin's fourteen soft iron laminations, as far as you can."
+     "turno": "2026-12-29_02",
+     "it": "Mette ad asciugare le bobine del tredicesimo motore, poi dorme.",
+     "en": "Before you sleep, set the varnished armature and field coils of your thirteenth electric motor to cure in the warm rock niche in Zone D. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Aron dice quali macchine ha fatto e va al magma adit; Julia finisce il tredicesimo motore.",
+     "en": "In Zone D have Aron tell you aloud which machines he serviced on the eastern slope, then send him alone to the magma adit to service the magma power plant and the iron retort beside it, his first job, and to tell you aloud at the end which he serviced. Then at your workbench finish your thirteenth electric motor with commutator, brushes, bearings, belt pulley and switch until it runs true on the branch circuit. At the end tell Kacia Binva aloud how many electric motors stand finished."
     }
    ]
   },
@@ -60,9 +80,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Prima accensione della fonte: collega le sue quattro lampade come carico di prova e dice a voce che cosa fanno, da dietro lo scudo.",
-     "en": "On the Central Promenade wire your four caged electric lamps with polished copper reflectors as the test load on the output of the primary power source on the Brak II, through your double pole knife switch and a tin fuse strip, close the knife switch and come behind the steel and ceramic blast shield. As Baldrik leads its first start, call aloud what the four lamps show, until they burn steady from the primary power source alone and go dark at Aeryth's stop button, two starts in a row."
+     "turno": "2026-12-29_02",
+     "it": "Ripone lampade, fusibili e scatola di giunzione, poi dorme.",
+     "en": "Before you sleep, put your four caged electric lamps with polished copper reflectors, your padded tin box of fuse strips and your junction box back in your own pack. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Collega l'undicesimo motore alla fonte come carico di prova: due avvii e due arresti.",
+     "en": "On the Central Promenade bolt Julia's eleventh electric motor to a hardwood plank beside the Brak II and wire it as the test load on the output of the primary power source, through your double pole knife switch and a tin fuse strip, close the knife switch and come behind the steel and ceramic blast shield. As Baldrik leads the start, call aloud what the motor does, until it runs steady and free from the primary power source alone and stops at Aeryth's stop button, two starts in a row."
     }
    ]
   },
@@ -71,9 +96,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Prima accensione della fonte: gira la chiave del quadro, avvia col comando a distanza, legge lo strumento ad ago e la ferma col pulsante d'arresto. Due volte di fila.",
-     "en": "On the Central Promenade, behind the steel and ceramic blast shield, as Baldrik leads the first start of the primary power source on the Brak II, turn the removable key of your wired control box and start it with your masterwork remote control assembly, with your elven hearing on the coolant loop. Read your heavy current ammeter aloud until Varrik's four caged electric lamps burn steady from the primary power source alone and go dark at your stop button, two starts in a row."
+     "turno": "2026-12-29_02",
+     "it": "Acqua, cibo e lettiera a Doghdba e Zippy, poi dorme.",
+     "en": "Before you sleep, with your elven night vision go to the gatehouse and give Doghdba and Zippy fresh water, food and clean litter. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Avvia la fonte col comando a distanza e legge lo strumento, col motore come carico.",
+     "en": "On the Central Promenade, behind the steel and ceramic blast shield, as Baldrik leads the start, turn the removable key of your wired control box and start the primary power source on the Brak II with your masterwork remote control assembly, with your elven hearing on the coolant loop and the motor. Read your heavy current ammeter aloud until Julia's eleventh electric motor runs steady and free from the primary power source alone and stops at your stop button, two starts in a row."
     }
    ]
   },
@@ -82,9 +112,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Porta su a Durin il motore di Julia e la cinghia di Aron. Poi in terrazza spacca la bauxite in pezzi piccoli per il mulino.",
-     "en": "At Julia's workbench in Zone D take up Julia's twelfth electric motor and from Aron the drive belt he stitched, and with your great troll strength carry both up to Durin's ball mill on the upper forge terrace. Then with your massive high carbon steel troll pick break the bauxite on the upper forge terrace small, every lump smaller than a hen's egg, and with your heavy iron shovel heap it beside Durin's ball mill, as much as you can until the shift ends."
+     "turno": "2026-12-29_02",
+     "it": "Scorta Vera da Drone163: apre, resta sulla soglia e richiude; poi dorme.",
+     "en": "Go with Vera Corvino to the strong room by Gate 2, unbolt its door for her and with your great troll strength stand alert in the doorway while she sits inside with Drone163, holding her Ray Gun for her, your eyes on him, ready to say Home and lead her out. When she comes out give her back her Ray Gun and bolt the door from outside. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Alza e porta per Nymeris al recipiente a pressione, poi macina altra bauxite.",
+     "en": "With your great troll strength lift and carry for Nymeris at Durin's steel pressure digester on the upper forge terrace, emptying the ground bauxite from the ball mill and setting the jars of strong lye and the heavy lid as she shows you. Then load the ball mill with broken bauxite and its steel grinding balls as Durin did, bolt its hatch, run it and grind charge after charge, as many as you can, heaping the fine powder dry beside the digester."
     }
    ]
   },
@@ -93,9 +128,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Lollino e Arzazi ai mattoni, Lollino bada al forno. Lei finisce la vasca di raffreddamento e costruisce il secondo filtro e i vassoi per l'allumina.",
-     "en": "On the upper forge terrace tell Lollino and Arzazi to press fire bricks all shift, Lollino tending the electric ceramic kiln that fires his eighteen fire bricks, their first jobs. Then fit the lid and caulk your lidded cooling tub beside Durin's steel pressure digester. Then build beside it a second bast cloth filter frame over a wash tub to catch and wash the white alumina, and flat steel trays to dry it, making first any part still missing."
+     "turno": "2026-12-29_02",
+     "it": "Sente il rapporto di Kacia sulle scorte, la manda a letto e dorme.",
+     "en": "In Zone D ask Kacia Binva to tell you aloud how many jars of strong lye and strong acid, how many empty fired lidded jars, copper ingots, tool steel bars, clean bandages and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Lollino e Arzazi ai mattoni; prima carica del recipiente a pressione, bauxite e soda.",
+     "en": "On the upper forge terrace tell Lollino to unload and count his eighteen fire bricks if the electric ceramic kiln is cold, then to press fire bricks with Arzazi all shift, their first jobs. Then in a lye protective set lead Drogath in the first charge of Durin's steel pressure digester, ground bauxite from the ball mill and strong lye, its lid bolted down on the lead gasket, and cook it under pressure on its heater all shift, watching Iris's pressure gauge and the lever safety valve."
     }
    ]
   },
@@ -104,9 +144,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Col Brak porta la galena dalla baia di carico in terrazza, alle forge. Poi va alle vecchie coltivazioni e porta a casa grafite e l'ultima galena.",
-     "en": "With the Brak, your hovering cart, bring the two heaps of galena from the loading bay up the inclined skid way to the electric arc forges on the upper forge terrace and heap them there dry. Then go with the Brak to the old ore workings and bring home the last galena and Drogath's four loads of graphite to the loading bay in Zone D, loading the Brak full yourself with your great troll strength, as many loads as you can, graphite and galena in two separate heaps."
+     "turno": "2026-12-29_02",
+     "it": "Porta in terrazza col Brak i sei vasi di soda e la grafite, poi dorme.",
+     "en": "Before you sleep, with the Brak, your hovering cart, fetch the six lidded jars of strong lye from the chemistry laboratory in Zone D and the heap of black graphite from the loading bay and bring both up the inclined skid way to the upper forge terrace, the jars set upright beside Durin's steel pressure digester and the graphite heaped dry beside the motorized lathe. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Va a prendere gli ultimi tre carichi di grafite e porta su la galena.",
+     "en": "With the Brak, your hovering cart, go through the secondary tubes to the old ore workings and bring home Drogath's last three loads of black baked graphite, loading the Brak full yourself with your great troll strength and bringing each load up the inclined skid way to the upper forge terrace, heaped dry beside the motorized lathe. Then bring the heap of galena from the loading bay up to the electric arc forges, as many loads as you can."
     }
    ]
   },
@@ -115,9 +160,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Guida la prima accensione della fonte da dietro lo scudo: pompa sul Volt, poi Aeryth avvia. Traguardo: le quattro lampade accese dalla fonte e spente col pulsante, due volte di fila.",
-     "en": "On the Central Promenade, behind the steel and ceramic blast shield, lead Aeryth and Varrik in the first start of the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start it. With your structural intuition watch the coolant loop until Varrik's four caged electric lamps burn steady from the primary power source alone and go dark at Aeryth's stop button, two starts in a row."
+     "turno": "2026-12-29_02",
+     "it": "Lucida e studia due componenti alieni, poi dorme.",
+     "en": "Before you sleep, in Zone D polish and study your cylindrical tantalum jacketed capacitor capsules and your four small, heavy cylindrical motors, naming aloud with your structural intuition what each part does, and record what you learn in your Alien Machine Handbook, then put them back in your own pack. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Guida la prova della fonte con l'undicesimo motore e dice che cosa manca per la terrazza.",
+     "en": "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source still needs to drive the terrace."
     }
    ]
   },
@@ -126,252 +176,19 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-28_22",
-     "it": "Fabbro forgia le sfere d'acciaio. Durin finisce il telaio del mulino, monta motore e cinghia e lo fa girare con la prima carica di bauxite.",
-     "en": "At the electric arc forges on the upper forge terrace tell Fabbro to forge and harden steel grinding balls for your ball mill all shift, his first job. With your structural intuition finish the bracing of its steel frame, then mount the twelfth electric motor with its belt pulley and switch and Aron's drive belt that Drogath carries up, and load the balls, until the drum turns steadily under its own power and grinds a first charge of the bauxite Drogath breaks to fine powder."
+     "turno": "2026-12-29_02",
+     "it": "Porta l'undicesimo motore accanto al Brak II, poi dorme.",
+     "en": "Before you sleep, carry Julia's eleventh electric motor with its stepped pulley, toggle switch and fuse from her workbench on the upper forge terrace down to the Central Promenade in Zone D and set it on the flagstones beside the Brak II for Varrik. Then go to your own sleeping place and sleep until dawn."
+    },
+    {
+     "turno": "2026-12-29_06",
+     "it": "Cerca il minerale di litio nella pegmatite e ne porta a casa un primo carico.",
+     "en": "Go down the secondary tubes to the muscovite pegmatite intrusion where the fluorite and the black cassiterite tin stone lie. With your structural intuition read the stone there for the richest lithium ore, the lilac lepidolite mica and the pale spodumene crystals, and mark each vein with a chalk sign. Then with your heavy tungsten alloyed steel dwarven mining pick dig a first load of the richest and carry it home to the upper forge terrace, telling Nymeris aloud what you found."
     }
    ]
   }
  ],
  "turni": [
-  {
-   "id": "2026-12-28_02",
-   "nome": "Pre-dawn",
-   "ora": 2,
-   "giorno": "28 dicembre",
-   "arriva": false,
-   "esiti": [
-    {
-     "chi": "Vera",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Bende, poi sonno",
-     "richiesta": "Taglia la tela in bende e le dà a Kacia, poi dorme.",
-     "numeri": "66 bende",
-     "racconto": "Taglia e arrotola la tela di bast, le porta a Kacia",
-     "nota": ""
-    },
-    {
-     "chi": "Nyx",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Tessere le otto matasse",
-     "richiesta": "Tesse le otto matasse in tela, tutta la notte.",
-     "numeri": "7 braccia di tela",
-     "racconto": "Al telaio nel textile corner, tela piegata sulla mensola asciutta",
-     "nota": ""
-    },
-    {
-     "chi": "Iris",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Banco di caricamento, coppette a Nymeris, poi sonno",
-     "richiesta": "Prepara sabot, bossoli e penetratori al banco di caricamento, porta le coppette a Nymeris, poi dorme.",
-     "numeri": "69 sabot, 64 bossoli, 36 penetratori",
-     "racconto": "Sabot, bossoli e cassa dei penetratori sul banco di caricamento; scatola delle coppette d'ottone sul banco di Nymeris",
-     "nota": ""
-    },
-    {
-     "chi": "Julia",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Inneschi di rame al banco, forno, poi sonno",
-     "richiesta": "Porta su gli inneschi di rame asciutti e avvia il forno coi vasi, poi dorme.",
-     "numeri": "167 inneschi, 16 vasi in cottura",
-     "racconto": "Inneschi trovati duri e asciutti, portati al banco di caricamento; 16 vasi col coperchio nel forno da ceramica, Fabbro lo sorveglia",
-     "nota": ""
-    },
-    {
-     "chi": "Varrik",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Volt a Baldrik, poi sonno",
-     "richiesta": "Ammira il Volt con Baldrik e glielo consegna, poi dorme.",
-     "numeri": "Volt nel Gear di Baldrik",
-     "racconto": "Lo lucida, nomina i tre pezzi alieni e lo consegna; Baldrik lo mette nel suo zaino",
-     "nota": ""
-    },
-    {
-     "chi": "Aeryth",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Polvere al banco, poi sonno",
-     "richiesta": "Porta due vasi di polvere dal magazine vault al banco di caricamento, poi dorme.",
-     "numeri": "2 vasi",
-     "racconto": "Due vasi sigillati dal magazine vault al banco di caricamento",
-     "nota": ""
-    },
-    {
-     "chi": "Drogath",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Ultimo carico, poi sonno",
-     "richiesta": "Carica l'ultimo ferro e torna a casa con Gromm, poi dorme.",
-     "numeri": "",
-     "racconto": "Carica l'ultimo ferro nativo sul Brak con Gromm",
-     "nota": ""
-    },
-    {
-     "chi": "Nymeris",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Rapporto di Kacia, poi sonno",
-     "richiesta": "Sente il rapporto di Kacia sulle scorte, la manda a letto e dorme.",
-     "numeri": "vedi sotto",
-     "racconto": "Rapporto completo, Kacia mandata a dormire",
-     "nota": ""
-    },
-    {
-     "chi": "Gromm",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Riportare Drogath e il carico, poi sonno",
-     "richiesta": "Riporta a casa Drogath e l'ultimo carico di ferro, poi dorme.",
-     "numeri": "2 carichi di ferro alla baia",
-     "racconto": "Brak parcheggiato alla baia di carico in Zone D",
-     "nota": ""
-    },
-    {
-     "chi": "Baldrik",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Ricevere il Volt, componente di instradamento, poi sonno",
-     "richiesta": "Riceve il Volt da Varrik, lucida e studia un componente alieno, poi dorme.",
-     "numeri": "",
-     "racconto": "Volt nello zaino; componente lucidato ed esaminato senza forzare il sigillo, annotato nell'Alien Machine Handbook",
-     "nota": ""
-    },
-    {
-     "chi": "Durin",
-     "segno": "parte",
-     "parola": "in parte",
-     "chiesto": "Barre alla perforatrice, barre di tungsteno, poi sonno",
-     "richiesta": "Prepara le due barre alla perforatrice e l'acciaio al tungsteno, poi dorme.",
-     "numeri": "numero delle barre non detto",
-     "racconto": "Due barre accanto alla perforatrice, barre di acciaio al tungsteno alle electric arc forges; il numero lo dice a Baldrik ma il racconto non lo riporta",
-     "nota": "Il numero lo dice a Baldrik ma il racconto non lo riporta"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-28_06",
-   "nome": "Morning",
-   "ora": 6,
-   "giorno": "28 dicembre",
-   "arriva": false,
-   "esiti": [
-    {
-     "chi": "Vera",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Filare al filatoio, Kacia pettina",
-     "richiesta": "Fila il bast al filatoio a motore; Kacia pettina la fibra.",
-     "numeri": "8 matasse, 9 sullo scaffale",
-     "racconto": "Otto matasse nuove accanto a quella rimasta sullo scaffale; poi torna a dormire fino alle dieci",
-     "nota": ""
-    },
-    {
-     "chi": "Nyx",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Dire a Kacia la tela, poi sonno",
-     "richiesta": "Dice a Kacia quanta tela ha tessuto, poi dorme fino a mezzogiorno.",
-     "numeri": "7 braccia di tela",
-     "racconto": "Sette braccia dette a Kacia; dorme in Zone B fino alle dieci",
-     "nota": ""
-    },
-    {
-     "chi": "Iris",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Testa di taglio e barra nella perforatrice",
-     "richiesta": "Finisce la testa di taglio e allinea la barra nella perforatrice.",
-     "numeri": "",
-     "racconto": "Sede fresata, inserto d'acciaio al tungsteno, tempra alle forge elettriche, rettifica a 14,50 mm; barra nelle boccole di Baldrik, gira dritta sotto corrente. Dice a Durin cosa manca: staffe di bloccaggio coassiali per le barre da 95 cm, barre intestate e centrate, vasca dell'emulsione piena col pozzetto di ritorno dei trucioli",
-     "nota": ""
-    },
-    {
-     "chi": "Julia",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Cella della soda",
-     "richiesta": "Costruisce il catodo e avvia la cella della soda caustica.",
-     "numeri": "3 vasi di soda diluita, da concentrare",
-     "racconto": "Catodo a cesto di rete di ferro attorno al vaso poroso di Aron, bacchette di carbone, sfiato del cloro nella fumarola; quasi tre ore di corrente",
-     "nota": ""
-    },
-    {
-     "chi": "Varrik",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Aron al service, coperchio del recipiente",
-     "richiesta": "Manda Aron al service di tre macchine, poi fa il coperchio del recipiente a pressione.",
-     "numeri": "12 bulloni",
-     "racconto": "Aron sale e dice: «I have serviced all three machines». Flangia tornita, anello di fori, guarnizione di piombo, rubinetto di scarico e pezzi della valvola di sicurezza",
-     "nota": ""
-    },
-    {
-     "chi": "Aeryth",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Ultimi 19 metri e prova di tutte le stazioni",
-     "richiesta": "Stende gli ultimi 19 metri di linea e prova tutte le stazioni del telefono.",
-     "numeri": "6 stazioni collegate",
-     "racconto": "Sesto apparecchio all'imbocco dei tunnel secondari, suona. Rispondono Kacia e Nymeris; cancello, postazione di Aron e imbocco muti perché non c'era nessuno",
-     "nota": ""
-    },
-    {
-     "chi": "Drogath",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Rame alle vecchie coltivazioni",
-     "richiesta": "Scava il rame alle vecchie coltivazioni.",
-     "numeri": "3 carichi di rame",
-     "racconto": "Scavato lontano dal tetto debole",
-     "nota": ""
-    },
-    {
-     "chi": "Nymeris",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Arzazi alla polvere, salnitro, giare d'acido",
-     "richiesta": "Polvere con Arzazi, raffina il salnitro e conta le giare d'acido.",
-     "numeri": "22 libbre raffinate; 7 giare d'acido, una un po' scarsa",
-     "racconto": "Arzazi mandato al magazine vault per un altro lotto. Lavorate circa 70 libbre di crosta, ne restano 25 nell'ultimo sacco; la carica della camera di piombo è bruciata fino in fondo",
-     "nota": ""
-    },
-    {
-     "chi": "Gromm",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Scudo davanti al Brak II, spola del rame",
-     "richiesta": "Porta lo scudo davanti al Brak II, poi fa la spola col rame.",
-     "numeri": "2 carichi alla baia, 1 alla vena",
-     "racconto": "Scudo in piedi davanti al Brak II; due carichi alla baia di carico, il terzo pronto alla vena verso le dieci",
-     "nota": ""
-    },
-    {
-     "chi": "Baldrik",
-     "segno": "ok",
-     "parola": "riuscito",
-     "chiesto": "Pompa sul circuito alieno, col Volt",
-     "richiesta": "Collega la pompa al circuito della fonte, che resta spenta, e la fa girare col Volt.",
-     "numeri": "",
-     "racconto": "Pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; una perdita stretta, poi l'acqua gira senza una goccia. Dice a Vera cosa manca alla prima accensione: radiatore o grande serbatoio, cavi di rame pesanti e interruttori per l'uscita, quadro di comando con interblocchi",
-     "nota": ""
-    },
-    {
-     "chi": "Durin",
-     "segno": "parte",
-     "parola": "in parte",
-     "chiesto": "Corpo del recipiente con Fabbro, Lollino ai mattoni",
-     "richiesta": "Con Fabbro forgia il recipiente a pressione; Lollino fa i mattoni refrattari.",
-     "numeri": "",
-     "racconto": "Fondo bombato, cilindro e collo da 30 cm forgiati e chiodati; restano cianfrinatura, tenuta delle giunture e prova ad acqua",
-     "nota": "Restano cianfrinatura, tenuta delle giunture e prova ad acqua"
-    }
-   ]
-  },
   {
    "id": "2026-12-28_10",
    "nome": "Noon",
@@ -734,6 +551,133 @@
    "nome": "Midnight",
    "ora": 22,
    "giorno": "28 dicembre",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Kacia a ibisco e pemmican, celle della soda",
+     "richiesta": "Kacia mette a macerare i 14 fasci d'ibisco e fa pemmican. Vera manda avanti da sola le due celle della soda tutto il turno e conta i vasi di soda forte.",
+     "numeri": "6 vasi di soda forte al laboratorio",
+     "racconto": "Kacia: \"Both tasks are already complete\". I quattordici fasci sono a bagno, zavorrati, nelle vasche dell'acqua non potabile; il pemmican è pressato e in dispensa. Vera manda le due celle da sola tutto il turno e bolle la soda",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Pelli dal tannino, grembiuli e guanti",
+     "richiesta": "Alla conceria tira fuori dal bagno le pelli conciate e le stende sui telai. Poi dalle quattro pelli finite cuce grembiuli e guanti lunghi per chi lavora con la soda calda.",
+     "numeri": "2 completi appesi alla conceria",
+     "racconto": "Le otto pelli nel bagno, due di cinghiale gigante e sei di capra e volpe, non sono conciate fino in fondo: restano a mollo. Dalle quattro pelli finite cuce due completi, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego",
+     "nota": ""
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Seconda canna, manometro",
+     "richiesta": "Riga la seconda canna al banco di rigatura. Poi al tornio fa un manometro per il recipiente a pressione di Durin.",
+     "numeri": "2 canne rigate",
+     "racconto": "Seconda canna rigata dalla culatta alla volata. Manometro a molla e pistone con ago e quadrante, avvitato nel coperchio a dodici bulloni del recipiente a pressione. Il segno contro la valvola a leva non è narrato",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Aron al pendio est, motore a Drogath, tredicesimo motore",
+     "richiesta": "Manda Aron, da solo, a fare il service a stamp mill, eastern brick kiln e Great Magma Furnace sul pendio est. Dà a Drogath il dodicesimo motore per il mulino e comincia il tredicesimo.",
+     "numeri": "13º motore da montare",
+     "racconto": "Aron dà la cinghia a Drogath e parte da solo: \"I will service the stamp mill, the eastern brick kiln, and the Great Magma Furnace\". Tredicesimo motore: nucleo coi quattordici lamierini, indotto e bobine avvolti, vernice ad asciugare",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Lampade come carico, prima accensione",
+     "richiesta": "Prima accensione della fonte: collega le sue quattro lampade come carico di prova e dice a voce che cosa fanno, da dietro lo scudo.",
+     "numeri": "2 avvii, 2 arresti",
+     "racconto": "Quattro lampade sull'uscita, interruttore a coltello e un fusibile. \"All four caged electric lamps burn bright and steady from the primary power source alone!\"; al pulsante d'arresto \"All four lamps went dark\". Poi tutto una seconda volta. È stanco",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Chiave, comando a distanza, strumento",
+     "richiesta": "Prima accensione della fonte: gira la chiave del quadro, avvia col comando a distanza, legge lo strumento ad ago e la ferma col pulsante d'arresto. Due volte di fila.",
+     "numeri": "",
+     "racconto": "Gira la chiave e avvia col comando a distanza; l'ago salta e poi resta fermo sotto il carico delle lampade. \"Current is holding steady on the dial\": il numero di ampere non è detto. Pulsante d'arresto, relè aperti, lampade spente. Seconda volta uguale",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Motore e cinghia in terrazza, bauxite",
+     "richiesta": "Porta su a Durin il motore di Julia e la cinghia di Aron. Poi in terrazza spacca la bauxite in pezzi piccoli per il mulino.",
+     "numeri": "",
+     "racconto": "Porta su per lo skid way il dodicesimo motore e la cinghia di tela di bast cucita da Aron. Poi spacca la bauxite accanto al big arc furnace, ogni pezzo più piccolo di un uovo, e la ammucchia accanto al mulino",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Lollino e Arzazi ai mattoni, vasca, secondo filtro, vassoi",
+     "richiesta": "Lollino e Arzazi ai mattoni, Lollino bada al forno. Lei finisce la vasca di raffreddamento e costruisce il secondo filtro e i vassoi per l'allumina.",
+     "numeri": "",
+     "racconto": "Lollino e Arzazi sono tutti e due in terrazza e pressano; Lollino bada al forno coi diciotto mattoni. Vasca di raffreddamento chiodata e calafatata col coperchio, secondo filtro di tela doppia sopra una vasca di lavaggio, vassoi di lamiera per asciugare",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Galena in terrazza, grafite e galena a casa",
+     "richiesta": "Col Brak porta la galena dalla baia di carico in terrazza, alle forge. Poi va alle vecchie coltivazioni e porta a casa grafite e l'ultima galena.",
+     "numeri": "2 carichi in terrazza, 2 a casa; giù restano 3 di grafite",
+     "racconto": "Due carichi di galena su per lo skid way, accanto alle forge elettriche. Due viaggi alle vecchie coltivazioni: l'ultimo carico di galena e un carico di grafite, alla baia di carico in due mucchi",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Guida la prima accensione",
+     "richiesta": "Guida la prima accensione della fonte da dietro lo scudo: pompa sul Volt, poi Aeryth avvia. Traguardo: le quattro lampade accese dalla fonte e spente col pulsante, due volte di fila.",
+     "numeri": "",
+     "racconto": "Pompa sul Volt, acqua nel radiatore e nel circuito, ogni giunto asciutto. \"the primary power source roared to life\". Radiatore tiepido dopo il primo avvio, secondo avvio uguale. Alla fine spegne Volt e pompa",
+     "nota": ""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "parola": "riuscito",
+     "chiesto": "Fabbro alle sfere, mulino finito, prima carica",
+     "richiesta": "Fabbro forgia le sfere d'acciaio. Durin finisce il telaio del mulino, monta motore e cinghia e lo fa girare con la prima carica di bauxite.",
+     "numeri": "22 sfere, 1 carica macinata",
+     "racconto": "Fabbro forgia e tempra le sfere. Durin finisce controventi, cappelli dei cuscinetti, portello e puleggia, monta motore e cinghia, carica sfere e bauxite: \"ground the bauxite down into fine powder by the shift's end\"",
+     "nota": ""
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29_02",
+   "nome": "Pre-dawn",
+   "ora": 2,
+   "giorno": "29 dicembre",
+   "arriva": true,
+   "esiti": []
+  },
+  {
+   "id": "2026-12-29_06",
+   "nome": "Morning",
+   "ora": 6,
+   "giorno": "29 dicembre",
    "arriva": true,
    "esiti": []
   }
@@ -743,34 +687,12 @@
    "titolo": "Collaudo della fonte",
    "chi": "Baldrik, Central Promenade in Zone D",
    "origine": "Davide, 27 dicembre 18:35: «fai come vuoi, voglio una cosa funzionante»; 28 dicembre 03:43: «È prioritaria»",
-   "turno": "2026-12-29_02",
-   "entro": "Entro il Pre-dawn del 29 dicembre",
-   "prossimo": true,
-   "corto": "Prima accensione",
-   "ora": "Prima accensione**. Baldrik guida da dietro lo scudo con la pompa sul Volt, Aeryth avvia col comando a distanza e legge lo strumento, le quattro lampade di Varrik fanno da carico. Traguardo: lampade accese dalla sola fonte e spente dal pulsante d'arresto, due volte di fila. Al giro delle 22:35: se è riuscita, a Davide subito con gli ampere letti, e il passo dopo è un motore di banco a vuoto, di giorno; se il narratore dice che cosa manca, si ordina quello con le sue parole. Niente apertura della fonte senza il sì di Davide",
-   "finora": "Evening del 28 ✓: cavi e interruttore a coltello sui morsetti d'uscita, quadro collegato a pompa e interruttore, strumento ad ago in uscita, comando a distanza dietro lo scudo; chiave, pulsante d'arresto, relè della pompa e comando aprono ogni volta il circuito. \"leaving the whole rig fully wired, safety-tested, and sitting ready for its first startup\". **"
-  },
-  {
-   "titolo": "Canne rigate",
-   "chi": "Iris, upper forge terrace",
-   "origine": "Evening del 28: \"Two 95-centimeter barrels stand bored and proved to 14.50mm, and one barrel stands rifled\"",
-   "turno": "2026-12-29_02",
-   "entro": "Entro il Pre-dawn del 29 dicembre",
-   "prossimo": true,
-   "corto": "Iris riga la seconda canna e dice a Durin quante sono rigate",
-   "ora": "Iris riga la seconda canna e dice a Durin quante sono rigate. Al giro delle 22:35: se sono due, l'officina delle canne ha raggiunto l'obiettivo e la riga si chiude; che cosa farne delle canne lo decide Davide",
-   "finora": "Il mechanical rifling bench c'è e lavora."
-  },
-  {
-   "titolo": "Arzazi ai mattoni",
-   "chi": "Arzazi con Lollino, upper forge terrace",
-   "origine": "Davide, 28 dicembre 13:26: «Ok»",
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
-   "prossimo": true,
-   "corto": "Nymeris, in terrazza, lo dà di nuovo ai mattoni con Lollino",
-   "ora": "Nymeris, in terrazza, lo dà di nuovo ai mattoni con Lollino. Al giro delle 22:35: se compare ai mattoni; va ripetuto ancora per qualche turno, il narratore lo rimette al cancello. I mattoni si contano solo cotti",
-   "finora": "Evening del 28: non era in laboratorio ma al cancello; Nymeris lo chiama col telefono del laboratorio, lui risponde e riceve l'ordine di chiudere il cancello e salire ai mattoni con Lollino, \"in place of black powder work\". Che abbia pressato non è narrato."
+   "prossimo": false,
+   "corto": "Midnight del 28 ✓",
+   "ora": "**Midnight del 28 ✓: prima accensione riuscita**, due avvii e due arresti di fila. \"All four caged electric lamps burn bright and steady from the primary power source alone!\"; al pulsante d'arresto \"All four lamps went dark\". Radiatore tiepido, giunti asciutti, chiave tolta. Gli ampere non sono usciti come numero: \"Current is holding steady on the dial\". Davide avvisato con la notifica delle 22:57. Morning del 29: l'undicesimo motore di Julia, che Durin porta accanto al Brak II al Pre-dawn, fa da carico a vuoto al posto delle lampade, stesse persone e stesse parole, due avvii e due arresti; poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza. Al giro delle 02:35: se il motore è arrivato accanto al Brak II; se no, il Morning dei tre torna alle lampade, per una prova lunga. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. Collegare la fonte alla rete di casa e aprirla restano col sì di Davide",
+   "finora": ""
   },
   {
    "titolo": "Lega alluminio-litio",
@@ -779,9 +701,20 @@
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
    "prossimo": true,
-   "corto": "Durin e Fabbro finiscono il mulino con sfere, motore e cinghia, Drogath spacca la bauxite, traguardo la prima carica macinata",
-   "ora": "Durin e Fabbro finiscono il mulino con sfere, motore e cinghia, Drogath spacca la bauxite, traguardo la prima carica macinata; Nymeris vasca di raffreddamento, secondo filtro e vassoi; Iris manometro del recipiente; Nyx grembiuli e guanti per la soda calda; Gromm galena in terrazza e grafite a casa; Julia tredicesimo motore. Al giro delle 22:35 dalla tabella del progetto, per il Morning: fusione della galena alle forge per il piombo, prima carica del recipiente a pressione se c'è bauxite macinata, recipiente di piombo per la criolite da assegnare, dove calcinare l'allumina. Sospesi sabot, penetratori, inneschi, bossoli e montaggio; chiusa la polvere",
-   "finora": "Evening del 28: mulino a sfere con tamburo, perni e telaio; dodicesimo motore finito; 5 vasi di soda forte, Vera manda le celle da sola; filtro e vasca di decantazione finiti; 18 mattoni in cottura; 2 carichi di galena alla baia di carico, terzo carico e grafite ancora giù."
+   "corto": "Gromm porta in terrazza i 6 vasi di soda e la grafite, Nyx i due completi",
+   "ora": "Gromm porta in terrazza i 6 vasi di soda e la grafite, Nyx i due completi. Morning del 29: Nymeris con Drogath fa la prima carica del recipiente a pressione e la tiene in pressione tutto il turno; Fabbro fonde la galena col ferro nativo in lingotti di piombo, che Iris conta; Iris taglia la grafite in anodi e lastre di catodo per la cella; Durin cerca il minerale di litio nella pegmatite, dentro casa, e ne porta un primo carico; Gromm va per gli ultimi 3 carichi di grafite. Al giro delle 02:35: se soda, grafite e completi sono arrivati. Al giro delle 06:35 dalla tabella del progetto: la carica cotta si lascia raffreddare e poi si filtra; col piombo, il recipiente chiuso per la criolite; se Durin trova il litio, Drogath scava e Gromm porta. Sospesi sabot, penetratori, inneschi, bossoli e montaggio; chiusa la polvere",
+   "finora": "Midnight del 28 ✓: mulino a sfere finito e prima carica di bauxite macinata fine, 22 sfere; 6 vasi di soda forte; manometro nel coperchio del recipiente a pressione; vasca di raffreddamento, secondo filtro con vasca di lavaggio e vassoi; 2 completi per la soda calda; 2 carichi di galena in terrazza, 1 alla baia di carico con 1 di grafite, 3 di grafite ancora giù; tredicesimo motore avvolto."
+  },
+  {
+   "titolo": "Macchine da far nominare",
+   "chi": "Aron, upper forge terrace e caverna",
+   "origine": "Davide, 28 dicembre 01:20 e 01:26",
+   "turno": "2026-12-29_06",
+   "entro": "Entro il Morning del 29 dicembre",
+   "prossimo": false,
+   "corto": "In casa non scade niente prima del 31 dicembre",
+   "ora": "In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme capstan winch, lathe bed boring machine, bench shear e stazione di ricarica (il big arc furnace, nominato alla Midnight del 28, scade il 2): al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. I cooling beds scadono il 31; all'Afternoon del 28 il narratore li ha chiamati \"the terrace cooling trough and racks\", non contati. Fuori dalle mura: alla Midnight del 28 Julia ha mandato Aron da solo sul pendio est e il narratore ha nominato stamp mill, eastern brick kiln e Great Magma Furnace, che valgono fino al 2 gennaio; quali ha fatto non è ancora detto. Morning del 29: Aron lo dice a Julia e va da solo al magma adit, service a magma power plant e storta del carbone, le ultime due scadute; nell'ordine la storta è «the iron retort beside it». Al giro delle 06:35: quali ha fatto. Guarnizioni crepate dette all'Afternoon del 28 senza la macchina: da verificare, nessun intervento",
+   "finora": ""
   },
   {
    "titolo": "Forno: mattoni in cottura",
@@ -789,10 +722,10 @@
    "origine": "Vera, Evening del 28",
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
-   "prossimo": true,
-   "corto": "Lollino bada al forno",
-   "ora": "Lollino bada al forno. Per il Morning del 29: il controllo per primo e da solo, se è freddo si scaricano i mattoni e si contano cotti, altrimenti resta chiuso",
-   "finora": "Evening del 28 ✓: forno freddo, 16 vasi coi coperchi scaricati e portati al laboratorio; Lollino ci carica i suoi 18 mattoni più asciutti e lo richiude. I vasi ci hanno messo un turno intero a raffreddare da spenti."
+   "prossimo": false,
+   "corto": "Midnight del 28: il forno cuoce i 18 mattoni, Lollino lo sorveglia",
+   "ora": "Midnight del 28: il forno cuoce i 18 mattoni, Lollino lo sorveglia. Morning del 29: Nymeris gli fa scaricare e contare i 18 mattoni se il forno è freddo; poi pressa con Arzazi. Al giro delle 06:35: se sono usciti, quanti cotti; nel forno vanno poi gli altri mattoni asciutti. I vasi ci hanno messo un turno intero a raffreddare da spenti",
+   "finora": ""
   },
   {
    "titolo": "stazione di ricarica",
@@ -806,15 +739,26 @@
    "finora": ""
   },
   {
+   "titolo": "Arzazi ai mattoni",
+   "chi": "Arzazi con Lollino, upper forge terrace",
+   "origine": "Davide, 28 dicembre 13:26: «Ok»",
+   "turno": "2026-12-29_10",
+   "entro": "Entro il Noon del 29 dicembre",
+   "prossimo": false,
+   "corto": "Midnight del 28 ✓",
+   "ora": "Midnight del 28 ✓: Arzazi è in terrazza con Lollino e pressa mattoni tutto il turno, senza che il narratore lo rimetta al cancello. Morning del 29: Nymeris li dà di nuovo ai mattoni, dopo il controllo del forno. Va ripetuto ancora per qualche turno. I mattoni si contano solo cotti",
+   "finora": ""
+  },
+  {
    "titolo": "Fibra d'ibisco",
    "chi": "Kacia, Zone D",
    "origine": "Davide, 28 dicembre 00:22",
    "turno": "2026-12-29_18",
    "entro": "Entro l'Evening del 29 dicembre",
-   "prossimo": true,
-   "corto": "La chiede Vera, per prima cosa, insieme al pemmican col grasso del cinghiale",
-   "ora": "La chiede Vera, per prima cosa, insieme al pemmican col grasso del cinghiale. Al giro delle 22:35: se i fasci sono a bagno; se no, al Morning la mette a bagno uno dei nostri. Fra un giorno dalla messa a bagno: se la fibra si stacca, Vera e Nyx al filatoio a motore; al filatoio c'è 1 matassa sola",
-   "finora": "Afternoon del 28 ✓: 14 fasci a Kacia da 7 macchie. Evening del 28: la macerazione chiesta da Nyx a Kacia non compare nella cronaca."
+   "prossimo": false,
+   "corto": "Midnight del 28 ✓",
+   "ora": "Midnight del 28 ✓: Kacia dice a Vera che i 14 fasci sono già a bagno, zavorrati, nelle vasche dell'acqua non potabile. Al giro delle 18:35 del 29, un giorno dopo: si fa guardare se la fibra si stacca; se sì, Vera e Nyx al filatoio a motore; al filatoio c'è 1 matassa sola",
+   "finora": ""
   },
   {
    "titolo": "console di L.U.N.A.",
@@ -837,25 +781,18 @@
    "corto": "Un controllo ogni tanto",
    "ora": "Un controllo ogni tanto",
    "finora": ""
-  },
-  {
-   "titolo": "Macchine da far nominare",
-   "chi": "Aron, upper forge terrace e caverna",
-   "origine": "Davide, 28 dicembre 01:20 e 01:26",
-   "turno": "2026-12-30_14",
-   "entro": "Entro l'Afternoon del 30 dicembre",
-   "prossimo": true,
-   "corto": "Midnight del 28 Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace",
-   "ora": "Midnight del 28 Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace; al giro delle 22:35 quali ha fatto, poi magma power plant e storta del carbone",
-   "finora": "Afternoon del 28: Aron fa il service a gantry crane e zinc retort, confermate fino al 2 gennaio; i cooling beds li chiama \"the terrace cooling trough and racks\", non contati, scadono il 31. Aggiunge \"noting the cracked seals\" senza dire di quale macchina: detto a Davide, nessun intervento ordinato. In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme big arc furnace, capstan winch, lathe bed boring machine, bench shear e stazione di ricarica (il rifling bench, nominato all'Evening del 28, scade il 2): al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. Maglio a motore e Mark II Cavern Dynamo: rimesse da Ratiba il 28 dicembre (Davide, 20:42), valgono come nominate: niente visita apposta. Fuori dalle mura: alla"
   }
  ],
- "tocca": [],
+ "tocca": [
+  "La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.",
+  "Le due canne da 14,50 mm sono rigate: che cosa farne.",
+  "Ratiba: le due correzioni chieste alle 21:28 sono sulle schede, confermate dalla lettura della Midnight, Brak II con le quattro Repel Stones e zaino delle elfe allineato con 4 Light Glass plates. I casi si chiudono quando Davide riferisce la sua risposta."
+ ],
  "scala": [
   {
    "titolo": "Fonte primaria del Brak II",
    "tipo": "attivo",
-   "obiettivo": "Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato. L'apertura della fonte resta col sì di Davide, per prudenza. Prima di accendere si avvisa Davide in chat.",
+   "obiettivo": "Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte che muove un carico vero (Davide, 27 dicembre: «voglio una cosa funzionante»). L'apertura della fonte resta col sì di Davide, per prudenza.",
    "nota": "",
    "pezzi": [
     {
@@ -940,11 +877,27 @@
     },
     {
      "nome": "Prima accensione",
-     "segno": "adesso",
+     "segno": "fatto",
      "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
-     "corto": "Midnight del 28, turno a parte",
-     "testo": "**Midnight del 28**, turno a parte: da dietro lo scudo, pompa sul Volt, le quattro lampade di Varrik come carico con l'interruttore a coltello e un fusibile, strumento ad ago letto a voce. Traguardo: lampade accese dalla sola fonte e spente dal pulsante d'arresto, due volte di fila. Controllo con doti di razza, senza la lente. Poi: un motore di banco a vuoto"
+     "corto": "Midnight del 28: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte…",
+     "testo": "**Midnight del 28**: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte e spente dal pulsante d'arresto. \"All four caged electric lamps burn bright and steady from the primary power source alone!\" Radiatore tiepido, giunti asciutti. Ampere non detti come numero"
+    },
+    {
+     "nome": "Motore a vuoto",
+     "segno": "adesso",
+     "turno": "2026-12-29_06",
+     "quando": "Morning del 29",
+     "corto": "Morning del 29: il motore come carico al posto delle lampade, due avvii e due arresti",
+     "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. Poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza: ciò che nomina si ordina con le sue parole"
+    },
+    {
+     "nome": "Uso della fonte",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Rete della terrazza oppure cella dell'alluminio",
+     "testo": "Rete della terrazza oppure cella dell'alluminio: domanda aperta a Davide. La fonte resta chiusa: aprirla solo col suo sì"
     }
    ]
   },
@@ -957,58 +910,58 @@
     {
      "nome": "Cella della soda",
      "segno": "fatto",
-     "turno": "",
-     "quando": "",
+     "turno": "2026-12-28_22",
+     "quando": "Midnight del 28",
      "corto": "Due celle in funzione",
-     "testo": "Due celle in funzione; **5 vasi di soda forte** più un resto nel paiolo. Vera le manda da sola dalla fine dell'Evening; Julia torna ai motori"
+     "testo": "Due celle in funzione; **6 vasi di soda forte** al laboratorio alla Midnight del 28. Al Pre-dawn del 29 Gromm li porta accanto al recipiente a pressione; Vera continua a farne"
     },
     {
      "nome": "Recipiente a pressione, dalla bauxite all'allumina",
-     "segno": "fatto",
-     "turno": "2026-12-28_14",
-     "quando": "Afternoon del 28",
-     "corto": "Finito all'Afternoon del 28: leva e contrappeso sulla valvola, riscaldatore di filo al nichel-cromo su basalto e mica sotto il…",
-     "testo": "**Finito** all'Afternoon del 28: leva e contrappeso sulla valvola, riscaldatore di filo al nichel-cromo su basalto e mica sotto il sostegno, con interruttore e fusibile; alla prova a vapore la valvola si alza e le giunture restano asciutte. Manca solo la carica: bauxite macinata e soda forte"
+     "segno": "adesso",
+     "turno": "2026-12-29_06",
+     "quando": "Morning del 29",
+     "corto": "Finito all'Afternoon del 28, manometro dalla Midnight",
+     "testo": "Finito all'Afternoon del 28, manometro dalla Midnight. **Morning del 29: prima carica**, bauxite macinata e soda forte, coperchio sui dodici bulloni e sulla guarnizione di piombo, in pressione tutto il turno col riscaldatore. Poi si lascia raffreddare chiuso e si filtra"
     },
     {
      "nome": "Manometro del recipiente a pressione",
-     "segno": "adesso",
+     "segno": "fatto",
      "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
-     "corto": "Manometro a molla e pistone con ago e quadrante, avvitato nel coperchio e segnato contro la valvola a leva",
-     "testo": "Midnight del 28: manometro a molla e pistone con ago e quadrante, avvitato nel coperchio e segnato contro la valvola a leva"
+     "corto": "Corpo d'ottone e acciaio con pistone, molla, ago e quadrante, avvitato nel coperchio",
+     "testo": "Midnight del 28: corpo d'ottone e acciaio con pistone, molla, ago e quadrante, avvitato nel coperchio. Il segno contro la valvola a leva non è narrato: si legge alla prima carica"
     },
     {
      "nome": "Grembiuli e guanti per la soda calda",
-     "segno": "adesso",
+     "segno": "fatto",
      "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
-     "corto": "Grembiuli lunghi e guanti fino al gomito, ingrassati, per chi lavora al recipiente a pressione",
-     "testo": "Midnight del 28: grembiuli lunghi e guanti fino al gomito, ingrassati, per chi lavora al recipiente a pressione"
+     "corto": "2 completi, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego",
+     "testo": "Midnight del 28: 2 completi, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego. Al Pre-dawn del 29 Nyx li porta al recipiente a pressione"
     },
     {
      "nome": "Mattoni refrattari",
      "segno": "adesso",
-     "turno": "",
-     "quando": "",
-     "corto": "Evening del 28: Lollino mette in cottura nel forno dei vasi i suoi 18 mattoni più asciutti",
-     "testo": "Evening del 28: Lollino mette in cottura nel forno dei vasi i suoi 18 mattoni più asciutti; Arzazi, chiamato al telefono da Nymeris, sale a pressarne con lui. Midnight: ancora mattoni, Lollino bada al forno. Si contano cotti, quando escono"
+     "turno": "2026-12-29_06",
+     "quando": "Morning del 29",
+     "corto": "Se il forno è freddo Lollino li scarica e li conta, poi ancora mattoni",
+     "testo": "Midnight del 28: i 18 mattoni cuociono nel forno dei vasi, Lollino lo sorveglia; lui e Arzazi ne pressano altri tutto il turno. Morning del 29: se il forno è freddo Lollino li scarica e li conta, poi ancora mattoni. Si contano cotti"
     },
     {
      "nome": "Mulino a sfere per la bauxite",
-     "segno": "adesso",
-     "turno": "",
-     "quando": "",
-     "corto": "Evening del 28 ✓",
-     "testo": "Evening del 28 ✓: tamburo chiodato coi fondi, due perni forgiati, telaio di angolari con le selle dei cuscinetti; dodicesimo motore finito. Cinghia chiesta ad Aron per telefono, esito non narrato. Midnight: Fabbro forgia le sfere, Durin finisce i controventi e monta motore e cinghia portati su da Drogath, che poi spacca la bauxite; traguardo, la prima carica macinata"
+     "segno": "fatto",
+     "turno": "2026-12-28_22",
+     "quando": "Midnight del 28",
+     "corto": "Finito alla Midnight del 28: 22 sfere temprate di Fabbro, dodicesimo motore, cinghia di tela di bast di Aron",
+     "testo": "**Finito alla Midnight del 28**: 22 sfere temprate di Fabbro, dodicesimo motore, cinghia di tela di bast di Aron; la prima carica è macinata fine. Bauxite spaccata in un mucchio accanto. Morning del 29: Drogath macina altre cariche"
     },
     {
      "nome": "Grafite per le celle",
      "segno": "adesso",
-     "turno": "",
-     "quando": "",
-     "corto": "4 carichi scavati, ancora alle vecchie coltivazioni",
-     "testo": "4 carichi scavati, ancora alle vecchie coltivazioni: all'Evening del 28 Gromm ha fatto in tempo solo per due viaggi di galena. Midnight: li porta alla baia di carico, caricando da solo"
+     "turno": "2026-12-29_02",
+     "quando": "Pre-dawn del 29",
+     "corto": "Gromm porta il carico in terrazza, accanto al tornio",
+     "testo": "Midnight del 28: 1 carico alla baia di carico, 3 ancora alle vecchie coltivazioni. Pre-dawn del 29: Gromm porta il carico in terrazza, accanto al tornio. Morning: va per gli altri tre; Iris ne taglia anodi e lastre di catodo"
     },
     {
      "nome": "Recipiente chiuso di piombo, per la criolite",
@@ -1016,31 +969,31 @@
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
      "corto": "Da fare",
-     "testo": "Da fare. Acido ✓: 2 giare e mezza di acido forte. Piombo: **2 carichi di galena alla baia di carico** dall'Evening del 28, il terzo ancora giù; alla Midnight Gromm li porta in terrazza, alle forge, e al Morning del 29 si fondono. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite"
+     "testo": "Da fare. Acido ✓: 2 giare e mezza di acido forte. Piombo 🔄: 2 carichi di galena accanto alle forge elettriche e 1 alla baia di carico; **Morning del 29** Fabbro la fonde nei crogioli col ferro nativo, che prende lo zolfo, e cola lingotti. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite"
     },
     {
      "nome": "Filtro e vasche per l'allumina",
-     "segno": "adesso",
-     "turno": "",
-     "quando": "",
-     "corto": "Evening del 28 ✓",
-     "testo": "Evening del 28 ✓: telaio del filtro con tela doppia e vasca di decantazione in lamiera chiodata finiti; alla vasca di raffreddamento mancano coperchio e calafataggio. Midnight: la finisce, poi secondo filtro sopra una vasca di lavaggio per l'allumina bianca e vassoi d'acciaio per asciugarla. Poi serve dove calcinarla"
+     "segno": "fatto",
+     "turno": "2026-12-28_22",
+     "quando": "Midnight del 28",
+     "corto": "Vasca di raffreddamento chiusa e calafatata, secondo filtro di tela doppia sopra la vasca di lavaggio, vassoi di lamiera per…",
+     "testo": "Midnight del 28: vasca di raffreddamento chiusa e calafatata, secondo filtro di tela doppia sopra la vasca di lavaggio, vassoi di lamiera per asciugare; filtro e vasca di decantazione dall'Evening. L'allumina si cuoce nel forno dei vasi, in vasi col coperchio: niente da costruire"
     },
     {
      "nome": "Cella grande dell'alluminio",
-     "segno": "manca",
-     "turno": "",
-     "quando": "",
-     "corto": "Da fare",
-     "testo": "Da fare"
+     "segno": "adesso",
+     "turno": "2026-12-29_06",
+     "quando": "Morning del 29",
+     "corto": "Morning del 29: Iris taglia dalla grafite gli anodi con le aste filettate e le lastre di catodo per il fondo",
+     "testo": "**Morning del 29**: Iris taglia dalla grafite gli anodi con le aste filettate e le lastre di catodo per il fondo. Poi: cassa d'acciaio chiodata (Durin con Fabbro), rivestimento di mattoni (Lollino), sbarre di rame (Varrik), e da dove prende la corrente"
     },
     {
      "nome": "Minerale di litio",
-     "segno": "manca",
-     "turno": "",
-     "quando": "",
-     "corto": "Mai trovato in casa, da cercare",
-     "testo": "Mai trovato in casa, da cercare"
+     "segno": "adesso",
+     "turno": "2026-12-29_06",
+     "quando": "Morning del 29",
+     "corto": "Morning del 29: Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo…",
+     "testo": "**Morning del 29**: Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo carico. Mai trovato finora"
     },
     {
      "nome": "Cella piccola del litio",
@@ -1142,7 +1095,7 @@
   },
   {
    "titolo": "Officina delle canne",
-   "tipo": "attivo",
+   "tipo": "finito",
    "obiettivo": "Forare e rigare canne da 14,50 mm a macchina.",
    "nota": "",
    "pezzi": [
@@ -1180,11 +1133,11 @@
     },
     {
      "nome": "Rigatura",
-     "segno": "adesso",
-     "turno": "",
-     "quando": "",
-     "corto": "Evening del 28 ✓",
-     "testo": "Evening del 28 ✓: prima canna rigata da un capo all'altro, fresa a uncino sulla guida a spirale e indice a quadrante. Midnight: la seconda. Poi il progetto è finito"
+     "segno": "fatto",
+     "turno": "2026-12-28_22",
+     "quando": "Midnight del 28",
+     "corto": "Midnight del 28: seconda canna rigata dalla culatta alla volata",
+     "testo": "**Midnight del 28**: seconda canna rigata dalla culatta alla volata. \"Two 95-cm barrels stand rifled\". **Progetto finito**: che cosa fare delle due canne lo decide Davide"
     }
    ]
   },
@@ -1311,7 +1264,7 @@
   },
   {
    "titolo": "Motori",
-   "testo": "dodici finiti; il dodicesimo va sul mulino a sfere alla Midnight del 28. Julia comincia il tredicesimo coi 14 lamierini di Durin."
+   "testo": "dodici finiti; il dodicesimo è sul mulino a sfere. L'undicesimo, finito all'Evening del 27, non è su nessuna macchina: al Morning del 29 fa da carico alla fonte. Il tredicesimo è avvolto e verniciato, Julia lo monta al Morning del 29."
   },
   {
    "titolo": "Vasca dello zinco",
@@ -1323,35 +1276,35 @@
   }
  ],
  "macchine": {
-  "vive": 24,
-  "tutte": 31,
+  "vive": 30,
+  "tutte": 32,
   "voci": [
    {
     "nome": "Great power plant",
     "zona": "Energia",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Magma power plant",
     "zona": "Energia",
     "stato": "fuori",
-    "dettaglio": "scaduta da 35 giorni",
+    "dettaglio": "scaduta da 36 giorni",
     "ratiba": ""
    },
    {
     "nome": "Mark II Cavern Dynamo",
     "zona": "Energia",
-    "stato": "assente",
-    "dettaglio": "Aron non la trova: Noon del 28 dicembre",
-    "ratiba": "risolto"
+    "stato": "viva",
+    "dettaglio": "ancora 4 giorni",
+    "ratiba": ""
    },
    {
     "nome": "Seconda turbina",
     "zona": "Energia",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
@@ -1365,182 +1318,189 @@
     "nome": "Gantry crane",
     "zona": "Fonderia",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Cooling beds",
     "zona": "Fonderia",
     "stato": "viva",
-    "dettaglio": "ancora 3 giorni",
+    "dettaglio": "ancora 2 giorni",
     "ratiba": ""
    },
    {
     "nome": "Motorized trip hammer",
     "zona": "Fonderia",
-    "stato": "assente",
-    "dettaglio": "Aron non la trova: Noon del 28 dicembre",
-    "ratiba": "risolto"
+    "stato": "viva",
+    "dettaglio": "ancora 4 giorni",
+    "ratiba": ""
    },
    {
     "nome": "Storta dello zinco",
     "zona": "Fonderia",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Forno da ceramica elettrico",
     "zona": "Fonderia",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Storta di ferro del carbone",
     "zona": "Pendio est",
     "stato": "fuori",
-    "dettaglio": "scaduta oggi",
+    "dettaglio": "scaduta da ieri",
     "ratiba": ""
    },
    {
     "nome": "Great Magma Furnace",
     "zona": "Pendio est",
-    "stato": "fuori",
-    "dettaglio": "scaduta da ieri",
+    "stato": "viva",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Stamp mill",
     "zona": "Pendio est",
-    "stato": "fuori",
-    "dettaglio": "ultima menzione ignota",
+    "stato": "viva",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Eastern brick kiln",
     "zona": "Pendio est",
-    "stato": "fuori",
-    "dettaglio": "scaduta da 6 giorni",
+    "stato": "viva",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Geared capstan winch 8 a 1",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 4 giorni",
+    "dettaglio": "ancora 3 giorni",
     "ratiba": ""
    },
    {
     "nome": "Tornio a vite madre",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Milling machine",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Horizontal boring machine",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Bench shear",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 4 giorni",
+    "dettaglio": "ancora 3 giorni",
     "ratiba": ""
    },
    {
     "nome": "Wire drawing bench",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Older DC motor driven automated rolling mill",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Trapano a colonna",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Motorized crank press",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Motorized grinding stand",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Deep hole barrel boring rig",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Lathe bed boring machine",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 4 giorni",
+    "dettaglio": "ancora 3 giorni",
     "ratiba": ""
    },
    {
     "nome": "Mechanical rifling bench",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Screw press",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Stazione di ricarica e prova",
     "zona": "Banchi della terrazza",
     "stato": "viva",
-    "dettaglio": "ancora 4 giorni",
+    "dettaglio": "ancora 3 giorni",
     "ratiba": ""
    },
    {
     "nome": "Filatoio a motore",
     "zona": "Zone D",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    },
    {
     "nome": "Centralino del telefono",
     "zona": "Upper forge terrace",
     "stato": "viva",
-    "dettaglio": "ancora 5 giorni",
+    "dettaglio": "ancora 4 giorni",
+    "ratiba": ""
+   },
+   {
+    "nome": "Mulino a sfere",
+    "zona": "Upper forge terrace",
+    "stato": "viva",
+    "dettaglio": "ancora 4 giorni",
     "ratiba": ""
    }
   ]

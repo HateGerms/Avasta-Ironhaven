@@ -8,7 +8,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Li legge la [pagina per il telefono](../operativa/pagina.md).
 
-**Ultimo aggiornamento** · Evening del 28 dicembre (`2026-12-28_18`), con gli ordini della Midnight.
+**Ultimo aggiornamento** · Midnight del 28 dicembre (`2026-12-28_22`), con gli ordini di Pre-dawn e Morning del 29.
 
 ## 1. Munizioni armor piercing
 
@@ -33,7 +33,7 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 
 ## 2. Fonte primaria del Brak II
 
-**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato. L'apertura della fonte resta col sì di Davide, per prudenza. Prima di accendere si avvisa Davide in chat.
+**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte che muove un carico vero (Davide, 27 dicembre: «voglio una cosa funzionante»). L'apertura della fonte resta col sì di Davide, per prudenza.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
@@ -47,7 +47,9 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 | Comando a distanza | Aeryth | — | ✅ Evening del 28: collegato al quadro, col cavo dietro lo scudo, e provato con la pompa sul Volt; resta sulla scheda di Aeryth |
 | Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | ✅ Noon del 28: 📜 "heavy-current moving-needle ammeter … calibrated up to 60 amperes", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale |
 | Scudo d'acciaio e ceramica | Baldrik | — | ✅ In piedi davanti al Brak II sulla Central Promenade dal Morning del 28 |
-| Prima accensione | Baldrik, Aeryth al quadro e al comando a distanza, Varrik alle lampade di prova | Montaggio riuscito; Davide avvisato al giro delle 14:35 e alle 18:52 del 28 | 🔄 **Midnight del 28**, turno a parte: da dietro lo scudo, pompa sul Volt, le quattro lampade di Varrik come carico con l'interruttore a coltello e un fusibile, strumento ad ago letto a voce. Traguardo: lampade accese dalla sola fonte e spente dal pulsante d'arresto, due volte di fila. Controllo con doti di razza, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)). Poi: un motore di banco a vuoto |
+| Prima accensione | Baldrik, Aeryth al quadro e al comando a distanza, Varrik alle lampade di prova | Montaggio riuscito; Davide avvisato al giro delle 14:35 e alle 18:52 del 28 | ✅ **Midnight del 28**: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte e spente dal pulsante d'arresto. 📜 "All four caged electric lamps burn bright and steady from the primary power source alone!" Radiatore tiepido, giunti asciutti. Ampere non detti come numero |
+| Motore a vuoto | Baldrik guida, Aeryth avvia e legge lo strumento, Varrik collega il motore | Undicesimo motore di Julia, finito e provato all'Evening del 27 e mai montato su una macchina: Durin lo porta accanto al Brak II al Pre-dawn del 29 | 🔄 **Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. Poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza: ciò che nomina si ordina con le sue parole |
+| Uso della fonte | Da decidere con Davide | Ciò che Baldrik dice mancare | ⬜ Rete della terrazza oppure cella dell'alluminio: domanda aperta a Davide. La fonte resta chiusa: aprirla solo col suo sì |
 
 ## 3. Binari della miniera
 
@@ -90,7 +92,7 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 | Barre da forare | Durin | — | ✅ Due, dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28) |
 | Mechanical rifling bench | — | — | ✅ Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare |
 | Canne forate | Iris | Perforatrice pronta | ✅ Evening del 28: due canne da 95 cm forate a 14,50 mm e provate col calibro a tampone |
-| Rigatura | Iris | Mechanical rifling bench | 🔄 Evening del 28 ✅: prima canna rigata da un capo all'altro, fresa a uncino sulla guida a spirale e indice a quadrante. Midnight: la seconda. Poi il progetto è finito |
+| Rigatura | Iris | Mechanical rifling bench | ✅ **Midnight del 28**: seconda canna rigata dalla culatta alla volata. 📜 "Two 95-cm barrels stand rifled". **Progetto finito**: che cosa fare delle due canne lo decide Davide |
 
 ## 7. Lega alluminio-litio
 
@@ -98,24 +100,24 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Cella della soda | Vera, che ha imparato da Julia all'Evening del 28 | Vaso poroso, bacchette di carbone, salgemma | ✅ Due celle in funzione; **5 vasi di soda forte** più un resto nel paiolo. Vera le manda da sola dalla fine dell'Evening; Julia torna ai motori |
-| Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio | Lamiera d'acciaio, guarnizione di piombo | ✅ **Finito** all'Afternoon del 28: leva e contrappeso sulla valvola, riscaldatore di filo al nichel-cromo su basalto e mica sotto il sostegno, con interruttore e fusibile; alla prova a vapore la valvola si alza e le giunture restano asciutte. Manca solo la carica: bauxite macinata e soda forte |
-| Manometro del recipiente a pressione | Iris | Tornio | 🔄 Midnight del 28: manometro a molla e pistone con ago e quadrante, avvitato nel coperchio e segnato contro la valvola a leva |
-| Grembiuli e guanti per la soda calda | Nyx | 4 pelli finite | 🔄 Midnight del 28: grembiuli lunghi e guanti fino al gomito, ingrassati, per chi lavora al recipiente a pressione |
-| Mattoni refrattari | Lollino con Arzazi | Caolino, bauxite | 🔄 Evening del 28: Lollino mette in cottura nel forno dei vasi i suoi 18 mattoni più asciutti; Arzazi, chiamato al telefono da Nymeris, sale a pressarne con lui. Midnight: ancora mattoni, Lollino bada al forno. Si contano cotti, quando escono |
-| Mulino a sfere per la bauxite | Durin con Fabbro; motore di Julia; cinghia di Aron; Drogath alla bauxite | Lamiera d'acciaio, sfere d'acciaio duro; bauxite sulla terrazza (mucchio del 17 dicembre, da ricontare: ne usano anche i mattoni); filone segnato da Durin nei tubi profondi | 🔄 Evening del 28 ✅: tamburo chiodato coi fondi, due perni forgiati, telaio di angolari con le selle dei cuscinetti; dodicesimo motore finito. Cinghia chiesta ad Aron per telefono, esito non narrato. Midnight: Fabbro forgia le sfere, Durin finisce i controventi e monta motore e cinghia portati su da Drogath, che poi spacca la bauxite; traguardo, la prima carica macinata |
-| Grafite per le celle | Drogath; Gromm col Brak | Vena segnata da Durin alle vecchie coltivazioni (📜 "the black baked graphite layer") | 🔄 4 carichi scavati, ancora alle vecchie coltivazioni: all'Evening del 28 Gromm ha fatto in tempo solo per due viaggi di galena. Midnight: li porta alla baia di carico, caricando da solo |
-| Recipiente chiuso di piombo, per la criolite | Da assegnare | Piombo, fluorite, acido | ⬜ Da fare. Acido ✅: 2 giare e mezza di acido forte. Piombo: **2 carichi di galena alla baia di carico** dall'Evening del 28, il terzo ancora giù; alla Midnight Gromm li porta in terrazza, alle forge, e al Morning del 29 si fondono. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite |
-| Filtro e vasche per l'allumina | Nymeris | Tela di bast, vasche | 🔄 Evening del 28 ✅: telaio del filtro con tela doppia e vasca di decantazione in lamiera chiodata finiti; alla vasca di raffreddamento mancano coperchio e calafataggio. Midnight: la finisce, poi secondo filtro sopra una vasca di lavaggio per l'allumina bianca e vassoi d'acciaio per asciugarla. Poi serve dove calcinarla |
-| Cella grande dell'alluminio | Da assegnare | Mattoni, grafite, criolite, corrente da misurare | ⬜ Da fare |
-| Minerale di litio | Da assegnare | Pegmatite nei tubi secondari | ⬜ Mai trovato in casa, da cercare |
+| Cella della soda | Vera | Vaso poroso, bacchette di carbone, salgemma | ✅ Due celle in funzione; **6 vasi di soda forte** al laboratorio alla Midnight del 28. Al Pre-dawn del 29 Gromm li porta accanto al recipiente a pressione; Vera continua a farne |
+| Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio; la prima carica Nymeris con Drogath | Bauxite macinata, soda forte, completi da lavoro | 🔄 Finito all'Afternoon del 28, manometro dalla Midnight. **Morning del 29: prima carica**, bauxite macinata e soda forte, coperchio sui dodici bulloni e sulla guarnizione di piombo, in pressione tutto il turno col riscaldatore. Poi si lascia raffreddare chiuso e si filtra |
+| Manometro del recipiente a pressione | Iris | Tornio | ✅ Midnight del 28: corpo d'ottone e acciaio con pistone, molla, ago e quadrante, avvitato nel coperchio. Il segno contro la valvola a leva non è narrato: si legge alla prima carica |
+| Grembiuli e guanti per la soda calda | Nyx | 4 pelli finite | ✅ Midnight del 28: 2 completi, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego. Al Pre-dawn del 29 Nyx li porta al recipiente a pressione |
+| Mattoni refrattari | Lollino con Arzazi | Caolino, bauxite | 🔄 Midnight del 28: i 18 mattoni cuociono nel forno dei vasi, Lollino lo sorveglia; lui e Arzazi ne pressano altri tutto il turno. Morning del 29: se il forno è freddo Lollino li scarica e li conta, poi ancora mattoni. Si contano cotti |
+| Mulino a sfere per la bauxite | Durin con Fabbro; motore di Julia; cinghia di Aron; Drogath alla bauxite | Bauxite sulla terrazza, accanto al big arc furnace; filone segnato da Durin nei tubi profondi | ✅ **Finito alla Midnight del 28**: 22 sfere temprate di Fabbro, dodicesimo motore, cinghia di tela di bast di Aron; la prima carica è macinata fine. Bauxite spaccata in un mucchio accanto. Morning del 29: Drogath macina altre cariche |
+| Grafite per le celle | Drogath; Gromm col Brak; Iris la taglia | Vena segnata da Durin alle vecchie coltivazioni (📜 "the black baked graphite layer") | 🔄 Midnight del 28: 1 carico alla baia di carico, 3 ancora alle vecchie coltivazioni. Pre-dawn del 29: Gromm porta il carico in terrazza, accanto al tornio. Morning: va per gli altri tre; Iris ne taglia anodi e lastre di catodo |
+| Recipiente chiuso di piombo, per la criolite | Da assegnare; il piombo lo fonde Fabbro | Piombo, fluorite, acido | ⬜ Da fare. Acido ✅: 2 giare e mezza di acido forte. Piombo 🔄: 2 carichi di galena accanto alle forge elettriche e 1 alla baia di carico; **Morning del 29** Fabbro la fonde nei crogioli col ferro nativo, che prende lo zolfo, e cola lingotti. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite |
+| Filtro e vasche per l'allumina | Nymeris | Tela di bast, vasche | ✅ Midnight del 28: vasca di raffreddamento chiusa e calafatata, secondo filtro di tela doppia sopra la vasca di lavaggio, vassoi di lamiera per asciugare; filtro e vasca di decantazione dall'Evening. L'allumina si cuoce nel forno dei vasi, in vasi col coperchio: niente da costruire |
+| Cella grande dell'alluminio | Iris le parti di carbone; cassa d'acciaio e mattoni da assegnare | Mattoni cotti, grafite, criolite, sbarre di rame, corrente da misurare | 🔄 **Morning del 29**: Iris taglia dalla grafite gli anodi con le aste filettate e le lastre di catodo per il fondo. Poi: cassa d'acciaio chiodata (Durin con Fabbro), rivestimento di mattoni (Lollino), sbarre di rame (Varrik), e da dove prende la corrente |
+| Minerale di litio | Durin | Pegmatite nei tubi secondari, due chilometri giù, dentro casa | 🔄 **Morning del 29**: Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo carico. Mai trovato finora |
 | Cella piccola del litio | Da assegnare | Grafite, ferro | ⬜ Da fare |
 
 ## In pausa e in coda
 
 - **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.
 - **Attrezzi di Aron** · mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire.
-- **Motori** · dodici finiti; il dodicesimo va sul mulino a sfere alla Midnight del 28. Julia comincia il tredicesimo coi 14 lamierini di Durin.
+- **Motori** · dodici finiti; il dodicesimo è sul mulino a sfere. L'undicesimo, finito all'Evening del 27, non è su nessuna macchina: al Morning del 29 fa da carico alla fonte. Il tredicesimo è avvolto e verniciato, Julia lo monta al Morning del 29.
 - **Vasca dello zinco** · sospesa ([Davide, 28 dicembre 02:11](decisioni.md#vasca-dello-zinco-sospesa)). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata.
 - **Idee non scelte** · maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta.
 

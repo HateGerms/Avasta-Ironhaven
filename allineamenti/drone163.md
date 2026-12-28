@@ -47,3 +47,4 @@ Una per visita, nell'ordine; l'esito può cambiare l'ordine.
 | Evening del 25 | Vera con Aeryth, lontana dalla porta sprangata: nome, palmo aperto due volte | nessuna | Silenzio |
 | Morning del 26 | Saluto attraverso la porta chiusa, due colpetti, invito a rispondere con un suono | nessuna | Fermo e in silenzio |
 | Pre-dawn del 27 | Ascolto alla porta chiusa, con Aeryth | nessuna | Respiro lento e regolare, nessuna parola |
+| Pre-dawn del 29 | **Tattica 1**, prima visita dentro la stanza: Vera dice il suo nome nella lingua aliena e resta seduta accanto a lui finché prende ciò che gli offre; Drogath sulla soglia, in allerta, col Ray Gun di Vera in mano | salgemma e una tazza d'acqua salata | Ordinata al giro delle 22:35 del 28: esito al giro delle 02:35 |
