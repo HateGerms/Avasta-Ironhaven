@@ -326,3 +326,13 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **20:20.** «Però non solo per macchine che non esistono. Anche problemi con inventario o cose che smettono di funzionare come dovrebbero.» La stessa strada vale per questi casi: a Davide il fatto preciso, dove e da quando, con data e turno, e il testo per Ratiba.
 - Primo caso: il mechanical rifling bench della upper forge terrace (Aron, Midnight del 26). Messaggio mandato da Davide; **alle 21:17 riferisce la risposta di Ratiba: era un errore, corretto, il banco è di nuovo dov'era**. Niente assenza da registrare. Alle 21:21 cambiati gli ordini della Midnight di Baldrik e Durin, che ne stavano costruendo uno nuovo: Baldrik fa la linea d'olio della perforatrice (alle 21:46 tolto il controllo del banco: era un'ipotesi non verificata) e, dalle 21:53 col «Forza» di Davide, le boccole guida da 14,50 mm che erano nell'ordine di Iris, Durin forgia due barre da forare. Alla Midnight nessuno nomina il banco: al Morning del 28 ci va Aron, che dice a Varrik come sta.
 
+## Caccia grossa del 28
+
+**Davide, 28 dicembre 2026, 00:14-00:16 di Dublino.** «Non possiamo fare caccia grossa?»; alla proposta con quattro personaggi: «Troppi»; a Nyx e Gromm soli: «Y».
+
+- **Noon del 28**, di giorno, verso il box canyon e le cenge di basalto a nord-ovest, a circa un chilometro dalle mura, dentro Volcanic Mouth.
+- **Solo Nyx e Gromm.** Nyx guida col fiuto, Mist Stone accesa appena fuori e chiusa al rientro, lancia; la preda più grande che fiuta. Gromm di scorta con lo spadone, la finisce e la porta a casa col Brak, a Kacia in Zone D. Niente Ray Gun sulla preda: rovina la pelliccia.
+- Serve: pelle intera, tendini, grasso e carne, che Kacia dà per carenti.
+- Precedente: il cinghiale gigante del [18 dicembre](../storico/registri/07zzzf-stato-18-dicembre-giorno.md), Nyx e Reptile con le lance e Gromm con lo spadone, nessun ferito. Oggi Reptile non c'è: la sola arma per chiudere è lo spadone di Gromm. Nella zona girava uno Utahraptor (Pre-dawn del 18).
+- Al Noon Drogath scava il rame senza spola, Gromm non c'è.
+
