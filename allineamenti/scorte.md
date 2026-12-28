@@ -13,8 +13,10 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Inneschi di rame caricati | 167, duri e asciutti, sul banco di caricamento | Julia, Pre-dawn del 28 | Prime cartucce |
 | Coppette d'innesco d'ottone con incudinetta | 64, nella scatola di Iris | Iris, Midnight del 27 | Cartucce |
 | Penetratori di tungsteno | 36 nella cassa imbottita, sul banco di caricamento | Iris a Baldrik, Pre-dawn del 28 | Cartucce |
-| Salnitro raffinato | 38 libbre macinate nel magazine vault; due lotti sigillati sullo scaffale del laboratorio, peso ignoto; circa metà delle 130 libbre nuove in bacinelle coperte | Nymeris a Kacia, Morning del 27 | Polvere |
-| Crosta di salnitro grezza | 3 sacchi, circa 95 libbre, al laboratorio | Gromm, Midnight del 27 | Salnitro |
+| Salnitro raffinato | circa 26 libbre secondo Kacia al Pre-dawn del 28, più 22 raffinate al Morning | Kacia e Nymeris, 28 dicembre | Polvere |
+| Crosta di salnitro grezza | 25 libbre nell'ultimo sacco | Nymeris, Morning del 28 | Salnitro |
+| Acido solforico diluito | 7 giare di caolino sulla rastrelliera, una un po' scarsa | Nymeris a Kacia, Morning del 28 | Criolite, laboratorio |
+| Soda caustica diluita | 3 vasi col coperchio, da concentrare | Julia a Kacia, Morning del 28 | Allumina dalla bauxite |
 | Zolfo | pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 27; inventario | Polvere, inneschi |
 | Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
 | Potassa | usata per il clorato all'Evening del 27; resto ignoto | Nymeris | Inneschi |
@@ -22,16 +24,17 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Sabot armor piercing | 69 sul banco di caricamento, più 4 fuori misura nella scatola del banco | Iris, Pre-dawn del 28 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
 | Cartucce armor piercing pronte | Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4 | Gear, 26 dicembre | Difesa |
-| Vasi col coperchio vuoti | 7 crudi sulla rastrelliera in Zone D; le giare di Julia cotte dal Pre-dawn, da scaricare al Noon | Vera a Kacia, Morning del 27 | Salnitro, antisettico, polvere |
+| Vasi col coperchio vuoti | 8 cotti, 43 crudi, 16 in forno dal Pre-dawn del 28: Vera li scarica al Noon se il forno è freddo | Kacia a Nymeris, Pre-dawn del 28 | Salnitro, soda, polvere |
 | Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
 | Motori elettrici | 11 finiti secondo Julia, il dodicesimo in asciugatura | Julia a Kacia, Midnight del 27 | Macchine |
 | Viveri | razioni per 10-14 giorni | Kacia a Nymeris, Pre-dawn del 27 | Tutti |
 
 | Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 1 alla baia di carico, 2 in arrivo | Gromm e Drogath, Midnight del 27 | Acciaio |
-| Filo di bast | 8 matasse | Nyx a Kacia, Midnight del 27 | Tela, bende |
-| Tela di bast | 5 braccia di Vera, più le 6 di Nyx dell'Afternoon | Vera a Kacia, Midnight del 27 | Bende |
-| Linea telefonica isolata | 65 metri nuovi al banco di Varrik | Varrik ad Aeryth, Midnight del 27 | Telefono |
+| Filo di bast | 9 matasse sullo scaffale | Vera a Kacia, Morning del 28 | Tela, bende |
+| Tela di bast | 7 braccia di Nyx sulla mensola asciutta; la tela di prima è diventata 66 bende | Nyx a Kacia, Morning del 28 | Bende |
+| Linea telefonica isolata | 65 metri nuovi meno i 19 stesi al Morning del 28 | Aeryth, Morning del 28 | Telefono finito |
+| Rame grezzo | 2 carichi alla baia di carico, 1 pronto alla vena | Gromm e Drogath, Morning del 28 | Cavi della fonte, ottone |
 
 **Carenze dette da Kacia al Pre-dawn del 27** · pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
 
@@ -60,6 +63,9 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 | Linea telefonica isolata, Varrik | 65-75 metri | Noon-Midnight del 27 |
 | Penetratori di tungsteno, Iris al tornio | 5-7 | 21-22 dicembre |
 | Miscela d'innesco, Nymeris | 28 once da 16 di clorato | Midnight del 27 |
+| Rame, Drogath scava e Gromm porta col Brak | 3 carichi scavati; 2 portati alla baia dopo aver spostato lo scudo | Morning del 28 |
+| Salnitro, Nymeris | 22 libbre raffinate da circa 70 di crosta | Morning del 28 |
+| Soda caustica, Julia alla cella | 3 vasi diluiti in quasi tre ore | Morning del 28 |
 | Motore elettrico, Julia | due turni: avvolgimento e vernice, poi montaggio; in parallelo ne porta avanti più d'uno | dicembre, motori dal settimo al nono |
 | Viaggio da Ironhaven al confine di Cliffs Foot | un'ora e tre quarti a piedi | tarature di novembre |
 
@@ -72,3 +78,5 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 **Midnight del 27** · Ferro nativo: 4 carichi portati al big arc furnace, 3 nuovi scavati da Drogath, 1 già alla baia. Due barre d'acciaio da forare e 14 lamierini di Durin. Polvere: le 12 libbre nel magazine vault.
 
 **Pre-dawn del 28** · Rapporto di Kacia a Nymeris: polvere 12 libbre in vasi più circa 1 libbra grossa; salnitro raffinato circa 26 libbre, 3 sacchi di crosta; zolfo macinato finito, grezzo e pani in Zone D; vasi col coperchio 8 cotti, 43 crudi, 16 in forno; pelli salate (Megalania, capra, cinghiale gigante) e 6 salate più 4 conciate alla conceria; 66 bende nuove di Vera; viveri per 12-14 giorni. Stanno finendo cuoio e pelli finite, vasi cotti, legna stagionata, tendini, zolfo macinato e carbone. Tela di bast: 7 braccia di Nyx. Ferro nativo: 2 carichi alla baia di carico. Coppette d'ottone: 64 sul banco di Nymeris.
+
+**Morning del 28** · Filo di bast: 8 matasse nuove di Vera, 9 sullo scaffale. Tela: 7 braccia di Nyx. Salnitro: 22 libbre raffinate, 25 di crosta da fare. Acido solforico diluito: 7 giare. Soda caustica diluita: 3 vasi. Rame: 3 carichi scavati, 2 alla baia di carico. Coperchio del recipiente a pressione: 12 bulloni. Telefono: sei stazioni collegate. Polvere del lotto di Arzazi e mattoni di Lollino: numero non detto.
