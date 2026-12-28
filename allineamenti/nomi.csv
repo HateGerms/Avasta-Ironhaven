@@ -1,8 +1,8 @@
 id,modello
-centrale,eastern slope power plant|eastern power plant|great power plant
+centrale,eastern slope power plant|eastern power plant|great power plant|great turbine|great dynamo
 mark1,magma power plant
 mark2,mark ii|cavern dynamo
-turbina2,second turbine
+turbina2,second turbine|second steam turbine
 arco,big arc furnace|big electric arc furnace|great arc furnace
 gru,gantry crane
 letti,cooling beds?\b

@@ -1,7 +1,7 @@
 """Piano semplice del giro (Davide, 27 dicembre 2026): testi degli ordini, cose che scadono,
 e spunta delle caselle rilette dal sito. Nessun accesso al gioco.
 
-    python3 strumenti/piano.py scadenze 2026-12-27_06             # righe delle attese dovute: da verificare, da ordinare, scadute
+    python3 strumenti/piano.py scadenze 2026-12-27_06             # righe delle attese dovute: da verificare, da ordinare, scadute, a condizione
     python3 strumenti/piano.py nuovo 2026-12-27_02 testi.json       # crea piani/<turno risolto>.json, con le righe in italiano
     python3 strumenti/piano.py breve piani/X.json righe.json        # mette o cambia le righe in italiano
     python3 strumenti/piano.py correggi piani/X.json Nyx 1 testo.txt "perché" "riga in italiano"
@@ -21,7 +21,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from check import ORDINE, TURNI
+from check import ORDINE, RIPIEGO, TURNI
 from gear import impronta_testo as impronta, stessa
 
 RADICE = Path(__file__).resolve().parents[1]
@@ -29,6 +29,7 @@ ORE = ("02", "06", "10", "14", "18", "22")
 SCADE = re.compile(r"\[scade (\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22))\]")
 OGNI_GIRO = re.compile(r"\[ogni giro\]")
 OGNI_FASE = re.compile(r"\[ogni (" + "|".join(TURNI) + r")\]")
+SE = re.compile(r"^\[se [^\]]+\]")
 CHIAVE = re.compile(r"\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)")
 NUOVI_DA = "2026-12-28_22"  # da questo piano in poi ogni spunta porta l'impronta del testo riletto dal server
 
@@ -138,6 +139,18 @@ def scadenze(dest, testo=None):
     return [r for r in righe_attese(testo) if any(perche(r, dest))]
 
 
+def a_condizione(testo=None):
+    """Le attese che non hanno una data ma una condizione, [se …]: (titolo, che cosa si fa). Si tengono a mente
+    leggendo le cronache di ogni turno."""
+    testo = (RADICE / "attese.md").read_text(encoding="utf-8") if testo is None else testo
+    fuori = []
+    for r in righe_attese(testo):
+        celle = [c.strip() for c in re.split(r"(?<!\\)\|", r.strip().strip("|"))]
+        if SE.match(celle[-1]):
+            fuori.append((celle[0], celle[-1]))
+    return fuori
+
+
 GRUPPI = (("VERIFICARE nella cronaca del turno risolto, prima di ordinare. Ciò che è riuscito si chiude o si aggiorna: non si ordina di nuovo.", lambda v, o, x: v),
           ("ORDINARE in questo giro, dentro un lavoro che produce.", lambda v, o, x: o and not v),
           ("SCADUTE: si fa ciò che dice la riga, oppure la si chiude se è già fatto.", lambda v, o, x: x and not v and not o))
@@ -148,6 +161,20 @@ def dovute(dest, testo=None):
     il primo che la riguarda, e porta tutti i suoi motivi."""
     righe = [(perche(r, dest), r) for r in scadenze(dest, testo)]
     return [(titolo, [(v + o + x, r) for (v, o, x), r in righe if sua(v, o, x)]) for titolo, sua in GRUPPI]
+
+
+def ripieghi(testi):
+    """Le caselle che portano la frase di ripiego («if it is already finished, go straight on to…»)."""
+    return [f"{n} casella {i}" for n in ORDINE for i, t in enumerate(testi.get(n) or [], 1) if t and re.search(RIPIEGO, t, re.I)]
+
+
+def _un_ripiego(testi):
+    """Davide, 28 dicembre 2026: la frase di ripiego al massimo in un ordine per giro. Alla Midnight il giro scrive
+    Pre-dawn e Morning: si contano insieme, e `check.py`, che guarda un turno per volta, da solo non lo vede."""
+    trovati = ripieghi(testi)
+    if len(trovati) > 1:
+        raise ValueError("La frase di ripiego è in " + str(len(trovati)) + " ordini di questo giro (" + ", ".join(trovati)
+                         + "): al massimo in uno. Con più casi dubbi si rileggono le cronache e lo si dice a Davide")
 
 
 def nuovo(risolto, testi, note="", brevi=None):
@@ -161,6 +188,7 @@ def nuovo(risolto, testi, note="", brevi=None):
             raise ValueError(f"{n}: una voce per casella, {len(dest)} in tutto")
         if not (t[0] or "").strip():
             raise ValueError(f"{n}: manca l'ordine della prima casella")
+    _un_ripiego(testi)
     p = dict(turno=risolto, destinazioni=dest, testi=testi, note=note, riletti={n: [] for n in ORDINE},
              verificati={n: {} for n in ORDINE})
     return metti_brevi(p, brevi) if brevi is not None else p
@@ -239,9 +267,11 @@ def _future(p, dopo=None):
     return future
 
 
-def segna(p, nome, casella, letto=None, impronta_letta=None):
+def segna(p, nome, casella, letto=None, impronta_letta=None, al=None):
     """Spunta una casella solo se ciò che il sito restituisce è il testo del piano: il testo riletto, oppure la sua
-    impronta [impronta, lunghezza] calcolata nella pagina. La spunta resta legata a quel testo."""
+    impronta [impronta, lunghezza] calcolata nella pagina. La spunta resta legata a quel testo, e ricorda dopo
+    quale turno è stata presa (`al`, di solito il turno del piano): quando gira un altro turno le caselle del sito
+    scorrono, e ciò che resta va riletto prima di dirlo a posto."""
     _casella(p, nome, casella)
     atteso = p["testi"][nome][casella - 1]
     if not atteso:
@@ -254,6 +284,7 @@ def segna(p, nome, casella, letto=None, impronta_letta=None):
     if casella not in p["riletti"][nome]:
         p["riletti"][nome].append(casella)
     p.setdefault("verificati", {}).setdefault(nome, {})[str(casella)] = impronta(atteso)
+    p.setdefault("riletti_al", {}).setdefault(nome, {})[str(casella)] = al or p["turno"]
     return p
 
 
@@ -262,6 +293,7 @@ def togli_spunta(p, nome, casella):
     if casella in p["riletti"].get(nome, []):
         p["riletti"][nome].remove(casella)
     (p.get("verificati") or {}).get(nome, {}).pop(str(casella), None)
+    (p.get("riletti_al") or {}).get(nome, {}).pop(str(casella), None)
 
 
 def segna_tutti(p, lette, dopo=None, in_piu=()):
@@ -292,7 +324,7 @@ def segna_tutti(p, lette, dopo=None, in_piu=()):
                     aperti.append(f"{n} casella {i}: sul sito c'è un testo che nel piano non c'è")
                 continue
             if letta is not None and stessa(letta, impronta(t)):
-                segna(p, n, i, impronta_letta=letta)
+                segna(p, n, i, impronta_letta=letta, al=dopo or p["turno"])
                 continue
             togli_spunta(p, n, i)
             guai.append(f"{n} casella {i}: sul sito è vuota" if letta is None else
@@ -314,6 +346,8 @@ def correggi(p, nome, casella, testo, perche, ora, breve=None):
     prima = p["testi"][nome][casella - 1]
     if not isinstance(testo, str) or not testo.strip() or testo == prima:
         raise ValueError(f"{nome} casella {casella}: serve un testo nuovo")
+    if re.search(RIPIEGO, testo, re.I):
+        _un_ripiego({n: [testo if (n, i) == (nome, casella) else t for i, t in enumerate(p["testi"][n], 1)] for n in ORDINE})
     p.setdefault("correzioni", []).append(dict(ora=ora, chi=[nome], perche=perche, prima={nome: prima}))
     p["testi"][nome][casella - 1] = testo
     togli_spunta(p, nome, casella)
@@ -324,7 +358,8 @@ def correggi(p, nome, casella, testo, perche, ora, breve=None):
 def manca(p, dopo=None):
     """Che cosa manca per chiudere il piano, in parole. Lista vuota: ogni ordine è sul sito, riletto dal server.
     Ogni turno del piano vuole il suo ordine, il Morning scritto alla Midnight compreso. Con `dopo`, i turni già
-    girati non si guardano più: sul sito non si possono rileggere. Resta ciò che l'ultima rilettura ha lasciato aperto."""
+    girati non si guardano più: sul sito non si possono rileggere. Ciò che resta dev'essere stato riletto dopo
+    `dopo`: una spunta presa prima che il turno girasse non basta. Resta ciò che l'ultima rilettura ha lasciato aperto."""
     future, fuori, verificati = _future(p, dopo), [], p.get("verificati") or {}
     for n in ORDINE:
         testi, riletti = p["testi"][n], p["riletti"].get(n, [])
@@ -337,6 +372,9 @@ def manca(p, dopo=None):
                 fuori.append(f"{n} casella {i}: da rileggere dal sito")
             elif presa is not None and not stessa(presa, impronta(t)):
                 fuori.append(f"{n} casella {i}: il testo è cambiato dopo la rilettura")
+            elif not storico(p) and (dopo or p["turno"]) > ((p.get("riletti_al") or {}).get(n) or {}).get(str(i), p["turno"]):
+                # la spunta è di prima che girasse `dopo`: da allora le caselle del sito sono scorse
+                fuori.append(f"{n} casella {i}: da rileggere dal sito (la spunta è di prima che girasse {fase(dopo)})")
     return fuori + [x for x in p.get("aperti") or [] if x not in fuori]
 
 
@@ -356,6 +394,30 @@ def _json(argomento, solo_file=False):
     except json.JSONDecodeError as errore:
         raise ValueError(f"{'Il testo passato' if diretto else argomento} non è JSON: {errore}") from None
     return v
+
+
+def gia_scritti(dest, radice=None):
+    """I turni di `dest` che un piano salvato ha già scritto per tutti gli undici: al giro del Pre-dawn il Morning
+    c'è dalla Midnight."""
+    scritti = set()
+    for f in (Path(radice or RADICE) / "piani").glob("*.json"):
+        if not CHIAVE.fullmatch(f.stem):
+            continue
+        try:
+            p = json.loads(f.read_text(encoding="utf-8"))
+            scritti |= {d for i, d in enumerate(p["destinazioni"]) if all((p["testi"][n][i] or "").strip() for n in ORDINE)}
+        except (ValueError, KeyError, TypeError, IndexError, AttributeError):
+            continue
+    return [d for d in dest if d in scritti]
+
+
+def girato(p, f):
+    """Per un piano del repo: l'ultimo dei suoi turni di cui la lettura è già salvata. Quel turno è girato, anche se
+    chi chiama ha dimenticato --dopo: le sue caselle non si toccano e sul sito non ci sono più."""
+    if Path(f).resolve().parent != (RADICE / "piani").resolve():
+        return None
+    lette = [d for d in p["destinazioni"] if (RADICE / "letture" / f"{d}.json").is_file()]
+    return max(lette) if lette else None
 
 
 OPZIONI = {"--dopo": True, "--in-piu": True, "--sostituisci": False}  # True: l'opzione vuole un valore
@@ -413,10 +475,17 @@ def terminale(a):
     comando, fissi, opzioni = argomenti(a)
     dopo = opzioni.get("--dopo")
     if comando == "scadenze":
-        fuori = []
+        fuori, scritti = [], gia_scritti(fissi)
         for titolo, righe in dovute(fissi):
             if righe:
+                if scritti and titolo.startswith("ORDINARE"):  # al Pre-dawn il Morning è già sul sito
+                    nomi = [f"{fase(d)} del {int(d[8:10])}" for d in scritti]
+                    titolo = ("GIÀ ORDINATO: " + " e ".join(nomi) + (" è già scritto" if len(nomi) == 1 else " sono già scritti") + " e sul sito. "
+                              "Qui si guarda solo che l'ordine ci sia; si corregge ciò che il turno appena risolto ha cambiato, il resto non si riscrive.")
                 fuori += [titolo] + [f"- [{' · '.join(motivi)}] {per_il_terminale(r)}" for motivi, r in righe]
+        condizioni = a_condizione()
+        if condizioni:
+            fuori += ["SE SUCCEDE, leggendo le cronache: si fa ciò che dice la riga."] + [f"- {cosa} · {che}" for cosa, che in condizioni]
         return "\n".join(fuori), 0
     if comando == "nuovo":
         dati = _json(fissi[1], solo_file=True)
@@ -427,10 +496,22 @@ def terminale(a):
         raise ValueError(f"Il piano {f} non c'è")
     p, guai = json.loads(f.read_text(encoding="utf-8")), []
     controlla_piano(p)
-    _future(p, dopo)  # un --dopo sbagliato si ferma qui, prima di toccare qualcosa
+    visto = girato(p, f)
+    if visto and (dopo is None or dopo < visto):
+        dopo = visto  # la lettura di quel turno è già salvata: è girato, anche senza --dopo
+    future = _future(p, dopo)  # un --dopo sbagliato si ferma qui, prima di toccare qualcosa
+
+    def solo_future(casella):
+        """Un turno già girato non si riscrive e non si rispunta: resta com'era quando è girato."""
+        if casella not in future:
+            raise ValueError(f"{fissi[1]} casella {casella}: è l'ordine di {fase(p['destinazioni'][casella - 1])}, un turno già girato, e non si tocca. "
+                             f"Devono ancora girare: " + ", ".join(f"casella {i} ({fase(p['destinazioni'][i - 1])})" for i in future)
+                             + ". Sul sito la prima casella è la " + str(future[0]) + " di questo piano")
     if comando == "segna":
+        _casella(p, fissi[1], _intero(fissi[2], "casella"))
+        solo_future(_intero(fissi[2], "casella"))
         try:
-            segna(p, fissi[1], _intero(fissi[2], "casella"), impronta_letta=[_intero(x, "impronta") for x in fissi[3:]])
+            segna(p, fissi[1], _intero(fissi[2], "casella"), impronta_letta=[_intero(x, "impronta") for x in fissi[3:]], al=dopo or p["turno"])
         except ValueError as errore:
             if "torna da rileggere" not in str(errore):
                 raise
@@ -438,11 +519,26 @@ def terminale(a):
     elif comando == "segna-tutti":
         guai = segna_tutti(p, _json(fissi[1]), dopo, [n for n in opzioni.get("--in-piu", "").split(",") if n])
     elif comando == "breve":
-        metti_brevi(p, _json(fissi[1]))
+        righe = _json(fissi[1])
+        legami = json.loads(json.dumps(p.get("breve_di") or {}))  # com'erano prima di questa chiamata
+        for n, lista in (righe.items() if isinstance(righe, dict) else ()):
+            gia = (p.get("in_breve") or {}).get(n) or []
+            for i, riga in enumerate(lista if isinstance(lista, list) else [], 1):
+                # la riga di un turno già girato si può ripetere uguale, non cambiare
+                if i <= len(p["destinazioni"]) and i not in future and " ".join((riga or "").split()) != (gia[i - 1] if i <= len(gia) else ""):
+                    raise ValueError(f"{n} casella {i}: è la riga di {fase(p['destinazioni'][i - 1])}, un turno già girato, e non si cambia")
+        metti_brevi(p, righe)
+        for n, di in (p.get("breve_di") or {}).items():  # il legame fra riga e testo dei turni girati resta quello di allora
+            prima = legami.get(n) or []
+            for i in range(1, len(di) + 1):
+                if i not in future:
+                    di[i - 1] = prima[i - 1] if i <= len(prima) else None
     elif comando == "correggi":
         testo = Path(fissi[3])
         if not testo.is_file():  # il nome di un file che non c'è non deve diventare l'ordine
             raise ValueError(f"Il file col testo nuovo non c'è: {testo}. L'ordine corretto va scritto in un file")
+        _casella(p, fissi[1], _intero(fissi[2], "casella"))
+        solo_future(_intero(fissi[2], "casella"))
         correggi(p, fissi[1], _intero(fissi[2], "casella"), testo.read_text(encoding="utf-8").strip(), fissi[4],
                  datetime.now().astimezone().isoformat(timespec="minutes"), fissi[5])
     if comando != "manca":

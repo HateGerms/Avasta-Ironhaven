@@ -7,6 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+import manutenzione
 from manutenzione import (AVVIO, DATI, PRIMO, aggiorna, andamento, calendario, dopo, ricostruisci, unici)
 
 
@@ -195,8 +196,8 @@ class Manutenzione(unittest.TestCase):
         self.assertNotIn("compressore", calendario(self.stato(), self.eventi))
 
     def test_stato_e_vista_non_allineati(self):
-        (self.root / "stato.md").write_text("**Ultimo turno verificato** · 2026-12-24_06")
-        with self.assertRaisesRegex(ValueError, "allineati"):
+        (self.registri / "2026-12-24_06.md").write_text("2026-12-24_06")  # il registro c'è, l'evento del diario no
+        with self.assertRaisesRegex(ValueError, "Diario e registri non allineati"):
             aggiorna(self.root, controlla=True)
         self.giro("06")
         aggiorna(self.root, controlla=True)
@@ -446,3 +447,39 @@ class Manutenzione(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NomiNelleCronache(unittest.TestCase):
+    """Le macchine che il narratore nomina, distinte da quelle che stanno solo nelle parole del nostro ordine."""
+
+    def setUp(self):
+        self.tmp = TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        (self.root / "letture").mkdir()
+        (self.root / "allineamenti").mkdir()
+        (self.root / "allineamenti" / "nomi.csv").write_text(
+            (manutenzione.RADICE / "allineamenti" / "nomi.csv").read_text(encoding="utf-8"), encoding="utf-8")
+        ordine = ("Through the speaking tube tell Aron to service the motorized trip hammer on the upper forge terrace and the Mark II "
+                  "Cavern Dynamo and second turbine in the cavern, his first job, and to tell you aloud at the end which he serviced.")
+        scena = ('You called Aron. "Service the motorized trip hammer on the upper forge terrace and the Mark II Cavern Dynamo and second '
+                 'turbine in the cavern as your first job, and report aloud at the end which you serviced," you said. Later he came back. '
+                 '"No motorized trip hammer existed on the terrace and no Mark II Cavern Dynamo existed in the cavern, and I instead '
+                 'inspected and oiled the eastern slope Great Turbine, Great Dynamo, and upper second steam turbine assembly," Aron said.')
+        (self.root / "letture" / "2026-12-28_10.json").write_text(json.dumps({"Varrik": {
+            "intestazione": "Dec 28, 2026 · Noon\n\nVarrik Deepvein has entered noon phase with the instructions " + ordine + "\n\n37m ago",
+            "scene": [scena]}}), encoding="utf-8")
+
+    def test_la_richiesta_si_distingue_dalla_risposta_del_narratore(self):
+        trovate = manutenzione.nominate(self.root, "2026-12-28_10", manutenzione.modelli(self.root))
+        nostre = lambda k: [f.startswith(manutenzione.RICHIESTA) for _, f in trovate[k]]
+        self.assertEqual(nostre("maglio"), [True, False])   # prima la nostra richiesta, poi Aron che dice che non c'è
+        self.assertEqual(nostre("mark2"), [True, False])
+        self.assertEqual(nostre("turbina2"), [True, False])  # «second steam turbine» nella risposta di Aron
+        self.assertEqual(nostre("centrale"), [False])        # «Great Turbine» e «Great Dynamo» sono la centrale del pendio est
+
+    def test_le_letture_vere_del_noon_del_28(self):
+        trovate = manutenzione.nominate(manutenzione.RADICE, "2026-12-28_10", manutenzione.modelli(manutenzione.RADICE))
+        self.assertIn("centrale", trovate)
+        self.assertTrue(any(not f.startswith(manutenzione.RICHIESTA) for _, f in trovate["turbina2"]))
+

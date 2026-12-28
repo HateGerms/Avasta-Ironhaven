@@ -1,13 +1,17 @@
 """I dati della pagina «Atlas oggi», il resoconto per il telefono di Davide. Elaborazione locale, senza rete.
 
 La pagina è fissa e sta su git, in docs/ (la cartella che GitHub mostra come sito): index.html, pagina.css, pagina.js. A ogni turno cambia solo
-docs/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, stato, attese, progetti,
+docs/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, attese, progetti,
 segnalazioni, manutenzione (operativa/pagina.md).
 
-    python3 strumenti/pagina.py            riscrive docs/dati.json
+Dagli stessi file scrive anche stato.md, il riassunto per chi fa il giro: lo stato non si scrive a mano, così non
+può dire una cosa diversa dalle pagine che tengono i fatti (operativa/dove.md, Davide, 28 dicembre 2026).
+
+    python3 strumenti/pagina.py            riscrive docs/dati.json e stato.md
     python3 strumenti/pagina.py --unica    in più docs/unica.html, un file solo da guardare senza pubblicare niente
 
-Se i dati hanno un guasto il file non si tocca: la pagina resta al turno prima e lo dice da sola.
+È il passo che chiude il giro. Se i dati hanno un guasto, o le pagine scritte a mano non stanno in piedi (attese
+scadute o fuori forma, rimandi morti, tabelle non aggiornate al turno), non tocca niente e dice che cosa sistemare.
 """
 import csv
 from datetime import datetime, timedelta
@@ -52,6 +56,12 @@ def fase(t):
 def con_articolo(t):
     """la Midnight, l'Afternoon, il Noon."""
     return ARTICOLI.get(fase(t), "il ") + fase(t)
+
+
+def al_turno(t):
+    """alla Midnight del 28, all'Afternoon del 28, al Noon del 28."""
+    articolo = ARTICOLI.get(fase(t), "il ")
+    return {"il ": "al ", "la ": "alla ", "l'": "all'"}[articolo] + f"{fase(t)} del {int(t[8:10])}"
 
 
 def turno_in_parole(t):
@@ -151,8 +161,9 @@ def segno(stato):
 
 
 def progetti():
-    testo, stato = leggi("allineamenti/progetti.md"), sezione(leggi("stato.md"), "Progetti")
-    ordine = re.findall(r"(?m)^- \*\*(.+?)\*\*", stato)
+    testo = leggi("allineamenti/progetti.md")
+    importanza = re.search(r"(?m)^\*\*In ordine d'importanza\*\* · (.+)$", testo)
+    ordine = [x.strip() for x in importanza.group(1).split(" · ")] if importanza else []
     fuori = []
     for mm in re.finditer(r"(?m)^## (\d+)\. (.+)$", testo):
         corpo = sezione(testo, mm.group(1) + ". " + mm.group(2))
@@ -200,7 +211,7 @@ def ratiba():
 
 def aspettano():
     """Le righe di «In attesa di Davide», divise fra quelle su Ratiba e le altre."""
-    righe = [x[2:] for x in sezione(leggi("stato.md"), "In attesa di Davide").splitlines() if x.startswith("- ")]
+    righe = [x[2:] for x in sezione(leggi("attese.md"), "In attesa di Davide").splitlines() if x.startswith("- ")]
     return [x for x in righe if "Ratiba" in x], [x for x in righe if "Ratiba" not in x]
 
 
@@ -320,6 +331,10 @@ def foglio(d):
         testo = pulito(a["testo"])
         i = testo.find(etichetta)
         ora = re.sub(rf"^{etichetta}[^:.;]{{0,30}}:\s*", "", testo[i:]) if i >= 0 else testo
+        if i < 0:  # non parla del turno che arriva: va in calendario, riassunta da ciò che dice per la fase in cui scade
+            sua = f"{fase(a['turno'])} del {int(a['turno'][8:10])}"
+            k = testo.find(sua)
+            ora = re.sub(rf"^{sua}[^:.;]{{0,30}}:\s*", "", testo[k:]) if k >= 0 else testo
         aspettative.append(dict(titolo=pulito(a["titolo"]), chi=pulito(a["chi"]), origine=pulito(a["origine"]), turno=a["turno"],
                                 entro=f"Entro {con_articolo(a['turno'])} del {giorno(a['turno'])}", prossimo=i >= 0,
                                 corto=in_breve(piano_testo(ora[:1].upper() + ora[1:]), 150), ora=ora[:1].upper() + ora[1:],
@@ -390,15 +405,174 @@ def controlla(f, del_piano=None):
 
 
 def incoerenze(d):
-    """Lo stesso fatto scritto in due file che non dicono più la stessa cosa. Per ora uno: in stato.md una voce di
+    """Lo stesso fatto scritto in due file che non dicono più la stessa cosa: in attese.md una voce di
     «In attesa di Davide» dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare.
     Senza questo controllo «Tocca a te» continuerebbe a chiedere un invio già fatto."""
     pronti = [c for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
     promessi = [x for x in d["aspettano"][0] if "Testo pronto" in x]
     if promessi and not pronti:
-        return ["stato.md, «In attesa di Davide», dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare: "
-                "togliere la voce dallo stato, oppure rimettere a posto lo stato del caso"]
+        return ["attese.md, «In attesa di Davide», dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare: "
+                "togliere la voce dalle attese, oppure rimettere a posto lo stato del caso"]
     return []
+
+
+# --- un fatto, un posto (operativa/dove.md): le pagine scritte a mano devono stare in piedi ---
+
+TESTE_ATTESE = ["Cosa", "Chi e dove", "Da dove nasce", "Quando, e che cosa si guarda"]
+QUANDO = re.compile(r"\[(?:scade \d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)|ogni (?:giro|Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight)|se [^\]]{3,160})\]\s*\S")
+SCADE = re.compile(r"\[scade (\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22))\]")
+LUNGHE = dict(zip(TESTE_ATTESE, (300, 120, 220, 600)))  # caratteri che si leggono, senza i rimandi
+A_MANO = ("attese.md", "allineamenti/progetti.md", "allineamenti/scorte.md", "allineamenti/drone163.md",
+          "operativa/giro.md", "operativa/dove.md")  # le pagine che il giro tiene a mano, più l'ultimo registro
+
+
+def si_legge(cella):
+    """Quanti caratteri di una cella legge una persona: senza rimandi, e senza ciò che un programma vi scrive da sé."""
+    return len(pulito(re.sub(r"<!--(\w+)-->.*?<!--/\1-->", "", cella)))
+
+
+def ancore(testo):
+    """I punti di una pagina a cui un rimando può arrivare: i titoli, come li chiama GitHub, e gli id scritti a mano."""
+    viste, fuori = {}, set(re.findall(r'<a\s+(?:id|name)="([^"]+)"', testo))
+    for mm in re.finditer(r"(?m)^#{1,6}[ \t]+(.+?)[ \t]*$", re.sub(r"(?s)```.*?```", "", testo)):
+        titolo = re.sub(r"[*`]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", mm.group(1)))
+        nome = "".join(c for c in titolo.lower() if c.isalnum() or c in " -_").replace(" ", "-")
+        fuori.add(nome if nome not in viste else f"{nome}-{viste[nome]}")
+        viste[nome] = viste.get(nome, 0) + 1
+    return fuori
+
+
+def rimandi_morti(percorso):
+    """I rimandi di una pagina che non portano da nessuna parte: un file che non c'è, o un titolo che nella pagina
+    d'arrivo non c'è più. Gli indirizzi di rete e i rimandi a una riga (#L12) non si guardano."""
+    testo, cartella, morti = leggi(percorso), (RADICE / percorso).parent, []
+    for nome, arrivo in re.findall(r"\[([^\]]*)\]\(([^)\s]+)\)", testo):
+        if re.match(r"[a-z][a-z0-9+.-]*:", arrivo, re.I):
+            continue
+        dove, _, punto = arrivo.partition("#")
+        f = (cartella / dove).resolve() if dove else (RADICE / percorso).resolve()
+        if not f.exists():
+            morti.append(f"{percorso}: il rimando «{nome}» porta a {arrivo}, che non c'è")
+        elif punto and f.suffix == ".md" and not re.fullmatch(r"L\d+(-L\d+)?", punto) and punto.lower() not in ancore(f.read_text(encoding="utf-8")):
+            morti.append(f"{percorso}: il rimando «{nome}» porta a {arrivo}, ma in quella pagina quel titolo non c'è più")
+    return morti
+
+
+def righe_attese_tutte(testo):
+    """Tutte le righe di tabella di attese.md: [(numero di riga, intestazione della sua tabella, celle)]."""
+    fuori, teste, righe = [], None, testo.splitlines()
+    for k, r in enumerate(righe, 1):
+        if not r.startswith("|"):
+            teste = None
+        elif teste is None:
+            teste = celle(r)
+        elif not re.match(r"^\|[\s:|-]+\|$", r.strip()):
+            fuori.append((k, teste, celle(r)))
+    return fuori
+
+
+def coerenza(t):
+    """Che cosa non sta in piedi nelle pagine scritte a mano, dopo il turno `t`. Lista vuota: il giro si può chiudere.
+    Ogni fatto ha un posto solo (operativa/dove.md); qui si guarda ciò che un programma può vedere: le attese hanno
+    una forma sola, corta, che guarda avanti; nessuna è scaduta; attese e progetti sono aggiornati al turno; i
+    rimandi portano a qualcosa."""
+    guai, attese_md, viste = [], leggi("attese.md"), set()
+    for k, teste, c in righe_attese_tutte(attese_md):
+        dove = f"attese.md, riga {k}"
+        if teste != TESTE_ATTESE:
+            guai.append(f"{dove}: la tabella ha le colonne «{' | '.join(teste)}». Le attese hanno una forma sola: «{' | '.join(TESTE_ATTESE)}»")
+            continue
+        titolo = re.match(r"\*\*(.+?)\*\*", c[0])
+        if len(c) != 4 or not titolo:
+            guai.append(f"{dove}: servono quattro celle, e la prima comincia col titolo in **grassetto**")
+            continue
+        dove = f"attese.md, «{titolo.group(1)}»"
+        if titolo.group(1) in viste:
+            guai.append(f"{dove}: c'è due volte. Una cosa che si aspetta ha una riga sola")
+        viste.add(titolo.group(1))
+        if not QUANDO.match(c[3]):
+            guai.append(f"{dove}: l'ultima cella comincia con [scade AAAA-MM-GG_OO], [ogni Fase], [ogni giro] oppure [se …], e poi dice che cosa si guarda. "
+                        "Ciò che non ha un quando non è un'attesa: sta nei progetti o nel registro")
+        for nome, cella in zip(TESTE_ATTESE, c):
+            if si_legge(cella) > LUNGHE[nome]:
+                guai.append(f"{dove}: «{nome}» ha {si_legge(cella)} caratteri, al massimo {LUNGHE[nome]}. Un'attesa dice che cosa ci si aspetta e che cosa si fa: "
+                            "la storia sta nel registro, lo stato dei pezzi nei progetti")
+        guai += [f"{dove}: scadeva {al_turno(x)} ({x}), che è già girato. Si chiude, oppure le si dà la scadenza nuova"
+                 for x in SCADE.findall(c[3]) if x <= t]
+    for percorso, modello, come in (("attese.md", r"\*\*Aggiornate al turno (\d{4}-\d\d-\d\d_\d\d)\*\*", "**Aggiornate al turno " + t + "**"),
+                                    ("allineamenti/progetti.md", r"\*\*Ultimo aggiornamento\*\* · [^\n]*`(\d{4}-\d\d-\d\d_\d\d)`", "**Ultimo aggiornamento** · … (`" + t + "`)")):
+        segnato = re.search(modello, leggi(percorso))
+        if not segnato or segnato.group(1) != t:
+            guai.append(f"{percorso}: è aggiornato a {segnato.group(1) if segnato else 'un turno non scritto'}, ma l'ultimo registro è di {t}. "
+                        f"Si rilegge e si aggiorna, poi in cima si scrive {come}")
+    for percorso in A_MANO + (f"registri/{t}.md",):
+        guai += rimandi_morti(percorso)
+    return guai
+
+
+def stato_md(d, f):
+    """stato.md, il riassunto per chi fa il giro: scritto qui dai file che tengono i fatti, mai a mano. Ciò che dice
+    lo dicono già registro, piano, letture, attese, progetti, manutenzione e segnalazioni: così non può smentirli."""
+    t, giorno = d["turno"], lambda x: f"{int(x[8:10])} {MESI[int(x[5:7]) - 1]}"
+    barra = lambda x: str(x or "").replace("|", "\\|").replace("\n", " ").strip() or "—"
+    ultimo = next(x for x in f["turni"] if x["id"] == t)
+    contati = {s: sum(r["segno"] == s for r in ultimo["esiti"]) for s in ("ok", "parte", "no")}
+    esito = f"{contati['ok']} riusciti su {len(ultimo['esiti'])}" + (f", {contati['parte']} in parte" if contati["parte"] else "") + (f", {contati['no']} no" if contati["no"] else "")
+    try:
+        aperte = spunte.manca(d["piano"], dopo=t)
+    except ValueError:
+        aperte = ["il piano non copre il turno che arriva"]
+    gestore = leggi("operativa/gestore.md")
+    riga_di = lambda nome: (re.search(rf"(?m)^\*\*{nome}\*\* · (.+)$", gestore) or [None, ""])[1]
+    prima_frase = lambda x: re.split(r"(?<=[^\d])\. ", piano_testo(x))[0].rstrip(".")
+    r = ["# Ironhaven · Stato vivo", "",
+         "Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro "
+         "dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).", "",
+         f"**Ultimo turno verificato** · {t} · {turno_in_parole(t)} {t[:4]} · Atlas · {esito} ([registro](registri/{t}.md))", "",
+         f"**Gestore** · {prima_frase(riga_di('Gestore attivo'))}. Specialisti in carica: {prima_frase(riga_di('Specialisti in carica'))} ([gestore](operativa/gestore.md)).", "",
+         "**Prossimi turni** · " + " e ".join(f"{fase(x)} del {giorno(x)} alle {x[-2:]}:00" for _, x in d["prossimi"]) + " di Dublino. "
+         + ("Ordini sul sito, riletti dal server" if not aperte else "**Ordini non ancora riletti dal server**: " + "; ".join(aperte[:3]))
+         + f" ([piano](piani/{d['piano']['turno']}.json)).", ""]
+    r += ["## Ordini che girano", "", "| Chi | " + " | ".join(turno_in_parole(x) for _, x in d["prossimi"]) + " |", "|---|" + "---|" * len(d["prossimi"])]
+    for p in f["persone"]:
+        suoi = {o["turno"]: o["it"] for o in p["ordini"]}
+        r.append(f"| {p['nome']} | " + " | ".join(barra(suoi.get(x)) for _, x in d["prossimi"]) + " |")
+    r += ["", "## Com'è andato l'ultimo turno", "", f"{turno_in_parole(t).capitalize()}: {esito}. Ordini, racconto e numeri nel [registro](registri/{t}.md)."]
+    r += [f"- **{x['chi']}** · {x['parola']} · {x['nota']}" for x in ultimo["esiti"] if x["segno"] != "ok"]
+    r += ["", "## Posizioni e salute", "", f"Dalle schede lette dopo {con_articolo(t)} ([lettura](letture/{t}.json)).", "", "| Chi | Dove | Zona | Salute |", "|---|---|---|---|"]
+    r += [f"| {n} | {barra((d['lettura'].get(n) or {}).get('luogo'))} | {barra((d['lettura'].get(n) or {}).get('zona'))} | {barra((d['lettura'].get(n) or {}).get('salute'))} |" for n in ORDINE]
+    aspetta = d["aspettano"][1] + d["aspettano"][0]
+    r += ["", "## In attesa di Davide", "", "Da [attese](attese.md#in-attesa-di-davide)." if aspetta else "Niente ([attese](attese.md#in-attesa-di-davide))."] + ([""] if aspetta else []) + [f"- {x}" for x in aspetta]
+    r += ["", "## Attese con una scadenza", "", "Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.", ""]
+    r += [f"- **{a['titolo']}** · {a['entro'][:1].lower() + a['entro'][1:]} · {a['corto']}" for a in f["attese"]] or ["Nessuna."]
+    r += ["", "## Progetti", "", "Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).", ""]
+    for p in f["scala"]:
+        conta = lambda s: sum(x["segno"] == s for x in p["pezzi"])
+        if p["tipo"] == "finito":
+            come = "finito"
+        elif p["tipo"] == "fermo":
+            come = "fermo" + (": " + in_breve(piano_testo(p["nota"]), 160) if p["nota"] else "")
+        else:
+            adesso = [x["nome"] for x in p["pezzi"] if x["segno"] == "adesso"]
+            come = ("si lavora a: " + ", ".join(adesso) if adesso else "niente in lavorazione") + f"; da fare {conta('manca')}, fatti {conta('fatto')}" + (f", fermi {conta('fermo')}" if conta("fermo") else "")
+        r.append(f"- **{p['titolo']}** · {come}")
+    if f["coda"]:
+        r += ["", "In pausa e in coda: " + ", ".join(x["titolo"] for x in f["coda"]) + "."]
+    voci = f["macchine"]["voci"]
+    elenco = lambda stato, quante=10: ", ".join([v["nome"] for v in voci if v["stato"] == stato][:quante]) + (" e altre" if sum(v["stato"] == stato for v in voci) > quante else "")
+    r += ["", "## Macchine", "", f"Il narratore ne ricorda {f['macchine']['vive']} su {f['macchine']['tutte']} ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md))."]
+    for stato, nome in (("assente", "Non trovate da Aron"), ("scaduta", "Scadute in casa"), ("fuori", "Scadute fuori casa"), ("domani", "Scadono domani")):
+        if any(v["stato"] == stato for v in voci):
+            r.append(f"- {nome}: {elenco(stato)}.")
+    casi = d["ratiba"]
+    di = lambda tipo: [pulito(c["nome"]) for c in casi if c["tipo"] == tipo]
+    r += ["", "## Ratiba", "", "Da [segnalazioni](allineamenti/segnalazioni.md): "
+          + "; ".join(f"{nome} {len(di(tipo))}" + (" (" + ", ".join(di(tipo)) + ")" if di(tipo) and tipo != "risolto" else "")
+                      for tipo, nome in (("da mandare", "da mandare"), ("mandato", "mandati, in attesa di risposta"), ("aperto", "aperti senza testo"), ("risolto", "risolti"))) + "."]
+    r += ["", "---", "", "[Attese](attese.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Manutenzione](allineamenti/manutenzione.md) · "
+          "[Drone163](allineamenti/drone163.md) · [Decisioni](allineamenti/decisioni.md) · [Giro](operativa/giro.md) · [Atlas oggi](https://hategerms.github.io/Avasta-Ironhaven/)", "",
+          "L'ultima versione scritta a mano, della Midnight del 28 dicembre 2026, resta nella [cronologia](https://github.com/HateGerms/Avasta-Ironhaven/blob/00d34c1/stato.md)."]
+    return "\n".join(r) + "\n"
 
 
 def unica(f):
@@ -415,11 +589,13 @@ def unica(f):
 def scrivi(con_unica=False):
     d = dati()
     f = foglio(d)
-    guasti = controlla(f, d["piano"]) + incoerenze(d)
+    guasti = controlla(f, d["piano"]) + incoerenze(d) + coerenza(d["turno"])
     if guasti:
-        sys.exit("docs/dati.json non toccato, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
+        sys.exit("docs/dati.json e stato.md non toccati, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (RADICE / "stato.md").write_text(stato_md(d, f), encoding="utf-8")
     print("docs/dati.json:", f["turno"]["id"], "risolto,", f["prossimo"]["id"], "in arrivo,", (PAGINA / "dati.json").stat().st_size, "byte")
+    print("stato.md: riscritto dai file del giro,", (RADICE / "stato.md").stat().st_size, "byte")
     if con_unica:
         (PAGINA / "unica.html").write_text(unica(f), encoding="utf-8")
         print("docs/unica.html:", (PAGINA / "unica.html").stat().st_size, "byte")

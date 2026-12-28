@@ -199,10 +199,17 @@ def registra(turno, citati, richieste, chiudi=False):
         dico("le macchine rimesse dallo sviluppatore non sono più assenti e valgono come nominate: Aron non ci deve andare",
              not any(b["assenza"] for b in dopo.values()) and not any(k in da_nominare for k in assenti)
              and all(manutenzione.viva(dopo[k], manutenzione.oggi(turno)) for k in assenti), [assenti, da_nominare[:6]])
-    stato = COPIA / "stato.md"
-    testo, quante = re.subn(r"(\*\*Ultimo turno verificato\*\* · )\d{4}-\d\d-\d\d_\d\d", r"\g<1>" + turno, stato.read_text(encoding="utf-8"))
-    assert quante == 1
-    stato.write_text(testo, encoding="utf-8")
+    # attese e progetti aggiornati al turno; un'attesa scaduta prende la scadenza nuova. Lo stato lo scrive pagina.py
+    def nuova_scadenza(m):
+        x = m.group(1)
+        while x <= turno:
+            x = piu(x, 24)
+        return f"[scade {x}]"
+    for pagina_a_mano, modello in ((COPIA / "attese.md", r"(\*\*Aggiornate al turno )\d{4}-\d\d-\d\d_\d\d(\*\*)"),
+                                   (COPIA / "allineamenti" / "progetti.md", r"(\*\*Ultimo aggiornamento\*\* · [^\n]*`)\d{4}-\d\d-\d\d_\d\d(`)")):
+        testo, quante = re.subn(modello, r"\g<1>" + turno + r"\g<2>", pagina_a_mano.read_text(encoding="utf-8"))
+        assert quante == 1, pagina_a_mano
+        pagina_a_mano.write_text(re.sub(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]", nuova_scadenza, testo), encoding="utf-8")
     return assenti
 
 
@@ -229,7 +236,7 @@ def scrivi_ordini(turno, piena):
         rc, o = giro("strumenti/piano.py", "manca", f_piano)
         dico("un giro interrotto non risulta chiuso", rc == 1 and "completo" not in o)
         rc, o = giro("strumenti/pagina.py")
-        dico("e la pagina non si aggiorna", rc != 0 and "non toccato" in o, o)
+        dico("e la pagina non si aggiorna", rc != 0 and "non toccati" in o, o)
         da_scrivere = da_scrivere[7:]
     for n, i, t in da_scrivere:
         scrivi(n, i, t)
@@ -267,7 +274,17 @@ def al_predawn(turno, piena):
         dico(f"il Morning scritto alla Midnight è ancora al suo posto ({turno})", (rc, o) == (0, "completo"), o)
         return
     rc, o = giro("strumenti/piano.py", "scadenze", piu(turno))
-    dico("scadenze del giro del Pre-dawn", rc == 0, o[:200])
+    dico("scadenze del giro del Pre-dawn: il Morning già scritto non è «da ordinare»", rc == 0 and "ORDINARE in questo giro" not in o, o[:200])
+    # prima di rileggere: la spunta della Midnight non basta più, e una casella già girata non si tocca
+    rc, o = giro("strumenti/piano.py", "manca", f_piano, "--dopo", turno)
+    dico("dopo il Pre-dawn il Morning va riletto: la spunta della Midnight non basta", rc == 1 and o.count("la spunta è di prima che girasse Pre-dawn") == len(ORDINE), o)
+    rc, o = giro("strumenti/pagina.py")
+    dico("e senza rilettura la pagina non si aggiorna", rc != 0 and "non ancora riletti dal server" in o, o)
+    com_era = f_piano.read_bytes()
+    rc, o = giro("strumenti/piano.py", "correggi", f_piano, "Nyx", 1, file_json("nuovo.txt", "You, Nyx, do something else."), "prova", "Nyx fa altro.")
+    dico("l'ordine di un turno già girato non si corregge, nemmeno senza --dopo, e il piano resta com'era", rc != 0 and "già girato" in o and f_piano.read_bytes() == com_era, o)
+    rc, o = rilette()
+    dico(f"il Morning scritto alla Midnight è ancora al suo posto ({turno})", (rc, o) == (0, "completo"), o)
     # un ordine corretto, con la sua riga in italiano
     nuovo = "You, Julia, run the two brine cells all morning instead. Then tell Kacia Binva aloud how many jars are full."
     rc, o = giro("strumenti/piano.py", "correggi", f_piano, "Julia", 2, file_json("nuovo.txt", nuovo), "Davide: prima le celle", "Julia manda le celle tutta la mattina.")
@@ -339,7 +356,20 @@ def un_turno(turno, piena, con_prove, primo=False):
         al_predawn(turno, piena)
     else:
         scrivi_ordini(turno, piena)
+    if piena and turno.endswith("_14"):  # un fatto, un posto: un'attesa scaduta ferma la chiusura; lo stato scritto a mano non resta
+        attese = COPIA / "attese.md"
+        buone = attese.read_text(encoding="utf-8")
+        attese.write_text(re.sub(r"\[scade \d{4}-\d\d-\d\d_\d\d\]", f"[scade {turno}]", buone, count=1), encoding="utf-8")
+        rc, o = giro("strumenti/pagina.py")
+        dico("un'attesa scaduta ferma la chiusura del giro", rc != 0 and "che è già girato" in o and "stato.md non toccati" in o, o[-300:])
+        attese.write_text(buone.replace("| Cosa | Chi e dove |", "| Cosa | Chi |", 1), encoding="utf-8")
+        rc, o = giro("strumenti/pagina.py")
+        dico("e così una tabella delle attese con un'altra forma", rc != 0 and "Le attese hanno una forma sola" in o, o[-300:])
+        attese.write_text(buone, encoding="utf-8")
+        (COPIA / "stato.md").write_text("# Stato\n\nScritto a mano, con un fatto che le altre pagine non dicono.\n", encoding="utf-8")
     rc, o = giro("strumenti/pagina.py")
+    scritto = (COPIA / "stato.md").read_text(encoding="utf-8")
+    dico(f"lo stato lo scrive il programma ({turno})", rc == 0 and f"**Ultimo turno verificato** · {turno} ·" in scritto and "Scritto a mano" not in scritto, scritto[:200])
     dati = json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))
     attesi = [piu(turno)] + ([piu(turno, 8)] if turno.endswith("_22") else [])
     arrivano = [t["id"] for t in dati["turni"] if t["arriva"]]

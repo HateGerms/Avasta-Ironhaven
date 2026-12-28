@@ -1,5 +1,6 @@
 """Prove del piano semplice e della lettura delle schede, con dati fittizi."""
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -473,7 +474,11 @@ class TestPiano(unittest.TestCase):
         self.assertEqual(sum(map(len, gruppi)), len(piano.scadenze(dest, attese)))  # ogni riga in un gruppo solo
         fatto = subprocess.run([sys.executable, str(Path(piano.__file__)), "scadenze", *dest], capture_output=True, text=True)
         self.assertEqual(fatto.returncode, 0)
-        self.assertTrue(fatto.stdout.startswith(("VERIFICARE", "ORDINARE", "SCADUTE")), fatto.stdout[:80])
+        self.assertTrue(fatto.stdout.startswith(("VERIFICARE", "ORDINARE", "GIÀ ORDINATO", "SCADUTE", "SE SUCCEDE")), fatto.stdout[:80])
+        condizioni = piano.a_condizione()
+        self.assertTrue(all(f"- {cosa} · {che}" in fatto.stdout for cosa, che in condizioni) and (not condizioni or "SE SUCCEDE" in fatto.stdout))
+        self.assertEqual([t for t, _ in piano.a_condizione("| Cosa | Chi e dove | Da dove nasce | Quando, e che cosa si guarda |\n|---|---|---|---|\n"
+                                                           "| **Ospiti** | Zone D | — | [se compaiono in una cronaca] Riserbo |\n| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning del 29 |\n")], ["**Ospiti**"])
 
 
 def scheda(n, voci, scene=("Una scena",), **altro):
@@ -549,6 +554,101 @@ class TestGear(unittest.TestCase):
         vuote["Vera"]["scene"] = ["Una scena"]
         errori, avvisi = gear.controlla(vuote)
         self.assertEqual((errori, len(avvisi)), ([], len(ORDINE) - 1))
+
+
+class TestTurniGirati(unittest.TestCase):
+    """Dopo che un turno è girato: le sue caselle non si toccano, e ciò che resta sul sito va riletto di nuovo."""
+
+    def setUp(self):
+        self.cartella = Path(tempfile.mkdtemp())
+        self.testi = {n: [f"Sleep well, {n}.", f"Do the morning work of {n}."] for n in ORDINE}
+        self.brevi = {n: [f"{n} dorme.", f"{n} lavora."] for n in ORDINE}
+        self.p = piano.nuovo("2026-12-28_22", json.loads(json.dumps(self.testi)), brevi=self.brevi)
+        piano.segna_tutti(self.p, {n: [gear.impronta_testo(t[0]), gear.impronta_testo(t[1])] for n, t in self.testi.items()})
+        self.f = self.cartella / "piano.json"
+        self.f.write_text(json.dumps(self.p, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        self.scorse = {n: [gear.impronta_testo(t[1]), None] for n, t in self.testi.items()}  # il sito dopo il Pre-dawn
+
+    def tearDown(self):
+        shutil.rmtree(self.cartella)
+
+    def file(self, nome, testo):
+        f = self.cartella / nome
+        f.write_text(testo if isinstance(testo, str) else json.dumps(testo, ensure_ascii=False), encoding="utf-8")
+        return str(f)
+
+    def test_completo_alla_midnight_non_basta_dopo_il_predawn(self):
+        self.assertTrue(piano.completo(self.p))
+        manca = piano.manca(self.p, dopo="2026-12-29_02")
+        self.assertEqual(len(manca), len(ORDINE))
+        self.assertIn("Nyx casella 2: da rileggere dal sito (la spunta è di prima che girasse Pre-dawn)", manca)
+        self.assertEqual(piano.segna_tutti(self.p, self.scorse, dopo="2026-12-29_02"), [])
+        self.assertTrue(piano.completo(self.p, dopo="2026-12-29_02"))
+        self.assertEqual(self.p["riletti_al"]["Nyx"], {"1": "2026-12-28_22", "2": "2026-12-29_02"})
+
+    def test_se_il_morning_e_sparito_dal_sito_si_vede(self):
+        self.scorse["Nyx"] = [None, None]
+        guai = piano.segna_tutti(self.p, self.scorse, dopo="2026-12-29_02")
+        self.assertEqual(guai, ["Nyx casella 2: sul sito è vuota"])
+        self.assertEqual(piano.manca(self.p, dopo="2026-12-29_02"), ["Nyx casella 2: da rileggere dal sito"])
+
+    def test_con_dopo_la_casella_passata_non_si_corregge_e_il_file_resta_com_era(self):
+        prima = self.f.read_bytes()
+        nuovo = self.file("nuovo.txt", "Different text.")
+        for comando in (["correggi", str(self.f), "Nyx", "1", nuovo, "prova", "sintesi", "--dopo", "2026-12-29_02"],
+                        ["segna", str(self.f), "Nyx", "1", *map(str, gear.impronta_testo(self.testi["Nyx"][0])), "--dopo", "2026-12-29_02"],
+                        ["breve", str(self.f), self.file("righe.json", {"Nyx": ["Nyx fa altro.", "Nyx lavora."]}), "--dopo", "2026-12-29_02"]):
+            with self.assertRaisesRegex(ValueError, "già girato"):
+                piano.terminale(comando)
+            self.assertEqual(self.f.read_bytes(), prima, comando[0])
+        # la casella che deve ancora girare si corregge, e torna da rileggere
+        self.assertEqual(piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"]), ("completo", 0))
+        scritto, codice = piano.terminale(["correggi", str(self.f), "Nyx", "2", nuovo, "prova", "Nyx fa altro.", "--dopo", "2026-12-29_02"])
+        self.assertEqual((scritto, codice), ("Nyx casella 2: da rileggere dal sito", 1))
+        p = json.loads(self.f.read_text(encoding="utf-8"))
+        self.assertEqual((p["testi"]["Nyx"], p["in_breve"]["Nyx"]), (["Sleep well, Nyx.", "Different text."], ["Nyx dorme.", "Nyx fa altro."]))
+
+    def test_le_righe_in_italiano_dei_turni_girati_si_possono_ripetere_ma_non_cambiare(self):
+        piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"])
+        legame = json.loads(self.f.read_text(encoding="utf-8"))["breve_di"]["Iris"][0]
+        scritto, codice = piano.terminale(["breve", str(self.f), self.file("righe.json", {"Iris": ["Iris dorme.", "Iris prova la canna."]}), "--dopo", "2026-12-29_02"])
+        self.assertEqual((scritto, codice), ("completo", 0))
+        p = json.loads(self.f.read_text(encoding="utf-8"))
+        self.assertEqual((p["in_breve"]["Iris"], p["breve_di"]["Iris"][0]), (["Iris dorme.", "Iris prova la canna."], legame))
+
+    def test_un_piano_del_repo_sa_da_solo_quali_turni_sono_girati(self):
+        f = piano.RADICE / "piani" / "2026-12-28_18.json"  # il suo solo turno, la Midnight del 28, ha la lettura salvata
+        self.assertEqual(piano.girato(json.loads(f.read_text(encoding="utf-8")), f), "2026-12-28_22")
+        self.assertIsNone(piano.girato(self.p, self.f))  # una copia fuori dal repo: vale solo --dopo
+        prima = f.read_bytes()
+        with self.assertRaisesRegex(ValueError, "Nessuna casella di questo piano viene dopo 2026-12-28_22"):
+            piano.terminale(["correggi", str(f), "Nyx", "1", self.file("nuovo.txt", "Different text."), "prova", "sintesi"])
+        self.assertEqual(f.read_bytes(), prima)
+
+    def test_una_sola_frase_di_ripiego_per_giro_anche_alla_midnight(self):
+        ripiego = "If it is already finished, go straight on to sorting cloth. "
+        testi = json.loads(json.dumps(self.testi))
+        testi["Julia"][0] = ripiego + testi["Julia"][0]
+        self.assertEqual(piano.ripieghi(piano.nuovo("2026-12-28_22", json.loads(json.dumps(testi)))["testi"]), ["Julia casella 1"])
+        testi["Nyx"][1] = ripiego + testi["Nyx"][1]
+        with self.assertRaisesRegex(ValueError, "frase di ripiego è in 2 ordini .*Nyx casella 2, Julia casella 1"):
+            piano.nuovo("2026-12-28_22", testi)
+        p = piano.nuovo("2026-12-28_22", json.loads(json.dumps(self.testi)))
+        piano.correggi(p, "Julia", 1, ripiego + "Sleep.", "prova", "2026-12-29T00:10Z")
+        prima = json.dumps(p, sort_keys=True)
+        with self.assertRaisesRegex(ValueError, "frase di ripiego"):
+            piano.correggi(p, "Nyx", 2, ripiego + "Work.", "prova", "2026-12-29T00:11Z")
+        self.assertEqual(json.dumps(p, sort_keys=True), prima)
+        piano.correggi(p, "Julia", 1, ripiego + "Sleep until dawn.", "prova", "2026-12-29T00:12Z")  # cambiare quella che c'è si può
+
+    def test_al_predawn_il_morning_gia_scritto_non_e_da_ordinare(self):
+        (self.cartella / "piani").mkdir()
+        (self.cartella / "piani" / "2026-12-28_22.json").write_text(json.dumps(self.p), encoding="utf-8")
+        self.assertEqual(piano.gia_scritti(["2026-12-29_06"], self.cartella), ["2026-12-29_06"])
+        self.assertEqual(piano.gia_scritti(["2026-12-29_10"], self.cartella), [])
+        self.p["testi"]["Durin"][1] = None
+        (self.cartella / "piani" / "2026-12-28_22.json").write_text(json.dumps(self.p), encoding="utf-8")
+        self.assertEqual(piano.gia_scritti(["2026-12-29_02", "2026-12-29_06"], self.cartella), ["2026-12-29_02"])
 
 
 class TestLetturaLeggera(unittest.TestCase):

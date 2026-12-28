@@ -8,6 +8,8 @@ import unittest
 
 import pagina as P
 
+VERA = Path(P.__file__).resolve().parents[1]  # il repo vero, anche se una prova ha lasciato P.RADICE su una copia
+
 
 class Dati(unittest.TestCase):
     def test_ogni_pezzo_ha_il_segno(self):
@@ -24,7 +26,7 @@ class Dati(unittest.TestCase):
 
 class Pagina(unittest.TestCase):
     def setUp(self):
-        self.vera, self.finta = P.RADICE, Path(tempfile.mkdtemp())
+        self.vera, self.finta = VERA, Path(tempfile.mkdtemp())
         for c in ("allineamenti", "registri", "letture", "piani"):
             shutil.copytree(self.vera / c, self.finta / c)
         for f in ("stato.md", "attese.md"):
@@ -110,6 +112,23 @@ class Pagina(unittest.TestCase):
         self.assertEqual((forno["entro"], forno["prossimo"], forno["corto"], forno["finora"]),
                          ("Entro la Midnight del 28 dicembre", True, "Vera lo scarica", "Spento al Noon del 28."))
         self.assertEqual((centrale["prossimo"], centrale["corto"]), (False, "Un controllo ogni tanto"))
+
+    def test_un_attesa_in_calendario_si_riassume_dalla_fase_in_cui_scade(self):
+        d = self.fino_a("2026-12-28_14", "2026-12-28_14")
+        d["attese"] = [dict(titolo="Fibra", chi="Kacia", origine="Davide", turno="2026-12-29_18",
+                            testo="Midnight del 28: i fasci sono a bagno. Evening del 29: si guarda se la fibra si stacca; se sì, al filatoio.")]
+        fibra = P.foglio(d)["attese"][0]
+        self.assertEqual((fibra["prossimo"], fibra["corto"]), (False, "Si guarda se la fibra si stacca"))
+
+    def test_cio_che_aspetta_davide_sta_nelle_attese(self):
+        f = self.finta / "attese.md"
+        testo = f.read_text(encoding="utf-8")
+        tolte = re.sub(r"(?ms)^## In attesa di Davide\n.*?(?=^## )", "## In attesa di Davide\n\n- Una decisione sola: sì o no?\n- Messaggio a Ratiba: una domanda.\n\n", testo)
+        self.assertNotEqual(tolte, testo)
+        f.write_text(tolte, encoding="utf-8")
+        self.assertEqual(P.aspettano(), (["Messaggio a Ratiba: una domanda."], ["Una decisione sola: sì o no?"]))
+        (self.finta / "stato.md").write_text("## In attesa di Davide\n\n- Scritta a mano nello stato: non conta.\n", encoding="utf-8")
+        self.assertEqual(P.foglio(P.dati())["tocca"][0], "Una decisione sola: sì o no?")
 
     def test_chi_non_riesce_ha_la_frase_da_sapere(self):
         riga = {"Chi": "Vera", "Ordine": "Forno", "Numeri": "—", "Segno": "⚠️", "Che cosa è successo": "Sala la carne. **Il forno non compare.** Poi dorme"}
@@ -282,6 +301,90 @@ class Pagina(unittest.TestCase):
         self.assertEqual(d["prossimi"], [(1, "2026-12-28_06")])
         durin = P.foglio(d)["persone"][-1]
         self.assertEqual([(o["turno"], o["en"]) for o in durin["ordini"]], [("2026-12-28_06", piano["testi"]["Durin"][1])])
+
+
+class UnFattoUnPosto(unittest.TestCase):
+    """operativa/dove.md: le pagine scritte a mano hanno una forma che un programma può controllare, e lo stato lo
+    scrive il programma."""
+
+    TESTA = "| Cosa | Chi e dove | Da dove nasce | Quando, e che cosa si guarda |\n|---|---|---|---|\n"
+
+    def setUp(self):
+        self.vera, self.finta = VERA, Path(tempfile.mkdtemp())
+        for c in ("allineamenti", "registri", "operativa"):
+            (self.finta / c).mkdir()
+        (self.finta / "registri" / "2026-12-29_02.md").write_text("# Pre-dawn del 29\n", encoding="utf-8")
+        (self.finta / "allineamenti" / "decisioni.md").write_text("# Decisioni\n\n## Fibra d'ibisco: vicino casa\n\n## 7. Lega alluminio-litio\n\n## Doppio\n\n## Doppio\n", encoding="utf-8")
+        self.progetti("2026-12-29_02")
+        self.righe = ["| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning del 29: scarica i mattoni. Al giro delle 06:35: quanti |",
+                      "| **Drone** | Vera | Davide | [ogni Pre-dawn] Una visita al giorno, secondo il [piano](allineamenti/decisioni.md#7-lega-alluminio-litio) |",
+                      "| **Ospiti** | Zone D | — | [se compaiono in una cronaca] Riserbo |"]
+        P.RADICE = self.finta
+
+    def tearDown(self):
+        P.RADICE = self.vera
+        shutil.rmtree(self.finta)
+
+    def progetti(self, turno):
+        (self.finta / "allineamenti" / "progetti.md").write_text(f"**Ultimo aggiornamento** · un turno (`{turno}`).\n", encoding="utf-8")
+
+    def guai(self, righe=None, turno="2026-12-29_02", aggiornate="2026-12-29_02", testa=None):
+        (self.finta / "attese.md").write_text(f"**Aggiornate al turno {aggiornate}**\n\n## In attesa di Davide\n\nNiente.\n\n## Attese\n\n"
+                                              + (testa or self.TESTA) + "\n".join(self.righe if righe is None else righe) + "\n", encoding="utf-8")
+        return P.coerenza(turno)
+
+    def test_le_attese_in_forma_passano(self):
+        self.assertEqual(self.guai(), [])
+
+    def test_un_attesa_scaduta_ferma_la_chiusura(self):
+        self.progetti("2026-12-29_06")
+        guai = self.guai(turno="2026-12-29_06", aggiornate="2026-12-29_06")
+        self.assertEqual(len(guai), 1)
+        self.assertIn("«Forno»: scadeva al Morning del 29 (2026-12-29_06), che è già girato", guai[0])
+
+    def test_attese_e_progetti_vanno_aggiornati_al_turno(self):
+        guai = self.guai(turno="2026-12-29_06", righe=self.righe[1:])
+        self.assertEqual([g.split(":")[0] for g in guai], ["attese.md", "allineamenti/progetti.md"])
+        self.assertIn("l'ultimo registro è di 2026-12-29_06", guai[0])
+
+    def test_una_riga_fuori_forma_non_passa(self):
+        casi = (("| **Vasca** | Terrazza | Davide | Quando capita si guarda |", "comincia con [scade"),
+                ("| **Lega** | Tutti | Davide | [scade 2026-12-30_06] " + "Storia di che cosa è successo. " * 30 + "|", "caratteri, al massimo 600"),
+                ("| " + "**Titolo** " + "che racconta tutto " * 20 + "| A | B | [ogni giro] Si guarda |", "caratteri, al massimo 300"),
+                ("| Senza grassetto | A | B | [ogni giro] Si guarda |", "comincia col titolo in **grassetto**"),
+                ("| **Tre celle** | A | [ogni giro] Si guarda |", "servono quattro celle"),
+                ("| **Forno** | Altro | Altro | [ogni giro] Di nuovo |", "c'è due volte"),
+                ("| **Rimando** | A | B | [ogni giro] Vedi il [piano](allineamenti/manca.md) |", "allineamenti/manca.md, che non c'è"),
+                ("| **Titolo sparito** | A | B | [ogni giro] Vedi la [decisione](allineamenti/decisioni.md#non-piu) |", "quel titolo non c'è più"))
+        for riga, atteso in casi:
+            guai = self.guai(self.righe + [riga])
+            self.assertEqual(len(guai), 1, riga)
+            self.assertIn(atteso, guai[0])
+        vecchia = "| Cosa | Chi | Ultima volta | Prossima |\n|---|---|---|---|\n"
+        self.assertIn("Le attese hanno una forma sola", self.guai(testa=vecchia)[0])
+
+    def test_cio_che_scrive_un_programma_e_i_rimandi_non_contano_nella_lunghezza(self):
+        lunga = "| **Aron** · <!--aron-->" + "macchina " * 80 + "<!--/aron--> | Aron | B | [ogni giro] Proposta in cima al [registro lungo lungo](allineamenti/decisioni.md#doppio-1) |"
+        self.assertEqual(self.guai(self.righe + [lunga]), [])
+
+    def test_i_titoli_come_li_chiama_github(self):
+        self.assertEqual(P.ancore((self.finta / "allineamenti" / "decisioni.md").read_text(encoding="utf-8")),
+                         {"decisioni", "fibra-dibisco-vicino-casa", "7-lega-alluminio-litio", "doppio", "doppio-1"})
+        buoni = "| **Rimandi** | A | B | [ogni giro] [riga](allineamenti/decisioni.md#L12), [rete](https://example.org/x#y), [titolo](allineamenti/decisioni.md#fibra-dibisco-vicino-casa) |"
+        self.assertEqual(self.guai(self.righe + [buoni]), [])
+
+    def test_le_pagine_di_oggi_stanno_in_piedi(self):
+        P.RADICE = self.vera
+        self.assertEqual(P.coerenza(P.dati()["turno"]), [])
+
+    def test_stato_md_e_quello_che_scrive_il_programma(self):
+        P.RADICE = self.vera
+        d = P.dati()
+        scritto = (self.vera / "stato.md").read_text(encoding="utf-8")
+        self.assertEqual(scritto, P.stato_md(d, P.foglio(d)), "lo stato non si scrive a mano: rifarlo con python3 strumenti/pagina.py")
+        self.assertIn(f"**Ultimo turno verificato** · {d['turno']} ·", scritto)
+        for n in P.ORDINE:
+            self.assertIn(f"| {n} | ", scritto)
 
 
 class SuGit(unittest.TestCase):

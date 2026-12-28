@@ -9,7 +9,7 @@
 3. Preparare un oggetto JSON temporaneo per il turno con le chiavi della tabella sotto e, nel registro del turno, le righe `Aron [id] esito`, `Rapporto Aron [esito] nota`, `Assenza Aron [id] frase` che servono. Anche un giro senza novità ha la sua riga. Non riusare i dati di un altro turno.
 4. `python3 strumenti/manutenzione.py --evento /tmp/aron.json`. Il programma rifiuta l'evento se manca una macchina nominata, ricalcola scadenze e proposta e aggiorna il richiamo in `attese.md`, fra `<!--aron-->` e `<!--/aron-->`, che non si tocca a mano.
 5. Dalla pagina generata prendere le scadute per l'ordine di Aron, secondo la regola qui sotto. Verificare che Aron sia sveglio e in casa.
-6. Dopo aver aggiornato `stato.md` (riga **Ultimo turno verificato**), `python3 strumenti/manutenzione.py --controlla`. Diario, pagina, attese e registro vanno nello stesso commit di chiusura del giro.
+6. Scritto il registro del turno, `python3 strumenti/manutenzione.py --controlla`: l'ultimo evento del diario dev'essere del turno dell'ultimo registro. Lo stato lo scrive dopo `pagina.py`. Diario, pagina, attese e registro vanno nello stesso commit di chiusura del giro.
 7. Se il turno è già nel diario, a dati identici non si duplica. Una riga già scritta si corregge solo con le cronache alla mano e lasciando nota in [decisioni](../allineamenti/decisioni.md), come il 28 dicembre. Per rifare solo pagina e richiamo: `python3 strumenti/manutenzione.py` senza parametri.
 
 ## Campi del diario

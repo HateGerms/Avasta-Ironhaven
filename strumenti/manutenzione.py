@@ -388,6 +388,27 @@ def modelli(radice):
     return mod
 
 
+RICHIESTA = "[ripete il nostro ordine] "
+GIRO_DI_PAROLE = 8  # quante parole di fila, uguali a quelle dell'ordine, fanno di una battuta la nostra richiesta
+
+
+def _parole(x):
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", (x or "").lower()).split())
+
+
+def _del_nostro_ordine(frase, dove, ordine):
+    """Vero se il nome della macchina sta dentro un giro di parole che il narratore ha ripreso dal nostro ordine:
+    è la richiesta fatta dal personaggio, non il narratore che dice che la macchina c'è."""
+    parole = _parole(frase).split()
+    a = len(_parole(frase[:dove.start()]).split())
+    b = a + len(_parole(dove.group(0)).split())
+    for da in range(max(0, b - GIRO_DI_PAROLE), a + 1):
+        pezzo = parole[da:da + GIRO_DI_PAROLE]
+        if len(pezzo) == GIRO_DI_PAROLE and " " + " ".join(pezzo) + " " in ordine:
+            return True
+    return False
+
+
 def nominate(radice, t, mod):
     """Macchine nominate nelle cronache salvate del turno: {id: [(personaggio, frase)]}. None se manca la lettura.
     Si leggono solo le scene, cioè il testo del narratore: non l'intestazione, che ripete il nostro ordine."""
@@ -397,11 +418,14 @@ def nominate(radice, t, mod):
     schede = json.loads(p.read_text(encoding="utf-8"))
     trovate = {}
     for nome, scheda in schede.items():
+        ordine = " " + _parole(scheda.get("intestazione")) + " " if isinstance(scheda, dict) else ""
         for scena in (scheda.get("scene") or []) if isinstance(scheda, dict) else []:
             for frase in re.split(r'(?<=[.!?"”])\s+', scena):
                 for k, m in mod.items():
-                    if m.search(frase):
-                        trovate.setdefault(k, []).append((nome, " ".join(frase.split())[:220]))
+                    dove = m.search(frase)
+                    if dove:
+                        nostra = RICHIESTA if _del_nostro_ordine(frase, dove, ordine) else ""
+                        trovate.setdefault(k, []).append((nome, nostra + " ".join(frase.split())[:220]))
     return trovate
 
 
@@ -617,10 +641,11 @@ def aggiorna(radice, evento=None, controlla=False):
     attuali = richiami(prima, beni, eventi)
     if controlla:
         esigi(attuali == prima, "Prossimo controllo da allineare nelle attese")
-        stato = radice / "stato.md"
-        if stato.is_file():
-            marker = re.search(r"Ultimo turno verificato[^\n]*?(\d{4}-\d\d-\d\d_\d\d)", stato.read_text(encoding="utf-8"))
-            esigi(marker and marker[1] == eventi[-1]["turno"], "Diario e stato vivo non allineati")
+        # stato.md lo scrive pagina.py dopo questo controllo: l'ultimo turno è quello dell'ultimo registro
+        registri = sorted(p.stem for p in (radice / "registri").glob("*.md") if re.fullmatch(r"\d{4}-\d\d-\d\d_\d\d", p.stem))
+        if registri:
+            esigi(registri[-1] == eventi[-1]["turno"], "Diario e registri non allineati: l'ultimo evento del diario è di "
+                  + eventi[-1]["turno"] + ", l'ultimo registro di " + registri[-1])
         esigi(not nuovo and pagina.read_text(encoding="utf-8") == vista, "Ricalcolare il registro di Aron")
     else:
         esigi(attese.read_text(encoding="utf-8") == prima, "Attese cambiate durante la lettura")
@@ -653,10 +678,11 @@ if __name__ == "__main__":
         esigi(trovate is not None, "Manca letture/" + a.nomi + ".json")
         for k, frasi in sorted(trovate.items()):
             print(f"{k} · {len(frasi)}")
-            for nome, frase in frasi[:3]:
+            for nome, frase in sorted(frasi, key=lambda x: x[1].startswith(RICHIESTA))[:4]:  # prima ciò che dice il narratore
                 print(f"   {nome}: {frase}")
         print("citati: " + json.dumps(sorted(trovate)))
-        print("Leggere le frasi: una negazione o un altro oggetto col nome simile va in scartati col motivo.")
+        print("Leggere le frasi: una negazione o un altro oggetto col nome simile va in scartati col motivo. Dove la frase "
+              "ripete il nostro ordine è la richiesta: guardare se nel turno il narratore conferma o smentisce la macchina.")
         raise SystemExit
     evento = json.loads(a.evento.read_text(encoding="utf-8"), object_pairs_hook=unici) if a.evento else None
     vista = aggiorna(RADICE, evento, a.controlla)

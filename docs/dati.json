@@ -685,101 +685,101 @@
  "attese": [
   {
    "titolo": "Collaudo della fonte",
-   "chi": "Baldrik, Central Promenade in Zone D",
-   "origine": "Davide, 27 dicembre 18:35: «fai come vuoi, voglio una cosa funzionante»; 28 dicembre 03:43: «È prioritaria»",
+   "chi": "Baldrik, Aeryth e Varrik, Central Promenade",
+   "origine": "Davide, 27 dicembre 18:35 e 28 dicembre 03:43: «È prioritaria»",
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
-   "prossimo": false,
-   "corto": "Midnight del 28 ✓",
-   "ora": "**Midnight del 28 ✓: prima accensione riuscita**, due avvii e due arresti di fila. \"All four caged electric lamps burn bright and steady from the primary power source alone!\"; al pulsante d'arresto \"All four lamps went dark\". Radiatore tiepido, giunti asciutti, chiave tolta. Gli ampere non sono usciti come numero: \"Current is holding steady on the dial\". Davide avvisato con la notifica delle 22:57. Morning del 29: l'undicesimo motore di Julia, che Durin porta accanto al Brak II al Pre-dawn, fa da carico a vuoto al posto delle lampade, stesse persone e stesse parole, due avvii e due arresti; poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza. Al giro delle 02:35: se il motore è arrivato accanto al Brak II; se no, il Morning dei tre torna alle lampade, per una prova lunga. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. Collegare la fonte alla rete di casa e aprirla restano col sì di Davide",
+   "prossimo": true,
+   "corto": "Durin porta l'undicesimo motore accanto al Brak II",
+   "ora": "Durin porta l'undicesimo motore accanto al Brak II. Morning del 29: la fonte lo fa girare a vuoto, due avvii e due arresti, poi Baldrik dice a Varrik che cosa manca per muovere la terrazza. Al giro delle 02:35: se il motore non è arrivato, il Morning dei tre torna alle lampade, per una prova lunga. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. La fonte resta chiusa: aprirla o collegarla alla rete solo col sì di Davide",
    "finora": ""
   },
   {
    "titolo": "Lega alluminio-litio",
-   "chi": "Attrezzature prima, poi i materiali",
-   "origine": "Davide, 28 dicembre 03:29: «Produrla da zero»; 03:44: «vanno implementate le cose che mancano per la lega»",
+   "chi": "Nymeris e Drogath, Fabbro, Iris, Durin, Gromm e Nyx; terrazza",
+   "origine": "Davide, 28 dicembre 03:29: «Produrla da zero»",
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
    "prossimo": true,
    "corto": "Gromm porta in terrazza i 6 vasi di soda e la grafite, Nyx i due completi",
-   "ora": "Gromm porta in terrazza i 6 vasi di soda e la grafite, Nyx i due completi. Morning del 29: Nymeris con Drogath fa la prima carica del recipiente a pressione e la tiene in pressione tutto il turno; Fabbro fonde la galena col ferro nativo in lingotti di piombo, che Iris conta; Iris taglia la grafite in anodi e lastre di catodo per la cella; Durin cerca il minerale di litio nella pegmatite, dentro casa, e ne porta un primo carico; Gromm va per gli ultimi 3 carichi di grafite. Al giro delle 02:35: se soda, grafite e completi sono arrivati. Al giro delle 06:35 dalla tabella del progetto: la carica cotta si lascia raffreddare e poi si filtra; col piombo, il recipiente chiuso per la criolite; se Durin trova il litio, Drogath scava e Gromm porta. Sospesi sabot, penetratori, inneschi, bossoli e montaggio; chiusa la polvere",
-   "finora": "Midnight del 28 ✓: mulino a sfere finito e prima carica di bauxite macinata fine, 22 sfere; 6 vasi di soda forte; manometro nel coperchio del recipiente a pressione; vasca di raffreddamento, secondo filtro con vasca di lavaggio e vassoi; 2 completi per la soda calda; 2 carichi di galena in terrazza, 1 alla baia di carico con 1 di grafite, 3 di grafite ancora giù; tredicesimo motore avvolto."
-  },
-  {
-   "titolo": "Macchine da far nominare",
-   "chi": "Aron, upper forge terrace e caverna",
-   "origine": "Davide, 28 dicembre 01:20 e 01:26",
-   "turno": "2026-12-29_06",
-   "entro": "Entro il Morning del 29 dicembre",
-   "prossimo": false,
-   "corto": "In casa non scade niente prima del 31 dicembre",
-   "ora": "In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme capstan winch, lathe bed boring machine, bench shear e stazione di ricarica (il big arc furnace, nominato alla Midnight del 28, scade il 2): al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. I cooling beds scadono il 31; all'Afternoon del 28 il narratore li ha chiamati \"the terrace cooling trough and racks\", non contati. Fuori dalle mura: alla Midnight del 28 Julia ha mandato Aron da solo sul pendio est e il narratore ha nominato stamp mill, eastern brick kiln e Great Magma Furnace, che valgono fino al 2 gennaio; quali ha fatto non è ancora detto. Morning del 29: Aron lo dice a Julia e va da solo al magma adit, service a magma power plant e storta del carbone, le ultime due scadute; nell'ordine la storta è «the iron retort beside it». Al giro delle 06:35: quali ha fatto. Guarnizioni crepate dette all'Afternoon del 28 senza la macchina: da verificare, nessun intervento",
+   "ora": "Gromm porta in terrazza i 6 vasi di soda e la grafite, Nyx i due completi. Morning del 29: prima carica del recipiente a pressione, piombo dalla galena, grafite tagliata per la cella, minerale di litio dalla pegmatite. Al giro delle 02:35: senza soda o completi cambia il Morning di Nymeris e Drogath; senza grafite in terrazza cambia quello di Iris. Al giro delle 06:35: la carica cotta si lascia raffreddare chiusa; se Durin trova il litio, Drogath scava e Gromm porta",
    "finora": ""
   },
   {
-   "titolo": "Forno: mattoni in cottura",
-   "chi": "Lollino, upper forge terrace",
+   "titolo": "Forno dei mattoni",
+   "chi": "Lollino con Arzazi, upper forge terrace",
    "origine": "Vera, Evening del 28",
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
    "prossimo": false,
-   "corto": "Midnight del 28: il forno cuoce i 18 mattoni, Lollino lo sorveglia",
-   "ora": "Midnight del 28: il forno cuoce i 18 mattoni, Lollino lo sorveglia. Morning del 29: Nymeris gli fa scaricare e contare i 18 mattoni se il forno è freddo; poi pressa con Arzazi. Al giro delle 06:35: se sono usciti, quanti cotti; nel forno vanno poi gli altri mattoni asciutti. I vasi ci hanno messo un turno intero a raffreddare da spenti",
+   "corto": "Se il forno è freddo Lollino scarica e conta i 18 mattoni cotti, poi pressa con Arzazi",
+   "ora": "Se il forno è freddo Lollino scarica e conta i 18 mattoni cotti, poi pressa con Arzazi. Al giro delle 06:35: quanti ne sono usciti; nel forno vanno poi gli altri mattoni asciutti. I vasi ci hanno messo un turno intero a raffreddare da spenti",
    "finora": ""
   },
   {
-   "titolo": "stazione di ricarica",
-   "chi": "Baldrik, che ha anche il Volt",
-   "origine": "Noon del 22",
-   "turno": "2026-12-29_10",
-   "entro": "Entro il Noon del 29 dicembre",
+   "titolo": "Pelli nel tannino",
+   "chi": "Kacia, leather workshop",
+   "origine": "Nyx a Kacia, Midnight del 28",
+   "turno": "2026-12-29_06",
+   "entro": "Entro il Morning del 29 dicembre",
    "prossimo": false,
-   "corto": "Prima carica fatta al Noon del 27 (cella ausiliaria di Baldrik)",
-   "ora": "Prima carica fatta al Noon del 27 (cella ausiliaria di Baldrik); la prossima tocca al Volt, ora di Baldrik, una riga dentro il lavoro di chi è al banco. Dopo ogni carica spostare la scadenza di due giorni",
+   "corto": "Kacia gira le pelli nel bagno e rinforza il tannino",
+   "ora": "Kacia gira le pelli nel bagno e rinforza il tannino. Al giro delle 06:35: se ha la corteccia che serve; finché non sono conciate fino in fondo restano a mollo",
+   "finora": ""
+  },
+  {
+   "titolo": "Aron sul pendio est",
+   "chi": "Aron da solo, poi Julia",
+   "origine": "Davide, 28 dicembre 18:16: fuori casa va da solo",
+   "turno": "2026-12-29_06",
+   "entro": "Entro il Morning del 29 dicembre",
+   "prossimo": false,
+   "corto": "Aron dice a Julia quali macchine del pendio est ha fatto, poi va al magma adit per magma power plant e «the iron retort beside it»",
+   "ora": "Aron dice a Julia quali macchine del pendio est ha fatto, poi va al magma adit per magma power plant e «the iron retort beside it». Al giro delle 06:35: quelle che dice fatte vanno nel diario. Guarnizioni crepate dette all'Afternoon del 28 senza la macchina: da verificare, nessun intervento",
    "finora": ""
   },
   {
    "titolo": "Arzazi ai mattoni",
    "chi": "Arzazi con Lollino, upper forge terrace",
-   "origine": "Davide, 28 dicembre 13:26: «Ok»",
+   "origine": "Davide, 28 dicembre 13:26",
+   "turno": "2026-12-29_06",
+   "entro": "Entro il Morning del 29 dicembre",
+   "prossimo": false,
+   "corto": "Nymeris lo dà di nuovo ai mattoni",
+   "ora": "Nymeris lo dà di nuovo ai mattoni. Al giro delle 06:35: se il narratore lo ha rimesso al cancello, lo spostamento si ripete. Va nominato coi mattoni ancora per qualche turno; i mattoni si contano solo cotti",
+   "finora": ""
+  },
+  {
+   "titolo": "Stazione di ricarica",
+   "chi": "Chi è al banco, col Volt di Baldrik",
+   "origine": "Davide, 26 dicembre 18:49",
    "turno": "2026-12-29_10",
    "entro": "Entro il Noon del 29 dicembre",
    "prossimo": false,
-   "corto": "Midnight del 28 ✓",
-   "ora": "Midnight del 28 ✓: Arzazi è in terrazza con Lollino e pressa mattoni tutto il turno, senza che il narratore lo rimetta al cancello. Morning del 29: Nymeris li dà di nuovo ai mattoni, dopo il controllo del forno. Va ripetuto ancora per qualche turno. I mattoni si contano solo cotti",
+   "corto": "Tocca al Volt, una riga dentro il lavoro di chi è al banco, con le parole dei lavori fissi",
+   "ora": "Tocca al Volt, una riga dentro il lavoro di chi è al banco, con le parole dei lavori fissi. Dopo ogni carica la scadenza si sposta di due giorni",
    "finora": ""
   },
   {
    "titolo": "Fibra d'ibisco",
-   "chi": "Kacia, Zone D",
+   "chi": "Kacia in Zone D, poi Vera e Nyx al filatoio",
    "origine": "Davide, 28 dicembre 00:22",
    "turno": "2026-12-29_18",
    "entro": "Entro l'Evening del 29 dicembre",
    "prossimo": false,
-   "corto": "Midnight del 28 ✓",
-   "ora": "Midnight del 28 ✓: Kacia dice a Vera che i 14 fasci sono già a bagno, zavorrati, nelle vasche dell'acqua non potabile. Al giro delle 18:35 del 29, un giorno dopo: si fa guardare se la fibra si stacca; se sì, Vera e Nyx al filatoio a motore; al filatoio c'è 1 matassa sola",
+   "corto": "Si fa guardare se la fibra dei 14 fasci a bagno si stacca",
+   "ora": "Si fa guardare se la fibra dei 14 fasci a bagno si stacca. Se sì, Vera e Nyx al filatoio a motore; se no, resta a bagno un altro giorno",
    "finora": ""
   },
   {
-   "titolo": "console di L.U.N.A.",
-   "chi": "",
-   "origine": "Pre-dawn del 23: \"twenty-seven little electromagnetic clapper relays\", tutti liberi",
+   "titolo": "Console di L.U.N.A.",
+   "chi": "Non è su nessuna scheda",
+   "origine": "Pre-dawn del 23: ventisette relè, tutti liberi",
    "turno": "2026-12-30_02",
    "entro": "Entro il Pre-dawn del 30 dicembre",
    "prossimo": false,
-   "corto": "Richiamo storico fra una settimana, progetto sospeso fino a decisione di Davide",
-   "ora": "Richiamo storico fra una settimana, progetto sospeso fino a decisione di Davide",
-   "finora": ""
-  },
-  {
-   "titolo": "centrale grande",
-   "chi": "",
-   "origine": "Afternoon del 19; Aron mandato a guardarla all'Afternoon del 27",
-   "turno": "2026-12-30_14",
-   "entro": "Entro l'Afternoon del 30 dicembre",
-   "prossimo": false,
-   "corto": "Un controllo ogni tanto",
-   "ora": "Un controllo ogni tanto",
+   "corto": "Un richiamo dentro un lavoro vero, perché il narratore la ricordi",
+   "ora": "Un richiamo dentro un lavoro vero, perché il narratore la ricordi. Progetto sospeso finché Davide non decide; riserbo con gli estranei",
    "finora": ""
   }
  ],
@@ -1272,6 +1272,26 @@
   {
    "titolo": "Idee non scelte",
    "testo": "maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta."
+  },
+  {
+   "titolo": "Bottino del primo carro",
+   "testo": "Davide, 24 dicembre: Baldrik tiene nel suo Gear tutto il bottino. Quattro piastrelle ceramiche ci sono già; due sono state deposte fuori corsia sulla promenade e passano a lui quando un suo ordine ha spazio. Brak e quattro pietre restano a Gromm."
+  },
+  {
+   "titolo": "Mech suit",
+   "testo": "manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto. Quando Davide decide."
+  },
+  {
+   "titolo": "Silenziatore e fucile da cecchino di Nyx",
+   "testo": "decisi il 12 dicembre, mai fatti."
+  },
+  {
+   "titolo": "Vetro nel crogiolo col Ray Gun, stazione a quattro celle",
+   "testo": "rimandati."
+  },
+  {
+   "titolo": "Creste vetrificate fra Cliffs Foot e il relitto",
+   "testo": "solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro. È una missione fuori casa: la decide Davide."
   }
  ],
  "macchine": {

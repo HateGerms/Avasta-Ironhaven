@@ -10,6 +10,10 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 
 **Ultimo aggiornamento** · Midnight del 28 dicembre (`2026-12-28_22`), con gli ordini di Pre-dawn e Morning del 29.
 
+**In ordine d'importanza** · Fonte primaria del Brak II · Lega alluminio-litio · Munizioni armor piercing · Officina delle canne · Telefono a selettore · Filatoio a motore · Binari della miniera
+
+Qui sta lo stato di ogni pezzo e chi lo fa adesso. Che cosa guardare al prossimo giro, e che cosa cambia se un pezzo non riesce, sta nelle [attese](../attese.md) ([dove sta che cosa](../operativa/dove.md)).
+
 ## 1. Munizioni armor piercing
 
 > **Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Dalle 13:19 ferma anche la polvere: si finiscono i lotti cominciati e tutta la polvere nera va a Gundren.
@@ -120,11 +124,17 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 - **Motori** · dodici finiti; il dodicesimo è sul mulino a sfere. L'undicesimo, finito all'Evening del 27, non è su nessuna macchina: al Morning del 29 fa da carico alla fonte. Il tredicesimo è avvolto e verniciato, Julia lo monta al Morning del 29.
 - **Vasca dello zinco** · sospesa ([Davide, 28 dicembre 02:11](decisioni.md#vasca-dello-zinco-sospesa)). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata.
 - **Idee non scelte** · maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta.
+- **Bottino del primo carro** · Davide, 24 dicembre: Baldrik tiene nel suo Gear tutto il [bottino](artefatti.md). Quattro piastrelle ceramiche ci sono già; due sono state deposte fuori corsia sulla promenade e passano a lui quando un suo ordine ha spazio. Brak e quattro pietre restano a Gromm.
+- **Mech suit** · manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto. Quando Davide decide.
+- **Silenziatore e fucile da cecchino di Nyx** · decisi il 12 dicembre, mai fatti.
+- **Vetro nel crogiolo col Ray Gun, stazione a quattro celle** · rimandati.
+- **Creste vetrificate fra Cliffs Foot e il relitto** · solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro ([05](../fonti/05.md)). È una missione fuori casa: la decide Davide.
 
 ## Lavori fissi di ogni giorno
 
 - **Aron** · manutenzione, rapporto alla Midnight.
 - **Kacia** · totali delle scorte e carenze al Pre-dawn, a Nymeris.
 - **Baldrik** · prima di dormire, i componenti alieni proposti dal programma; il Volt è fra i suoi dal Pre-dawn del 28 ([componenti](componenti.md)).
-- **Stazione di ricarica** · una carica ogni due giorni, alternando una cella di Baldrik e il Volt; prima carica al Noon del 27, prossima al Noon del 29.
-- **Drone163** · una visita al giorno, al Pre-dawn: Vera entra con un troll di scorta, gli offre qualcosa e gli parla nella lingua aliena ([piano](drone163.md)).
+- **Stazione di ricarica** · una carica ogni due giorni, alternando una cella di Baldrik e il Volt: una riga dentro il lavoro di chi è al banco, che con la scusa di ammirarla nomina i pezzi alieni che la compongono (Davide, 26 dicembre 18:49). Nell'ordine 📝 "the alien stabilizer and regulator box", senza «salvaged». Niente Ray Gun in carica; mai col big arc furnace acceso né con un'altra carica grossa. La prossima data è nelle [attese](../attese.md).
+- **Drone163** · una visita al giorno, al Pre-dawn, secondo il [piano](drone163.md).
+- **Abitanti** · coi loro [mestieri](decisioni.md#mestieri-degli-abitanti): Aron manutenzione; Kacia magazzino, viveri, conti e cuoio; Arzazi ai mattoni refrattari con Lollino; Lollino ceramica e muratura; Fabbro fucina. Si nominano negli ordini a ogni turno fino al 29 dicembre circa.
