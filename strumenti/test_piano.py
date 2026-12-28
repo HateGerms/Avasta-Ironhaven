@@ -107,12 +107,12 @@ class TestPiano(unittest.TestCase):
 
     def test_un_testo_cambiato_torna_da_rileggere(self):
         p = self.tutti()
-        self.assertEqual(piano.segna_tutti(p, {n: [piano.impronta(f"Do the work of {n}.")] for n in ORDINE}), [])
+        self.assertEqual(piano.segna_tutti(p, {n: [piano.impronta(f"Do the work of {n}."), None] for n in ORDINE}), [])
         self.assertTrue(piano.completo(p))
         p["testi"]["Nyx"][0] = "Do something else."
         self.assertEqual(piano.manca(p), ["Nyx casella 1: il testo è cambiato dopo la rilettura"])
         p = self.tutti()
-        piano.segna_tutti(p, {n: [piano.impronta(f"Do the work of {n}.")] for n in ORDINE})
+        piano.segna_tutti(p, {n: [piano.impronta(f"Do the work of {n}."), None] for n in ORDINE})
         piano.correggi(p, "Iris", 1, "Rifle the barrel.", "Davide: prima la canna", "2026-12-28T19:00Z")
         self.assertEqual(p["correzioni"][0]["prima"], {"Iris": "Do the work of Iris."})
         self.assertEqual(piano.manca(p), ["Iris casella 1: da rileggere dal sito"])
@@ -338,6 +338,118 @@ class TestPiano(unittest.TestCase):
         self.assertEqual(len(piano.brevi_mancanti(senza)), len(ORDINE))
         with self.assertRaisesRegex(ValueError, "non l'ordine"):
             piano.nuovo("2026-12-28_22", {n: ["Sleep.", None] for n in ORDINE}, brevi={"Vera": ["Dorme.", "Lavora."]})
+
+    # --- dopo il quarto controllo di ChatGPT, 28 dicembre 2026: ciò che arriva storto si rifiuta prima di toccare il piano ---
+
+    def da_terminale(self, *argomenti):
+        r = subprocess.run([sys.executable, str(Path(piano.__file__)), *map(str, argomenti)], capture_output=True, text=True)
+        return r.returncode, (r.stdout + r.stderr).strip()
+
+    def test_un_file_che_non_c_e_non_diventa_un_ordine(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.json"
+            f.write_text(json.dumps(self.notte()), encoding="utf-8")
+            prima = f.read_text(encoding="utf-8")
+            rc, o = self.da_terminale("correggi", f, "Nyx", 2, Path(d) / "inesistente.txt", "prova", "nuova sintesi")
+            self.assertNotEqual(rc, 0)
+            self.assertIn("non c'è", o)
+            self.assertEqual(f.read_text(encoding="utf-8"), prima)
+            (Path(d) / "nuovo.txt").write_text("You, Nyx, tan the hides this morning.\n", encoding="utf-8")
+            rc, o = self.da_terminale("correggi", f, "Nyx", 2, Path(d) / "nuovo.txt", "prova", "Nyx concia le pelli.")
+            dopo = json.loads(f.read_text(encoding="utf-8"))
+            self.assertEqual((dopo["testi"]["Nyx"][1], dopo["in_breve"]["Nyx"][1]), ("You, Nyx, tan the hides this morning.", "Nyx concia le pelli."))
+            for comando in (("nuovo", "2026-12-29_06", Path(d) / "manca.json"), ("breve", f, Path(d) / "manca.json"), ("segna-tutti", f, Path(d) / "manca.json"), ("manca", Path(d) / "manca.json")):
+                rc, o = self.da_terminale(*comando)
+                self.assertNotEqual(rc, 0, comando)
+                self.assertNotIn("Traceback", o, comando)
+
+    def test_la_casella_e_una_di_quelle_del_piano(self):
+        for casella in (0, -1, 3, "1", True, None):
+            p = self.notte()
+            come_era = json.dumps(p)
+            for prova in (lambda: piano.correggi(p, "Nyx", casella, "A new text.", "prova", "ora"), lambda: piano.segna(p, "Nyx", casella, "Sleep, Nyx."),
+                          lambda: piano._breve(p, "Nyx", casella, "Una riga.")):
+                with self.subTest(casella=casella), self.assertRaisesRegex(ValueError, "non c'è, questo piano ne ha 2"):
+                    prova()
+            self.assertEqual(json.dumps(p), come_era)
+        with self.assertRaisesRegex(ValueError, "Personaggio sconosciuto"):
+            piano.correggi(self.notte(), "Aron", 1, "A new text.", "prova", "ora")
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.json"; f.write_text(json.dumps(self.notte()), encoding="utf-8"); prima = f.read_text(encoding="utf-8")
+            (Path(d) / "t.txt").write_text("A new text.", encoding="utf-8")
+            for casella in ("0", "-1", "3", "due"):
+                rc, o = self.da_terminale("correggi", f, "Nyx", casella, Path(d) / "t.txt", "prova", "riga")
+                self.assertNotEqual(rc, 0, casella)
+                self.assertEqual(f.read_text(encoding="utf-8"), prima, casella)
+
+    def test_un_opzione_scritta_male_non_passa_per_nessuna_opzione(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.json"
+            p = self.notte()
+            piano.segna_tutti(p, self.sul_sito(p))
+            f.write_text(json.dumps(p), encoding="utf-8")
+            residue = Path(d) / "lette.json"
+            residue.write_text(json.dumps(self.sul_sito(p, "2026-12-29_02")), encoding="utf-8")
+            spunte = lambda: sum(len(v) for v in json.loads(f.read_text(encoding="utf-8"))["riletti"].values())
+            for scritta in (["--dopo=2026-12-29_02"], ["--dopo", "2026-12-29_02"]):      # le due scritture valgono uguale
+                rc, o = self.da_terminale("segna-tutti", f, residue, *scritta)
+                self.assertEqual((rc, o, spunte()), (0, "completo", 22), scritta)
+            for storta in (["--dopo"], ["--dopo="], ["--dop", "2026-12-29_02"], ["--dopo=2026-12-29_06"], ["--dopo", "2026-12-32_02"],
+                           ["--dopo", "2026-12-29_02", "--dopo", "2026-12-29_02"], ["--sostituisci"], ["di troppo"]):
+                rc, o = self.da_terminale("segna-tutti", f, residue, *storta)
+                self.assertNotEqual(rc, 0, storta)
+                self.assertNotIn("completo", o.split("\n")[0], storta)
+                self.assertEqual(spunte(), 22, storta)                                   # nessuna spunta persa
+            for storta in (["--dopo=2026-12-29_06"], ["--dopo"], ["--dopo", "2026-12-32_02"], ["--dopo=domani"]):
+                rc, o = self.da_terminale("manca", f, *storta)
+                self.assertNotEqual(rc, 0, storta)
+                self.assertNotEqual(o, "completo", storta)
+            self.assertEqual(self.da_terminale("manca", f, "--dopo=2026-12-29_02"), (0, "completo"))
+        vecchio = piano.RADICE / "piani" / "2026-12-27_22.json"                       # il caso trovato sul repo vero
+        rc, o = self.da_terminale("manca", vecchio, "--dopo=2026-12-28_06")
+        self.assertNotEqual(rc, 0)
+        self.assertNotIn("completo", o)
+        with self.assertRaises(ValueError):
+            piano.fase("2026-12-32_02")
+        with self.assertRaises(ValueError):
+            piano.fase("2026-02-30_06")
+
+    def test_una_risposta_monca_del_server_non_chiude_niente(self):
+        p = self.notte()
+        piano.segna_tutti(p, self.sul_sito(p))
+        al_predawn = self.sul_sito(p, "2026-12-29_02")
+        al_predawn["Nyx"][1] = piano.impronta("A text nobody planned.")
+        in_piu = "Nyx: sul sito c'è una casella in più, che questo piano non prevede"
+        self.assertEqual(piano.segna_tutti(p, al_predawn, dopo="2026-12-29_02"), [in_piu])
+        for monca in ([al_predawn["Nyx"][0]], [], [al_predawn["Nyx"][0], None, None], [al_predawn["Nyx"][0], "testo"], [[1, 2, 3, 4], None], "x"):
+            al_predawn["Nyx"] = monca
+            guai = piano.segna_tutti(p, al_predawn, dopo="2026-12-29_02")
+            self.assertEqual(guai, ["Nyx: il server non l'ha riletto"], monca)       # non conferma che la seconda sia vuota
+            self.assertFalse(piano.completo(p, dopo="2026-12-29_02"), monca)
+            self.assertEqual(p["riletti"]["Nyx"], [1, 2], monca)                      # e non toglie le spunte che c'erano
+
+    def test_un_piano_con_le_destinazioni_sbagliate_non_si_usa(self):
+        for guasto in (lambda p: p["destinazioni"].pop(), lambda p: p["destinazioni"].append("2026-12-29_10"), lambda p: p["destinazioni"].reverse(),
+                       lambda p: p["testi"]["Nyx"].pop(), lambda p: p["testi"].pop("Durin"), lambda p: p.pop("riletti"), lambda p: p.update(turno="ieri")):
+            p = self.notte()
+            piano.segna_tutti(p, self.sul_sito(p))
+            guasto(p)
+            for uso in (lambda: piano.manca(p), lambda: piano.completo(p), lambda: piano.segna_tutti(p, {}), lambda: piano.brevi_mancanti(p),
+                        lambda: piano.segna(p, "Vera", 1, "Sleep, Vera."), lambda: piano.correggi(p, "Vera", 1, "New.", "x", "ora")):
+                with self.assertRaises(ValueError):
+                    uso()
+
+    def test_in_un_piano_nuovo_la_riga_in_italiano_porta_l_impronta(self):
+        p = self.notte()
+        piano.segna_tutti(p, self.sul_sito(p))
+        p["testi"]["Nyx"][1] = "Changed by hand."
+        piano.segna(p, "Nyx", 2, "Changed by hand.")
+        p["breve_di"]["Nyx"][1] = None                          # tolta l'impronta: la riga di prima passerebbe per buona
+        self.assertEqual(piano.brevi_mancanti(p), ["Nyx casella 2: la riga in italiano non è legata al suo testo, rimetterla con piano.py breve"])
+        del p["breve_di"]
+        self.assertEqual(len(piano.brevi_mancanti(p)), 2 * len(ORDINE))
+        vecchio = self.notte("2026-12-27_22"); del vecchio["breve_di"]   # un piano di prima resta com'era
+        self.assertEqual(piano.brevi_mancanti(vecchio), [])
 
     def test_le_scadenze_dicono_che_cosa_chiedono(self):
         attese = ATTESE + """

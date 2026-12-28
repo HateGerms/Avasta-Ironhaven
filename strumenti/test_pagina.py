@@ -72,6 +72,17 @@ class Pagina(unittest.TestCase):
                               ("non inviato", False), ("Non ancora mandato", False), ("testo dato a Davide, che lo invia lui", False), ("aperto, da mandare", False)):
             self.assertEqual(P.partito(stato), atteso, stato)
 
+    def test_stato_e_segnalazioni_dicono_la_stessa_cosa_sui_messaggi_per_ratiba(self):
+        d = P.dati()
+        d["aspettano"] = (["Messaggio a Ratiba: un caso d'inventario. Testo pronto in [segnalazioni](allineamenti/segnalazioni.md)."], [])
+        d["ratiba"] = [dict(nome="Zaino", tipo="da mandare", chiave="", testo="Hi Ratiba, one thing.")]
+        self.assertEqual(P.incoerenze(d), [])
+        d["ratiba"][0]["tipo"] = "mandato"                      # Davide l'ha mandato, ma la voce è rimasta nello stato
+        self.assertEqual(len(P.incoerenze(d)), 1)
+        d["aspettano"] = (["Messaggio a Ratiba: la mandi lo stesso anche senza la data?"], [])   # una domanda, non un testo pronto
+        self.assertEqual(P.incoerenze(d), [])
+        self.assertEqual(P.incoerenze(P.dati()), [])            # i file di oggi sono coerenti
+
     def test_una_macchina_non_trovata_porta_la_sua_segnalazione(self):
         d = P.dati()
         k = next(iter(P.m.seguite(d["beni"])))
@@ -248,7 +259,7 @@ class Pagina(unittest.TestCase):
         self.assertIn("k.startsWith('atlas-oggi-') && k !== DA_PARTE", sw)       # le raccolte di prima si buttano, solo le sue
         self.assertIn("await buoni(r)", sw)                                      # un resoconto monco non sostituisce quello buono
         js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
-        for pezzo in ("localStorage.setItem('atlas-dati'", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)"):
+        for pezzo in ("localStorage.setItem('atlas-dati'", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)", "if (ridisegna(nuovi)) serba(nuovi)", "function mostra(dati)"):
             self.assertIn(pezzo, js)
         self.assertNotIn("|| document.querySelector('.sotto')) return", js)      # un dettaglio aperto non ferma più l'aggiornamento
         radice = (P.PAGINA.parent / "sw.js").read_text(encoding="utf-8")         # il collegamento corto, che rimanda a docs/

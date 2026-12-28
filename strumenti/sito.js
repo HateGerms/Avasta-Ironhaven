@@ -127,7 +127,8 @@ window.__scrivi2 = async (nome, testo) => {
   return {nome, ok: letto === testo, len: (letto || '').length};
 };
 
-// Cambia una prima casella già scritta, solo se il testo attuale è quello atteso.
+// Cambia una prima casella già scritta, solo se il testo attuale è quello atteso, sul pulsante e nella textarea che si apre:
+// se lì c'è altro, per esempio una modifica a mano non ancora salvata, non si tocca niente.
 window.__correggi = async (nome, vecchio, testo) => {
   await window.__vai(window.__IDS[nome]);
   let aside = asideH();
@@ -138,6 +139,8 @@ window.__correggi = async (nome, vecchio, testo) => {
   ed.click();
   let ta; for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
   if (!ta) return {nome, errore: 'textarea assente'};
+  for (let i = 0; i < 10 && ta.value.trim() !== vecchio; i++) await new Promise(r => setTimeout(r, 200));
+  if (ta.value.trim() !== vecchio) return {nome, errore: 'la textarea non mostra il testo atteso', mostra: ta.value.slice(0, 60)};
   Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, testo);
   ta.dispatchEvent(new Event('input', {bubbles: true}));
   await new Promise(r => setTimeout(r, 300));
@@ -173,15 +176,18 @@ window.__correggi2 = async (nome, vecchio, testo) => {
 };
 
 // Rilegge le caselle dal server, senza passare dalla pagina aperta. Vale per i testi, non per il Gear.
-// Se la risposta non è la scheda di quel personaggio (sessione scaduta, errore del sito) dà «errore»:
+// Le caselle si cercano solo dentro il pannello del personaggio: uno solo, col suo nome e con la parte «Instructions»
+// arrivata. Se manca (sessione scaduta, errore del sito, pagina a metà, due pannelli) dà «errore»:
 // caselle che non si vedono non sono caselle vuote.
 window.__server = async (nome) => {
   const dove = '/dashboard/characters/' + window.__IDS[nome];
   const r = await fetch(dove, {cache: 'no-store'});
   const d = new DOMParser().parseFromString(await r.text(), 'text/html');
-  const sua = [...d.querySelectorAll('aside h1')].some(x => x.textContent.trim().split(' ')[0] === nome);
-  if (!r.ok || new URL(r.url).pathname !== dove || !sua) return {nome, errore: 'il server non ha dato la sua scheda'};
-  const bt = l => { const b = d.querySelector(`button[aria-label="${l}"]`); return b ? b.textContent.trim() : null; };
+  const suoi = [...d.querySelectorAll('aside')].filter(a => a.querySelector('h1') && a.querySelector('h1').textContent.trim().split(' ')[0] === nome);
+  const as = suoi.length === 1 ? suoi[0] : null;
+  const istruzioni = as && [...as.querySelectorAll('h2')].some(h => h.textContent.trim().toUpperCase() === 'INSTRUCTIONS');
+  if (!r.ok || new URL(r.url).pathname !== dove || !istruzioni) return {nome, errore: 'il server non ha dato la sua scheda'};
+  const bt = l => { const b = as.querySelector(`button[aria-label="${l}"]`); return b ? b.textContent.trim() : null; };
   return {nome, prima: bt(PRIMA), seconda: bt(SECONDA)};
 };
 

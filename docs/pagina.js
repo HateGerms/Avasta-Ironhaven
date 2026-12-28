@@ -237,14 +237,21 @@ function avvia() {
     const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) if (quali.includes(x.textContent)) x.parentElement.open = true; };
     const sotto = document.querySelector('.sotto'), nel = foglio.open ? foglio.dataset.chiave : '', inline = sotto?.dataset.chiave;
     const fuori = aperti($('contenuto')), dentro = aperti(nel ? $('foglio-corpo') : sotto), y = scrollY, su = foglio.scrollTop;
+    const prima = D, pulisci = () => { for (const k of Object.keys(fogli)) delete fogli[k]; };
     if (nuovi) D = nuovi;
-    for (const k of Object.keys(fogli)) delete fogli[k];
-    disegna(); dico();
+    pulisci();
+    let riuscito = true;
+    try { disegna(); }
+    catch (errore) {  // i dati nuovi non si riescono a disegnare: si resta all'ultimo resoconto buono, e lo si dice
+      console.error(errore); riuscito = false; vecchi = true; D = prima; pulisci(); disegna();
+    }
+    dico();
     riapri($('contenuto'), fuori);
     if (nel) { if (fogli[nel]) { riempi(nel); riapri($('foglio-corpo'), dentro); foglio.scrollTop = su; } else foglio.close(); }
     const da = inline && fogli[inline] && document.querySelector(`[data-foglio="${inline}"]`);
     if (da) { apri(inline, da, true); riapri(document.querySelector('.sotto'), dentro); }
     scrollTo(0, y); dove();
+    return riuscito;
   }
 
   // Se il giro ha scritto dati nuovi mentre la pagina era aperta, si ridisegna da sola: quando torni sulla pagina
@@ -256,9 +263,9 @@ function avvia() {
     ultima = Date.now();
     try {
       const nuovi = await leggi(), prima = vecchi;
-      vecchi = false; serba(nuovi);
+      vecchi = false;
       if (JSON.stringify(nuovi) === JSON.stringify(D)) return prima && dico();
-      ridisegna(nuovi);
+      if (ridisegna(nuovi)) serba(nuovi);  // da parte va solo un resoconto che si è disegnato bene
     } catch {}  // rete assente o dati monchi: resta ciò che c'è, si riprova dopo
   };
   document.addEventListener('visibilitychange', fresca);
@@ -273,8 +280,9 @@ function avvia() {
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---
 
-// Dati buoni: hanno il turno, i turni e le persone. L'ultimo resoconto buono resta da parte in questo telefono, e si
-// mostra quando quello nuovo non arriva o arriva monco.
+// Dati buoni: hanno il turno, i turni e le persone, e soprattutto si lasciano disegnare. L'ultimo resoconto che si è
+// disegnato bene resta da parte in questo telefono, e si mostra quando quello nuovo non arriva, arriva monco o non si
+// riesce a disegnare: è la pagina stessa a dire se i dati vanno bene, non un elenco di voci da tenere allineato.
 function buoni(d) { return !!(d && d.turno && d.turno.id && d.prossimo && Array.isArray(d.turni) && Array.isArray(d.persone)); }
 async function leggi() {
   const d = await (await fetch('dati.json', {cache: 'no-cache'})).json();
@@ -284,10 +292,20 @@ async function leggi() {
 function serba(d) { try { localStorage.setItem('atlas-dati', JSON.stringify(d)); } catch {} }
 function serbati() { try { const d = JSON.parse(localStorage.getItem('atlas-dati')); return buoni(d) ? d : null; } catch { return null; } }
 
+function mostra(dati) {  // vero se quei dati si disegnano
+  try { D = dati; disegna(); return true; } catch (errore) { console.error(errore); return false; }
+}
+
 try {
-  D = JSON.parse($('dati')?.textContent ?? 'null');
-  if (!D) try { D = await leggi(); serba(D); } catch (errore) { D = serbati(); vecchi = true; if (!D) throw errore; }
-  disegna();
+  const dentro = JSON.parse($('dati')?.textContent ?? 'null');
+  let nuovi = dentro;
+  if (!nuovi) try { nuovi = await leggi(); } catch (errore) { console.error(errore); }
+  if (nuovi && mostra(nuovi)) { if (!dentro) serba(nuovi); }
+  else {
+    vecchi = true;
+    const ultimi = serbati();
+    if (!ultimi || !mostra(ultimi)) throw new Error('nessun resoconto da mostrare');
+  }
   avvia();
 } catch (errore) {
   $('tra').textContent = 'dati non letti';

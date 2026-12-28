@@ -12,6 +12,9 @@ perse, ordine corretto con e senza riga in italiano, casella in più scritta a m
 che non rilegge un personaggio, `--dopo` sbagliato. Se nel diario di Aron ci sono macchine segnate assenti, al primo
 turno le chiude come dopo una risposta dello sviluppatore, e guarda che valgano come nominate (Davide, 28 dicembre). Dopo ogni turno della giornata, e intorno al cambio del mese,
 rifà tutte le prove, l'autotest di check.py e i controlli di manutenzione, componenti e pagina.
+
+Che cosa non prova: il contenuto degli ordini. I suoi ordini sono finti e non passerebbero `check.check`, che vuole le
+deleghe e il Gear veri: quello si guarda sugli ordini veri, a ogni giro. Qui si prova ciò che sta intorno.
 """
 import csv
 import json

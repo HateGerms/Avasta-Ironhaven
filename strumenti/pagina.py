@@ -389,6 +389,18 @@ def controlla(f, del_piano=None):
     return guasti
 
 
+def incoerenze(d):
+    """Lo stesso fatto scritto in due file che non dicono più la stessa cosa. Per ora uno: in stato.md una voce di
+    «In attesa di Davide» dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare.
+    Senza questo controllo «Tocca a te» continuerebbe a chiedere un invio già fatto."""
+    pronti = [c for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
+    promessi = [x for x in d["aspettano"][0] if "Testo pronto" in x]
+    if promessi and not pronti:
+        return ["stato.md, «In attesa di Davide», dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare: "
+                "togliere la voce dallo stato, oppure rimettere a posto lo stato del caso"]
+    return []
+
+
 def unica(f):
     """La pagina in un file solo, con stile e dati dentro: per guardarla senza pubblicare niente."""
     h = (PAGINA / "index.html").read_text(encoding="utf-8")
@@ -403,7 +415,7 @@ def unica(f):
 def scrivi(con_unica=False):
     d = dati()
     f = foglio(d)
-    guasti = controlla(f, d["piano"])
+    guasti = controlla(f, d["piano"]) + incoerenze(d)
     if guasti:
         sys.exit("docs/dati.json non toccato, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

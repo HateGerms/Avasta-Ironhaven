@@ -40,9 +40,43 @@ def storico(p):
 
 
 def fase(chiave):
-    if not CHIAVE.fullmatch(chiave):
-        raise ValueError(f"Chiave di turno non valida: {chiave}")
+    """La fase di un turno. La chiave dev'essere un turno vero: giorno che esiste e una delle sei ore."""
+    try:
+        if not (isinstance(chiave, str) and CHIAVE.fullmatch(chiave)):
+            raise ValueError
+        datetime.strptime(chiave, "%Y-%m-%d_%H")
+    except ValueError:
+        raise ValueError(f"Chiave di turno non valida: {chiave}") from None
     return TURNI[ORE.index(chiave[-2:])]
+
+
+# --- prima di usare o toccare un piano: ciò che arriva storto si rifiuta qui, in un punto solo ---
+
+def controlla_piano(p):
+    """Un piano ha la forma giusta: le destinazioni sono i turni che seguono il suo (due dopo la Midnight) e ognuno
+    degli undici ha una voce per casella. Un piano storto non si usa e non si tocca."""
+    try:
+        attese = destinazioni(p["turno"])
+    except (KeyError, TypeError, ValueError):
+        raise ValueError("Piano senza un turno valido") from None
+    if p.get("destinazioni") != attese:
+        raise ValueError(f"Piano {p['turno']}: le destinazioni sono {p.get('destinazioni')}, devono essere {attese}")
+    testi = p.get("testi")
+    if not isinstance(testi, dict) or set(testi) != set(ORDINE) or any(not isinstance(testi[n], list) or len(testi[n]) != len(attese) for n in ORDINE):
+        raise ValueError(f"Piano {p['turno']}: servono i testi di tutti gli undici, una voce per casella, {len(attese)} a testa")
+    if not isinstance(p.get("riletti"), dict):
+        raise ValueError(f"Piano {p['turno']}: manca la voce delle caselle rilette")
+    return attese
+
+
+def _casella(p, nome, casella):
+    """Il personaggio è uno degli undici e la casella una di quelle del piano, contate da 1. Uno 0 o un numero
+    negativo in Python prenderebbero una casella dal fondo: qui si fermano."""
+    quante = len(controlla_piano(p))
+    if nome not in ORDINE:
+        raise ValueError(f"Personaggio sconosciuto: {nome}")
+    if isinstance(casella, bool) or not isinstance(casella, int) or not 1 <= casella <= quante:
+        raise ValueError(f"{nome}: la casella {casella!r} non c'è, questo piano ne ha {quante} (da 1 a {quante})")
 
 
 def destinazioni(risolto):
@@ -134,6 +168,7 @@ def nuovo(risolto, testi, note="", brevi=None):
 
 def _breve(p, nome, casella, riga):
     """La riga in italiano di una casella, legata al testo di cui parla: se il testo cambia, la riga non vale più."""
+    _casella(p, nome, casella)
     righe = p.setdefault("in_breve", {}).setdefault(nome, [])
     di = p.setdefault("breve_di", {}).setdefault(nome, [])
     for lista, vuoto in ((righe, ""), (di, None)):
@@ -144,6 +179,7 @@ def _breve(p, nome, casella, riga):
 
 def metti_brevi(p, brevi):
     """Mette le righe in italiano: brevi = {nome: [riga, riga]}. Ogni casella che ha un ordine vuole la sua."""
+    controlla_piano(p)
     if not isinstance(brevi, dict) or set(brevi) - set(ORDINE):
         raise ValueError("Le righe in italiano sono {nome: [riga, riga]}, coi nomi degli undici")
     for n, righe in brevi.items():
@@ -166,9 +202,12 @@ def brevi_mancanti(p, dopo=None):
             t = p["testi"][n][i - 1] if i <= len(p["testi"][n]) else None
             if not t:
                 continue
+            legata = di[i - 1] if i <= len(di) else None
             if not (righe[i - 1] if i <= len(righe) else "").strip():
                 fuori.append(f"{n} casella {i}: manca la riga in italiano")
-            elif i <= len(di) and di[i - 1] is not None and not stessa(di[i - 1], impronta(t)):
+            elif legata is None and not storico(p):  # in un piano nuovo ogni riga porta l'impronta del testo di cui parla
+                fuori.append(f"{n} casella {i}: la riga in italiano non è legata al suo testo, rimetterla con piano.py breve")
+            elif legata is not None and not stessa(legata, impronta(t)):
                 fuori.append(f"{n} casella {i}: la riga in italiano parla del testo di prima")
     return fuori
 
@@ -187,7 +226,12 @@ def _future(p, dopo=None):
     """Le caselle del piano che devono ancora girare: tutte, oppure quelle dopo `dopo`, il turno appena risolto.
     Un `dopo` che non è un turno, che viene prima del piano o dopo il quale il piano non ha più niente è un errore:
     di un piano così non si può dire che è completo."""
-    if dopo is not None and not (isinstance(dopo, str) and CHIAVE.fullmatch(dopo) and dopo >= p["turno"]):
+    controlla_piano(p)
+    try:
+        dopo is None or fase(dopo)
+    except ValueError:
+        raise ValueError(f"--dopo vuole un turno da {p['turno']} in poi, non «{dopo}»") from None
+    if dopo is not None and dopo < p["turno"]:
         raise ValueError(f"--dopo vuole un turno da {p['turno']} in poi, non «{dopo}»")
     future = [i for i, d in enumerate(p["destinazioni"], 1) if d > (dopo or p["turno"])]
     if not future:
@@ -198,6 +242,7 @@ def _future(p, dopo=None):
 def segna(p, nome, casella, letto=None, impronta_letta=None):
     """Spunta una casella solo se ciò che il sito restituisce è il testo del piano: il testo riletto, oppure la sua
     impronta [impronta, lunghezza] calcolata nella pagina. La spunta resta legata a quel testo."""
+    _casella(p, nome, casella)
     atteso = p["testi"][nome][casella - 1]
     if not atteso:
         raise ValueError(f"{nome} casella {casella}: nel piano non c'è testo")
@@ -231,9 +276,12 @@ def segna_tutti(p, lette, dopo=None, in_piu=()):
     if not isinstance(lette, dict):
         raise ValueError("Le caselle rilette sono {nome: [prima, seconda]}, come le dà window.__serverImpronte()")
     guai, aperti, tenute = [], [], p.setdefault("in_piu", {})
+    impronta_o_niente = lambda x: x is None or (isinstance(x, (list, tuple)) and len(x) in (2, 3) and all(isinstance(v, int) and not isinstance(v, bool) for v in x))
     for n in ORDINE:
-        if not isinstance(lette.get(n), (list, tuple)):
-            aperti.append(f"{n}: il server non l'ha riletto")  # le sue spunte restano com'erano
+        # Servono tutte e due le caselle, anche vuote: [impronta, null] dice che la seconda è vuota, [impronta] non
+        # dice niente della seconda. Una risposta monca non conferma e non smentisce: le spunte restano com'erano.
+        if not isinstance(lette.get(n), (list, tuple)) or len(lette[n]) != 2 or not all(map(impronta_o_niente, lette[n])):
+            aperti.append(f"{n}: il server non l'ha riletto")
             continue
         sul_sito = list(lette[n])
         for posto, i in enumerate(future):
@@ -262,8 +310,9 @@ def correggi(p, nome, casella, testo, perche, ora, breve=None):
     """Cambia un ordine già nel piano: il testo di prima resta in `correzioni` e la casella torna da rileggere.
     La riga in italiano parlava dell'ordine di prima: prende quella nuova, `breve`, oppure resta vuota e la pagina
     non si aggiorna finché non la si scrive."""
+    _casella(p, nome, casella)
     prima = p["testi"][nome][casella - 1]
-    if not (testo or "").strip() or testo == prima:
+    if not isinstance(testo, str) or not testo.strip() or testo == prima:
         raise ValueError(f"{nome} casella {casella}: serve un testo nuovo")
     p.setdefault("correzioni", []).append(dict(ora=ora, chi=[nome], perche=perche, prima={nome: prima}))
     p["testi"][nome][casella - 1] = testo
@@ -295,56 +344,117 @@ def completo(p, dopo=None):
     return not manca(p, dopo)
 
 
-def _json(argomento):
+def _json(argomento, solo_file=False):
     """Un file, oppure il JSON stesso; anche scritto due volte, come lo rende lo strumento del browser."""
-    v = Path(argomento).read_text(encoding="utf-8") if not argomento.lstrip().startswith(("{", '"')) else argomento
-    while isinstance(v, str):
-        v = json.loads(v)
+    diretto = argomento.lstrip().startswith(("{", '"')) and not solo_file
+    if not diretto and not Path(argomento).is_file():
+        raise ValueError(f"Il file {argomento} non c'è")
+    v = argomento if diretto else Path(argomento).read_text(encoding="utf-8")
+    try:
+        while isinstance(v, str):
+            v = json.loads(v)
+    except json.JSONDecodeError as errore:
+        raise ValueError(f"{'Il testo passato' if diretto else argomento} non è JSON: {errore}") from None
     return v
 
 
-if __name__ == "__main__":
-    a = sys.argv[1:]
-    opzione = lambda nome: a[a.index(nome) + 1] if nome in a and a.index(nome) + 1 < len(a) else None
-    if a[:1] == ["scadenze"]:
-        for titolo, righe in dovute(a[1:] or []):
+OPZIONI = {"--dopo": True, "--in-piu": True, "--sostituisci": False}  # True: l'opzione vuole un valore
+COMANDI = {  # comando: (quanti argomenti dopo il comando, opzioni ammesse)
+    "scadenze": ((1, 2), ()), "nuovo": ((2,), ("--sostituisci",)), "breve": ((2,), ("--dopo",)),
+    "correggi": ((6,), ("--dopo",)), "segna-tutti": ((2,), ("--dopo", "--in-piu")), "segna": ((5, 6), ("--dopo",)),
+    "manca": ((1,), ("--dopo",)),
+}
+
+
+def argomenti(a):
+    """Divide ciò che arriva dal terminale in comando, argomenti e opzioni. Valgono «--dopo TURNO» e «--dopo=TURNO».
+    Un'opzione sconosciuta, scritta due volte o senza valore, e un numero sbagliato di argomenti, sono errori:
+    un'opzione scritta male non deve passare per «nessuna opzione»."""
+    if not a or a[0] not in COMANDI:
+        raise ValueError(__doc__)
+    quanti, ammesse = COMANDI[a[0]]
+    fissi, opzioni, i = [], {}, 1
+    while i < len(a):
+        x = a[i]
+        if x.startswith("--"):
+            nome, uguale, valore = x.partition("=")
+            if nome not in ammesse:
+                raise ValueError(f"{a[0]} non ha l'opzione {nome}" if nome in OPZIONI else f"Opzione sconosciuta: {nome}")
+            if nome in opzioni:
+                raise ValueError(f"{nome} scritta due volte")
+            if OPZIONI[nome]:
+                if not uguale:
+                    i += 1
+                    valore = a[i] if i < len(a) and not a[i].startswith("--") else ""
+                if not valore.strip():
+                    raise ValueError(f"{nome} vuole un valore")
+                opzioni[nome] = valore.strip()
+            elif uguale:
+                raise ValueError(f"{nome} non vuole un valore")
+            else:
+                opzioni[nome] = True
+        else:
+            fissi.append(x)
+        i += 1
+    if len(fissi) not in quanti:
+        raise ValueError(f"{a[0]} vuole {' o '.join(map(str, quanti))} argomenti, ne ha {len(fissi)}. " + __doc__.split("\n\n")[1])
+    return a[0], fissi, opzioni
+
+
+def _intero(x, che):
+    try:
+        return int(x)
+    except ValueError:
+        raise ValueError(f"{che}: «{x}» non è un numero") from None
+
+
+def terminale(a):
+    """Esegue un comando. Rende (ciò che va scritto, codice d'uscita). Con un errore il piano non viene toccato."""
+    comando, fissi, opzioni = argomenti(a)
+    dopo = opzioni.get("--dopo")
+    if comando == "scadenze":
+        fuori = []
+        for titolo, righe in dovute(fissi):
             if righe:
-                print(titolo)
-                for motivi, r in righe:
-                    print(f"- [{' · '.join(motivi)}] {per_il_terminale(r)}")
-    elif a[:1] == ["nuovo"]:
+                fuori += [titolo] + [f"- [{' · '.join(motivi)}] {per_il_terminale(r)}" for motivi, r in righe]
+        return "\n".join(fuori), 0
+    if comando == "nuovo":
+        dati = _json(fissi[1], solo_file=True)
+        insieme = isinstance(dati, dict) and isinstance(dati.get("testi"), dict)
+        return str(salva_nuovo(fissi[0], dati["testi"] if insieme else dati, "--sostituisci" in opzioni, brevi=dati.get("in_breve") if insieme else None)), 0
+    f = Path(fissi[0])
+    if not f.is_file():
+        raise ValueError(f"Il piano {f} non c'è")
+    p, guai = json.loads(f.read_text(encoding="utf-8")), []
+    controlla_piano(p)
+    _future(p, dopo)  # un --dopo sbagliato si ferma qui, prima di toccare qualcosa
+    if comando == "segna":
         try:
-            dati = json.loads(Path(a[2]).read_text(encoding="utf-8"))
-            insieme = isinstance(dati.get("testi"), dict)
-            print(salva_nuovo(a[1], dati["testi"] if insieme else dati, "--sostituisci" in a, brevi=dati.get("in_breve") if insieme else None))
-        except (FileExistsError, ValueError) as errore:
-            sys.exit(str(errore))
-    elif a[:1] in (["segna"], ["segna-tutti"], ["manca"], ["breve"], ["correggi"]):
-        f = Path(a[1]); p = json.loads(f.read_text(encoding="utf-8"))
-        guai, dopo = [], opzione("--dopo")
-        try:
-            if a[0] == "segna":
-                if len(a) not in (6, 7):
-                    sys.exit("segna vuole l'impronta della casella riletta dal sito: piano.py segna FILE NOME CASELLA IMPRONTA LUNGHEZZA [SECONDA IMPRONTA]")
-                try:
-                    segna(p, a[2], int(a[3]), impronta_letta=[int(x) for x in a[4:]])
-                except ValueError as errore:
-                    guai = [str(errore)]
-            elif a[0] == "segna-tutti":
-                guai = segna_tutti(p, _json(a[2]), dopo, [n for n in (opzione("--in-piu") or "").split(",") if n])
-            elif a[0] == "breve":
-                metti_brevi(p, _json(a[2]))
-            elif a[0] == "correggi":
-                if len(a) != 7 or a[2] not in ORDINE:
-                    sys.exit('piano.py correggi FILE NOME CASELLA testo.txt "perché" "riga in italiano"')
-                testo = Path(a[4]).read_text(encoding="utf-8").strip() if Path(a[4]).is_file() else a[4]
-                correggi(p, a[2], int(a[3]), testo, a[5], datetime.now().astimezone().isoformat(timespec="minutes"), a[6])
-            if a[0] != "manca":
-                f.write_text(json.dumps(p, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-            resto = manca(p, dopo) + brevi_mancanti(p, dopo)  # «completo»: ordini riletti e righe in italiano a posto
+            segna(p, fissi[1], _intero(fissi[2], "casella"), impronta_letta=[_intero(x, "impronta") for x in fissi[3:]])
         except ValueError as errore:
-            sys.exit(str(errore))
-        print("\n".join(guai + [x for x in resto if x not in guai]) or "completo")
-        sys.exit(1 if guai or resto else 0)
-    else:
-        print(__doc__)
+            if "torna da rileggere" not in str(errore):
+                raise
+            guai = [str(errore)]  # la spunta smentita è stata tolta: questo si salva
+    elif comando == "segna-tutti":
+        guai = segna_tutti(p, _json(fissi[1]), dopo, [n for n in opzioni.get("--in-piu", "").split(",") if n])
+    elif comando == "breve":
+        metti_brevi(p, _json(fissi[1]))
+    elif comando == "correggi":
+        testo = Path(fissi[3])
+        if not testo.is_file():  # il nome di un file che non c'è non deve diventare l'ordine
+            raise ValueError(f"Il file col testo nuovo non c'è: {testo}. L'ordine corretto va scritto in un file")
+        correggi(p, fissi[1], _intero(fissi[2], "casella"), testo.read_text(encoding="utf-8").strip(), fissi[4],
+                 datetime.now().astimezone().isoformat(timespec="minutes"), fissi[5])
+    if comando != "manca":
+        f.write_text(json.dumps(p, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    resto = manca(p, dopo) + brevi_mancanti(p, dopo)  # «completo»: ordini riletti e righe in italiano a posto
+    return "\n".join(guai + [x for x in resto if x not in guai]) or "completo", 1 if guai or resto else 0
+
+
+if __name__ == "__main__":
+    try:
+        scritto, codice = terminale(sys.argv[1:])
+    except (ValueError, OSError) as errore:  # FileExistsError compreso
+        sys.exit(str(errore))
+    print(scritto)
+    sys.exit(codice)
