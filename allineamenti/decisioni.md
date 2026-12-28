@@ -368,3 +368,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **01:53, «Sì a tutto».** Fatto: memoria del progetto (riga del banco corretta, tre righe sulla manutenzione), riga dell'automazione in [gestore](../operativa/gestore.md), cancellati i tre vecchi artefatti di Avasta («Avasta Ordini», «Ironhaven Reference», «Iris, Baldrik e Julia: da fare turno per turno»). **Non fatto:** i rami uniti non si possono cancellare da questa sessione (scrittura rifiutata), li può cancellare Davide da GitHub; il vecchio task dei giri non si cancella, perché cancellarlo può eliminare senza rimedio la chat in cui ha girato, che è quella di Davide con Claude: resta spento. **01:57, «Sì»**, sapendo che potevano sparire le chat dei suoi avvisi: cancellato il task spento «Avasta: promemoria dei prompt». Testo nuovo delle istruzioni in [istruzioni-progetto](../operativa/istruzioni-progetto.md). Le istruzioni del progetto le può cambiare solo Davide: dicevano ancora che il gestore è ChatGPT, che si legge dal browser nel cloud e che la base non va mostrata. **Davide ha incollato il testo nuovo il 28 dicembre verso le 01:57.**
 - **Al giro delle 02:35**: se il Volt è passato a Baldrik, aggiornare la riga «Il Volt» delle attese, il catalogo dei componenti e la nota del 25 dicembre in [artefatti](artefatti.md); aggiungere al catalogo filatoio a motore e centralino del telefono.
 
+## Pagina per il telefono
+
+**Davide, 28 dicembre 2026, 02:01-02:02 di Dublino.** «C'è qualcosa di utile che possiamo costruire per questo progetto?»; fra le due proposte di Claude: «1 bello».
+
+- Creata la pagina **«Ironhaven oggi»**, privata di Davide ([indirizzo](pagina.json), [come si aggiorna](../operativa/pagina.md)): le decisioni che aspettano lui, la ricerca su tutti gli zaini, gli ordini scritti con una riga in italiano ciascuno, com'è andato l'ultimo turno, cosa c'è in programma, progetti, scorte e macchine in scadenza.
+- Si rigenera dai file del giro con `strumenti/pagina.py` e si aggiorna a ogni giro, passo 8.
+- La seconda proposta, lo stesso conto dei cinque giorni per tutto ciò che il narratore può dimenticare (oggetti su nessuna scheda, manuali, animali, stanze), resta un'idea: non decisa.
+

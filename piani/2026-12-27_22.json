@@ -120,5 +120,51 @@
    },
    "verifica": "seconda casella riletta dal server alle 01:28 di Dublino: 493 caratteri, impronta 2129301769; prima casella intatta"
   }
- ]
+ ],
+ "in_breve": {
+  "Vera": [
+   "Taglia la tela in bende e le dà a Kacia, poi dorme.",
+   "Fila il bast al filatoio a motore; Kacia pettina la fibra."
+  ],
+  "Nyx": [
+   "Tesse le otto matasse in tela, tutta la notte.",
+   "Dice a Kacia quanta tela ha tessuto, poi dorme fino a mezzogiorno."
+  ],
+  "Iris": [
+   "Prepara sabot, bossoli e penetratori al banco di caricamento, porta le coppette a Nymeris, poi dorme.",
+   "Finisce la testa di taglio e allinea la barra nella perforatrice."
+  ],
+  "Julia": [
+   "Porta su gli inneschi di rame asciutti e avvia il forno coi vasi, poi dorme.",
+   "Monta le prime cartucce armor piercing con Lollino."
+  ],
+  "Varrik": [
+   "Ammira il Volt con Baldrik e glielo consegna, poi dorme.",
+   "Manda Aron a fare il service a drill press, crank press e screw press; fa l'utensile sagomato per i penetratori."
+  ],
+  "Aeryth": [
+   "Porta due vasi di polvere dal magazine vault al banco di caricamento, poi dorme.",
+   "Stende gli ultimi 19 metri di linea e prova tutte le stazioni del telefono."
+  ],
+  "Drogath": [
+   "Carica l'ultimo ferro e torna a casa con Gromm, poi dorme.",
+   "Scava il rame alle vecchie coltivazioni."
+  ],
+  "Nymeris": [
+   "Sente il rapporto di Kacia sulle scorte, la manda a letto e dorme.",
+   "Arzazi fa altra polvere; lei carica le 64 coppette d'ottone e raffina il salnitro."
+  ],
+  "Gromm": [
+   "Riporta a casa Drogath e l'ultimo carico di ferro, poi dorme.",
+   "Porta lo scudo davanti al Brak II, poi fa la spola col rame."
+  ],
+  "Baldrik": [
+   "Riceve il Volt da Varrik, lucida e studia un componente alieno, poi dorme.",
+   "Collega la pompa al circuito della fonte, che resta spenta, e la fa girare col Volt."
+  ],
+  "Durin": [
+   "Prepara le due barre alla perforatrice e l'acciaio al tungsteno, poi dorme.",
+   "Forgia con Fabbro i grezzi dei penetratori."
+  ]
+ }
 }
