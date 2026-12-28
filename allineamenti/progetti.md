@@ -18,7 +18,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Macinato nel magazine vault e nei vasi. Morning del 28: raffina i 3 sacchi |
 | Polvere, un lotto al giorno | Arzazi | Salnitro, zolfo, carbone | 12 libbre in vasi sigillati nel magazine vault. Morning del 28: un altro lotto |
 | Penetratori di tungsteno | Iris al tornio; dal Morning del 28 grezzi di Durin con Fabbro e utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia** |
-| Sabot | Iris | Lamiere di lega dalla nave | ✅ 69 approvati |
+| Sabot | Iris | Lamiere di lega dalla nave; poi alluminio, decisione e ordini di Davide (28 dicembre, 03:09) | ✅ 69 sul banco di caricamento. Lamiere rimaste sul Brak II da contare |
 | Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | ✅ 64 validi |
 | Inneschi di rame | — | — | 167 caricati il 23 dicembre, nella nicchia calda; la sede dei bossoli è su quella misura |
 | Inneschi d'ottone | Nymeris | Miscela umida (28 once), 64 coppette con incudinetta di Iris | Morning del 28: caricarli e metterli ad asciugare |
