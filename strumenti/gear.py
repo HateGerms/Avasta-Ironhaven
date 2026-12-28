@@ -13,6 +13,7 @@ import hashlib
 import json
 import re
 import sys
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from check import ORDINE
@@ -66,8 +67,10 @@ def controlla(letture, precedente=None, turno=None):
             errori.append(f"{n}: salute non letta")
         if s.get("inCalcolo"):
             errori.append(f"{n}: il turno è ancora in calcolo sul sito, aspettare e rileggere")
-        if turno and s.get("turno") and not stesso_turno(s["turno"], turno):
-            errori.append(f"{n}: la scheda mostra «{s['turno']}», non «{etichetta(turno)}»")
+        if turno and not stesso_turno(s.get("turno"), turno):
+            errori.append(f"{n}: la scheda mostra «{s.get('turno') or 'nessun turno'}», non «{etichetta(turno)}»")
+        if turno and s.get("inCalcolo") is None:
+            avvisi.append(f"{n}: stato del calcolo non letto dalla scheda")
         if precedente and n in precedente:
             prima = len(precedente[n].get("voci") or [])
             if prima and len(s["voci"]) < prima / 2:
@@ -186,9 +189,10 @@ def compatta(letture, base):
 
 
 def testi_dei_piani(turno, giorni=3):
-    """I testi degli ordini scritti nei piani degli ultimi giorni: [(testo, True se è il testo di prima di una
-    correzione)]. Servono a riconoscere dall'impronta l'ordine appena girato e quelli nelle caselle."""
-    limite = f"{turno[:8]}{max(int(turno[8:10]) - giorni, 0):02d}"
+    """I testi degli ordini scritti nei piani degli ultimi giorni, ognuno con chi lo porta e per quale turno:
+    [{testo, chi, turno, vecchio}], dove `vecchio` è il testo di prima di una correzione. Servono a riconoscere
+    dall'impronta l'ordine appena girato e quelli nelle caselle, e a dire se sono al loro posto."""
+    limite = (datetime.strptime(turno, "%Y-%m-%d_%H") - timedelta(days=giorni)).strftime("%Y-%m-%d_%H")
     trovati = []
     for f in sorted((RADICE / "piani").glob("*.json"), reverse=True):
         if not TURNO.fullmatch(f.stem) or f.stem < limite:
@@ -196,28 +200,51 @@ def testi_dei_piani(turno, giorni=3):
         p = json.loads(f.read_text(encoding="utf-8"))
         if not isinstance(p.get("testi"), dict):
             continue
-        trovati += [(t, False) for lista in p["testi"].values() if isinstance(lista, list) for t in lista if t]
-        trovati += [(t, True) for c in p.get("correzioni") or [] for t in (c.get("prima") or {}).values() if t]
+        dest = p.get("destinazioni") or []
+        for n, lista in p["testi"].items():
+            if isinstance(lista, list):
+                trovati += [dict(testo=t, chi=n, turno=dest[i] if i < len(dest) else None, vecchio=False) for i, t in enumerate(lista) if t]
+        trovati += [dict(testo=t, chi=n, turno=None, vecchio=True) for c in p.get("correzioni") or [] for n, t in (c.get("prima") or {}).items() if t]
     return trovati
 
 
-def ricomponi(c, base, testi):
+def ricomponi(c, base, testi, turno=None):
     """Dalla lettura leggera alla lettura intera. Rende (letture, guai, avvisi): con un guaio la lettura non si usa.
-    Una voce può portare il testo intero in «prima», «seconda», «intestazione» o «voci»: vale quello."""
+    Un avviso dice che un ordine non è al suo posto: di un altro personaggio, di un altro turno, di prima di una
+    correzione, o fuori da ogni piano. Una voce può portare il testo intero in «prima», «seconda», «intestazione»
+    o «voci»: vale quello, se torna con l'impronta presa nella pagina."""
     letture, guai, avvisi = {}, [], []
+    testi = [t if isinstance(t, dict) else dict(testo=t[0], vecchio=t[1], chi=None, turno=None) for t in testi]
 
-    def dal_piano(imp, n, che, campo):
+    def dal_piano(imp, n, che, campo, girato):
+        """Il testo che ha quell'impronta. `girato`: è l'ordine del turno appena risolto; se no sta in una casella, per dopo."""
         if imp is None:
             return None
         if list(imp) == [0, 0]:
             return ""
-        uguali = [(t, vecchio) for t, vecchio in testi if impronta_testo(t) == list(imp)]
+        uguali = [e for e in testi if impronta_testo(e["testo"]) == list(imp)]
         if not uguali:
             guai.append(f"{n}: {che} non è in nessun piano ({imp[1]} caratteri). Aggiungere alla sua voce «{campo}» col testo di window.__R.{n}.{campo}")
             return None
-        if all(vecchio for _, vecchio in uguali):
+        suoi = [e for e in uguali if not e["vecchio"] and e["chi"] in (None, n)]
+        al_posto = [e for e in suoi if turno is None or e["turno"] is None or (e["turno"] == turno if girato else e["turno"] > turno)]
+        if al_posto:
+            pass
+        elif suoi:
+            avvisi.append(f"{n}: {che} è un suo ordine, ma scritto per {suoi[0]['turno']}")
+        elif all(e["vecchio"] for e in uguali):
             avvisi.append(f"{n}: {che} è il testo di prima di una correzione, non quello del piano")
-        return uguali[0][0]
+        else:
+            avvisi.append(f"{n}: {che} è l'ordine scritto per {next(e['chi'] for e in uguali if not e['vecchio'])}")
+        return uguali[0]["testo"]
+
+    def a_mano(s, campo, imp, n, che):
+        """Un testo intero messo nella voce: deve essere quello che la pagina ha misurato."""
+        if imp is not None and impronta_testo(s[campo]) != list(imp):
+            guai.append(f"{n}: {che} messa a mano non torna con l'impronta della pagina")
+        elif s[campo]:
+            avvisi.append(f"{n}: {che} non era in nessun piano, è stata copiata dalla pagina")
+        return s[campo]
 
     for n in ORDINE:
         s = c.get(n)
@@ -229,16 +256,20 @@ def ricomponi(c, base, testi):
             guai.append(f"{n}: il Gear non torna con l'impronta della pagina. Aggiungere alla sua voce «voci» con window.__R.{n}.voci")
         if "intestazione" in s:
             intestazione = s["intestazione"]
+            if s.get("i") and taglia_intestazione(intestazione) != [s["i"][0], s["i"][1] and list(s["i"][1]), s["i"][2]]:
+                guai.append(f"{n}: l'intestazione messa a mano non torna con quella misurata nella pagina")
+            elif intestazione:
+                avvisi.append(f"{n}: l'ordine girato sul sito non era in nessun piano, è stato copiato dalla pagina")
         elif not s.get("i"):
             intestazione = None
         else:
             testa, imp, coda = s["i"]
-            ordine = dal_piano(imp, n, "l'ordine girato sul sito", "intestazione") if imp is not None else ""
+            ordine = dal_piano(imp, n, "l'ordine girato sul sito", "intestazione", True) if imp is not None else ""
             intestazione = None if ordine is None else testa + ordine + coda
         letture[n] = dict(
             nome=s["nome"], salute=s["salute"], luogo=s["luogo"], zona=s["zona"],
-            prima=s["prima"] if "prima" in s else dal_piano(s.get("p"), n, "la prima casella", "prima"),
-            seconda=s["seconda"] if "seconda" in s else dal_piano(s.get("s"), n, "la seconda casella", "seconda"),
+            prima=a_mano(s, "prima", s.get("p"), n, "la prima casella") if "prima" in s else dal_piano(s.get("p"), n, "la prima casella", "prima", False),
+            seconda=a_mano(s, "seconda", s.get("s"), n, "la seconda casella") if "seconda" in s else dal_piano(s.get("s"), n, "la seconda casella", "seconda", False),
             inCalcolo=s.get("inCalcolo"), turno=s.get("turno"), intestazione=intestazione, voci=voci, scene=s.get("scene") or [])
     return letture, guai, avvisi
 
@@ -250,10 +281,12 @@ def ricomponi(c, base, testi):
 CHIAVE_SITO = "claude_sito_js"
 _SHA_JS = ("[...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))]"
            ".map(b => b.toString(16).padStart(2, '0')).join('')")
+_FUNZIONI_JS = "['__L', '__scrivi', '__scrivi2', '__correggi', '__correggi2', '__server', '__leggiTutti', '__compatta', '__serverImpronte']"
 
 
 def programma_del_sito():
-    """sito.js senza le righe vuote e di solo commento: è il testo che va nella pagina."""
+    """sito.js senza le righe vuote e di solo commento: è il testo che va nella pagina. In sito.js nessuna stringa
+    va su più righe: una sua riga che cominciasse con // sparirebbe."""
     testo = (RADICE / "strumenti" / "sito.js").read_text(encoding="utf-8")
     return "\n".join(r.rstrip() for r in testo.splitlines() if r.strip() and not r.lstrip().startswith("//"))
 
@@ -269,11 +302,13 @@ def impronta_del_sito():
 
 def riga_del_sito():
     """La riga corta da eseguire nella pagina: riattiva il programma dalla memoria del browser se è quello del repo.
-    Risponde «pronto»; «manca» o «diverso» vogliono sito_intero()."""
+    Prima toglie le funzioni rimaste da prima, così «pronto» vuol dire che sono quelle appena riattivate.
+    «manca» o «diverso» vogliono sito_intero()."""
     return ("(async () => { const t = localStorage.getItem('" + CHIAVE_SITO + "'); if (!t) return 'manca'; "
             "const h = " + _SHA_JS + "; if (h !== '" + impronta_del_sito() + "') return 'diverso'; "
+            "const f = " + _FUNZIONI_JS + "; for (const k of f) delete window[k]; "
             "const s = document.createElement('script'); s.textContent = t; document.head.appendChild(s); s.remove(); "
-            "return typeof window.__L === 'function' && typeof window.__compatta === 'function' ? 'pronto' : 'non caricato'; })()")
+            "return f.every(k => typeof window[k] === 'function') ? 'pronto' : 'non caricato'; })()")
 
 
 def sito_intero():
@@ -282,7 +317,8 @@ def sito_intero():
     return ("window.__sito = function () {\n" + programma_del_sito() + "\n};\n"
             "(async () => { const t = '(' + window.__sito.toString() + ')();'; const h = " + _SHA_JS + "; "
             "if (h !== '" + impronta_del_sito() + "') return 'copia diversa dal repo'; "
-            "window.__sito(); localStorage.setItem('" + CHIAVE_SITO + "', t); return 'installato'; })()")
+            "window.__sito(); localStorage.setItem('" + CHIAVE_SITO + "', t); "
+            "return " + _FUNZIONI_JS + ".every(k => typeof window[k] === 'function') ? 'installato' : 'non caricato'; })()")
 
 
 def _json(argomento):
@@ -304,7 +340,7 @@ if __name__ == "__main__":
         if not TURNO.fullmatch(turno):
             sys.exit(f"Turno non valido: {turno}")
         base = carica(c.get("_base")) if c.get("_base") else None
-        letture, guai, avvisi = ricomponi(c, base, testi_dei_piani(turno))
+        letture, guai, avvisi = ricomponi(c, base, testi_dei_piani(turno), turno)
         errori, da_guardare = ([], []) if guai else controlla(letture, base, turno)
         if guai or errori:
             sys.exit("Lettura non salvata:\n- " + "\n- ".join(guai + errori))

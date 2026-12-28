@@ -1,5 +1,7 @@
 # Obiettivi e decisioni da riprendere
 
+> **Fermo al 26 dicembre 2026.** Le priorità di oggi stanno in [progetti](progetti.md) e nello [stato](../stato.md), le decisioni in [decisioni](decisioni.md). Qui sotto restano le righe datate: dal 28 dicembre sabot, munizioni e polvere sono fermi e il Volt è di Baldrik.
+
 [Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
 
 **Ultimo turno verificato** · [Morning del 26 dicembre](../registri/2026-12-26_06.md) · Verificare il [quadro attuale](../stato.md) e le [motivazioni storiche](../fonti/09.md).

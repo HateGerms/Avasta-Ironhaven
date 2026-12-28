@@ -18,6 +18,6 @@ La decisione del 23 dicembre di rientrare prevale sul vecchio piano di ricerca. 
 
 ## Condizioni di incontro
 
-- Proteggere l'ubicazione della base. Con estranei o giocatori vicini, tenere carri e zaini al sicuro, gli estranei dove siano visibili e davanti alla protezione, senza aggredirli se non è necessario. Bloccare un furto senza ferire il responsabile. L'alleato Gundren è esente dalla sorveglianza. Le decisioni su nuovi rapporti o conflitti spettano a Davide.
+- Con estranei o giocatori vicini (la vecchia regola di proteggere l'ubicazione della base è superata: Davide, 26 dicembre), tenere carri e zaini al sicuro, gli estranei dove siano visibili e davanti alla protezione, senza aggredirli se non è necessario. Bloccare un furto senza ferire il responsabile. L'alleato Gundren è esente dalla sorveglianza. Le decisioni su nuovi rapporti o conflitti spettano a Davide.
 - Mirfak e Oziggies hanno una tregua. In caso di incontro rispettare le [decisioni attuali](../stato.md). Per le ustioni di Mirfak, Nymeris usa i kit medici davanti a uno scudo, con gli altri a mani vuote e lontani dai carretti, senza domande né dialogo. Per Calla vige il riserbo sulla nave.
-- Vera interpreta. Le tre elfe parlano correntemente la lingua aliena. Usare «speaking the alien tongue fluently» quando serve. Il Lexicon rimane nello zaino di Vera. Non riprendere i colloqui con Drone163 senza una nuova direttiva.
+- Vera interpreta. Le tre elfe parlano correntemente la lingua aliena. Usare «speaking the alien tongue fluently» quando serve. Il Lexicon rimane nello zaino di Vera. Con Drone163 si parla, secondo il [piano](../allineamenti/drone163.md): la direttiva nuova è arrivata il 25 e il 28 dicembre.

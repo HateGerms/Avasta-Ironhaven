@@ -44,7 +44,7 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 | Cavi pesanti e interruttori dell'uscita | Varrik | Lingotti di rame, trafila | ✅ Evening del 28: capicorda imbullonati ai morsetti d'uscita della fonte, interruttore a coltello a due poli montato sulla sua base accanto |
 | Quadro di comando con interblocchi | Aeryth | Comando a distanza di Aeryth | ✅ Evening del 28: collegato alla pompa e all'interruttore; chiave, pulsante d'arresto, relè della pompa e comando a distanza aprono ogni volta il circuito, provati con la lampada. Resta sulla scheda di Aeryth |
 | Montaggio al Brak II | Baldrik guida, Varrik e Aeryth | Tutti i pezzi sopra | ✅ Evening del 28: 📜 "leaving the whole rig fully wired, safety-tested, and sitting ready for its first startup". Fonte chiusa e spenta, pompa provata col Volt |
-| Comando a distanza | Aeryth | — | ✅ Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte |
+| Comando a distanza | Aeryth | — | ✅ Evening del 28: collegato al quadro, col cavo dietro lo scudo, e provato con la pompa sul Volt; resta sulla scheda di Aeryth |
 | Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | ✅ Noon del 28: 📜 "heavy-current moving-needle ammeter … calibrated up to 60 amperes", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale |
 | Scudo d'acciaio e ceramica | Baldrik | — | ✅ In piedi davanti al Brak II sulla Central Promenade dal Morning del 28 |
 | Prima accensione | Baldrik, Aeryth al quadro e al comando a distanza, Varrik alle lampade di prova | Montaggio riuscito; Davide avvisato al giro delle 14:35 e alle 18:52 del 28 | 🔄 **Midnight del 28**, turno a parte: da dietro lo scudo, pompa sul Volt, le quattro lampade di Varrik come carico con l'interruttore a coltello e un fusibile, strumento ad ago letto a voce. Traguardo: lampade accese dalla sola fonte e spente dal pulsante d'arresto, due volte di fila. Controllo con doti di razza, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)). Poi: un motore di banco a vuoto |
@@ -123,6 +123,6 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 
 - **Aron** · manutenzione, rapporto alla Midnight.
 - **Kacia** · totali delle scorte e carenze al Pre-dawn, a Nymeris.
-- **Baldrik e Varrik** · prima di dormire, componenti alieni e Volt ([componenti](componenti.md)).
+- **Baldrik** · prima di dormire, i componenti alieni proposti dal programma; il Volt è fra i suoi dal Pre-dawn del 28 ([componenti](componenti.md)).
 - **Stazione di ricarica** · una carica ogni due giorni, alternando una cella di Baldrik e il Volt; prima carica al Noon del 27, prossima al Noon del 29.
 - **Drone163** · una visita al giorno, al Pre-dawn: Vera entra con un troll di scorta, gli offre qualcosa e gli parla nella lingua aliena ([piano](drone163.md)).

@@ -18,6 +18,7 @@ import sys
 from zoneinfo import ZoneInfo
 
 import manutenzione as m
+import piano as spunte
 
 RADICE = Path(__file__).resolve().parents[1]
 PAGINA = Path(__file__).resolve().parents[1] / "docs"  # la pagina fissa: non segue RADICE nelle prove
@@ -230,8 +231,8 @@ def dati():
 
 def ordine(d, n, i):
     """L'ordine di un personaggio per la casella i: la riga in italiano e il testo inglese."""
-    testo = (d["piano"]["testi"].get(n) or [None] * (i + 1))[i]
-    return (d["piano"].get("in_breve", {}).get(n) or [""] * (i + 1))[i] or "", testo
+    testi, brevi = d["piano"]["testi"].get(n) or [], d["piano"].get("in_breve", {}).get(n) or []
+    return (brevi[i] if i < len(brevi) else "") or "", testi[i] if i < len(testi) else None
 
 
 def esito(r, richiesta=""):
@@ -321,7 +322,9 @@ def foglio(d):
         turno=dict(id=t, nome=fase(t), con_articolo=con_articolo(t)),
         prossimo=dict(id=prossimo, nome=fase(prossimo), quando=quando(prossimo).isoformat(),
                       giro=(quando(t) + timedelta(hours=4, minutes=35)).isoformat()),
-        persone=persone, turni=turni, tocca=[pulito(x) for x in d["aspettano"][1]], attese=aspettative,
+        persone=persone, turni=turni, attese=aspettative,
+        # una domanda su Ratiba senza un messaggio pronto resta fra le cose che aspettano Davide, in cima
+        tocca=[pulito(x) for x in d["aspettano"][1]] + ([] if messaggi else [pulito(x) for x in d["aspettano"][0]]),
         scala=scala, coda=[dict(titolo=pulito(x["titolo"]), testo=pulito(x["testo"])) for x in d["coda"]],
         macchine=macchine(d, casi),
         ratiba=dict(domande=[pulito(x[:1].upper() + x[1:]) for x in domande] if messaggi else [], messaggi=messaggi,
@@ -329,9 +332,15 @@ def foglio(d):
                        for chiave, tipo in (("mandati", "mandato"), ("aperti", "aperto"), ("risolti", "risolto"))}))
 
 
-def controlla(f):
-    """Che cosa non va nei dati, in parole. Lista vuota: la pagina li può mostrare."""
+def controlla(f, del_piano=None):
+    """Che cosa non va nei dati, in parole. Lista vuota: la pagina li può mostrare. Col piano da cui vengono gli
+    ordini si guarda anche che siano stati riletti dal server."""
     guasti = []
+    viene = (datetime.strptime(f["turno"]["id"], "%Y-%m-%d_%H") + timedelta(hours=4)).strftime("%Y-%m-%d_%H") if TURNO.fullmatch(f["turno"]["id"]) else ""
+    if f["prossimo"]["id"] != viene:  # un piano già scritto per un turno il cui registro non c'è ancora: giro interrotto
+        guasti.append(f"dopo {f['turno']['id']} viene {viene}, ma gli ordini sono per {f['prossimo']['id']}: manca il registro di un turno")
+    if del_piano is not None:
+        guasti += [f"ordini non ancora riletti dal server · {x}" for x in spunte.manca(del_piano, dopo=f["turno"]["id"])[:3]]
     if [p["nome"] for p in f["persone"]] != ORDINE:
         guasti.append("le persone non sono le undici, nell'ordine di sempre")
     if not 1 <= len(f["turni"]) <= 6 or not all(TURNO.fullmatch(x["id"]) for x in f["turni"]):
@@ -373,8 +382,9 @@ def unica(f):
 
 
 def scrivi(con_unica=False):
-    f = foglio(dati())
-    guasti = controlla(f)
+    d = dati()
+    f = foglio(d)
+    guasti = controlla(f, d["piano"])
     if guasti:
         sys.exit("docs/dati.json non toccato, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -13,17 +13,17 @@ Dal 27 dicembre 2026 restano cinque programmi e le funzioni per il sito (Davide,
 | `sito.js` | Funzioni per la pagina del sito, riattivate dalla memoria del browser: leggere una scheda col Gear completo o tutte in background, darne la lettura leggera, scrivere o correggere le due caselle, rileggere le caselle dal server come testi o come impronte. |
 | `componenti.py` | Rotazione dei componenti alieni prima del sonno; il Volt segue chi lo ha nel Gear. Metodo in [componenti.md](componenti.md). |
 
-Prove: `python3 -m unittest discover -s strumenti -p 'test_*.py'`.
+Prove: `python3 -m unittest discover -s strumenti -p 'test_*.py'`. Da Python, dalla radice del repo: `import sys; sys.path.insert(0, 'strumenti')` prima di `import check, gear, piano`.
 
 ## Portare le letture dalla pagina ai file
 
 Il browser non passa file al workspace: quello che si legge nella pagina arriva solo come risultato di uno strumento, e per salvarlo bisogna riscriverlo. Perciò dalla pagina esce solo ciò che il workspace non ha già (28 dicembre 2026): le cronache, e il Gear di chi l'ha cambiato. Il resto si riprende dal turno prima e dai piani, e deve tornare con l'impronta presa nella pagina (`window.__hh` in `sito.js`, `gear.hh` in Python: stesso conto). La lettura salvata in `letture/` resta intera, com'era.
 
-1. Aprire la scheda di un personaggio e solo dopo [riattivare `sito.js`](#mettere-sitojs-nella-pagina): dalla dashboard il primo clic ricarica la pagina e le funzioni si perdono. Nella pagina `window.__leggiTutti()`, poi aspettare `window.__Rfine`: legge una scheda alla volta, in background, così lo strumento non va in timeout.
+1. Aprire la scheda di un personaggio e solo dopo [riattivare `sito.js`](#mettere-sitojs-nella-pagina): dalla dashboard il primo clic ricarica la pagina e le funzioni si perdono. Nella pagina `window.__leggiTutti()`, poi aspettare `window.__Rfine` e guardare che `window.__Rerr` sia vuoto: legge una scheda alla volta, in background, così lo strumento non va in timeout.
 2. Nel workspace `python3 strumenti/gear.py impronte`: stampa le impronte del Gear dell'ultima lettura salvata. Nella pagina `window.__compatta(<quel JSON>)`.
 3. Il risultato in un file, poi `python3 strumenti/gear.py ricomponi <turno> <file>`: ricompone la lettura intera, la controlla, la salva e dice che cosa è entrato e uscito dal Gear.
-4. Il programma non salva, e dice perché, se una scheda mostra un altro turno o è ancora in calcolo (aspettare e rifare dal punto 1), se manca la salute, se non c'è nessuna cronaca, se un ordine girato o una casella non sono in nessun piano, se un Gear non torna. Negli ultimi tre casi dice quale testo prendere dalla pagina (`window.__R.<Nome>.<campo>`) e in quale voce del file metterlo: col testo intero quella voce vale così com'è.
-5. L'avviso «è il testo di prima di una correzione» vuol dire che sul sito è girato, o c'è ancora, l'ordine vecchio: si guarda subito.
+4. Il programma non salva, e dice perché, se una scheda mostra un altro turno, non ne mostra nessuno o è ancora in calcolo (aspettare e rifare dal punto 1), se manca la salute, se non c'è nessuna cronaca, se un ordine girato o una casella non sono in nessun piano, se un Gear non torna. Negli ultimi tre casi dice quale testo prendere dalla pagina (`window.__R.<Nome>.<campo>`) e in quale voce del file metterlo: col testo intero quella voce vale così com'è.
+5. Un avviso dice che un ordine non è al suo posto: «è il testo di prima di una correzione», «è l'ordine scritto per» un altro, «scritto per» un altro turno, oppure copiato dalla pagina perché non era in nessun piano. La lettura si salva lo stesso, perché dice ciò che il sito mostra; l'avviso si guarda subito e va nel registro.
 
 **Se la lettura leggera non va**, si copia la lettura intera come fino al 28 dicembre: `JSON.stringify(window.__R)` a pezzi in un file, poi `gear.controlla(letture, precedente, turno)` e `gear.salva(turno, letture)`.
 
@@ -31,7 +31,7 @@ Provata sul sito il 28 dicembre verso le 19:10 di Dublino: 22 mila caratteri al 
 
 ## Rileggere gli ordini scritti
 
-Dopo aver scritto le caselle: `window.__serverImpronte()` nella pagina, e il risultato a `python3 strumenti/piano.py segna-tutti piani/<turno risolto>.json '<risultato>'`. Le caselle si rileggono dal server, non dalla pagina aperta; si spunta solo ciò che torna uguale al piano, e il programma risponde «completo» oppure l'elenco di ciò che manca. Al giro del Pre-dawn, per rileggere il Morning scritto alla Midnight, si aggiunge `--dopo <turno del Pre-dawn>`. Un ordine cambiato dopo la spunta torna da rileggere: `piano.correggi` tiene il testo di prima in `correzioni`.
+Dopo aver scritto le caselle: `window.__serverImpronte()` nella pagina, e il risultato a `python3 strumenti/piano.py segna-tutti piani/<turno risolto>.json '<risultato>'`. Le caselle si rileggono dal server, non dalla pagina aperta; si spunta solo ciò che torna uguale al piano, e il programma risponde «completo» oppure l'elenco di ciò che manca. Al giro del Pre-dawn, per rileggere il Morning scritto alla Midnight, si aggiunge `--dopo <turno del Pre-dawn>`. Una casella che il server dà vuota o diversa perde la spunta che aveva. Un ordine cambiato dopo la spunta torna da rileggere: `piano.correggi` tiene il testo di prima in `correzioni`. `python3 strumenti/piano.py manca <piano> [--dopo <turno>]` dice in ogni momento che cosa manca. `piano.py nuovo` non sovrascrive un piano già salvato, con le sue spunte: un giro interrotto riparte da lì (`--sostituisci` solo per rifarlo da capo).
 
 ## Mettere sito.js nella pagina
 

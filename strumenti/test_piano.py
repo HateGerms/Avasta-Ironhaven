@@ -41,11 +41,22 @@ class TestPiano(unittest.TestCase):
         self.assertGreater(len(righe), 10)
 
     def test_segna_e_completo(self):
-        testi = {n: [f"Do the work of {n}.", None] for n in ORDINE}
-        p = piano.nuovo("2026-12-26_22", testi)
+        testi = {n: [f"Do the work of {n}."] for n in ORDINE}
+        p = piano.nuovo("2026-12-27_06", testi)
         for n in ORDINE:
             self.assertFalse(piano.completo(p))
             piano.segna(p, n, 1, f"Do the work of {n}.")
+        self.assertTrue(piano.completo(p))
+
+    def test_alla_midnight_servono_tutte_e_due_le_caselle(self):
+        p = piano.nuovo("2026-12-26_22", {n: [f"Sleep, {n}.", None] for n in ORDINE})
+        for n in ORDINE:
+            piano.segna(p, n, 1, f"Sleep, {n}.")
+        self.assertEqual(piano.manca(p)[0], "Vera: manca l'ordine della casella 2 (Morning)")
+        self.assertEqual(len(piano.manca(p)), len(ORDINE))
+        for n in ORDINE:
+            p["testi"][n][1] = f"Morning work of {n}."
+            piano.segna(p, n, 2, f"Morning work of {n}.")
         self.assertTrue(piano.completo(p))
 
     def test_testo_diverso_non_si_spunta(self):
@@ -119,6 +130,76 @@ class TestPiano(unittest.TestCase):
         self.assertEqual(piano.segna_tutti(p, dopo, dopo="2026-12-27_02"), [])
         self.assertTrue(piano.completo(p))
 
+    # --- dopo il secondo controllo di ChatGPT, 28 dicembre 2026 ---
+
+    def test_una_casella_smentita_dal_server_perde_la_spunta(self):
+        p = piano.nuovo("2026-12-26_22", {n: [f"Sleep, {n}.", f"Morning work of {n}."] for n in ORDINE})
+        tutte = {n: [piano.impronta(f"Sleep, {n}."), piano.impronta(f"Morning work of {n}.")] for n in ORDINE}
+        self.assertEqual(piano.segna_tutti(p, tutte), [])
+        self.assertTrue(piano.completo(p))
+        al_predawn = {n: [piano.impronta(f"Morning work of {n}."), None] for n in ORDINE}
+        al_predawn["Nyx"] = [None, None]                      # il server dà vuota la casella del Morning di Nyx
+        al_predawn["Iris"] = [piano.impronta("Something else."), None]
+        guai = piano.segna_tutti(p, al_predawn, dopo="2026-12-27_02")
+        self.assertEqual(sorted(g.split(":")[0] for g in guai), ["Iris casella 2", "Nyx casella 2"])
+        self.assertEqual(piano.manca(p, dopo="2026-12-27_02"), ["Nyx casella 2: da rileggere dal sito", "Iris casella 2: da rileggere dal sito"])
+        self.assertFalse(piano.completo(p))
+
+    def test_dopo_un_turno_gia_girato_non_si_rilegge_piu(self):
+        p = piano.nuovo("2026-12-26_22", {n: [f"Sleep, {n}.", f"Morning work of {n}."] for n in ORDINE})
+        al_predawn = {n: [piano.impronta(f"Morning work of {n}."), None] for n in ORDINE}
+        self.assertEqual(piano.segna_tutti(p, al_predawn, dopo="2026-12-27_02"), [])
+        self.assertEqual(len(piano.manca(p)), len(ORDINE))            # le prime caselle non sono mai state rilette
+        self.assertEqual(piano.manca(p, dopo="2026-12-27_02"), [])   # ma ormai sono girate: conta ciò che è sul sito
+
+    def test_dopo_sbagliato_o_caselle_in_piu_si_dicono(self):
+        p = piano.nuovo("2026-12-26_22", {n: [f"Sleep, {n}.", f"Morning work of {n}."] for n in ORDINE})
+        piano.segna_tutti(p, {n: [piano.impronta(f"Sleep, {n}."), piano.impronta(f"Morning work of {n}.")] for n in ORDINE})
+        with self.assertRaisesRegex(ValueError, "Nessuna casella"):
+            piano.segna_tutti(p, {}, dopo="2026-12-27_06")
+        with self.assertRaisesRegex(ValueError, "--dopo vuole un turno"):
+            piano.segna_tutti(p, {}, dopo="domani")
+        al_predawn = {n: [piano.impronta(f"Morning work of {n}."), None] for n in ORDINE}
+        al_predawn["Gromm"][1] = piano.impronta("An unexpected text.")
+        self.assertEqual(piano.segna_tutti(p, al_predawn, dopo="2026-12-27_02"), ["Gromm: sul sito c'è una casella in più, che questo piano non prevede"])
+        del al_predawn["Durin"]
+        self.assertIn("Durin: il server non l'ha riletto", piano.segna_tutti(p, al_predawn, dopo="2026-12-27_02"))
+
+    def test_un_piano_di_prima_prende_l_impronta_alla_prima_rilettura(self):
+        vecchio = dict(turno="2026-12-27_06", destinazioni=["2026-12-27_10"], testi={n: [f"Do the work of {n}."] for n in ORDINE},
+                       riletti={n: [1] for n in ORDINE})  # spuntato col metodo di prima, senza impronte
+        self.assertTrue(piano.completo(vecchio))
+        piano.segna(vecchio, "Nyx", 1, "Do the work of Nyx.")
+        self.assertEqual(vecchio["verificati"], {"Nyx": {"1": piano.impronta("Do the work of Nyx.")}})
+        self.assertTrue(piano.completo(vecchio))               # le altre spunte restano quelle di prima, non certificate a posteriori
+        vecchio["testi"]["Nyx"][0] = "Do something else."
+        self.assertEqual(piano.manca(vecchio), ["Nyx casella 1: il testo è cambiato dopo la rilettura"])
+
+    def test_nuovo_non_sovrascrive_un_piano_gia_salvato(self):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "piani").mkdir()
+            testi = {n: [f"Do the work of {n}."] for n in ORDINE}
+            salvato = piano.salva_nuovo("2026-12-27_06", testi, radice=d)
+            p = json.loads(salvato.read_text(encoding="utf-8")); p["riletti"]["Vera"] = [1]; salvato.write_text(json.dumps(p), encoding="utf-8")
+            with self.assertRaisesRegex(FileExistsError, "esiste già"):
+                piano.salva_nuovo("2026-12-27_06", testi, radice=d)
+            self.assertEqual(json.loads(salvato.read_text(encoding="utf-8"))["riletti"]["Vera"], [1])
+            piano.salva_nuovo("2026-12-27_06", testi, sostituisci=True, radice=d)
+            self.assertEqual(json.loads(salvato.read_text(encoding="utf-8"))["riletti"]["Vera"], [])
+
+    def test_le_scadenze_prendono_anche_le_righe_che_nominano_questo_giro(self):
+        attese = ATTESE + """
+| Cosa | Chi | Quando |
+|---|---|---|
+| Ibisco | Kacia | [scade 2026-12-29_18] Midnight del 28: la chiede Vera. Al giro delle 22:35: se i fasci sono a bagno |
+| Macchine | Aron | [scade 2026-12-30_14] al giro delle 22:35 quali ha fatto |
+| Mulino | Durin | [scade 2026-12-30_14] Pre-dawn del 29: riposo. Poi le sfere |
+| Lontana | — | [scade 2026-12-30_14] Midnight del 280 e giro delle 06:35 |
+"""
+        nomi = lambda dest: [r.split("|")[1].strip() for r in piano.scadenze(dest, attese)]
+        self.assertEqual(nomi(["2026-12-29_02", "2026-12-29_06"]), ["Fonte", "Volt", "Stazione", "Ibisco", "Macchine", "Mulino"])
+        self.assertEqual(nomi(["2026-12-28_22"]), ["Fonte", "Stazione", "Ibisco"])
+
     def test_dal_terminale_le_scadenze_tengono_il_da_farsi(self):
         riga = "| **Aron** " + "storia " * 80 + "<!--aron-->Da far nominare · Stamp mill.<!--/aron--> | Ironhaven | [ogni Noon] Service a tre macchine |"
         corta = piano.per_il_terminale(riga)
@@ -180,6 +261,16 @@ class TestGear(unittest.TestCase):
         errori, _ = gear.controlla(buona, turno="2026-12-28_18")
         self.assertEqual(sorted(e.split(":")[0] for e in errori), ["Gromm", "Iris"])
 
+    def test_una_scheda_senza_turno_non_passa_quando_il_turno_e_atteso(self):
+        buona = {n: scheda(n, ["voce"] * 10, turno="Dec 28, 2026 · Evening", inCalcolo=False) for n in ORDINE}
+        buona["Nyx"]["turno"] = None
+        del buona["Durin"]["turno"]
+        buona["Vera"]["inCalcolo"] = None
+        errori, avvisi = gear.controlla(buona, turno="2026-12-28_18")
+        self.assertEqual(sorted(e.split(":")[0] for e in errori), ["Durin", "Nyx"])
+        self.assertEqual(avvisi, ["Vera: stato del calcolo non letto dalla scheda"])
+        self.assertEqual(gear.controlla(buona), ([], []))  # senza turno atteso resta il controllo di prima
+
     def test_senza_cronache_il_turno_non_e_stato_calcolato(self):
         vuote = {n: scheda(n, ["voce"] * 10, scene=()) for n in ORDINE}
         errori, avvisi = gear.controlla(vuote)
@@ -236,6 +327,49 @@ class TestLetturaLeggera(unittest.TestCase):
         self.assertEqual((guai, len(avvisi)), ([], 1))
         self.assertIn("Julia", avvisi[0])
 
+    def test_un_ordine_fuori_posto_si_dice(self):
+        vera = self.lettura()
+        vera["Vera"]["intestazione"] = vera["Vera"]["intestazione"].replace(self.ORDINI["Vera"], self.ORDINI["Nyx"])
+        del_turno = [dict(testo=t, chi=n, turno="2026-12-28_18", vecchio=False) for n, t in self.ORDINI.items()]
+        leggera = json.loads(json.dumps(gear.compatta(vera, self.per_la_pagina)))
+        letture, guai, avvisi = gear.ricomponi(leggera, self.base, del_turno, "2026-12-28_18")
+        self.assertEqual((guai, avvisi), ([], ["Vera: l'ordine girato sul sito è l'ordine scritto per Nyx"]))
+        self.assertEqual(letture, vera)  # la lettura dice ciò che il sito mostra; l'avviso dice che non è ciò che si voleva
+        buona = json.loads(json.dumps(gear.compatta(self.lettura(), self.per_la_pagina)))
+        self.assertEqual(gear.ricomponi(buona, self.base, del_turno, "2026-12-28_18")[1:], ([], []))
+        _, guai, avvisi = gear.ricomponi(buona, self.base, del_turno, "2026-12-28_22")
+        self.assertEqual((guai, len(avvisi)), ([], len(ORDINE)))
+        self.assertIn("è un suo ordine, ma scritto per 2026-12-28_18", avvisi[0])
+
+    def test_un_testo_messo_a_mano_deve_tornare_con_la_pagina(self):
+        vera = self.lettura(prima={n: "A text Davide wrote by hand." for n in ORDINE})
+        leggera = json.loads(json.dumps(gear.compatta(vera, self.per_la_pagina)))
+        _, guai, _ = gear.ricomponi(leggera, self.base, self.testi)
+        self.assertEqual(len(guai), len(ORDINE))
+        for n in ORDINE:
+            leggera[n]["prima"] = vera[n]["prima"]
+        letture, guai, avvisi = gear.ricomponi(leggera, self.base, self.testi)
+        self.assertEqual((guai, letture, len(avvisi)), ([], vera, len(ORDINE)))
+        leggera["Iris"]["prima"] = "Another text."
+        self.assertEqual([g.split(":")[0] for g in gear.ricomponi(leggera, self.base, self.testi)[1]], ["Iris"])
+
+    def test_al_cambio_del_mese_i_piani_di_prima_si_trovano(self):
+        vera = gear.RADICE
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "piani").mkdir()
+            piano_di_ieri = piano.nuovo("2026-12-31_22", {n: [f"Sleep, {n}.", f"Morning work of {n}."] for n in ORDINE})
+            piano_di_ieri["correzioni"] = [dict(ora="x", chi=["Vera"], perche="x", prima={"Vera": "An old text."})]
+            (Path(d) / "piani" / "2026-12-31_22.json").write_text(json.dumps(piano_di_ieri), encoding="utf-8")
+            (Path(d) / "piani" / "2026-12-20_22.json").write_text(json.dumps(piano_di_ieri), encoding="utf-8")
+            try:
+                gear.RADICE = Path(d)
+                trovati = gear.testi_dei_piani("2027-01-01_02")
+            finally:
+                gear.RADICE = vera
+        self.assertEqual(len(trovati), 2 * len(ORDINE) + 1)   # il piano del 31, non quello del 20
+        self.assertIn(dict(testo="Morning work of Nyx.", chi="Nyx", turno="2027-01-01_06", vecchio=False), trovati)
+        self.assertIn(dict(testo="An old text.", chi="Vera", turno=None, vecchio=True), trovati)
+
     def test_un_gear_che_non_torna_e_una_scheda_letta_male_si_dicono(self):
         vera = self.lettura()
         leggera = gear.compatta(vera, self.per_la_pagina)
@@ -265,7 +399,8 @@ class TestLetturaLeggera(unittest.TestCase):
         atteso = hashlib.sha256(("(function () {\n" + p + "\n})();").encode("utf-8")).hexdigest()
         self.assertEqual(gear.impronta_del_sito(), atteso)
         riga, tutto = gear.riga_del_sito(), gear.sito_intero()
-        self.assertLess(len(riga), 700)
+        self.assertLess(len(riga), 900)
+        self.assertIn("delete window[k]", riga)  # «pronto» vale solo per le funzioni appena riattivate
         for testo in (riga, tutto):
             self.assertIn(atteso, testo)
             self.assertIn(gear.CHIAVE_SITO, testo)

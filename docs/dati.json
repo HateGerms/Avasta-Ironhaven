@@ -738,7 +738,6 @@
    "esiti": []
   }
  ],
- "tocca": [],
  "attese": [
   {
    "titolo": "Collaudo della fonte",
@@ -848,9 +847,10 @@
    "prossimo": true,
    "corto": "Midnight del 28 Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace",
    "ora": "Midnight del 28 Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace; al giro delle 22:35 quali ha fatto, poi magma power plant e storta del carbone",
-   "finora": "Afternoon del 28: Aron fa il service a gantry crane e zinc retort, confermate fino al 2 gennaio; i cooling beds li chiama \"the terrace cooling trough and racks\", non contati, scadono il 31. Aggiunge \"noting the cracked seals\" senza dire di quale macchina: detto a Davide, nessun intervento ordinato. In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme big arc furnace, capstan winch, lathe bed boring machine, bench shear, rifling bench e stazione di ricarica: al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. Maglio a motore e Mark II Cavern Dynamo assenti. Fuori dalle mura: alla"
+   "finora": "Afternoon del 28: Aron fa il service a gantry crane e zinc retort, confermate fino al 2 gennaio; i cooling beds li chiama \"the terrace cooling trough and racks\", non contati, scadono il 31. Aggiunge \"noting the cracked seals\" senza dire di quale macchina: detto a Davide, nessun intervento ordinato. In casa non scade niente prima del 31 dicembre; il 1° gennaio scadono insieme big arc furnace, capstan winch, lathe bed boring machine, bench shear e stazione di ricarica (il rifling bench, nominato all'Evening del 28, scade il 2): al giro dell'Afternoon del 30 si prepara il service per quelle che nessuno ha nominato. Maglio a motore e Mark II Cavern Dynamo assenti. Fuori dalle mura: alla"
   }
  ],
+ "tocca": [],
  "scala": [
   {
    "titolo": "Fonte primaria del Brak II",
@@ -917,10 +917,10 @@
     {
      "nome": "Comando a distanza",
      "segno": "fatto",
-     "turno": "",
-     "quando": "",
-     "corto": "Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte",
-     "testo": "Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte"
+     "turno": "2026-12-28_18",
+     "quando": "Evening del 28",
+     "corto": "Collegato al quadro, col cavo dietro lo scudo, e provato con la pompa sul Volt",
+     "testo": "Evening del 28: collegato al quadro, col cavo dietro lo scudo, e provato con la pompa sul Volt; resta sulla scheda di Aeryth"
     },
     {
      "nome": "Strumento ad ago per le prove",

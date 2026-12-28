@@ -2,9 +2,9 @@
 
 [Manutenzione](manutenzione.md) · [Inventario](inventario.md) · [Come registrare il riscontro](../strumenti/manutenzione.md) · [Accesso](../storico/strumenti-2026-12-27/accesso.md)
 
-Davide ha autorizzato il 24 dicembre 2026 un messaggio privato su Discord a **Ratiba**, developer di Avasta, per ogni sparizione documentata. L'assistente del giro gestisce l'invio. Il programma di manutenzione tiene traccia degli episodi senza collegarsi a Discord.
+Davide ha autorizzato il 24 dicembre 2026 un messaggio privato su Discord a **Ratiba**, developer di Avasta, per ogni sparizione documentata. Fino al 26 dicembre l'invio lo gestiva l'assistente del giro; dal 27 lo manda Davide. Il programma di manutenzione tiene traccia degli episodi senza collegarsi a Discord.
 
-**Dal 27 dicembre 2026** ([decisione di Davide](decisioni.md#macchine-non-trovate)) · Il messaggio lo manda Davide: chi fa il giro prepara il testo in inglese e in markdown e glielo dà, e non apre Discord. Si segnalano le macchine non trovate, i problemi con l'inventario e le cose che smettono di funzionare come dovrebbero. Ciò che non si trova si segna e si va avanti col resto della lista. **Dal 28 dicembre** (Davide, 17:21) ogni messaggio porta, oltre all'account HateBugs e al mondo Atlas, l'email dell'account: `Beltrame.davide.db@gmail.com`. Il testo va a capo e a punti, una riga per dato (Davide, 17:26: senza gli a capo «è un po' incasinato»): nella tabella ogni a capo si scrive `<br>`. I passi sull'invio qui sotto restano come storia.
+**Dal 27 dicembre 2026** ([decisione di Davide](decisioni.md#macchine-non-trovate)) · Il messaggio lo manda Davide: chi fa il giro prepara il testo in inglese e in markdown e glielo dà, e non apre Discord. Si segnalano le macchine non trovate, i problemi con l'inventario e le cose che smettono di funzionare come dovrebbero. Ciò che non si trova si segna e si va avanti col resto della lista. **Dal 28 dicembre** (Davide, 17:21) ogni messaggio porta, oltre all'account HateBugs e al mondo Atlas, l'email dell'account: `Beltrame.davide.db@gmail.com`. Il testo va a capo e a punti, una riga per dato (Davide, 17:26: senza gli a capo «è un po' incasinato»): nella tabella ogni a capo si scrive `<br>`.
 
 ## Verifica a ogni giro, anche alla ripresa
 
@@ -13,18 +13,14 @@ Davide ha autorizzato il 24 dicembre 2026 un messaggio privato su Discord a **Ra
 3. Cercare nome e alias nei [registri recenti](../registri/), in [quelli storici](../storico/registri/) e nell'inventario. Verificare che sia lo stesso esemplare e che dovesse ancora trovarsi lì. Escludere trasferimenti, sostituzioni, smontaggi, perdite spiegate o un ritrovamento. Se c'è una spiegazione documentata, annotarla e chiudere senza invio.
 4. Annotare la stanza o postazione interna documentata e la data di gioco della costruzione conclusa oppure dell'ultimo uso effettivo confermato. Includere entrambe se disponibili. Verificare la fase prima di citarla. Cercare in tutti i turni successivi alla fonte iniziale. Un incarico, un progetto, una citazione o un'etichetta di inventario da soli non datano un uso. Se mancano luogo, prova datata o conferma dell'assenza, lasciare il caso **da verificare**, dire a Davide cosa manca e riprendere la verifica al giro seguente.
 
-## Invio privato e controllo dei duplicati
+## Preparazione del messaggio e invio
 
-- Appena verificato il caso, nello stesso giro preparare un breve messaggio in inglese. Riportare solo mondo, macchinario, reparto interno, data del riscontro di Aron e prove datate. Eliminare le frasi senza riscontro e distinguere un diverso luogo di costruzione, se necessario. Chiedere una verifica senza attribuire la causa. Nessuna coordinata, ubicazione della base, informazione sui progetti, ordine, schermata, collegamento privato o dato personale.
-- Usare [Discord](https://discord.com/app) nel browser autorizzato soltanto con la sessione di Davide verificata. Venom è il nome noto di Davide. Verificare il nome utente del destinatario **Ratiba** e il contesto Avasta. Un nome visualizzato ambiguo non basta. Solo conversazione privata individuale. Nessuna pubblicazione, richiesta di amicizia, modifica dell'account o altro contatto.
-- Controllare la riga e la conversazione privata per evitare doppioni anche in caso di ripresa o di invio manuale di Davide. Se il messaggio è già visibile, registrarlo come **inviato**. Un secondo rapporto dello stesso episodio mantiene la prima chiave. Non sollecitare risposte.
-- Prima di inviare, salvare su main la riga **in invio** con testo esatto, prove e ora di Dublino. Usare il genitore corrente senza forzare, rileggere la riga e verificare che il caso sia ancora aperto. Solo il giro che ha riservato il caso può fare l'invio. In caso di conflitto fermare il solo messaggio. Inviare una volta, riaprire la conversazione e verificare il messaggio uscente senza errori. Solo allora segnare **inviato** con data e ora, salvare e rileggere. Avvisare Davide dell'esito.
-- Se mancano accesso o identità certa, registrare **bloccato** e dare a Davide il testo pronto, indicando che non è stato inviato. Se il risultato è incerto o è rimasta una riga **in invio**, verificare prima la cronologia. Senza certezza registrare **esito incerto**, avvisare Davide con il testo e non riprovare alla cieca. Riprendere solo dopo avere escluso un invio precedente. Proseguire con il giro di gioco.
-- Chiudere con `chiarite` solo quando una fonte documenta il ritrovamento o spiega l'assenza. Conservare la traccia dell'eventuale invio. Una nuova sparizione dopo la chiusura ha una nuova chiave.
+- Appena verificato il caso, nello stesso giro si prepara il messaggio in inglese, a capo e a punti: account, email dell'account e mondo; per ogni macchina dove sta, quando è stata fatta o usata l'ultima volta, e la frase con cui Aron dice che non c'è. Si chiede una verifica senza attribuire la causa. Niente ordini, progetti o collegamenti privati.
+- **Lo manda Davide.** Chi fa il giro non apre Discord: dà il testo a Davide, che lo trova anche su «Atlas oggi». Quando Davide dice di averlo mandato, nella riga si scrive «inviato il …»; quando riferisce la risposta di Ratiba, la si registra.
+- Un secondo rapporto dello stesso episodio mantiene la prima chiave. Non si sollecitano risposte.
+- Chiudere con `chiarite` solo quando una fonte documenta il ritrovamento o spiega l'assenza. Conservare la traccia dell'invio. Una nuova sparizione dopo la chiusura ha una nuova chiave.
 
-### Testo da adattare
-
-> Hi Ratiba, on [date and phase], Aron reported that the [machine] was missing from [internal workshop] on Atlas. We finished building it on [date and phase]. We last used it there on [date and phase]. Could you check whether it's still recorded there? Thanks, Venom.
+Fino al 26 dicembre l'invio lo faceva l'assistente del giro, da Discord: quei passi sono superati e restano nella storia del file.
 
 ## Registro degli episodi
 

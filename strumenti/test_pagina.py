@@ -102,6 +102,42 @@ class Pagina(unittest.TestCase):
         f["macchine"]["voci"][0]["stato"] = "rotta"
         self.assertEqual(len(P.controlla(f)), 3)
 
+    # --- dopo il secondo controllo di ChatGPT, 28 dicembre 2026 ---
+
+    def test_un_giro_interrotto_non_aggiorna_la_pagina(self):
+        d = P.dati()
+        ultimo = sorted(f.stem for f in (self.finta / "registri").iterdir() if P.TURNO.fullmatch(f.stem))[-1]
+        # c'è già il piano del turno dopo, ma non il suo registro: il giro si è fermato a metà
+        dopo = (P.datetime.strptime(ultimo, "%Y-%m-%d_%H") + P.timedelta(hours=4)).strftime("%Y-%m-%d_%H")
+        nuovo = P.spunte.nuovo(dopo, {n: ["Work."] * len(P.spunte.destinazioni(dopo)) for n in P.ORDINE})
+        (self.finta / "piani" / f"{dopo}.json").write_text(json.dumps(nuovo), encoding="utf-8")
+        d = P.dati()
+        guasti = P.controlla(P.foglio(d), d["piano"])
+        self.assertTrue(any("manca il registro di un turno" in g for g in guasti), guasti)
+
+    def test_ordini_non_riletti_non_vanno_sulla_pagina(self):
+        d = P.dati()
+        self.assertEqual(P.controlla(P.foglio(d), d["piano"]), [])
+        d["piano"]["riletti"]["Nyx"] = []
+        guasti = P.controlla(P.foglio(d), d["piano"])
+        self.assertEqual(len(guasti), 1)
+        self.assertIn("Nyx casella 1: da rileggere dal sito", guasti[0])
+
+    def test_in_breve_piu_corto_non_rompe_la_pagina(self):
+        d = self.fino_a("2026-12-27_22", "2026-12-27_22")
+        d["piano"]["in_breve"] = {n: v[:1] for n, v in d["piano"]["in_breve"].items()}
+        f = P.foglio(d)
+        self.assertEqual([o["it"] for o in f["persone"][0]["ordini"]][1], "")
+        self.assertEqual(len(f["persone"][0]["ordini"]), 2)
+
+    def test_una_domanda_per_ratiba_senza_messaggio_resta_in_cima(self):
+        d = P.dati()
+        d["aspettano"] = (["Messaggio a Ratiba: una domanda nuova, ancora senza testo."], [])
+        d["ratiba"] = [c for c in d["ratiba"] if c["tipo"] != "da mandare"]
+        f = P.foglio(d)
+        self.assertEqual(f["ratiba"]["messaggi"], [])
+        self.assertEqual(len(f["tocca"]), 1)
+
     def test_la_pagina_fissa_ha_i_suoi_pezzi(self):
         h = (P.PAGINA / "index.html").read_text(encoding="utf-8")
         js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
