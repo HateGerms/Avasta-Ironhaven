@@ -24,7 +24,7 @@ Dettaglio nella [tabella](allineamenti/progetti.md).
 - **Telefono a selettore** · Rispondono sala di Kacia, laboratorio, cancello e Aron. Mancano 19 metri fino ai tunnel: al Morning.
 - **Filatoio a motore** · Finito, in uso.
 
-- **Caccia grossa** · Noon del 28, solo Nyx e Gromm, verso il box canyon ([decisione](allineamenti/decisioni.md#caccia-grossa-del-28)).
+- **Caccia grossa** · Noon del 28, solo Nyx e Gromm, verso il box canyon; al ritorno legna secca ([decisione](allineamenti/decisioni.md#caccia-grossa-del-28)).
 
 In pausa: binari della miniera (si porta col Brak), posta pneumatica.
 

@@ -334,5 +334,6 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Solo Nyx e Gromm.** Nyx guida col fiuto, Mist Stone accesa appena fuori e chiusa al rientro, lancia; la preda più grande che fiuta. Gromm di scorta con lo spadone, la finisce e la porta a casa col Brak, a Kacia in Zone D. Niente Ray Gun sulla preda: rovina la pelliccia.
 - Serve: pelle intera, tendini, grasso e carne, che Kacia dà per carenti.
 - Precedente: il cinghiale gigante del [18 dicembre](../storico/registri/07zzzf-stato-18-dicembre-giorno.md), Nyx e Reptile con le lance e Gromm con lo spadone, nessun ferito. Oggi Reptile non c'è: la sola arma per chiudere è lo spadone di Gromm. Nella zona girava uno Utahraptor (Pre-dawn del 18).
+- **00:16.** «E visto che ci sono prendono legna.» Al ritorno Gromm taglia legna secca caduta con la sua heavy iron axe e la carica sul Brak con la preda, quanta ci sta; Nyx col fiuto trova i tronchi asciutti. Prima la caccia, poi la legna.
 - Al Noon Drogath scava il rame senza spola, Gromm non c'è.
 
