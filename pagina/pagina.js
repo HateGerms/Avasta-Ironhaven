@@ -44,7 +44,7 @@ function esiti() {
     return apre(`t${t.id}`, `turn${t.id === D.turno.id ? ' fresh' : ''}`,
       `<span class="rowtop"><span class="clock">${t.id.slice(0, 10) === D.turno.id.slice(0, 10) ? ora(t.id) : quando(t.id)}</span><span class="phase">${sicuro(t.nome)}</span>` +
       `<span class="status" aria-label="${ok} riusciti su ${N}">${barra(t.esiti.map(e => e.segno).sort((a, b) => PESO[b] - PESO[a]))}${conto(ok, N)}</span>${freccia}</span>` +
-      `<span class="brief">${storti.length ? storti.map(e => `<strong>${sicuro(e.chi)}</strong> · ${ricco(e.nota)}`).join(' ') : 'Tutti gli incarichi sono riusciti.'}</span>`);
+      `<span class="brief">${storti.length ? storti.map(e => `<strong>${sicuro(e.chi)}</strong> · ${ricco(e.nota)}`).join('<br>') : 'Tutti gli incarichi sono riusciti.'}</span>`);
   };
   return parte('esiti', titolo('esiti', 'Esiti dei turni', risolti.length === 1 ? "l'ultimo turno" : `gli ultimi ${risolti.length} turni`) +
     numeri([[quanti(tutti, 'ok'), 'riuscito', 'riusciti', ''], [quanti(tutti, 'parte'), 'in parte', 'in parte', 'parte'], [quanti(tutti, 'no'), 'non riuscito', 'non riusciti', 'no']]) +

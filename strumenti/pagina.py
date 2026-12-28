@@ -234,6 +234,10 @@ def esito(r, richiesta=""):
     c, parola = ESITI.get(r["Segno"].strip(), ("parte", "da leggere"))
     racconto = pulito(r.get("Che cosa è successo", ""))
     forte = re.findall(r"\*\*(.+?)\*\*", racconto)
+    if not forte and c != "ok":  # senza grassetto, la prima frase che dice che cosa manca o non è andato
+        forte = [x.strip(" .;:") for x in re.split(r"(?<=[.;:])\s+", piano_testo(racconto))
+                 if re.search(r"\b(non|manca|mancano|resta|restano|ancora|senza|troppo|invece)\b", x, re.I)][:1]
+        forte = [x[:1].upper() + x[1:] for x in forte]
     chiesto = piano_testo(r.get("Ordine", ""))
     return dict(chi=r["Chi"], segno=c, parola=parola, chiesto=chiesto, richiesta=richiesta or chiesto, numeri=piano_testo(r.get("Numeri", "")).strip("— "),
                 racconto=racconto, nota="" if c == "ok" else " ".join(forte) if forte else in_breve(piano_testo(racconto), 160))

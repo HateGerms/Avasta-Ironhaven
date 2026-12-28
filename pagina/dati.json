@@ -368,7 +368,7 @@
      "richiesta": "Prepara le due barre alla perforatrice e l'acciaio al tungsteno, poi dorme.",
      "numeri": "numero delle barre non detto",
      "racconto": "Due barre accanto alla perforatrice, barre di acciaio al tungsteno alle electric arc forges; il numero lo dice a Baldrik ma il racconto non lo riporta",
-     "nota": "Due barre accanto alla perforatrice, barre di acciaio al tungsteno alle electric arc forges"
+     "nota": "Il numero lo dice a Baldrik ma il racconto non lo riporta"
     }
    ]
   },
@@ -487,7 +487,7 @@
      "richiesta": "Con Fabbro forgia il recipiente a pressione; Lollino fa i mattoni refrattari.",
      "numeri": "",
      "racconto": "Fondo bombato, cilindro e collo da 30 cm forgiati e chiodati; restano cianfrinatura, tenuta delle giunture e prova ad acqua",
-     "nota": "Fondo bombato, cilindro e collo da 30 cm forgiati e chiodati"
+     "nota": "Restano cianfrinatura, tenuta delle giunture e prova ad acqua"
     }
    ]
   },
@@ -506,7 +506,7 @@
      "richiesta": "Kacia alla concia; scarica il forno se è freddo e lo ricarica coi vasi crudi, poi tesse le nove matasse.",
      "numeri": "7 braccia di tela; 16 vasi nel forno",
      "racconto": "Kacia va alla concia. Il forno da ceramica era ancora acceso e rovente coi sedici vasi dentro: Vera lo spegne e lo lascia raffreddare chiuso. Poi tesse otto matasse",
-     "nota": "Kacia va alla concia"
+     "nota": "Il forno da ceramica era ancora acceso e rovente coi sedici vasi dentro"
     },
     {
      "chi": "Nyx",
@@ -1553,7 +1553,7 @@
    "Aron dice che maglio a motore e Mark II Cavern Dynamo non esistono (Noon del 28). Per la Mark II mancano il posto preciso e un ultimo uso datato: la mandi lo stesso insieme al maglio?"
   ],
   "messaggi": [
-   "Hi Ratiba, two more work stations seem to have gone missing in Ironhaven (account HateBugs, world Atlas). 1) Motorized trip hammer. Where: upper forge terrace, Ironhaven, Volcanic Mouth, by the main forge hearth. Built: in use since November, motorized by Nov 18. Last used: Dec 11 (Morning), Baldrik forging the bed bars, bearing blocks and spindle blank of the metal lathe; before that Dec 10 (Midnight) and Dec 4 (Morning). Now: on Dec 28 (Noon) Aron says \"No motorized trip hammer existed on the terrace\". 2) Mark II Cavern Dynamo, with its lead battery bank. Where: in the Ironhaven cavern. Built: before Nov 9 (Evening), when it powered our first electric motor. Now: on Dec 28 (Noon) Aron says \"no Mark II Cavern Dynamo existed in the cavern\". Could you check whether they're still recorded there? Thanks!"
+   "Hi Ratiba, two more work stations seem to have gone missing in Ironhaven (account HateBugs, email Beltrame.davide.db@gmail.com, world Atlas). 1) Motorized trip hammer. Where: upper forge terrace, Ironhaven, Volcanic Mouth, by the main forge hearth. Built: in use since November, motorized by Nov 18. Last used: Dec 11 (Morning), Baldrik forging the bed bars, bearing blocks and spindle blank of the metal lathe; before that Dec 10 (Midnight) and Dec 4 (Morning). Now: on Dec 28 (Noon) Aron says \"No motorized trip hammer existed on the terrace\". 2) Mark II Cavern Dynamo, with its lead battery bank. Where: in the Ironhaven cavern. Built: before Nov 9 (Evening), when it powered our first electric motor. Now: on Dec 28 (Noon) Aron says \"no Mark II Cavern Dynamo existed in the cavern\". Could you check whether they're still recorded there? Thanks!"
   ],
   "mandati": [],
   "aperti": [

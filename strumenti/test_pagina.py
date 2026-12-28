@@ -90,6 +90,8 @@ class Pagina(unittest.TestCase):
         self.assertEqual(P.esito(riga)["nota"], "Il forno non compare.")
         self.assertEqual((P.esito(riga)["richiesta"], P.esito(riga, "Guarda il forno.")["richiesta"]), ("Forno", "Guarda il forno."))
         self.assertEqual(P.esito({**riga, "Segno": "✅"})["nota"], "")
+        senza = {**riga, "Che cosa è successo": "Fondo e collo forgiati; restano cianfrinatura e prova ad acqua. Poi dorme"}
+        self.assertEqual(P.esito(senza)["nota"], "Restano cianfrinatura e prova ad acqua")
 
     def test_un_guasto_si_dice_e_non_passa(self):
         f = P.foglio(P.dati())
