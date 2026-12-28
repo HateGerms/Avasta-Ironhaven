@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Atlas oggi</title>
+<meta name="claude:search" content="Resoconto di una partita al gioco Avasta, per il telefono. In cima gli esiti degli ultimi turni, con ciò che è andato storto; poi le aspettative, la scala tecnologica con i passi fatti e quelli che mancano, le macchine da tenere vive e i messaggi per lo sviluppatore. Chiara e sobria, senza immagini: testata blu notte, verde mare per ciò che è riuscito, ambra per ciò che è in corso.">
+<!-- Questa pagina è fissa. A ogni turno cambia solo dati.json, che scrive strumenti/pagina.py. Come funziona: operativa/pagina.md -->
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<header class="top">
+<div class="wrap mast">
+<h1><svg class="star" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="14.8" stroke="currentColor" opacity=".8"/><path d="M20 0L23 16L40 20L23 24L20 40L17 24L0 20L17 16Z" fill="currentColor"/><path d="M8 8L20 17L32 8L23 20L32 32L20 23L8 32L17 20Z" fill="currentColor"/><circle cx="20" cy="20" r="3" fill="#102a34"/></svg><span>Atlas <em>oggi</em></span></h1>
+<div class="dateline"><span id="prossimo"></span><small id="tra">Leggo i dati…</small></div>
+</div>
+</header>
+<nav class="navigation" aria-label="Le parti del resoconto"><div class="wrap nav" id="nav">
+<a href="#esiti" aria-current="location">Esiti</a><a href="#aspettative">Attese</a><a href="#scala">Tecnologia</a><a href="#macchine">Macchine</a><a href="#ratiba">Ratiba</a>
+</div></nav>
+<main class="wrap">
+<div id="avviso" class="notice" role="status" hidden></div>
+<div id="tocca" class="notice" hidden></div>
+<div id="contenuto"></div>
+<footer><p id="origine"></p><p>Esiti dai registri · Attese, passi e macchine dai file del giro</p></footer>
+</main>
+<dialog id="foglio" aria-labelledby="foglio-titolo">
+<div class="sheet-h sheet-line"><div><span class="eyebrow" id="foglio-sopra"></span><h2 id="foglio-titolo"></h2></div>
+<button id="chiudi" type="button" aria-label="Chiudi" autofocus>×</button></div>
+<div class="sheet" id="foglio-corpo"></div>
+</dialog>
+<script type="module" src="pagina.js"></script>
+</body>
+</html>
