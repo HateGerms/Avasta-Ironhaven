@@ -10,6 +10,8 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 ## 1. Munizioni armor piercing
 
+> **Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Continuano polvere e salnitro.
+
 **Obiettivo** · **300 colpi completi**, sabot con penetratore e tutto il resto, **coi materiali che il gioco usa già**: sabot di lega alluminio-litio della nave, bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera ([Davide, 28 dicembre 03:06](decisioni.md#trecento-colpi-coi-materiali-ideali)), e una riserva di polvere che si rifà ogni giorno. **Priorità di Davide**, 25 dicembre. Al 28 dicembre: 69 sabot, 36 penetratori d'acciaio al tungsteno, 64 bossoli d'ottone, 64 coppette d'ottone da caricare, 167 inneschi di rame.
 
 | Pezzo | Chi | Serve | Stato |
@@ -81,6 +83,22 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Barre da forare | Durin | — | ✅ Due, dritte, lunghe come una canna |
 | Mechanical rifling bench | — | — | ✅ Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare |
 | Prima canna forata | Baldrik o Durin | Perforatrice pronta | Dal Noon del 28 |
+
+## 7. Lega alluminio-litio
+
+**Obiettivo** · Lega alluminio-litio prodotta in casa, in lastre ([Davide, 28 dicembre](decisioni.md#trecento-colpi-coi-materiali-ideali)). Prima le attrezzature, poi i materiali.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Cella della soda | Julia | Vaso poroso di Aron, bacchette di carbone, salgemma | Morning del 28: catodo di rete di ferro e primo giro |
+| Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio | Lamiera d'acciaio, guarnizione di piombo; collo di 30 cm in tutti e due gli ordini | Morning del 28 |
+| Mattoni refrattari | Lollino | Caolino, bauxite | Morning del 28, poi ad asciugare e cuocere |
+| Bauxite macinata | Da assegnare | Mucchio da circa 1200 libbre accanto al big arc furnace (17 dicembre, da ricontare) | Da fare; quella fine è finita |
+| Grafite per le celle | Da assegnare | Vena segnata da Durin alle vecchie coltivazioni | Da scavare |
+| Recipiente chiuso di piombo, per la criolite | Da assegnare | Piombo, fluorite, acido | Da fare; Nymeris conta le giare d'acido al Morning del 28 |
+| Cella grande dell'alluminio | Da assegnare | Mattoni, grafite, criolite, corrente da misurare | Da fare |
+| Minerale di litio | Da assegnare | Pegmatite nei tubi secondari | Mai trovato in casa, da cercare |
+| Cella piccola del litio | Da assegnare | Grafite, ferro | Da fare |
 
 ## In pausa e in coda
 

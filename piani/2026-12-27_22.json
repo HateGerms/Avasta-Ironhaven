@@ -19,11 +19,11 @@
   ],
   "Julia": [
    "Before you sleep, at the warm rock niche in Zone D feel the copper primers you filled and carry every hard dry one to the loading bench on the upper forge terrace, counting them aloud. Then load the driest lidded clay jars from your drying rack, chosen by touch, into the electric ceramic kiln on the terrace and start their firing. Then go to your own sleeping place and sleep until dawn.",
-   "At the loading bench on the upper forge terrace have Lollino seat a dry copper primer in each brass case beside you all shift, his first job. Assemble the first lot of masterwork armor piercing 14.50 mm cartridges, each with its fixed measure of black powder and a tungsten steel penetrator in its sabot, crimped in the die and checked in Iris's gauges, as many as you can. At the end lay them in a padded box and tell Iris aloud how many finished cartridges it holds."
+   "In the chemistry laboratory in Zone D finish your brine cell for caustic soda, making first an iron mesh cathode and setting it around Aron's porous pot in the big fired clay jar, your carbon rods inside the pot. Fill the jar with strong brine of rock salt and run the cell all shift on the live switchboard line, its vent out through the wall into the draught of a fumarole. Then pour the clear caustic soda into lidded jars and tell Kacia Binva aloud how many jars you filled."
   ],
   "Varrik": [
    "Before you sleep, at Baldrik's workbench on the upper forge terrace with Baldrik at your side, polish and admire the Volt, your portable alien power plant whose energy is beyond any dynamo, naming aloud in wonder each alien part. Then give Baldrik the Volt, built to be carried on a pack frame, with its alien power cell block, alien power distribution control unit and alien stabilizer control unit, to keep in his own pack. Then go to your own sleeping place and sleep until dawn.",
-   "Through the speaking tube tell Aron to service the motorized drill press, the motorized crank press and the screw press on the upper forge terrace, his first job, and to tell you aloud at the end which he serviced. Then at your workbench make a hardened form tool and a stop for the motorized lathe that cut a tungsten steel penetrator to shape in one pass, and prove them on a tungsten steel bar until one passes Iris's go and no go gauges. At the end tell Durin aloud how the form tool cuts."
+   "Through the speaking tube tell Aron to service the motorized drill press, the motorized crank press and the screw press on the upper forge terrace, his first job, and to tell you aloud at the end which he serviced. Then at the motorized lathe make the lid of Durin's steel pressure digester, a thick steel lid for a neck thirty centimeters wide, with its ring of bolts, a lead gasket, a safety valve and a drain cock. At the end tell Durin aloud how many bolts the lid takes."
   ],
   "Aeryth": [
    "Before you sleep, go through the fallback tube to the spark proof magazine vault, where your elven eyes see clearly in the dark, and carry two sealed clay jars of black powder from its shelves up to the loading bench on the upper forge terrace, setting them there side by side for Julia. Then go to your own sleeping place and sleep until dawn.",
@@ -35,7 +35,7 @@
   ],
   "Nymeris": [
    "In the quartermaster hall in Zone D ask Kacia Binva to tell you aloud how many pounds of black powder, saltpeter and sulfur, how many empty lidded jars, cured hides and clean bandages, and how many days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn.",
-   "In the chemistry laboratory tell Arzazi to make another lot of black powder from the ground saltpeter in the magazine vault as Julia taught him, his first job, and spread it to dry in the warm rock niche. Then press your damp priming compound into Iris's 64 brass primer cups, seat their anvils and set them to dry in the warm rock niche. Then refine the three sacks of white saltpeter crust, as much as you can, and tell Kacia Binva aloud how many pounds you refined."
+   "In the chemistry laboratory tell Arzazi to make another lot of black powder from the ground saltpeter in the magazine vault as Julia taught him, his first job, and spread it to dry in the warm rock niche. Then refine the three sacks of white saltpeter crust all shift, as much as you can, and tell Kacia Binva aloud how many pounds you refined and how many jars of acid stand full on the rack."
   ],
   "Gromm": [
    "With the Brak, your hovering cart, bring home Drogath and his last full load of native iron from the old ore workings through the secondary tubes, and park the Brak beside the loading bay in Zone D at the foot of the skid way, telling Drogath aloud how many loads of native iron lie there. Then go to your own sleeping place and sleep until dawn.",
@@ -47,7 +47,7 @@
   ],
   "Durin": [
    "Before you sleep, lay your two straight solid steel bars ready beside the deep hole barrel boring rig on the upper forge terrace. Then set out at the electric arc forges the tungsten steel bar stock for Iris's penetrators and tell Baldrik aloud how many bars of it there are. Then go to your own sleeping place and sleep until dawn.",
-   "At the electric arc forges on the upper forge terrace tell Fabbro to heat and hammer tungsten steel bar with you all shift, his first job. With your structural intuition forge from it straight round blanks for Iris's sub caliber penetrators, all alike and close to finished size, as many as you can, and lay them to cool beside the motorized lathe. At the end tell Varrik aloud how many penetrator blanks lie ready."
+   "At the electric arc forges on the upper forge terrace tell Fabbro to hammer thick steel plate with you all shift, and Lollino to press fire bricks of kaolin and bauxite and set them to dry, their first jobs. With your structural intuition forge and rivet the shell of a steel pressure digester, a round vessel a meter tall with a domed bottom and a neck thirty centimeters wide. Then fill it with water, caulk every seam watertight, and tell Varrik aloud how it holds."
   ]
  },
  "note": "Pre-dawn (prima casella) e Morning (seconda casella) del 28, scritti al giro delle 22:35 del 27. Al Pre-dawn dormono Arzazi, Aron, Lollino e Fabbro; Kacia sveglia per il rapporto a Nymeris. Il Morning di Baldrik usa il Volt, che riceve da Varrik al Pre-dawn: se il passaggio non riesce si corregge al giro delle 02:35. Ventidue caselle scritte e rilette dal server verso le 22:45 di Dublino, impronte uguali al piano.",
@@ -119,6 +119,23 @@
     "Varrik": "Through the speaking tube tell Aron to do the maintenance of the mechanical rifling bench on the upper forge terrace, his first job, and to tell you aloud when it is done. Then at your workbench make a hardened form tool and a stop for the motorized lathe that cut a tungsten steel penetrator to its finished shape in one pass, and prove them on a tungsten steel bar until a penetrator passes Iris's go and no go gauges. At the end tell Durin aloud how the form tool cuts."
    },
    "verifica": "seconda casella riletta dal server alle 01:28 di Dublino: 493 caratteri, impronta 2129301769; prima casella intatta"
+  },
+  {
+   "ora": "2026-12-28T03:55Z",
+   "chi": [
+    "Julia",
+    "Varrik",
+    "Durin",
+    "Nymeris"
+   ],
+   "perche": "Morning. Davide, 03:46: «libera quelli che stanno producendo i sabot e gli altri componenti (tranne la polvere)»; 03:44: «vanno implementate le cose che mancano per la lega». Julia dalle cartucce alla cella della soda, Durin e Varrik dai penetratori al recipiente a pressione, Nymeris senza gli inneschi. Lollino e Fabbro passano a Durin.",
+   "prima": {
+    "Julia": "At the loading bench on the upper forge terrace have Lollino seat a dry copper primer in each brass case beside you all shift, his first job. Assemble the first lot of masterwork armor piercing 14.50 mm cartridges, each with its fixed measure of black powder and a tungsten steel penetrator in its sabot, crimped in the die and checked in Iris's gauges, as many as you can. At the end lay them in a padded box and tell Iris aloud how many finished cartridges it holds.",
+    "Varrik": "Through the speaking tube tell Aron to service the motorized drill press, the motorized crank press and the screw press on the upper forge terrace, his first job, and to tell you aloud at the end which he serviced. Then at your workbench make a hardened form tool and a stop for the motorized lathe that cut a tungsten steel penetrator to shape in one pass, and prove them on a tungsten steel bar until one passes Iris's go and no go gauges. At the end tell Durin aloud how the form tool cuts.",
+    "Durin": "At the electric arc forges on the upper forge terrace tell Fabbro to heat and hammer tungsten steel bar with you all shift, his first job. With your structural intuition forge from it straight round blanks for Iris's sub caliber penetrators, all alike and close to finished size, as many as you can, and lay them to cool beside the motorized lathe. At the end tell Varrik aloud how many penetrator blanks lie ready.",
+    "Nymeris": "In the chemistry laboratory tell Arzazi to make another lot of black powder from the ground saltpeter in the magazine vault as Julia taught him, his first job, and spread it to dry in the warm rock niche. Then press your damp priming compound into Iris's 64 brass primer cups, seat their anvils and set them to dry in the warm rock niche. Then refine the three sacks of white saltpeter crust, as much as you can, and tell Kacia Binva aloud how many pounds you refined."
+   },
+   "verifica": "quattro caselle rilette dal server, testo identico al piano; nessuna seconda casella"
   }
  ],
  "in_breve": {
@@ -136,11 +153,11 @@
   ],
   "Julia": [
    "Porta su gli inneschi di rame asciutti e avvia il forno coi vasi, poi dorme.",
-   "Monta le prime cartucce armor piercing con Lollino."
+   "Costruisce il catodo e avvia la cella della soda caustica."
   ],
   "Varrik": [
    "Ammira il Volt con Baldrik e glielo consegna, poi dorme.",
-   "Manda Aron a fare il service a drill press, crank press e screw press; fa l'utensile sagomato per i penetratori."
+   "Manda Aron al service di tre macchine, poi fa il coperchio del recipiente a pressione."
   ],
   "Aeryth": [
    "Porta due vasi di polvere dal magazine vault al banco di caricamento, poi dorme.",
@@ -152,7 +169,7 @@
   ],
   "Nymeris": [
    "Sente il rapporto di Kacia sulle scorte, la manda a letto e dorme.",
-   "Arzazi fa altra polvere; lei carica le 64 coppette d'ottone e raffina il salnitro."
+   "Polvere con Arzazi, raffina il salnitro e conta le giare d'acido."
   ],
   "Gromm": [
    "Riporta a casa Drogath e l'ultimo carico di ferro, poi dorme.",
@@ -164,7 +181,7 @@
   ],
   "Durin": [
    "Prepara le due barre alla perforatrice e l'acciaio al tungsteno, poi dorme.",
-   "Forgia con Fabbro i grezzi dei penetratori."
+   "Con Fabbro forgia il recipiente a pressione; Lollino fa i mattoni refrattari."
   ]
  }
 }
