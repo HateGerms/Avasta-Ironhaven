@@ -156,8 +156,10 @@ function avvia() {
     const n = Date.now(), min = Math.ceil((T - n) / 6e4), h = Math.floor(min / 60), r = min % 60, tardi = n - G >= 40 * 6e4;
     $('tra').textContent = n < T ? `fra ${[h ? `${h} h` : '', r || !h ? `${r} min` : ''].filter(Boolean).join(' ')}`
       : n < G ? 'in calcolo sul sito' : tardi ? 'giro in ritardo' : `giro in corso fino alle ${orologio(new Date(+G + 40 * 6e4))}`;
-    $('avviso').textContent = tardi ? `Il giro delle ${orologio(G)} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat.` : '';
-    $('avviso').hidden = !tardi;
+    const senzaRete = navigator.onLine === false;
+    $('avviso').textContent = senzaRete ? 'Senza rete: questo è l\'ultimo resoconto letto.'
+      : tardi ? `Il giro delle ${orologio(G)} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat.` : '';
+    $('avviso').hidden = !tardi && !senzaRete;
   };
   dico(); setInterval(dico, 3e4);
 
@@ -223,6 +225,10 @@ function avvia() {
   };
   document.addEventListener('visibilitychange', fresca);
   setInterval(() => { if (Date.now() >= new Date(D.prossimo.giro)) fresca(); }, 12e4);
+
+  // Installata come app: sw.js tiene da parte l'ultimo resoconto, per quando non c'è rete.
+  navigator.serviceWorker?.register('sw.js').catch(() => {});
+  addEventListener('online', () => { dico(); ultima = 0; fresca(); }); addEventListener('offline', dico);
 }
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---

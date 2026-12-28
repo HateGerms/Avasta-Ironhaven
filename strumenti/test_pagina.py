@@ -110,6 +110,20 @@ class Pagina(unittest.TestCase):
             self.assertIn(f'id="{i}"', h, f"pagina.js cerca #{i}, che in index.html non c'è")
         self.assertIn("Atlas oggi", P.unica(P.foglio(P.dati())))
 
+    def test_la_pagina_si_installa_come_app(self):
+        h = (P.PAGINA / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<link rel="manifest" href="manifest.webmanifest">', h)
+        m = json.loads((P.PAGINA / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertEqual((m["name"], m["display"], m["start_url"], m["scope"]), ("Atlas oggi", "standalone", "./", "./"))
+        self.assertEqual(sorted(i["sizes"] for i in m["icons"]), ["192x192", "512x512", "512x512"])
+        for i in m["icons"]:
+            self.assertTrue((P.PAGINA / i["src"]).is_file(), i["src"])
+        self.assertTrue((P.PAGINA / "sw.js").is_file())
+        self.assertIn("serviceWorker?.register('sw.js')", (P.PAGINA / "pagina.js").read_text(encoding="utf-8"))
+        unica = P.unica(P.foglio(P.dati()))
+        self.assertNotIn("manifest.webmanifest", unica)
+        self.assertNotIn("icona-192.png", unica)
+
     def test_dopo_la_midnight_arrivano_due_turni(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
         f = P.foglio(d)

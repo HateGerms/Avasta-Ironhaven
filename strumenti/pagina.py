@@ -366,6 +366,7 @@ def unica(f):
     h = (PAGINA / "index.html").read_text(encoding="utf-8")
     foglio_stile, programma = '<link rel="stylesheet" href="pagina.css">', '<script type="module" src="pagina.js"></script>'
     assert h.count(foglio_stile) == 1 and h.count(programma) == 1, "index.html non ha più le righe di pagina.css e pagina.js"
+    h = "".join(r for r in h.splitlines(keepends=True) if not re.search(r'rel="(manifest|icon|apple-touch-icon)"', r))  # il file unico non ha altri file accanto
     h = h.replace(foglio_stile, "<style>\n" + (PAGINA / "pagina.css").read_text(encoding="utf-8") + "</style>")
     return h.replace(programma, '<script type="application/json" id="dati">' + json.dumps(f, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
                      '<script type="module">\n' + (PAGINA / "pagina.js").read_text(encoding="utf-8") + "</script>")
