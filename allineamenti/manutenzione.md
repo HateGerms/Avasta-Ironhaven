@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [28/12/26 · 14](../registri/2026-12-28_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [28/12/26 · 18](../registri/2026-12-28_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **12 postazioni** · 31 macchinari registrati. 21 in rotazione, 10 con vincoli. Macchinari verificati da Aron con riscontro documentato · **14**.
 
@@ -22,7 +22,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · Stamp mill (fuori casa) · ultima menzione ignota; Magma power plant (fuori casa) · 23/11; Eastern brick kiln (fuori casa) · 22/12; Great Magma Furnace (fuori casa) · 27/12; Storta di ferro del carbone (fuori casa) · 28/12
 - **Scadono domani, 29/12** · nessuna
-- **Poi** · Cooling beds · 31/12; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Mechanical rifling bench · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Great power plant (fuori casa) · 02/01; Forno da ceramica elettrico · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Tornio a vite madre · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01
+- **Poi** · Cooling beds · 31/12; Big arc furnace · 01/01; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Great power plant (fuori casa) · 02/01; Forno da ceramica elettrico · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Mechanical rifling bench · 02/01; Tornio a vite madre · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01
 
 **Proposta per Aron** · Pendio est · Stamp mill, Eastern brick kiln, Great Magma Furnace. Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte. Sono fuori casa: Aron ci va da solo, senza scorta.
 
@@ -106,7 +106,7 @@ Fonderia
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [27/12/26 · 22](../registri/2026-12-27_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 01/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [28/12/26 · 14](../registri/2026-12-28_14.md) | [28/12/26 · 14](../registri/2026-12-28_14.md) | 02/01/27 | Affiancato | Aron all'Afternoon del 28: service fatto; aggiunge «noting the cracked seals» senza dire di quale delle tre macchine, da verificare |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [28/12/26 · 10](../registri/2026-12-28_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 02/01/27 | Affiancato | Accesa e rovente al Noon del 28 coi sedici vasi dentro; Vera la spegne e la lascia raffreddare chiusa |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [28/12/26 · 18](../registri/2026-12-28_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 02/01/27 | Affiancato | Evening del 28: fredda dopo quattro ore spenta, Vera scarica i sedici vasi cotti coi coperchi; Lollino ci carica i suoi diciotto mattoni refrattari più asciutti e la richiude per la cottura |
 
 ### Sollevamento sulla terrazza
 
@@ -137,9 +137,9 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Pompa del vuoto](../fonti/05.md#L82) · vuoto | ? | — | Vincolo | Sospeso | Tenuta da verificare |
-| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [28/12/26 · 14](../registri/2026-12-28_14.md) | — | 02/01/27 | Verifica | Iris all'Afternoon del 28: prima canna da 95 cm forata a 14,50 mm e provata col calibro a tampone; la seconda forata a metà, ancora nelle staffe |
+| [Deep hole barrel boring rig](../fonti/05.md#L77) · perforatrice | [28/12/26 · 18](../registri/2026-12-28_18.md) | — | 02/01/27 | Verifica | Iris all'Evening del 28: seconda canna forata da parte a parte col motore 8 e provata col calibro a tampone; due canne da 95 cm forate a 14,50 mm |
 | [Lathe bed boring machine](../fonti/05.md#L81) · boring | [27/12/26 · 22](../registri/2026-12-27_22.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 01/01/27 | Specialista | Spazzolato e oliato |
-| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [27/12/26 · 22](../registri/2026-12-27_22.md) | — | 01/01/27 | Specialista | Rimesso dov'era da Ratiba il 27 dicembre (Davide, 21:17) |
+| [Mechanical rifling bench](../fonti/05.md#L81) · rifling | [28/12/26 · 18](../registri/2026-12-28_18.md) | — | 02/01/27 | Specialista | Iris all'Evening del 28: fresa a uncino, guida a spirale di legno e indice a quadrante; prima canna rigata da un capo all'altro. Il narratore lo chiama «the anchored mechanical rifling bench» |
 
 ### Fonderia del pendio est
 
