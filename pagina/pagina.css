@@ -1,124 +1,171 @@
-/* Atlas oggi: un resoconto sobrio, senza immagini. Due aspetti con le stesse regole: notte (blu e oro) e pergamena.
-   Oro ciò che è riuscito o fatto, brace ciò che è in parte o in corso, rosso ciò che non è riuscito o tocca a Davide. */
-:root{color-scheme:dark;--fondo:#0b1118;--alone:#1b2a3d;--carta:#121b26;--scelto:#3b230f;--testo:#b9c4cc;--forte:#f5e6ca;--oro:#eab56d;--oro-a:#fff3cf;--oro-b:#efbe78;--oro-c:#c28a44;
---rame:#8a6638;--filo:#2e2a23;--brace:#ff9a3d;--rosso:#ff8d82;--sigillo:#711c1a;--su-sigillo:#ffe9c4;
---inciso:Cinzel,'Trajan Pro',Georgia,serif;--libro:Alegreya,Georgia,serif;--mano:'Alegreya Sans',system-ui,-apple-system,sans-serif}
-[data-aspetto=pergamena]{color-scheme:light;--fondo:#eadfc5;--alone:#f8f1df;--carta:#f5ecd7;--scelto:#f1d9a6;--testo:#51463a;--forte:#1e170f;--oro:#8a5a1c;--oro-a:#a26c22;--oro-b:#7d5017;--oro-c:#55330b;
---rame:#a98552;--filo:#d6c6a3;--brace:#b9480a;--rosso:#a3211c;--sigillo:#7d1f1b;--su-sigillo:#fff1d6}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:62px}
-body{margin:0 auto;max-width:600px;padding:0 max(16px,4vw) 40px;background:var(--fondo) radial-gradient(130% 620px at 50% 0,var(--alone),var(--fondo) 72%) no-repeat;color:var(--testo);font:400 17.5px/1.42 var(--mano);overflow-x:clip}
-html{background:var(--fondo)}
-h1,h2,h3,h4,p,ul,ol{margin:0}ul,ol{list-style:none;padding:0}
-button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:#d9943a33;touch-action:manipulation}summary{cursor:pointer;-webkit-tap-highlight-color:#d9943a33}
-:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
-strong{color:var(--forte);font-weight:700}
-.oro{background:linear-gradient(var(--oro-a) 10%,var(--oro-b) 50%,var(--oro-c) 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.solo-voce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Atlas oggi. Lo stile è quello della prova di ChatGPT che Davide ha scelto il 28 dicembre 2026: chiaro e sobrio,
+   testata blu notte, verde mare per ciò che è riuscito o fatto, ambra per ciò che è in parte o in corso, rosso per
+   ciò che non è riuscito. Col telefono in modalità scura diventa scura da sola. */
+:root{
+ --bg:#f4f4ef;--sheet:#fffffd;--ink:#132e36;--text:#344952;--sub:#556972;--faint:#e5e9e6;--line:#d6dedb;
+ --sea:#126b5c;--tea:#deeee7;--dot:#268673;--gold:#ffce85;--amber:#9a520a;--part:#dc8b37;--butter:#fff0d9;
+ --nav:#102a34;--blue:#27607f;--ice:#e3eff4;--red:#a03c32;--rose:#ffe8e5;--off:#dce1df;--pieno:#126b5c;--su-pieno:#fffffd;
+ --pad:clamp(14px,4.7vw,24px);--serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+ font:100%/1.45 var(--sans);color:var(--ink);background:var(--bg);font-synthesis:none;
+ -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:62px;
+}
+@media(prefers-color-scheme:dark){
+ :root{--bg:#0d1920;--sheet:#15262f;--ink:#f1f1e9;--text:#d5e0e5;--sub:#a6bbc4;--faint:#273d45;--line:#344951;
+ --sea:#88dbc3;--tea:#193e39;--dot:#67c9b0;--amber:#ffd198;--part:#f6b366;--butter:#463529;--blue:#98cbe5;
+ --ice:#1c3c4c;--red:#ffaba2;--rose:#42282a;--off:#40545c;--pieno:#88dbc3;--su-pieno:#0d1920}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body,h1,h2,h3,h4,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+body{overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
+button,a,summary{touch-action:manipulation}
+button,summary{cursor:pointer}
+button{color:inherit;background:none;border:0;text-align:left;padding:0;font:inherit;width:100%}
+button:active,summary:active{opacity:.68}
+:focus-visible{outline:3px solid var(--part);outline-offset:-3px;border-radius:6px}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+a{color:inherit}ul{list-style:none}
+strong{font-weight:650;color:var(--ink)}
+.wrap{width:min(100%,620px);margin-inline:auto}
 
-/* la riga della prova */
-.prova{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;margin:10px 0 0;padding:8px;border:1px dashed var(--rame);font-size:14px}
-.prova div{display:flex}.prova button{border:1px solid var(--rame);background:none;padding:5px 10px;margin-left:-1px}
-.prova button[aria-pressed=true]{background:var(--scelto);color:var(--forte);font-weight:700}
+/* testata e parti */
+.top,.navigation{background:var(--nav);color:#faf8ed}
+.mast{display:flex;align-items:center;justify-content:space-between;padding:21px var(--pad) 17px;gap:12px}
+h1{display:flex;align-items:center;gap:10px;font:normal clamp(1.9rem,8vw,2.38rem)/1.07 var(--serif);letter-spacing:-.05em;white-space:nowrap}
+h1 em{font-weight:400;color:var(--gold)}
+.star{width:34px;height:34px;flex:none;color:var(--gold)}
+.dateline{text-align:right;font-size:.81rem;font-weight:600;line-height:1.55;font-variant-numeric:tabular-nums}
+.dateline small{font-weight:400;display:block;color:#b8cbd0;font-size:.73rem;line-height:1.3}
+.navigation{position:sticky;z-index:5;top:0;box-shadow:0 2px 6px #1129310a}
+.nav{display:grid;grid-template-columns:.8fr .9fr 1.3fr 1.15fr .95fr;border-top:1px solid #ffffff20}
+.nav a{text-align:center;text-decoration:none;padding:13px 0 12px;min-height:47px;font-size:.875rem;line-height:1.45;font-weight:550;position:relative;color:#c1d1d6}
+.nav a[aria-current]{color:var(--gold)}
+.nav a[aria-current]::after{content:"";position:absolute;inset:auto 12% 0;height:3px;background:var(--gold);border-radius:3px 3px 0 0}
+main.wrap{padding:0 var(--pad)}
+section{padding-top:27px}
+section+section{padding-top:32px}
+.title,.line,.rowtop,.sumline,.project-title,.sheet-line,.step-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.title{align-items:baseline;margin:0 0 13px;flex-wrap:wrap;row-gap:5px}
+h2{font:normal clamp(1.58rem,6.45vw,1.85rem)/1.12 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+.title>span,.quiet{font-size:.79rem;color:var(--sub)}
+.nums,.clock,.pill,.val{font-variant-numeric:tabular-nums}
+.nums{display:flex;align-items:center;gap:9px 16px;flex-wrap:wrap;margin:0 0 15px;font-size:.84rem;color:var(--text);line-height:1.2}
+.nums span,.key span{display:inline-flex;align-items:center;gap:5px}
+.nums b{font-size:1.04rem;letter-spacing:-.025em;color:var(--ink)}
+.nums i,.key i{width:8px;height:8px;display:inline-block;border-radius:50%;background:var(--dot);flex:none}
+.nums .parte i,.key .adesso i{background:var(--part)}
+.nums .no i{background:var(--red)}
+.nums .zero i,.key .manca i{background:var(--off)}
+.notice{font-size:.86rem;background:var(--butter);color:var(--amber);padding:11px 13px;border-radius:10px;margin-top:14px}
+.notice b{display:block;font-size:.7rem;letter-spacing:.11em;text-transform:uppercase}.notice li+li{margin-top:6px}
 
-/* testata */
-.testata{text-align:center;padding:22px 0 16px}
-.insegna{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;font:600 13px/1 var(--inciso);letter-spacing:.3em;text-transform:uppercase;color:var(--oro)}
-.insegna::before,.insegna::after{content:'';height:1px;background:linear-gradient(90deg,#0000,var(--rame))}.insegna::after{transform:scaleX(-1)}
-.ora{margin-top:14px;font:italic 500 20px/1.25 var(--libro);color:var(--forte);text-wrap:balance}
-.ora .oro{font:700 27px/1.1 var(--inciso);letter-spacing:.02em;margin-right:4px}
-.salute{margin-top:4px;font-size:16px}
-.avvisi{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
-.avvisi button{border:1px solid var(--oro);background:var(--sigillo);color:var(--su-sigillo);font-weight:700;padding:9px 16px;border-radius:3px}
+/* riquadri e righe */
+.panel{background:var(--sheet);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 2px 3px #162b3503}
+.panel>*+*{border-top:1px solid var(--faint)}
+.turn,.forecast,.project>summary,.more>summary{padding:15px 16px}
+.turn{display:block}
+.turn.fresh{background:linear-gradient(95deg,var(--tea),var(--sheet) 115%)}
+.rowtop{gap:7px;line-height:1.25}
+.clock{font-size:.78rem;color:var(--sub);font-weight:550;margin-right:2px;letter-spacing:.015em}
+.fresh .clock{color:var(--sea)}
+.phase{font-size:1rem;font-weight:700;letter-spacing:-.02em}
+.status{margin-left:auto;display:flex;align-items:center;gap:8px}
+.seg{display:flex;gap:2px;width:68px;height:12px}
+.seg i{display:block;background:var(--dot);border-radius:2px;flex:1}
+.seg .parte,.seg .adesso{background:var(--part)}
+.seg .no{background:var(--red)}
+.seg .manca,.seg .fermo{background:var(--off)}
+.val{font-size:.91rem;font-weight:700;white-space:nowrap}
+.val span{font-weight:400;color:var(--sub);font-size:.82rem}
+.arrow{width:8px;height:8px;border-top:1.65px solid currentColor;border-right:1.65px solid currentColor;transform:rotate(45deg);display:inline-block;color:var(--sub);flex-shrink:0;margin:0 3px}
+summary .arrow{transform:rotate(135deg);margin:0 3px 4px 8px}
+details[open]>summary .arrow{transform:rotate(-45deg);margin-bottom:-4px}
+.brief,.forecast p,.project p,.sheet p,.schedule p{font-size:.915rem;line-height:1.43;color:var(--text);margin-top:7px}
+.brief{display:block;line-height:1.37}
+.pending{display:flex;gap:9px 15px;align-items:center;justify-content:space-between;padding:12px 2px 0;color:var(--sub);font-size:.8rem;flex-wrap:wrap}
+.pending a{font-weight:600;color:var(--sea);text-decoration:none;padding:12px 0;margin:-12px 0}
+.pending .list{display:flex;gap:14px;flex-wrap:wrap}
+.eyebrow{display:block;text-transform:uppercase;letter-spacing:.11em;font-size:.7rem;font-weight:700;color:var(--sub);line-height:1.45}
+.pill{display:inline-flex;align-items:center;gap:5px;font-weight:650;font-size:.74rem;line-height:1.35;padding:4px 9px;border-radius:20px;color:var(--sea);background:var(--tea);white-space:nowrap}
+.pill.warn,.pill.parte{color:var(--amber);background:var(--butter)}
+.pill.no{color:var(--red);background:var(--rose)}
+.pill.future{color:var(--blue);background:var(--ice)}
+.forecast .rowtop{justify-content:flex-start;flex-wrap:wrap}
+.forecast .rowtop .pill{margin-left:auto}
+.forecast ul{padding-top:4px}
+.forecast li{color:var(--text);padding:6px 0 0 15px;font-size:.915rem;position:relative}
+.forecast li::before{content:"";position:absolute;top:15px;left:0;width:5px;height:5px;background:var(--dot);border-radius:50%}
+.forecast li b,.step b{color:var(--ink);font-weight:650}
+.acts{display:flex;flex-wrap:wrap;gap:0 22px;margin:4px 0 -11px}
+.inline-act{width:auto;font-size:.87rem;font-weight:650;display:flex;align-items:center;gap:6px;color:var(--sea);min-height:44px}
+.inline-act .arrow{color:inherit;width:7px;height:7px}
+.more summary,.project summary{min-height:52px;font-weight:600;font-size:.91rem}
+.sumline{gap:6px}
+.sumline .quiet{margin-left:auto;font-weight:500}
+.foldbody{padding:0 15px 9px}
+.foldbody>*{border-top:1px solid var(--faint);padding:12px 0}
+.schedule h4,.past b{font-size:.855rem;color:var(--sea)}
+.schedule p,.past p{color:var(--text);font-size:.89rem;margin-top:3px}
+.schedule .line{justify-content:space-between}
+.past{display:block}
+.past .line{justify-content:flex-start;gap:6px}
+.past .line .arrow{margin-left:auto}
 
-/* le parti del resoconto */
-.sezioni{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;margin:0 calc(-1*max(16px,4vw));padding:0 max(12px,3vw);background:var(--fondo);border-block:1px solid var(--filo)}
-.sezioni button{border:0;border-bottom:2px solid #0000;background:none;padding:13px 4px 11px;font-weight:700;font-size:15.5px;color:var(--testo)}
-.sezioni button[aria-current=true]{color:var(--forte);border-color:var(--oro)}
-main>section{padding-top:30px}#turni{padding-top:4px}
-[data-forma=schede] main>section:not(.qui,.sempre){display:none}
-h2{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;font:600 22px/1.15 var(--inciso);letter-spacing:.03em;text-align:center}
-h2::before,h2::after{content:'';height:1px;background:linear-gradient(90deg,#0000,var(--rame))}h2::after{transform:scaleX(-1)}
-.sotto{font:italic 400 17px/1.35 var(--libro);text-align:center;text-wrap:balance;margin-top:6px}
-h4{font:700 13px/1.2 var(--mano);letter-spacing:.14em;text-transform:uppercase;color:var(--oro);margin:24px 0 4px}
-
-/* i sei turni */
-.turni{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:18px}
-.turni button{border:1px solid var(--rame);border-radius:3px;background:var(--carta);padding:8px 0 8px 8px;min-height:54px;display:grid;grid-template-columns:27px 1fr;column-gap:6px;align-items:center;text-align:left;font:500 clamp(14px,4vw,15.5px)/1.15 var(--mano);color:var(--forte);white-space:nowrap}
-.turni b{grid-row:span 2;font:700 22px/1 var(--inciso);color:var(--oro);text-align:center}
-.turni i{font-style:normal;font-weight:400;font-size:14.5px;color:var(--testo)}
-.turni .arriva b,.turni .arriva i{color:var(--brace)}
-.turni [aria-selected=true]{background:var(--scelto);border-color:var(--oro);box-shadow:0 0 0 1px var(--oro)}
-
-/* il resoconto di un turno */
-.rapporto{margin-top:22px}
-.giorno{font:700 13px/1.2 var(--mano);letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
-.rapporto h3{font:700 36px/1.05 var(--inciso);margin-top:2px}
-.conto{font:italic 500 19px/1.3 var(--libro);color:var(--forte);margin-top:4px}
-.punti{display:flex;gap:9px;margin:12px 0 0 4px}
-.segno{display:inline-block;flex:none;width:11px;height:11px;border:1.7px solid var(--oro);transform:rotate(45deg);background:var(--oro)}
-.segno.parte{border-color:var(--brace);background:linear-gradient(135deg,var(--brace) 50%,#0000 50%)}.segno.no{background:none;border-color:var(--rosso)}
-.sapere{margin-top:18px;padding:12px 14px;border-left:3px solid var(--brace);background:var(--carta)}
-.sapere h4{margin:0 0 4px;color:var(--brace)}.sapere li{font:400 18px/1.4 var(--libro);color:var(--forte)}.sapere li+li{margin-top:6px}
-.bollo{color:var(--brace);font-weight:700;margin-right:4px}.no .bollo{color:var(--rosso)}
-
-/* righe che si aprono */
-.voce{border-bottom:1px solid var(--filo)}
-.voce>summary{list-style:none;display:grid;grid-template-columns:22px 1fr 14px;gap:8px;align-items:baseline;padding:11px 0;min-height:44px}
-.voce>summary::-webkit-details-marker{display:none}
-.voce>summary::after{content:'+';color:var(--oro);font:400 21px/1 var(--mano);text-align:right}
-.voce[open]>summary::after{content:'\2212'}
-.voce>summary>b{font:600 19px/1 var(--inciso);color:var(--oro);text-align:center}
-.voce>div{padding:0 0 14px 30px;overflow-wrap:anywhere;font:400 18px/1.42 var(--libro);color:var(--forte)}
-.voce>div p+p{margin-top:8px}
-.voce.largo>summary{grid-template-columns:1fr 14px}.voce.largo>div{padding-left:0}
-.voce [lang=en]{font-style:italic;color:var(--testo)}
-.nome{font:600 17.5px/1.1 var(--inciso);color:var(--forte);margin-right:5px}
-[data-aspetto=notte] .nome{color:#ffe6b4}
-.numeri{display:block;color:var(--forte);margin-top:1px}.numeri::before{content:'\2192\00a0';color:var(--oro)}
-.etichetta{display:block;font:700 12.5px/1.3 var(--mano);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin-top:10px}
-.nota{font-size:15.5px;margin-top:10px;text-align:center}
-.righe li{padding:9px 0;border-bottom:1px solid var(--filo)}
-.altre{display:block;margin:12px auto 0;border:1px solid var(--rame);border-radius:3px;background:none;color:var(--oro);font-weight:700;padding:9px 16px}
-
-/* le attese */
-.titolo{font:700 18px/1.25 var(--mano);color:var(--forte);display:block}
-.attesa>summary span span{display:block;margin-top:2px}.attesa[open]>summary span span:last-child{display:none}
-
-/* la scala tecnologica */
-.meta{margin-top:26px;padding:16px 16px 6px;border:1px solid var(--rame);border-radius:3px;background:var(--carta);box-shadow:inset 0 0 0 3px var(--carta),inset 0 0 0 4px var(--filo)}
-.meta h3{font:700 23px/1.12 var(--inciso)}
-.lingotti{display:flex;gap:3px;margin:10px 0 4px}
-.lingotti i{flex:1;height:9px;background:var(--oro)}
-.lingotti .adesso{background:var(--brace)}.lingotti .manca,.lingotti .fermo{background:none;box-shadow:inset 0 0 0 1.5px var(--rame)}
-.gradini{margin:12px 0 0 5px;border-left:2px solid var(--rame)}
-.gradini>li{position:relative;padding-left:18px}
-.gradini>li::before{content:'';position:absolute;left:-7.5px;top:17px;width:11px;height:11px;transform:rotate(45deg);border:1.7px solid var(--rame);background:var(--carta)}
-.gradini>.fatto::before{background:var(--oro);border-color:var(--oro)}
-.gradini>.adesso::before{background:var(--brace);border-color:var(--brace);box-shadow:0 0 9px var(--brace)}
-.gradini .voce>summary{grid-template-columns:1fr 14px}.gradini .voce>div{padding-left:0}.gradini>li:last-child .voce{border-bottom:0}
-.quando{font:700 12.5px/1.3 var(--mano);letter-spacing:.1em;text-transform:uppercase;color:var(--oro);display:block}
-.adesso .quando{color:var(--brace)}
-.passo{font:700 18px/1.25 var(--mano);color:var(--forte);display:block}
-.fatti li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;font:400 17px/1.3 var(--mano);color:var(--testo)}.fatti i{flex:none;font-style:normal;white-space:nowrap;color:var(--oro);font-size:14.5px}
-.gruppo{margin-top:10px}.gruppo>summary{grid-template-columns:1fr 14px;font:600 18px/1.2 var(--inciso);color:var(--oro)}.gruppo>div{padding-left:0}
-
-/* le macchine */
-.macchine li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--filo);align-items:baseline}
-.macchine b{color:var(--forte);font-weight:500}.macchine i{font-style:normal;font-size:15.5px;text-align:right}
-.macchine .assente i,.macchine .scaduta i{color:var(--rosso)}.macchine .domani i,.macchine .fuori i{color:var(--brace)}
-.macchine em{grid-column:1/-1;font-style:normal;font-size:15.5px}
-.verso{border:1px solid var(--oro);border-radius:3px;background:var(--sigillo);color:var(--su-sigillo);font-weight:700;font-size:14.5px;padding:4px 10px;margin-top:4px}
+/* scala tecnologica */
+.key{display:flex;gap:7px 18px;font-size:.81rem;color:var(--text);margin:0 0 13px;flex-wrap:wrap}
+.project-title h3{margin-right:auto;font-size:1rem;letter-spacing:-.015em;line-height:1.25}
+.project summary p{font-weight:400}
+.project .seg{width:100%;height:6px;gap:3px;margin:12px 0 0}
+.steps{padding:0 17px 17px 16px}
+.step-group{padding-top:12px;border-top:1px solid var(--faint)}
+.step-group+.step-group{margin-top:11px}
+.step-group .eyebrow{color:var(--sea);margin-bottom:5px}
+.step-group.adesso .eyebrow{color:var(--amber)}
+.step-group.manca .eyebrow,.step-group.fermo .eyebrow{color:var(--sub)}
+.step{display:block;position:relative;padding:6px 0 6px 20px;font-size:.89rem}
+.step::before{content:"";width:8px;height:8px;position:absolute;top:.82rem;left:1px;z-index:1;border-radius:50%;background:var(--dot)}
+.step:not(:last-child)::after{content:"";position:absolute;left:4px;width:2px;top:1.15rem;bottom:-.84rem;background:var(--faint)}
+.adesso .step::before{background:var(--part)}.manca .step::before,.fermo .step::before{background:var(--off)}
+.step-head{flex-wrap:wrap;gap:3px 12px;align-items:baseline}
+.step .when{font-size:.78rem;font-weight:550;color:var(--sub);font-variant-numeric:tabular-nums}
+.adesso .step .when{color:var(--amber)}
+.step p{font-size:.875rem;line-height:1.38;margin-top:2px}
 
 /* per Ratiba */
-.posta{margin-top:18px;padding:16px;border:1px solid var(--rame);border-radius:3px;background:var(--carta);box-shadow:inset 0 0 0 3px var(--carta),inset 0 0 0 4px var(--filo)}
-.posta h4:first-child{margin-top:0}
-.domanda{font:400 18.5px/1.42 var(--libro);color:var(--forte)}
-.copia{display:block;width:100%;border:1px solid var(--oro);border-radius:3px;background:var(--sigillo);color:var(--su-sigillo);font:600 17px/1.2 var(--inciso);padding:15px 14px;margin:14px 0 2px}
-.posta textarea{width:100%;height:11em;background:var(--fondo);color:var(--forte);border:1px solid var(--rame);padding:12px;font:italic 400 17px/1.45 var(--libro)}
-.casi li{display:grid;grid-template-columns:11px 1fr;gap:11px;align-items:baseline;padding:4px 0 4px 2px;color:var(--forte)}
-.casi li::before{content:'';width:9px;height:9px;transform:rotate(45deg);border:1.5px solid var(--rame)}
-.casi .fatto::before{background:var(--oro);border-color:var(--oro)}.casi .mandato::before{background:linear-gradient(135deg,var(--oro) 50%,#0000 50%);border-color:var(--oro)}
+.copy{display:block;width:100%;text-align:center;background:var(--pieno);color:var(--su-pieno);font-weight:650;font-size:.95rem;padding:14px;border-radius:12px;margin-top:13px}
+.msg{width:100%;height:13em;margin:0;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);padding:11px;font:.86rem/1.45 var(--sans)}
 
-footer{padding-top:34px;text-align:center;font:italic 400 15.5px/1.4 var(--libro)}
+footer{padding:20px 2px 28px;text-align:center;color:var(--sub);font-size:.775rem}
+footer p+p{margin-top:4px}
+
+/* il foglio che sale dal basso coi dettagli */
+dialog{border:none;background:var(--sheet);color:var(--ink);width:min(100%,580px);max-width:100%;max-height:92vh;max-height:92dvh;border-radius:21px 21px 0 0;margin:auto auto 0;padding:0;overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#03141997}
+html:has(dialog[open]){overflow:hidden}
+.sheet-h{position:sticky;top:0;background:var(--sheet);padding:14px var(--pad);border-bottom:1px solid var(--line);z-index:2}
+.sheet-h h2{margin-top:3px}
+.sheet-h button{width:44px;height:44px;display:grid;place-items:center;flex:none;color:var(--ink);font-size:1.55rem;background:var(--bg);border-radius:50%;line-height:1}
+.sheet-h .eyebrow{color:var(--sea)}
+.sheet{padding:0 var(--pad) 26px}
+.person{padding:16px 0;border-top:1px solid var(--line)}
+.person:first-child{border-top:0}
+.person h3{font-size:1.04rem;letter-spacing:-.02em}
+.person h3 span{color:var(--sub);font-weight:550;font-size:.84rem;margin-right:7px;font-variant-numeric:tabular-nums}
+.person .line{margin-bottom:8px}
+.person dl{display:grid;grid-template-columns:max-content 1fr;gap:7px 11px;font-size:.91rem;line-height:1.45}
+.person dt{color:var(--sub);font-size:.76rem;line-height:1.8;font-weight:600}
+.person dd{color:var(--text)}
+.person .result{font-weight:500;color:var(--ink)}
+.person .number{font-weight:600;font-size:.84rem;color:var(--sea);display:block;margin-top:4px}
+.person .number.parte{color:var(--amber)}.person .number.no{color:var(--red)}
+.person details{margin-top:8px}.person details summary{font-size:.8rem;font-weight:600;color:var(--sea);min-height:32px;display:flex;align-items:center}
+.person details p{font-style:italic;font-size:.87rem;margin-top:2px}
+/* dove la pagina non ha uno schermo suo, il foglio si apre sotto la riga toccata */
+.sotto{border:1px solid var(--line);border-radius:14px;background:var(--sheet);margin:10px 0}
+.sotto .sheet-h{position:static;border-radius:14px 14px 0 0}
+
+@media(min-width:640px){.turn,.forecast,.project>summary,.more>summary{padding:17px 21px}.seg{width:94px}.brief,.forecast li,.forecast p,.project summary p{font-size:.965rem}dialog{border-radius:20px;margin:auto}.foldbody,.steps{padding-inline:21px}}
+@media(max-width:365px){.mast{gap:6px}.star{width:27px;height:27px}h1{gap:7px;font-size:1.78rem}.dateline{font-size:.76rem}.nav a{font-size:.8rem}.turn,.forecast,.project>summary,.more>summary{padding:13px 12px}.nums{gap:8px;font-size:.78rem}.nums b{font-size:.95rem}.nums span{gap:4px}.rowtop,.project-title{gap:5px}.status{gap:6px}.seg{width:53px;gap:1.5px}.phase{font-size:.94rem}.clock{font-size:.745rem}.pending{gap:8px;font-size:.745rem}.pending .list{gap:9px}.key{gap:8px 11px}.project-title h3{font-size:.935rem}}
+@media(max-width:315px){.seg:not(.project .seg){display:none}.mast{flex-wrap:wrap}.rowtop{flex-wrap:wrap}.nav a{font-size:.72rem}.person dl{display:block}.person dt{margin-top:4px}}
+.inline-act{text-decoration:none}.person p+dl:not(:empty){margin-top:10px}.sheet>.quiet{padding-top:14px;border-top:1px solid var(--line)}

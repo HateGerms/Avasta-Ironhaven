@@ -211,7 +211,12 @@ def dati():
     eventi = [json.loads(r) for r in leggi("allineamenti/aron.jsonl").splitlines() if r.strip()]
     lavori, coda = progetti()
     recenti = passati[-(6 - max(len(prossimi), 1)):]
-    return dict(turno=t, piano=piano, prossimi=prossimi, passati=recenti, esiti={x: esiti(x) for x in recenti}, lettura=lettura,
+    richieste = {}  # turno -> personaggio -> la riga in italiano dell'ordine che aveva
+    for f in turni_in("piani", "json")[-8:]:
+        p = json.loads(leggi(f"piani/{f}.json"))
+        for i, x in enumerate(p.get("destinazioni", [])):
+            richieste[x] = {n: v[i] for n, v in p.get("in_breve", {}).items() if i < len(v) and v[i]}
+    return dict(turno=t, piano=piano, richieste=richieste, prossimi=prossimi, passati=recenti, esiti={x: esiti(x) for x in recenti}, lettura=lettura,
                 progetti=lavori, coda=coda, aspettano=aspettano(), ratiba=ratiba(), attese=attese(),
                 beni=m.ricostruisci(elenco, eventi), oggi=m.oggi(eventi[-1]["turno"]))
 
@@ -224,17 +229,18 @@ def ordine(d, n, i):
     return (d["piano"].get("in_breve", {}).get(n) or [""] * (i + 1))[i] or "", testo
 
 
-def esito(r):
+def esito(r, richiesta=""):
     """Una riga d'esito: che cosa si era chiesto, com'è andata, il numero, e per ciò che non è riuscito la frase da sapere."""
     c, parola = ESITI.get(r["Segno"].strip(), ("parte", "da leggere"))
     racconto = pulito(r.get("Che cosa è successo", ""))
     forte = re.findall(r"\*\*(.+?)\*\*", racconto)
-    return dict(chi=r["Chi"], segno=c, parola=parola, chiesto=piano_testo(r.get("Ordine", "")), numeri=piano_testo(r.get("Numeri", "")).strip("— "),
+    chiesto = piano_testo(r.get("Ordine", ""))
+    return dict(chi=r["Chi"], segno=c, parola=parola, chiesto=chiesto, richiesta=richiesta or chiesto, numeri=piano_testo(r.get("Numeri", "")).strip("— "),
                 racconto=racconto, nota="" if c == "ok" else " ".join(forte) if forte else in_breve(piano_testo(racconto), 160))
 
 
 def momento(testo, fatto, prossimo):
-    """Il turno a cui le parole legano un passo: quando è stato fatto, oppure il primo turno previsto da adesso in poi."""
+    """Il turno a cui le parole legano un passo, e come è scritto: quando è stato fatto, oppure il primo turno previsto da adesso in poi."""
     base, visti = quando(prossimo).replace(tzinfo=None), []
     for mm in re.finditer(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del (\d{1,2})\b", testo):
         giorni = []
@@ -247,16 +253,16 @@ def momento(testo, fatto, prossimo):
         vicino = min(giorni, key=lambda x: abs(x - base))
         visti.append((f"{vicino:%Y-%m-%d}_" + next(k for k, v in FASI.items() if v == mm.group(1)), mm.group(0)))
     if fatto:
-        return visti[0][1] if visti else ""
-    return min((x for x in visti if x[0] >= prossimo), default=("", ""))[1]
+        return visti[0] if visti else ("", "")
+    return min((x for x in visti if x[0] >= prossimo), default=("", ""))
 
 
 def passo(x, prossimo):
-    """Un gradino della scala: nome, segno, quando, e in una riga che cosa si fa (per ciò che manca, da quel turno in poi)."""
-    testo, q = pulito(x["testo"]), momento(x["testo"], x["segno"] == "fatto", prossimo)
-    da = re.search(rf"(?:^|[.;]\s+){re.escape(q)}[^:.;]{{0,30}}:\s*", testo) if q and x["segno"] != "fatto" else None
-    riga = piano_testo(testo[da.end():] if da else testo)
-    return dict(nome=pulito(x["nome"]), segno=x["segno"], quando=q, corto=in_breve(riga[:1].upper() + riga[1:], 130), testo=testo)
+    """Un gradino della scala: nome, segno, il turno (quando si sa) e in una riga che cosa si fa o si è fatto."""
+    testo, (turno, q) = pulito(x["testo"]), momento(x["testo"], x["segno"] == "fatto", prossimo)
+    da = re.search(rf"(?:^|[.;]\s+){re.escape(q)}[^:.;]{{0,30}}:\s*", testo) if q else None
+    riga = piano_testo(testo[da.end():] if da and (da.start() == 0 or x["segno"] != "fatto") else testo)
+    return dict(nome=pulito(x["nome"]), segno=x["segno"], turno=turno, quando=q, corto=in_breve(riga[:1].upper() + riga[1:], 130), testo=testo)
 
 
 def macchine(d, casi):
@@ -285,7 +291,7 @@ def foglio(d):
     for n in ORDINE:
         ordini = [dict(turno=x, it=it, en=en) for x, (it, en) in ((x, ordine(d, n, i)) for i, x in d["prossimi"]) if en]
         persone.append(dict(nome=n, salute=(d["lettura"].get(n) or {}).get("salute") or "", ordini=ordini))
-    turni = [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=False, esiti=[esito(r) for r in d["esiti"][x]]) for x in d["passati"]]
+    turni = [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=False, esiti=[esito(r, d["richieste"].get(x, {}).get(r["Chi"], "")) for r in d["esiti"][x]]) for x in d["passati"]]
     turni += [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=True, esiti=[]) for _, x in d["prossimi"]]
     # le attese: che cosa è successo finora e che cosa ci si aspetta dal turno che arriva
     etichetta, aspettative = f"{fase(prossimo)} del {int(prossimo[8:10])}", []

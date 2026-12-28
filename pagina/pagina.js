@@ -1,202 +1,207 @@
 // Atlas oggi, il resoconto. La pagina è fissa: tutto ciò che cambia a ogni turno sta in dati.json, scritto da
 // strumenti/pagina.py. Qui i dati si dispongono soltanto. Nei testi di dati.json vale il **grassetto**.
 
-const $ = i => document.getElementById(i);
+const $ = id => document.getElementById(id);
 const sicuro = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-const ricco = s => sicuro(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>');
-const oro = s => `<span class="oro">${s}</span>`;
+const ricco = s => sicuro(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '$1');
 const tanti = (n, uno, molti) => `${n} ${n === 1 ? uno : molti}`;
-const voce = (davanti, sommario, dentro, classe = '') =>
-  `<details class="voce ${classe}"><summary>${davanti ? `<b>${davanti}</b>` : ''}<span>${sommario}</span></summary><div>${dentro}</div></details>`;
+const freccia = '<i class="arrow" aria-hidden="true"></i>';
+const FASI = {'02': 'Pre-dawn', '06': 'Morning', '10': 'Noon', '14': 'Afternoon', '18': 'Evening', '22': 'Midnight'};
+const ora = id => `${id.slice(-2)}:00`;
+const giorno = id => new Intl.DateTimeFormat('it-IT', {timeZone: 'UTC', day: 'numeric', month: 'short'}).format(new Date(`${id.slice(0, 10)}T12:00:00Z`));
+const quando = id => `${giorno(id)} · ${ora(id)}`;
+const pillola = (testo, tipo = '') => `<span class="pill ${tipo}">${sicuro(testo)}</span>`;
+const barra = stati => `<span class="seg" aria-hidden="true">${stati.map(v => `<i class="${v}"></i>`).join('')}</span>`;
+const conto = (n, N) => `<span class="val">${n}<span> / ${N}</span></span>`;
+const titolo = (id, nome, nota) => `<div class="title"><h2 id="${id}-titolo">${nome}</h2><span>${sicuro(nota)}</span></div>`;
+const parte = (id, dentro) => `<section id="${id}" aria-labelledby="${id}-titolo">${dentro}</section>`;
+const numeri = righe => `<div class="nums">${righe.map(([n, uno, molti, classe]) => `<span class="${n ? classe : 'zero'}"><i></i><b>${n}</b> ${n === 1 ? uno : molti}</span>`).join('')}</div>`;
+const altro = (nome, corpo, nota = '') =>
+  `<details class="more"><summary class="sumline"><span>${sicuro(nome)}</span><span class="quiet">${sicuro(nota)}</span>${freccia}</summary><div class="foldbody">${corpo}</div></details>`;
+const voce = (k, v, destra = '') => `<div class="schedule"><div class="line"><h4>${ricco(k)}</h4>${destra}</div>${v ? `<p>${ricco(v)}</p>` : ''}</div>`;
 
-let D;  // i dati del turno
+let D;             // i dati del turno
+const fogli = {};  // i dettagli che si aprono toccando: chiave -> {sopra, titolo, corpo}
+const apre = (chiave, classe, dentro) => `<button type="button" class="${classe}" aria-haspopup="dialog" data-foglio="${chiave}">${dentro}</button>`;
 
-// --- i turni: com'è andata, e che cosa arriva ---
+// --- esiti: com'è andato ogni turno ---
 
-function esito(r) {
-  const bollo = r.segno === 'ok' ? '' : `<span class="bollo">${sicuro(r.parola)}</span> `;
-  return voce(`<span class="segno ${r.segno}"></span><span class="solo-voce">${sicuro(r.parola)}</span>`,
-    `<span class="nome">${sicuro(r.chi)}</span> ${bollo}${sicuro(r.chiesto)}${r.numeri ? `<span class="numeri">${sicuro(r.numeri)}</span>` : ''}`,
-    `<p>${ricco(r.racconto)}</p>`, r.segno);
+const PAROLE = {ok: 'Riuscito', parte: 'In parte', no: 'Non riuscito'}, PESO = {no: 0, parte: 1, ok: 2};
+const quanti = (esiti, segno) => esiti.filter(e => e.segno === segno).length;
+
+function persona(e) {
+  return `<article class="person"><div class="line"><h3>${sicuro(e.chi)}</h3>${pillola(PAROLE[e.segno], e.segno === 'ok' ? '' : e.segno)}</div>` +
+    `<dl><dt>Richiesta</dt><dd>${ricco(e.richiesta)}</dd><dt>Esito</dt><dd class="result">${ricco(e.racconto)}` +
+    `${e.numeri ? `<span class="number ${e.segno}">${sicuro(e.numeri)}</span>` : ''}</dd></dl></article>`;
 }
 
-function pannello(t) {
-  if (t.arriva) {
-    const attese = t.id === D.prossimo.id ? D.attese.filter(a => a.prossimo) : [];
-    return `<div class="rapporto"><p class="giorno">In arrivo, ${sicuro(t.giorno)}</p><h3>${oro(sicuro(t.nome))}</h3><p class="conto">Si calcola alle ${t.ora}:00.</p>` +
-      (attese.length ? `<h4>Ci aspettiamo</h4><ul class="righe">${attese.map(a => `<li><strong>${ricco(a.titolo)}:</strong> ${sicuro(a.corto)}</li>`).join('')}</ul>` +
-        '<button type="button" class="altre" data-va="attese">Tutte le attese</button>' : '') +
-      '<h4>Gli ordini</h4>' + D.persone.map((p, k) => {
-        const o = p.ordini.find(x => x.turno === t.id);
-        return o ? voce(k + 1, `<span class="nome">${sicuro(p.nome)}</span> ${sicuro(o.it)}`, `<p lang="en">${sicuro(o.en)}</p>`) : '';
-      }).join('') + '<p class="nota">Per cambiarne uno dimmi il numero.</p></div>';
-  }
-  const n = q => t.esiti.filter(r => r.segno === q).length;
-  const conto = [`${tanti(n('ok'), 'riuscito', 'riusciti')} su ${t.esiti.length}`, n('parte') ? `${n('parte')} in parte` : '',
-    n('no') ? tanti(n('no'), 'non riuscito', 'non riusciti') : ''].filter(Boolean).join(', ');
-  const storti = t.esiti.filter(r => r.segno !== 'ok'), peso = {no: 0, parte: 1, ok: 2};
-  return `<div class="rapporto"><p class="giorno">${sicuro(t.giorno)}</p><h3>${oro(sicuro(t.nome))}</h3><p class="conto">${conto}.</p>` +
-    `<div class="punti" role="img" aria-label="${conto}">${t.esiti.map(r => `<span class="segno ${r.segno}"></span>`).join('')}</div>` +
-    (storti.length ? `<div class="sapere"><h4>Da sapere</h4><ul>${storti.map(r =>
-      `<li class="${r.segno}"><span class="nome">${sicuro(r.chi)}</span> <span class="bollo">${sicuro(r.parola)}</span>${ricco(r.nota)}</li>`).join('')}</ul></div>` : '') +
-    '<h4>Uno per uno</h4>' + [...t.esiti].sort((a, b) => peso[a.segno] - peso[b.segno]).map(esito).join('') + '</div>';
+function esiti() {
+  const risolti = D.turni.filter(t => !t.arriva).reverse(), tutti = risolti.flatMap(t => t.esiti), arrivo = D.turni.filter(t => t.arriva);
+  const riga = t => {
+    const ok = quanti(t.esiti, 'ok'), N = t.esiti.length, storti = t.esiti.filter(e => e.segno !== 'ok');
+    fogli[`t${t.id}`] = {sopra: `${quando(t.id)} · ${ok} su ${N} riusciti`, titolo: t.nome,
+      corpo: [...t.esiti].sort((a, b) => PESO[a.segno] - PESO[b.segno]).map(persona).join('')};
+    return apre(`t${t.id}`, `turn${t.id === D.turno.id ? ' fresh' : ''}`,
+      `<span class="rowtop"><span class="clock">${t.id.slice(0, 10) === D.turno.id.slice(0, 10) ? ora(t.id) : quando(t.id)}</span><span class="phase">${sicuro(t.nome)}</span>` +
+      `<span class="status" aria-label="${ok} riusciti su ${N}">${barra(t.esiti.map(e => e.segno).sort((a, b) => PESO[b] - PESO[a]))}${conto(ok, N)}</span>${freccia}</span>` +
+      `<span class="brief">${storti.length ? storti.map(e => `<strong>${sicuro(e.chi)}</strong> · ${ricco(e.nota)}`).join(' ') : 'Tutti gli incarichi sono riusciti.'}</span>`);
+  };
+  return parte('esiti', titolo('esiti', 'Esiti dei turni', risolti.length === 1 ? "l'ultimo turno" : `gli ultimi ${risolti.length} turni`) +
+    numeri([[quanti(tutti, 'ok'), 'riuscito', 'riusciti', ''], [quanti(tutti, 'parte'), 'in parte', 'in parte', 'parte'], [quanti(tutti, 'no'), 'non riuscito', 'non riusciti', 'no']]) +
+    `<div class="panel">${risolti.map(riga).join('')}</div>` +
+    (arrivo.length ? `<div class="pending"><span>In arrivo</span><span class="list">${arrivo.map(t => `<a href="#aspettative">${ora(t.id)} ${sicuro(t.nome)}</a>`).join('')}</span></div>` : ''));
 }
 
-// --- le attese, per scadenza ---
+// --- aspettative: che cosa arriva, che cosa viene dopo, che cosa ci aspettavamo ---
 
-function attese() {
-  const gruppi = {};
-  for (const a of D.attese) (gruppi[a.entro] ??= []).push(a);
-  const pezzo = (etichetta, testo) => testo ? `<span class="etichetta">${etichetta}</span><p>${ricco(testo)}</p>` : '';
-  return Object.entries(gruppi).map(([entro, v]) => `<h4>${sicuro(entro)}</h4>` + v.map(a =>
-    voce('', `<span class="titolo">${ricco(a.titolo)}</span><span>${sicuro(a.corto)}</span>`,
-      `<p>${ricco(a.ora)}</p>` + pezzo('Finora', a.finora) + pezzo('Da dove nasce', a.origine) + pezzo('Chi e dove', a.chi), 'largo attesa')).join('')).join('');
+function aspettative() {
+  const risolti = D.turni.filter(t => !t.arriva).reverse(), prossime = D.attese.filter(a => a.prossimo);
+  const riga = (nome, testo) => testo ? `<dt>${nome}</dt><dd>${ricco(testo)}</dd>` : '';
+  const previsione = t => {
+    const punti = t.id === D.prossimo.id ? prossime : [], con = D.persone.map((p, k) => [k + 1, p, p.ordini.find(o => o.turno === t.id)]).filter(x => x[2]);
+    fogli[`o${t.id}`] = {sopra: `${quando(t.id)} · ${tanti(con.length, 'ordine', 'ordini')}`, titolo: t.nome, corpo: con.map(([k, p, o]) =>
+      `<article class="person"><h3><span>${k}</span>${sicuro(p.nome)}</h3><p>${sicuro(o.it)}</p><details><summary>Testo inglese</summary><p lang="en">${sicuro(o.en)}</p></details></article>`).join('') +
+      '<p class="quiet">Per cambiarne uno dimmi il numero.</p>'};
+    if (punti.length) fogli.attese = {sopra: `${quando(t.id)} · ${tanti(punti.length, 'attesa', 'attese')}`, titolo: 'Che cosa ci aspettiamo', corpo: punti.map(a =>
+      `<article class="person"><h3>${ricco(a.titolo)}</h3><p>${ricco(a.ora)}</p><dl>${riga('Finora', a.finora)}${riga('Nasce da', a.origine)}${riga('Chi e dove', a.chi)}</dl></article>`).join('')};
+    return `<article class="forecast" id="f${t.id}"><div class="rowtop"><span class="clock">${ora(t.id)}</span><h3 class="phase">${sicuro(t.nome)}</h3>${pillola(tanti(con.length, 'ordine', 'ordini'))}</div>` +
+      (punti.length ? `<ul>${punti.slice(0, 4).map(a => `<li><b>${ricco(a.titolo)}</b> · ${sicuro(a.corto)}</li>`).join('')}</ul>` : '') +
+      `<div class="acts">${punti.length ? apre('attese', 'inline-act', `${punti.length > 4 ? `Tutte e ${punti.length} le attese` : 'I dettagli'}${freccia}`) : ''}` +
+      `${con.length ? apre(`o${t.id}`, 'inline-act', `Leggi gli ordini${freccia}`) : ''}</div></article>`;
+  };
+  const dopo = {};  // ciò che è già in calendario per i turni seguenti: attese con una scadenza e passi della scala con un turno
+  for (const a of D.attese.filter(a => !a.prossimo)) (dopo[a.turno] ??= []).push([a.titolo, a.corto]);
+  for (const p of D.scala.filter(p => p.tipo === 'attivo')) for (const x of p.pezzi)
+    if (x.segno !== 'fatto' && x.turno > D.prossimo.id) (dopo[x.turno] ??= []).push([`${x.nome}, ${p.titolo}`, x.corto]);
+  const poi = Object.keys(dopo).sort();
+  return parte('aspettative', titolo('aspettative', 'Aspettative', '') + '<div class="panel">' + D.turni.filter(t => t.arriva).map(previsione).join('') +
+    (poi.length ? altro('Turni successivi', poi.map(id => `<div class="schedule"><h4>${quando(id)} · ${FASI[id.slice(-2)]}</h4>` +
+      dopo[id].map(([k, v]) => `<p><strong>${ricco(k)}</strong> · ${sicuro(v)}</p>`).join('') + '</div>').join(''), tanti(poi.length, 'turno', 'turni')) : '') +
+    (risolti.length ? altro('Che cosa ci aspettavamo', risolti.map(t => apre(`t${t.id}`, 'past',
+      `<span class="line"><b>${quando(t.id)} · ${sicuro(t.nome)}</b>${freccia}</span><span class="brief">${sicuro([...new Set(t.esiti.map(e => e.chiesto))].join(' · '))}</span>`)).join(''),
+      tanti(risolti.length, 'turno', 'turni')) : '') + '</div>');
 }
 
-// --- la scala tecnologica ---
+// --- scala tecnologica ---
 
-function meta(p) {
-  const per = k => p.pezzi.filter(x => x.segno === k), fatti = per('fatto');
-  const lingotti = ['fatto', 'adesso', 'manca', 'fermo'].flatMap(per).map(x => `<i class="${x.segno}"></i>`).join('');
-  const passo = (x, senza) => `<li class="${x.segno}">` + voce('',
-    `<span class="quando">${sicuro(x.quando || senza)}</span><span class="passo">${ricco(x.nome)}</span>${sicuro(x.corto)}`, `<p>${ricco(x.testo)}</p>`, 'largo') + '</li>';
-  const gradini = (fatti.length ? '<li class="fatto">' + voce('', `<span class="passo">${tanti(fatti.length, 'passo fatto', 'passi fatti')}</span>`,
-    `<ul class="fatti">${fatti.map(x => `<li><span>${ricco(x.nome)}</span><i>${sicuro(x.quando)}</i></li>`).join('')}</ul>`, 'largo') + '</li>' : '') +
-    per('adesso').map(x => passo(x, 'in corso')).join('') + per('manca').map(x => passo(x, 'da programmare')).join('') + per('fermo').map(x => passo(x, 'fermo')).join('');
-  const conto = `${tanti(fatti.length, 'passo fatto', 'passi fatti')} su ${p.pezzi.length}`;
-  return `<article class="meta"><h3>${oro(ricco(p.titolo))}</h3><p class="conto">${conto}</p>` +
-    `<div class="lingotti" role="img" aria-label="${conto}, ${per('adesso').length} in corso">${lingotti}</div><ol class="gradini">${gradini}</ol></article>`;
+function progetto(p) {
+  const per = k => p.pezzi.filter(x => x.segno === k), fatti = per('fatto').length, N = p.pezzi.length;
+  const sintesi = per('adesso').length ? `In corso: ${per('adesso').map(x => x.nome).join(', ')}.${per('manca').length ? ` Poi: ${per('manca')[0].nome}.` : ''}`
+    : per('manca').length ? `Da fare: ${per('manca')[0].nome}.` : p.obiettivo;
+  const passo = x => `<li class="step"><div class="step-head"><b>${ricco(x.nome)}</b><span class="when">${x.turno ? quando(x.turno) : {manca: 'Data da fissare', adesso: 'In corso'}[x.segno] ?? ''}</span></div>` +
+    `${x.corto ? `<p>${sicuro(x.corto)}</p>` : ''}</li>`;
+  const gruppi = [['adesso', 'In corso'], ['manca', 'Da fare'], ['fermo', 'In pausa'], ['fatto', 'Fatto']].filter(([k]) => per(k).length).map(([k, nome]) =>
+    `<div class="step-group ${k}"><h4 class="eyebrow">${nome} · ${per(k).length}</h4><ul>${per(k).map(passo).join('')}</ul></div>`).join('');
+  return `<details class="project"><summary><div class="project-title"><h3>${ricco(p.titolo)}</h3><span aria-label="${fatti} passi fatti su ${N}">${conto(fatti, N)}</span>${freccia}</div>` +
+    `${barra(['fatto', 'adesso', 'manca', 'fermo'].flatMap(k => per(k).map(() => k)))}<p>${ricco(sintesi)}</p></summary><div class="steps">${gruppi}</div></details>`;
 }
 
 function scala() {
-  const di = tipo => D.scala.filter(p => p.tipo === tipo);
-  const gruppo = (titolo, righe) => righe.length ? voce('', `${titolo}, ${righe.length}`,
-    `<ul class="righe">${righe.map(([a, b]) => `<li><strong>${ricco(a)}:</strong> ${ricco(b)}</li>`).join('')}</ul>`, 'largo gruppo') : '';
-  return di('attivo').map(meta).join('') + gruppo('Fermi', di('fermo').map(p => [p.titolo, p.nota])) +
-    gruppo('In coda', D.coda.map(x => [x.titolo, x.testo])) + gruppo('Finiti', di('finito').map(p => [p.titolo, p.obiettivo || p.nota]));
+  const di = tipo => D.scala.filter(p => p.tipo === tipo), attivi = di('attivo');
+  const fermi = [...di('fermo').map(p => [p.titolo, p.nota]), ...D.coda.map(x => [x.titolo, x.testo])], finiti = di('finito').map(p => [p.titolo, p.obiettivo || p.nota]);
+  const elenco = (nome, righe) => righe.length ? altro(nome, righe.map(([k, v]) => voce(k, v)).join(''), String(righe.length)) : '';
+  return parte('scala', titolo('scala', 'Scala tecnologica', tanti(attivi.length, 'progetto attivo', 'progetti attivi')) +
+    '<div class="key"><span><i></i>Fatto</span><span class="adesso"><i></i>In corso</span><span class="manca"><i></i>Da fare</span></div>' +
+    `<div class="panel">${attivi.map(progetto).join('')}${elenco('In pausa e in coda', fermi)}${elenco('Obiettivi raggiunti', finiti)}</div>`);
 }
 
-// --- le macchine da tenere vive nel racconto ---
+// --- macchine da tenere vive nel racconto ---
 
 function macchine() {
-  const v = D.macchine.voci, di = stato => v.filter(x => x.stato === stato);
-  const perRatiba = {mandato: 'Segnalata a Ratiba, aspetto la risposta.', risolto: 'Segnalata a Ratiba, risolta.'};
-  const riga = x => `<li class="${x.stato}"><b>${sicuro(x.nome)}</b>` + (x.stato === 'assente'
-    ? `<i>non trovata</i><em>${sicuro(x.dettaglio)}. ${perRatiba[x.ratiba] ?? '<button type="button" class="verso" data-va="ratiba">Da segnalare a Ratiba</button>'}</em>`
-    : `<i>${sicuro(x.dettaglio)}</i>`) + '</li>';
-  const blocco = ([stato, titolo]) => di(stato).length ? `<h4>${titolo}</h4><ul class="macchine">${di(stato).map(riga).join('')}</ul>` : '';
-  return [['assente', 'Non trovate'], ['scaduta', 'Da far nominare, in casa'], ['domani', 'Scadono domani'], ['fuori', 'Da far nominare, fuori dalle mura']].map(blocco).join('') +
-    voce('', `Le altre ${di('viva').length}, a posto`, `<ul class="macchine">${di('viva').map(riga).join('')}</ul>`, 'largo gruppo');
+  const M = D.macchine, di = (...stati) => M.voci.filter(x => stati.includes(x.stato));
+  const perRatiba = {mandato: 'Segnalata a Ratiba, in attesa di risposta.', risolto: 'Segnalata a Ratiba e risolta.'};
+  const testa = (x, pill) => `<div class="rowtop"><h3 class="phase">${sicuro(x.nome)}</h3>${pill}</div>`;
+  const assente = x => `<article class="forecast">${testa(x, pillola('Non trovata', 'no'))}<p>${sicuro(x.dettaglio)}.${perRatiba[x.ratiba] ? ` ${perRatiba[x.ratiba]}` : ''}</p>` +
+    (perRatiba[x.ratiba] ? '' : `<div class="acts"><a class="inline-act" href="#ratiba">Da segnalare a Ratiba${freccia}</a></div>`) + '</article>';
+  const elenco = (nome, righe, tipo) => righe.length ? altro(nome, righe.map(x => voce(x.nome, '', pillola(x.dettaglio, tipo))).join(''), String(righe.length)) : '';
+  return parte('macchine', titolo('macchine', 'Macchine', `${M.vive} di ${M.tutte} a posto`) +
+    numeri([[M.vive, 'a posto', 'a posto', ''], [di('scaduta', 'fuori').length, 'da far nominare', 'da far nominare', 'parte'], [di('assente').length, 'non trovata', 'non trovate', 'no']]) +
+    `<div class="panel">${di('assente').map(assente).join('')}${di('scaduta', 'domani').map(x => `<article class="forecast">${testa(x, pillola(x.dettaglio, 'warn'))}</article>`).join('')}` +
+    `${elenco('Da far nominare, fuori dalle mura', di('fuori'), 'warn')}${elenco('A posto', di('viva'), '')}</div>`);
 }
 
 // --- per Ratiba ---
 
-function posta() {
-  const r = D.ratiba;
-  let h = '';
-  if (r.messaggi.length) {
-    h += '<h4>Da mandare</h4>' + r.domande.map(x => `<p class="domanda">${ricco(x)}</p>`).join('');
-    r.messaggi.forEach((m, k) => {
-      h += `<button type="button" class="copia" data-copia="messaggio${k + 1}">Copia il messaggio</button>` +
-        voce('', 'Leggi il messaggio', `<textarea id="messaggio${k + 1}" readonly lang="en" aria-label="Messaggio per Ratiba">${sicuro(m)}</textarea>`, 'largo');
-    });
-  }
-  for (const [chiave, titolo, segno] of [['mandati', 'Mandati, aspetto la risposta', 'mandato'], ['aperti', 'Ancora aperti', 'manca'], ['risolti', 'Risolti', 'fatto']])
-    if (r[chiave].length) h += `<h4>${titolo}</h4><ul class="casi">${r[chiave].map(n => `<li class="${segno}">${ricco(n)}</li>`).join('')}</ul>`;
-  return h || '<p>Niente da segnalare.</p>';
+function ratiba() {
+  const r = D.ratiba, n = r.messaggi.length;
+  let dentro = '';
+  if (n) dentro += `<article class="forecast"><span class="eyebrow">Da mandare</span>${r.domande.map(x => `<p>${ricco(x)}</p>`).join('')}` +
+    r.messaggi.map((m, k) => `<button type="button" class="copy" data-copia="messaggio${k + 1}">Copia il messaggio</button>`).join('') + '</article>' +
+    r.messaggi.map((m, k) => altro(n > 1 ? `Leggi il messaggio ${k + 1}` : 'Leggi il messaggio',
+      `<div><textarea class="msg" id="messaggio${k + 1}" readonly lang="en" aria-label="Messaggio per Ratiba">${sicuro(m)}</textarea></div>`, 'in inglese')).join('');
+  for (const [chiave, nome] of [['mandati', 'Mandati, in attesa di risposta'], ['aperti', 'Ancora aperti'], ['risolti', 'Risolti']])
+    if (r[chiave].length) dentro += altro(nome, r[chiave].map(x => voce(x, '')).join(''), String(r[chiave].length));
+  return parte('ratiba', titolo('ratiba', 'Per Ratiba', n ? tanti(n, 'messaggio da mandare', 'messaggi da mandare') : 'niente da mandare') +
+    `<div class="panel">${dentro || '<p class="turn">Niente da segnalare.</p>'}</div>`);
 }
 
 function disegna() {
-  $('turno').textContent = D.prossimo.nome;
-  const feriti = D.persone.filter(p => p.salute && p.salute !== 'Healthy').map(p => `${p.nome}, ${p.salute}`);
-  $('salute').textContent = (feriti.length ? `Da curare: ${feriti.join('; ')}` : 'Tutti e undici in salute') + ` dopo ${D.turno.con_articolo}.`;
-  const nm = D.ratiba.messaggi.length;
-  $('avvisi').innerHTML = nm ? `<button type="button" data-va="ratiba">${nm === 1 ? 'Un messaggio' : `${nm} messaggi`} per Ratiba</button>` : '';
-  $('avvisi').hidden = !nm;
-  $('decisioni').innerHTML = D.tocca.map(x => `<li>${ricco(x)}</li>`).join('');
+  $('prossimo').textContent = `${D.prossimo.nome} · ${ora(D.prossimo.id)}`;
+  $('tocca').innerHTML = `<b>Tocca a te</b><ul>${D.tocca.map(x => `<li>${ricco(x)}</li>`).join('')}</ul>`;
   $('tocca').hidden = !D.tocca.length;
-
-  const scelto = D.turni.some(t => t.id === D.turno.id) ? D.turno.id : D.turni[0].id;  // si apre sull'ultimo turno risolto
-  $('lista-turni').innerHTML = D.turni.map(t => {
-    const ora = t.id.slice(-2), qui = t.id === scelto;
-    const sotto = t.arriva ? 'in arrivo' : `${t.esiti.filter(r => r.segno === 'ok').length} su ${t.esiti.length}`;
-    return `<button type="button" role="tab" id="t${ora}" aria-controls="p${ora}" aria-selected="${qui}"${qui ? '' : ' tabindex="-1"'} class="${t.arriva ? 'arriva' : ''}">` +
-      `<b>${t.ora}</b><span>${sicuro(t.nome)}</span><i>${sotto}</i></button>`;
-  }).join('');
-  $('pannelli').innerHTML = D.turni.map(t =>
-    `<div role="tabpanel" id="p${t.id.slice(-2)}" aria-labelledby="t${t.id.slice(-2)}"${t.id === scelto ? '' : ' hidden'}>${pannello(t)}</div>`).join('');
-
-  $('elenco-attese').innerHTML = attese();
-  $('mete').innerHTML = scala();
-  $('vive').textContent = `${D.macchine.vive} su ${D.macchine.tutte} nominate negli ultimi cinque giorni.`;
-  $('elenco-macchine').innerHTML = macchine();
-  $('posta').innerHTML = posta();
-  const ultimo = D.turni.find(t => t.id === D.turno.id);
-  $('piede').textContent = `Resoconto dopo ${D.turno.con_articolo}${ultimo ? ` del ${ultimo.giorno}` : ''}. Si aggiorna a ogni giro.`;
+  $('contenuto').innerHTML = esiti() + aspettative() + scala() + macchine() + ratiba();
+  const feriti = D.persone.filter(p => p.salute && p.salute !== 'Healthy').map(p => `${p.nome}, ${p.salute}`);
+  $('origine').textContent = `Resoconto dopo ${D.turno.con_articolo} del ${quando(D.turno.id)} · ${feriti.length ? `Da curare: ${feriti.join('; ')}` : 'Tutti in salute'}`;
 }
 
 // --- i tocchi ---
 
-function avvia(prima = {}) {
-  // Ciò che stavi guardando torna com'era quando il giro aggiorna la pagina.
-  const parti = [...document.querySelectorAll('.sezioni button')], corpo = document.documentElement.dataset;
-  const stato = {sezione: parti.some(b => b.dataset.va === prima.sezione) ? prima.sezione : 'turni',
-    forma: ['schede', 'colonna'].includes(prima.forma) ? prima.forma : corpo.forma, aspetto: ['notte', 'pergamena'].includes(prima.aspetto) ? prima.aspetto : corpo.aspetto};
-  self.claude?.hot?.snapshot?.(() => stato);
-
+function avvia() {
   // A che punto è la giornata: si ricalcola da sola finché la pagina è aperta.
   const T = new Date(D.prossimo.quando), G = new Date(D.prossimo.giro);
-  const ora = d => new Intl.DateTimeFormat('it-IT', {hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Dublin'}).format(d);
-  const oragiro = ora(G), orafine = ora(new Date(+G + 40 * 6e4));
+  const orologio = d => new Intl.DateTimeFormat('it-IT', {hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Dublin'}).format(d);
   const dico = () => {
-    const n = Date.now(), min = Math.ceil((T - n) / 6e4), h = Math.floor(min / 60), r = min % 60;
-    let testo;
-    if (n < T) testo = 'fra ' + [h ? h + (h > 1 ? ' ore' : ' ora') : '', r || !h ? r + (r === 1 ? ' minuto' : ' minuti') : ''].filter(Boolean).join(' e ');
-    else if (n < G) testo = `in calcolo sul sito, il giro parte alle ${oragiro}`;
-    else if (n - G < 40 * 6e4) testo = `risolto: il giro delle ${oragiro} aggiorna la pagina entro le ${orafine}`;
-    else testo = `risolto, ma il giro delle ${oragiro} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat`;
-    $('tra').textContent = testo;
+    const n = Date.now(), min = Math.ceil((T - n) / 6e4), h = Math.floor(min / 60), r = min % 60, tardi = n - G >= 40 * 6e4;
+    $('tra').textContent = n < T ? `fra ${[h ? `${h} h` : '', r || !h ? `${r} min` : ''].filter(Boolean).join(' ')}`
+      : n < G ? 'in calcolo sul sito' : tardi ? 'giro in ritardo' : `giro in corso fino alle ${orologio(new Date(+G + 40 * 6e4))}`;
+    $('avviso').textContent = tardi ? `Il giro delle ${orologio(G)} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat.` : '';
+    $('avviso').hidden = !tardi;
   };
   dico(); setInterval(dico, 3e4);
 
-  // Le parti del resoconto: a schede se ne vede una alla volta, in colonna ci si salta.
-  const va = (id, scorri) => {
-    const parte = parti.find(b => b.dataset.va === id);
-    if (parte) {
-      stato.sezione = id;
-      parti.forEach(b => b.setAttribute('aria-current', b === parte));
-      document.querySelectorAll('main > section').forEach(s => s.classList.toggle('qui', s.id === id));
+  // I dettagli: un foglio che sale dal basso. Dove la pagina non ha uno schermo suo, si aprono sotto la riga toccata.
+  const foglio = $('foglio'), lungo = !foglio.showModal || innerHeight > screen.height + 120;
+  const apri = (chiave, da) => {
+    const f = fogli[chiave];
+    if (!f) return;
+    if (!lungo) {
+      $('foglio-sopra').textContent = f.sopra; $('foglio-titolo').textContent = f.titolo; $('foglio-corpo').innerHTML = f.corpo;
+      foglio.showModal(); foglio.scrollTop = 0;
+      return;
     }
-    if (!scorri) return;
-    const dove = corpo.forma === 'schede' && parte ? $('sezioni') : $(id), liscio = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
-    if (dove !== $('sezioni') || $('sezioni').getBoundingClientRect().top <= 0) dove.scrollIntoView({behavior: liscio, block: 'start'});
+    const vecchio = document.querySelector('.sotto'), stesso = vecchio?.dataset.chiave === chiave;
+    vecchio?.remove();
+    if (stesso) return;
+    da.closest('.panel').insertAdjacentHTML('afterend', `<div class="sotto" data-chiave="${chiave}"><div class="sheet-h sheet-line"><div><span class="eyebrow">${sicuro(f.sopra)}</span>` +
+      `<h2>${sicuro(f.titolo)}</h2></div><button type="button" data-chiudi aria-label="Chiudi">×</button></div><div class="sheet">${f.corpo}</div></div>`);
+    document.querySelector('.sotto').scrollIntoView({block: 'start'});
   };
-  document.addEventListener('click', e => { const b = e.target.closest('[data-va]'); if (b) va(b.dataset.va, true); });
-  va(stato.sezione);
-
-  // I sei turni.
-  const tasti = [...document.querySelectorAll('[role=tab]')];
-  const apri = t => tasti.forEach(x => { const q = x === t; x.setAttribute('aria-selected', q); x.tabIndex = q ? 0 : -1; $(x.getAttribute('aria-controls')).hidden = !q; });
-  tasti.forEach((t, i) => {
-    t.onclick = () => apri(t);
-    t.onkeydown = e => { const d = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (d) { e.preventDefault(); const x = tasti[(i + d + tasti.length) % tasti.length]; apri(x); x.focus(); } };
+  const liscio = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
+  document.addEventListener('click', async e => {
+    const b = e.target.closest('[data-foglio],[data-chiudi],[data-copia],a[href^="#"]');
+    if (e.target === foglio && e.clientY < foglio.getBoundingClientRect().top || e.target.closest('#chiudi')) return foglio.close();
+    if (!b) return;
+    if (b.dataset.foglio) return apri(b.dataset.foglio, b);
+    if ('chiudi' in b.dataset) return b.closest('.sotto').remove();
+    if (b.dataset.copia) {  // il messaggio per Ratiba
+      const t = $(b.dataset.copia);
+      try { await navigator.clipboard.writeText(t.value); b.textContent = 'Copiato'; setTimeout(() => b.textContent = 'Copia il messaggio', 2500); }
+      catch { t.closest('details').open = true; t.focus(); t.select(); b.textContent = 'Tieni premuto sul testo e copia'; }
+      return;
+    }
+    e.preventDefault();  // un salto dentro la pagina
+    document.querySelector(b.getAttribute('href'))?.scrollIntoView({behavior: liscio(), block: 'start'});
   });
 
-  // Messaggi da copiare.
-  document.querySelectorAll('[data-copia]').forEach(b => b.onclick = async () => {
-    const t = $(b.dataset.copia);
-    try { await navigator.clipboard.writeText(t.value); b.textContent = 'Copiato'; setTimeout(() => b.textContent = 'Copia il messaggio', 2500); }
-    catch { t.closest('details').open = true; t.focus(); t.select(); b.textContent = 'Tieni premuto sul testo e copia'; }
-  });
-
-  // Solo per la prova: forma e aspetto a scelta.
-  const scelte = [...document.querySelectorAll('.prova button')];
-  const vesti = () => {
-    corpo.forma = stato.forma; corpo.aspetto = stato.aspetto;
-    scelte.forEach(b => b.setAttribute('aria-pressed', b.dataset.forma === stato.forma || b.dataset.aspetto === stato.aspetto));
+  // La parte che stai leggendo si accende in alto.
+  const salti = [...document.querySelectorAll('#nav a')];
+  const dove = () => {
+    let i = 0;
+    salti.forEach((a, k) => { if (document.querySelector(a.hash)?.getBoundingClientRect().top <= 76) i = k; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 3) i = salti.length - 1;
+    salti.forEach((a, k) => k === i ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
   };
-  scelte.forEach(b => b.onclick = () => { Object.assign(stato, b.dataset); vesti(); });
-  vesti();
+  addEventListener('scroll', dove, {passive: true}); addEventListener('resize', dove); dove();
 }
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---
@@ -204,9 +209,10 @@ function avvia(prima = {}) {
 try {
   D = JSON.parse($('dati')?.textContent ?? 'null') ?? await (await fetch('dati.json', {cache: 'no-cache'})).json();
   disegna();
-  const caldo = self.claude?.hot;
-  caldo?.ready ? caldo.ready(avvia) : avvia(caldo?.data ?? {});
+  avvia();
 } catch (errore) {
-  $('tra').textContent = 'Non riesco a leggere i dati. Riprova fra poco, o scrivi «pagina» in chat.';
+  $('tra').textContent = 'dati non letti';
+  $('avviso').textContent = 'Non riesco a leggere i dati. Riprova fra poco, o scrivi «pagina» in chat.';
+  $('avviso').hidden = false;
   console.error(errore);
 }

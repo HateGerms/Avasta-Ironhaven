@@ -66,12 +66,14 @@ class Pagina(unittest.TestCase):
 
     def test_un_passo_dice_quando(self):
         dopo = "2026-12-28_18"
-        self.assertEqual(P.momento('Baldrik, Afternoon del 28: "x". Evening del 28: si montano', False, dopo), "Evening del 28")
-        self.assertEqual(P.momento("Afternoon del 28: imbullonato. Evening: lo provano", True, dopo), "Afternoon del 28")
-        self.assertEqual(P.momento("Da fare", False, dopo), "")
-        self.assertEqual(P.momento("Pre-dawn del 1: collaudo", False, "2026-12-31_22"), "Pre-dawn del 1")
+        self.assertEqual(P.momento('Baldrik, Afternoon del 28: "x". Evening del 28: si montano', False, dopo), ("2026-12-28_18", "Evening del 28"))
+        self.assertEqual(P.momento("Afternoon del 28: imbullonato. Evening: lo provano", True, dopo), ("2026-12-28_14", "Afternoon del 28"))
+        self.assertEqual(P.momento("Da fare", False, dopo), ("", ""))
+        self.assertEqual(P.momento("Pre-dawn del 1: collaudo", False, "2026-12-31_22"), ("2027-01-01_02", "Pre-dawn del 1"))
         p = P.passo(dict(nome="Montaggio", segno="adesso", testo='Baldrik, Afternoon del 28: "x". Evening del 28: si montano i pezzi; poi la prova'), dopo)
-        self.assertEqual((p["quando"], p["corto"]), ("Evening del 28", "Si montano i pezzi"))
+        self.assertEqual((p["turno"], p["corto"]), ("2026-12-28_18", "Si montano i pezzi"))
+        f = P.passo(dict(nome="Radiatore", segno="fatto", testo="Afternoon del 28: imbullonato sul telaio; 3,5 litri"), dopo)
+        self.assertEqual((f["turno"], f["corto"]), ("2026-12-28_14", "Imbullonato sul telaio"))
 
     def test_un_attesa_dice_che_cosa_ci_si_aspetta_dal_turno_che_arriva(self):
         d = self.fino_a("2026-12-28_14", "2026-12-28_14")
@@ -86,6 +88,7 @@ class Pagina(unittest.TestCase):
     def test_chi_non_riesce_ha_la_frase_da_sapere(self):
         riga = {"Chi": "Vera", "Ordine": "Forno", "Numeri": "—", "Segno": "⚠️", "Che cosa è successo": "Sala la carne. **Il forno non compare.** Poi dorme"}
         self.assertEqual(P.esito(riga)["nota"], "Il forno non compare.")
+        self.assertEqual((P.esito(riga)["richiesta"], P.esito(riga, "Guarda il forno.")["richiesta"]), ("Forno", "Guarda il forno."))
         self.assertEqual(P.esito({**riga, "Segno": "✅"})["nota"], "")
 
     def test_un_guasto_si_dice_e_non_passa(self):

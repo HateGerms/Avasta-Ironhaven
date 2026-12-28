@@ -146,6 +146,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Lollino ai vasi, tessere le sei matasse",
+     "richiesta": "Lollino ai vasi, tessere le sei matasse",
      "numeri": "5 braccia da 6 matasse",
      "racconto": "Tela di bast per bende, piegata e detta a Kacia",
      "nota": ""
@@ -155,6 +156,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Filare",
+     "richiesta": "Filare",
      "numeri": "8 matasse",
      "racconto": "Fila al filatoio a motore, matasse sulla mensola asciutta",
      "nota": ""
@@ -164,6 +166,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Ultime quattro coppette, barra lunga e testa della perforatrice",
+     "richiesta": "Ultime quattro coppette, barra lunga e testa della perforatrice",
      "numeri": "64 coppette d'ottone con incudinetta in tutto",
      "racconto": "Fabbro forgia il grezzo d'acciaio da utensili; barra tornita a misura, sede della testa cominciata",
      "nota": ""
@@ -173,6 +176,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Aron alla perforatrice e rapporto, dodicesimo motore",
+     "richiesta": "Aron alla perforatrice e rapporto, dodicesimo motore",
      "numeri": "12º motore da montare",
      "racconto": "Rapporto ricevuto al tubo; nucleo e bobine avvolti e verniciati, in asciugatura",
      "nota": ""
@@ -182,6 +186,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Consegna a Gundren, altra linea isolata",
+     "richiesta": "Consegna a Gundren, altra linea isolata",
      "numeri": "65 metri di linea",
      "racconto": "Gundren c'era, al suo banco in terrazza",
      "nota": ""
@@ -191,6 +196,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Consegna a Gundren, posto di Aron, linea verso i tunnel",
+     "richiesta": "Consegna a Gundren, posto di Aron, linea verso i tunnel",
      "numeri": "64 metri fino ad Aron, 27 verso i tunnel; mancano 19 metri",
      "racconto": "Apparecchio montato da Aron, il campanello suona dal centralino; linea verso l'imbocco dei tunnel stesa finché è bastata",
      "nota": ""
@@ -200,6 +206,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Ferro nativo alle vecchie coltivazioni",
+     "richiesta": "Ferro nativo alle vecchie coltivazioni",
      "numeri": "3 carichi",
      "racconto": "Scava da solo, lontano dal tetto debole",
      "nota": ""
@@ -209,6 +216,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Polvere nel magazine vault, miscela d'innesco",
+     "richiesta": "Polvere nel magazine vault, miscela d'innesco",
      "numeri": "28 once di miscela d'innesco",
      "racconto": "Arzazi porta le 12 libbre nel vault; miscela tenuta umida in una bacinella coperta",
      "nota": ""
@@ -218,6 +226,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Ferro alla terrazza, sacchi di Nyx a Nymeris, spola",
+     "richiesta": "Ferro alla terrazza, sacchi di Nyx a Nymeris, spola",
      "numeri": "4 carichi su al big arc furnace, 3 sacchi di crosta al laboratorio, 1 carico nuovo alla baia, il secondo caricato",
      "racconto": "Tutto fatto",
      "nota": ""
@@ -227,6 +236,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Consegna a Gundren, linea d'olio e boccole guida",
+     "richiesta": "Consegna a Gundren, linea d'olio e boccole guida",
      "numeri": "Alla perforatrice mancano la testa di taglio, l'allineamento e una barra da forare",
      "racconto": "Linea d'olio a caduta con serbatoio e rubinetto; due boccole d'acciaio e ottone montate nei sostegni",
      "nota": ""
@@ -236,6 +246,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Due barre da forare, lamierini",
+     "richiesta": "Due barre da forare, lamierini",
      "numeri": "2 barre, 14 lamierini",
      "racconto": "Barre dritte lunghe come una canna; lamierini al laminatoio",
      "nota": ""
@@ -254,6 +265,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Bende, poi sonno",
+     "richiesta": "Taglia la tela in bende e le dà a Kacia, poi dorme.",
      "numeri": "66 bende",
      "racconto": "Taglia e arrotola la tela di bast, le porta a Kacia",
      "nota": ""
@@ -263,6 +275,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Tessere le otto matasse",
+     "richiesta": "Tesse le otto matasse in tela, tutta la notte.",
      "numeri": "7 braccia di tela",
      "racconto": "Al telaio nel textile corner, tela piegata sulla mensola asciutta",
      "nota": ""
@@ -272,6 +285,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Banco di caricamento, coppette a Nymeris, poi sonno",
+     "richiesta": "Prepara sabot, bossoli e penetratori al banco di caricamento, porta le coppette a Nymeris, poi dorme.",
      "numeri": "69 sabot, 64 bossoli, 36 penetratori",
      "racconto": "Sabot, bossoli e cassa dei penetratori sul banco di caricamento; scatola delle coppette d'ottone sul banco di Nymeris",
      "nota": ""
@@ -281,6 +295,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Inneschi di rame al banco, forno, poi sonno",
+     "richiesta": "Porta su gli inneschi di rame asciutti e avvia il forno coi vasi, poi dorme.",
      "numeri": "167 inneschi, 16 vasi in cottura",
      "racconto": "Inneschi trovati duri e asciutti, portati al banco di caricamento; 16 vasi col coperchio nel forno da ceramica, Fabbro lo sorveglia",
      "nota": ""
@@ -290,6 +305,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Volt a Baldrik, poi sonno",
+     "richiesta": "Ammira il Volt con Baldrik e glielo consegna, poi dorme.",
      "numeri": "Volt nel Gear di Baldrik",
      "racconto": "Lo lucida, nomina i tre pezzi alieni e lo consegna; Baldrik lo mette nel suo zaino",
      "nota": ""
@@ -299,6 +315,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Polvere al banco, poi sonno",
+     "richiesta": "Porta due vasi di polvere dal magazine vault al banco di caricamento, poi dorme.",
      "numeri": "2 vasi",
      "racconto": "Due vasi sigillati dal magazine vault al banco di caricamento",
      "nota": ""
@@ -308,6 +325,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Ultimo carico, poi sonno",
+     "richiesta": "Carica l'ultimo ferro e torna a casa con Gromm, poi dorme.",
      "numeri": "",
      "racconto": "Carica l'ultimo ferro nativo sul Brak con Gromm",
      "nota": ""
@@ -317,6 +335,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Rapporto di Kacia, poi sonno",
+     "richiesta": "Sente il rapporto di Kacia sulle scorte, la manda a letto e dorme.",
      "numeri": "vedi sotto",
      "racconto": "Rapporto completo, Kacia mandata a dormire",
      "nota": ""
@@ -326,6 +345,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Riportare Drogath e il carico, poi sonno",
+     "richiesta": "Riporta a casa Drogath e l'ultimo carico di ferro, poi dorme.",
      "numeri": "2 carichi di ferro alla baia",
      "racconto": "Brak parcheggiato alla baia di carico in Zone D",
      "nota": ""
@@ -335,6 +355,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Ricevere il Volt, componente di instradamento, poi sonno",
+     "richiesta": "Riceve il Volt da Varrik, lucida e studia un componente alieno, poi dorme.",
      "numeri": "",
      "racconto": "Volt nello zaino; componente lucidato ed esaminato senza forzare il sigillo, annotato nell'Alien Machine Handbook",
      "nota": ""
@@ -344,6 +365,7 @@
      "segno": "parte",
      "parola": "in parte",
      "chiesto": "Barre alla perforatrice, barre di tungsteno, poi sonno",
+     "richiesta": "Prepara le due barre alla perforatrice e l'acciaio al tungsteno, poi dorme.",
      "numeri": "numero delle barre non detto",
      "racconto": "Due barre accanto alla perforatrice, barre di acciaio al tungsteno alle electric arc forges; il numero lo dice a Baldrik ma il racconto non lo riporta",
      "nota": "Due barre accanto alla perforatrice, barre di acciaio al tungsteno alle electric arc forges"
@@ -362,6 +384,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Filare al filatoio, Kacia pettina",
+     "richiesta": "Fila il bast al filatoio a motore; Kacia pettina la fibra.",
      "numeri": "8 matasse, 9 sullo scaffale",
      "racconto": "Otto matasse nuove accanto a quella rimasta sullo scaffale; poi torna a dormire fino alle dieci",
      "nota": ""
@@ -371,6 +394,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Dire a Kacia la tela, poi sonno",
+     "richiesta": "Dice a Kacia quanta tela ha tessuto, poi dorme fino a mezzogiorno.",
      "numeri": "7 braccia di tela",
      "racconto": "Sette braccia dette a Kacia; dorme in Zone B fino alle dieci",
      "nota": ""
@@ -380,6 +404,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Testa di taglio e barra nella perforatrice",
+     "richiesta": "Finisce la testa di taglio e allinea la barra nella perforatrice.",
      "numeri": "",
      "racconto": "Sede fresata, inserto d'acciaio al tungsteno, tempra alle forge elettriche, rettifica a 14,50 mm; barra nelle boccole di Baldrik, gira dritta sotto corrente. Dice a Durin cosa manca: staffe di bloccaggio coassiali per le barre da 95 cm, barre intestate e centrate, vasca dell'emulsione piena col pozzetto di ritorno dei trucioli",
      "nota": ""
@@ -389,6 +414,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Cella della soda",
+     "richiesta": "Costruisce il catodo e avvia la cella della soda caustica.",
      "numeri": "3 vasi di soda diluita, da concentrare",
      "racconto": "Catodo a cesto di rete di ferro attorno al vaso poroso di Aron, bacchette di carbone, sfiato del cloro nella fumarola; quasi tre ore di corrente",
      "nota": ""
@@ -398,6 +424,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Aron al service, coperchio del recipiente",
+     "richiesta": "Manda Aron al service di tre macchine, poi fa il coperchio del recipiente a pressione.",
      "numeri": "12 bulloni",
      "racconto": "Aron sale e dice: «I have serviced all three machines». Flangia tornita, anello di fori, guarnizione di piombo, rubinetto di scarico e pezzi della valvola di sicurezza",
      "nota": ""
@@ -407,6 +434,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Ultimi 19 metri e prova di tutte le stazioni",
+     "richiesta": "Stende gli ultimi 19 metri di linea e prova tutte le stazioni del telefono.",
      "numeri": "6 stazioni collegate",
      "racconto": "Sesto apparecchio all'imbocco dei tunnel secondari, suona. Rispondono Kacia e Nymeris; cancello, postazione di Aron e imbocco muti perché non c'era nessuno",
      "nota": ""
@@ -416,6 +444,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Rame alle vecchie coltivazioni",
+     "richiesta": "Scava il rame alle vecchie coltivazioni.",
      "numeri": "3 carichi di rame",
      "racconto": "Scavato lontano dal tetto debole",
      "nota": ""
@@ -425,6 +454,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Arzazi alla polvere, salnitro, giare d'acido",
+     "richiesta": "Polvere con Arzazi, raffina il salnitro e conta le giare d'acido.",
      "numeri": "22 libbre raffinate; 7 giare d'acido, una un po' scarsa",
      "racconto": "Arzazi mandato al magazine vault per un altro lotto. Lavorate circa 70 libbre di crosta, ne restano 25 nell'ultimo sacco; la carica della camera di piombo è bruciata fino in fondo",
      "nota": ""
@@ -434,6 +464,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Scudo davanti al Brak II, spola del rame",
+     "richiesta": "Porta lo scudo davanti al Brak II, poi fa la spola col rame.",
      "numeri": "2 carichi alla baia, 1 alla vena",
      "racconto": "Scudo in piedi davanti al Brak II; due carichi alla baia di carico, il terzo pronto alla vena verso le dieci",
      "nota": ""
@@ -443,6 +474,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Pompa sul circuito alieno, col Volt",
+     "richiesta": "Collega la pompa al circuito della fonte, che resta spenta, e la fa girare col Volt.",
      "numeri": "",
      "racconto": "Pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; una perdita stretta, poi l'acqua gira senza una goccia. Dice a Vera cosa manca alla prima accensione: radiatore o grande serbatoio, cavi di rame pesanti e interruttori per l'uscita, quadro di comando con interblocchi",
      "nota": ""
@@ -452,6 +484,7 @@
      "segno": "parte",
      "parola": "in parte",
      "chiesto": "Corpo del recipiente con Fabbro, Lollino ai mattoni",
+     "richiesta": "Con Fabbro forgia il recipiente a pressione; Lollino fa i mattoni refrattari.",
      "numeri": "",
      "racconto": "Fondo bombato, cilindro e collo da 30 cm forgiati e chiodati; restano cianfrinatura, tenuta delle giunture e prova ad acqua",
      "nota": "Fondo bombato, cilindro e collo da 30 cm forgiati e chiodati"
@@ -470,6 +503,7 @@
      "segno": "parte",
      "parola": "in parte",
      "chiesto": "Kacia alla concia, forno dei vasi, tela",
+     "richiesta": "Kacia alla concia; scarica il forno se è freddo e lo ricarica coi vasi crudi, poi tesse le nove matasse.",
      "numeri": "7 braccia di tela; 16 vasi nel forno",
      "racconto": "Kacia va alla concia. Il forno da ceramica era ancora acceso e rovente coi sedici vasi dentro: Vera lo spegne e lo lascia raffreddare chiuso. Poi tesse otto matasse",
      "nota": "Kacia va alla concia"
@@ -479,6 +513,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Caccia grossa verso il box canyon",
+     "richiesta": "Caccia grossa con Gromm verso il box canyon, Mist Stone accesa; poi trova la legna secca.",
      "numeri": "1 cinghiale gigante",
      "racconto": "Arzazi apre i due cancelli. Mist Stone aperta fuori; a poco più di un chilometro fiuta un cinghiale gigante adulto, lo colpisce con la lancia e Gromm lo finisce. Poi trova i tronchi secchi; ciondolo chiuso al rientro",
      "nota": ""
@@ -488,6 +523,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Staffe, barre intestate, vasca dell'emulsione",
+     "richiesta": "Staffe di bloccaggio della perforatrice, le due barre intestate e centrate, vasca dell'emulsione.",
      "numeri": "2 barre pronte",
      "racconto": "Due staffe a V fresate e imbullonate, una barra da 95 cm stretta in asse; le due barre intestate e centrate all'alesatrice orizzontale; pozzetto di ritorno e serbatoio pieno di emulsione. A Durin: \"The deep-hole barrel-boring rig is complete and ready to bore\"",
      "nota": ""
@@ -497,6 +533,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Cella tutto il turno, soda concentrata",
+     "richiesta": "Cella della soda tutto il turno e soda concentrata in vasi.",
      "numeri": "1 vaso e mezzo di soda forte",
      "racconto": "La cella dà un altro vaso di soda diluita; i quattro vasi bolliti nel paiolo di ferro, sale schiumato",
      "nota": ""
@@ -506,6 +543,7 @@
      "segno": "parte",
      "parola": "in parte",
      "chiesto": "Aron al service, utensile sagomato",
+     "richiesta": "Aron al service di maglio, Mark II Cavern Dynamo e seconda turbina; poi l'utensile sagomato per i penetratori.",
      "numeri": "1 penetratore di prova",
      "racconto": "Aron torna e dice che il maglio a motore e la Mark II Cavern Dynamo non esistono; ha oliato invece Great Turbine, Great Dynamo e la seconda turbina a vapore al pendio est, poi è sceso ad aiutare Kacia. Utensile sagomato e fermo fatti: un penetratore tornito in una passata passa i calibri di Iris",
      "nota": "Aron torna e dice che il maglio a motore e la Mark II Cavern Dynamo non esistono"
@@ -515,6 +553,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Strumento ad ago della fonte",
+     "richiesta": "Costruisce lo strumento ad ago per le prove della fonte e lo tara sul galvanometro.",
      "numeri": "fino a 60 ampere",
      "racconto": "Nastro di nichel-cromo laminato al laminatoio, morsetti di rame, bobina, ago, finestra di mica; scala segnata contro lo strumento del quadro principale. Nel suo zaino, sulla scheda",
      "nota": ""
@@ -524,6 +563,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Grafite alle vecchie coltivazioni",
+     "richiesta": "Scava la grafite alle vecchie coltivazioni.",
      "numeri": "4 carichi di grafite",
      "racconto": "Scavato tutto il turno lontano dal tetto debole, carichi contati a voce",
      "nota": ""
@@ -533,6 +573,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Posto della fibra, zolfo, salnitro, acido",
+     "richiesta": "Chiede ad Arzazi dove ha preso la fibra; Arzazi macina lo zolfo; finisce il salnitro e fa altro acido.",
      "numeri": "8 libbre raffinate da 25 di crosta",
      "racconto": "Arzazi: \"along the cooler western and northwestern margins near the goat runs and box-canyon approach trails\"; ripetuto a Kacia. Arzazi macina lo zolfo. Ultimo sacco di crosta finito, camera di piombo ricaricata e accesa",
      "nota": ""
@@ -542,6 +583,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Caccia grossa, legna, tutto a Kacia",
+     "richiesta": "Caccia grossa con Nyx: scorta con lo spadone, porta a casa la preda e la legna col Brak.",
      "numeri": "1 cinghiale, 1 carro di legna; 3 carichi di rame alla baia",
      "racconto": "Prima porta alla baia di carico il terzo carico di rame. Finisce il cinghiale con lo spadone, lo carica sul Brak, taglia legna secca fino a riempire il carro. Legna accanto a dispensa e focolare, cinghiale ai ganci del Drying House",
      "nota": ""
@@ -551,6 +593,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Montanti di lega, radiatore",
+     "richiesta": "Conta i montanti di lega sul Brak II, poi costruisce il radiatore della fonte.",
      "numeri": "4 montanti; radiatore da 3,5 litri",
      "racconto": "Sul Brak II restano quattro montanti. Radiatore di rame con otto tubi fra due collettori, flange per la pompa; due giunti rifatti, poi tiene asciutto",
      "nota": ""
@@ -560,6 +603,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Recipiente a pressione con Fabbro",
+     "richiesta": "Finisce il recipiente a pressione con Fabbro e ci monta il coperchio; Lollino ai mattoni.",
      "numeri": "18 mattoni di Lollino",
      "racconto": "Giunture cianfrinate, seconda prova ad acqua asciutta, coperchio a dodici bulloni con guarnizione, rubinetto e corpo della valvola, sostegno a quattro gambe. A Varrik: mancano molla o contrappeso tarato sulla valvola, un riscaldamento sotto il sostegno e la prima carica",
      "nota": ""
@@ -578,6 +622,7 @@
      "segno": "parte",
      "parola": "in parte",
      "chiesto": "Kacia al cinghiale, forno dei vasi, carne",
+     "richiesta": "Kacia scuoia e macella il cinghiale; Vera guarda il forno dei vasi e, se è freddo, lo scarica e lo ricarica; poi taglia e sala la carne con Kacia.",
      "numeri": "cinghiale macellato, pesi non detti",
      "racconto": "Kacia scuoia e macella; Vera taglia e sala con lei, carne nella cella del Frozen Ember, tendini appesi, grasso nel calderone del sego; Aron porta la pelle alla conceria. **Il forno dei vasi non compare: non l'ha guardato.** Baldrik le dice cosa manca alla prima accensione",
      "nota": "Il forno dei vasi non compare: non l'ha guardato."
@@ -587,6 +632,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Fibra d'ibisco con Gromm",
+     "richiesta": "Con Gromm fuori dal cancello verso le piste del box canyon: fiuta l'ibisco selvatico, Mist Stone accesa.",
      "numeri": "7 macchie",
      "racconto": "Arzazi non è al cancello: aprono loro. Mist Stone aperta fuori, nessun pericolo; sette macchie di ibisco selvatico nelle fessure umide lungo le piste delle capre; ciondolo chiuso al rientro, lo dice a Kacia",
      "nota": ""
@@ -596,6 +642,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Prima canna forata",
+     "richiesta": "Fora la prima canna da 14,50 mm alla perforatrice, la prova col calibro, poi la seconda.",
      "numeri": "1 canna forata, 1 a metà",
      "racconto": "Calibro a tampone tornito e temprato; prima barra da 95 cm forata da parte a parte, il calibro passa liscio; la seconda a metà a fine turno. A Durin: \"One barrel stands bored and proved, while the second is roughly halfway bored in the rig\"",
      "nota": ""
@@ -605,6 +652,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Cella tutto il turno, seconda cella",
+     "richiesta": "Cella della soda tutto il turno, soda forte nel paiolo, e costruisce una seconda cella uguale.",
      "numeri": "3 vasi di soda forte",
      "racconto": "Seconda cella costruita (tazza porosa cotta nelle braci, rete di ferro, bacchette di grafite, secondo tubo di sfiato) e messa in parallelo: girano tutte e due. Soda bollita nel paiolo di ferro",
      "nota": ""
@@ -614,6 +662,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Aron al service, cavi e interruttore",
+     "richiesta": "Aron al service di gantry crane, cooling beds e zinc retort; poi cavi pesanti e interruttore d'uscita della fonte.",
      "numeri": "20 metri di cavo",
      "racconto": "Al tubo. Aron fa gantry crane, \"the terrace cooling trough and racks\" e zinc retort, \"noting the cracked seals\", poi scende in Zone D. Due cavi a trefoli isolati da 10 metri coi capicorda; interruttore a coltello a due poli su base di ceramica e basalto",
      "nota": ""
@@ -623,6 +672,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Quadro di comando",
+     "richiesta": "Costruisce il quadro di comando della fonte con gli interblocchi e lo mette nello zaino.",
      "numeri": "3 interblocchi",
      "racconto": "Telaio di legno foderato di ceramica, chiave estraibile, pulsante d'arresto a molla, relè; ogni interblocco provato con la lampada. Nello zaino, sulla scheda",
      "nota": ""
@@ -632,6 +682,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Galena alle vecchie coltivazioni",
+     "richiesta": "Scava la galena alle vecchie coltivazioni, per il piombo.",
      "numeri": "3 carichi di galena",
      "racconto": "Scavata tutto il turno lontano dal tetto debole, contata a voce; ammucchiata accanto ai 4 carichi di grafite e a 1 di rame",
      "nota": ""
@@ -641,6 +692,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Arzazi ai lotti di polvere, acido forte",
+     "richiesta": "Arzazi sigilla i lotti di polvere asciutti e li porta nel vault, niente lotti nuovi; lei concentra le sette giare di acido.",
      "numeri": "2 giare e mezza di acido forte",
      "racconto": "Arzazi mandato a sigillare i lotti asciutti e a portarli nel vault: esito e libbre non narrati. Bacinella foderata di lamiera di piombo con cappa verso la fumarola; sette giare bollite",
      "nota": ""
@@ -650,6 +702,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Fibra d'ibisco con Nyx",
+     "richiesta": "Con Nyx per la fibra: taglia gli steli d'ibisco, li porta a Kacia col Brak.",
      "numeri": "14 fasci",
      "racconto": "1,2 chilometri a nord-ovest; di guardia con lo spadone, poi taglia con l'ascia; Brak pieno; a Kacia in Zone D",
      "nota": ""
@@ -659,6 +712,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Radiatore sul circuito",
+     "richiesta": "Monta il radiatore sul circuito della fonte al Brak II e fa girare la pompa col Volt.",
      "numeri": "circuito asciutto",
      "racconto": "Radiatore imbullonato sul telaio del Brak II accanto alla pompa, 3,5 litri d'acqua, aria spurgata; pompa col Volt, un bullone stretto, tutto asciutto. A Vera: \"The first start of the primary power source still requires its heavy output cabling and double-pole switch, the wired control box with safety interlocks and remote control assembly, and the heavy-current ammeter in the circuit\"",
      "nota": ""
@@ -668,6 +722,7 @@
      "segno": "ok",
      "parola": "riuscito",
      "chiesto": "Valvola, riscaldatore, prova a vapore",
+     "richiesta": "Con Fabbro: contrappeso sulla valvola, riscaldatore elettrico e prova a vapore del recipiente; Lollino ai mattoni.",
      "numeri": "20 mattoni di Lollino",
      "racconto": "Con Fabbro: leva, fulcro e contrappeso sulla valvola; riscaldatore di filo al nichel-cromo su basalto e mica in gabbia d'acciaio, con interruttore e fusibile. Prova a vapore da dietro la roccia: la valvola si alza, giunture asciutte",
      "nota": ""
@@ -839,6 +894,7 @@
     {
      "nome": "Nome del fluido e funzione della fonte",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi",
      "testo": "Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo"
@@ -846,6 +902,7 @@
     {
      "nome": "Pompa del raffreddamento",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite",
      "testo": "Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik"
@@ -853,34 +910,39 @@
     {
      "nome": "Collegamento della pompa al circuito alieno",
      "segno": "fatto",
+     "turno": "2026-12-28_06",
      "quando": "Morning del 28",
-     "corto": "Morning del 28: pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna",
+     "corto": "Pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna",
      "testo": "Morning del 28: pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; gira col Volt senza perdite"
     },
     {
      "nome": "Radiatore del raffreddamento",
      "segno": "fatto",
+     "turno": "2026-12-28_14",
      "quando": "Afternoon del 28",
-     "corto": "Afternoon del 28: imbullonato sul telaio del Brak II accanto alla pompa, flangia su flangia",
+     "corto": "Imbullonato sul telaio del Brak II accanto alla pompa, flangia su flangia",
      "testo": "Afternoon del 28: imbullonato sul telaio del Brak II accanto alla pompa, flangia su flangia; 3,5 litri d'acqua, aria spurgata, la pompa gira col Volt e ogni giunto è asciutto"
     },
     {
      "nome": "Cavi pesanti e interruttori dell'uscita",
      "segno": "fatto",
+     "turno": "2026-12-28_14",
      "quando": "Afternoon del 28",
-     "corto": "Afternoon del 28: due cavi a trefoli isolati da 10 metri coi capicorda imbullonati e un interruttore a coltello a due poli su…",
+     "corto": "Due cavi a trefoli isolati da 10 metri coi capicorda imbullonati e un interruttore a coltello a due poli su base di ceramica e…",
      "testo": "Afternoon del 28: due cavi a trefoli isolati da 10 metri coi capicorda imbullonati e un interruttore a coltello a due poli su base di ceramica e basalto, sul banco di Varrik. Evening: li porta al Brak II e li monta"
     },
     {
      "nome": "Quadro di comando con interblocchi",
      "segno": "fatto",
+     "turno": "2026-12-28_14",
      "quando": "Afternoon del 28",
-     "corto": "Afternoon del 28: chiave estraibile, pulsante d'arresto a molla, relè che dà l'uscita solo con la pompa in moto",
+     "corto": "Chiave estraibile, pulsante d'arresto a molla, relè che dà l'uscita solo con la pompa in moto",
      "testo": "Afternoon del 28: chiave estraibile, pulsante d'arresto a molla, relè che dà l'uscita solo con la pompa in moto; ogni interblocco provato con la lampada. Sulla scheda di Aeryth: \"wired control box for the primary power source\". Evening: lo collega a pompa, interruttore e comando a distanza"
     },
     {
      "nome": "Montaggio al Brak II",
      "segno": "adesso",
+     "turno": "2026-12-28_18",
      "quando": "Evening del 28",
      "corto": "Si montano, a fonte chiusa e spenta, e si provano gli interblocchi con la pompa sul Volt",
      "testo": "Baldrik, Afternoon del 28: \"The first start of the primary power source still requires its heavy output cabling and double-pole switch, the wired control box with safety interlocks and remote control assembly, and the heavy-current ammeter in the circuit\". Evening del 28: si montano, a fonte chiusa e spenta, e si provano gli interblocchi con la pompa sul Volt"
@@ -888,6 +950,7 @@
     {
      "nome": "Comando a distanza",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte",
      "testo": "Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte"
@@ -895,13 +958,15 @@
     {
      "nome": "Strumento ad ago per le prove",
      "segno": "fatto",
+     "turno": "2026-12-28_10",
      "quando": "Noon del 28",
-     "corto": "Noon del 28: \"heavy-current moving-needle ammeter … calibrated up to 60 amperes\", sulla scheda di Aeryth, tarato contro lo…",
+     "corto": "\"heavy-current moving-needle ammeter … calibrated up to 60 amperes\", sulla scheda di Aeryth, tarato contro lo strumento del…",
      "testo": "Noon del 28: \"heavy-current moving-needle ammeter … calibrated up to 60 amperes\", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale"
     },
     {
      "nome": "Scudo d'acciaio e ceramica",
      "segno": "fatto",
+     "turno": "2026-12-28_06",
      "quando": "Morning del 28",
      "corto": "In piedi davanti al Brak II sulla Central Promenade dal Morning del 28",
      "testo": "In piedi davanti al Brak II sulla Central Promenade dal Morning del 28"
@@ -909,6 +974,7 @@
     {
      "nome": "Prima accensione",
      "segno": "manca",
+     "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
      "corto": "Alla Midnight del 28 se il montaggio dell'Evening riesce, turno a parte",
      "testo": "**Alla Midnight del 28 se il montaggio dell'Evening riesce**, turno a parte: da dietro lo scudo, le quattro lampade di Varrik come carico di prova, strumento ad ago in circuito, big arc furnace spento, abitanti lontani. Controllo con doti di razza e abilità, senza la lente"
@@ -924,6 +990,7 @@
     {
      "nome": "Cella della soda",
      "segno": "fatto",
+     "turno": "2026-12-28_14",
      "quando": "Afternoon del 28",
      "corto": "Due celle in funzione dall'Afternoon del 28, in parallelo",
      "testo": "**Due celle** in funzione dall'Afternoon del 28, in parallelo; **3 vasi di soda forte**. Evening: Julia insegna a Vera a far andare le celle e a bollire la soda, così torna ai motori"
@@ -931,6 +998,7 @@
     {
      "nome": "Recipiente a pressione, dalla bauxite all'allumina",
      "segno": "fatto",
+     "turno": "2026-12-28_14",
      "quando": "Afternoon del 28",
      "corto": "Finito all'Afternoon del 28: leva e contrappeso sulla valvola, riscaldatore di filo al nichel-cromo su basalto e mica sotto il…",
      "testo": "**Finito** all'Afternoon del 28: leva e contrappeso sulla valvola, riscaldatore di filo al nichel-cromo su basalto e mica sotto il sostegno, con interruttore e fusibile; alla prova a vapore la valvola si alza e le giunture restano asciutte. Manca solo la carica: bauxite macinata e soda forte"
@@ -938,6 +1006,7 @@
     {
      "nome": "Mattoni refrattari",
      "segno": "adesso",
+     "turno": "",
      "quando": "",
      "corto": "Lotto del Morning del 28, numero non detto",
      "testo": "Lotto del Morning del 28, numero non detto; 18 al Noon; **20 all'Afternoon**, ad asciugare accanto agli altri. Evening: ancora tutto il turno in due, e i più asciutti in cottura nel forno dei vasi se Vera lo scarica"
@@ -945,6 +1014,7 @@
     {
      "nome": "Mulino a sfere per la bauxite",
      "segno": "adesso",
+     "turno": "2026-12-28_18",
      "quando": "Evening del 28",
      "corto": "Tamburo d'acciaio chiodato su perni in un telaio, cominciando da tamburo e telaio",
      "testo": "Evening del 28: tamburo d'acciaio chiodato su perni in un telaio, cominciando da tamburo e telaio; Julia finisce il dodicesimo motore con puleggia e interruttore; Aron cuce la cinghia. Alla Midnight motore e cinghia sul mulino"
@@ -952,6 +1022,7 @@
     {
      "nome": "Grafite per le celle",
      "segno": "fatto",
+     "turno": "2026-12-28_10",
      "quando": "Noon del 28",
      "corto": "4 carichi scavati al Noon del 28, alle vecchie coltivazioni",
      "testo": "4 carichi scavati al Noon del 28, alle vecchie coltivazioni. Evening: Gromm li porta alla baia di carico dopo la galena"
@@ -959,6 +1030,7 @@
     {
      "nome": "Recipiente chiuso di piombo, per la criolite",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Da fare",
      "testo": "Da fare. Acido ✓: **2 giare e mezza di acido forte** dall'Afternoon del 28, concentrato in una bacinella foderata di lamiera di piombo con la cappa verso la fumarola. Piombo: **3 carichi di galena** scavati da Drogath all'Afternoon; all'Evening Gromm li porta alla baia di carico, poi vanno fusi. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite"
@@ -966,6 +1038,7 @@
     {
      "nome": "Filtro e vasche per l'allumina",
      "segno": "adesso",
+     "turno": "2026-12-28_18",
      "quando": "Evening del 28",
      "corto": "Accanto al recipiente a pressione un telaio con la tela di bast sopra una vasca di decantazione, per togliere il fango rosso dal…",
      "testo": "Evening del 28: accanto al recipiente a pressione un telaio con la tela di bast sopra una vasca di decantazione, per togliere il fango rosso dal liquido caldo, e una vasca col coperchio dove si deposita l'allumina bianca. Poi serve dove calcinarla"
@@ -973,6 +1046,7 @@
     {
      "nome": "Cella grande dell'alluminio",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Da fare",
      "testo": "Da fare"
@@ -980,6 +1054,7 @@
     {
      "nome": "Minerale di litio",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Mai trovato in casa, da cercare",
      "testo": "Mai trovato in casa, da cercare"
@@ -987,6 +1062,7 @@
     {
      "nome": "Cella piccola del litio",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Da fare",
      "testo": "Da fare"
@@ -1002,6 +1078,7 @@
     {
      "nome": "Crosta di salnitro",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Non si raccoglie più (Davide, 28 dicembre 13:19)",
      "testo": "**Non si raccoglie più** (Davide, 28 dicembre 13:19). Finita al Noon del 28: Nymeris ha lavorato l'ultimo sacco da 25 libbre"
@@ -1009,6 +1086,7 @@
     {
      "nome": "Salnitro raffinato",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Non serve più per la polvere (Davide, 28 dicembre 13:19)",
      "testo": "Non serve più per la polvere (Davide, 28 dicembre 13:19). Resta in magazzino"
@@ -1016,6 +1094,7 @@
     {
      "nome": "Polvere nera",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Produzione chiusa (Davide, 28 dicembre 13:19)",
      "testo": "**Produzione chiusa** (Davide, 28 dicembre 13:19): si finiscono i lotti cominciati e tutta la polvere va a Gundren. Afternoon del 28: Arzazi mandato a sigillare i lotti asciutti nel magazine vault, esito non narrato. Evening: Varrik porta a Gundren i vasi del vault e i due del banco di caricamento"
@@ -1023,6 +1102,7 @@
     {
      "nome": "Penetratori di tungsteno",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "36 nella cassa imbottita dal 22 dicembre, ne mancano 28 per 64 cartucce",
      "testo": "**36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia**. Noon del 28 ✓: utensile sagomato e fermo di Varrik, un penetratore in una passata sola passa i calibri di Iris. Produzione ferma finché Davide non riapre"
@@ -1030,6 +1110,7 @@
     {
      "nome": "Sabot",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Produzione sospesa (Davide, 28 dicembre, 03:37)",
      "testo": "**Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. 69 già fatti sul banco di caricamento. Sul Brak II restano **4 montanti** di lega (Baldrik a Kacia, Noon del 28), non tagliati"
@@ -1037,6 +1118,7 @@
     {
      "nome": "Bossoli da 14,50 mm",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "64 validi",
      "testo": "64 validi"
@@ -1044,6 +1126,7 @@
     {
      "nome": "Inneschi di rame",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "167 caricati il 23 dicembre, nella nicchia calda",
      "testo": "167 caricati il 23 dicembre, nella nicchia calda; la sede dei bossoli è su quella misura"
@@ -1051,6 +1134,7 @@
     {
      "nome": "Inneschi d'ottone",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Fermi",
      "testo": "Fermi: coppette da caricare quando Davide riapre"
@@ -1058,6 +1142,7 @@
     {
      "nome": "Montaggio delle cartucce",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Banco pronto dal Pre-dawn del 28; montaggio fermo, primo lotto fino a 36 quando Davide riapre",
      "testo": "Banco pronto dal Pre-dawn del 28; **montaggio fermo**, primo lotto fino a 36 quando Davide riapre"
@@ -1065,6 +1150,7 @@
     {
      "nome": "Prova di un colpo",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Al proofing bunker, dopo il primo lotto",
      "testo": "Al proofing bunker, dopo il primo lotto"
@@ -1080,6 +1166,7 @@
     {
      "nome": "Deep hole barrel boring rig",
      "segno": "fatto",
+     "turno": "2026-12-28_10",
      "quando": "Noon del 28",
      "corto": "Completa e pronta a forare (Iris a Durin, Noon del 28)",
      "testo": "**Completa e pronta a forare** (Iris a Durin, Noon del 28): motore 8, cinghia, linea d'olio, boccole guida, testa di taglio a 14,50 mm, barra lunga, due staffe a V coassiali, pozzetto di ritorno e serbatoio pieno di emulsione"
@@ -1087,6 +1174,7 @@
     {
      "nome": "Barre da forare",
      "segno": "fatto",
+     "turno": "2026-12-28_10",
      "quando": "Noon del 28",
      "corto": "Due, dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28)",
      "testo": "Due, dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28)"
@@ -1094,6 +1182,7 @@
     {
      "nome": "Mechanical rifling bench",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco)",
      "testo": "Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare"
@@ -1101,13 +1190,15 @@
     {
      "nome": "Prima canna forata",
      "segno": "fatto",
+     "turno": "2026-12-28_14",
      "quando": "Afternoon del 28",
-     "corto": "Afternoon del 28: prima barra forata da parte a parte a 14,50 mm, il calibro a tampone passa liscio",
+     "corto": "Prima barra forata da parte a parte a 14,50 mm, il calibro a tampone passa liscio",
      "testo": "Afternoon del 28: prima barra forata da parte a parte a 14,50 mm, il calibro a tampone passa liscio; la seconda a metà. Evening: finisce la seconda"
     },
     {
      "nome": "Rigatura",
      "segno": "adesso",
+     "turno": "2026-12-28_18",
      "quando": "Evening del 28",
      "corto": "Iris riga la prima canna, fresa a uncino sulla guida a spirale, con l'olio da taglio",
      "testo": "Evening del 28: Iris riga la prima canna, fresa a uncino sulla guida a spirale, con l'olio da taglio. Poi la seconda"
@@ -1123,6 +1214,7 @@
     {
      "nome": "Sei apparecchi con gancio",
      "segno": "fatto",
+     "turno": "2026-12-27_14",
      "quando": "Afternoon del 27",
      "corto": "Fatti all'Afternoon del 27",
      "testo": "Fatti all'Afternoon del 27"
@@ -1130,6 +1222,7 @@
     {
      "nome": "Centralino a selettore",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Sulla parete accanto al tubo acustico",
      "testo": "Sulla parete accanto al tubo acustico"
@@ -1137,6 +1230,7 @@
     {
      "nome": "Sala di Kacia, laboratorio, cancello, Aron",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Rispondono",
      "testo": "Rispondono"
@@ -1144,13 +1238,15 @@
     {
      "nome": "Imbocco dei tunnel secondari",
      "segno": "fatto",
+     "turno": "2026-12-28_06",
      "quando": "Morning del 28",
-     "corto": "Morning del 28: linea stesa, sesto apparecchio montato, suona",
+     "corto": "Linea stesa, sesto apparecchio montato, suona",
      "testo": "Morning del 28: linea stesa, sesto apparecchio montato, suona. Alla prova rispondono Kacia e Nymeris; cancello, Aron e imbocco muti perché non c'era nessuno. **Progetto finito**"
     },
     {
      "nome": "Uso negli ordini",
      "segno": "adesso",
+     "turno": "2026-12-28_18",
      "quando": "Evening del 28",
      "corto": "Dall'Evening del 28 deleghe e conti a distanza per telefono",
      "testo": "Dall'Evening del 28 deleghe e conti a distanza per telefono. Prima chiamata all'Evening: Durin ad Aron's post, per la cinghia del mulino"
@@ -1173,6 +1269,7 @@
     {
      "nome": "Tracciato",
      "segno": "fatto",
+     "turno": "",
      "quando": "",
      "corto": "Misurato",
      "testo": "Misurato: 2860 passi fino alle vecchie coltivazioni, pendenze da 2 a 4 gradi. Servono 1334 rotaie da tre metri per le due file, 1340 con curve e giunti"
@@ -1180,6 +1277,7 @@
     {
      "nome": "Rotaie e traversine",
      "segno": "fermo",
+     "turno": "",
      "quando": "",
      "corto": "Ferme",
      "testo": "**Ferme**: troppe per la forgia. Proposta a Davide: spola col Brak al posto dei binari. 24 barre di acciaio da utensili in rastrelliera"
@@ -1187,6 +1285,7 @@
     {
      "nome": "Carrelli ribaltabili",
      "segno": "adesso",
+     "turno": "",
      "quando": "",
      "corto": "Uno pronto",
      "testo": "Uno pronto: il carro a ruote flangiate con culla e leva. Ne serve un secondo"
@@ -1194,6 +1293,7 @@
     {
      "nome": "Argano elettrico",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Da fare",
      "testo": "Da fare: prima il motore"
@@ -1201,6 +1301,7 @@
     {
      "nome": "Tramoggia ai piedi dello skid way",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Da fare",
      "testo": "Da fare"
@@ -1208,6 +1309,7 @@
     {
      "nome": "Posa e collaudo",
      "segno": "manca",
+     "turno": "",
      "quando": "",
      "corto": "Dopo rotaie, argano e tramoggia",
      "testo": "Dopo rotaie, argano e tramoggia"
