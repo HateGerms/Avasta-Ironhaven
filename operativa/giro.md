@@ -4,7 +4,7 @@
 
 Procedura di una pagina (Davide, 27 dicembre 2026). Se entra una riga, ne esce un'altra. Una regola nuova si aggiunge solo se lo stesso errore capita due volte.
 
-**Quando.** Il giro si fa alle :35 dopo ogni turno (02, 06, 10, 14, 18, 22, ora di Dublino) e prende il nome della fase appena risolta. Prima `git pull`; se in [gestore](gestore.md) il gestore attivo non è chi fa il giro, non si scrive niente e si avvisa Davide. Dal 28 dicembre i giri partono da un'altra chat del progetto, avviati da Davide ([gestore](gestore.md)): il testo è qui sotto, in «Avvio da un'altra chat».
+**Quando.** Il giro si fa alle :35 dopo ogni turno (02, 06, 10, 14, 18, 22, ora di Dublino) e prende il nome della fase appena risolta. Prima `git pull`; se in [gestore](gestore.md) il gestore attivo non è chi fa il giro, non si scrive niente e si avvisa Davide. I giri arrivano come promemoria programmati nella chat indicata in [gestore](gestore.md), uno per turno: a fine giro si controlla che ci siano quelli delle 24 ore dopo e si aggiunge ciò che manca. Per avviarne uno a mano, il testo è qui sotto, in «Avvio da un'altra chat».
 
 **Sul sito.** Browser integrato sul PC di Davide, il cloud di riserva. Mai crediti, Store, Account, Chat, Discord, «Create image», creazione di personaggi; mai password. Ciò che spetta a Davide non va sul sito senza il suo sì.
 
@@ -35,6 +35,6 @@ Un messaggio breve in italiano: chi fa cosa nel turno che viene, una riga a test
 
 ## Avvio da un'altra chat
 
-Testo da incollare nella chat del progetto a ogni giro (Davide, 28 dicembre):
+Testo da incollare in una chat del progetto per avviare un giro a mano (Davide, 28 dicembre):
 
 > Claude — Giro di Avasta. Sei il gestore attivo di Ironhaven. Se il repo HateGerms/Avasta-Ironhaven non è nella sessione, aggiungilo e clonalo, poi git pull. Leggi in operativa/gestore.md le righe «Gestore attivo» e «Specialisti in carica» e segui operativa/giro.md per il turno appena risolto: lo dice l'ora di Dublino (02 Pre-dawn, 06 Morning, 10 Noon, 14 Afternoon, 18 Evening, 22 Midnight). Prima rileggi stato.md, attese.md, le ultime decisioni in allineamenti/decisioni.md e l'ultimo registro in registri/. Leggi le undici schede col browser integrato del mio PC con le funzioni di strumenti/sito.js (riserva: browser nel cloud), salva le letture, scrivi gli ordini del turno dopo (alla Midnight anche il Morning nella seconda casella), passali a check.py col Gear vero, rileggili dal server, poi registro corto, stato, commit su main e pagina «Ironhaven oggi» (operativa/pagina.md). Se trovi letture già salvate ma caselle vuote, riprendi da lì. Il Light Glass è nerfato. Alla fine un messaggio breve in italiano con chi fa cosa e i numeri nuovi.
