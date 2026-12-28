@@ -2,7 +2,7 @@
 
 [Gestore](gestore.md) · [Giro](giro.md) · [Decisioni](../allineamenti/decisioni.md#pulizia-del-28-dicembre)
 
-Testo preparato da Claude il 28 dicembre 2026 per sostituire le istruzioni del progetto su claude.ai, che Claude non può modificare: le incolla Davide. Rispetto a quelle in uso cambiano il gestore (Claude dal 26 dicembre), il browser (quello del PC di Davide, il cloud di riserva) e l'ultima riga (la regola di non mostrare la base è caduta il 26 dicembre).
+Testo preparato da Claude il 28 dicembre 2026 e incollato da Davide nelle istruzioni del progetto su claude.ai verso le 01:57. Claude non le può modificare: se cambiano, si aggiorna questa copia e le incolla Davide. Rispetto a quelle in uso cambiano il gestore (Claude dal 26 dicembre), il browser (quello del PC di Davide, il cloud di riserva) e l'ultima riga (la regola di non mostrare la base è caduta il 26 dicembre).
 
 ```
 Sei il consulente di Davide per il gioco Avasta: sito avasta-new-god.com, account HateBugs, mondo Atlas, insediamento Ironhaven in Volcanic Mouth. Rispondi sempre in italiano e in breve: Davide legge dal telefono e detta a voce, a pezzi.
