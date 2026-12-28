@@ -74,6 +74,11 @@ def piano_testo(testo):
     return re.sub(r"\*\*|`", "", pulito(testo))
 
 
+def messaggio(testo):
+    """Un messaggio da copiare così com'è: restano il **grassetto** e gli a capo, che nella tabella sono scritti <br>."""
+    return re.sub(r"[ \t]*<br\s*/?>[ \t]*", "\n", pulito(testo))
+
+
 def celle(r):
     return [c.strip() for c in re.split(r"(?<!\\)\|", r.strip().strip("|"))]
 
@@ -308,7 +313,7 @@ def foglio(d):
                                 corto=in_breve(piano_testo(ora[:1].upper() + ora[1:]), 150), ora=ora[:1].upper() + ora[1:],
                                 finora=testo[:i].strip() if i > 0 else ""))
     casi = d["ratiba"]
-    messaggi = [piano_testo(c["testo"]) for c in casi if c["tipo"] == "da mandare" and c["testo"]]
+    messaggi = [messaggio(c["testo"]) for c in casi if c["tipo"] == "da mandare" and c["testo"]]
     domande = [re.sub(r"^Messaggio a Ratiba:\s*|\s*Testo pronto in (\[[^\]]+\]\([^)]*\)|[^.]*)\.", "", x) for x in d["aspettano"][0]]
     scala = [dict(titolo=pulito(p["titolo"]), tipo=p["tipo"], obiettivo=pulito(p["obiettivo"]), nota=pulito(p["pausa"] or p["nota"]),
                   pezzi=[passo(x, prossimo) for x in p["pezzi"]]) for p in d["progetti"]]

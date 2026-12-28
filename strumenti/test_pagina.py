@@ -54,8 +54,10 @@ class Pagina(unittest.TestCase):
 
     def test_ogni_messaggio_da_mandare_e_nei_dati(self):
         d = P.dati()
-        pronti = [P.piano_testo(c["testo"]) for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
+        pronti = [P.messaggio(c["testo"]) for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
         self.assertEqual(P.foglio(d)["ratiba"]["messaggi"], pronti)
+        self.assertEqual(P.messaggio("Hi Ratiba, one thing.<br><br>**Account:** HateBugs<br>- Where: terrace"),
+                         "Hi Ratiba, one thing.\n\n**Account:** HateBugs\n- Where: terrace")
 
     def test_una_macchina_non_trovata_porta_la_sua_segnalazione(self):
         d = P.dati()
