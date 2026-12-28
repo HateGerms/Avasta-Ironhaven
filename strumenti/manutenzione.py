@@ -172,6 +172,12 @@ def ricostruisci(catalogo, eventi):
         for k, motivo in chiarite.items():
             esigi(k in beni and beni[k]["assenza"] and len(motivo.split()) >= 2,
                   "Chiusura senza caso o senza causa per " + k)
+            # Davide, 28 dicembre 2026: chi chiude un'assenza dice nello stesso evento che fine ha fatto la macchina.
+            # Ritrovata, o rimessa da Ratiba: va anche in citati e vale come nominata, senza visita apposta di Aron.
+            # Persa per sempre: accessi con Sospeso. «Chiusa ma ancora da far nominare» non si può scrivere.
+            esigi(k in citati or e.get("accessi", {}).get(k) == "Sospeso",
+                  "Assenza chiusa senza dire che fine ha fatto " + k + ": metterla anche in citati (ritrovata o rimessa da "
+                  "Ratiba, vale come nominata) oppure in accessi come Sospeso (persa per sempre)")
             beni[k].update(assenza="", dichiarazione="", incarico="", tentativi=0)
         for k in incarichi | set(visite):
             esigi(beni[k]["fonte"].isdecimal() or beni[k]["fonte"] <= t, "Incarico precedente alla costruzione")

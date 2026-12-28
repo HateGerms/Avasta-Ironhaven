@@ -399,12 +399,25 @@ class Manutenzione(unittest.TestCase):
         self.giro("14", assenze={"tornio": "Tornio assente"})
         self.assertEqual(self.stato()["tornio"]["assenza"], "2026-12-24_10")
         self.assertEqual(self.pagina.read_text().count("2026-12-24_10.tornio"), 1)
+        # Davide, 28 dicembre 2026: un'assenza non si chiude senza dire che fine ha fatto la macchina
+        with self.assertRaisesRegex(ValueError, "senza dire che fine ha fatto tornio"):
+            self.giro("18", chiarite={"tornio": "Rimesso dallo sviluppatore"})
+        self.eventi.pop()
+        self.assertEqual(self.stato()["tornio"]["assenza"], "2026-12-24_10")                 # il caso resta aperto
         self.giro("18", chiarite={"tornio": "Ritrovato dal tecnico in officina"}, citati=["tornio"])
+        self.assertEqual((self.stato()["tornio"]["assenza"], self.stato()["tornio"]["menzione"]), ("", "2026-12-24_18"))  # vale come nominata
         self.assertIn("tornio", calendario(self.stato(), self.eventi))
         self.assertNotIn("2026-12-24_10.tornio", self.pagina.read_text())
         self.giro("22", rapporto="ricevuto", nota="Riepilogo completato",
                   assenze={"tornio": frase})
         self.assertEqual(self.stato()["tornio"]["assenza"], "2026-12-24_22")
+
+    def test_una_macchina_persa_per_sempre_si_chiude_sospesa(self):
+        self.giro("06")
+        self.giro("10", assenze={"fresa": "La fresa non esiste più"})
+        self.giro("14", chiarite={"fresa": "Smontata per i pezzi, non torna"}, accessi={"fresa": "Sospeso"}, nota="Fresa smontata")
+        s = self.stato()
+        self.assertEqual((s["fresa"]["assenza"], s["fresa"]["accesso"]), ("", "Sospeso"))
 
     def test_rapporto_assente_e_guasto_non_aprono_un_caso(self):
         self.giro("06")
