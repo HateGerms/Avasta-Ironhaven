@@ -17,7 +17,7 @@ Procedura di una pagina (Davide, 27 dicembre 2026). Se entra una riga, ne esce u
 5. **Controllare il formato** con `check.check(testi, turno=..., dove=..., gear=...)` e il Gear vero. Al Pre-dawn gli abitanti dormono: `dormono=["Arzazi", "Aron", "Lollino", "Fabbro"]`, Kacia sveglia per il rapporto a Nymeris.
 6. **Salvare, scrivere, rileggere.** Testi in `piani/<turno risolto>.json` con `piano.nuovo` (più `in_breve`, le righe in italiano per Davide), commit, poi sul sito. Ogni casella si rilegge dal server e si spunta con `piano.segna`; il giro è fatto quando `piano.completo` è vero.
 7. **Registrare** in un commit su `main`: registro corto, stato, attese, tabelle, letture. Senza questo passo il giro non è chiuso.
-8. **Aggiornare la pagina per il telefono.** Nel piano la chiave `in_breve`, una riga in italiano per personaggio e per casella; poi `python3 strumenti/pagina.py`, che riscrive `pagina/dati.json`: il file va su `main` col giro e si carica nell'artefatto «Ironhaven oggi» ([come](pagina.md)).
+8. **Aggiornare la pagina per il telefono.** Nel piano la chiave `in_breve`, una riga in italiano per personaggio e per casella; poi `python3 strumenti/pagina.py`, che riscrive `docs/dati.json`: il file va su `main` col giro e la pagina «Atlas oggi» su GitHub si aggiorna da sola ([come](pagina.md)).
 
 ## Fasi particolari
 

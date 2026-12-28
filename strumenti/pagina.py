@@ -1,11 +1,11 @@
 """I dati della pagina «Atlas oggi», il resoconto per il telefono di Davide. Elaborazione locale, senza rete.
 
-La pagina è fissa e sta su git, in pagina/: index.html, pagina.css, pagina.js. A ogni turno cambia solo
-pagina/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, stato, attese, progetti,
+La pagina è fissa e sta su git, in docs/ (la cartella che GitHub mostra come sito): index.html, pagina.css, pagina.js. A ogni turno cambia solo
+docs/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, stato, attese, progetti,
 segnalazioni, manutenzione (operativa/pagina.md).
 
-    python3 strumenti/pagina.py            riscrive pagina/dati.json
-    python3 strumenti/pagina.py --unica    in più pagina/unica.html, un file solo da guardare senza pubblicare niente
+    python3 strumenti/pagina.py            riscrive docs/dati.json
+    python3 strumenti/pagina.py --unica    in più docs/unica.html, un file solo da guardare senza pubblicare niente
 
 Se i dati hanno un guasto il file non si tocca: la pagina resta al turno prima e lo dice da sola.
 """
@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 import manutenzione as m
 
 RADICE = Path(__file__).resolve().parents[1]
-PAGINA = Path(__file__).resolve().parents[1] / "pagina"  # la pagina fissa: non segue RADICE nelle prove
+PAGINA = Path(__file__).resolve().parents[1] / "docs"  # la pagina fissa: non segue RADICE nelle prove
 DUBLINO = ZoneInfo("Europe/Dublin")
 TURNO = re.compile(r"\d{4}-\d\d-\d\d_\d\d")
 ORDINE = ["Vera", "Nyx", "Iris", "Julia", "Varrik", "Aeryth", "Drogath", "Nymeris", "Gromm", "Baldrik", "Durin"]
@@ -292,7 +292,7 @@ def macchine(d, casi):
 
 
 def foglio(d):
-    """Tutto ciò che la pagina mostra, in parole semplici: è il contenuto di pagina/dati.json."""
+    """Tutto ciò che la pagina mostra, in parole semplici: è il contenuto di docs/dati.json."""
     t = d["turno"]
     prossimo = d["prossimi"][0][1] if d["prossimi"] else (quando(t) + timedelta(hours=4)).strftime("%Y-%m-%d_%H")
     giorno = lambda x: f"{int(x[8:10])} {MESI[int(x[5:7]) - 1]}"
@@ -366,12 +366,12 @@ def scrivi(con_unica=False):
     f = foglio(dati())
     guasti = controlla(f)
     if guasti:
-        sys.exit("pagina/dati.json non toccato, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
+        sys.exit("docs/dati.json non toccato, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("pagina/dati.json:", f["turno"]["id"], "risolto,", f["prossimo"]["id"], "in arrivo,", (PAGINA / "dati.json").stat().st_size, "byte")
+    print("docs/dati.json:", f["turno"]["id"], "risolto,", f["prossimo"]["id"], "in arrivo,", (PAGINA / "dati.json").stat().st_size, "byte")
     if con_unica:
         (PAGINA / "unica.html").write_text(unica(f), encoding="utf-8")
-        print("pagina/unica.html:", (PAGINA / "unica.html").stat().st_size, "byte")
+        print("docs/unica.html:", (PAGINA / "unica.html").stat().st_size, "byte")
 
 
 if __name__ == "__main__":
