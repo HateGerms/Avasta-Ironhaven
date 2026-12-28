@@ -10,15 +10,15 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 ## 1. Munizioni armor piercing
 
-> **Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Continuano polvere e salnitro.
+> **Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Dalle 13:19 ferma anche la polvere: si finiscono i lotti cominciati e tutta la polvere nera va a Gundren.
 
 **Obiettivo** · **300 colpi completi**, sabot con penetratore e tutto il resto, **coi materiali che il gioco usa già**: sabot di lega alluminio-litio della nave, bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera ([Davide, 28 dicembre 03:06](decisioni.md#trecento-colpi-coi-materiali-ideali)), e una riserva di polvere che si rifà ogni giorno. **Priorità di Davide**, 25 dicembre. Al 28 dicembre: 69 sabot, 36 penetratori d'acciaio al tungsteno, 64 bossoli d'ottone, 64 coppette d'ottone da caricare, 167 inneschi di rame.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
 | Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | **Finita** al Noon del 28: Nymeris ha lavorato l'ultimo sacco da 25 libbre. Altra crosta alle pozze con Nyx di notte |
-| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Macinato nel magazine vault e nei vasi. Morning del 28: 22 libbre raffinate. Noon: 8 libbre dall'ultimo sacco |
-| Polvere, un lotto al giorno | Arzazi | Salnitro, zolfo, carbone | 12 libbre in vasi sigillati nel magazine vault. Morning del 28: un altro lotto, peso non detto. Noon: Arzazi macina lo zolfo. Afternoon: un altro lotto, e dice a Kacia quante libbre |
+| Salnitro raffinato | — | — | ⏹️ Non serve più per la polvere (Davide, 28 dicembre 13:19). Resta in magazzino |
+| Polvere nera | Arzazi | — | ⏹️ **Produzione chiusa** (Davide, 28 dicembre 13:19): si finiscono i lotti cominciati e tutta la polvere va a Gundren ([decisione](decisioni.md#polvere-nera-basta-produrla-tutta-a-gundren)) |
 | Penetratori di tungsteno | Iris al tornio; fermi dal 28 dicembre; al Noon del 28 solo l'utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia**. Noon del 28 ✅: utensile sagomato e fermo di Varrik, un penetratore in una passata sola passa i calibri di Iris. Produzione ferma finché Davide non riapre |
 | Sabot | Iris | Lamiere di lega dalla nave; poi lega alluminio-litio prodotta in casa (Davide, 28 dicembre, 03:29) | ⏸️ **Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. 69 già fatti sul banco di caricamento. Sul Brak II restano **4 montanti** di lega (Baldrik a Kacia, Noon del 28), non tagliati |
 | Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | ✅ 64 validi |

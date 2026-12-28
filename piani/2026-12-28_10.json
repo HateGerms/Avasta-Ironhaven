@@ -26,7 +26,7 @@
    "At the old ore workings with your great troll strength dig all shift at the galena vein Durin marked with chalk, with your massive high carbon steel troll pick, staying clear of the weak roof Durin marked. Pile the galena in full cart loads beside your four loads of graphite, ready for Gromm's hovering cart, counting each load aloud as you pile it."
   ],
   "Nymeris": [
-   "In the chemistry laboratory tell Arzazi to make another lot of black powder from the ground saltpeter in the magazine vault as Julia taught him, his first job, and to tell Kacia Binva aloud how many pounds he made. Then boil your seven jars of dilute sulfuric acid down into strong acid in a lead lined pan on the hotplate, making the pan first if none lies ready, its fumes out through the vent into the draught of a fumarole, and tell Kacia Binva aloud how many jars of strong acid you filled."
+   "In the chemistry laboratory tell Arzazi to seal in lidded jars every dry lot of black powder in the warm rock niche and carry them to the magazine vault, his first job, and to tell Kacia Binva aloud how many pounds lie there. Then boil your seven jars of dilute sulfuric acid down into strong acid in a lead lined pan on the hotplate, making the pan first if none lies ready, its fumes out through the vent into a fumarole, and tell Kacia Binva aloud how many jars you filled."
   ],
   "Gromm": [
    "Staying in Volcanic Mouth, go out through Inner Siege Gate 2 with Nyx and the Brak, your hovering cart, to the goat runs and approach trails of the box canyon where Arzazi gathered hibiscus bast, guarding Nyx with your greatsword. With your great troll strength cut with your heavy iron axe the stems of every stand of wild hibiscus Nyx finds and load the Brak full. Then bring them to Kacia Binva in Zone D for retting into bast fibre and tell her aloud how many bundles you brought."
@@ -97,7 +97,7 @@
    "Scava la galena alle vecchie coltivazioni, per il piombo."
   ],
   "Nymeris": [
-   "Arzazi a un altro lotto di polvere; lei concentra le sette giare di acido."
+   "Arzazi sigilla i lotti di polvere asciutti e li porta nel vault, niente lotti nuovi; lei concentra le sette giare di acido."
   ],
   "Gromm": [
    "Con Nyx per la fibra: taglia gli steli d'ibisco, li porta a Kacia col Brak."
@@ -108,5 +108,18 @@
   "Durin": [
    "Con Fabbro: contrappeso sulla valvola, riscaldatore elettrico e prova a vapore del recipiente; Lollino ai mattoni."
   ]
- }
+ },
+ "correzioni": [
+  {
+   "ora": "2026-12-28T13:22Z",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "Prima casella (Afternoon). Davide, 13:19: «Ok basta produrre polvere da sparo. Finiamo tutti i batch e diamo tutto a Gundren quando possibile.» Arzazi non fa un altro lotto: sigilla i lotti asciutti della nicchia calda, li porta nel magazine vault e dice a Kacia quante libbre ci sono in tutto. La frase sull'acido resta, accorciata.",
+   "prima": {
+    "Nymeris": "In the chemistry laboratory tell Arzazi to make another lot of black powder from the ground saltpeter in the magazine vault as Julia taught him, his first job, and to tell Kacia Binva aloud how many pounds he made. Then boil your seven jars of dilute sulfuric acid down into strong acid in a lead lined pan on the hotplate, making the pan first if none lies ready, its fumes out through the vent into the draught of a fumarole, and tell Kacia Binva aloud how many jars of strong acid you filled."
+   },
+   "verifica": "prima casella riletta dal server: 476 caratteri, testo identico al piano; seconda casella vuota"
+  }
+ ]
 }

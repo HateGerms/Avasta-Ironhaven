@@ -8,7 +8,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). Le scorte s
 
 | Voce | Quanto | Fonte | Per cosa |
 |---|---|---|---|
-| Polvere nera | 12 libbre in vasi (2 portati da Aeryth al banco di caricamento), più circa 1 libbra grossa e riserve nel vault | Kacia a Nymeris, Pre-dawn del 28 | Munizioni |
+| Polvere nera | 12 libbre in vasi (2 portati da Aeryth al banco di caricamento), più circa 1 libbra grossa e riserve nel vault | Kacia a Nymeris, Pre-dawn del 28 | Tutta a Gundren (Davide, 28 dicembre 13:19) |
 | Miscela d'innesco | 28 once, umida, in bacinella coperta al laboratorio | Nymeris a Kacia, Midnight del 27 | Inneschi |
 | Inneschi di rame caricati | 167, duri e asciutti, sul banco di caricamento | Julia, Pre-dawn del 28 | Prime cartucce |
 | Coppette d'innesco d'ottone con incudinetta | 64, nella scatola di Iris | Iris, Midnight del 27 | Cartucce |

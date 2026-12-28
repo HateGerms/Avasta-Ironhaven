@@ -409,3 +409,13 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Chi è nello stesso posto dell'abitante gli parla a voce, come prima.
 - Provato finora solo dal centralino verso le stazioni (📜 "a call turned on the switchboard rings it"). Una chiamata da un'altra stazione è da provare. Se la cronaca mostra che una chiamata non passa, per quel caso si torna al tubo e lo si annota.
 - [Frase modello](../fonti/04-situazioni.md) `E16b`, passata da check.py.
+
+## Polvere nera: basta produrla, tutta a Gundren
+
+**Davide, 28 dicembre 2026, 13:19 di Dublino.** «Ok basta produrre polvere da sparo. Finiamo tutti i batch e diamo tutto a Gundren quando possibile.»
+
+- **Niente più lotti di polvere nera.** Si finiscono quelli già cominciati: all'Afternoon del 28 Arzazi sigilla i lotti asciutti della nicchia calda e li porta nel magazine vault; un lotto ancora umido si sigilla quando è asciutto. Niente più crosta di salnitro raccolta per la polvere. Lo zolfo serve ancora per l'acido.
+- **Tutta la polvere nera a Gundren** Ironskin, l'alleato, quando si può: i vasi del magazine vault, i 2 vasi portati da Aeryth al banco di caricamento, la libbra grossa e i lotti finiti. Claude legge «tutto» come tutta la polvere nera, non le cartucce già caricate nei Gear, né il salnitro, lo zolfo o gli inneschi.
+- Consegna con la frase già riuscita il 27 (📝 "give Gundren Ironskin, your ally, to keep in his own pack, … keeping them in your pack if he is away"), da chi è sulla upper forge terrace accanto al suo banco. Chi porta i vasi dice a voce quanti sono. Se Gundren non c'è, i vasi restano a chi li porta e si riprova al turno dopo.
+- Corretto sul sito l'Afternoon di Nymeris ([piano](../piani/2026-12-28_10.json)).
+- Arzazi resta senza mestiere fisso dopo la polvere: lo decide Davide.
