@@ -392,5 +392,5 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - **Obiettivo nuovo della linea delle munizioni: 300 colpi completi**, ognuno col materiale migliore per il suo pezzo. Claude lo legge come 300 cartucce finite (sabot, penetratore, bossolo, innesco, polvere).
 - Stato alla Midnight del 27: 69 sabot di lega alluminio-litio (Gear di Iris), 36 penetratori d'acciaio al tungsteno temprato (22 dicembre), 64 bossoli d'ottone, 64 coppette d'innesco d'ottone con incudinetta da caricare, 167 inneschi di rame caricati il 23.
-- Errore di Claude annotato: le 64 coppette d'ottone furono ordinate a Iris il 27 senza aver trovato i 167 inneschi di rame già pronti. Con «materiali ideali» l'innesco giusto resta quello d'ottone; quelli di rame sono riserva.
-- Da decidere con Davide: materiale dei penetratori (oggi acciaio al tungsteno; più denso sarebbe una lega di tungsteno o il carburo col cobalto, lavorazione nuova), polvere (oggi nera), quante cartucce di prova montare coi pezzi vecchi.
+- Errore di Claude annotato: le 64 coppette d'ottone furono ordinate a Iris il 27 senza aver trovato i 167 inneschi di rame già pronti.
+- Claude non dà consigli tecnici reali sulla progettazione delle munizioni (materiali, polvere, inneschi): la linea va avanti nel gioco con quello che il gioco ha già. La proposta di Claude di cambiare materiale ai penetratori è ritirata (28 dicembre, 02:44).
