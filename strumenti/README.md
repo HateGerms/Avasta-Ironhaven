@@ -19,7 +19,7 @@ Prove: `python3 -m unittest discover -s strumenti -p 'test_*.py'`.
 
 Il browser non passa file al workspace: quello che si legge nella pagina arriva solo come risultato di uno strumento. Per non ricopiare tutto a mano si confronta con le impronte (`window.__hh` in `sito.js`, `gear.hh` in Python, stesso conto). Metodo usato al Pre-dawn del 28 dicembre:
 
-1. Nella pagina: `window.__leggiTutti()`, poi guardare `window.__Rfine` finché è vero. Una lettura alla volta per scheda, in background, così lo strumento non va in timeout.
+1. Aprire prima la scheda di un personaggio e solo dopo incollare `sito.js`: dalla dashboard il primo clic ricarica la pagina e le funzioni si perdono. Nella pagina: `window.__leggiTutti()`, poi guardare `window.__Rfine` finché è vero. Una lettura alla volta per scheda, in background, così lo strumento non va in timeout.
 2. Un riepilogo: per ognuno turno, `inCalcolo`, numero di voci e di scene, salute, posto, lunghezza delle caselle. Tutti devono avere il turno appena risolto.
 3. **Gear**: `window.__impronte()` nella pagina e `gear.impronte(gear.carica(turno_prima))` nel workspace. Se i numeri sono uguali il Gear non è cambiato. Se no, solo per quei personaggi si stampano le impronte voce per voce: un'impronta che manca è una voce uscita, una nuova è una voce entrata, e di quella sola si stampa il testo dalla pagina. Ricostruito il Gear, le impronte devono tornare uguali.
 4. **Caselle**: l'impronta della prima casella si confronta con `gear.hh` dei testi in `piani/`. Se coincide, nella lettura va il testo del piano.

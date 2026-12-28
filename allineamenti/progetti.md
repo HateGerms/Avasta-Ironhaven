@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-**Ultimo aggiornamento** · Morning del 28 dicembre (`2026-12-28_06`), con gli ordini del Noon.
+**Ultimo aggiornamento** · Noon del 28 dicembre (`2026-12-28_10`), con gli ordini dell'Afternoon.
 
 ## 1. Munizioni armor piercing
 
@@ -16,11 +16,11 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | Al Morning del 28 Nymeris ne lavora circa 70 libbre; ne restano 25 nell'ultimo sacco |
-| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Macinato nel magazine vault e nei vasi. Morning del 28: 22 libbre raffinate. Noon: l'ultimo sacco |
-| Polvere, un lotto al giorno | Arzazi | Salnitro, zolfo, carbone | 12 libbre in vasi sigillati nel magazine vault. Morning del 28: Arzazi a un altro lotto, peso non detto. Noon: macina lo zolfo per il prossimo |
-| Penetratori di tungsteno | Iris al tornio; fermi dal 28 dicembre; al Noon del 28 solo l'utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia**. Noon del 28: Varrik fa utensile sagomato e fermo |
-| Sabot | Iris | Lamiere di lega dalla nave; poi lega alluminio-litio prodotta in casa (Davide, 28 dicembre, 03:29) | ⏸️ **Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. 69 già fatti sul banco di caricamento. Sulla scheda di Baldrik il Brak II porta ancora 📜 "remaining salvaged Aluminum-Lithium alloy struts": al Noon del 28 Baldrik li conta e lo dice a Kacia, senza tagliarli |
+| Crosta di salnitro | Nyx raccoglie di notte, Gromm la porta col Brak | Sacchi | **Finita** al Noon del 28: Nymeris ha lavorato l'ultimo sacco da 25 libbre. Altra crosta alle pozze con Nyx di notte |
+| Salnitro raffinato | Nymeris al laboratorio | Crosta, vasi col coperchio | Macinato nel magazine vault e nei vasi. Morning del 28: 22 libbre raffinate. Noon: 8 libbre dall'ultimo sacco |
+| Polvere, un lotto al giorno | Arzazi | Salnitro, zolfo, carbone | 12 libbre in vasi sigillati nel magazine vault. Morning del 28: un altro lotto, peso non detto. Noon: Arzazi macina lo zolfo. Afternoon: un altro lotto, e dice a Kacia quante libbre |
+| Penetratori di tungsteno | Iris al tornio; fermi dal 28 dicembre; al Noon del 28 solo l'utensile sagomato di Varrik | Acciaio al tungsteno, calibri | **36 nella cassa imbottita** dal 22 dicembre, ne mancano 28 per 64 cartucce. A mano erano 5-7 per turno: **collo di bottiglia**. Noon del 28 ✅: utensile sagomato e fermo di Varrik, un penetratore in una passata sola passa i calibri di Iris. Produzione ferma finché Davide non riapre |
+| Sabot | Iris | Lamiere di lega dalla nave; poi lega alluminio-litio prodotta in casa (Davide, 28 dicembre, 03:29) | ⏸️ **Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. 69 già fatti sul banco di caricamento. Sul Brak II restano **4 montanti** di lega (Baldrik a Kacia, Noon del 28), non tagliati |
 | Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | ✅ 64 validi |
 | Inneschi di rame | — | — | 167 caricati il 23 dicembre, nella nicchia calda; la sede dei bossoli è su quella misura |
 | Inneschi d'ottone | Nymeris | Miscela umida (28 once), 64 coppette con incudinetta di Iris | Fermi: coppette da caricare quando Davide riapre |
@@ -38,11 +38,11 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 | Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo |
 | Pompa del raffreddamento | Baldrik | — | ✅ Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik |
 | Collegamento della pompa al circuito alieno | Baldrik | Brak II sulla Central Promenade, fonte chiusa e spenta | ✅ Morning del 28: pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; gira col Volt senza perdite |
-| Radiatore del raffreddamento | Baldrik | Tubi di rame, collettori, flange per i tubi della pompa | Chiesto dalla cronaca del Morning del 28 (📜 "a proper cooling radiator or a big reservoir to handle the heat"). Noon del 28: lo costruisce al banco e lo prova pieno d'acqua |
-| Cavi pesanti e interruttori dell'uscita | Da assegnare all'Afternoon | Lingotti di rame, trafila | 📜 "heavy copper cables and switches for the output power". Da fare |
-| Quadro di comando con interblocchi | Da assegnare all'Afternoon: Aeryth, dopo lo strumento | Comando a distanza di Aeryth | 📜 "a wired control box with safety interlocks". Da fare |
+| Radiatore del raffreddamento | Baldrik | Tubi di rame, collettori, flange per i tubi della pompa | ✅ Costruito al Noon del 28: otto tubi di rame fra due collettori, flange per la pompa, tiene asciutto dopo due giunti rifatti, 3,5 litri. Sul banco di Baldrik. Afternoon: lo monta sul circuito al Brak II e fa girare la pompa col Volt |
+| Cavi pesanti e interruttori dell'uscita | Varrik | Lingotti di rame, trafila | 📜 "heavy copper cables and switches for the output power". Afternoon del 28: due cavi a trefoli isolati da dieci metri coi capicorda e un interruttore a coltello a due poli su base di ceramica |
+| Quadro di comando con interblocchi | Aeryth | Comando a distanza di Aeryth | 📜 "a wired control box with safety interlocks". Afternoon del 28: chiave, pulsante d'arresto e relè che chiudono l'uscita solo con la pompa in moto, morsetti per comando a distanza, pompa e interruttore; poi nello zaino di Aeryth |
 | Comando a distanza | Aeryth | — | ✅ Pulsante, cavo e protezione nel Gear di Aeryth, da collegare alla fonte |
-| Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | Ordinato al Noon del 28 ([Davide, 02:14](decisioni.md#vasca-dello-zinco-sospesa)); finito prima della prima accensione, poi nello zaino di Aeryth |
+| Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | ✅ Noon del 28: 📜 "heavy-current moving-needle ammeter … calibrated up to 60 amperes", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale |
 | Scudo d'acciaio e ceramica | Baldrik | — | ✅ In piedi davanti al Brak II sulla Central Promenade dal Morning del 28 |
 | Controllo all'avvio | Con doti di razza e abilità dei personaggi, senza la lente ([Davide, 27 dicembre](decisioni.md#nerf-del-light-glass)) | — | Alla prima accensione, turno a parte, big arc furnace spento, abitanti lontani |
 
@@ -82,10 +82,10 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Deep hole barrel boring rig | Baldrik, Iris | — | Motore 8, cinghia, linea d'olio, boccole guida ✅; testa di taglio a 14,50 mm e barra lunga allineata ✅ (Morning del 28). Mancano 📜 "rigid coaxial barrel-clamping chucks or brackets", barre intestate e centrate, 📜 "a filled cutting-emulsion reservoir with a chip-flushing return sump": Iris al Noon del 28 |
-| Barre da forare | Durin | — | ✅ Due, dritte, da 95 cm; da intestare e centrare (Iris, Noon del 28) |
+| Deep hole barrel boring rig | Baldrik, Iris | — | ✅ **Completa e pronta a forare** (Iris a Durin, Noon del 28): motore 8, cinghia, linea d'olio, boccole guida, testa di taglio a 14,50 mm, barra lunga, due staffe a V coassiali, pozzetto di ritorno e serbatoio pieno di emulsione |
+| Barre da forare | Durin | — | ✅ Due, dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28) |
 | Mechanical rifling bench | — | — | ✅ Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare |
-| Prima canna forata | Baldrik o Durin | Perforatrice pronta | Dall'Afternoon del 28, se Iris chiude i tre pezzi |
+| Prima canna forata | Iris | Perforatrice pronta | Afternoon del 28: Iris fora la prima barra e la prova con un calibro a tampone, poi comincia la seconda. Dopo: rigatura al mechanical rifling bench |
 
 ## 7. Lega alluminio-litio
 
@@ -93,12 +93,12 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Cella della soda | Julia | Vaso poroso di Aron, bacchette di carbone, salgemma | ✅ In funzione dal Morning del 28: 3 vasi di soda diluita in tre ore, sfiato del cloro nella fumarola. Noon: gira tutto il turno e Julia concentra la soda |
-| Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio | Lamiera d'acciaio, guarnizione di piombo; collo di 30 cm in tutti e due gli ordini | Morning del 28: corpo forgiato e chiodato, coperchio a 12 bulloni con guarnizione, rubinetto e pezzi della valvola. Noon: tenuta delle giunture, prova ad acqua, coperchio montato, sostegno; Durin dice cosa manca alla prima carica |
-| Mattoni refrattari | Lollino | Caolino, bauxite | Morning e Noon del 28, numero non detto; poi ad asciugare e cuocere |
-| Bauxite macinata | Da assegnare | Mucchio da circa 1200 libbre accanto al big arc furnace (17 dicembre, da ricontare) | Da fare; quella fine è finita |
-| Grafite per le celle | Da assegnare | Vena segnata da Durin alle vecchie coltivazioni (📜 "the black baked graphite layer") | Noon del 28: Drogath la scava e la ammucchia a carichi |
-| Recipiente chiuso di piombo, per la criolite | Da assegnare | Piombo, fluorite, acido | Da fare. Acido: 7 giare diluite al Morning del 28, una un po' scarsa; al Noon Nymeris ricarica la camera di piombo |
+| Cella della soda | Julia | Vaso poroso di Aron, bacchette di carbone, salgemma | ✅ In funzione dal Morning del 28. Noon: un altro vaso di soda diluita; i quattro vasi bolliti nel paiolo danno **1 vaso e mezzo di soda forte**. Resa bassa: all'Afternoon Julia costruisce accanto una seconda cella uguale |
+| Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio | Lamiera d'acciaio, guarnizione di piombo; collo di 30 cm in tutti e due gli ordini | Noon del 28 ✅: giunture cianfrinate, seconda prova ad acqua asciutta, coperchio da 38 cm a dodici bulloni con guarnizione, rubinetto e corpo della valvola, sostegno a quattro gambe. 📜 Mancano "a calibrated spring or counterweight on the safety valve, a staged firebox or heating arrangement beneath the stand, and its initial chemical and ore charge". Afternoon: leva e contrappeso sulla valvola, riscaldatore elettrico al nichel-cromo sotto il sostegno, prova a vapore da dietro un riparo |
+| Mattoni refrattari | Lollino | Caolino, bauxite | Morning del 28, numero non detto; Noon: **18** pressati e messi ad asciugare. Afternoon: ancora tutto il turno. Poi la cottura |
+| Bauxite macinata | Da assegnare | Mucchio da circa 1200 libbre accanto al big arc furnace (17 dicembre, da ricontare); un motore, il dodicesimo è da montare | Da fare; quella fine è finita. **Serve un mulino a motore**: il motorized trip hammer per Aron non c'è. Prossimo pezzo, all'Evening |
+| Grafite per le celle | Drogath; Gromm col Brak | Vena segnata da Durin alle vecchie coltivazioni (📜 "the black baked graphite layer") | ✅ Noon del 28: Drogath ne scava **4 carichi**, ammucchiati accanto al rame alle vecchie coltivazioni. Da portare a casa col Brak |
+| Recipiente chiuso di piombo, per la criolite | Da assegnare | Piombo, fluorite, acido | Da fare. Acido: 7 giare diluite, camera di piombo ricaricata al Noon del 28; all'Afternoon Nymeris le concentra in una bacinella foderata di piombo. Piombo: la lamiera era finita, all'Afternoon Drogath scava la galena. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite |
 | Cella grande dell'alluminio | Da assegnare | Mattoni, grafite, criolite, corrente da misurare | Da fare |
 | Minerale di litio | Da assegnare | Pegmatite nei tubi secondari | Mai trovato in casa, da cercare |
 | Cella piccola del litio | Da assegnare | Grafite, ferro | Da fare |

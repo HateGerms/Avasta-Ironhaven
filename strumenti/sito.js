@@ -35,6 +35,7 @@ const SECONDA = 'Edit optional instruction for the following turn';
 // Va alla scheda cliccando il collegamento del sito. Il collegamento alla zona (?view=zone) non va toccato.
 window.__vai = async (id) => {
   const dove = '/dashboard/characters/' + id;
+  const nome = Object.keys(window.__IDS).find(k => window.__IDS[k] === id);
   if (location.pathname !== dove) {
     const trova = () => document.querySelector(`a[href="${dove}"], a[href="${dove}#instructions"]`);
     let a = trova();
@@ -42,7 +43,8 @@ window.__vai = async (id) => {
     a.click();
     for (let i = 0; i < 40 && location.pathname !== dove; i++) await new Promise(r => setTimeout(r, 250));
   }
-  for (let i = 0; i < 40; i++) { const as = asideH(); if (as && document.querySelectorAll('main article').length > 3 && location.pathname === dove && !location.search) break; await new Promise(r => setTimeout(r, 300)); }
+  // Si aspetta che il pannello mostri il nome giusto: l'indirizzo cambia prima del contenuto (28 dicembre, dieci «pagina sbagliata» di fila).
+  for (let i = 0; i < 80; i++) { const as = asideH(); if (as && window.__tx(as.querySelector('h1')).split(' ')[0] === nome && document.querySelectorAll('main article').length > 3 && location.pathname === dove && !location.search) break; await new Promise(r => setTimeout(r, 300)); }
   await new Promise(r => setTimeout(r, 500));
 };
 
