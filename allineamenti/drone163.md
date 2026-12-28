@@ -18,6 +18,13 @@
 
 Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.**
 
+## Se qualcosa funziona
+
+- **Si insiste su ciò che ha funzionato**: la visita dopo riparte da lì e chiede un passo in più, uno solo.
+- **Se risponde, non si aspetta il giorno dopo**: Vera torna già al turno seguente, col dialogo prima di ogni altro suo lavoro.
+- **Ciò che chiede lo riceve subito**, se in casa c'è e non è un'arma né un pezzo alieno. Ciò che gli si promette si mantiene.
+- **A Davide si dice subito**, nel messaggio del giro. Restano sue le decisioni grosse: togliere la scorta, farlo uscire dalla stanza, dargli oggetti alieni o armi, un'alleanza.
+
 ## Tattiche in coda
 
 Una per visita, nell'ordine; l'esito può cambiare l'ordine.
