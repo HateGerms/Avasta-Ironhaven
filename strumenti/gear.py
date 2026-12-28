@@ -71,6 +71,14 @@ def controlla(letture, precedente=None, turno=None):
             errori.append(f"{n}: la scheda mostra «{s.get('turno') or 'nessun turno'}», non «{etichetta(turno)}»")
         if turno and s.get("inCalcolo") is None:
             avvisi.append(f"{n}: stato del calcolo non letto dalla scheda")
+        if turno and s.get("turno"):  # una scheda che mostra un turno ha la sua cronaca, con l'ordine che è girato
+            testa = s.get("intestazione") or ""
+            if not testa.strip():
+                errori.append(f"{n}: manca l'intestazione della cronaca, con l'ordine girato")
+            elif s["nome"] and s["nome"] not in testa:
+                errori.append(f"{n}: l'intestazione della cronaca non è la sua")
+            elif FRASE not in testa:
+                avvisi.append(f"{n}: la cronaca non porta un ordine girato")
         if precedente and n in precedente:
             prima = len(precedente[n].get("voci") or [])
             if prima and len(s["voci"]) < prima / 2:
@@ -116,15 +124,41 @@ def ultima(prima_di=None):
     return turni[-1] if turni else None
 
 
+def _unita(s):
+    """Le unità UTF-16 di un testo, come le conta JavaScript."""
+    for ch in s:
+        o = ord(ch)
+        if o > 0xFFFF:
+            yield 0xD800 + ((o - 0x10000) >> 10)
+            yield 0xDC00 + ((o - 0x10000) & 0x3FF)
+        else:
+            yield o
+
+
 def hh(s):
     """Impronta di un testo, uguale a window.__hh di sito.js (unità UTF-16, moltiplicatore 31, 32 bit)."""
     h = 0
-    for ch in s:
-        o = ord(ch)
-        unita = (0xD800 + ((o - 0x10000) >> 10), 0xDC00 + ((o - 0x10000) & 0x3FF)) if o > 0xFFFF else (o,)
-        for u in unita:
-            h = (h * 31 + u) & 0xFFFFFFFF
+    for u in _unita(s):
+        h = (h * 31 + u) & 0xFFFFFFFF
     return h
+
+
+def hf(s):
+    """Seconda impronta, fatta in un altro modo (FNV-1a sulle unità UTF-16), uguale a window.__hf di sito.js:
+    due testi diversi che ingannano la prima non ingannano anche questa."""
+    h = 2166136261
+    for u in _unita(s):
+        h = ((h ^ u) * 16777619) & 0xFFFFFFFF
+    return h
+
+
+def stessa(a, b):
+    """Vero se due impronte dicono lo stesso testo. Quelle prese fino al 28 dicembre 2026 hanno due numeri
+    (impronta e lunghezza), le nuove tre: si confronta ciò che hanno tutte e due, mai meno di due numeri."""
+    if not isinstance(a, (list, tuple)) or not isinstance(b, (list, tuple)):
+        return False
+    n = min(len(a), len(b))
+    return n >= 2 and list(a[:n]) == list(b[:n])
 
 
 def impronte(letture, testi_prima=None):
@@ -144,8 +178,9 @@ ORDINE_CAMPI = ("nome", "salute", "luogo", "zona", "prima", "seconda", "inCalcol
 
 
 def impronta_testo(testo):
-    """[impronta, lunghezza] di un testo, come window.__imp nella pagina (lunghezza in unità UTF-16). None resta None."""
-    return None if testo is None else [hh(testo), len(testo.encode("utf-16-le")) // 2]
+    """[impronta, lunghezza, seconda impronta] di un testo, come window.__imp nella pagina (lunghezza in unità
+    UTF-16). None resta None. Due impronte si confrontano con stessa()."""
+    return None if testo is None else [hh(testo), len(testo.encode("utf-16-le")) // 2, hf(testo)]
 
 
 def taglia_intestazione(h):
@@ -210,28 +245,31 @@ def testi_dei_piani(turno, giorni=3):
 
 def ricomponi(c, base, testi, turno=None):
     """Dalla lettura leggera alla lettura intera. Rende (letture, guai, avvisi): con un guaio la lettura non si usa.
-    Un avviso dice che un ordine non è al suo posto: di un altro personaggio, di un altro turno, di prima di una
-    correzione, o fuori da ogni piano. Una voce può portare il testo intero in «prima», «seconda», «intestazione»
-    o «voci»: vale quello, se torna con l'impronta presa nella pagina."""
+    Un avviso dice che un ordine non è al suo posto: di un altro personaggio, di un altro turno (anche le due
+    caselle scambiate fra loro), di prima di una correzione, o fuori da ogni piano. Una voce può portare il testo
+    intero in «prima», «seconda», «intestazione» o «voci»: vale quello, se torna con l'impronta presa nella pagina."""
     letture, guai, avvisi = {}, [], []
-    testi = [t if isinstance(t, dict) else dict(testo=t[0], vecchio=t[1], chi=None, turno=None) for t in testi]
+    testi = [dict(t) if isinstance(t, dict) else dict(testo=t[0], vecchio=t[1], chi=None, turno=None) for t in testi]
+    for e in testi:
+        e["imp"] = impronta_testo(e["testo"])
+    piu = lambda ore: turno and (datetime.strptime(turno, "%Y-%m-%d_%H") + timedelta(hours=ore)).strftime("%Y-%m-%d_%H")
 
-    def dal_piano(imp, n, che, campo, girato):
-        """Il testo che ha quell'impronta. `girato`: è l'ordine del turno appena risolto; se no sta in una casella, per dopo."""
+    def dal_piano(imp, n, che, campo, atteso):
+        """Il testo che ha quell'impronta. `atteso`: il turno per cui quell'ordine deve essere stato scritto, cioè
+        il turno appena risolto per l'ordine girato, quello dopo per la prima casella, il seguente per la seconda."""
         if imp is None:
             return None
-        if list(imp) == [0, 0]:
+        if imp[1] == 0:
             return ""
-        uguali = [e for e in testi if impronta_testo(e["testo"]) == list(imp)]
+        uguali = [e for e in testi if stessa(e["imp"], imp)]
         if not uguali:
             guai.append(f"{n}: {che} non è in nessun piano ({imp[1]} caratteri). Aggiungere alla sua voce «{campo}» col testo di window.__R.{n}.{campo}")
             return None
         suoi = [e for e in uguali if not e["vecchio"] and e["chi"] in (None, n)]
-        al_posto = [e for e in suoi if turno is None or e["turno"] is None or (e["turno"] == turno if girato else e["turno"] > turno)]
-        if al_posto:
+        if [e for e in suoi if atteso is None or e["turno"] is None or e["turno"] == atteso]:
             pass
         elif suoi:
-            avvisi.append(f"{n}: {che} è un suo ordine, ma scritto per {suoi[0]['turno']}")
+            avvisi.append(f"{n}: {che} è un suo ordine, ma scritto per {suoi[0]['turno']}, non per {atteso}")
         elif all(e["vecchio"] for e in uguali):
             avvisi.append(f"{n}: {che} è il testo di prima di una correzione, non quello del piano")
         else:
@@ -240,7 +278,7 @@ def ricomponi(c, base, testi, turno=None):
 
     def a_mano(s, campo, imp, n, che):
         """Un testo intero messo nella voce: deve essere quello che la pagina ha misurato."""
-        if imp is not None and impronta_testo(s[campo]) != list(imp):
+        if imp is not None and not stessa(impronta_testo(s[campo]), imp):
             guai.append(f"{n}: {che} messa a mano non torna con l'impronta della pagina")
         elif s[campo]:
             avvisi.append(f"{n}: {che} non era in nessun piano, è stata copiata dalla pagina")
@@ -256,20 +294,25 @@ def ricomponi(c, base, testi, turno=None):
             guai.append(f"{n}: il Gear non torna con l'impronta della pagina. Aggiungere alla sua voce «voci» con window.__R.{n}.voci")
         if "intestazione" in s:
             intestazione = s["intestazione"]
-            if s.get("i") and taglia_intestazione(intestazione) != [s["i"][0], s["i"][1] and list(s["i"][1]), s["i"][2]]:
+            messa, presa = taglia_intestazione(intestazione), s.get("i")
+            if presa and not (messa and messa[0] == presa[0] and messa[2] == presa[2] and (stessa(messa[1], presa[1]) if presa[1] else messa[1] is None)):
                 guai.append(f"{n}: l'intestazione messa a mano non torna con quella misurata nella pagina")
             elif intestazione:
                 avvisi.append(f"{n}: l'ordine girato sul sito non era in nessun piano, è stato copiato dalla pagina")
         elif not s.get("i"):
             intestazione = None
+            if s.get("turno"):  # la scheda mostra un turno: la sua cronaca c'era, si è persa nel passaggio
+                guai.append(f"{n}: manca l'intestazione della cronaca, con l'ordine girato. Rifare window.__compatta, oppure aggiungere alla sua voce «intestazione» col testo di window.__R.{n}.intestazione")
         else:
             testa, imp, coda = s["i"]
-            ordine = dal_piano(imp, n, "l'ordine girato sul sito", "intestazione", True) if imp is not None else ""
+            if imp is None:
+                avvisi.append(f"{n}: la cronaca non porta un ordine girato")
+            ordine = dal_piano(imp, n, "l'ordine girato sul sito", "intestazione", turno) if imp is not None else ""
             intestazione = None if ordine is None else testa + ordine + coda
         letture[n] = dict(
             nome=s["nome"], salute=s["salute"], luogo=s["luogo"], zona=s["zona"],
-            prima=a_mano(s, "prima", s.get("p"), n, "la prima casella") if "prima" in s else dal_piano(s.get("p"), n, "la prima casella", "prima", False),
-            seconda=a_mano(s, "seconda", s.get("s"), n, "la seconda casella") if "seconda" in s else dal_piano(s.get("s"), n, "la seconda casella", "seconda", False),
+            prima=a_mano(s, "prima", s.get("p"), n, "la prima casella") if "prima" in s else dal_piano(s.get("p"), n, "la prima casella", "prima", piu(4)),
+            seconda=a_mano(s, "seconda", s.get("s"), n, "la seconda casella") if "seconda" in s else dal_piano(s.get("s"), n, "la seconda casella", "seconda", piu(8)),
             inCalcolo=s.get("inCalcolo"), turno=s.get("turno"), intestazione=intestazione, voci=voci, scene=s.get("scene") or [])
     return letture, guai, avvisi
 
@@ -285,9 +328,13 @@ _FUNZIONI_JS = "['__L', '__scrivi', '__scrivi2', '__correggi', '__correggi2', '_
 
 
 def programma_del_sito():
-    """sito.js senza le righe vuote e di solo commento: è il testo che va nella pagina. In sito.js nessuna stringa
-    va su più righe: una sua riga che cominciasse con // sparirebbe."""
+    """sito.js senza le righe vuote e di solo commento: è il testo che va nella pagina. Togliere righe è sicuro
+    solo se nessuna stringa e nessun commento va su più righe: una riga di una stringa che cominciasse con //
+    sparirebbe. Perciò un accento grave spaiato in una riga, o un commento aperto con /*, fermano tutto."""
     testo = (RADICE / "strumenti" / "sito.js").read_text(encoding="utf-8")
+    for k, r in enumerate(testo.splitlines(), 1):
+        if r.count("`") % 2 or "/*" in r or "*/" in r:
+            raise ValueError(f"sito.js, riga {k}: una stringa o un commento su più righe non si può mettere nella pagina così. Tenere ogni stringa su una riga sola e i commenti con //")
     return "\n".join(r.rstrip() for r in testo.splitlines() if r.strip() and not r.lstrip().startswith("//"))
 
 
@@ -313,9 +360,10 @@ def riga_del_sito():
 
 def sito_intero():
     """Il programma da incollare per intero: gira, e se la copia è uguale a quella del repo resta nella memoria
-    del browser per i giri dopo. Un errore di copia si vede subito: risponde «copia diversa dal repo»."""
+    del browser per i giri dopo. Un errore di copia si vede subito: risponde «copia diversa dal repo». I fine riga
+    si contano tutti come \\n, comunque arrivino nella pagina."""
     return ("window.__sito = function () {\n" + programma_del_sito() + "\n};\n"
-            "(async () => { const t = '(' + window.__sito.toString() + ')();'; const h = " + _SHA_JS + "; "
+            "(async () => { const t = ('(' + window.__sito.toString() + ')();').replace(/\\r\\n?/g, '\\n'); const h = " + _SHA_JS + "; "
             "if (h !== '" + impronta_del_sito() + "') return 'copia diversa dal repo'; "
             "window.__sito(); localStorage.setItem('" + CHIAVE_SITO + "', t); "
             "return " + _FUNZIONI_JS + ".every(k => typeof window[k] === 'function') ? 'installato' : 'non caricato'; })()")

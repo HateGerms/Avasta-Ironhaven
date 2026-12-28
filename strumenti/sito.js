@@ -9,7 +9,7 @@
 //   await window.__scrivi2('Durin', testo)         scrive la seconda casella vuota (Morning, dopo la Midnight)
 //   await window.__correggi('Durin', vecchio, nuovo)  cambia una prima casella già scritta
 //   await window.__correggi2('Durin', vecchio, nuovo) cambia una seconda casella già scritta
-//   await window.__server('Durin')                 rilegge le caselle dal server
+//   await window.__server('Durin')                 rilegge le caselle dal server; «errore» se non è la sua scheda
 //   window.__leggiTutti()                          legge tutti e undici in background: aspettare window.__Rfine
 //   window.__compatta(base)                        la lettura leggera, per `gear.py ricomponi` (base: `gear.py impronte`)
 //   await window.__serverImpronte()                le caselle di tutti rilette dal server, per `piano.py segna-tutti`
@@ -173,15 +173,22 @@ window.__correggi2 = async (nome, vecchio, testo) => {
 };
 
 // Rilegge le caselle dal server, senza passare dalla pagina aperta. Vale per i testi, non per il Gear.
+// Se la risposta non è la scheda di quel personaggio (sessione scaduta, errore del sito) dà «errore»:
+// caselle che non si vedono non sono caselle vuote.
 window.__server = async (nome) => {
-  const h = await fetch('/dashboard/characters/' + window.__IDS[nome], {cache: 'no-store'}).then(x => x.text());
-  const d = new DOMParser().parseFromString(h, 'text/html');
+  const dove = '/dashboard/characters/' + window.__IDS[nome];
+  const r = await fetch(dove, {cache: 'no-store'});
+  const d = new DOMParser().parseFromString(await r.text(), 'text/html');
+  const sua = [...d.querySelectorAll('aside h1')].some(x => x.textContent.trim().split(' ')[0] === nome);
+  if (!r.ok || new URL(r.url).pathname !== dove || !sua) return {nome, errore: 'il server non ha dato la sua scheda'};
   const bt = l => { const b = d.querySelector(`button[aria-label="${l}"]`); return b ? b.textContent.trim() : null; };
   return {nome, prima: bt(PRIMA), seconda: bt(SECONDA)};
 };
 
 // Impronta di un testo, uguale a gear.hh in Python: serve a confrontare pagina e file senza copiare il testo.
 window.__hh = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (Math.imul(h, 31) + s.charCodeAt(i)) >>> 0; return h; };
+// Seconda impronta, fatta in un altro modo (FNV-1a), uguale a gear.hf: due testi diversi che ingannano la prima non ingannano anche questa.
+window.__hf = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619) >>> 0; return h; };
 const PUL = s => s.split(/\s+/).filter(Boolean).join(' ');
 
 // Legge tutti e undici in background in window.__R; si guarda window.__Rfine finché è true.
@@ -197,8 +204,8 @@ window.__impronte = () => { const o = {}; for (const n of Object.keys(window.__R
 // --- La lettura leggera (28 dicembre 2026): dalla pagina esce solo ciò che il workspace non ha già. ---
 // Gli stessi conti stanno in gear.py (impronta_testo, taglia_intestazione, compatta): se cambia uno, cambia l'altro.
 
-// [impronta, lunghezza] di un testo; null resta null.
-window.__imp = t => t == null ? null : [window.__hh(t), t.length];
+// [impronta, lunghezza, seconda impronta] di un testo; null resta null. In Python si confrontano con gear.stessa.
+window.__imp = t => t == null ? null : [window.__hh(t), t.length, window.__hf(t)];
 
 // L'intestazione di una cronaca in tre pezzi: ciò che precede l'ordine, l'impronta dell'ordine girato, ciò che lo segue.
 const FRASE = ' with the instructions ';
@@ -227,9 +234,13 @@ window.__compatta = (base) => {
   return JSON.stringify(o);
 };
 
-// Le caselle di tutti rilette dal server, come impronte: è ciò che vuole `piano.py segna-tutti`.
+// Le caselle di tutti rilette dal server, come impronte: è ciò che vuole `piano.py segna-tutti`. Chi non si riesce
+// a rileggere, nemmeno al secondo tentativo, esce null: per `segna-tutti` è «non riletto», non «casella vuota».
 window.__serverImpronte = async () => JSON.stringify(Object.fromEntries(await Promise.all(Object.keys(window.__IDS).map(async n => {
-  const s = await window.__server(n);
-  return [n, [window.__imp(s.prima), window.__imp(s.seconda)]];
+  for (let k = 0; k < 2; k++) {
+    try { const s = await window.__server(n); if (!s.errore) return [n, [window.__imp(s.prima), window.__imp(s.seconda)]]; } catch (e) {}
+    await new Promise(r => setTimeout(r, 800));
+  }
+  return [n, null];
 }))));
 })();

@@ -21,6 +21,7 @@ const altro = (nome, corpo, nota = '') =>
 const voce = (k, v, destra = '') => `<div class="schedule"><div class="line"><h4>${ricco(k)}</h4>${destra}</div>${v ? `<p>${ricco(v)}</p>` : ''}</div>`;
 
 let D;             // i dati del turno
+let vecchi = false; // si sta mostrando l'ultimo resoconto messo da parte, perché quello nuovo non si legge
 const fogli = {};  // i dettagli che si aprono toccando: chiave -> {sopra, titolo, corpo}
 const apre = (chiave, classe, dentro) => `<button type="button" class="${classe}" aria-haspopup="dialog" data-foglio="${chiave}">${dentro}</button>`;
 
@@ -123,13 +124,23 @@ function macchine() {
 
 // --- per Ratiba ---
 
+// L'indirizzo email dell'account non sta nei dati, che sono pubblici: nei messaggi c'è un segnaposto, e l'indirizzo
+// lo scrivi una volta qui. Resta in questo telefono e la pagina lo mette nel messaggio quando lo copi.
+const SEGNAPOSTO = '[account email]';
+const posta = () => { try { return localStorage.getItem('atlas-email') || ''; } catch { return ''; } };
+const conPosta = m => posta() ? m.split(SEGNAPOSTO).join(posta()) : m;
+
 function ratiba() {
   const r = D.ratiba, n = r.messaggi.length;
   let dentro = '';
-  if (n) dentro += `<article class="forecast"><span class="eyebrow">Da mandare</span>${r.domande.map(x => `<p>${ricco(x)}</p>`).join('')}` +
+  const serve = r.messaggi.some(m => m.includes(SEGNAPOSTO));
+  const email = !serve ? '' : posta() ? `<p class="mail">Email dell'account: <b>${sicuro(posta())}</b>, solo su questo telefono. <button type="button" data-posta="cambia">Cambia</button></p>`
+    : '<div class="mail"><label for="posta">Email dell\'account: scrivila una volta. Resta solo su questo telefono, nei file pubblici non c\'è.</label>' +
+      '<div class="mailrow"><input id="posta" type="email" inputmode="email" autocomplete="email" autocapitalize="off"><button type="button" data-posta="salva">Salva</button></div></div>';
+  if (n) dentro += `<article class="forecast"><span class="eyebrow">Da mandare</span>${r.domande.map(x => `<p>${ricco(x)}</p>`).join('')}${email}` +
     r.messaggi.map((m, k) => `<button type="button" class="copy" data-copia="messaggio${k + 1}">Copia il messaggio</button>`).join('') + '</article>' +
     r.messaggi.map((m, k) => altro(n > 1 ? `Leggi il messaggio ${k + 1}` : 'Leggi il messaggio',
-      `<div><textarea class="msg" id="messaggio${k + 1}" readonly lang="en" aria-label="Messaggio per Ratiba">${sicuro(m)}</textarea></div>`, 'in inglese')).join('');
+      `<div><textarea class="msg" id="messaggio${k + 1}" readonly lang="en" aria-label="Messaggio per Ratiba">${sicuro(conPosta(m))}</textarea></div>`, 'in inglese')).join('');
   for (const [chiave, nome] of [['mandati', 'Mandati, in attesa di risposta'], ['aperti', 'Ancora aperti'], ['risolti', 'Risolti']])
     if (r[chiave].length) dentro += altro(nome, r[chiave].map(x => voce(x, '')).join(''), String(r[chiave].length));
   return parte('ratiba', titolo('ratiba', 'Per Ratiba', n ? tanti(n, 'messaggio da mandare', 'messaggi da mandare') : 'niente da mandare') +
@@ -158,40 +169,52 @@ function avvia() {
       : n < G ? 'in calcolo sul sito' : tardi ? 'giro in ritardo' : `giro in corso fino alle ${orologio(new Date(+G + 40 * 6e4))}`;
     const senzaRete = navigator.onLine === false;
     $('avviso').textContent = senzaRete ? 'Senza rete: questo è l\'ultimo resoconto letto.'
+      : vecchi ? 'I dati nuovi non si leggono: questo è l\'ultimo resoconto letto.'
       : tardi ? `Il giro delle ${orologio(G)} non ha aggiornato la pagina. Se manca anche il suo messaggio, scrivi «giro» in chat.` : '';
-    $('avviso').hidden = !tardi && !senzaRete;
+    $('avviso').hidden = !tardi && !senzaRete && !vecchi;
   };
   dico(); setInterval(dico, 3e4);
 
   // I dettagli: un foglio che sale dal basso. Dove la pagina non ha uno schermo suo, si aprono sotto la riga toccata.
   const foglio = $('foglio'), lungo = !foglio.showModal || innerHeight > screen.height + 120;
-  const apri = (chiave, da) => {
+  const riempi = chiave => {
+    const f = fogli[chiave];
+    foglio.dataset.chiave = chiave; $('foglio-sopra').textContent = f.sopra; $('foglio-titolo').textContent = f.titolo; $('foglio-corpo').innerHTML = f.corpo;
+  };
+  const apri = (chiave, da, fermo = false) => {  // fermo: si rimette com'era dopo un aggiornamento, senza spostare la pagina
     const f = fogli[chiave];
     if (!f) return;
     if (!lungo) {
-      $('foglio-sopra').textContent = f.sopra; $('foglio-titolo').textContent = f.titolo; $('foglio-corpo').innerHTML = f.corpo;
+      riempi(chiave);
       foglio.showModal(); foglio.scrollTop = 0;
       return;
     }
     const vecchio = document.querySelector('.sotto'), stesso = vecchio?.dataset.chiave === chiave;
     vecchio?.remove();
-    if (stesso) return;
+    if (stesso && !fermo) return;
     da.closest('.panel').insertAdjacentHTML('afterend', `<div class="sotto" data-chiave="${chiave}"><div class="sheet-h sheet-line"><div><span class="eyebrow">${sicuro(f.sopra)}</span>` +
       `<h2>${sicuro(f.titolo)}</h2></div><button type="button" data-chiudi aria-label="Chiudi">×</button></div><div class="sheet">${f.corpo}</div></div>`);
-    document.querySelector('.sotto').scrollIntoView({block: 'start'});
+    if (!fermo) document.querySelector('.sotto').scrollIntoView({block: 'start'});
   };
   const liscio = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
   document.addEventListener('click', async e => {
-    const b = e.target.closest('[data-foglio],[data-chiudi],[data-copia],a[href^="#"]');
+    const b = e.target.closest('[data-foglio],[data-chiudi],[data-copia],[data-posta],a[href^="#"]');
     if (e.target === foglio && e.clientY < foglio.getBoundingClientRect().top || e.target.closest('#chiudi')) return foglio.close();
     if (!b) return;
     if (b.dataset.foglio) return apri(b.dataset.foglio, b);
     if ('chiudi' in b.dataset) return b.closest('.sotto').remove();
     if (b.dataset.copia) {  // il messaggio per Ratiba
       const t = $(b.dataset.copia);
-      try { await navigator.clipboard.writeText(t.value); b.textContent = 'Copiato'; setTimeout(() => b.textContent = 'Copia il messaggio', 2500); }
+      const manca = t.value.includes(SEGNAPOSTO);
+      try { await navigator.clipboard.writeText(t.value); b.textContent = manca ? 'Copiato, ma senza l\'email: aggiungila tu' : 'Copiato'; setTimeout(() => b.textContent = 'Copia il messaggio', manca ? 6000 : 2500); }
       catch { t.closest('details').open = true; t.focus(); t.select(); b.textContent = 'Tieni premuto sul testo e copia'; }
       return;
+    }
+    if (b.dataset.posta) {  // l'email dell'account: resta in questo telefono
+      const campo = document.getElementById('posta'), scritta = (campo?.value ?? '').trim();
+      if (b.dataset.posta === 'salva' && !/^\S+@\S+\.\S+$/.test(scritta)) return campo?.focus();
+      try { b.dataset.posta === 'salva' ? localStorage.setItem('atlas-email', scritta) : localStorage.removeItem('atlas-email'); } catch {}
+      return ridisegna();
     }
     e.preventDefault();  // un salto dentro la pagina
     document.querySelector(b.getAttribute('href'))?.scrollIntoView({behavior: liscio(), block: 'start'});
@@ -207,34 +230,63 @@ function avvia() {
   };
   addEventListener('scroll', dove, {passive: true}); addEventListener('resize', dove); dove();
 
+  // Ridisegna la pagina lasciandoti dove eri: restano aperti i riquadri e il dettaglio che stavi leggendo, che prende
+  // i dati nuovi (un ordine corretto non resta quello di prima), e resta il punto a cui eri arrivato.
+  function ridisegna(nuovi) {
+    const aperti = el => [...(el?.querySelectorAll('details[open] > summary') ?? [])].map(x => x.textContent);
+    const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) if (quali.includes(x.textContent)) x.parentElement.open = true; };
+    const sotto = document.querySelector('.sotto'), nel = foglio.open ? foglio.dataset.chiave : '', inline = sotto?.dataset.chiave;
+    const fuori = aperti($('contenuto')), dentro = aperti(nel ? $('foglio-corpo') : sotto), y = scrollY, su = foglio.scrollTop;
+    if (nuovi) D = nuovi;
+    for (const k of Object.keys(fogli)) delete fogli[k];
+    disegna(); dico();
+    riapri($('contenuto'), fuori);
+    if (nel) { if (fogli[nel]) { riempi(nel); riapri($('foglio-corpo'), dentro); foglio.scrollTop = su; } else foglio.close(); }
+    const da = inline && fogli[inline] && document.querySelector(`[data-foglio="${inline}"]`);
+    if (da) { apri(inline, da, true); riapri(document.querySelector('.sotto'), dentro); }
+    scrollTo(0, y); dove();
+  }
+
   // Se il giro ha scritto dati nuovi mentre la pagina era aperta, si ridisegna da sola: quando torni sulla pagina
-  // e, passata l'ora del giro, ogni due minuti. Resta aperto ciò che stavi leggendo, e resti dove eri.
+  // e, passata l'ora del giro, ogni due minuti.
   if ($('dati')) return;  // file unico di prova: i dati sono dentro la pagina
   let ultima = Date.now();
   const fresca = async () => {
-    if (document.hidden || Date.now() - ultima < 5e4 || document.querySelector('.sotto')) return;
+    if (document.hidden || Date.now() - ultima < 5e4) return;
     ultima = Date.now();
     try {
-      const nuovi = await (await fetch('dati.json', {cache: 'no-cache'})).json();
-      if (JSON.stringify(nuovi) === JSON.stringify(D)) return;
-      const aperti = [...document.querySelectorAll('#contenuto details[open] > summary')].map(x => x.textContent), y = scrollY;
-      D = nuovi; disegna(); dico();
-      for (const x of document.querySelectorAll('#contenuto details > summary')) if (aperti.includes(x.textContent)) x.parentElement.open = true;
-      scrollTo(0, y); dove();
-    } catch {}  // rete assente: resta ciò che c'è, si riprova dopo
+      const nuovi = await leggi(), prima = vecchi;
+      vecchi = false; serba(nuovi);
+      if (JSON.stringify(nuovi) === JSON.stringify(D)) return prima && dico();
+      ridisegna(nuovi);
+    } catch {}  // rete assente o dati monchi: resta ciò che c'è, si riprova dopo
   };
   document.addEventListener('visibilitychange', fresca);
   setInterval(() => { if (Date.now() >= new Date(D.prossimo.giro)) fresca(); }, 12e4);
 
-  // Installata come app: sw.js tiene da parte l'ultimo resoconto, per quando non c'è rete.
+  // Installata come app: sw.js tiene da parte l'ultimo resoconto, per quando non c'è rete. Quello della cartella
+  // sopra tiene da parte la pagina del collegamento corto, che rimanda qui.
   navigator.serviceWorker?.register('sw.js').catch(() => {});
+  navigator.serviceWorker?.register('../sw.js').catch(() => {});
   addEventListener('online', () => { dico(); ultima = 0; fresca(); }); addEventListener('offline', dico);
 }
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---
 
+// Dati buoni: hanno il turno, i turni e le persone. L'ultimo resoconto buono resta da parte in questo telefono, e si
+// mostra quando quello nuovo non arriva o arriva monco.
+function buoni(d) { return !!(d && d.turno && d.turno.id && d.prossimo && Array.isArray(d.turni) && Array.isArray(d.persone)); }
+async function leggi() {
+  const d = await (await fetch('dati.json', {cache: 'no-cache'})).json();
+  if (!buoni(d)) throw new Error('dati.json monco');
+  return d;
+}
+function serba(d) { try { localStorage.setItem('atlas-dati', JSON.stringify(d)); } catch {} }
+function serbati() { try { const d = JSON.parse(localStorage.getItem('atlas-dati')); return buoni(d) ? d : null; } catch { return null; } }
+
 try {
-  D = JSON.parse($('dati')?.textContent ?? 'null') ?? await (await fetch('dati.json', {cache: 'no-cache'})).json();
+  D = JSON.parse($('dati')?.textContent ?? 'null');
+  if (!D) try { D = await leggi(); serba(D); } catch (errore) { D = serbati(); vecchi = true; if (!D) throw errore; }
   disegna();
   avvia();
 } catch (errore) {

@@ -116,12 +116,72 @@ class Pagina(unittest.TestCase):
         self.assertTrue(any("manca il registro di un turno" in g for g in guasti), guasti)
 
     def test_ordini_non_riletti_non_vanno_sulla_pagina(self):
+        """In ogni fase: dopo un turno qualunque c'è una casella, dopo la Midnight due, dopo il Pre-dawn resta la seconda."""
+        for nome, turno, piano, attese in (("dopo l'Afternoon", "2026-12-28_14", "2026-12-28_14", ["Nyx casella 1"]),
+                                           ("dopo la Midnight", "2026-12-27_22", "2026-12-27_22", ["Nyx casella 1", "Nyx casella 2"]),
+                                           ("dopo il Pre-dawn", "2026-12-28_02", "2026-12-27_22", ["Nyx casella 2"])):
+            with self.subTest(fase=nome):
+                self.setUp()
+                d = self.fino_a(turno, piano)
+                self.assertEqual(P.controlla(P.foglio(d), d["piano"]), [])
+                d["piano"]["riletti"]["Nyx"] = []
+                guasti = P.controlla(P.foglio(d), d["piano"])
+                self.assertEqual(guasti, [f"ordini non ancora riletti dal server · {x}: da rileggere dal sito" for x in attese])
+                self.tearDown()
+        self.setUp()
+
+    def test_oggi_la_pagina_passa_i_suoi_controlli_in_qualunque_fase(self):
         d = P.dati()
         self.assertEqual(P.controlla(P.foglio(d), d["piano"]), [])
-        d["piano"]["riletti"]["Nyx"] = []
+        tolta = P.spunte.ORDINE[1]
+        d["piano"]["riletti"][tolta] = []
         guasti = P.controlla(P.foglio(d), d["piano"])
+        self.assertEqual(len(guasti), len(d["prossimi"]))            # una casella per ogni turno che deve ancora girare
+        self.assertTrue(all(g.startswith(f"ordini non ancora riletti dal server · {tolta} casella") for g in guasti), guasti)
+
+    # --- dopo il terzo controllo di ChatGPT, 28 dicembre 2026 ---
+
+    def test_un_piano_che_non_copre_il_turno_che_arriva_ferma_la_pagina(self):
+        d = self.fino_a("2026-12-28_14", "2026-12-28_10")           # registro dell'Afternoon, ma l'ultimo piano è quello di prima
+        guasti = P.controlla(P.foglio(d), d["piano"])
+        self.assertTrue(any("non copre il turno che arriva" in g for g in guasti), guasti)
+        self.assertTrue(any(g.startswith("manca l'ordine per 2026-12-28_18") for g in guasti), guasti)
+
+    def test_cio_che_la_rilettura_ha_lasciato_aperto_ferma_la_pagina(self):
+        d = self.fino_a("2026-12-28_14", "2026-12-28_14")
+        d["piano"]["aperti"] = ["Gromm: sul sito c'è una casella in più, che questo piano non prevede"]
+        self.assertEqual(P.controlla(P.foglio(d), d["piano"]), ["ordini non ancora riletti dal server · Gromm: sul sito c'è una casella in più, che questo piano non prevede"])
+
+    def test_un_ordine_corretto_non_va_in_pagina_con_la_riga_di_prima(self):
+        d = self.fino_a("2026-12-28_14", "2026-12-28_14")
+        p = d["piano"]
+        prima = p["in_breve"]["Iris"][0]
+        P.spunte.correggi(p, "Iris", 1, "Rifle the second barrel.", "Davide", "2026-12-28T15:00Z")
+        self.assertEqual(P.foglio(d)["persone"][2]["ordini"][0]["it"], "")          # la riga di prima non si mostra più
+        guasti = P.controlla(P.foglio(d), p)
+        self.assertEqual(guasti, ["ordini non ancora riletti dal server · Iris casella 1: da rileggere dal sito",
+                                  "righe in italiano degli ordini · Iris casella 1: manca la riga in italiano"])
+        P.spunte.metti_brevi(p, {"Iris": ["Iris riga la seconda canna."]})
+        P.spunte.segna(p, "Iris", 1, "Rifle the second barrel.")
+        self.assertEqual(P.controlla(P.foglio(d), p), [])
+        self.assertNotEqual(P.foglio(d)["persone"][2]["ordini"][0]["it"], prima)
+        p["testi"]["Iris"][0] = "Changed by hand, the line still talks about the barrel."
+        guasti = P.controlla(P.foglio(d), p)
+        self.assertIn("righe in italiano degli ordini · Iris casella 1: la riga in italiano parla del testo di prima", guasti)
+
+    def test_nessun_indirizzo_email_va_nei_dati(self):
+        d = P.dati()
+        d["ratiba"] = [dict(nome="Maglio", tipo="da mandare", chiave="", testo="Hi Ratiba.<br>**Email:** qualcuno@example.org<br>**World:** Atlas")]
+        guasti = P.controlla(P.foglio(d))
         self.assertEqual(len(guasti), 1)
-        self.assertIn("Nyx casella 1: da rileggere dal sito", guasti[0])
+        self.assertIn("indirizzo email", guasti[0])
+        d["ratiba"][0]["testo"] = f"Hi Ratiba.<br>**Email:** {P.SEGNAPOSTO}<br>**World:** Atlas"
+        f = P.foglio(d)
+        self.assertEqual(P.controlla(f), [])
+        self.assertIn(P.SEGNAPOSTO, f["ratiba"]["messaggi"][0])
+        js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
+        self.assertIn(f"const SEGNAPOSTO = '{P.SEGNAPOSTO}'", js)                   # la pagina lo sostituisce dal telefono
+        self.assertIn("localStorage.setItem('atlas-email'", js)
 
     def test_in_breve_piu_corto_non_rompe_la_pagina(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
@@ -160,6 +220,30 @@ class Pagina(unittest.TestCase):
         self.assertNotIn("manifest.webmanifest", unica)
         self.assertNotIn("icona-192.png", unica)
 
+    def test_senza_rete_basta_averla_aperta_una_volta(self):
+        sw = (P.PAGINA / "sw.js").read_text(encoding="utf-8")
+        pezzi = re.search(r"const PEZZI = \[(.*?)\];", sw).group(1)
+        nomi = re.findall(r"'([^']+)'", pezzi)
+        for dentro in ("./", "index.html", "pagina.css", "pagina.js", "dati.json", "manifest.webmanifest"):
+            self.assertIn(dentro, nomi)                                          # messi da parte già all'installazione
+        for nome in nomi:
+            self.assertTrue(nome == "./" or (P.PAGINA / nome).is_file(), nome)
+        h = (P.PAGINA / "index.html").read_text(encoding="utf-8")
+        for citato in re.findall(r'(?:href|src)="([^"#:]+)"', h):
+            self.assertIn(citato, nomi, f"index.html usa {citato}, che sw.js non mette da parte")
+        self.assertIn("e.waitUntil(caches.open(DA_PARTE)", sw)
+        self.assertIn("k.startsWith('atlas-oggi-') && k !== DA_PARTE", sw)       # le raccolte di prima si buttano, solo le sue
+        self.assertIn("await buoni(r)", sw)                                      # un resoconto monco non sostituisce quello buono
+        js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
+        for pezzo in ("localStorage.setItem('atlas-dati'", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)"):
+            self.assertIn(pezzo, js)
+        self.assertNotIn("|| document.querySelector('.sotto')) return", js)      # un dettaglio aperto non ferma più l'aggiornamento
+        radice = (P.PAGINA.parent / "sw.js").read_text(encoding="utf-8")         # il collegamento corto, che rimanda a docs/
+        self.assertIn("register('../sw.js')", js)
+        self.assertIn("c.add(new Request('./'", radice)
+        self.assertNotIn("'atlas-oggi-", radice)                                 # una raccolta sua, che l'altro non butta
+        self.assertIn('url=docs/', (P.PAGINA.parent / "index.html").read_text(encoding="utf-8"))
+
     def test_dopo_la_midnight_arrivano_due_turni(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
         f = P.foglio(d)
@@ -177,6 +261,22 @@ class Pagina(unittest.TestCase):
 
 
 class SuGit(unittest.TestCase):
+    def test_nessun_indirizzo_email_nei_file_pubblici(self):
+        """Il repo è pubblico: un indirizzo non deve tornarci, in nessun file. Nei messaggi va il segnaposto."""
+        radice, trovati = Path(P.__file__).resolve().parents[1], []
+        for f in radice.rglob("*"):
+            if f.name == "unica.html":  # la prova in un file solo: resta sul computer di chi la fa, git non la prende
+                continue
+            if f.is_file() and ".git" not in f.parts and "__pycache__" not in f.parts and f.suffix not in (".png", ".jpg", ".ico", ".pyc"):
+                try:
+                    testo = f.read_text(encoding="utf-8")
+                except UnicodeDecodeError:
+                    continue
+                if f.name == "test_pagina.py":
+                    testo = testo.replace("qualcuno@example.org", "")
+                trovati += [f"{f.relative_to(radice)}: {x}" for x in P.EMAIL.findall(testo)]
+        self.assertEqual(trovati, [])
+
     def test_dati_json_e_quello_dei_file_del_giro(self):
         scritto = json.loads((P.PAGINA / "dati.json").read_text(encoding="utf-8"))
         self.assertEqual(scritto, json.loads(json.dumps(P.foglio(P.dati()))), "rifare con: python3 strumenti/pagina.py")

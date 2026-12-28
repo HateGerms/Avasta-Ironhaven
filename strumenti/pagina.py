@@ -32,6 +32,10 @@ MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", 
 SEGNI = {"✅": "fatto", "🔄": "adesso", "⬜": "manca", "⏸": "fermo", "⏹": "fermo"}
 ESITI = {"❌": ("no", "non riuscito"), "⚠️": ("parte", "in parte"), "✅": ("ok", "riuscito")}
 ARTICOLI = {"Midnight": "la ", "Afternoon": "l'", "Evening": "l'"}
+# La pagina è pubblica: nessun indirizzo email nei dati. Nei messaggi per Ratiba sta il segnaposto, e l'indirizzo
+# lo mette la pagina dal telefono di Davide (operativa/pagina.md).
+EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+SEGNAPOSTO = "[account email]"
 
 
 # --- lettura dei file del giro ---
@@ -334,13 +338,21 @@ def foglio(d):
 
 def controlla(f, del_piano=None):
     """Che cosa non va nei dati, in parole. Lista vuota: la pagina li può mostrare. Col piano da cui vengono gli
-    ordini si guarda anche che siano stati riletti dal server."""
+    ordini si guarda anche che siano stati riletti dal server e che ognuno abbia la sua riga in italiano, scritta
+    per quel testo."""
     guasti = []
     viene = (datetime.strptime(f["turno"]["id"], "%Y-%m-%d_%H") + timedelta(hours=4)).strftime("%Y-%m-%d_%H") if TURNO.fullmatch(f["turno"]["id"]) else ""
     if f["prossimo"]["id"] != viene:  # un piano già scritto per un turno il cui registro non c'è ancora: giro interrotto
         guasti.append(f"dopo {f['turno']['id']} viene {viene}, ma gli ordini sono per {f['prossimo']['id']}: manca il registro di un turno")
     if del_piano is not None:
-        guasti += [f"ordini non ancora riletti dal server · {x}" for x in spunte.manca(del_piano, dopo=f["turno"]["id"])[:3]]
+        try:
+            aperte, righe = spunte.manca(del_piano, dopo=f["turno"]["id"]), spunte.brevi_mancanti(del_piano, dopo=f["turno"]["id"])
+        except ValueError as errore:  # il piano non ha turni dopo quello risolto, o è di un turno che deve ancora venire
+            aperte, righe = [f"il piano {del_piano.get('turno')} non copre il turno che arriva ({errore})"], []
+        guasti += [f"ordini non ancora riletti dal server · {x}" for x in aperte[:3]]
+        guasti += [f"righe in italiano degli ordini · {x}" for x in righe[:3]]
+    if EMAIL.search(json.dumps(f, ensure_ascii=False)):
+        guasti.append(f"nei dati c'è un indirizzo email, e la pagina è pubblica: nei messaggi va scritto {SEGNAPOSTO}")
     if [p["nome"] for p in f["persone"]] != ORDINE:
         guasti.append("le persone non sono le undici, nell'ordine di sempre")
     if not 1 <= len(f["turni"]) <= 6 or not all(TURNO.fullmatch(x["id"]) for x in f["turni"]):

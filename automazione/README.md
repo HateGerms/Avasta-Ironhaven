@@ -1,4 +1,4 @@
-> **Copia del giro di ChatGPT, sospeso dal 26 dicembre 2026.** Il gestore attivo è in [gestore](../operativa/gestore.md). Il testo salvato in `backup.json` descrive la procedura precedente: prima di un ripristino va riscritto sulla [procedura di una pagina](../operativa/giro.md). I collegamenti agli strumenti vecchi puntano all'[archivio](../storico/strumenti-2026-12-27/).
+> **Copia del giro di ChatGPT, sospeso dal 26 dicembre 2026.** Il gestore attivo è in [gestore](../operativa/gestore.md). Il testo salvato in `backup.json` descrive la procedura precedente: prima di un ripristino va riscritto sulla [procedura di una pagina](../operativa/giro.md). I collegamenti agli strumenti vecchi puntano all'[archivio](../storico/strumenti-2026-12-27/). Che cosa va cambiato nelle istruzioni di ChatGPT: [elenco](../operativa/istruzioni-chatgpt.md).
 
 # Configurazione del giro di Ironhaven
 
