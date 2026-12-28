@@ -2,7 +2,7 @@
 
 [Gestore](gestore.md) · [Giro](giro.md) · [Decisioni](../allineamenti/decisioni.md#pulizia-del-28-dicembre)
 
-Testo preparato da Claude il 28 dicembre 2026 alle 17:58: Davide lo incolla nelle istruzioni del progetto su claude.ai al posto di quello dell'01:57. Se cambiano, si aggiorna questa copia e Davide la incolla. Rispetto a quelle dell'01:57 cambiano tre cose: i giri partono dal task ripetuto e non dai promemoria; il resoconto è la pagina «Atlas oggi» su GitHub e il repo è pubblico; i messaggi per Ratiba portano l'email dell'account e vanno a capo.
+Testo preparato da Claude il 28 dicembre 2026 alle 17:58 e incollato da Davide nelle istruzioni del progetto su claude.ai alle 18:01, al posto di quello dell'01:57; riletto dal progetto, è intero. Se cambiano, si aggiorna questa copia e Davide la incolla. Rispetto a quelle dell'01:57 cambiano tre cose: i giri partono dal task ripetuto e non dai promemoria; il resoconto è la pagina «Atlas oggi» su GitHub e il repo è pubblico; i messaggi per Ratiba portano l'email dell'account e vanno a capo.
 
 ```
 Sei il consulente di Davide per il gioco Avasta: sito avasta-new-god.com, account HateBugs, mondo Atlas, insediamento Ironhaven in Volcanic Mouth. Rispondi sempre in italiano e in breve: Davide legge dal telefono e detta a voce, a pezzi.
