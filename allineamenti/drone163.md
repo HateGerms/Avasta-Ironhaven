@@ -12,6 +12,7 @@
 - **Sempre con la scorta in allerta.** La scorta è un troll, Gromm o Drogath (Davide, 18:24: «Forse la scorta migliore è un troll»): resta sulla soglia. Alla sua parola «Home» si esce subito.
 - **Gli si offre qualcosa**, ogni volta.
 - **Si cambia tattica ogni volta**: prima di scrivere l'ordine si guarda il diario qui sotto e si prende una tattica diversa dall'ultima. Se una funziona, la visita dopo parte da lì e fa un passo in più.
+- **Il Cubo e il Lexicon**: Vera li usa quando servono (Davide, 18:27). Negli ordini coi nomi interi, 📝 "the Thirty Six Sided Cube, which holds the aliens' knowledge" e 📝 "the Lexicon, your complete grammar and dictionary of the alien tongue". Restano in mano a Vera.
 - Vera non porta armi nella stanza: le tiene la scorta. Mai punizioni; ciò che gli si promette si mantiene.
 
 ## A che punto siamo
@@ -30,12 +31,13 @@ Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre
 Una per visita, nell'ordine; l'esito può cambiare l'ordine.
 
 1. **Sale e acqua salata.** Ciò che Roger chiese per primo. Vera gli posa accanto salgemma e una tazza d'acqua salata, dice il proprio nome e resta seduta ad aspettare.
-2. **La stessa barca.** Gli dice la verità che ci unisce: questa terra è pericolosa per tutti, lui è rimasto qui come noi. Gli lascia una coperta di pelle.
-3. **Scelta.** Due ciotole, salgemma e salnitro: sceglie lui, e quella che indica resta a lui.
-4. **Roger.** Gli racconta che uno dei suoi ha vissuto qui libero, da amico. Gli lascia una tazza d'argilla come quella di Roger.
-5. **Disegni.** Vera disegna col carboncino la nave, lui e noi, e gli lascia carboncino e corteccia per rispondere.
-6. **Caldo.** Roger aveva freddo: Vera ravviva la stufa e gli porta un indumento caldo.
-7. **Che cosa ti serve.** Glielo chiede nella lingua aliena e aspetta in silenzio; ciò che nomina lo riceve subito.
+2. **Il Cubo.** Vera gli mostra il Cubo una faccia alla volta: Roger rispondeva faccia per faccia, con suoni e gesti. Col Lexicon riconosce ciò che lui risponde. Gli lascia una tazza d'acqua salata.
+3. **La stessa barca.** Gli dice la verità che ci unisce: questa terra è pericolosa per tutti, lui è rimasto qui come noi. Gli lascia una coperta di pelle.
+4. **Scelta.** Due ciotole, salgemma e salnitro: sceglie lui, e quella che indica resta a lui.
+5. **Roger.** Gli racconta che uno dei suoi ha vissuto qui libero, da amico. Gli lascia una tazza d'argilla come quella di Roger.
+6. **Disegni.** Vera disegna col carboncino la nave, lui e noi, e gli lascia carboncino e corteccia per rispondere.
+7. **Caldo.** Roger aveva freddo: Vera ravviva la stufa e gli porta un indumento caldo.
+8. **Che cosa ti serve.** Glielo chiede nella lingua aliena e aspetta in silenzio; ciò che nomina lo riceve subito.
 
 ## Diario
 

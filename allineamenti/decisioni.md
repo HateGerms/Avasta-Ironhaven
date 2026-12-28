@@ -85,7 +85,7 @@ Superato il silenzio per questa missione dal primo turno utile, compresa la fine
 
 **Davide, 28 dicembre 2026, 18:20 di Dublino.** «Ricordati che l'alieno in cattività va controllato una volta al giorno. Se c'è spazio, al Pre-dawn prima di andare a dormire. Ci si parla anche in lingua aliena fluente.» Drone163 si controlla **una volta al giorno**: di preferenza nell'ordine del Pre-dawn, prima del sonno; se lì non c'è spazio, in un altro turno dello stesso giorno. Chi va gli parla anche, 📝 "speaking the alien tongue fluently". Supera «diradare, salvo risposta». La riga in [attese](../attese.md) porta `[ogni Pre-dawn]`, così il giro della Midnight la trova dovuta.
 
-**18:23-18:24.** «Va con la scorta, scorta in allerta. Gli si offre qualcosa. Cambiamo tattica ogni volta. Voglio che eventualmente tu riesca a farlo parlare o fidarsi di noi. Pensaci tu!»; «Si entra nella stanza.»; «Forse la scorta migliore è un troll.» Cadono la porta chiusa e il divieto di offerte del 25 dicembre. Resta la scorta in allerta, ed è un troll. Le tattiche le sceglie Claude, una diversa a ogni visita: regole, tattiche in coda e diario in [drone163](drone163.md).
+**18:23-18:24.** «Va con la scorta, scorta in allerta. Gli si offre qualcosa. Cambiamo tattica ogni volta. Voglio che eventualmente tu riesca a farlo parlare o fidarsi di noi. Pensaci tu!»; «Si entra nella stanza.»; «Forse la scorta migliore è un troll.» 18:27: «Che Vera usi il Cubo e il Lexicon se serve.» Cadono la porta chiusa e il divieto di offerte del 25 dicembre. Resta la scorta in allerta, ed è un troll. Le tattiche le sceglie Claude, una diversa a ogni visita: regole, tattiche in coda e diario in [drone163](drone163.md).
 
 ## Ripresa del 25 dicembre
 
