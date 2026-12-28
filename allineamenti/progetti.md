@@ -78,7 +78,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 |---|---|---|---|
 | Deep hole barrel boring rig | Baldrik, Iris | — | Motore 8, cinghia, linea d'olio, boccole guida ✅; barra lunga tornita. Morning del 28: Iris finisce la testa e allinea la barra |
 | Barre da forare | Durin | — | ✅ Due, dritte, lunghe come una canna |
-| Mechanical rifling bench | Aron per la visita | — | Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Nel racconto non è ancora ricomparso: al Morning del 28 Aron lo pulisce e dice come sta. Fino ad allora nessun lavoro ci conta |
+| Mechanical rifling bench | — | — | ✅ Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare |
 | Prima canna forata | Baldrik o Durin | Perforatrice pronta | Dal Noon del 28 |
 
 ## In pausa e in coda
