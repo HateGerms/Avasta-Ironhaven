@@ -38,6 +38,7 @@ from check import ORDINE  # noqa: E402
 assert gear.RADICE == COPIA and piano.RADICE == COPIA, "la prova deve lavorare sulla copia"
 FASI = gear.FASI
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+MEMORIA_DEL_SITO = {}  # ciò che la pagina vera tiene in localStorage: il Gear visto al turno prima
 esiti, fatti = [], []
 
 
@@ -124,7 +125,10 @@ def leggi_schede(turno, girati, piena):
         macchina = next(r for r in righe if re.fullmatch(r"[a-z |]+", r[1]))  # un nome scritto per esteso, non un'espressione
         vera["Iris"]["scene"] = [f"Iris works at the {macchina[1].strip().split('|')[0]} all shift.\n\nCreate image\n31m ago"]
     rc, stampate = giro("strumenti/gear.py", "impronte")
-    leggera = json.loads(json.dumps(gear.compatta(vera, json.loads(stampate))))
+    leggera = json.loads(json.dumps(gear.compatta(vera, json.loads(stampate), MEMORIA_DEL_SITO)))
+    if piena and turno.endswith("_10"):
+        dico("di un Gear cambiato escono solo le righe cambiate", "voci" not in leggera["Iris"] and leggera["Iris"].get("righe", {}).get("via") == []
+             and [t for _, t in leggera["Iris"]["righe"]["piu"]] == ["one proof gauge made in the test shift"], leggera["Iris"].get("righe"))
     if piena and turno.endswith("_22"):  # letture storte: non devono passare
         storta = json.loads(json.dumps(leggera)); storta["Nyx"]["turno"] = None
         rc, o = giro("strumenti/gear.py", "ricomponi", turno, file_json("storta.json", storta))

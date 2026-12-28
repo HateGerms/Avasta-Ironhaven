@@ -17,7 +17,7 @@ Prove: `python3 -m unittest discover -s strumenti -p 'test_*.py'`. **Prova gener
 
 ## Portare le letture dalla pagina ai file
 
-Il browser non passa file al workspace: quello che si legge nella pagina arriva solo come risultato di uno strumento, e per salvarlo bisogna riscriverlo. Perciò dalla pagina esce solo ciò che il workspace non ha già (28 dicembre 2026): le cronache, e il Gear di chi l'ha cambiato. Il resto si riprende dal turno prima e dai piani, e deve tornare con l'impronta presa nella pagina. Un'impronta sono tre numeri: impronta, lunghezza e una seconda impronta fatta in un altro modo (`window.__imp` in `sito.js`, `gear.impronta_testo` in Python: stesso conto; fino al 28 dicembre erano due numeri, e `gear.stessa` le confronta tutte e due). La lettura salvata in `letture/` resta intera, com'era.
+Il browser non passa file al workspace: quello che si legge nella pagina arriva solo come risultato di uno strumento, e per salvarlo bisogna riscriverlo. Perciò dalla pagina esce solo ciò che il workspace non ha già (28 dicembre 2026): le cronache, e del Gear di chi l'ha cambiato solo le righe cambiate. La pagina tiene nella memoria del browser (`claude_gear`) il Gear che il workspace ha già: di un Gear cambiato manda i posti tolti dalla lista di prima e le righe nuove col loro posto (voce «righe»); se quella memoria manca o non è la stessa, come al primo giro, manda il Gear intero (voce «voci»). Il Gear si guarda comunque a ogni turno: è la prova di ciò che è successo. Il resto si riprende dal turno prima e dai piani, e deve tornare con l'impronta presa nella pagina. Un'impronta sono tre numeri: impronta, lunghezza e una seconda impronta fatta in un altro modo (`window.__imp` in `sito.js`, `gear.impronta_testo` in Python: stesso conto; fino al 28 dicembre erano due numeri, e `gear.stessa` le confronta tutte e due). La lettura salvata in `letture/` resta intera, com'era.
 
 1. Aprire la scheda di un personaggio e solo dopo [riattivare `sito.js`](#mettere-sitojs-nella-pagina): dalla dashboard il primo clic ricarica la pagina e le funzioni si perdono. Nella pagina `window.__leggiTutti()`, poi aspettare `window.__Rfine` e guardare che `window.__Rerr` sia vuoto: legge una scheda alla volta, in background, così lo strumento non va in timeout.
 2. Nel workspace `python3 strumenti/gear.py impronte`: stampa le impronte del Gear dell'ultima lettura salvata. Nella pagina `window.__compatta(<quel JSON>)`.
@@ -27,7 +27,7 @@ Il browser non passa file al workspace: quello che si legge nella pagina arriva 
 
 **Se la lettura leggera non va**, si copia la lettura intera come fino al 28 dicembre: `JSON.stringify(window.__R)` a pezzi in un file, poi `gear.controlla(letture, precedente, turno)` e `gear.salva(turno, letture)`.
 
-Provata sul sito il 28 dicembre verso le 19:10 di Dublino: 22 mila caratteri al posto di 60 mila, e la lettura ricomposta uguale a quella salvata dal giro dell'Evening.
+Provata sul sito il 28 dicembre verso le 19:10 di Dublino: 22 mila caratteri al posto di 60 mila, e la lettura ricomposta uguale a quella salvata dal giro dell'Evening. A righe, sulle letture vere dal 26 al 28 dicembre: 19.900 caratteri in media a turno, contro 24.600 col Gear intero di chi è cambiato e 55.800 della lettura intera.
 
 ## Rileggere gli ordini scritti
 

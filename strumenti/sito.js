@@ -224,19 +224,49 @@ window.__testa = h => {
 };
 
 // Dopo __leggiTutti. `base` è ciò che stampa `python3 strumenti/gear.py impronte`: per ognuno l'impronta del Gear
-// già salvato. Escono per intero le cronache e il Gear di chi l'ha cambiato; caselle e ordine girato escono come
-// impronte, e `gear.py ricomponi` li riprende dai piani. Una scheda letta male esce con «errore».
+// già salvato. Escono per intero le cronache; caselle e ordine girato escono come impronte, e `gear.py ricomponi`
+// li riprende dai piani. Una scheda letta male esce con «errore».
+// Il Gear di chi l'ha cambiato esce a righe («righe»: i posti tolti dalla lista di prima e, col loro posto, le
+// righe nuove) se la pagina ha in memoria la lista che il workspace ha già: la tiene in localStorage, per ognuno
+// «a» è la lista che aveva l'impronta di base e «b» l'ultima vista. Se la memoria manca o non è quella, esce il
+// Gear intero («voci»). Stesso conto di gear.compatta e gear.righe_cambiate in Python.
+const CHIAVE_GEAR = 'claude_gear';
+const HV = v => v.map(x => window.__hh(PUL(x)));
+const IMPG = hv => [hv.length, window.__hh(hv.join(',')), window.__hh(hv.slice().sort((a, b) => a - b).join(','))];
+const RIGHE = (a, b) => {
+  const n = a.length, m = b.length, T = Array.from({length: n + 1}, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) T[i][j] = a[i] === b[j] ? T[i + 1][j + 1] + 1 : Math.max(T[i + 1][j], T[i][j + 1]);
+  const via = [], piu = [];
+  let i = 0, j = 0;
+  while (i < n && j < m) { if (a[i] === b[j]) { i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) via.push(i++); else piu.push(j++); }
+  while (i < n) via.push(i++);
+  while (j < m) piu.push(j++);
+  return [via, piu];
+};
 window.__compatta = (base) => {
-  const o = {_base: base._base};
+  const o = {_base: base._base}, N = {};
+  let M = null;
+  try { M = JSON.parse(localStorage.getItem(CHIAVE_GEAR) || '{}'); } catch (e) { M = null; }
+  if (!M || typeof M !== 'object' || Array.isArray(M)) M = {};
   for (const n of Object.keys(window.__IDS)) {
     const s = window.__R && window.__R[n];
-    if (!s || s.errore) { o[n] = {nome: n, errore: (s && s.errore) || 'non letta'}; continue; }
-    const hv = s.voci.map(v => window.__hh(PUL(v)));
-    const g = [hv.length, window.__hh(hv.join(',')), window.__hh(hv.slice().sort((a, b) => a - b).join(','))], b = base[n] || [];
+    if (!s || s.errore) { o[n] = {nome: n, errore: (s && s.errore) || 'non letta'}; if (M[n]) N[n] = M[n]; continue; }
+    const hv = HV(s.voci);
+    const g = IMPG(hv), b = base[n] || [];
     o[n] = {nome: s.nome, salute: s.salute, luogo: s.luogo, zona: s.zona, inCalcolo: s.inCalcolo, turno: s.turno,
       p: window.__imp(s.prima), s: window.__imp(s.seconda), i: window.__testa(s.intestazione), g, scene: s.scene};
-    if (g[0] !== b[0] || g[1] !== b[1]) o[n].voci = s.voci;
+    const m = M[n] && typeof M[n] === 'object' ? M[n] : {};
+    const nota = [m.a, m.b].find(x => {
+      if (!Array.isArray(x) || !x.every(r => typeof r === 'string') || b.length !== 3) return false;
+      const f = IMPG(HV(x));
+      return f[0] === b[0] && f[1] === b[1] && f[2] === b[2];
+    });
+    const cambiato = g[0] !== b[0] || g[1] !== b[1];
+    if (cambiato && nota) { const [via, piu] = RIGHE(HV(nota), hv); o[n].righe = {via, piu: piu.map(k => [k, s.voci[k]])}; }
+    else if (cambiato) o[n].voci = s.voci;
+    N[n] = {a: nota || (cambiato ? null : s.voci), b: s.voci};
   }
+  try { localStorage.setItem(CHIAVE_GEAR, JSON.stringify(N)); } catch (e) {}
   return JSON.stringify(o);
 };
 

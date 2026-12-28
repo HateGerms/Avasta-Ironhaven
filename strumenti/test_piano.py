@@ -659,6 +659,98 @@ class TestLetturaLeggera(unittest.TestCase):
             self.assertEqual(letture, vera, turno)
             self.assertLess(len(json.dumps(leggera)), 0.7 * len(json.dumps(vera)), turno)
 
+    def test_di_un_gear_cambiato_escono_solo_le_righe_cambiate(self):
+        """La pagina ricorda il Gear che il workspace ha già: escono i posti tolti e le righe nuove, e tornano."""
+        memoria = {}
+        gear.compatta(self.base, self.per_la_pagina, memoria)  # il giro prima: la pagina ha visto il Gear salvato
+        vera = self.lettura()
+        v = vera["Iris"]["voci"]
+        vera["Iris"]["voci"] = ["una riga nuova in testa"] + v[:4] + v[5:] + ["una in coda"]
+        leggera = json.loads(json.dumps(gear.compatta(vera, self.per_la_pagina, memoria)))
+        self.assertNotIn("voci", leggera["Iris"])
+        self.assertEqual(leggera["Iris"]["righe"], {"via": [4], "piu": [[0, "una riga nuova in testa"], [10, "una in coda"]]})
+        self.assertEqual([n for n in ORDINE if "righe" in leggera[n] or "voci" in leggera[n]], ["Iris"])
+        letture, guai, _ = gear.ricomponi(leggera, self.base, self.testi)
+        self.assertEqual((guai, letture["Iris"]["voci"]), ([], vera["Iris"]["voci"]))
+
+    def test_senza_la_memoria_giusta_il_gear_esce_intero(self):
+        vera = self.lettura()
+        vera["Iris"]["voci"] = vera["Iris"]["voci"] + ["una in coda"]
+        for memoria in ({}, {"Iris": {"a": None, "b": ["altra", "lista"]}}, {"Iris": "rotta"}, {"Iris": {"a": [1, 2], "b": None}}):
+            leggera = json.loads(json.dumps(gear.compatta(vera, self.per_la_pagina, memoria)))
+            self.assertEqual(leggera["Iris"].get("voci"), vera["Iris"]["voci"])
+            self.assertNotIn("righe", leggera["Iris"])
+            self.assertEqual(memoria["Iris"], {"a": None, "b": vera["Iris"]["voci"]})
+            self.assertEqual(memoria["Vera"], {"a": vera["Vera"]["voci"], "b": vera["Vera"]["voci"]})
+        self.assertEqual(gear.compatta(vera, self.per_la_pagina), gear.compatta(vera, self.per_la_pagina, {}))
+
+    def test_una_lettura_rifatta_parte_ancora_dal_gear_salvato(self):
+        memoria = {}
+        gear.compatta(self.base, self.per_la_pagina, memoria)
+        a_meta = self.lettura()
+        a_meta["Iris"]["voci"] = a_meta["Iris"]["voci"] + ["a metà calcolo"]
+        gear.compatta(a_meta, self.per_la_pagina, memoria)  # letta e non salvata: il workspace ha ancora il Gear di prima
+        vera = self.lettura()
+        vera["Iris"]["voci"] = vera["Iris"]["voci"][1:] + ["finita"]
+        leggera = json.loads(json.dumps(gear.compatta(vera, self.per_la_pagina, memoria)))
+        self.assertEqual(leggera["Iris"]["righe"], {"via": [0], "piu": [[9, "finita"]]})
+        letture, guai, _ = gear.ricomponi(leggera, self.base, self.testi)
+        self.assertEqual((guai, letture["Iris"]["voci"]), ([], vera["Iris"]["voci"]))
+        # salvata questa, il turno dopo si parte da lei
+        nuova_base = {"_base": "2026-12-28_18", **{n: x[:3] for n, x in gear.impronte(letture).items()}}
+        dopo = self.lettura()
+        dopo["Iris"]["voci"] = vera["Iris"]["voci"] + ["ancora una"]
+        leggera = json.loads(json.dumps(gear.compatta(dopo, nuova_base, memoria)))
+        self.assertEqual(leggera["Iris"]["righe"], {"via": [], "piu": [[10, "ancora una"]]})
+        # una scheda letta male non fa perdere la memoria
+        rotta = dict(dopo, Iris={"nome": "Iris", "errore": "non letta"})
+        gear.compatta(rotta, nuova_base, memoria)
+        self.assertEqual(memoria["Iris"]["b"], dopo["Iris"]["voci"])
+
+    def test_righe_del_gear_storte_non_passano(self):
+        memoria = {}
+        gear.compatta(self.base, self.per_la_pagina, memoria)
+        vera = self.lettura()
+        vera["Iris"]["voci"] = vera["Iris"]["voci"][1:] + ["finita"]
+        buona = json.loads(json.dumps(gear.compatta(vera, self.per_la_pagina, memoria)))
+        for storte in ({"via": [0], "piu": [[9, "finta"]]}, {"via": [3], "piu": [[9, "finita"]]}, {"via": [0, 0], "piu": []}, {"via": [99], "piu": []},
+                       {"via": [0], "piu": [[40, "finita"]]}, {"via": "0", "piu": []}, {"piu": []}, None, [], {"via": [0], "piu": [["9", "finita"]]},
+                       {"via": [True], "piu": []}, {"via": [0], "piu": [[9]]}, {"via": [0], "piu": [[9, 7]]}, {"via": [-1], "piu": [[9, "finita"]]}):
+            leggera = json.loads(json.dumps(buona))
+            leggera["Iris"]["righe"] = storte
+            _, guai, _ = gear.ricomponi(leggera, self.base, self.testi)
+            self.assertEqual([g.split(":")[0] for g in guai], ["Iris"], storte)
+            self.assertIn("window.__R.Iris.voci", guai[0])
+        leggera = json.loads(json.dumps(buona))  # col Gear intero copiato dalla pagina la voce vale così com'è
+        leggera["Iris"]["righe"], leggera["Iris"]["voci"] = {"via": [3], "piu": []}, vera["Iris"]["voci"]
+        letture, guai, _ = gear.ricomponi(leggera, self.base, self.testi)
+        self.assertEqual((guai, letture["Iris"]["voci"]), ([], vera["Iris"]["voci"]))
+
+    def test_le_letture_vere_si_ricompongono_anche_a_righe(self):
+        turni = sorted(f.stem for f in (gear.RADICE / "letture").glob("2026-12-2[678]_*.json"))
+        memoria, a_righe, con, senza = {}, 0, 0, 0
+        for k, (prima, turno) in enumerate(zip(turni, turni[1:])):
+            base, vera = gear.carica(prima), gear.carica(turno)
+            per_la_pagina = {"_base": prima, **{n: x[:3] for n, x in gear.impronte(base).items()}}
+            leggera = json.loads(json.dumps(gear.compatta(vera, per_la_pagina, memoria)))
+            letture, guai, _ = gear.ricomponi(leggera, base, gear.testi_dei_piani(turno, giorni=6))
+            self.assertEqual([g for g in guai if "Gear" in g], [], turno)
+            for n in ORDINE:
+                self.assertEqual(letture[n]["voci"], vera[n]["voci"], (turno, n))
+            if k:  # dal secondo giro la pagina ricorda il Gear salvato: nessun Gear esce più intero
+                self.assertEqual([n for n in ORDINE if "voci" in leggera[n]], [], turno)
+            a_righe += sum("righe" in leggera[n] for n in ORDINE)
+            con += len(json.dumps(leggera))
+            senza += len(json.dumps(gear.compatta(vera, per_la_pagina)))
+        self.assertGreater(a_righe, 5)
+        self.assertLess(con, 0.85 * senza)
+
+    def test_la_pagina_e_python_fanno_lo_stesso_conto_delle_righe(self):
+        testo = (gear.RADICE / "strumenti" / "sito.js").read_text(encoding="utf-8")
+        for pezzo in (f"const CHIAVE_GEAR = '{gear.CHIAVE_GEAR}'", "o[n].righe = {via, piu:", "T[i + 1][j] >= T[i][j + 1]",
+                      "N[n] = {a: nota || (cambiato ? null : s.voci), b: s.voci}"):
+            self.assertIn(pezzo, testo)
+
     def test_il_programma_del_sito_si_riattiva_solo_se_e_quello_del_repo(self):
         import hashlib
         p = gear.programma_del_sito()

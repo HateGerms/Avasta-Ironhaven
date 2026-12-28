@@ -206,20 +206,96 @@ def base_per_la_pagina(turno_base=None):
     return {"_base": turno_base, **{n: v[:3] for n, v in impronte({n: letture[n] for n in ORDINE if n in letture}).items()}}
 
 
-def compatta(letture, base):
-    """Lo stesso conto di window.__compatta, per le prove e per rifarlo a mano da una lettura intera."""
-    fuori = {"_base": base.get("_base")}
+# Il Gear cambiato esce a righe (Davide, 28 dicembre 2026, 21:54): la pagina tiene in memoria la lista che il
+# workspace ha già, e di un Gear cambiato manda solo i posti tolti e le righe nuove. Se la memoria non c'è o non è
+# quella, manda il Gear intero come prima; in ogni caso il Gear ricomposto deve tornare con l'impronta della pagina.
+
+CHIAVE_GEAR = "claude_gear"
+
+
+def _righe(voci):
+    """Le impronte delle righe di un Gear, una per riga, come nella pagina (senza togliere niente)."""
+    return [hh(" ".join(v.split())) for v in voci]
+
+
+def _imp_righe(voci):
+    hv = _righe(voci)
+    return [len(hv), hh(",".join(map(str, hv))), hh(",".join(map(str, sorted(hv))))]
+
+
+def righe_cambiate(prima, dopo):
+    """Dal Gear di prima a quello di adesso: {"via": posti di prima tolti, "piu": [[posto di adesso, testo]]}.
+    Lo stesso conto, passo per passo, di RIGHE in sito.js."""
+    a, b = _righe(prima), _righe(dopo)
+    n, m = len(a), len(b)
+    T = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            T[i][j] = T[i + 1][j + 1] + 1 if a[i] == b[j] else max(T[i + 1][j], T[i][j + 1])
+    via, piu, i, j = [], [], 0, 0
+    while i < n and j < m:
+        if a[i] == b[j]:
+            i, j = i + 1, j + 1
+        elif T[i + 1][j] >= T[i][j + 1]:
+            via.append(i)
+            i += 1
+        else:
+            piu.append(j)
+            j += 1
+    via += range(i, n)
+    piu += range(j, m)
+    return {"via": via, "piu": [[k, dopo[k]] for k in piu]}
+
+
+def applica_righe(prima, righe):
+    """Il Gear di adesso, da quello di prima e dalle righe cambiate. ValueError se le righe non stanno in piedi."""
+    try:
+        via, piu = righe["via"], righe["piu"]
+        tolte, nuove = set(via), {k: t for k, t in piu}
+        buone = (isinstance(via, list) and isinstance(piu, list) and len(tolte) == len(via) and len(nuove) == len(piu)
+                 and all(type(k) is int and 0 <= k < len(prima) for k in via)
+                 and all(type(k) is int and isinstance(t, str) for k, t in piu))
+    except (TypeError, KeyError, ValueError):
+        buone = False
+    if not buone:
+        raise ValueError("righe del Gear scritte male")
+    tenute = [v for k, v in enumerate(prima) if k not in tolte]
+    quante = len(tenute) + len(nuove)
+    if any(not 0 <= k < quante for k in nuove):
+        raise ValueError("righe del Gear fuori posto")
+    resto = iter(tenute)
+    return [nuove[k] if k in nuove else next(resto) for k in range(quante)]
+
+
+def compatta(letture, base, memoria=None):
+    """Lo stesso conto di window.__compatta, per le prove e per rifarlo a mano da una lettura intera. `memoria` fa
+    la parte di ciò che la pagina tiene in localStorage (CHIAVE_GEAR): {nome: {"a": la lista che il workspace ha
+    già, "b": l'ultima vista}}, e viene aggiornata. Senza memoria un Gear cambiato esce intero."""
+    fuori, vista = {"_base": base.get("_base")}, {}
+    ricordi = memoria if isinstance(memoria, dict) else {}
     for n in ORDINE:
         s = letture.get(n)
         if not isinstance(s, dict) or s.get("errore"):
             fuori[n] = {"nome": n, "errore": (s or {}).get("errore", "non letta")}
+            if ricordi.get(n):
+                vista[n] = ricordi[n]
             continue
-        g = impronte({n: s})[n][:3]
+        g, b = impronte({n: s})[n][:3], list((base.get(n) or [])[:3])
         fuori[n] = dict(nome=s["nome"], salute=s["salute"], luogo=s["luogo"], zona=s["zona"], inCalcolo=s.get("inCalcolo"),
                         turno=s.get("turno"), p=impronta_testo(s.get("prima")), s=impronta_testo(s.get("seconda")),
                         i=taglia_intestazione(s.get("intestazione")), g=g, scene=s["scene"])
-        if g[:2] != list((base.get(n) or [])[:2]):
+        m = ricordi.get(n) if isinstance(ricordi.get(n), dict) else {}
+        nota = next((x for x in (m.get("a"), m.get("b"))
+                     if isinstance(x, list) and all(isinstance(r, str) for r in x) and len(b) == 3 and _imp_righe(x) == b), None)
+        cambiato = g[:2] != b[:2]
+        if cambiato and nota is not None:
+            fuori[n]["righe"] = righe_cambiate(nota, s["voci"])
+        elif cambiato:
             fuori[n]["voci"] = s["voci"]
+        vista[n] = {"a": nota if nota is not None else (None if cambiato else s["voci"]), "b": s["voci"]}
+    if isinstance(memoria, dict):
+        memoria.clear()
+        memoria.update(json.loads(json.dumps(vista)))
     return fuori
 
 
@@ -289,8 +365,18 @@ def ricomponi(c, base, testi, turno=None):
         if not isinstance(s, dict) or s.get("errore"):
             guai.append(f"{n}: {(s or {}).get('errore', 'non letta')}. Rileggerla: window.__R.{n} = await window.__L('{n}')")
             continue
-        voci = s["voci"] if "voci" in s else ((base or {}).get(n) or {}).get("voci") or []
-        if impronte({n: {"voci": voci}})[n][:3] != list(s.get("g") or []):
+        di_prima = [v for v in ((base or {}).get(n) or {}).get("voci") or [] if v.split()]
+        righe_rotte = False
+        if "voci" in s:
+            voci = s["voci"]
+        elif "righe" in s:  # solo le righe cambiate: si applicano al Gear del turno prima
+            try:
+                voci = applica_righe(di_prima, s["righe"])
+            except ValueError:
+                voci, righe_rotte = di_prima, True
+        else:
+            voci = ((base or {}).get(n) or {}).get("voci") or []
+        if righe_rotte or impronte({n: {"voci": voci}})[n][:3] != list(s.get("g") or []):
             guai.append(f"{n}: il Gear non torna con l'impronta della pagina. Aggiungere alla sua voce «voci» con window.__R.{n}.voci")
         if "intestazione" in s:
             intestazione = s["intestazione"]
