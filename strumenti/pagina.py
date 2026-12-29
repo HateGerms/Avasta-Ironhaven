@@ -422,8 +422,7 @@ TESTE_ATTESE = ["Cosa", "Chi e dove", "Da dove nasce", "Quando, e che cosa si gu
 QUANDO = re.compile(r"\[(?:scade \d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)|ogni (?:giro|Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight)|se [^\]]{3,160})\]\s*\S")
 SCADE = re.compile(r"\[scade (\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22))\]")
 LUNGHE = dict(zip(TESTE_ATTESE, (300, 120, 220, 600)))  # caratteri che si leggono, senza i rimandi
-A_MANO = ("attese.md", "allineamenti/progetti.md", "allineamenti/scorte.md", "allineamenti/drone163.md",
-          "operativa/giro.md", "operativa/dove.md")  # le pagine che il giro tiene a mano, più l'ultimo registro
+ARCHIVIO = ("storico", "registri", "piani", "letture", "docs", ".git")  # i loro rimandi non si guardano: sono storia, o dati
 
 
 def si_legge(cella):
@@ -442,10 +441,17 @@ def ancore(testo):
     return fuori
 
 
-def rimandi_morti(percorso):
+def pagine_vive():
+    """Le pagine di adesso: tutte le .md del repo, tranne l'archivio e i registri dei turni passati."""
+    return sorted(str(f.relative_to(RADICE)) for f in RADICE.rglob("*.md") if f.relative_to(RADICE).parts[0] not in ARCHIVIO)
+
+
+def rimandi_morti(percorso, titoli=None):
     """I rimandi di una pagina che non portano da nessuna parte: un file che non c'è, o un titolo che nella pagina
-    d'arrivo non c'è più. Gli indirizzi di rete e i rimandi a una riga (#L12) non si guardano."""
+    d'arrivo non c'è più. Gli indirizzi di rete e i rimandi a una riga (#L12) non si guardano. `titoli` tiene da
+    parte i titoli delle pagine d'arrivo già lette."""
     testo, cartella, morti = leggi(percorso), (RADICE / percorso).parent, []
+    titoli = {} if titoli is None else titoli
     for nome, arrivo in re.findall(r"\[([^\]]*)\]\(([^)\s]+)\)", testo):
         if re.match(r"[a-z][a-z0-9+.-]*:", arrivo, re.I):
             continue
@@ -453,20 +459,25 @@ def rimandi_morti(percorso):
         f = (cartella / dove).resolve() if dove else (RADICE / percorso).resolve()
         if not f.exists():
             morti.append(f"{percorso}: il rimando «{nome}» porta a {arrivo}, che non c'è")
-        elif punto and f.suffix == ".md" and not re.fullmatch(r"L\d+(-L\d+)?", punto) and punto.lower() not in ancore(f.read_text(encoding="utf-8")):
+        elif punto and f.suffix == ".md" and not re.fullmatch(r"L\d+(-L\d+)?", punto) and punto.lower() not in (
+                titoli.get(f) if f in titoli else titoli.setdefault(f, ancore(f.read_text(encoding="utf-8")))):
             morti.append(f"{percorso}: il rimando «{nome}» porta a {arrivo}, ma in quella pagina quel titolo non c'è più")
     return morti
 
 
 def righe_attese_tutte(testo):
-    """Tutte le righe di tabella di attese.md: [(numero di riga, intestazione della sua tabella, celle)]."""
+    """Tutte le righe di tabella di attese.md: [(numero di riga, intestazione della sua tabella, celle)]. Una riga che
+    non ha sopra un'intestazione col suo rigo di trattini è fuori da ogni tabella: esce con l'intestazione None."""
     fuori, teste, righe = [], None, testo.splitlines()
+    trattini = lambda r: bool(re.match(r"^\|[\s:|-]+\|$", r.strip()))
     for k, r in enumerate(righe, 1):
         if not r.startswith("|"):
             teste = None
-        elif teste is None:
+        elif trattini(r):
+            continue
+        elif teste is None and k < len(righe) and trattini(righe[k]):
             teste = celle(r)
-        elif not re.match(r"^\|[\s:|-]+\|$", r.strip()):
+        else:
             fuori.append((k, teste, celle(r)))
     return fuori
 
@@ -479,6 +490,9 @@ def coerenza(t):
     guai, attese_md, viste = [], leggi("attese.md"), set()
     for k, teste, c in righe_attese_tutte(attese_md):
         dove = f"attese.md, riga {k}"
+        if teste is None:  # una riga vuota in mezzo spezza la tabella, e ciò che viene dopo non lo legge più nessuno
+            guai.append(f"{dove}: questa riga è fuori da una tabella. Se sopra c'è una riga vuota, va tolta: spezza la tabella")
+            continue
         if teste != TESTE_ATTESE:
             guai.append(f"{dove}: la tabella ha le colonne «{' | '.join(teste)}». Le attese hanno una forma sola: «{' | '.join(TESTE_ATTESE)}»")
             continue
@@ -505,8 +519,9 @@ def coerenza(t):
         if not segnato or segnato.group(1) != t:
             guai.append(f"{percorso}: è aggiornato a {segnato.group(1) if segnato else 'un turno non scritto'}, ma l'ultimo registro è di {t}. "
                         f"Si rilegge e si aggiorna, poi in cima si scrive {come}")
-    for percorso in A_MANO + (f"registri/{t}.md",):
-        guai += rimandi_morti(percorso)
+    titoli = {}
+    for percorso in pagine_vive() + [f"registri/{t}.md"]:
+        guai += rimandi_morti(percorso, titoli)
     return guai
 
 

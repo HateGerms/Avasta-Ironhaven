@@ -127,7 +127,7 @@ Parlare a voce fra sei punti della base: terrazza della forgia, sala di Kacia in
 
 ## Passo 20 sul Brak II
 
-**Piano del 24 dicembre, aggiornato il 26 dicembre 2026, Dublino** · [Direttive di Davide](../stato.md#posizioni-e-rientro) · [Consegne](../attese.md) · [Lista tecnica e vincoli del passo 20](../fonti/07.md#L261) · [Midnight](../registri/2026-12-24_22.md)
+**Piano del 24 dicembre, aggiornato il 26 dicembre 2026, Dublino** · [Direttive di Davide](decisioni.md) · [Consegne](../attese.md) · [Lista tecnica e vincoli del passo 20](../fonti/07.md#L261) · [Midnight](../registri/2026-12-24_22.md)
 
 **Responsabile Baldrik Runeforg.** Far funzionare la fonte sul Brak II e dimostrare che alimenta un carico separato. Conservare il complesso trasportabile. La fonte è stata recuperata intera e spenta. Non è accertato se accumuli energia, la produca o richieda altri sistemi della nave. Il metodo di Roger è dimostrato sulle celle. Il Volt è un apparecchio diverso.
 
@@ -195,7 +195,7 @@ Il [registro iniziale](../registri/2026-12-24_02.md) e le note seguenti conserva
 
 - **Linea delle munizioni** (passo 19 di `15`, voluta da Davide il 20 dic): aperta. Lista completa in `15`; stato all'Afternoon del 23 in `07zzzzzf` §2 e §4.
 - **Ordine dei lavori** 🗣 (20 dic, 09:52): prima le cose già avviate, poi il forno da ceramica appena c'è da cuocere, e gli avanzi piccoli delle liste chiuse come terzo ordine di chi è a casa, uno per turno.
-- **Mech suit di Gundren** 🗣 (19 dic): la rendiamo operativa noi; prova fallita al Noon del 20 (batterie che cedono, **nessun controllo dell'equilibrio**); ferma sulla terrazza. Niente pezzi alieni nella tuta. Il divieto del 19 sui disegni è superato dalla [decisione del 23](../stato.md#persone-e-vincoli-in-vigore) sulla condivisione con Gundren. Prima di cedergli pezzi alieni serve la decisione di Davide.
+- **Mech suit di Gundren** 🗣 (19 dic): la rendiamo operativa noi; prova fallita al Noon del 20 (batterie che cedono, **nessun controllo dell'equilibrio**); ferma sulla terrazza. Niente pezzi alieni nella tuta. Il divieto del 19 sui disegni è superato dalla [decisione del 23](decisioni.md) sulla condivisione con Gundren. Prima di cedergli pezzi alieni serve la decisione di Davide.
 - **the Frost** fatto; **stazione a quattro celle** rimandata 🗣; **L.U.N.A.** ferma 🗣; **androide** niente consiglio adesso 🗣; **motori alieni** mai sulle nostre macchine 🗣.
 
 - **Forno da ceramica** · Per i pezzi resta il riferimento alla Great Magma Furnace. Verificare sempre impianto e disponibilità prima di procedere.

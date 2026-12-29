@@ -362,6 +362,20 @@ class UnFattoUnPosto(unittest.TestCase):
             self.assertIn(atteso, guai[0])
         vecchia = "| Cosa | Chi | Ultima volta | Prossima |\n|---|---|---|---|\n"
         self.assertIn("Le attese hanno una forma sola", self.guai(testa=vecchia)[0])
+        spezzata = self.guai(self.righe[:1] + [""] + self.righe[1:])  # una riga vuota in mezzo: le due dopo restano fuori
+        self.assertEqual((len(spezzata), all("fuori da una tabella" in g for g in spezzata)), (2, True))
+        self.assertEqual(len(self.guai(self.righe[:2] + [""] + self.righe[2:])), 1)  # anche se dopo il vuoto ne resta una sola
+
+    def test_un_rimando_morto_si_vede_in_qualunque_pagina_viva(self):
+        (self.finta / "operativa" / "nota.md").write_text("Vedi la [decisione](../allineamenti/decisioni.md#non-piu) e il [piano](../allineamenti/decisioni.md#doppio).\n", encoding="utf-8")
+        (self.finta / "storico").mkdir()
+        (self.finta / "storico" / "vecchia.md").write_text("Un [rimando](sparito.md) di una volta.\n", encoding="utf-8")
+        (self.finta / "registri" / "2026-12-28_22.md").write_text("Un [rimando](sparito.md) in un registro passato.\n", encoding="utf-8")
+        guai = self.guai()
+        self.assertEqual(len(guai), 1)
+        self.assertIn("operativa/nota.md: il rimando «decisione»", guai[0])
+        (self.finta / "registri" / "2026-12-29_02.md").write_text("# Pre-dawn\n\nLa [lettura](../letture/2026-12-29_02.json).\n", encoding="utf-8")
+        self.assertEqual(len(self.guai()), 2)  # l'ultimo registro si guarda: la lettura a cui rimanda deve esserci
 
     def test_cio_che_scrive_un_programma_e_i_rimandi_non_contano_nella_lunghezza(self):
         lunga = "| **Aron** · <!--aron-->" + "macchina " * 80 + "<!--/aron--> | Aron | B | [ogni giro] Proposta in cima al [registro lungo lungo](allineamenti/decisioni.md#doppio-1) |"
