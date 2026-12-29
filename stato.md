@@ -49,9 +49,7 @@ Dalle schede lette dopo il Morning ([lettura](letture/2026-12-29_06.json)).
 
 ## In attesa di Davide
 
-Da [attese](attese.md#in-attesa-di-davide).
-
-- La fonte primaria fa girare un motore da sola. A misure fatte: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima renderla autonoma e misurarne la potenza, poi decidere.
+Niente ([attese](attese.md#in-attesa-di-davide)).
 
 ## Attese con una scadenza
 

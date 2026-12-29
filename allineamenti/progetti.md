@@ -41,7 +41,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | ✅ Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo |
+| Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | ✅ Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: il nome del fluido non si chiede di nuovo. Che cos'è la fonte e quanta energia può dare lo si fa dire a Baldrik durante l'accensione, con la macchina davanti ([Davide, 29 dicembre 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)) |
 | Pompa del raffreddamento | Baldrik | — | ✅ Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik |
 | Collegamento della pompa al circuito alieno | Baldrik | Brak II sulla Central Promenade, fonte chiusa e spenta | ✅ Morning del 28: pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; gira col Volt senza perdite |
 | Radiatore del raffreddamento | Baldrik | Tubi di rame, collettori, flange per i tubi della pompa | ✅ Afternoon del 28: imbullonato sul telaio del Brak II accanto alla pompa, flangia su flangia; 3,5 litri d'acqua, aria spurgata, la pompa gira col Volt e ogni giunto è asciutto |
@@ -60,7 +60,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Potenza misurata | Aeryth, con Julia al carico | [Strumento per correnti grandi](#9-strumenti-e-saldatura), carichi veri | 🔄 **Noon del 29**: Julia costruisce accanto al Brak II il carico a gradini, strisce d'acciaio in un trogolo d'acqua dolce, ognuna col suo interruttore. Poi si misura, guardando ogni volta cavi, interruttore e fusibile. Prova: volt e ampere detti a voce con un carico grosso, e quanto regge accesa |
 | Pezzi alieni sulla fonte | Baldrik, che li ha tutti nel Gear | Gruppo valvola, condotti di niobio, involucro dell'unità ambientale, rete niobio-YBCO, componente di instradamento ([Davide, 29 dicembre](decisioni.md#la-centrale-più-potente-mai-vista)) | 🔄 **Noon del 29**: si montano quelli che Baldrik ha nominato al Morning, coi suoi nomi. Condotti di niobio, gruppo valvola e involucro ambientale non li ha chiesti: restano da parte ([piano](centrale-aliena.md)) |
 | Stabilizzatore dal Volt | Baldrik | Il Volt smontato ([sì di Davide, 29 dicembre](decisioni.md#la-centrale-più-potente-mai-vista)) | ⏸️ Per ora non serve: lo stabilizzatore che Baldrik ha chiesto al Morning del 29 è lo stabilizer-gimbal actuator housing, che ha già. Il Volt resta intero; se al Noon dice che manca altro, valgono le condizioni di Davide |
-| Uso della fonte | Da decidere con Davide | Ciò che Baldrik dice mancare | ⬜ Rete della terrazza oppure cella dell'alluminio: domanda aperta a Davide. La fonte resta chiusa: aprirla solo col suo sì |
+| Uso della fonte | Da decidere con Davide | Ciò che Baldrik dice mancare | ⬜ Si decide dopo la prova: prima che cos'è e quanta energia dà ([Davide, 29 dicembre 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)). La fonte resta chiusa: aprirla solo col suo sì |
 
 ## 3. Binari della miniera
 

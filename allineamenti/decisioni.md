@@ -678,3 +678,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Bronzo**, da rame e stagno, per cuscinetti e ingranaggi; poi **acciaio inossidabile**, da ferro, cromo e nichel, per i recipienti della chimica. Si comincia a [lega alluminio-litio](progetti.md#7-lega-alluminio-litio) finita: nessun ordine prima.
 - Prima del bronzo si verifica quanto stagno resta: l'inventario ne dà notizia fino al 16 dicembre, e parte può essere finita in fusibili e stagnature.
 - Acciaio al cobalto, per i magneti, e lega pesante di tungsteno, che vuole prima la polvere pura, sono solo l'ordine proposto per dopo. Calcare e gomma vogliono una missione fuori casa: la decide Davide.
+
+## Prima si prova la fonte, poi si decide a che serve
+
+**Davide, 29 dicembre 2026, 08:50 di Dublino**: «Ok, allora testiamo la fonte e poi decideremo […]. Dobbiamo capire intanto che cos'è questa fonte e quanta energia può dare, capisci?»
+
+- La scelta fra rete della terrazza e cella dell'alluminio aspetta la prova. Il coordinatore aveva proposto la cella con la Great Dynamo e la fonte libera per qualcosa di più grande: **non è approvato**.
+- Nell'ordine dell'accensione, oltre a volt e ampere, il narratore deve dire che cos'è la fonte e quanta energia può dare. Lo dice Baldrik a voce, con la macchina accesa davanti.
+- Gli ordini del Noon del 29 restano com'erano: montano la centrale, a fonte spenta.

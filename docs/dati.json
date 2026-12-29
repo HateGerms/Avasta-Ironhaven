@@ -747,7 +747,7 @@
    "entro": "Entro il Noon del 29 dicembre",
    "prossimo": true,
    "corto": "Baldrik monta la centrale coi pezzi che ha nominato, a fonte spenta, e fa girare la pompa senza il Volt",
-   "ora": "Baldrik monta la centrale coi pezzi che ha nominato, a fonte spenta, e fa girare la pompa senza il Volt; Julia fa il carico a gradini, Aeryth voltmetro e strumento da 600 ampere. Al giro delle 10:35: se la pompa gira, prima accensione all'Afternoon; le lenti-sensore non le ha nominate, quindi la bozza dell'Afternoon va riletta. Se manca un pezzo lo si ordina con le sue parole. Impianto fisso: si segna in fonti/06.md",
+   "ora": "Baldrik monta la centrale coi pezzi che ha nominato, a fonte spenta, e fa girare la pompa senza il Volt; Julia fa il carico a gradini, Aeryth voltmetro e strumento da 600 ampere. Al giro delle 10:35: se la pompa gira, prima accensione all'Afternoon; le lenti-sensore non le ha nominate, quindi la bozza dell'Afternoon va riletta. Nell'ordine dell'accensione Baldrik dice a voce che cos'è la fonte e quanta energia può dare. Se manca un pezzo lo si ordina con le sue parole. Impianto fisso: si segna in fonti/06.md",
    "finora": ""
   },
   {
@@ -850,9 +850,7 @@
    "finora": ""
   }
  ],
- "tocca": [
-  "La fonte primaria fa girare un motore da sola. A misure fatte: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima renderla autonoma e misurarne la potenza, poi decidere."
- ],
+ "tocca": [],
  "scala": [
   {
    "titolo": "Fonte primaria del Brak II",
@@ -866,7 +864,7 @@
      "turno": "",
      "quando": "",
      "corto": "Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi",
-     "testo": "Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: non chiederli di nuovo"
+     "testo": "Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: il nome del fluido non si chiede di nuovo. Che cos'è la fonte e quanta energia può dare lo si fa dire a Baldrik durante l'accensione, con la macchina davanti"
     },
     {
      "nome": "Pompa del raffreddamento",
@@ -1017,8 +1015,8 @@
      "segno": "manca",
      "turno": "",
      "quando": "",
-     "corto": "Rete della terrazza oppure cella dell'alluminio",
-     "testo": "Rete della terrazza oppure cella dell'alluminio: domanda aperta a Davide. La fonte resta chiusa: aprirla solo col suo sì"
+     "corto": "Si decide dopo la prova",
+     "testo": "Si decide dopo la prova: prima che cos'è e quanta energia dà. La fonte resta chiusa: aprirla solo col suo sì"
     }
    ]
   },
