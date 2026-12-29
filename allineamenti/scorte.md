@@ -2,156 +2,200 @@
 
 [Progetti](progetti.md) · [Stato](../stato.md) · [Inventario completo](inventario.md)
 
-Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. Una riga per voce, quattro celle; una voce presa dalle schede porta «Gear» nella fonte e si rilegge quando quel Gear cambia; la «Fonte» dice chi l'ha detto e a che turno, col nome della fase e il giorno («Vera a Kacia, Midnight del 28»), e da lì [«Atlas oggi»](../operativa/pagina.md) mostra le voci aggiornate all'ultimo turno. Il mese accanto al giorno lo scrive `pagina.py` quando chiude il giro («… Midnight del 28 dicembre»): chi fa il giro non lo scrive, e una voce ferma da un mese non passa per aggiornata. Sotto la tabella, la riga «**Carenze dette da Kacia al Pre-dawn del 29 dicembre** · …» porta giorno e mese della notte del rapporto e si riscrive a ogni Pre-dawn. Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «ignoto». Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto.
+Due elenchi per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. **Le righe sono in inglese**, perché vanno così come sono su [«Atlas oggi»](../operativa/pagina.md) (Davide, 29 dicembre 2026); le intestazioni delle colonne restano queste.
+
+- **Una riga per voce, sotto la sua categoria.** Il titolo con `###` è la categoria che si apre sulla pagina: una voce si sposta spostando la riga, una categoria nuova nasce con un titolo nuovo e la sua tabella.
+- **«Quanto» è corto**, al massimo 24 caratteri: il numero e che cosa si conta («18 bars», «under 18»). Dove sta e come sta va in «Dettagli», che sulla pagina si apre toccando la voce. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «unknown».
+- **Una voce finita ha «Quanto» 0** e resta al suo posto: sulla pagina passa da sola nel gruppo «Used up», e torna nella categoria quando il numero cambia.
+- **La «Fonte»** dice chi l'ha detto e a che turno, col mese («Vera to Kacia, Midnight of Dec 28»): da lì la pagina segna le voci aggiornate all'ultimo turno. Una voce presa dalle schede porta «Gear» nella fonte e si rilegge quando quel Gear cambia.
+- **«Alien Tech»** qui tiene solo ciò che è montato: i pezzi alieni uno per uno stanno nel [catalogo dei componenti](componenti.csv), e la pagina li aggiunge da lì.
+- **La riga «Shortages»**, sotto i titoli, porta la notte del rapporto di Kacia («**Shortages, Pre-dawn of Dec 29** · …») e si riscrive a ogni Pre-dawn.
+
+Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto. Quanto c'era prima, turno per turno, è nei [registri](../registri/).
 
 ## Scorte
 
-| Voce | Quanto | Fonte | Per cosa |
-|---|---|---|---|
-| Polvere nera | Tutta a Gundren dall'Evening del 28: 13 contenitori, cioè 6 vasi di polvere fine in grani, circa 18 libbre, 1 vaso da una libbra di polvere grossa, 4 recipienti di polvere appena macinata e i 2 vasi del banco di caricamento. Alcuni nel suo zaino, gli altri in una cassa imbottita accanto al banco di caricamento | Varrik a Gundren, Evening del 28 dicembre | Di Gundren (Davide, 28 dicembre 13:19); il magazine vault è vuoto |
-| Miscela d'innesco | 28 once, umida, in bacinella coperta al laboratorio | Nymeris a Kacia, Midnight del 27 dicembre | Inneschi |
-| Inneschi di rame caricati | 167, duri e asciutti, sul banco di caricamento | Julia, Pre-dawn del 28 dicembre | Prime cartucce |
-| Coppette d'innesco d'ottone con incudinetta | 64, nella scatola di Iris | Iris, Midnight del 27 dicembre | Cartucce |
-| Penetratori di tungsteno | 36 nella cassa imbottita, sul banco di caricamento | Iris a Baldrik, Pre-dawn del 28 dicembre | Cartucce |
-| Salnitro raffinato | circa 26 libbre secondo Kacia al Pre-dawn del 28, più 22 raffinate al Morning e 8 al Noon; meno i lotti di polvere di Arzazi | Kacia e Nymeris, 28 dicembre | Polvere |
-| Crosta di salnitro grezza | finita: l'ultimo sacco lavorato al Noon del 28 | Nymeris, Noon del 28 dicembre | Salnitro |
-| Acido solforico forte | 2 giare di caolino piene e una a metà, tappate, al laboratorio; più l'acido nuovo della camera di piombo sulla rastrelliera di pietra, ancora da concentrare, vasi non contati a voce | Nyx, Evening del 29 dicembre | Criolite, laboratorio |
-| Acido nitrico | un primo piccolo lotto al laboratorio, secondo Kacia. Nessun nostro ordine l'ha chiesto: viene probabilmente da Gundren, che lavora a progetti suoi di chimica (Davide, 29 dicembre 02:44) | Kacia a Nymeris, Pre-dawn del 29 dicembre | Da Gundren, probabilmente; lo possiamo usare (Davide, 29 dicembre) |
-| Soda caustica forte | Finita: i 5 vasi sono nella seconda carica del recipiente a pressione | Drogath, Evening del 29 dicembre | Allumina dalla bauxite |
-| Zolfo | macinato finito nei vasi al Pre-dawn del 28, poi Arzazi ne ha macinato al Noon, quanto non è detto; croste grezze e pani in Zone D, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 28 dicembre; Nymeris, Noon del 28 dicembre; inventario | Polvere, inneschi |
-| Carbone | quantità ignota; le riserve stanno finendo | Kacia a Nymeris, Pre-dawn del 28 dicembre | Polvere |
-| Potassa | usata per il clorato all'Evening del 27; resto ignoto | Nymeris | Inneschi |
-| Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 dicembre | Antisettico, inneschi |
-| Sabot armor piercing | 69 sul banco di caricamento, più 4 fuori misura nella scatola del banco | Iris, Pre-dawn del 28 dicembre | Munizioni |
-| Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
-| Cartucce armor piercing pronte | Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha l'altra Gatling, col caricatore da 40 carico: quante cartucce non è scritto. Le Gatling sono due, una a testa (schede del 16 dicembre, [inventario](inventario.md)). Niente totale, perché le dotazioni in comune non si sommano | Gear, Midnight del 28 dicembre | Difesa |
-| Vasi col coperchio vuoti | 15 cotti e buoni, ora col litio dentro il forno elettrico, più 1 con una crepa sottile messo da parte; 11 crudi sulla rastrelliera | Julia, Evening del 29 dicembre | Soda, acido, cottura dell'allumina |
-| Acciaio da utensili | 23 barre e grezzi da tornio, scelti | Kacia a Nymeris, Pre-dawn del 29 dicembre | Utensili, selettori |
-| Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
-| Motori elettrici | 13 finiti: il dodicesimo è sul mulino a sfere; il tredicesimo muove il ventilatore della cappa; l'undicesimo la ventola della centrale sul Brak II | Aeryth, Evening del 29 dicembre | Macchine, prova della fonte |
-| Viveri | razioni per 12-14 giorni, lo stesso numero della notte prima; la carne salata del cinghiale sta alla sua voce | Kacia a Nymeris, Pre-dawn del 29 dicembre | Tutti |
-| Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 2 alla baia di carico | Gromm, Pre-dawn del 28 dicembre | Acciaio |
-| Filo di bast | 1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28 | Vera, Noon del 28 dicembre | Tela per vestiti |
-| Tela di bast | 14 braccia sulla mensola asciutta al Noon del 28, 7 di Nyx e 7 di Vera; al Pre-dawn del 29 Kacia la dà fra ciò che sta finendo, senza numero | Vera, Noon del 28 dicembre; Kacia a Nymeris, Pre-dawn del 29 dicembre | Vestiti e tele, mai bende |
-| Bende pulite | 66 arrotolate | Kacia a Nymeris, Pre-dawn del 29 dicembre | Infermeria |
-| Linea telefonica isolata | 65 metri nuovi meno i 19 stesi al Morning del 28 | Aeryth, Morning del 28 dicembre | Telefono finito |
-| Rame grezzo | Malachite non fusa: 2 carichi in terrazza, accanto al big arc furnace, più ciò che resta del primo; alle vecchie coltivazioni ne restava 1 all'Afternoon del 28 | Gromm, Noon del 29 dicembre | Ottone, sbarre della cella |
-| Lingotti di rame | Meno di 18 in terrazza: Iris ne ha tagliato morsetti e bandelle degli anodi, quanti non è detto | Iris, Evening del 29 dicembre | Sbarre della cella, filo, ottone |
-| Grafite | Il mucchio in terrazza è finito; 3 carichi ancora alle vecchie coltivazioni | Iris, Noon del 29 dicembre | Celle dell'alluminio e del litio |
-| Galena | In terrazza accanto alle forge elettriche: 1 carico appena salito più ciò che resta dei primi 2. Alle vecchie coltivazioni non ne resta | Gromm, Noon del 29 dicembre | Piombo per il recipiente della criolite |
-| Cinghiale gigante | Macellato: carne salata nella cella del Frozen Ember; grasso nel calderone del sego; pelle scarnata e nel bagno di tannino dall'Evening del 28. Pesi non detti | Vera, Afternoon del 28 dicembre; Nyx, Evening del 28 dicembre | Viveri, pemmican, cuoio, tendini |
-| Filo e corda di tendine | 4 rotoli di filo da cucire e 3 di corda a più capi, sulla mensola asciutta | Nyx a Kacia, Morning del 29 dicembre | Cuciture del cuoio, legature |
-| Pelli finite | Nessuna. Nel bagno di tannino 8 pelli, 2 di cinghiale gigante e 6 di capra e volpe; Kacia guarda se la più sottile è conciata | Kacia a Vera, Evening del 29 dicembre | Cuoio, protezioni |
-| Fasci d'ibisco | 14 fasci a bagno, zavorrati, nelle vasche dell'acqua non potabile | Kacia a Vera, Midnight del 28 dicembre | Fibra di bast, filo, tela |
-| Legna secca | un carro del Brak pieno, accanto a dispensa e focolare | Gromm a Kacia, Noon del 28 dicembre | Focolare, cucina |
-| Mattoni refrattari | 18 posati nel pavimento della cella; 80 cotti e buoni in terrazza; 84 in cottura alla Great Magma Furnace | Lollino e Gromm, Evening del 29 dicembre | Cella dell'alluminio, che ne vuole 152 (Durin) |
-| Montanti di lega alluminio-litio | 4 in terrazza, sulla rastrelliera accanto alle canne rigate | Varrik, Noon del 29 dicembre | Sabot, quando Davide riapre |
-| Cavalletti per fucili di lega alluminio-litio | 5 | Gear di Varrik, Pre-dawn del 29 dicembre | Fucili; sono pezzi finiti, non materiale |
-| Canne da 14,50 mm | 2 da 95 cm forate, provate col calibro a tampone e rigate; oliate e avvolte in tela unta, sulla rastrelliera accanto al mechanical rifling bench | Iris, Pre-dawn del 29 dicembre | In magazzino, per ora non si usano |
-| Pezzi della fonte | Centrale completa sul Brak II: 1 cella attiva e 1 ausiliaria, 2 nuclei, sbarre isolate, blocco fusibili e ventola; carico a gradini di Julia, 12 strisce, staccato; vasca grande da finire | Baldrik, Varrik e Aeryth, Evening del 29 dicembre | Misura della potenza |
-| Completi per la soda calda | 2, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego, appesi accanto al recipiente a pressione in terrazza | Nyx, Pre-dawn del 29 dicembre | Recipiente a pressione |
-| Bauxite macinata | Il mucchio è nella seconda carica del recipiente a pressione | Drogath, Evening del 29 dicembre | Allumina |
-| Lingotti di piombo | Finiti: i 10 sono nel recipiente per la criolite | Varrik, Noon del 29 dicembre | Altri recipienti, se servono |
-| Pezzi di grafite per la cella | 9 anodi appesi al telaio e 3 lastre di catodo da posare, in terrazza | Iris, Evening del 29 dicembre | Cella dell'alluminio |
-| Minerale di litio | Una infornata cotta, polvere bianca nelle vasche d'acciaio col coperchio accanto al mulino; una seconda nel forno; 1 carico di minerale rotto accanto al mulino, il resto alla vena | Julia, Evening del 29 dicembre | Cella del litio |
-| Allumina | 1 carica lavata, ad asciugare sui vassoi accanto alle forge elettriche; il liquido chiaro in una vasca d'acciaio col coperchio | Nymeris, Evening del 29 dicembre | Cella dell'alluminio, criolite |
-| Acido fluoridrico | 1 recipiente di piombo, sigillato e segnato, sotto la cappa accesa al laboratorio | Durin, Evening del 29 dicembre | Criolite |
-| Casse d'acciaio uguali | 8, vuote, in terrazza | Fabbro a Nymeris, Evening del 29 dicembre | Scambio pieno e vuoto con Kacia |
-| Sfere d'acciaio del mulino | 22, temprate | Durin, Midnight del 28 dicembre | Mulino a sfere |
-| Pemmican | Pani nuovi dal grasso del cinghiale, pressati e in dispensa; numero non detto | Kacia a Vera, Midnight del 28 dicembre | Viveri |
+**Shortages, Pre-dawn of Dec 29** · tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth.
 
-**Carenze dette da Kacia al Pre-dawn del 29 dicembre** · cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast.
+### Metals & Ores
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 29 | Tools, selectors |
+| Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
+| Raw copper | over 2 loads | Unsmelted malachite: 2 loads on the terrace, next to the big arc furnace, plus what is left of the first one; 1 more was still at the old workings in the Afternoon of Dec 28 | Gromm, Noon of Dec 29 | Brass, cell busbars |
+| Copper ingots | under 18 | On the terrace. Iris cut clamps and straps for the anodes from them, how many is not told | Iris, Evening of Dec 29 | Cell busbars, wire, brass |
+| Graphite | 3 loads | Still at the old workings; the heap on the terrace is finished | Iris, Noon of Dec 29 | Aluminum and lithium cells |
+| Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
+| Ground bauxite | 0 | The heap is in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina |
+| Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
+| Lithium ore | 1 load, 2 batches | One batch roasted, white powder in the lidded steel tubs next to the ball mill; a second one in the kiln; 1 load of broken ore next to the mill, the rest at the vein | Julia, Evening of Dec 29 | Lithium cell |
+| Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
+
+### Chemicals
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Strong sulfuric acid | 2.5 jars and a new lot | 2 full kaolin jars and a half-full one, stoppered, at the laboratory; plus the new acid from the lead chamber on the stone rack, still to concentrate, jars not counted aloud | Nyx, Evening of Dec 29 | Cryolite, laboratory |
+| Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
+| Hydrofluoric acid | 1 vessel | Lead vessel, sealed and marked, under the running hood at the laboratory | Durin, Evening of Dec 29 | Cryolite |
+| Strong caustic soda | 0 | The 5 jars are in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina from bauxite |
+| Alumina | 1 charge | Washed, drying on the trays next to the electric forges; the clear liquid is in a lidded steel tub | Nymeris, Evening of Dec 29 | Aluminum cell, cryolite |
+| Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
+| Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
+| Sulfur | not counted | The ground sulfur in the jars had run out by the Pre-dawn of Dec 28, then Arzazi ground more at Noon, how much is not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24) | Kacia to Nymeris, Pre-dawn of Dec 28; Nymeris, Noon of Dec 28; inventory | Powder, primers |
+| Potash | unknown | Used for the chlorate in the Evening of Dec 27; what is left is unknown | Nymeris | Primers |
+| Hypochlorite | 1 flask, 3 small jars | Nymeris carries them full; the rest is in a covered vessel | Nymeris, Midnight of Dec 26 | Antiseptic, primers |
+
+### Ammunition
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Black powder | 0 | All with Gundren since the Evening of Dec 28: 13 containers, that is 6 jars of fine grained powder, about 18 lb, 1 one-pound jar of coarse powder, 4 vessels of freshly ground powder and the 2 jars from the loading bench. Some are in his pack, the others in a padded crate next to the loading bench | Varrik to Gundren, Evening of Dec 28 | Gundren's (Davide, Dec 28, 13:19); the magazine vault is empty |
+| Primer mix | 28 oz | Damp, in a covered basin at the laboratory | Nymeris to Kacia, Midnight of Dec 27 | Primers |
+| Loaded copper primers | 167 | Hard and dry, on the loading bench | Julia, Pre-dawn of Dec 28 | First cartridges |
+| Brass primer cups with anvil | 64 | In Iris's box | Iris, Midnight of Dec 27 | Cartridges |
+| Tungsten penetrators | 36 | In the padded crate, on the loading bench | Iris to Baldrik, Pre-dawn of Dec 28 | Cartridges |
+| Armor piercing sabots | 69 | On the loading bench, plus 4 out of size in the bench box | Iris, Pre-dawn of Dec 28 | Ammunition |
+| 14.50 mm cases | 64 | Checked and valid | Iris | Ammunition |
+| Finished armor piercing cartridges | see who has them | As each sheet gives them: Drogath 40 of 14.50 mm in a pouch, plus 25 in the Gatling magazine; Baldrik 36 of 14.50 mm in a magazine; Aeryth 30 metallic ones in six 5-round clips, plus 15 paper ones; Varrik 8 in a magazine plus 1 in the rifle; Durin 9 in a magazine, shared with Varrik; Nymeris 4. Gromm has the other Gatling, with its 40-round magazine loaded: how many cartridges is not written. There are two Gatlings, one each (sheets of Dec 16, [inventory](inventario.md)). No total, because shared items do not add up | Gear, Midnight of Dec 28 | Defense |
+| 14.50 mm barrels | 2 | 95 cm long, bored, proofed with the plug gauge and rifled; oiled and wrapped in oiled cloth, on the rack next to the mechanical rifling bench | Iris, Pre-dawn of Dec 29 | In store, not used for now |
+| Aluminum-lithium rifle stands | 5 | Finished pieces, not material | Varrik's Gear, Pre-dawn of Dec 29 | Rifles |
+
+### Food, Hides & Cloth
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Food supplies | 12-14 days | Rations, the same number as the night before; the salted boar meat is under its own item | Kacia to Nymeris, Pre-dawn of Dec 29 | Everyone |
+| Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
+| Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
+| Finished hides | 0 | 8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is checking whether the thinnest is tanned | Kacia to Vera, Evening of Dec 29 | Leather, protective gear |
+| Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
+| Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
+| Hibiscus bundles | 14 | Soaking, weighted down, in the non-drinking water tubs | Kacia to Vera, Midnight of Dec 28 | Bast fiber, thread, cloth |
+| Bast thread | 1 skein | On the shelf: Vera wove 8 of them at the Noon of Dec 28 | Vera, Noon of Dec 28 | Cloth for clothes |
+| Bast cloth | up to 14 arm lengths | On the dry shelf at the Noon of Dec 28, 7 from Nyx and 7 from Vera; in the Pre-dawn of Dec 29 Kacia lists it among what is running out, without a number | Vera, Noon of Dec 28; Kacia to Nymeris, Pre-dawn of Dec 29 | Clothes and cloths, never bandages |
+| Clean bandages | 66 | Rolled | Kacia to Nymeris, Pre-dawn of Dec 29 | Infirmary |
+
+### Building & Fuel
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Firebricks | 80 ready, 84 firing | 18 more are laid in the cell floor; the 80 fired and good ones are on the terrace; the 84 are firing at the Great Magma Furnace | Lollino and Gromm, Evening of Dec 29 | Aluminum cell, which needs 152 (Durin) |
+| Jars with lids | 15, all in use | Fired and good, now holding the lithium inside the electric kiln, plus 1 with a thin crack set aside; 11 raw ones on the rack | Julia, Evening of Dec 29 | Soda, acid, roasting the alumina |
+| Matching steel crates | 8 | Empty, on the terrace | Fabbro to Nymeris, Evening of Dec 29 | Swapping full for empty with Kacia |
+| Dry firewood | 1 cart | A full Brak cart, next to the pantry and the hearth | Gromm to Kacia, Noon of Dec 28 | Hearth, kitchen |
+| Charcoal | unknown | The reserves are running out | Kacia to Nymeris, Pre-dawn of Dec 28 | Powder |
+
+### Parts & Electrics
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Electric motors | 13 | All finished: the twelfth is on the ball mill; the thirteenth drives the hood fan; the eleventh drives the power plant fan on the Brak II | Aeryth, Evening of Dec 29 | Machines, testing the source |
+| Insulated copper wire | partly used | Varrik's spools | Varrik's Gear | Telephone, motors |
+| Insulated telephone line | 46 m | 65 new meters minus the 19 laid in the Morning of Dec 28 | Aeryth, Morning of Dec 28 | Telephone, finished |
+| Graphite parts for the cell | 9 anodes, 3 slabs | The anodes hang from the frame, the 3 cathode slabs are still to lay, on the terrace | Iris, Evening of Dec 29 | Aluminum cell |
+| Steel balls for the mill | 22 | Tempered | Durin, Midnight of Dec 28 | Ball mill |
+
+### Alien Tech
+
+| Voce | Quanto | Dettagli | Fonte | Per cosa |
+|---|---|---|---|---|
+| Alien power plant | 1, on the Brak II | Complete: 1 active cell and 1 auxiliary cell, 2 cores, insulated busbars, fuse block and fan. The cores are the stabilizer control unit, inside the stabilizer gimbal housing, and the rectangular control-unit module, inside the control unit housing. Julia's step load, 12 strips, is disconnected; the big tank is still to finish | Baldrik, Varrik and Aeryth, Evening of Dec 29 | Measuring the power |
 
 ## Rese per turno
 
+### Digging & Hauling
+
 | Lavoro | Resa | Fonte |
 |---|---|---|
-| Troll che scava da solo | circa 3200 libbre | tarature di novembre |
-| Troll con un carro che fa la spola | 4800-5600 libbre | tarature di novembre, carro di King |
-| Sabot, Iris al banco con Lollino | sei in un turno | Midnight del 25 dicembre |
-| Salnitro, Nymeris | un carico di crosta raffinato per turno | Afternoon ed Evening del 26 dicembre |
-| Crosta di salnitro, Nyx alle pozze | 4 sacchi, circa 130 libbre | Pre-dawn del 27 dicembre |
-| Salnitro, Nymeris sulla piastra a un fuoco | circa 65 libbre di crosta per turno, in due cotte | Morning del 27 dicembre |
-| Sabot, Iris coi grezzi di Fabbro | 15 buoni e 2 scarti per turno | Morning del 27 dicembre |
-| Vasi col coperchio, Vera con Lollino | 7 per turno | Morning del 27 dicembre |
-| Ferro nativo, Drogath scava e Gromm porta col Brak | 2 carichi del Brak per turno, a due chilometri | Morning del 27 dicembre |
-| Polvere, Arzazi con Julia | una carica da 4 libbre nel turno di scuola | Morning del 27 dicembre |
-| Antisettico, Nymeris alla cella | quattro recipienti pieni in un turno | Midnight del 26 dicembre |
-| Bossoli, una persona alla pressa | circa 150 | tarature di novembre |
-| Palle perforanti, Kacia | circa 100 | tarature di novembre |
-| Cartucce caricate, Nymeris | circa 100 in mezzo turno | tarature di novembre |
-| Lamiera al maglio, un nano con tre troll | 300-500 libbre | tarature di novembre |
-| Filo rivestito, Julia | circa 150 metri | tarature di novembre |
-| Filo di bast, Vera o Nyx al filatoio a motore | 6-8 matasse | Evening e Midnight del 27 dicembre |
-| Tela di bast, Vera al telaio | 5 braccia da 6 matasse | Midnight del 27 dicembre |
-| Linea telefonica isolata, Varrik | 65-75 metri | Noon-Midnight del 27 dicembre |
-| Penetratori di tungsteno, Iris al tornio | 5-7 | 21-22 dicembre |
-| Miscela d'innesco, Nymeris | 28 once da 16 di clorato | Midnight del 27 dicembre |
-| Rame, Drogath scava e Gromm porta col Brak | 3 carichi scavati; 2 portati alla baia dopo aver spostato lo scudo | Morning del 28 dicembre |
-| Salnitro, Nymeris | 22 libbre raffinate da circa 70 di crosta | Morning del 28 dicembre |
-| Soda caustica, Julia alla cella | 3 vasi diluiti in quasi tre ore | Morning del 28 dicembre |
-| Soda caustica forte, Julia | 1 vaso e mezzo da 4 vasi di soda diluita; la cella dà circa 1 vaso diluito per turno mentre si bolle | Noon del 28 dicembre |
-| Salnitro, Nymeris | 8 libbre raffinate da 25 di crosta | Noon del 28 dicembre |
-| Grafite, Drogath da solo | 4 carichi in un turno | Noon del 28 dicembre |
-| Tela di bast, Vera al telaio | 7 braccia da 8 matasse | Noon del 28 dicembre |
-| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 dicembre |
-| Caccia grossa, Nyx e Gromm | un cinghiale gigante e un carro di legna secca in un turno, a 1,2 chilometri | Noon del 28 dicembre |
-| Galena, Drogath da solo | 3 carichi in un turno | Afternoon del 28 dicembre |
-| Soda caustica forte, Julia con due celle | da 1 vaso e mezzo a 3 vasi in un turno, costruendo intanto la seconda cella | Afternoon del 28 dicembre |
-| Acido forte, Nymeris | 2 giare e mezza da 7 giare diluite, in due ore e mezza di bollitura | Afternoon del 28 dicembre |
-| Mattoni refrattari, Lollino | 20 per turno | Afternoon del 28 dicembre |
-| Fibra d'ibisco, Nyx e Gromm col Brak | 14 fasci da 7 macchie in un turno, a 1,2 chilometri | Afternoon del 28 dicembre |
-| Canne forate, Iris alla perforatrice | una canna e mezza per turno, più il calibro a tampone | Afternoon del 28 dicembre |
-| Cavi pesanti, Varrik | 20 metri a trefoli coi capicorda più l'interruttore a coltello in un turno | Afternoon del 28 dicembre |
-| Galena, Drogath carica e Gromm porta col Brak | 2 carichi per turno, a due chilometri, col rientro di Drogath | Evening del 28 dicembre |
-| Soda caustica forte, Julia e Vera con due celle | da 3 a 5 vasi in un turno, con la lezione | Evening del 28 dicembre |
-| Canne, Iris | mezza foratura e una rigatura intera in un turno | Evening del 28 dicembre |
-| Pelli, Nyx alla conceria | una pelle grossa scarnata e 4 pelli asciutte ammorbidite in un turno | Evening del 28 dicembre |
-| Montaggio elettrico della fonte, tre persone | cavi, interruttore, quadro, strumento e prova di 4 interblocchi in un turno | Evening del 28 dicembre |
-| Motore elettrico, Julia | due turni: avvolgimento e vernice, poi montaggio; in parallelo ne porta avanti più d'uno | dicembre, motori dal settimo al nono |
-| Soda caustica forte, Vera da sola con due celle | da 5 a 6 vasi in un turno | Midnight del 28 dicembre |
-| Completi da lavoro di cuoio, Nyx | 2 completi da 4 pelli in un turno | Midnight del 28 dicembre |
-| Sfere del mulino, Fabbro | 22 forgiate e temprate in un turno | Midnight del 28 dicembre |
-| Mulino a sfere, Durin | una carica di bauxite macinata fine nel turno del montaggio | Midnight del 28 dicembre |
-| Minerale, Gromm da solo col Brak | 2 carichi su per lo skid way e 2 viaggi a due chilometri caricando da solo | Midnight del 28 dicembre |
-| Canna e manometro, Iris | una rigatura intera e un manometro montato in un turno | Midnight del 28 dicembre |
-| Piombo dalla galena, Fabbro nei crogioli | 10 lingotti in un turno | Morning del 29 dicembre |
-| Grafite, Iris al tornio | 5 anodi con l'asta e 3 lastre di catodo in un turno | Morning del 29 dicembre |
-| Soda caustica forte, Vera da sola con due celle | 2 vasi in un turno | Morning del 29 dicembre |
-| Rame dalla malachite, Nymeris al big arc furnace | 28 lingotti in un turno | Noon del 29 dicembre |
-| Mattoni refrattari, Lollino e Arzazi insieme | 30 pressati per turno | Noon del 29 dicembre |
-| Mattoni alla Great Magma Furnace | 80 buoni su 84 in una cottura sola | Evening del 29 dicembre |
-| Casse d'acciaio, Fabbro | 8 in due turni | Evening del 29 dicembre |
-| Litio nel forno elettrico, Julia | una infornata da 15 vasi cotta e una seconda avviata in un turno | Evening del 29 dicembre |
-| Soda caustica forte, Vera da sola con due celle | 3 vasi in un turno | Noon del 29 dicembre |
-| Minerale di litio al mulino a sfere, Drogath | un mucchio 📜 "massive" di polvere in un turno, insieme all'apertura del recipiente a pressione; peso non detto | Afternoon del 29 dicembre |
-| Viaggio da Ironhaven al confine di Cliffs Foot | un'ora e tre quarti a piedi | tarature di novembre |
+| Troll digging alone | about 3200 lb | November benchmarks |
+| Troll shuttling with a cart | 4800-5600 lb | November benchmarks, King's cart |
+| Native iron, Drogath digs and Gromm hauls with the Brak | 2 Brak loads per turn, two kilometers away | Morning of Dec 27 |
+| Copper, Drogath digs and Gromm hauls with the Brak | 3 loads dug; 2 brought to the loading bay after moving the shield | Morning of Dec 28 |
+| Graphite, Drogath alone | 4 loads in one turn | Noon of Dec 28 |
+| Galena, Drogath alone | 3 loads in one turn | Afternoon of Dec 28 |
+| Galena, Drogath loads and Gromm hauls with the Brak | 2 loads per turn, two kilometers away, with Drogath's return trip | Evening of Dec 28 |
+| Ore, Gromm alone with the Brak | 2 loads up the skid way and 2 trips two kilometers away, loading by himself | Midnight of Dec 28 |
+| Walk from Ironhaven to the edge of Cliffs Foot | one hour and three quarters on foot | November benchmarks |
 
-**Noon del 27** · Polvere nera: 4 libbre del Morning più 8 del Noon, in asciugatura nella nicchia calda di Zone D. Salnitro: 38 libbre dal carico nuovo, macinate e sigillate, più 38 macinate nel magazine vault prima. Giare cotte col coperchio: 8 al laboratorio di Nymeris; 7 crude sulla rastrelliera e altre di Lollino. Filo di bast: 7 matasse. Linea telefonica isolata: 70 metri. Minerale alla baia di carico: 4 carichi di ferro nativo, 1 di rame; mezzo carico di rame alle vecchie coltivazioni. Apparecchi del telefono: 4.
+### Metals & Ores
 
-**Afternoon del 27** · Coppette d'innesco d'ottone con incudinetta: 28 nella scatola di Iris; nella nicchia calda anche 167 coppette d'innesco di rame (Nymeris le vede). Potassa grezza: 4,5 libbre. Stoffa di bast per bende: 6 braccia, a Kacia. Apparecchi del telefono: 6 con gancio. Linea isolata: 75 metri nuovi più 40 avanzati sulla bobina; stesi 30 metri fino alla sala di Kacia. Lingotti di rame: 14. Rame grezzo: 2 mucchi accanto al big arc furnace, 1 carico pronto alla vena.
+| Lavoro | Resa | Fonte |
+|---|---|---|
+| Sheet metal at the trip hammer, one dwarf with three trolls | 300-500 lb | November benchmarks |
+| Lead from galena, Fabbro in the crucibles | 10 ingots in one turn | Morning of Dec 29 |
+| Copper from malachite, Nymeris at the big arc furnace | 28 ingots in one turn | Noon of Dec 29 |
+| Lithium in the electric kiln, Julia | one batch of 15 jars roasted and a second one started in one turn | Evening of Dec 29 |
+| Lithium ore at the ball mill, Drogath | a heap 📜 "massive" of powder in one turn, together with opening the pressure vessel; weight not told | Afternoon of Dec 29 |
+| Ball mill, Durin | one charge of bauxite ground fine in the same turn as the assembly | Midnight of Dec 28 |
 
-**Evening del 27** · Polvere nera: 12 libbre in vasi sigillati ed etichettati, alla Midnight nel magazine vault. Clorato di potassio: 16 once. Coppette d'ottone con incudinetta: 60. Crosta di salnitro: 3 sacchi, circa 95 libbre, alle pozze. Filo di bast: 6 matasse di Vera. Motori: 11 finiti (l'ottavo ora sulla deep hole barrel boring rig). Linea isolata: 72 metri nuovi, 19 avanzati; stazioni del telefono che rispondono: sala di Kacia, laboratorio, cancello. Lingotti di rame: 20 in più (34 in tutto prima del filo). Rame: un carico pronto alla vena.
+### Chemicals
 
-**Midnight del 27** · Ferro nativo: 4 carichi portati al big arc furnace, 3 nuovi scavati da Drogath, 1 già alla baia. Due barre d'acciaio da forare e 14 lamierini di Durin. Polvere: le 12 libbre nel magazine vault.
+| Lavoro | Resa | Fonte |
+|---|---|---|
+| Saltpeter, Nymeris | one load of crust refined per turn | Afternoon and Evening of Dec 26 |
+| Saltpeter crust, Nyx at the pools | 4 sacks, about 130 lb | Pre-dawn of Dec 27 |
+| Saltpeter, Nymeris on the single-fire plate | about 65 lb of crust per turn, in two boils | Morning of Dec 27 |
+| Saltpeter, Nymeris | 22 lb refined from about 70 of crust | Morning of Dec 28 |
+| Saltpeter, Nymeris | 8 lb refined from 25 of crust | Noon of Dec 28 |
+| Antiseptic, Nymeris at the cell | four full vessels in one turn | Midnight of Dec 26 |
+| Caustic soda, Julia at the cell | 3 diluted jars in almost three hours | Morning of Dec 28 |
+| Strong caustic soda, Julia | 1 jar and a half from 4 jars of diluted soda; the cell gives about 1 diluted jar per turn while boiling | Noon of Dec 28 |
+| Strong caustic soda, Julia with two cells | from 1 jar and a half to 3 jars in one turn, while building the second cell | Afternoon of Dec 28 |
+| Strong caustic soda, Julia and Vera with two cells | from 3 to 5 jars in one turn, with the lesson | Evening of Dec 28 |
+| Strong caustic soda, Vera alone with two cells | from 5 to 6 jars in one turn | Midnight of Dec 28 |
+| Strong caustic soda, Vera alone with two cells | 2 jars in one turn | Morning of Dec 29 |
+| Strong caustic soda, Vera alone with two cells | 3 jars in one turn | Noon of Dec 29 |
+| Strong acid, Nymeris | 2 jars and a half from 7 diluted jars, in two and a half hours of boiling | Afternoon of Dec 28 |
 
-**Pre-dawn del 28** · Rapporto di Kacia a Nymeris: polvere 12 libbre in vasi più circa 1 libbra grossa; salnitro raffinato circa 26 libbre, 3 sacchi di crosta; zolfo macinato finito, grezzo e pani in Zone D; vasi col coperchio 8 cotti, 43 crudi, 16 in forno; pelli salate (Megalania, capra, cinghiale gigante) e 6 salate più 4 conciate alla conceria; 66 bende nuove di Vera; viveri per 12-14 giorni. Stanno finendo cuoio e pelli finite, vasi cotti, legna stagionata, tendini, zolfo macinato e carbone. Tela di bast: 7 braccia di Nyx. Ferro nativo: 2 carichi alla baia di carico. Coppette d'ottone: 64 sul banco di Nymeris.
+### Ammunition
 
-**Morning del 28** · Filo di bast: 8 matasse nuove di Vera, 9 sullo scaffale. Tela: 7 braccia di Nyx. Salnitro: 22 libbre raffinate, 25 di crosta da fare. Acido solforico diluito: 7 giare. Soda caustica diluita: 3 vasi. Rame: 3 carichi scavati, 2 alla baia di carico. Coperchio del recipiente a pressione: 12 bulloni. Telefono: sei stazioni collegate. Polvere del lotto di Arzazi e mattoni di Lollino: numero non detto.
+| Lavoro | Resa | Fonte |
+|---|---|---|
+| Sabots, Iris at the bench with Lollino | six in one turn | Midnight of Dec 25 |
+| Sabots, Iris with Fabbro's blanks | 15 good and 2 rejects per turn | Morning of Dec 27 |
+| Powder, Arzazi with Julia | one 4 lb charge in the training turn | Morning of Dec 27 |
+| Cases, one person at the press | about 150 | November benchmarks |
+| Armor piercing bullets, Kacia | about 100 | November benchmarks |
+| Cartridges loaded, Nymeris | about 100 in half a turn | November benchmarks |
+| Tungsten penetrators, Iris at the lathe | 5-7 | Dec 21-22 |
+| Primer mix, Nymeris | 28 oz from 16 of chlorate | Midnight of Dec 27 |
+| Barrels bored, Iris at the boring rig | one barrel and a half per turn, plus the plug gauge | Afternoon of Dec 28 |
+| Barrels, Iris | half a boring and one full rifling in one turn | Evening of Dec 28 |
+| Barrel and pressure gauge, Iris | one full rifling and one gauge fitted in one turn | Midnight of Dec 28 |
 
-**Noon del 28** · Soda forte: 1 vaso e mezzo. Salnitro: 8 libbre raffinate, crosta finita. Tela: 7 braccia di Vera, 14 in tutto. Grafite: 4 carichi alle vecchie coltivazioni. Rame: 3 carichi alla baia di carico. Un cinghiale gigante ai ganci del Drying House e un carro di legna secca. Mattoni refrattari: 18. Montanti di lega sul Brak II: 4. Radiatore della fonte: 3,5 litri. Strumento ad ago: fino a 60 ampere. Forno dei vasi: 16 vasi dentro, spento a raffreddare. Polvere del lotto di Arzazi del Morning: numero ancora non detto.
+### Food, Hides & Cloth
 
-**Afternoon del 28** · Soda forte: 3 vasi, due celle. Acido forte: 2 giare e mezza. Galena: 3 carichi alle vecchie coltivazioni. Mattoni: 20 di Lollino, 38 contati. Fibra: 14 fasci d'ibisco a Kacia. Canne: 1 forata, 1 a metà. Cinghiale macellato, pesi non detti. Polvere sigillata da Arzazi: libbre non dette. Forno dei vasi non aperto: i 16 vasi sono ancora dentro.
+| Lavoro | Resa | Fonte |
+|---|---|---|
+| Big game hunt, Nyx and Gromm | one giant boar and one cart of dry firewood in one turn, 1.2 kilometers away | Noon of Dec 28 |
+| Hides, Nyx at the tannery | one thick hide fleshed and 4 dry hides softened in one turn | Evening of Dec 28 |
+| Leather work suits, Nyx | 2 suits from 4 hides in one turn | Midnight of Dec 28 |
+| Hibiscus fiber, Nyx and Gromm with the Brak | 14 bundles from 7 thickets in one turn, 1.2 kilometers away | Afternoon of Dec 28 |
+| Bast thread, Vera or Nyx at the motorized spinning wheel | 6-8 skeins | Evening and Midnight of Dec 27 |
+| Bast cloth, Vera at the loom | 5 arm lengths from 6 skeins | Midnight of Dec 27 |
+| Bast cloth, Vera at the loom | 7 arm lengths from 8 skeins | Noon of Dec 28 |
 
-**Evening del 28** · Polvere: 13 contenitori a Gundren, circa 19 libbre in grani più 4 recipienti appena macinati. Soda forte: 5 vasi. Vasi cotti: 16 scaricati. Mattoni: 18 in cottura. Pelli finite: 4. Canne: 2 forate, 1 rigata. Motori: 12. Galena: 2 carichi alla baia di carico, 1 ancora giù con la grafite. Mulino a sfere: tamburo e telaio. Linea dell'allumina: filtro e vasca di decantazione finiti.
+### Building & Fuel
 
+| Lavoro | Resa | Fonte |
+|---|---|---|
+| Jars with lids, Vera with Lollino | 7 per turn | Morning of Dec 27 |
+| Firebricks, Lollino | 18 per turn | Noon of Dec 28 |
+| Firebricks, Lollino | 20 per turn | Afternoon of Dec 28 |
+| Firebricks, Lollino and Arzazi together | 30 pressed per turn | Noon of Dec 29 |
+| Bricks at the Great Magma Furnace | 80 good out of 84 in a single firing | Evening of Dec 29 |
+| Steel crates, Fabbro | 8 in two turns | Evening of Dec 29 |
 
-**Midnight del 28** · Fonte primaria: prima accensione, due avvii e due arresti, ampere non detti come numero. Soda forte: 6 vasi. Canne: 2 rigate. Completi per la soda calda: 2. Mulino a sfere finito, 22 sfere, una carica di bauxite macinata. Galena: 2 carichi in terrazza, 1 alla baia di carico. Grafite: 1 carico alla baia di carico, 3 giù. Ibisco a bagno e pemmican fatto, secondo Kacia. Mattoni: 18 in cottura, altri pressati. Tredicesimo motore avvolto. Fusibili di Varrik: 15.
+### Parts & Electrics
 
-**Pre-dawn del 29** · Rapporto di Kacia a Nymeris: al laboratorio 6 vasi di soda forte e un resto nella padella, acido solforico 2 giare piene e una a metà, un primo piccolo lotto di acido nitrico, probabilmente di Gundren, 27 vasi crudi ad asciugare; lingotti di rame finiti in terrazza, malachite non fusa 1 carico in terrazza e 2 alla baia di carico; 23 barre d'acciaio da utensili e grezzi da tornio; 66 bende; viveri per 12-14 giorni. Stanno finendo cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast. In terrazza dal Pre-dawn: i 6 vasi di soda e i 2 completi accanto al recipiente a pressione, 1 carico di grafite accanto al motorized lathe. Undicesimo motore accanto al Brak II. Filo e corda di tendine di Nyx: rotoli non contati.
-
-**Morning del 29** · Soda forte: 2 vasi. Piombo: 10 lingotti. Grafite: 5 anodi e 3 lastre di catodo. Motori: 13. Filo di tendine: 4 rotoli, corda 3. Litio: primo carico in terrazza. Prima carica del recipiente a pressione cotta, 6 vasi di soda usati. Mattoni scaricati, numero non detto.
-
-**Noon del 29** · Rame: 28 lingotti. Soda forte: 5 vasi. Mattoni: 18 cotti, 84 in cottura, 30 pressati; la cella ne vuole 152. Anodi: 9. Vasi crudi al forno: 16. Fluorite: 1 cesto. Piombo: i 10 lingotti nel recipiente della criolite. Carico a gradini: 12 strisce. Montanti di lega in terrazza: 4.
-
-**Afternoon del 29** · Rame: 18 lingotti. Vasi cotti: 16 nel forno. Mattoni: 84 in cottura. Allumina: 1 carica. Litio: 1 carico portato su, un mucchio macinato. Celle aliene nella centrale: 2.
+| Lavoro | Resa | Fonte |
+|---|---|---|
+| Coated wire, Julia | about 150 meters | November benchmarks |
+| Insulated telephone line, Varrik | 65-75 meters | Noon to Midnight of Dec 27 |
+| Heavy cables, Varrik | 20 meters stranded with lugs plus the knife switch in one turn | Afternoon of Dec 28 |
+| Wiring of the source, three people | cables, switch, panel, gauge and a test of 4 interlocks in one turn | Evening of Dec 28 |
+| Electric motor, Julia | two turns: winding and varnish, then assembly; she carries on more than one in parallel | December, motors from the seventh to the ninth |
+| Balls for the mill, Fabbro | 22 forged and tempered in one turn | Midnight of Dec 28 |
+| Graphite, Iris at the lathe | 5 anodes with their rod and 3 cathode slabs in one turn | Morning of Dec 29 |

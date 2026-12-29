@@ -12,17 +12,17 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Midnight del 29 dicembre |
 |---|---|
-| Vera | Kacia finisce le pelli già conciate e dice quante; Vera fa altra soda, perché i 5 vasi sono finiti nella seconda carica. |
-| Nyx | Concentra l'acido solforico nuovo e dice quanti vasi forti ci sono: serve per il litio. |
-| Iris | Lollino e Arzazi rivestono la cella con gli 80 mattoni; Iris posa le tre lastre di grafite del catodo. |
-| Julia | Collega il carico a gradini alle sbarre e chiude le strisce una alla volta, finché le sbarre restano fredde. |
-| Varrik | Sbarre di rame della cella dell'alluminio, con un grande interruttore; se serve fonde altra malachite. |
-| Aeryth | Finisce la vasca grande, poi avvia la fonte e legge volt e ampere a voce, gradino per gradino. |
-| Drogath | Tiene in pressione la seconda carica e intanto macina altro litio; lavoro leggero, perché è stanco. |
-| Nymeris | Fabbro fa mestolo, rompicrosta e stampi per l'alluminio; Nymeris cuoce l'allumina nel forno elettrico. |
-| Gromm | Porta le 8 casse a Kacia e il litio cotto al laboratorio, poi riporta a casa Aron e gli ultimi mattoni cotti. |
-| Baldrik | Guida la prima prova di potenza della centrale coi nuclei montati, sorveglia le sbarre e dice quanta energia ha dato e a quanto può arrivare. |
-| Durin | Prima criolite, dall'acido della fluorite e dall'allumina. |
+| Vera | Kacia finishes the hides already tanned and says how many; Vera makes more soda, because the 5 jars went into the second charge. |
+| Nyx | Concentrates the new sulfuric acid and says how many strong jars there are: it is for the lithium. |
+| Iris | Lollino and Arzazi line the cell with the 80 bricks; Iris lays the three graphite slabs of the cathode. |
+| Julia | Connects the step load to the busbars and closes the strips one at a time, as long as the busbars stay cold. |
+| Varrik | Copper busbars for the aluminum cell, with a big switch; if needed he smelts more malachite. |
+| Aeryth | Finishes the big tank, then starts the source and reads volts and amperes aloud, step by step. |
+| Drogath | Keeps the second charge under pressure and meanwhile grinds more lithium; light work, because he is tired. |
+| Nymeris | Fabbro makes ladle, crust breaker and molds for the aluminum; Nymeris roasts the alumina in the electric kiln. |
+| Gromm | Takes the 8 crates to Kacia and the roasted lithium to the laboratory, then brings Aron and the last fired bricks home. |
+| Baldrik | Leads the first power test of the plant with the cores fitted, watches the busbars and says how much energy it gave and how far it can go. |
+| Durin | First cryolite, from the fluorite acid and the alumina. |
 
 ## Com'è andato l'ultimo turno
 
@@ -54,34 +54,36 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Centrale aliena** · entro la Midnight del 29 dicembre · Coi nuclei montati, prima misura a gradini dietro lo scudo
-- **Lega alluminio-litio** · entro la Midnight del 29 dicembre · Criolite, allumina cotta, catodo e pareti della cella, sbarre, acido concentrato, seconda carica in pressione
-- **Mattoni e vasi** · entro la Midnight del 29 dicembre · Gromm riporta a casa Aron e la seconda cottura, e dice quanti mattoni sono buoni
-- **Pelli nel tannino** · entro la Midnight del 29 dicembre · Kacia finisce le sottili già conciate e dice quante
-- **Stazione di ricarica** · entro il Pre-dawn del 30 dicembre · Morning del 30, scritto al giro delle 22:35: rimandata, alla Midnight chi è in terrazza usa le forge
-- **Fibra d'ibisco** · entro il Pre-dawn del 30 dicembre · Afternoon del 29: la fibra era ancora attaccata, 14 fasci di nuovo a mollo
-- **Console di L.U.N.A.** · entro il Pre-dawn del 30 dicembre · Un richiamo dentro un lavoro vero, perché il narratore la ricordi
+- **Alien power plant** · entro la Midnight del 29 dicembre · With the cores fitted, first stepped measurement from behind the shield
+- **Aluminum-lithium alloy** · entro la Midnight del 29 dicembre · Cryolite, roasted alumina, cathode and walls of the cell, busbars, concentrated acid, second charge under pressure
+- **Bricks and jars** · entro la Midnight del 29 dicembre · Gromm brings Aron and the second firing home, and says how many bricks are good
+- **Hides in the tannin** · entro la Midnight del 29 dicembre · Kacia finishes the thin ones already tanned and says how many
+- **Recharging station** · entro il Pre-dawn del 30 dicembre · One of the cells taken off the power plant gets charged in the Morning of Dec 30, an order written at the 22:35 round, because at Midnight whoever…
+- **Hibiscus fiber** · entro il Pre-dawn del 30 dicembre · It gets checked again in the Morning of Dec 30, an order written at the 22:35 round
+- **L.U.N.A. console** · entro il Pre-dawn del 30 dicembre · A mention inside a real job, so the narrator remembers it
 
 ## Progetti
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Fonte primaria del Brak II** · si lavora a: Pompa mossa dalla fonte, Ventola e vasca grande, Potenza misurata; da fare 1, fatti 16
-- **Lega alluminio-litio** · si lavora a: Cella della soda, Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Recipiente chiuso di piombo, per la criolite, Cella grande dell'alluminio, Minerale di litio; da fare 0, fatti 6
-- **Munizioni armor piercing** · fermo: Sospeso (Davide, 28 dicembre, 03:46)
-- **Officina delle canne** · finito
-- **Telefono a selettore** · finito
-- **Filatoio a motore** · finito
-- **Binari della miniera** · fermo: In pausa per decisione di Davide (27 dicembre, 18:35)
-- **Casse e secondo carro** · niente in lavorazione; da fare 1, fatti 1
-- **Strumenti e saldatura** · niente in lavorazione; da fare 2, fatti 1
+- **Brak II primary source** · si lavora a: Pump driven by the source, Fan and big tank, Measured power; da fare 1, fatti 16
+- **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Firebricks, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 6
+- **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
+- **Barrel shop** · finito
+- **Selector telephone** · finito
+- **Motorized spinning wheel** · finito
+- **Mine rails** · fermo: Paused by Davide's decision (Dec 27, 18:35)
+- **Crates and second cart** · niente in lavorazione; da fare 1, fatti 1
+- **Instruments and welding** · niente in lavorazione; da fare 2, fatti 1
 
-In pausa e in coda: Bronzo, poi acciaio inossidabile, Posta pneumatica, Attrezzi di Aron, Motori, Vasca dello zinco, Idee non scelte, Bottino del primo carro, Mech suit, Silenziatore e fucile da cecchino di Nyx, Vetro nel crogiolo col Ray Gun, stazione a quattro celle, Creste vetrificate fra Cliffs Foot e il relitto.
+In coda: Bronze, then stainless steel, New motors, Aron's tools, Loot of the first cart, Nyx's silencer and sniper rifle.
+
+In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the Ray Gun, four-cell station, Glazed ridges between Cliffs Foot and the wreck, Ideas not chosen.
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 51 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 29: Acido solforico forte, Soda caustica forte, Vasi col coperchio vuoti, Motori elettrici, Lingotti di rame, Pelli finite, Mattoni refrattari, Pezzi della fonte, Bauxite macinata, Pezzi di grafite per la cella, Minerale di litio, Allumina, Acido fluoridrico, Casse d'acciaio uguali.
-- Carenze dette da Kacia al Pre-dawn del 29 dicembre: cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 51 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 29: Copper ingots, Lithium ore, Strong sulfuric acid, Hydrofluoric acid, Alumina, Firebricks, Jars with lids, Matching steel crates, Electric motors, Graphite parts for the cell, Alien power plant, Ground bauxite, Strong caustic soda, Finished hides.
+- Shortages, Pre-dawn of Dec 29: tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth.
 
 ## Macchine
 

@@ -52,10 +52,43 @@ class Pagina(unittest.TestCase):
         self.assertEqual(len(f["turni"]), 6)
         self.assertEqual(len(f["attese"]), len(d["attese"]))
         self.assertEqual(f["macchine"]["tutte"], len(P.m.seguite(d["beni"])))
-        self.assertGreater(len(f["scorte"]["voci"]), 20)                       # le scorte arrivano sulla pagina, coi numeri
-        self.assertTrue(all(x["voce"] and x["quanto"] for x in f["scorte"]["voci"]))
-        self.assertGreater(len(f["scorte"]["rese"]), 20)
+        voci = P.tutte_le_scorte(f["scorte"])
+        self.assertGreater(len(voci), 20)                                      # le scorte arrivano sulla pagina, coi numeri
+        self.assertTrue(all(x["voce"] and x["quanto"] for x in voci))
+        self.assertGreater(sum(len(g["voci"]) for g in f["scorte"]["rese"]), 20)
         json.dumps(f)
+
+    def test_la_pagina_di_oggi_e_tutta_in_inglese(self):
+        """Davide, 29 dicembre 2026: i testi nascono in inglese nei file del giro, e uno rimasto in italiano ferma la chiusura."""
+        f = P.foglio(P.dati())
+        self.assertEqual(P.lingua(f), [])
+        f["scala"][0]["pezzi"][0]["testo"] = "I mattoni della cella sono pronti"
+        f["attese"][0]["ora"] = "Midnight of December 29: first measurement"
+        f["persone"][0]["ordini"][0]["testo"] = "You del nothing"             # il testo che va sul sito lo guarda check.py
+        guai = P.lingua(f)
+        self.assertEqual(len(guai), 2, guai)
+        self.assertIn("attese.md: «Midnight of December 29» non si riconosce. Un turno si scrive «", guai[0])
+        self.assertIn("allineamenti/progetti.md: la pagina è in inglese, e qui c'è «mattoni»", guai[1])
+        for p in ("index.html", "pagina.js", "manifest.webmanifest"):          # e la pagina stessa: fuori dai commenti nessuna frase in italiano
+            testo = re.sub(r"(?s)<!--.*?-->|(?m:(?<![:'\"])//.*$)", "", (P.PAGINA / p).read_text(encoding="utf-8"))
+            self.assertNotRegex(testo, r"[àèéìòù]|\b(?:della|degli|sono|senza|anche|messaggio [a-z]|resoconto)\b(?!['(])")
+
+    def test_ogni_macchina_seguita_ha_la_sua_categoria(self):
+        d = P.dati()
+        senza = [b["bene"] for k, b in P.m.seguite(d["beni"]).items() if k not in d["nomi"]]
+        self.assertEqual(senza, [], "la categoria sta nella colonna «gruppo» di allineamenti/nomi.csv")
+        gruppi = [v["gruppo"] for v in P.macchine(d, [])["voci"]]
+        self.assertEqual(list(dict.fromkeys(gruppi)), [g for g in dict.fromkeys(r["gruppo"] for r in d["nomi"].values()) if g in gruppi])  # nell'ordine di nomi.csv, senza tornare indietro
+        self.assertEqual(gruppi, sorted(gruppi, key=list(dict.fromkeys(gruppi)).index))
+
+    def test_i_pezzi_alieni_vengono_dal_catalogo(self):
+        f = P.scorte(P.dati()["turno"])
+        alieni = next(g for g in f["gruppi"] if g["nome"] == P.ALIENI)
+        catalogo = P.componenti.catalogo(self.finta)
+        self.assertEqual(sum(len(c["pezzi"]) for c in alieni["catalogo"]), len(catalogo))  # tutti, e una volta sola
+        self.assertEqual({c["nome"] for c in alieni["catalogo"]}, {r["gruppo"] for r in catalogo})
+        voci = {x["voce"].lower() for x in P.tutte_le_scorte(f)}
+        self.assertEqual([r["nome"] for r in catalogo if r["nome"].lower() in voci], [])   # lo stesso pezzo non sta anche fra le scorte
 
     def test_ogni_messaggio_da_mandare_e_nei_dati(self):
         d = P.dati()
@@ -79,12 +112,12 @@ class Pagina(unittest.TestCase):
 
     def test_stato_e_segnalazioni_dicono_la_stessa_cosa_sui_messaggi_per_ratiba(self):
         d = P.dati()
-        d["aspettano"] = (["Messaggio a Ratiba: un caso d'inventario. Testo pronto in [segnalazioni](allineamenti/segnalazioni.md)."], [])
+        d["aspettano"] = (["Message to Ratiba: an inventory case. Text ready in [segnalazioni](allineamenti/segnalazioni.md)."], [])
         d["ratiba"] = [dict(nome="Zaino", tipo="da mandare", chiave="", testo="Hi Ratiba, one thing.")]
         self.assertEqual(P.incoerenze(d), [])
         d["ratiba"][0]["tipo"] = "mandato"                      # Davide l'ha mandato, ma la voce è rimasta nello stato
         self.assertEqual(len(P.incoerenze(d)), 1)
-        d["aspettano"] = (["Messaggio a Ratiba: la mandi lo stesso anche senza la data?"], [])   # una domanda, non un testo pronto
+        d["aspettano"] = (["Message to Ratiba: do you send it even without the date?"], [])   # una domanda, non un testo pronto
         self.assertEqual(P.incoerenze(d), [])
         self.assertEqual(P.incoerenze(P.dati()), [])            # i file di oggi sono coerenti
 
@@ -93,48 +126,50 @@ class Pagina(unittest.TestCase):
         k = next(iter(P.m.seguite(d["beni"])))
         d["beni"][k]["assenza"] = "2026-12-28_10"
         voce = next(v for v in P.macchine(d, [dict(chiave=k, tipo="mandato")])["voci"] if v["nome"] == d["beni"][k]["bene"])
-        self.assertEqual((voce["stato"], voce["ratiba"], voce["dettaglio"]), ("assente", "mandato", "Aron non la trova: Noon del 28 dicembre"))
+        self.assertEqual((voce["stato"], voce["ratiba"], voce["dettaglio"]), ("assente", "mandato", "Aron can't find it: Noon of Dec 28"))
 
     def test_un_passo_dice_quando(self):
         dopo = "2026-12-28_18"
-        self.assertEqual(P.momento('Baldrik, Afternoon del 28: "x". Evening del 28: si montano', False, dopo), ("2026-12-28_18", "Evening del 28"))
-        self.assertEqual(P.momento("Afternoon del 28: imbullonato. Evening: lo provano", True, dopo), ("2026-12-28_14", "Afternoon del 28"))
-        self.assertEqual(P.momento("Da fare", False, dopo), ("", ""))
-        self.assertEqual(P.momento("Pre-dawn del 1: collaudo", False, "2026-12-31_22"), ("2027-01-01_02", "Pre-dawn del 1"))
-        p = P.passo(dict(nome="Montaggio", segno="adesso", testo='Baldrik, Afternoon del 28: "x". Evening del 28: si montano i pezzi; poi la prova'), dopo)
-        self.assertEqual((p["turno"], p["corto"]), ("2026-12-28_18", "Si montano i pezzi"))
-        f = P.passo(dict(nome="Radiatore", segno="fatto", testo="Afternoon del 28: imbullonato sul telaio; 3,5 litri"), dopo)
-        self.assertEqual((f["turno"], f["corto"]), ("2026-12-28_14", "Imbullonato sul telaio"))
+        self.assertEqual(P.momento('Baldrik, Afternoon of Dec 28: "x". Evening of Dec 28: assembly', False, dopo), ("2026-12-28_18", "Evening of Dec 28"))
+        self.assertEqual(P.momento("Afternoon of Dec 28: bolted. Evening: they test it", True, dopo), ("2026-12-28_14", "Afternoon of Dec 28"))
+        self.assertEqual(P.momento("To do", False, dopo), ("", ""))
+        self.assertEqual(P.momento("Pre-dawn of Jan 1: test", False, "2026-12-31_22"), ("2027-01-01_02", "Pre-dawn of Jan 1"))
+        p = P.passo(dict(nome="Assembly", segno="adesso", testo='Baldrik, Afternoon of Dec 28: "x". Evening of Dec 28: the pieces get fitted; then the test'), dopo)
+        self.assertEqual((p["turno"], p["corto"]), ("2026-12-28_18", "The pieces get fitted"))
+        f = P.passo(dict(nome="Radiator", segno="fatto", testo="Afternoon of Dec 28: bolted to the frame; 3.5 liters"), dopo)
+        self.assertEqual((f["turno"], f["corto"]), ("2026-12-28_14", "Bolted to the frame"))
 
     def test_un_passo_prende_la_frase_del_suo_turno_anche_in_grassetto_o_senza_due_punti(self):
         prossimo = "2026-12-29_02"
-        passo = lambda segno, testo: P.passo(dict(nome="Pezzo", segno=segno, testo=testo), prossimo)
-        casi = (("adesso", "Finito all'Afternoon del 28, manometro dalla Midnight. **Morning del 29: prima carica**, bauxite macinata e soda forte. Poi si filtra", ("2026-12-29_06", "Prima carica, bauxite macinata e soda forte")),
-                ("manca", "Da fare. Piombo 🔄: la galena è alla baia; **Morning del 29** Fabbro la fonde nei crogioli e cola lingotti. Fluorite: sacchi", ("2026-12-29_06", "Fabbro la fonde nei crogioli e cola lingotti")),
-                ("adesso", "**Morning del 29**: Iris taglia gli anodi", ("2026-12-29_06", "Iris taglia gli anodi")),
-                ("adesso", "Banco pronto. Al Morning del 29 Julia monta il primo lotto; poi si conta", ("2026-12-29_06", "Al Morning del 29 Julia monta il primo lotto")),
-                ("fatto", "**Midnight del 28**: seconda canna rigata dalla culatta alla volata", ("2026-12-28_22", "Seconda canna rigata dalla culatta alla volata")),
-                ("fatto", "Due celle in funzione. Al Pre-dawn del 29 Gromm porta i vasi accanto al recipiente", ("", "Due celle in funzione")))  # un passo fatto non porta la data di un turno che deve ancora girare
+        passo = lambda segno, testo: P.passo(dict(nome="Piece", segno=segno, testo=testo), prossimo)
+        casi = (("adesso", "Finished in the Afternoon of Dec 28, gauge since Midnight. **Morning of Dec 29: first charge**, ground bauxite and strong soda. Then the filter", ("2026-12-29_06", "First charge, ground bauxite and strong soda")),
+                ("manca", "To do. Lead 🔄: the galena is at the bay; **Morning of Dec 29** Fabbro smelts it in the crucibles and casts ingots. Fluorite: sacks", ("2026-12-29_06", "Fabbro smelts it in the crucibles and casts ingots")),
+                ("adesso", "**Morning of Dec 29**: Iris cuts the anodes", ("2026-12-29_06", "Iris cuts the anodes")),
+                ("adesso", "Bench ready. In the Morning of Dec 29 Julia assembles the first lot; then the count", ("2026-12-29_06", "In the Morning of Dec 29 Julia assembles the first lot")),
+                ("fatto", "**Midnight of Dec 28**: second barrel rifled from breech to muzzle", ("2026-12-28_22", "Second barrel rifled from breech to muzzle")),
+                ("fatto", "Finished at the Noon of Dec 28. The other loads are at the old workings", ("2026-12-28_10", "Finished at the Noon of Dec 28")),  # una frase può finire con una data
+                ("fatto", "Two cells running. In the Pre-dawn of Dec 29 Gromm brings the jars next to the vessel", ("", "Two cells running")))  # un passo fatto non porta la data di un turno che deve ancora girare
         for segno, testo, atteso in casi:
             x = passo(segno, testo)
             self.assertEqual((x["turno"], x["corto"]), atteso, testo)
 
     def test_un_attesa_dice_che_cosa_ci_si_aspetta_dal_turno_che_arriva(self):
         d = self.fino_a("2026-12-28_14", "2026-12-28_14")
-        d["attese"] = [dict(titolo="Forno dei vasi", chi="Vera", origine="Kacia", turno="2026-12-28_22",
-                            testo="Spento al Noon del 28 ([registro](registri/x.md)). Evening del 28: Vera lo scarica; poi i mattoni."),
-                       dict(titolo="Centrale", chi="", origine="", turno="2026-12-30_14", testo="un controllo ogni tanto")]
+        d["attese"] = [dict(titolo="Jar kiln", chi="Vera", origine="Kacia", turno="2026-12-28_22",
+                            testo="Off since the Noon of Dec 28 ([registro](registri/x.md)). Evening of Dec 28: Vera unloads it; then the bricks."),
+                       dict(titolo="Power plant", chi="", origine="", turno="2026-12-30_14", testo="a check every now and then")]
         forno, centrale = P.foglio(d)["attese"]
-        self.assertEqual((forno["entro"], forno["prossimo"], forno["corto"], forno["finora"]),
-                         ("Entro la Midnight del 28 dicembre", True, "Vera lo scarica", "Spento al Noon del 28."))
-        self.assertEqual((centrale["prossimo"], centrale["corto"]), (False, "Un controllo ogni tanto"))
+        self.assertEqual((forno["turno"], forno["prossimo"], forno["corto"], forno["finora"]),
+                         ("2026-12-28_22", True, "Vera unloads it", "Off since the Noon of Dec 28."))
+        self.assertEqual((centrale["prossimo"], centrale["corto"]), (False, "A check every now and then"))
+        self.assertIn("- **Jar kiln** · entro la Midnight del 28 dicembre · Vera unloads it", P.stato_md(d, P.foglio(d)))  # lo stato è per chi fa il giro: la cornice è in italiano
 
     def test_un_attesa_in_calendario_si_riassume_dalla_fase_in_cui_scade(self):
         d = self.fino_a("2026-12-28_14", "2026-12-28_14")
-        d["attese"] = [dict(titolo="Fibra", chi="Kacia", origine="Davide", turno="2026-12-29_18",
-                            testo="Midnight del 28: i fasci sono a bagno. Evening del 29: si guarda se la fibra si stacca; se sì, al filatoio.")]
+        d["attese"] = [dict(titolo="Fiber", chi="Kacia", origine="Davide", turno="2026-12-29_18",
+                            testo="Midnight of Dec 28: the bundles are soaking. Evening of Dec 29: does the fiber come off; if so, to the spinning wheel.")]
         fibra = P.foglio(d)["attese"][0]
-        self.assertEqual((fibra["prossimo"], fibra["corto"]), (False, "Si guarda se la fibra si stacca"))
+        self.assertEqual((fibra["prossimo"], fibra["corto"]), (False, "Does the fiber come off"))
 
     def test_la_chiusura_guarda_anche_i_diari_dei_programmi(self):
         self.assertEqual(P.diari(), [])
@@ -148,20 +183,20 @@ class Pagina(unittest.TestCase):
     def test_cio_che_aspetta_davide_sta_nelle_attese(self):
         f = self.finta / "attese.md"
         testo = f.read_text(encoding="utf-8")
-        tolte = re.sub(r"(?ms)^## In attesa di Davide\n.*?(?=^## )", "## In attesa di Davide\n\n- Una decisione sola: sì o no?\n- Messaggio a Ratiba: una domanda.\n\n", testo)
+        tolte = re.sub(r"(?ms)^## In attesa di Davide\n.*?(?=^## )", "## In attesa di Davide\n\n- One decision only, yes or no?\n- Message to Ratiba: a question.\n\n", testo)
         self.assertNotEqual(tolte, testo)
         f.write_text(tolte, encoding="utf-8")
-        self.assertEqual(P.aspettano(), (["Messaggio a Ratiba: una domanda."], ["Una decisione sola: sì o no?"]))
+        self.assertEqual(P.aspettano(), (["Message to Ratiba: a question."], ["One decision only, yes or no?"]))
         (self.finta / "stato.md").write_text("## In attesa di Davide\n\n- Scritta a mano nello stato: non conta.\n", encoding="utf-8")
-        self.assertEqual(P.foglio(P.dati())["tocca"][0], "Una decisione sola: sì o no?")
+        self.assertEqual(P.foglio(P.dati())["tocca"][0], "One decision only, yes or no?")
 
     def test_chi_non_riesce_ha_la_frase_da_sapere(self):
-        riga = {"Chi": "Vera", "Ordine": "Forno", "Numeri": "—", "Segno": "⚠️", "Che cosa è successo": "Sala la carne. **Il forno non compare.** Poi dorme"}
-        self.assertEqual(P.esito(riga)["nota"], "Il forno non compare.")
-        self.assertEqual((P.esito(riga)["richiesta"], P.esito(riga, "Guarda il forno.")["richiesta"]), ("Forno", "Guarda il forno."))
+        riga = {"Chi": "Vera", "Ordine": "Kiln", "Numeri": "—", "Segno": "⚠️", "Che cosa è successo": "Salts the meat. **The kiln does not show up.** Then sleeps"}
+        self.assertEqual(P.esito(riga)["nota"], "The kiln does not show up.")
+        self.assertEqual((P.esito(riga)["richiesta"], P.esito(riga, "Looks at the kiln.")["richiesta"]), ("Kiln", "Looks at the kiln."))
         self.assertEqual(P.esito({**riga, "Segno": "✅"})["nota"], "")
-        senza = {**riga, "Che cosa è successo": "Fondo e collo forgiati; restano cianfrinatura e prova ad acqua. Poi dorme"}
-        self.assertEqual(P.esito(senza)["nota"], "Restano cianfrinatura e prova ad acqua")
+        senza = {**riga, "Che cosa è successo": "Bottom and neck forged; caulking and water test still to do. Then sleeps"}
+        self.assertEqual(P.esito(senza)["nota"], "Caulking and water test still to do")
 
     def test_un_guasto_si_dice_e_non_passa(self):
         f = P.foglio(P.dati())
@@ -250,17 +285,17 @@ class Pagina(unittest.TestCase):
         p = d["piano"]
         prima = p["in_breve"]["Iris"][0]
         P.spunte.correggi(p, "Iris", 1, "Rifle the second barrel.", "Davide", "2026-12-28T15:00Z")
-        self.assertEqual(P.foglio(d)["persone"][2]["ordini"][0]["it"], "")          # la riga di prima non si mostra più
+        self.assertEqual(P.foglio(d)["persone"][2]["ordini"][0]["breve"], "")          # la riga di prima non si mostra più
         guasti = P.controlla(P.foglio(d), p)
         self.assertEqual(guasti, ["ordini non ancora riletti dal server · Iris casella 1: da rileggere dal sito",
-                                  "righe in italiano degli ordini · Iris casella 1: manca la riga in italiano"])
-        P.spunte.metti_brevi(p, {"Iris": ["Iris riga la seconda canna."]})
+                                  "righe brevi degli ordini · Iris casella 1: manca la riga breve"])
+        P.spunte.metti_brevi(p, {"Iris": ["Iris rifles the second barrel."]})
         P.spunte.segna(p, "Iris", 1, "Rifle the second barrel.")
         self.assertEqual(P.controlla(P.foglio(d), p), [])
-        self.assertNotEqual(P.foglio(d)["persone"][2]["ordini"][0]["it"], prima)
+        self.assertNotEqual(P.foglio(d)["persone"][2]["ordini"][0]["breve"], prima)
         p["testi"]["Iris"][0] = "Changed by hand, the line still talks about the barrel."
         guasti = P.controlla(P.foglio(d), p)
-        self.assertIn("righe in italiano degli ordini · Iris casella 1: la riga in italiano parla del testo di prima", guasti)
+        self.assertIn("righe brevi degli ordini · Iris casella 1: la riga breve parla del testo di prima", guasti)
 
     def test_nessun_indirizzo_email_va_nei_dati(self):
         d = P.dati()
@@ -280,12 +315,12 @@ class Pagina(unittest.TestCase):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
         d["piano"]["in_breve"] = {n: v[:1] for n, v in d["piano"]["in_breve"].items()}
         f = P.foglio(d)
-        self.assertEqual([o["it"] for o in f["persone"][0]["ordini"]][1], "")
+        self.assertEqual([o["breve"] for o in f["persone"][0]["ordini"]][1], "")
         self.assertEqual(len(f["persone"][0]["ordini"]), 2)
 
     def test_una_domanda_per_ratiba_senza_messaggio_resta_in_cima(self):
         d = P.dati()
-        d["aspettano"] = (["Messaggio a Ratiba: una domanda nuova, ancora senza testo."], [])
+        d["aspettano"] = (["Message to Ratiba: a new question, no text yet."], [])
         d["ratiba"] = [c for c in d["ratiba"] if c["tipo"] != "da mandare"]
         f = P.foglio(d)
         self.assertEqual(f["ratiba"]["messaggi"], [])
@@ -297,13 +332,13 @@ class Pagina(unittest.TestCase):
         self.assertTrue((P.PAGINA / "pagina.css").is_file())
         for i in set(re.findall(r"\$\('([\w-]+)'\)", js)) - {"dati"}:
             self.assertIn(f'id="{i}"', h, f"pagina.js cerca #{i}, che in index.html non c'è")
-        self.assertIn("Atlas oggi", P.unica(P.foglio(P.dati())))
+        self.assertIn("Atlas Today", P.unica(P.foglio(P.dati())))
 
     def test_la_pagina_si_installa_come_app(self):
         h = (P.PAGINA / "index.html").read_text(encoding="utf-8")
         self.assertIn('<link rel="manifest" href="manifest.webmanifest">', h)
         m = json.loads((P.PAGINA / "manifest.webmanifest").read_text(encoding="utf-8"))
-        self.assertEqual((m["name"], m["display"], m["start_url"], m["scope"]), ("Atlas oggi", "standalone", "./", "./"))
+        self.assertEqual((m["name"], m["display"], m["start_url"], m["scope"]), ("Atlas Today", "standalone", "./", "./"))
         self.assertEqual(sorted(i["sizes"] for i in m["icons"]), ["192x192", "512x512", "512x512"])
         for i in m["icons"]:
             self.assertTrue((P.PAGINA / i["src"]).is_file(), i["src"])
@@ -335,9 +370,12 @@ class Pagina(unittest.TestCase):
         scritto = json.loads((P.PAGINA / "dati.json").read_text(encoding="utf-8"))
         self.assertIn(scritto["turno"]["id"], [t["id"] for t in scritto["turni"] if not t["arriva"]])             # …e nei dati veri c'è sempre
         js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
-        for pezzo in ("localStorage.setItem('atlas-dati'", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)", "if (ridisegna(nuovi)) serba(nuovi)", "function mostra(dati)"):
+        for pezzo in ("localStorage.setItem(`atlas-dati-${FORMA}`", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)", "if (ridisegna(nuovi)) serba(nuovi)", "function mostra(dati)"):
             self.assertIn(pezzo, js)
         self.assertNotIn("|| document.querySelector('.sotto')) return", js)      # un dettaglio aperto non ferma più l'aggiornamento
+        self.assertIn(f"\nconst FORMA = {P.FORMA};\n", js)                       # lo stesso numero di chi scrive i dati: altrimenti la pagina li rifiuta tutti
+        self.assertEqual(scritto["forma"], P.FORMA)
+        self.assertIn("if (!nuovi && altraForma) return location.reload();", js)
         radice = (P.PAGINA.parent / "sw.js").read_text(encoding="utf-8")         # il collegamento corto, che rimanda a docs/
         self.assertIn("register('../sw.js')", js)
         self.assertIn("c.add(new Request('./'", radice)
@@ -357,7 +395,7 @@ class Pagina(unittest.TestCase):
         piano = json.loads((self.finta / "piani/2026-12-27_22.json").read_text(encoding="utf-8"))
         self.assertEqual(d["prossimi"], [(1, "2026-12-28_06")])
         durin = P.foglio(d)["persone"][-1]
-        self.assertEqual([(o["turno"], o["en"]) for o in durin["ordini"]], [("2026-12-28_06", piano["testi"]["Durin"][1])])
+        self.assertEqual([(o["turno"], o["testo"]) for o in durin["ordini"]], [("2026-12-28_06", piano["testi"]["Durin"][1])])
 
 
 class UnFattoUnPosto(unittest.TestCase):
@@ -365,17 +403,19 @@ class UnFattoUnPosto(unittest.TestCase):
     scrive il programma."""
 
     TESTA = "| Cosa | Chi e dove | Da dove nasce | Quando, e che cosa si guarda |\n|---|---|---|---|\n"
-    SCORTE = ("# Scorte e rese\n\n## Scorte\n\n| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n"
-              "| Mattoni refrattari | 18 in cottura nel forno dei vasi | Nymeris, Midnight del 28 | Cella dell'alluminio |\n"
-              "| Soda caustica forte | 6 vasi pieni al laboratorio | Vera a Kacia, Pre-dawn del 29 | Allumina |\n"
-              "| Canne da 14,50 mm | 2 da 95 cm, rigate | Iris a Durin, Evening e Midnight del 28 | Da decidere con [Davide](decisioni.md#doppio) |\n"
-              "| Linea telefonica isolata | 65 metri nuovi | Aeryth | Telefono |\n"
-              "| Polvere nera | Tutta a Gundren | — | — |\n"
-              "| Motori elettrici | 12 finiti | Julia | Macchine |\n"
-              "| Pezzi della fonte | Tutti montati | Baldrik | Prova |\n\n"
-              "**Carenze dette da Kacia al Pre-dawn del 29 dicembre** · bende pulite, tela.\n\n"
-              "## Rese per turno\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |\n"
-              "| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 |\n\n**Midnight del 28** · Soda forte: 6 vasi.\n")
+    COLONNE = "| Voce | Quanto | Dettagli | Fonte | Per cosa |\n|---|---|---|---|---|\n"
+    SCORTE = ("# Scorte e rese\n\n## Scorte\n\n**Shortages, Pre-dawn of Dec 29** · clean bandages, cloth.\n\n### Building\n\n" + COLONNE +
+              "| Firebricks | 18 firing | In the jar kiln | Nymeris, Midnight of Dec 28 | Aluminum cell |\n"
+              "| Electric motors | 12 | — | Julia | Machines |\n"
+              "| Parts of the source | all fitted | — | Baldrik | Test |\n\n"
+              "### Chemicals\n\n" + COLONNE +
+              "| Strong caustic soda | 6 jars | Full, at the laboratory | Vera to Kacia, Pre-dawn of Dec 29 | Alumina |\n"
+              "| Black powder | 0 | All with Gundren | — | — |\n\n"
+              "### Other things\n\n" + COLONNE +
+              "| 14.50 mm barrels | 2 | 95 cm long, rifled | Iris to Durin, Evening and Midnight of Dec 28 | To decide with [Davide](decisioni.md#doppio) |\n"
+              "| Insulated telephone line | 65 m | New | Aeryth | Telephone |\n\n"
+              "## Rese per turno\n\n### Building\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Firebricks, Lollino | 18 per turn | Noon of Dec 28 |\n\n"
+              "### Chemicals\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Strong caustic soda, Vera | from 5 to 6 jars | Midnight of Dec 28 |\n")
 
     def setUp(self):
         self.vera, self.finta = VERA, Path(tempfile.mkdtemp())
@@ -385,7 +425,7 @@ class UnFattoUnPosto(unittest.TestCase):
         (self.finta / "allineamenti" / "decisioni.md").write_text("# Decisioni\n\n## Fibra d'ibisco: vicino casa\n\n## 7. Lega alluminio-litio\n\n## Doppio\n\n## Doppio\n", encoding="utf-8")
         self.progetti("2026-12-29_02")
         (self.finta / "allineamenti" / "scorte.md").write_text(self.SCORTE, encoding="utf-8")
-        self.righe = ["| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning del 29: scarica i mattoni. Al giro delle 06:35: quanti |",
+        self.righe = ["| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning of Dec 29: unloads the bricks. At the 06:35 round: how many |",
                       "| **Drone** | Vera | Davide | [ogni Pre-dawn] Una visita al giorno, secondo il [piano](allineamenti/decisioni.md#7-lega-alluminio-litio) |",
                       "| **Ospiti** | Zone D | — | [se compaiono in una cronaca] Riserbo |"]
         P.RADICE = self.finta
@@ -458,142 +498,124 @@ class UnFattoUnPosto(unittest.TestCase):
                      + "".join(f"| {nome} | Vera | {serve} | {stato} |\n" for nome, serve, stato in righe), encoding="utf-8")
         return self.guai()
 
-    def test_le_scorte_si_leggono_con_carenze_e_rese(self):
+    def voci(self, turno="2026-12-29_02"):
+        return P.tutte_le_scorte(P.scorte(turno))
+
+    def test_le_scorte_si_leggono_per_categoria_con_carenze_e_rese(self):
         s = P.scorte("2026-12-29_02")
-        self.assertEqual([x["voce"] for x in s["voci"] if x["nuova"]], ["Soda caustica forte"])    # la fonte nomina il turno
-        self.assertEqual([x["voce"] for x in P.scorte("2026-12-28_22")["voci"] if x["nuova"]], ["Mattoni refrattari", "Canne da 14,50 mm"])
-        self.assertEqual(len(s["voci"]), 7)
-        self.assertEqual(s["voci"][2], dict(voce="Canne da 14,50 mm", quanto="2 da 95 cm, rigate", fonte="Iris a Durin, Evening e Midnight del 28 dicembre", per="Da decidere con Davide", nuova=False))  # il mese lo aggiunge il programma
-        self.assertEqual((s["voci"][4]["fonte"], s["voci"][4]["per"]), ("", ""))                    # un trattino è una cella vuota
-        self.assertEqual(s["carenze"], dict(titolo="Carenze dette da Kacia al Pre-dawn del 29 dicembre", testo="bende pulite, tela."))
-        self.assertEqual(s["rese"], [dict(lavoro="Mattoni refrattari, Lollino", resa="18 per turno", fonte="Noon del 28 dicembre"),
-                                     dict(lavoro="Soda caustica forte, Vera", resa="da 5 a 6 vasi", fonte="Midnight del 28 dicembre")])
+        self.assertEqual([(g["nome"], [x["voce"] for x in g["voci"]]) for g in s["gruppi"]],
+                         [("Building", ["Firebricks", "Electric motors", "Parts of the source"]), ("Chemicals", ["Strong caustic soda"]), ("Other things", ["14.50 mm barrels", "Insulated telephone line"])])
+        self.assertEqual([x["voce"] for x in s["finite"]], ["Black powder"])                         # «Quanto» a 0: passa da sola in «Used up»
+        self.assertEqual((s["finite"][0]["fonte"], s["finite"][0]["per"]), ("", ""))                 # un trattino è una cella vuota
+        self.assertEqual([x["voce"] for x in self.voci() if x["nuova"]], ["Strong caustic soda"])    # la fonte nomina il turno
+        self.assertEqual([x["voce"] for x in self.voci("2026-12-28_22") if x["nuova"]], ["Firebricks", "14.50 mm barrels"])
+        self.assertEqual([x["voce"] for x in self.voci("2027-01-28_22") if x["nuova"]], [])          # una voce ferma da un mese non passa per aggiornata
+        self.assertEqual(s["gruppi"][2]["voci"][0], dict(voce="14.50 mm barrels", quanto="2", dettagli="95 cm long, rifled", fonte="Iris to Durin, Evening and Midnight of Dec 28", per="To decide with Davide", nuova=False))
+        self.assertEqual(s["carenze"], dict(titolo="Shortages, Pre-dawn of Dec 29", testo="clean bandages, cloth."))
+        self.assertEqual(s["rese"], [dict(nome="Building", voci=[dict(lavoro="Firebricks, Lollino", resa="18 per turn", fonte="Noon of Dec 28")]),
+                                     dict(nome="Chemicals", voci=[dict(lavoro="Strong caustic soda, Vera", resa="from 5 to 6 jars", fonte="Midnight of Dec 28")])])
+
+    def test_il_catalogo_alieno_entra_nella_sua_categoria(self):
+        casa = self.finta / "allineamenti"
+        (casa / "componenti.csv").write_text('id,chi,gruppo,nome\nnuclei,Baldrik,Controls,"two alien cores"\ncella,Gundren,Energy,one power cell\n', encoding="utf-8")
+        (casa / "componenti.jsonl").write_text('{"turno":"2026-12-29_02","esaminati":{"nuclei":"lucidati e disegnati nel manuale"}}\n', encoding="utf-8")
+        atteso = [dict(nome="Controls", pezzi=[dict(nome="Two alien cores", chi="", visto="Pre-dawn of Dec 29")]), dict(nome="Energy", pezzi=[dict(nome="One power cell", chi="Gundren", visto="")])]
+        ultimo = P.scorte("2026-12-29_02")["gruppi"][-1]
+        self.assertEqual((ultimo["nome"], ultimo["voci"], ultimo["catalogo"]), (P.ALIENI, [], atteso))   # senza righe sue la categoria nasce lo stesso
+        (casa / "scorte.md").write_text(self.SCORTE.replace("### Other things", "### Alien Tech"), encoding="utf-8")
+        gruppi = P.scorte("2026-12-29_02")["gruppi"]
+        self.assertEqual([(g["nome"], len(g["voci"]), g.get("catalogo")) for g in gruppi[2:]], [(P.ALIENI, 2, atteso)])
 
     def test_una_quantita_di_scorta_nei_progetti_ferma_la_chiusura(self):
-        casi = ((("Cella della soda", "Vaso poroso", "✅ Due celle in funzione; **6 vasi di soda forte** al laboratorio alla Midnight del 28"), ["«6 vasi di soda» è una quantità di scorta, e sta solo in allineamenti/scorte.md, alla voce «Soda caustica forte»"]),
-                (("Mattoni refrattari", "Caolino", "🔄 Midnight del 28: i 18 mattoni cuociono nel forno dei vasi"), ["pezzo «Mattoni refrattari»: «18 mattoni»"]),
-                (("Mattoni refrattari", "Caolino", "🔄 Lollino: 18 al Noon; 20 cotti all'Afternoon, e altri due."), ["«18 al Noon»", "«20 cotti all'Afternoon»", "«due»"]),
-                (("Canne forate", "Perforatrice", "✅ Evening del 28: due canne da 95 cm forate a 14,50 mm"), ["«due canne»"]),
-                (("Imbocco dei tunnel", "Linea", "✅ Morning del 28: 19 metri di linea stesi, suona"), ["«19 metri di linea»"]),
-                (("Polvere nera", "—", "⏹️ Varrik ha dato a Gundren 13 contenitori di polvere (circa 19 libbre in grani)"), ["«13 contenitori di polvere»", "«19 libbre»"]),
-                (("Recipiente di piombo", "Piombo", "⬜ Da fare. Acido ✅: 2 giare e mezza. Piombo 🔄: 1 carico alla baia"), ["«2 giare»", "«1 carico»"]),
-                (("Cella della soda", "Vaso poroso", "✅ Vera da sola con due celle: da 5 a 6 vasi in un turno"), ["«6 vasi»"]),
-                (("Mattoni refrattari", "Caolino", "🔄 Scorte salite a 18 mattoni"), ["«18 mattoni»"]))
+        casi = ((("Soda cell", "Porous jar", "✅ Both cells running; **6 jars of strong soda** at the laboratory at the Midnight of Dec 28"), ["«6 jars of strong soda» è una quantità di scorta, e sta solo in allineamenti/scorte.md, alla voce «Strong caustic soda»"]),
+                (("Firebricks", "Kaolin", "🔄 Midnight of Dec 28: the 18 bricks are firing in the jar kiln"), ["pezzo «Firebricks»: «18 bricks»"]),
+                (("Firebricks", "Kaolin", "🔄 Lollino: 18 at Noon; 20 fired in the Afternoon, and two more."), ["«18 at Noon»", "«20 fired in the Afternoon»", "«two more»"]),
+                (("Bored barrels", "Boring rig", "✅ Evening of Dec 28: two 95 cm barrels bored to 14.50 mm"), ["«two 95 cm barrels»"]),
+                (("Tunnel mouth", "Line", "✅ Morning of Dec 28: 19 meters of insulated line laid, it rings"), ["«19 meters of insulated line»"]),
+                (("Black powder", "—", "⏹️ Varrik gave Gundren 13 containers of powder (about 19 lb in grains)"), ["«13 containers of powder»", "«19 lb»"]),
+                (("Lead vessel", "Lead", "⬜ To do. Acid ✅: 2 jars and a half. Lead 🔄: 1 load at the bay"), ["«2 jars»", "«1 load»"]),
+                (("Soda cell", "Porous jar", "✅ Vera alone with both cells: from 5 to 6 jars in one turn"), ["«6 jars»"]),
+                (("Kiln", "Kaolin", "🔄 Stock up to 18 good fired bricks and 13 motors"), ["«18 good fired bricks»", "«13 motors»"]))
         for riga, attesi in casi:
             guai = self.pezzi(riga)
             self.assertEqual(len(guai), len(attesi), (riga, guai))
             for guaio, atteso in zip(guai, attesi):
                 self.assertIn(atteso, guaio)
                 self.assertIn("Qui si toglie il numero e resta lo stato del pezzo; quanto ne serve va nella colonna «Serve»", guaio)
-        fuori = self.pezzi(fuori="**Obiettivo** · 300 colpi completi. Al 28 dicembre: 18 mattoni cotti.\n\n## In pausa e in coda\n\n- **Motori** · dodici finiti; il dodicesimo è sul mulino a sfere.")
-        self.assertEqual([g.split(": «")[1].split("»")[0] for g in fuori], ["18 mattoni", "dodici finiti"])
-        self.assertIn("allineamenti/progetti.md, in cima: «18 mattoni»", fuori[0])
-        self.assertIn("«In pausa e in coda», voce «Motori»", fuori[1])
-        self.assertEqual(self.pezzi(fuori="## In pausa e in coda\n\n- **Motori** · il motore 11 è libero, poi il motore 12."), [])  # il nome di una cosa, non quante sono
-        storta = self.pezzi(fuori="## In pausa e in coda\n\n- **Posta pneumatica** · in pausa.\n- Mech suit: manca l'equilibrio.")  # una voce scritta in un altro modo non arriverebbe sulla pagina
-        self.assertEqual(len(storta), 1)
-        self.assertIn("«In pausa e in coda»: la riga «- Mech suit: manca l'equilibrio.…» non si legge. Ogni voce è «- **Titolo** · testo»", storta[0])
-        tante = self.pezzi(*[("Cella della soda", "—", f"✅ {n} vasi di soda forte") for n in range(2, 13)])
+        fuori = self.pezzi(fuori="**Obiettivo** · 300 complete rounds. By Dec 28: 18 bricks fired.\n\n## In coda\n\n- **Motors** · twelve finished; the twelfth is on the ball mill.")
+        self.assertEqual([g.split(": «")[1].split("»")[0] for g in fuori], ["18 bricks", "twelve finished"])
+        self.assertIn("allineamenti/progetti.md, in cima: «18 bricks»", fuori[0])
+        self.assertIn("«In coda», voce «Motors»", fuori[1])
+        self.assertEqual(self.pezzi(fuori="## In coda\n\n- **Motors** · motor 11 is free, then motor 12."), [])  # il nome di una cosa, non quante sono
+        for titolo in P.CODE:
+            storta = self.pezzi(fuori=f"## {titolo}\n\n- **Pneumatic mail** · paused.\n- Mech suit: no balance yet.")  # una voce scritta in un altro modo non arriverebbe sulla pagina
+            self.assertEqual(len(storta), 1)
+            self.assertIn(f"«{titolo}»: la riga «- Mech suit: no balance yet.…» non si legge. Ogni voce è «- **Titolo** · testo»", storta[0])
+        tante = self.pezzi(*[("Soda cell", "—", f"✅ {n} jars of strong soda") for n in range(2, 13)])
         self.assertEqual((len(tante), tante[-1]), (9, "allineamenti/progetti.md: altre 3 quantità di scorta, da togliere allo stesso modo"))
 
     def test_misure_date_e_bisogni_non_sono_quantita_di_scorta(self):
-        buone = (("Tracciato", "—", "✅ Misurato: 2860 passi fino alle vecchie coltivazioni, pendenze da 2 a 4 gradi. Servono 1334 rotaie da tre metri per le due file, 1340 con curve e giunti"),
-                 ("Motore a vuoto", "Undicesimo motore di Julia", "🔄 **Morning del 29**: il motore 11 come carico al posto delle lampade, due avvii e due arresti"),
-                 ("Radiatore", "Tubi di rame", "✅ Afternoon del 28: 3,5 litri d'acqua, aria spurgata; 📜 \"calibrated up to 60 amperes\" e 📜 \"Two 95-cm barrels stand rifled\""),
-                 ("Mattoni refrattari", "40 mattoni cotti", "🔄 Morning del 29: se il forno è freddo Lollino li scarica e li conta. Servono almeno 40 mattoni cotti per la cella (Davide, 28 dicembre 13:19)"),
-                 ("Canne forate", "Perforatrice", "✅ Evening del 28: le canne da 95 cm sono forate a 14,50 mm; seconda canna rigata il 28 dicembre 2026, vedi `2026-12-28_22`"),
-                 ("Bossoli da 14,50 mm", "Coppette d'ottone", "✅ Fatti e contati validi il 20 dicembre"),
-                 ("Imbocco dei tunnel", "19 metri di linea: Varrik ne ha 65 nuovi", "✅ Morning del 28: linea stesa, sesto apparecchio montato"),
-                 ("Cella della soda", "Vaso poroso", "✅ Due celle in funzione. Al Pre-dawn del 29 Gromm porta i vasi di soda forte al recipiente ([decisione](decisioni.md#7-lega-alluminio-litio))"),
-                 ("Sei apparecchi con gancio", "—", "✅ Fatti; coperchio sui dodici bulloni, una carica ogni due giorni fino al 29 dicembre circa"),
-                 ("Polvere nera", "—", "⏹️ **Produzione chiusa** (Davide, 28 dicembre 13:19). Evening del 28 ✅: tutta a Gundren, vedi il passo 1 della scala"),
-                 ("Gatling", "—", "✅ A otto canne, montata sul carro da 2000 libbre; l'ultimo sacco da 25 libbre è finito, la Gatling a otto canne spara"),
-                 ("Recipiente a pressione", "Bauxite", "🔄 I due recipienti sono in pressione; il telaio ha due barre di rinforzo e quattro contenitori vuoti accanto"),
-                 ("Mattoni refrattari", "Caolino", "🔄 Lollino e Arzazi lavorano in due. Il forno ha una capacità di 40 mattoni, è un forno per 40 mattoni"))
-        self.assertEqual(self.pezzi(*buone, fuori="Tre o quattro progetti aperti insieme. La storia dei passi da 1 a 25 resta nella scala.\n\n> **In pausa** (27 dicembre, 18:35): il minerale si porta col Brak."), [])
-        # la prima parola di una voce che non dice che cos'è («Pezzi della fonte») non fa di «due pezzi» una scorta
-        self.assertEqual(self.pezzi(("Coperchio", "—", "✅ In due pezzi, chiuso con 12 bulloni")), [])
+        buone = (("Track", "—", "✅ Measured: 2860 steps to the old workings, slopes from 2 to 4 degrees. It takes 1334 rails of three meters for the two rows, 1340 with curves and joints"),
+                 ("Motor with no load", "Julia's eleventh motor", "🔄 **Morning of Dec 29**: motor 11 as the load instead of the lamps, two starts and two stops"),
+                 ("Radiator", "Copper pipes", "✅ Afternoon of Dec 28: 3.5 liters of water, air bled; 📜 \"calibrated up to 60 amperes\" and 📜 \"Two 95-cm barrels stand rifled\""),
+                 ("Firebricks", "40 fired bricks", "🔄 Morning of Dec 29: if the kiln is cold Lollino unloads them and counts them. The cell needs at least 40 fired bricks (Davide, Dec 28, 13:19)"),
+                 ("Bored barrels", "Boring rig", "✅ Evening of Dec 28: the 95 cm barrels are bored to 14.50 mm; second barrel rifled on Dec 28, 2026, see `2026-12-28_22`"),
+                 ("14.50 mm cases", "Brass cups", "✅ Made and counted as valid on Dec 20"),
+                 ("Tunnel mouth", "19 meters of line: Varrik has 65 new ones", "✅ Morning of Dec 28: line laid, sixth handset fitted"),
+                 ("Soda cell", "Porous jar", "✅ Both cells running. In the Pre-dawn of Dec 29 Gromm brings the jars of strong soda to the vessel ([decision](decisioni.md#7-lega-alluminio-litio))"),
+                 ("Six handsets with hook", "—", "✅ Made; lid on the twelve bolts, one charge every two days until about Dec 29"),
+                 ("Black powder", "—", "⏹️ **Production closed** (Davide, Dec 28, 13:19). Evening of Dec 28 ✅: all with Gundren, see step 1 of the ladder"),
+                 ("Gatling", "—", "✅ Eight-barreled, mounted on the 2000 lb cart; the last 25 lb sack is finished"),
+                 ("Pressure vessel", "Bauxite", "🔄 Both vessels are under pressure; the frame has two steel reinforcement bars and four empty containers next to it"),
+                 ("Firebricks", "Kaolin", "🔄 Lollino and Arzazi work in two. The kiln has a capacity of 40 bricks, it is a kiln for 40 bricks and holds 40 bricks"))
+        self.assertEqual(self.pezzi(*buone, fuori="Tre o quattro progetti aperti insieme. La storia dei passi da 1 a 25 resta nella scala.\n\n> **Paused** (Dec 27, 18:35): the ore is hauled with the Brak."), [])
+        # una voce che non dice che cos'è («Parts of the source») non fa di «two parts» una scorta
+        self.assertEqual(self.pezzi(("Lid", "—", "✅ In two parts, closed with 12 bolts")), [])
 
     def test_la_tabella_delle_scorte_si_legge_per_intero(self):
         f = self.finta / "allineamenti" / "scorte.md"
-        casi = ((("| Polvere nera | Tutta a Gundren | — | — |", "| Polvere nera | Tutta a Gundren | 13 | contenitori | — | — |"), "riga 11: questa riga di tabella non viene letta, ha 6 celle e la sua tabella ne ha 4", 1),
-                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | 12 finiti | Julia | Macchine |\n| Motori elettrici | 13 | Julia | Macchine |"), "«Motori elettrici»: c'è due volte", 1),
-                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | — | Julia | Macchine |"), "«Motori elettrici»: «Quanto» è vuoto", 1),
-                (("| Voce | Quanto | Fonte | Per cosa |", "| Voce | Quanto | Per cosa |"), "la tabella di «Scorte» non si legge, e sulla pagina sparirebbe", 8),
-                (("| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n", "| Voce | Quanto | Fonte | Per cosa |\n"), "riga 6: questa riga di tabella non viene letta, non ha sopra un'intestazione", 9),  # senza la riga di trattini
-                (("| Polvere nera |", "\n\n| Polvere nera |"), "riga 13: questa riga di tabella non viene letta", 3),                                   # due righe vuote la spezzano
-                (("## Rese per turno\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |\n| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 |\n", "## Rese per turno\n"), "la tabella di «Rese per turno» non si legge", 1),
-                (("| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |", "| Mattoni refrattari, Lollino | 18 per turno |"), "questa riga di tabella non viene letta, ha 2 celle e la sua tabella ne ha 3", 1))
+        casi = ((("| Black powder | 0 | All with Gundren | — | — |", "| Black powder | 0 | All with | Gundren | — | — |"), "riga 20: questa riga di tabella non viene letta, ha 6 celle e la sua tabella ne ha 5", 1),
+                (("| Insulated telephone line | 65 m |", "| Electric motors | 13 | — | Julia | Machines |\n| Insulated telephone line | 65 m |"), "«Electric motors»: c'è due volte", 1),  # anche in un'altra categoria
+                (("| Electric motors | 12 |", "| Electric motors | — |"), "«Electric motors»: «Quanto» è vuoto", 1),
+                (("| Electric motors | 12 |", "| Electric motors | 12 finished, one of them on the mill |"), "«Electric motors»: «Quanto» ha 36 caratteri, al massimo 24", 1),
+                (("### Building\n\n| Voce | Quanto | Dettagli | Fonte | Per cosa |\n|---|---|---|---|---|\n| Fire", "### Building\n\n| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n| Fire"), "«Scorte»: una tabella ha le colonne «Voce | Quanto | Fonte | Per cosa», e la pagina legge «Voce | Quanto | Dettagli | Fonte | Per cosa»", 4),
+                (("### Building\n\n| Voce | Quanto | Dettagli | Fonte | Per cosa |\n|---|---|---|---|---|\n| Fire", "### Building\n\n| Voce | Quanto | Dettagli | Fonte | Per cosa |\n| Fire"), "riga 9: questa riga di tabella non viene letta, non ha sopra un'intestazione", 4),  # senza la riga di trattini
+                (("| Black powder |", "\n\n| Black powder |"), "riga 22: questa riga di tabella non viene letta", 1),                                   # due righe vuote la spezzano
+                (("### Building\n\n| Voce", "| Voce"), "«Scorte»: la prima tabella non ha sopra il titolo della sua categoria", 1),
+                (("### Other things", "### Chemicals"), "«Scorte»: la categoria «Chemicals» c'è due volte", 1),
+                (("### Other things", "### Used up"), "«Used up» lo fa la pagina", 1),
+                (("## Rese per turno", "## Rese"), "la tabella di «Rese per turno» non si legge", 1),
+                (("| Firebricks, Lollino | 18 per turn | Noon of Dec 28 |", "| Firebricks, Lollino | 18 per turn |"), "questa riga di tabella non viene letta, ha 2 celle e la sua tabella ne ha 3", 1))
         for (vecchio, nuovo), atteso, quanti in casi:
             self.assertEqual(self.SCORTE.count(vecchio), 1, vecchio)
             f.write_text(self.SCORTE.replace(vecchio, nuovo), encoding="utf-8")
             guai = self.guai()
             self.assertEqual(len(guai), quanti, (nuovo, guai))
             self.assertTrue(any(atteso in g for g in guai), (atteso, guai))
-        for buona in (self.SCORTE.replace("| Polvere nera |", "\n| Polvere nera |"),       # una riga vuota non spezza la tabella
-                      self.SCORTE.replace("| Polvere nera |", "  | Polvere nera |")):       # una riga rientrata si legge come le altre
+        for buona in (self.SCORTE.replace("| Black powder |", "\n| Black powder |"),       # una riga vuota non spezza la tabella
+                      self.SCORTE.replace("| Black powder |", "  | Black powder |")):       # una riga rientrata si legge come le altre
             f.write_text(buona, encoding="utf-8")
-            self.assertEqual((self.guai(), len(P.scorte("2026-12-29_02")["voci"])), ([], 7))
+            self.assertEqual((self.guai(), len(self.voci())), ([], 7))
 
     def test_le_carenze_dopo_un_predawn_sono_quelle_della_notte(self):
         f = self.finta / "allineamenti" / "scorte.md"
-        for titolo, passa in (("Pre-dawn del 28 dicembre", False), ("Pre-dawn del 29", False), ("Pre-dawn del 29 novembre", False),  # la notte prima, senza mese, un altro mese
-                              ("Pre-dawn del 29 dicembre 2026", True), ("Pre-dawn del 29 dicembre", True)):
-            f.write_text(self.SCORTE.replace("Pre-dawn del 29 dicembre", titolo), encoding="utf-8")
+        for titolo, passa in (("Pre-dawn of Dec 28", False), ("Pre-dawn of Nov 29", False), ("Pre-dawn", False), ("Pre-dawn of Dec 29, Kacia to Nymeris", True), ("Pre-dawn of Dec 29", True)):
+            f.write_text(self.SCORTE.replace("Shortages, Pre-dawn of Dec 29", f"Shortages, {titolo}"), encoding="utf-8")
             guai = self.guai()
             self.assertEqual(len(guai), 0 if passa else 1, (titolo, guai))
             if not passa:
-                self.assertIn(f"le carenze sono «Carenze dette da Kacia al {titolo}», ma il rapporto di Kacia è arrivato adesso", guai[0])
-                self.assertIn("«**Carenze dette da Kacia al Pre-dawn del 29 dicembre** · …»", guai[0])
+                self.assertIn(f"le carenze sono «Shortages, {titolo}», ma il rapporto di Kacia è arrivato adesso", guai[0])
+                self.assertIn("«**Shortages, Pre-dawn of Dec 29** · …»", guai[0])
         self.progetti("2026-12-29_06")
         (self.finta / "registri" / "2026-12-29_06.md").write_text("# Morning del 29\n", encoding="utf-8")
         self.assertEqual(self.guai(righe=self.righe[1:], turno="2026-12-29_06", aggiornate="2026-12-29_06"), [])  # fuori dal Pre-dawn non si chiede
 
-    def test_il_mese_delle_fonti_lo_scrive_il_programma(self):
-        testo = self.SCORTE.replace("| Linea telefonica isolata | 65 metri nuovi | Aeryth | Telefono |", "| Linea telefonica isolata | 65 metri nuovi, al Pre-dawn del 29 se ne stendono altri | Aeryth, Evening e Midnight del 31 | Telefono |")
-        dopo = P.fonti_col_mese(testo, "2027-01-02_06")
-        cambiate = [(a, b) for a, b in zip(testo.split("\n"), dopo.split("\n")) if a != b]
-        self.assertEqual([b for _, b in cambiate], [
-            "| Mattoni refrattari | 18 in cottura nel forno dei vasi | Nymeris, Midnight del 28 dicembre | Cella dell'alluminio |",
-            "| Soda caustica forte | 6 vasi pieni al laboratorio | Vera a Kacia, Pre-dawn del 29 dicembre | Allumina |",
-            "| Canne da 14,50 mm | 2 da 95 cm, rigate | Iris a Durin, Evening e Midnight del 28 dicembre | Da decidere con [Davide](decisioni.md#doppio) |",
-            "| Linea telefonica isolata | 65 metri nuovi, al Pre-dawn del 29 se ne stendono altri | Aeryth, Evening e Midnight del 31 dicembre | Telefono |",  # solo la fonte, e il mese di prima
-            "| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 dicembre |",
-            "| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 dicembre |"])
-        self.assertEqual(P.fonti_col_mese(dopo, "2027-01-02_06"), dopo)                                  # una fonte col mese resta com'è
-        self.assertIn("Vera a Kacia, Pre-dawn del 2 gennaio", P.fonti_col_mese(testo.replace("Pre-dawn del 29 |", "Pre-dawn del 2 |"), "2027-01-02_06"))
-        self.assertEqual(P.mese_del_turno("Midnight", 28, "2027-03-01_02"), "febbraio")
-        self.assertEqual(P.mese_del_turno("Pre-dawn", 1, "2027-01-01_02"), "gennaio")                     # il turno appena girato
-        self.assertEqual(P.mese_del_turno("Midnight", 31, "2027-01-01_02"), "dicembre")                   # e quello di ieri, a cavallo dell'anno
-        self.assertIsNone(P.mese_del_turno("Morning", 30, "2026-12-29_02"))                              # un turno che deve ancora venire: non il 30 novembre
-        self.assertIsNone(P.mese_del_turno("Midnight", 31, "2027-03-01_02"))                             # febbraio non ha il 31, e il 31 gennaio è troppo indietro
-        self.assertIn("| Vera a Kacia, Morning del 30 |", P.fonti_col_mese(testo.replace("Pre-dawn del 29 |", "Morning del 30 |"), "2026-12-29_02"))  # resta com'è
-        # una voce ferma da un mese esatto non passa per aggiornata: la sua fonte ha il mese di allora
-        f = self.finta / "allineamenti" / "scorte.md"
-        f.write_text(P.fonti_col_mese(self.SCORTE, "2026-12-29_02"), encoding="utf-8")
-        self.assertEqual([x["voce"] for x in P.scorte("2027-01-28_22")["voci"] if x["nuova"]], [])
-        self.assertEqual([x["voce"] for x in P.scorte("2026-12-28_22")["voci"] if x["nuova"]], ["Mattoni refrattari", "Canne da 14,50 mm"])
-
-    def test_il_primo_del_mese_col_suo_segno(self):
-        riga = "## Scorte\n\n| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n| Prova | 3 vasi | {} | Prova |\n"
-        fonte = lambda testo: P.celle(testo.split("\n")[4])[2]
-        for scritta, attesa in (("Vera, Pre-dawn del 1°", "Vera, Pre-dawn del 1° gennaio"), ("Vera, Pre-dawn del 1º", "Vera, Pre-dawn del 1º gennaio"),
-                                ("Vera, Pre-dawn dell'1", "Vera, Pre-dawn dell'1 gennaio"), ("Vera, Pre-dawn del 1", "Vera, Pre-dawn del 1 gennaio"),
-                                ("Vera, Pre-dawn del 1° dicembre", "Vera, Pre-dawn del 1° dicembre"),      # ha già il suo mese: non si tocca
-                                ("Vera, Pre-dawn del 1° gennaio", "Vera, Pre-dawn del 1° gennaio")):
-            una = P.fonti_col_mese(riga.format(scritta), "2027-01-01_02")
-            self.assertEqual(fonte(una), attesa)
-            self.assertEqual(P.fonti_col_mese(una, "2027-01-01_02"), una)                                # rifatto, non cambia più niente
-        (self.finta / "allineamenti" / "scorte.md").write_text(self.SCORTE.replace("Nymeris, Midnight del 28", "Nymeris, Pre-dawn del 1°").replace("Vera a Kacia, Pre-dawn del 29", "Vera a Kacia, Pre-dawn del 1° dicembre"), encoding="utf-8")
-        s = P.scorte("2027-01-01_02")
-        self.assertEqual([(x["voce"], x["fonte"]) for x in s["voci"] if x["nuova"]], [("Mattoni refrattari", "Nymeris, Pre-dawn del 1° gennaio")])  # quella del primo dicembre non è di oggi
-        self.assertEqual(s["voci"][1]["fonte"], "Vera a Kacia, Pre-dawn del 1° dicembre")
-
-    def test_la_fonte_di_una_scorta_puo_dire_il_mese(self):
-        f = self.finta / "allineamenti" / "scorte.md"
-        for fonte, nuova in (("Nymeris, Midnight del 28", True), ("Nymeris, Midnight del 28 dicembre", True), ("Nymeris, Midnight del 28 novembre", False), ("Nymeris, Midnight del 2", False)):
-            f.write_text(self.SCORTE.replace("Nymeris, Midnight del 28", fonte), encoding="utf-8")
-            self.assertEqual(P.scorte("2026-12-28_22")["voci"][0]["nuova"], nuova, fonte)
+    def test_un_turno_scritto_in_un_altro_modo_in_un_attesa_ferma_la_chiusura(self):
+        """«Midnight del 29» o «Midnight of the 29th»: nessun programma lo vedrebbe, e la riga non risulterebbe da ordinare."""
+        for storta in ("Morning del 29", "Morning of the 29th", "Morning of December 29"):
+            guai = self.guai(righe=[self.righe[0].replace("Morning of Dec 29", storta)] + self.righe[1:])
+            self.assertEqual(len(guai), 1, guai)
+            self.assertIn(f"attese.md, «Forno»: «{storta}» non si riconosce. Un turno si scrive «Pre-dawn of Dec 29», col mese", guai[0])
 
     def test_una_riga_di_tabella_che_non_si_legge_ferma_la_chiusura(self):
         pezzi = "\n## 7. Lega\n\n| Pezzo | Chi | Serve | Stato |\n|---|---|---|---|\n| Pompa | Baldrik | — | ✅ Provata |\n| Mattoni | Lollino con Arzazi | Caolino | 🔄 In cottura |\n| Filtro | Nymeris | Tela | ⬜ Da fare |\n"
@@ -645,8 +667,8 @@ class UnFattoUnPosto(unittest.TestCase):
 
     def test_un_intestazione_ripetuta_a_meta_non_fa_perdere_le_righe_dopo(self):
         f = self.finta / "allineamenti" / "scorte.md"
-        f.write_text(self.SCORTE.replace("| Polvere nera |", "| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n| Polvere nera |"), encoding="utf-8")
-        self.assertEqual((self.guai(), len(P.scorte("2026-12-29_02")["voci"])), ([], 7))
+        f.write_text(self.SCORTE.replace("| Black powder |", self.COLONNE + "| Black powder |"), encoding="utf-8")
+        self.assertEqual((self.guai(), len(self.voci())), ([], 7))
         f = self.finta / "allineamenti" / "progetti.md"
         testa = "| Pezzo | Chi | Serve | Stato |\n|---|---|---|---|\n"
         f.write_text(f.read_text(encoding="utf-8") + "\n## 7. Lega\n\n**Obiettivo** · Lastre.\n\n" + testa + "| Pompa | Baldrik | — | ✅ Provata |\n" + testa + "| Filtro | Nymeris | Tela | ⬜ Da fare |\n", encoding="utf-8")
@@ -684,7 +706,7 @@ class UnFattoUnPosto(unittest.TestCase):
 
     def test_una_riga_senza_la_barra_davanti_non_sparisce_in_silenzio(self):
         f = self.finta / "allineamenti" / "scorte.md"
-        f.write_text(self.SCORTE.replace("| Pezzi della fonte | Tutti montati | Baldrik | Prova |", "Pezzi della fonte | Tutti montati | Baldrik | Prova |"), encoding="utf-8")  # l'ultima della tabella
+        f.write_text(self.SCORTE.replace("| Parts of the source |", "Parts of the source |"), encoding="utf-8")  # l'ultima della tabella
         guai = self.guai()
         self.assertEqual(len(guai), 1)
         self.assertIn("allineamenti/scorte.md, riga 13: questa riga di tabella non viene letta, le manca la barra dritta all'inizio", guai[0])
@@ -695,23 +717,18 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertEqual(len(guai), 1)
         self.assertIn("attese.md, riga 13: a questa riga manca la barra dritta all'inizio", guai[0])
 
-    def test_il_mese_scritto_dopo_il_giorno_conta(self):
-        testo = "Pre-dawn del 29 gennaio: un richiamo dentro un lavoro vero"
-        self.assertEqual(P.dove_nomina("Pre-dawn del 29", testo, "dicembre"), -1)   # non è il Pre-dawn del 29 dicembre
-        self.assertEqual(P.dove_nomina("Pre-dawn del 29", testo, "gennaio"), 0)
-        self.assertEqual(P.dove_nomina("Pre-dawn del 29", "Pre-dawn del 29: un richiamo", "dicembre"), 0)  # senza mese vale come prima
-        passo = lambda testo: P.passo(dict(nome="Pezzo", segno="adesso", testo=testo), "2026-12-29_02")
-        self.assertEqual(passo("Morning del 29 gennaio: prima carica")["turno"], "2027-01-29_06")
-        self.assertEqual(passo("Morning del 29 dicembre: prima carica")["turno"], "2026-12-29_06")
-        self.assertEqual(passo("Morning del 29: prima carica")["turno"], "2026-12-29_06")
-        self.assertEqual(passo("Morning del 31 febbraio: una data che non c'è")["turno"], "")
-
-    def test_il_giorno_1_non_e_il_giorno_10(self):
-        testo = "Pre-dawn del 10: Kacia conta. Pre-dawn del 1: Vera visita il drone"
-        self.assertEqual(P.dove_nomina("Pre-dawn del 1", testo), testo.index("Pre-dawn del 1:"))
-        self.assertEqual(P.dove_nomina("Pre-dawn del 2", "Pre-dawn del 29: niente"), -1)
-        x = P.passo(dict(nome="Pezzo", segno="adesso", testo="Morning del 10: prima cosa. Morning del 1: seconda cosa"), "2027-01-01_02")
-        self.assertEqual((x["turno"], x["corto"]), ("2027-01-01_06", "Seconda cosa"))
+    def test_il_mese_e_il_giorno_contano(self):
+        testo = "Pre-dawn of Jan 29: a mention inside a real job"
+        self.assertEqual(P.dove_nomina("2026-12-29_02", testo), -1)
+        self.assertEqual(P.dove_nomina("2027-01-29_02", testo), 0)
+        testo = "Pre-dawn of Jan 10: Kacia counts. Pre-dawn of Jan 1: Vera visits the drone"
+        self.assertEqual(P.dove_nomina("2027-01-01_02", testo), testo.index("Pre-dawn of Jan 1:"))  # il giorno 1 non è il giorno 10
+        passo = lambda testo, prossimo="2026-12-29_02": P.passo(dict(nome="Piece", segno="adesso", testo=testo), prossimo)
+        self.assertEqual(passo("Morning of Jan 29: first charge")["turno"], "2027-01-29_06")
+        self.assertEqual(passo("Morning of Dec 29: first charge")["turno"], "2026-12-29_06")
+        self.assertEqual(passo("Morning of Feb 31: a date that does not exist")["turno"], "")
+        x = passo("Morning of Jan 10: first thing. Morning of Jan 1: second thing", "2027-01-01_02")
+        self.assertEqual((x["turno"], x["corto"]), ("2027-01-01_06", "Second thing"))
 
     def test_una_lettura_piu_nuova_del_registro_ferma_la_chiusura(self):
         (self.finta / "letture").mkdir()
@@ -756,7 +773,7 @@ class UnFattoUnPosto(unittest.TestCase):
         for n in P.ORDINE:
             self.assertIn(f"| {n} | ", scritto)
         parte = scritto[scritto.index("## Scorte"):scritto.index("## Macchine")]  # le scorte: dove stanno e quali sono cambiate, senza i numeri
-        self.assertIn(f"{len(d['scorte']['voci'])} voci", parte)
+        self.assertIn(f"{len(P.tutte_le_scorte(d['scorte']))} voci", parte)
         self.assertEqual(P.quantita(parte, P.nomi_scorte()), [])
 
 

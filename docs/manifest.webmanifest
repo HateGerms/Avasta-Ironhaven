@@ -1,8 +1,8 @@
 {
- "name": "Atlas oggi",
- "short_name": "Atlas oggi",
- "description": "Il resoconto dei turni di Avasta: esiti, attese, scala tecnologica, macchine e messaggi per Ratiba.",
- "lang": "it",
+ "name": "Atlas Today",
+ "short_name": "Atlas Today",
+ "description": "The report of the Avasta turns: results, expectations, technology, stock, machines and messages for Ratiba.",
+ "lang": "en",
  "id": "./",
  "start_url": "./",
  "scope": "./",

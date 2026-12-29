@@ -1,6 +1,6 @@
 # La centrale aliena: autonoma, misurata, potente
 
-[Progetto](progetti.md#2-fonte-primaria-del-brak-ii) · [Attese](../attese.md) · [Decisioni](decisioni.md#la-centrale-più-potente-mai-vista)
+[Progetto](progetti.md#2-brak-ii-primary-source) · [Attese](../attese.md) · [Decisioni](decisioni.md#la-centrale-più-potente-mai-vista)
 
 > È una proposta, da rivedere a ogni giro su ciò che racconta il narratore: di Davide sono le decisioni, non l'ordine dei pezzi. A che punto è ogni pezzo sta nel progetto.
 

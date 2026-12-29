@@ -1,35 +1,35 @@
-id,modello
-centrale,eastern slope power plant|eastern power plant|great power plant|great turbine|great dynamo
-mark1,magma power plant
-mark2,mark ii|cavern dynamo
-turbina2,second turbine|second steam turbine
-arco,big arc furnace|big electric arc furnace|great arc furnace
-gru,gantry crane
-letti,cooling beds?\b
-maglio,trip[- ]hammer
-ret_zinco,zinc retort
-ceramica,ceramic kiln|electric kiln
-vuoto,vacuum pump
-ret_carbone,charcoal retort|iron retort
-magma,magma furnace
-frantoio,stamp mill
-brick,brick kiln
-argano,(?<!portable )capstan winch|geared winch|geared capstan
-tornio,\blathe\b(?![- ]bed)(?! tool)
-fresa,milling machine
-alesa,horizontal boring machine
-cesoia,bench shear
-trafila,wire[- ]drawing bench|draw[- ]bench
-laminatoio,rolling mill
-trapano,drill press
-pressa,crank press
-mola,grinding stand|grinding wheel
-perforatrice,boring rig
-boring,lathe[- ]bed
-rifling,rifling bench
-vite,screw press
-stazione,charging station|charging and motor testing station
-automa,automaton
-filatoio,motorized spinning wheel|spinning wheel
-centralino,rotary selector switchboard|selector switchboard
-mulino,ball mill
+id,gruppo,modello
+centrale,Power,eastern slope power plant|eastern power plant|great power plant|great turbine|great dynamo
+mark1,Power,magma power plant
+mark2,Power,mark ii|cavern dynamo
+turbina2,Power,second turbine|second steam turbine
+arco,Furnaces & Foundry,big arc furnace|big electric arc furnace|great arc furnace
+gru,Furnaces & Foundry,gantry crane
+letti,Furnaces & Foundry,cooling beds?\b
+maglio,Furnaces & Foundry,trip[- ]hammer
+ret_zinco,Furnaces & Foundry,zinc retort
+vuoto,Furnaces & Foundry,vacuum pump
+ret_carbone,Furnaces & Foundry,charcoal retort|iron retort
+magma,Furnaces & Foundry,magma furnace
+argano,Workshop,(?<!portable )capstan winch|geared winch|geared capstan
+tornio,Workshop,\blathe\b(?![- ]bed)(?! tool)
+fresa,Workshop,milling machine
+alesa,Workshop,horizontal boring machine
+cesoia,Workshop,bench shear
+trafila,Workshop,wire[- ]drawing bench|draw[- ]bench
+laminatoio,Workshop,rolling mill
+trapano,Workshop,drill press
+pressa,Workshop,crank press
+mola,Workshop,grinding stand|grinding wheel
+perforatrice,Workshop,boring rig
+boring,Workshop,lathe[- ]bed
+rifling,Workshop,rifling bench
+vite,Workshop,screw press
+ceramica,Mill & Kilns,ceramic kiln|electric kiln
+frantoio,Mill & Kilns,stamp mill
+brick,Mill & Kilns,brick kiln
+mulino,Mill & Kilns,ball mill
+stazione,Other,charging station|charging and motor testing station
+automa,Other,automaton
+filatoio,Other,motorized spinning wheel|spinning wheel
+centralino,Other,rotary selector switchboard|selector switchboard

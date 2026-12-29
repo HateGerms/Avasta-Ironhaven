@@ -1,49 +1,49 @@
 id,chi,gruppo,nome
-cella_ricaricata,Gundren,Energia,"one recharged rectangular, sealed power-cell block"
-celle_attive,Baldrik,Energia,two active rectangular alien power-cell blocks
-sacco_celle,Baldrik,Energia,heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks
-cella_ausiliaria,Gundren,Energia,one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)
-instradamento,Baldrik,Energia,heavy cylindrical power-routing component packed with layered circuitry
-condensatori,Baldrik,Energia,cylindrical tantalum-jacketed capacitor capsules
-motori_piccoli,Baldrik,Motori,"four small, heavy cylindrical motors"
-regolatori_motore,Baldrik,Motori,three small cylindrical motor-regulator units
-motore_denso,Baldrik,Motori,dense cylindrical motor component
-motore_intero,Baldrik,Motori,intact cylindrical motor unit
-attuatore_piccolo,Baldrik,Motori,small cylindrical actuator motor
-motore_aria,Baldrik,Motori,cylindrical air-circulation motor unit
-gimbal,Baldrik,Motori,heavy stabilizer-gimbal actuator housing
-alloggio_attuatore,Baldrik,Motori,unpowered cylindrical actuator-motor housing
-pompa,Baldrik,Raffreddamento,unpowered cylindrical coolant pump unit
-valvola,Baldrik,Raffreddamento,cylindrical valve-actuator assembly
-control_unit_intatta,Baldrik,Controlli,intact alien control unit housing
-modulo_controllo,Baldrik,Controlli,rectangular control-unit module
-control_sound,Baldrik,Controlli,sound layered control-unit housing
-control_compatta,Baldrik,Controlli,compact layered control-unit housing
-control_ambiente,Baldrik,Controlli,layered environmental-control unit housing
-control_layered,Baldrik,Controlli,layered control-unit housing
-rele_denso,Baldrik,Controlli,dense cylindrical relay assembly
-rele_spento,Baldrik,Controlli,unpowered cylindrical relay unit
-rele_regolatore,Baldrik,Controlli,cylindrical relay-regulator unit
-modulo_sensori_rele,Baldrik,Controlli,compact layered sensor-and-relay module
-lenti_sensori,Baldrik,Sensori e ottica,"cluster of glasslike sensor lenses backed with complex, layered circuitry"
-sottopannelli_spenti,Baldrik,Sensori e ottica,unpowered sensory sub-panels
-pannello_prismi,Baldrik,Sensori e ottica,sensor panel with glassy prisms
-sottopannello_intatto,Baldrik,Sensori e ottica,intact sensor sub-panel
-sottopannello_monitor,Baldrik,Sensori e ottica,layered sensor-and-monitor sub-panel
-sottopannello_routing,Baldrik,Sensori e ottica,sensor-and-routing sub-panel
-prismi_misti,Baldrik,Sensori e ottica,mixed sensor prisms and small cylindrical components
-gruppo_ottico,Baldrik,Sensori e ottica,glassy-prism optical routing assembly
-tre_gruppi_ottici,Baldrik,Sensori e ottica,three cloth-wrapped glassy-prism optical assemblies
-prismi_avvolti,Baldrik,Sensori e ottica,cloth-wrapped glassy routing prisms
-prismi_schegge,Baldrik,Sensori e ottica,glassy routing prisms and layered circuitry shards
-circuiti_strisce,Baldrik,Circuiti,unbroken layered circuitry strips
-circuito_cluster,Baldrik,Circuiti,intact layered circuitry cluster
-circuito_frammento,Baldrik,Circuiti,fragmented piece of exotic layered alien circuitry
-nodi_instradamento,Baldrik,Circuiti,inert routing node pieces
-cavi_niobio_ybco,Baldrik,Cavi,multiple coiled meters of snapped Niobium and YBCO conductive mesh cabling
-linee_ybco,Baldrik,Cavi,snapped YBCO conductive mesh trunk lines
-spole_micro_ybco,Baldrik,Cavi,thick spools of micro-YBCO mesh
-spola_micro_ybco,Baldrik,Cavi,spool of micro-YBCO conductive mesh
-condotti_niobio,Baldrik,Cavi,short Niobium conduit lengths
-cilindro_sigillato,Baldrik,Altro,smooth sealed cylindrical alien component
-volt,Baldrik,Volt,"disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, power-distribution control unit, toggle switch, fuse holder, terminals, and filament lamp packed in pack)"
+cella_ricaricata,Gundren,Energy,"one recharged rectangular, sealed power-cell block"
+celle_attive,Baldrik,Energy,two active rectangular alien power-cell blocks
+sacco_celle,Baldrik,Energy,heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks
+cella_ausiliaria,Gundren,Energy,one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm)
+instradamento,Baldrik,Energy,heavy cylindrical power-routing component packed with layered circuitry
+condensatori,Baldrik,Energy,cylindrical tantalum-jacketed capacitor capsules
+motori_piccoli,Baldrik,Motors,"four small, heavy cylindrical motors"
+regolatori_motore,Baldrik,Motors,three small cylindrical motor-regulator units
+motore_denso,Baldrik,Motors,dense cylindrical motor component
+motore_intero,Baldrik,Motors,intact cylindrical motor unit
+attuatore_piccolo,Baldrik,Motors,small cylindrical actuator motor
+motore_aria,Baldrik,Motors,cylindrical air-circulation motor unit
+gimbal,Baldrik,Motors,heavy stabilizer-gimbal actuator housing
+alloggio_attuatore,Baldrik,Motors,unpowered cylindrical actuator-motor housing
+pompa,Baldrik,Cooling,unpowered cylindrical coolant pump unit
+valvola,Baldrik,Cooling,cylindrical valve-actuator assembly
+control_unit_intatta,Baldrik,Controls,intact alien control unit housing
+modulo_controllo,Baldrik,Controls,rectangular control-unit module
+control_sound,Baldrik,Controls,sound layered control-unit housing
+control_compatta,Baldrik,Controls,compact layered control-unit housing
+control_ambiente,Baldrik,Controls,layered environmental-control unit housing
+control_layered,Baldrik,Controls,layered control-unit housing
+rele_denso,Baldrik,Controls,dense cylindrical relay assembly
+rele_spento,Baldrik,Controls,unpowered cylindrical relay unit
+rele_regolatore,Baldrik,Controls,cylindrical relay-regulator unit
+modulo_sensori_rele,Baldrik,Controls,compact layered sensor-and-relay module
+lenti_sensori,Baldrik,Sensors & optics,"cluster of glasslike sensor lenses backed with complex, layered circuitry"
+sottopannelli_spenti,Baldrik,Sensors & optics,unpowered sensory sub-panels
+pannello_prismi,Baldrik,Sensors & optics,sensor panel with glassy prisms
+sottopannello_intatto,Baldrik,Sensors & optics,intact sensor sub-panel
+sottopannello_monitor,Baldrik,Sensors & optics,layered sensor-and-monitor sub-panel
+sottopannello_routing,Baldrik,Sensors & optics,sensor-and-routing sub-panel
+prismi_misti,Baldrik,Sensors & optics,mixed sensor prisms and small cylindrical components
+gruppo_ottico,Baldrik,Sensors & optics,glassy-prism optical routing assembly
+tre_gruppi_ottici,Baldrik,Sensors & optics,three cloth-wrapped glassy-prism optical assemblies
+prismi_avvolti,Baldrik,Sensors & optics,cloth-wrapped glassy routing prisms
+prismi_schegge,Baldrik,Sensors & optics,glassy routing prisms and layered circuitry shards
+circuiti_strisce,Baldrik,Circuits,unbroken layered circuitry strips
+circuito_cluster,Baldrik,Circuits,intact layered circuitry cluster
+circuito_frammento,Baldrik,Circuits,fragmented piece of exotic layered alien circuitry
+nodi_instradamento,Baldrik,Circuits,inert routing node pieces
+cavi_niobio_ybco,Baldrik,Cables,multiple coiled meters of snapped Niobium and YBCO conductive mesh cabling
+linee_ybco,Baldrik,Cables,snapped YBCO conductive mesh trunk lines
+spole_micro_ybco,Baldrik,Cables,thick spools of micro-YBCO mesh
+spola_micro_ybco,Baldrik,Cables,spool of micro-YBCO conductive mesh
+condotti_niobio,Baldrik,Cables,short Niobium conduit lengths
+cilindro_sigillato,Baldrik,Other,smooth sealed cylindrical alien component
+volt,Baldrik,Old VOLT,"disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, power-distribution control unit, toggle switch, fuse holder, terminals, and filament lamp packed in pack)"

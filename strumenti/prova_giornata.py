@@ -8,7 +8,7 @@ terminale come li chiama il giro: lettura leggera e `gear.py ricomponi`, `manute
 `piano.py scadenze`, `nuovo`, `correggi`, `breve`, `segna`, `segna-tutti`, `manca`, e `pagina.py`. Il sito è finto:
 due caselle a testa, che scorrono quando il turno gira. Nei primi sei turni mette alla prova i casi storti, ognuno
 nella sua fase: giro interrotto e ripreso, casella non salvata, caselle scambiate, scheda senza turno, intestazioni
-perse, lettura salvata senza registro, carenze della notte prima, quantità di scorta scritta nei progetti, ordine corretto con e senza riga in italiano, casella in più scritta a mano da Davide e poi adottata, server
+perse, lettura salvata senza registro, carenze della notte prima, quantità di scorta scritta nei progetti, ordine corretto con e senza riga breve, un testo della pagina rimasto in italiano, un turno nominato in un'altra forma, casella in più scritta a mano da Davide e poi adottata, server
 che non rilegge un personaggio, `--dopo` sbagliato. Se nel diario di Aron ci sono macchine segnate assenti, al primo
 turno le chiude come dopo una risposta dello sviluppatore, e guarda che valgano come nominate (Davide, 28 dicembre). Dopo ogni turno della giornata, e intorno al cambio del mese,
 rifà tutte le prove, l'autotest di check.py e i controlli di manutenzione, componenti e pagina.
@@ -103,7 +103,7 @@ def testo_ordine(n, turno):
 
 
 def riga_breve(n, turno):
-    return f"{n}: il lavoro previsto per {FASI[turno[-2:]]} del {int(turno[8:10])}."
+    return f"{n}: the work planned for the {piano.nome_turno(turno)}."
 
 
 # --- un giro ---
@@ -123,7 +123,7 @@ def leggi_schede(turno, girati, piena):
     macchina = None
     if piena and turno.endswith("_10"):  # una voce nuova nel Gear e una macchina nominata nella cronaca
         vera["Iris"]["voci"] = vera["Iris"]["voci"] + ["one proof gauge made in the test shift"]
-        righe = [r.strip().split(",", 1) for r in (COPIA / "allineamenti" / "nomi.csv").read_text(encoding="utf-8").splitlines()[1:] if "," in r]
+        righe = [(k, r["modello"]) for k, r in manutenzione.nomi(COPIA).items()]
         macchina = next(r for r in righe if re.fullmatch(r"[a-z |]+", r[1]))  # un nome scritto per esteso, non un'espressione
         vera["Iris"]["scene"] = [f"Iris works at the {macchina[1].strip().split('|')[0]} all shift.\n\nCreate image\n31m ago"]
     rc, stampate = giro("strumenti/gear.py", "impronte")
@@ -181,7 +181,7 @@ def registra(turno, citati, richieste, chiudi=False):
     fase, g, mese = FASI[turno[-2:]], int(turno[8:10]), MESI[int(turno[5:7]) - 1]
     righe = [f"# {fase} del {g} {mese} {turno[:4]}", "", f"Registro di prova del turno {turno}: giro simulato.", "",
              "| Chi | Ordine | Che cosa è successo | Numeri | Segno |", "|---|---|---|---|---|"]
-    righe += [f"| {n} | {richieste.get(n) or 'Lavoro del turno'} | Prova: lavoro svolto come chiesto. | — | ✅ |" for n in ORDINE]
+    righe += [f"| {n} | {richieste.get(n) or 'Work of the turn'} | Rehearsal: the work was done as asked. | — | ✅ |" for n in ORDINE]
     evento = dict(turno=turno, citati=citati, stati={}, nuovi={}, nota=f"Giro di prova del turno {turno}")
     if turno.endswith("_22"):
         evento["rapporto"] = "ricevuto"
@@ -214,7 +214,7 @@ def registra(turno, citati, richieste, chiudi=False):
         pagina_a_mano.write_text(re.sub(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]", nuova_scadenza, testo), encoding="utf-8")
     if turno.endswith("_02"):  # al Pre-dawn arriva il rapporto di Kacia: la riga delle carenze prende la notte nuova
         scorte = COPIA / "allineamenti" / "scorte.md"
-        testo, quante = re.subn(r"(?m)^(\*\*Carenze dette da Kacia al Pre-dawn del )[^*]*(\*\*)", r"\g<1>" + f"{g} {mese}" + r"\g<2>", scorte.read_text(encoding="utf-8"))
+        testo, quante = re.subn(r"(?m)^(\*\*Shortages, )[^*]*(\*\*)", r"\g<1>" + piano.nome_turno(turno) + r"\g<2>", scorte.read_text(encoding="utf-8"))
         assert quante == 1, scorte
         scorte.write_text(testo, encoding="utf-8")
     return assenti
@@ -288,31 +288,33 @@ def al_predawn(turno, piena):
     rc, o = giro("strumenti/pagina.py")
     dico("e senza rilettura la pagina non si aggiorna", rc != 0 and "non ancora riletti dal server" in o, o)
     com_era = f_piano.read_bytes()
-    rc, o = giro("strumenti/piano.py", "correggi", f_piano, "Nyx", 1, file_json("nuovo.txt", "You, Nyx, do something else."), "prova", "Nyx fa altro.")
+    rc, o = giro("strumenti/piano.py", "correggi", f_piano, "Nyx", 1, file_json("nuovo.txt", "You, Nyx, do something else."), "prova", "Nyx does something else.")
     dico("l'ordine di un turno già girato non si corregge, nemmeno senza --dopo, e il piano resta com'era", rc != 0 and "già girato" in o and f_piano.read_bytes() == com_era, o)
     rc, o = rilette()
     dico(f"il Morning scritto alla Midnight è ancora al suo posto ({turno})", (rc, o) == (0, "completo"), o)
-    # un ordine corretto, con la sua riga in italiano
+    # un ordine corretto, con la sua riga breve
     nuovo = "You, Julia, run the two brine cells all morning instead. Then tell Kacia Binva aloud how many jars are full."
-    rc, o = giro("strumenti/piano.py", "correggi", f_piano, "Julia", 2, file_json("nuovo.txt", nuovo), "Davide: prima le celle", "Julia manda le celle tutta la mattina.")
+    rc, o = giro("strumenti/piano.py", "correggi", f_piano, "Julia", 2, file_json("nuovo.txt", nuovo), "Davide: prima le celle", "Julia runs the cells all morning.")
     dico("l'ordine corretto torna da rileggere", rc == 1 and o == "Julia casella 2: da rileggere dal sito", o)
     rc, o = giro("strumenti/pagina.py")
     dico("finché non è riletto la pagina non lo mostra", rc != 0 and "Julia casella 2" in o, o)
     rc, o = rilette()
     dico("sul sito c'è ancora il testo di prima, e si vede", rc == 1 and "Julia casella 2: sul sito c'è un altro testo" in o, o)
     caselle["Julia"][0] = nuovo  # window.__correggi
-    # un ordine corretto senza riga in italiano: la pagina non mostra quella di prima
+    # un ordine corretto senza riga breve: la pagina non mostra quella di prima
     p = carica_piano(piu(turno, -4))
     altro = "You, Iris, proof the third barrel with the plug gauge this morning. Then tell Durin aloud the count."
     piano.correggi(p, "Iris", 2, altro, "prova", "2026-12-29T02:41Z")
     f_piano.write_text(json.dumps(p, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     caselle["Iris"][0] = altro
     rc, o = rilette()
-    dico("ordine corretto senza riga in italiano: manca la riga", rc == 1 and o == "Iris casella 2: manca la riga in italiano", o)
+    dico("ordine corretto senza riga breve: manca la riga", rc == 1 and o == "Iris casella 2: manca la riga breve", o)
     rc, o = giro("strumenti/pagina.py")
-    dico("e la pagina non si aggiorna con la riga di prima", rc != 0 and "manca la riga in italiano" in o, o)
-    rc, o = giro("strumenti/piano.py", "breve", f_piano, file_json("righe.json", {"Iris": [p["in_breve"]["Iris"][0], "Iris prova la terza canna."]}), "--dopo", turno)
+    dico("e la pagina non si aggiorna con la riga di prima", rc != 0 and "manca la riga breve" in o, o)
+    rc, o = giro("strumenti/piano.py", "breve", f_piano, file_json("righe.json", {"Iris": [p["in_breve"]["Iris"][0], "Iris proofs the third barrel."]}), "--dopo", turno)
     dico("scritta la riga, il piano è completo", (rc, o) == (0, "completo"), o)
+    rc, o = giro("strumenti/piano.py", "breve", f_piano, file_json("righe.json", {"Iris": [p["in_breve"]["Iris"][0], "Iris prova la terza canna."]}), "--dopo", turno)
+    dico("una riga breve in italiano non passa, e il piano resta com'era", rc != 0 and "va scritta in inglese" in o and carica_piano(piu(turno, -4))["in_breve"]["Iris"][1] == "Iris proofs the third barrel.", o)
     # Davide scrive a mano la seconda casella di Gromm, per il Noon
     scritto = "You, Gromm, bring the third load of galena up to the terrace at noon. Then tell Kacia Binva aloud the count."
     caselle["Gromm"][1] = scritto
@@ -378,8 +380,10 @@ def un_turno(turno, piena, con_prove, primo=False):
         attese.write_text(buone, encoding="utf-8")
         # le quantità stanno solo nelle scorte: un numero di scorta scritto nei progetti ferma la chiusura, e così una riga delle scorte che la pagina non leggerebbe
         for pagina_a_mano, guasta, atteso, nome in (
-                (COPIA / "allineamenti" / "progetti.md", lambda t: t + "\nProva: al laboratorio ci sono 8 vasi di soda forte.\n", "«8 vasi", "una quantità di scorta scritta nei progetti ferma la chiusura del giro"),
-                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|\n", "|---|---|---|---|\n| Prova | 3 vasi |\n", 1), "questa riga di tabella non viene letta, ha 2 celle", "e così una riga delle scorte con due celle in meno")):
+                (COPIA / "allineamenti" / "progetti.md", lambda t: t + "\nTest: 8 jars of strong soda at the laboratory.\n", "«8 jars of strong soda", "una quantità di scorta scritta nei progetti ferma la chiusura del giro"),
+                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|---|\n", "|---|---|---|---|---|\n| Test | 3 jars |\n", 1), "questa riga di tabella non viene letta, ha 2 celle", "e così una riga delle scorte con tre celle in meno"),
+                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|---|\n", "|---|---|---|---|---|\n| Prova | 3 jars | Sono al laboratorio | — | — |\n", 1), "la pagina è in inglese, e qui c'è «al»", "e così un testo della pagina rimasto in italiano"),
+                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|---|\n", "|---|---|---|---|---|\n| Test | 3 jars | — | Vera, Midnight of the 28th | — |\n", 1), "«Midnight of the 28th» non si riconosce", "e così un turno nominato in un'altra forma")):
             buona = pagina_a_mano.read_text(encoding="utf-8")
             pagina_a_mano.write_text(guasta(buona), encoding="utf-8")
             rc, o = giro("strumenti/pagina.py")
@@ -389,24 +393,18 @@ def un_turno(turno, piena, con_prove, primo=False):
     if piena and turno.endswith("_02"):  # dopo un Pre-dawn le carenze di ieri non restano sulla pagina come se fossero di oggi
         scorte = COPIA / "allineamenti" / "scorte.md"
         buone = scorte.read_text(encoding="utf-8")
-        ieri = datetime.strptime(turno, "%Y-%m-%d_%H") - timedelta(days=1)  # il titolo della notte prima, giorno e mese
-        scorte.write_text(re.sub(r"(?m)^(\*\*Carenze dette da Kacia al Pre-dawn del )[^*]*", r"\g<1>" + f"{ieri.day} {MESI[ieri.month - 1]}", buone, count=1), encoding="utf-8")
+        scorte.write_text(re.sub(r"(?m)^(\*\*Shortages, )[^*]*", r"\g<1>" + piano.nome_turno(piu(turno, -24)), buone, count=1), encoding="utf-8")
         rc, o = giro("strumenti/pagina.py")
         dico("dopo un Pre-dawn le carenze della notte prima fermano la chiusura", rc != 0 and "il rapporto di Kacia è arrivato adesso" in o and "stato.md non toccati" in o, o[-300:])
         scorte.write_text(buone, encoding="utf-8")
-    # il giro scrive la fonte di una scorta con fase e giorno; il mese lo aggiunge il programma quando chiude
-    scorte, quando_e = COPIA / "allineamenti" / "scorte.md", datetime.strptime(turno, "%Y-%m-%d_%H")
-    fonte = f"Prova del giro, {FASI[turno[-2:]]} del {quando_e.day}" + ("°" if quando_e.day == 1 else "")  # il primo del mese col suo segno
-    testo, quante = re.subn(r"(?ms)(^## Scorte\n.*?^\|[-|: ]+\|\n\|[^|\n]*\|[^|\n]*\|)[^|\n]*(\|)", lambda m: f"{m.group(1)} {fonte} {m.group(2)}", scorte.read_text(encoding="utf-8"), count=1)
+    # la fonte di una scorta nomina il turno appena girato: sulla pagina la voce risulta aggiornata, le altre no
+    scorte, fonte = COPIA / "allineamenti" / "scorte.md", f"Rehearsal, {piano.nome_turno(turno)}"
+    testo, quante = re.subn(r"(?ms)(^## Scorte\n.*?^\|[-|: ]+\|\n\|[^|\n]*\|[^|\n]*\|[^|\n]*\|)[^|\n]*(\|)", lambda m: f"{m.group(1)} {fonte} {m.group(2)}", scorte.read_text(encoding="utf-8"), count=1)
     assert quante == 1, scorte
     scorte.write_text(testo, encoding="utf-8")
     rc, o = giro("strumenti/pagina.py")
-    col_mese, chiuse_le_scorte = f"{fonte} {MESI[quando_e.month - 1]}", scorte.read_text(encoding="utf-8")
-    sulla_pagina = json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))["scorte"]
-    senza_mese = [v["fonte"] for v in sulla_pagina["voci"] + sulla_pagina["rese"] if pagina.TURNO_SENZA_MESE.search(v["fonte"])]  # con la stessa regola del programma
-    dico(f"il mese nella fonte di una scorta lo scrive il programma, nel file e sulla pagina ({turno})",
-         rc == 0 and f"| {col_mese} |" in chiuse_le_scorte and [(v["fonte"], v["nuova"]) for v in sulla_pagina["voci"] if v["fonte"].startswith("Prova del giro")] == [(col_mese, True)]
-         and not senza_mese, senza_mese or o[-300:])
+    nuove = [v["fonte"] for v in pagina.tutte_le_scorte(json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))["scorte"]) if v["nuova"]]
+    dico(f"la scorta detta in questo turno risulta aggiornata, le altre no ({turno})", rc == 0 and fonte in nuove and all(piano.nomina(x, turno) for x in nuove), nuove or o[-300:])
     scritto = (COPIA / "stato.md").read_text(encoding="utf-8")
     dico(f"lo stato lo scrive il programma ({turno})", rc == 0 and f"**Ultimo turno verificato** · {turno} ·" in scritto and "Scritto a mano" not in scritto, scritto[:200])
     dati = json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))

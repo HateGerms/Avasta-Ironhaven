@@ -4,158 +4,163 @@
 
 Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni progetto ha un obiettivo che si riconosce finito, pezzi grossi fatti in parallelo, chi li fa, le scorte che servono e lo stato preso da cronache e Gear. Aspetta solo un pezzo che dipende davvero da un altro. Tre o quattro progetti aperti insieme, così si finiscono. La riga di un progetto vale come sua scheda. **Le quantità non si scrivono qui**: quanto c'è di una cosa sta solo nelle [scorte](scorte.md), e quanto rende un turno nelle [rese](scorte.md#rese-per-turno) (Davide, 29 dicembre 2026). Nello «Stato» si dice a che punto è il pezzo, senza il numero; nella colonna «Serve» che cosa serve, e quanto ne serve se conta. `pagina.py` rifiuta una quantità di scorta scritta in questa pagina. A ogni giro si aggiorna la colonna dello stato, poi si dà a ognuno il pezzo più grosso che può fare adesso; chi non ha un pezzo prepara le scorte dei progetti in arrivo.
 
+**Titoli, obiettivi e righe dei progetti sono in inglese**, perché vanno così come sono sulla [pagina per il telefono](../operativa/pagina.md) (Davide, 29 dicembre 2026); un turno si nomina sempre col mese, «Midnight of Dec 29», ed è il «quando» del pezzo. Restano in italiano i nomi delle colonne e delle parti, questa introduzione e i «Lavori fissi», che sulla pagina non vanno.
+
 La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
 
-Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Li legge la [pagina per il telefono](../operativa/pagina.md).
+Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Un progetto finito porta «Project finished», uno fermo la riga che comincia con `>`.
 
 **Ultimo aggiornamento** · Evening del 29 dicembre (`2026-12-29_18`), con gli ordini della Midnight del 29 riletti dal server.
 
-**In ordine d'importanza** · Fonte primaria del Brak II · Lega alluminio-litio · Munizioni armor piercing · Officina delle canne · Telefono a selettore · Filatoio a motore · Binari della miniera
+**In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails
 
 Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta nelle [scorte](scorte.md). Che cosa guardare al prossimo giro, e che cosa cambia se un pezzo non riesce, sta nelle [attese](../attese.md) ([dove sta che cosa](../operativa/dove.md)).
 
-## 1. Munizioni armor piercing
+## 1. Armor piercing ammunition
 
-> **Sospeso** (Davide, 28 dicembre, 03:46): sabot, penetratori, inneschi, bossoli e montaggio fermi. Dalle 13:19 ferma anche la polvere: si finiscono i lotti cominciati e tutta la polvere nera va a Gundren.
+> **On hold** (Davide, Dec 28, 03:46): sabots, penetrators, primers, cases and assembly are stopped. Since 13:19 the powder too: the batches already started get finished and all the black powder goes to Gundren.
 
-**Obiettivo** · **300 colpi completi**, sabot con penetratore e tutto il resto, **coi materiali che il gioco usa già**: sabot di lega alluminio-litio [prodotta in casa](#7-lega-alluminio-litio) (Davide, 28 dicembre 03:29), bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera ([Davide, 28 dicembre 03:06](decisioni.md#trecento-colpi-coi-materiali-ideali)). La polvere che c'è va tutta a Gundren (Davide, 28 dicembre 13:19): da dove prenderla si decide quando Davide riapre. **Priorità di Davide**, 25 dicembre. Quanti pezzi ci sono di ognuno è nelle [scorte](scorte.md).
+**Obiettivo** · **300 complete rounds**, sabot with penetrator and everything else, **with the materials the game already uses**: sabots of aluminum-lithium alloy [made at home](#7-aluminum-lithium-alloy) (Davide, Dec 28, 03:29), brass cases and primer cups, tungsten steel penetrators, black powder ([Davide, Dec 28, 03:06](decisioni.md#trecento-colpi-coi-materiali-ideali)). All the powder there is goes to Gundren (Davide, Dec 28, 13:19): where to get more is decided when Davide reopens. **Davide's priority**, Dec 25. How many of each piece there are is in the [stock](scorte.md).
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Crosta di salnitro | — | — | ⏹️ **Non si raccoglie più** (Davide, 28 dicembre 13:19). Finita al Noon del 28: Nymeris ha lavorato l'ultimo sacco |
-| Salnitro raffinato | — | — | ⏹️ Non serve più per la polvere (Davide, 28 dicembre 13:19). Resta in magazzino |
-| Polvere nera | — | — | ⏹️ **Produzione chiusa** (Davide, 28 dicembre 13:19). Evening del 28 ✅: Varrik ha dato a Gundren tutta la polvere; alcuni contenitori nel suo zaino, gli altri in una cassa imbottita accanto al banco di caricamento ([decisione](decisioni.md#polvere-nera-basta-produrla-tutta-a-gundren)) |
-| Penetratori di tungsteno | Iris al tornio; fermi dal 28 dicembre; al Noon del 28 solo l'utensile sagomato di Varrik | Acciaio al tungsteno, calibri | ⏸️ **Fermi** nella cassa imbottita dal 22 dicembre, ne mancano per arrivare ai bossoli pronti. A mano erano il **collo di bottiglia**. Noon del 28 ✅: utensile sagomato e fermo di Varrik, un penetratore in una passata sola passa i calibri di Iris. Produzione ferma finché Davide non riapre |
-| Sabot | Iris | Lamiere di lega dalla nave; poi lega alluminio-litio prodotta in casa (Davide, 28 dicembre, 03:29) | ⏸️ **Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. Quelli fatti sono sul banco di caricamento. I montanti di lega non tagliati si tolgono dal Brak II ([Davide, 29 dicembre](decisioni.md#la-centrale-più-potente-mai-vista)) |
-| Bossoli da 14,50 mm | Pressa a motore | Coppette d'ottone | ✅ Fatti e contati validi |
-| Inneschi di rame | — | — | ✅ Caricati il 23 dicembre; la sede dei bossoli è su quella misura |
-| Inneschi d'ottone | Nymeris | Miscela umida, coppette con incudinetta di Iris | ⏸️ Fermi: coppette da caricare quando Davide riapre |
-| Montaggio delle cartucce | Julia con Lollino al banco di caricamento | Tutti i pezzi sopra | ⏸️ Banco pronto dal Pre-dawn del 28; **montaggio fermo**, primo lotto con tutti i penetratori pronti quando Davide riapre |
-| Prova di un colpo | Da decidere | Una cartuccia finita | ⏸️ Al proofing bunker, dopo il primo lotto |
+| Saltpeter crust | — | — | ⏹️ **No longer collected** (Davide, Dec 28, 13:19). Finished at the Noon of Dec 28: Nymeris worked the last sack |
+| Refined saltpeter | — | — | ⏹️ No longer needed for powder (Davide, Dec 28, 13:19). It stays in store |
+| Black powder | — | — | ⏹️ **Production closed** (Davide, Dec 28, 13:19). Evening of Dec 28 ✅: Varrik gave Gundren all the powder; some containers are in his pack, the others in a padded crate next to the loading bench ([decision](decisioni.md#polvere-nera-basta-produrla-tutta-a-gundren)) |
+| Tungsten penetrators | Iris at the lathe; stopped since Dec 28; at the Noon of Dec 28 only Varrik's form tool | Tungsten steel, gauges | ⏸️ **Stopped** in the padded crate since Dec 22, there are fewer of them than finished cases. By hand they were the **bottleneck**. Noon of Dec 28 ✅: Varrik's form tool and stop, a penetrator done in a single pass fits Iris's gauges. Production stopped until Davide reopens |
+| Sabots | Iris | Alloy sheet from the ship; then aluminum-lithium alloy made at home (Davide, Dec 28, 03:29) | ⏸️ **Production on hold** (Davide, Dec 28, 03:37): the materials for the alloy come first. The finished ones are on the loading bench. The uncut alloy struts come off the Brak II ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) |
+| 14.50 mm cases | Motorized press | Brass cups | ✅ Made and counted as valid |
+| Copper primers | — | — | ✅ Loaded on Dec 23; the seat of the cases is cut to that size |
+| Brass primers | Nymeris | Damp mix, Iris's cups with anvil | ⏸️ Stopped: cups to load when Davide reopens |
+| Cartridge assembly | Julia with Lollino at the loading bench | All the pieces above | ⏸️ Bench ready since the Pre-dawn of Dec 28; **assembly stopped**, first lot with all the finished penetrators when Davide reopens |
+| Test firing one round | To decide | One finished cartridge | ⏸️ At the proofing bunker, after the first lot |
 
 **Scorte da tenere** · vasi col coperchio (crudi di Vera e Lollino sulla rastrelliera, cottura dal Pre-dawn del 28), zolfo per l'acido. Carbone e potassa solo quando Davide riapre.
 
-## 2. Fonte primaria del Brak II
+## 2. Brak II primary source
 
-**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte **autonoma**, che fa girare da sola la sua pompa senza il Volt, e di cui si sa **quanto è potente** ([Davide, 29 dicembre](decisioni.md#fonte-autonoma-e-potenza-misurata)). L'apertura della fonte resta col sì di Davide, per prudenza.
-
-| Pezzo | Chi | Serve | Stato |
-|---|---|---|---|
-| Nome del fluido e funzione della fonte | Vera e Baldrik | Lexicon, schema | ✅ Scritti sullo schema nel Gear di Baldrik, mai detti nel racconto dopo tre tentativi: il nome del fluido non si chiede di nuovo. Che cos'è la fonte e quanta energia può dare lo si fa dire a Baldrik durante l'accensione, con la macchina davanti ([Davide, 29 dicembre 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)) |
-| Pompa del raffreddamento | Baldrik | — | ✅ Con tubi, guarnizioni e interruttore, provata in circuito chiuso senza perdite; nel Gear di Baldrik |
-| Collegamento della pompa al circuito alieno | Baldrik | Brak II sulla Central Promenade, fonte chiusa e spenta | ✅ Morning del 28: pompa fissata al telaio del Brak II, tubi alle bocche di raffreddamento, acqua dalla cisterna; gira col Volt senza perdite |
-| Radiatore del raffreddamento | Baldrik | Tubi di rame, collettori, flange per i tubi della pompa | ✅ Afternoon del 28: imbullonato sul telaio del Brak II accanto alla pompa, flangia su flangia; 3,5 litri d'acqua, aria spurgata, la pompa gira col Volt e ogni giunto è asciutto |
-| Cavi pesanti e interruttori dell'uscita | Varrik | Lingotti di rame, trafila | ✅ Evening del 28: capicorda imbullonati ai morsetti d'uscita della fonte, interruttore a coltello a due poli montato sulla sua base accanto |
-| Quadro di comando con interblocchi | Aeryth | Comando a distanza di Aeryth | ✅ Evening del 28: collegato alla pompa e all'interruttore; chiave, pulsante d'arresto, relè della pompa e comando a distanza aprono ogni volta il circuito, provati con la lampada. Resta sulla scheda di Aeryth |
-| Montaggio al Brak II | Baldrik guida, Varrik e Aeryth | Tutti i pezzi sopra | ✅ Evening del 28: 📜 "leaving the whole rig fully wired, safety-tested, and sitting ready for its first startup". Fonte chiusa e spenta, pompa provata col Volt |
-| Comando a distanza | Aeryth | — | ✅ Evening del 28: collegato al quadro, col cavo dietro lo scudo, e provato con la pompa sul Volt; resta sulla scheda di Aeryth |
-| Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | ✅ Noon del 28: 📜 "heavy-current moving-needle ammeter … calibrated up to 60 amperes", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale |
-| Scudo d'acciaio e ceramica | Baldrik | — | ✅ In piedi davanti al Brak II sulla Central Promenade dal Morning del 28 |
-| Prima accensione | Baldrik, Aeryth al quadro e al comando a distanza, Varrik alle lampade di prova | Montaggio riuscito; Davide avvisato al giro delle 14:35 e alle 18:52 del 28 | ✅ **Midnight del 28**: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte e spente dal pulsante d'arresto. 📜 "All four caged electric lamps burn bright and steady from the primary power source alone!" Radiatore tiepido, giunti asciutti. Ampere non detti come numero |
-| Motore a vuoto | Baldrik guida, Aeryth avvia e legge lo strumento, Varrik collega il motore | Undicesimo motore di Julia, finito e provato all'Evening del 27: dal Pre-dawn del 29 è sulle lastre accanto al Brak II, con puleggia a gradini, interruttore e fusibile | ✅ **Morning del 29**: due avvii e due arresti, il motore gira 📜 "on the primary power source alone"; la pompa era ancora sul Volt. Ampere letti a voce ma non scritti |
-| Cella d'avvio con regolatore | Baldrik; proposta, sceglie il gestore | Una cella aliena attiva, culla d'acciaio, rete micro-YBCO, regolatore di motore, tutti nel Gear di Baldrik | ✅ **Noon del 29**: le celle aliene muovono la pompa da sole, Volt staccato, senza perdite |
-| Pompa mossa dalla fonte | Baldrik, Varrik e Aeryth | Cella d'avvio, relè regolatore, volt letti, ciò che Baldrik dice al Morning | 🔄 Evening del 29 ✅: coi nuclei montati la pompa gira attraverso la centrale completa, senza perdite. Manca la prova che la fonte tenga carica la cella: con la misura, alla **Midnight** |
-| Voltmetro ad ago | Aeryth; proposta | Filo di nichel-cromo in serie, batterie da 12 volt per la scala | ✅ Afternoon del 29: scala allargata a 600 volt, sulla scheda di Aeryth |
-| Ventola e vasca grande | Aeryth | Undicesimo motore, lamiera, acqua dolce | 🔄 Evening del 29 ✅: ventola montata dietro il radiatore, mossa dall'undicesimo motore; lamiere della vasca piegate e ribattute. **Midnight**: Aeryth la finisce col coperchio, la riempie e la collega alla pompa |
-| Potenza misurata | Aeryth, con Julia al carico | [Strumento per correnti grandi](#9-strumenti-e-saldatura), carichi veri | 🔄 Afternoon del 29 ✅: stima di Baldrik, 📜 "multiple 500-kW Great Dynamos once properly regulated". **Midnight**: misura a gradini, prima a vuoto e poi una striscia alla volta finché le sbarre restano fredde; Aeryth legge volt e ampere a voce, Baldrik dice quanta energia ha dato e a quanto può arrivare |
-| Pezzi alieni sulla fonte | Varrik | Gruppo valvola, condotti di niobio, involucro dell'unità ambientale, rete niobio-YBCO, componente di instradamento ([Davide, 29 dicembre](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ Evening del 29: sbarre isolate e blocco fusibili imbullonati sul piano, cunei e telaio tolti; il Brak II galleggia e scivola lungo la promenade con la centrale sopra |
-| Nuclei di logica e di regolazione | Baldrik | I nomi dei pezzi, detti da Baldrik; il Volt smontato ([Davide, 29 dicembre](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ **Evening del 29**: Volt smontato; stabilizer control unit nello stabilizer gimbal housing, rectangular control-unit module nel control unit housing, ogni contatto a filo. La pompa gira attraverso i due gusci |
-| Uso della fonte | Da decidere con Davide | Ciò che Baldrik dice mancare | ⬜ Si decide dopo la prova: prima che cos'è e quanta energia dà ([Davide, 29 dicembre 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)). La fonte resta chiusa: aprirla solo col suo sì |
-
-## 3. Binari della miniera
-
-> **In pausa** per decisione di Davide (27 dicembre, 18:35): il minerale si porta col Brak. Vene segnate da Durin alle vecchie coltivazioni: ferro nativo, rame, galena, grafite; niente calcare.
-
-**Obiettivo** · Carrelli ribaltabili su rotaie dal fronte di scavo alla promenade, tirati da un argano elettrico: un carico pieno arriva ai piedi dello skid way senza portarlo a spalle.
+**Obiettivo** · First controlled start of the alien source, with working cooling and a proven stop: **reached at the Midnight of Dec 28**. Now a **self-sufficient** source, one that runs its own pump without the VOLT, and whose **power is known** ([Davide, Dec 29](decisioni.md#fonte-autonoma-e-potenza-misurata)). Opening the source still needs Davide's yes, for safety.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Tracciato | Durin con Gromm | — | ✅ Misurato: 2860 passi fino alle vecchie coltivazioni, pendenze da 2 a 4 gradi. Servono 1334 rotaie da tre metri per le due file, 1340 con curve e giunti |
-| Rotaie e traversine | Da decidere | Acciaio per circa 4 km di rotaia | ⏸️ **Ferme**: troppe per la forgia. Proposta a Davide: spola col Brak al posto dei binari. Acciaio da utensili in rastrelliera |
-| Carrelli ribaltabili | Drogath con Fabbro | Acciaio, legno duro | 🔄 Uno pronto: il carro a ruote flangiate con culla e leva. Ne serve un secondo |
-| Argano elettrico | Varrik, motore nuovo di Julia | Un motore: il decimo è per il filatoio | ⬜ Da fare: prima il motore |
-| Tramoggia ai piedi dello skid way | Lollino con Varrik | Pietra, malta | ⬜ Da fare |
-| Posa e collaudo | Drogath e Gromm la posa, poi Gromm carica e Varrik all'argano | Tutti i pezzi | ⬜ Dopo rotaie, argano e tramoggia |
+| Name of the fluid and purpose of the source | Vera and Baldrik | Lexicon, schematic | ✅ Written on the schematic in Baldrik's Gear, never said in the story after three attempts: the name of the fluid is not asked again. What the source is and how much energy it can give, Baldrik says during the start, with the machine in front of him ([Davide, Dec 29, 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)) |
+| Cooling pump | Baldrik | — | ✅ With pipes, gaskets and switch, tested in a closed loop with no leaks; in Baldrik's Gear |
+| Pump connected to the alien loop | Baldrik | Brak II on the Central Promenade, source shut and off | ✅ Morning of Dec 28: pump fixed to the Brak II frame, pipes to the cooling ports, water from the tank; it runs on the VOLT with no leaks |
+| Cooling radiator | Baldrik | Copper pipes, headers, flanges for the pump pipes | ✅ Afternoon of Dec 28: bolted to the Brak II frame next to the pump, flange to flange; 3.5 liters of water, air bled, the pump runs on the VOLT and every joint is dry |
+| Heavy output cables and switches | Varrik | Copper ingots, drawing bench | ✅ Evening of Dec 28: lugs bolted to the output terminals of the source, two-pole knife switch mounted on its base beside it |
+| Control panel with interlocks | Aeryth | Aeryth's remote control | ✅ Evening of Dec 28: wired to the pump and the switch; key, stop button, pump relay and remote control open the circuit every time, proven with the lamp. It stays on Aeryth's sheet |
+| Assembly on the Brak II | Baldrik leads, Varrik and Aeryth | All the pieces above | ✅ Evening of Dec 28: 📜 "leaving the whole rig fully wired, safety-tested, and sitting ready for its first startup". Source shut and off, pump tested on the VOLT |
+| Remote control | Aeryth | — | ✅ Evening of Dec 28: wired to the panel, with the cable behind the shield, and tested with the pump on the VOLT; it stays on Aeryth's sheet |
+| Needle gauge for the tests | Aeryth | Nickel-chromium ribbon for the shunt, panel galvanometer for the scale | ✅ Noon of Dec 28: 📜 "heavy-current moving-needle ammeter … calibrated up to 60 amperes", on Aeryth's sheet, calibrated against the gauge of the main panel |
+| Steel and ceramic shield | Baldrik | — | ✅ Standing in front of the Brak II on the Central Promenade since the Morning of Dec 28 |
+| First start | Baldrik, Aeryth at the panel and the remote control, Varrik at the test lamps | Successful assembly; Davide warned at the 14:35 round and at 18:52 on Dec 28 | ✅ **Midnight of Dec 28**: two starts and two stops in a row from behind the shield, pump on the VOLT, the four lamps lit by the source alone and put out by the stop button. 📜 "All four caged electric lamps burn bright and steady from the primary power source alone!" Radiator lukewarm, joints dry. Amperes not told as a number |
+| Motor with no load | Baldrik leads, Aeryth starts it and reads the gauge, Varrik wires the motor | Julia's eleventh motor, finished and tested in the Evening of Dec 27: since the Pre-dawn of Dec 29 it is on the slabs next to the Brak II, with stepped pulley, switch and fuse | ✅ **Morning of Dec 29**: two starts and two stops, the motor runs 📜 "on the primary power source alone"; the pump was still on the VOLT. Amperes read aloud but not written |
+| Starting cell with regulator | Baldrik; proposal, the manager chooses | One active alien cell, steel cradle, micro-YBCO mesh, motor regulator, all in Baldrik's Gear | ✅ **Noon of Dec 29**: the alien cells drive the pump by themselves, VOLT disconnected, no leaks |
+| Pump driven by the source | Baldrik, Varrik and Aeryth | Starting cell, regulator relay, volts read, what Baldrik says in the Morning | 🔄 Evening of Dec 29 ✅: with the cores fitted the pump runs through the complete power plant, no leaks. **Midnight of Dec 29**: with the measurement, the proof still missing that the source keeps the cell charged |
+| Needle voltmeter | Aeryth; proposal | Nickel-chromium wire in series, 12 volt batteries for the scale | ✅ Afternoon of Dec 29: scale widened to 600 volts, on Aeryth's sheet |
+| Fan and big tank | Aeryth | Eleventh motor, sheet metal, fresh water | 🔄 Evening of Dec 29 ✅: fan mounted behind the radiator, driven by the eleventh motor; tank sheets bent and riveted. **Midnight of Dec 29**: Aeryth finishes the tank with its lid, fills it and connects it to the pump |
+| Measured power | Aeryth, with Julia at the load | [Gauge for heavy currents](#9-instruments-and-welding), real loads | 🔄 Afternoon of Dec 29 ✅: Baldrik's estimate, 📜 "multiple 500-kW Great Dynamos once properly regulated". **Midnight of Dec 29**: measured in steps, first with no load and then one strip at a time as long as the busbars stay cold; Aeryth reads volts and amperes aloud, Baldrik says how much energy it gave and how far it can go |
+| Alien parts on the source | Varrik | Valve assembly, niobium conduits, environmental unit housing, niobium-YBCO mesh, routing component ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ Evening of Dec 29: insulated busbars and fuse block bolted to the deck, wedges and frame removed; the Brak II floats and glides along the promenade with the power plant on it |
+| Logic and regulation cores | Baldrik | The names of the parts, told by Baldrik; the VOLT taken apart ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ **Evening of Dec 29**: VOLT taken apart; stabilizer control unit in the stabilizer gimbal housing, rectangular control-unit module in the control unit housing, every contact flush. The pump runs through the two housings |
+| Use of the source | To decide with Davide | What Baldrik says is missing | ⬜ Decided after the test: first what it is and how much energy it gives ([Davide, Dec 29, 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)). The source stays shut: opening it only with his yes |
 
-## 4. Filatoio a motore
+## 3. Mine rails
 
-**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle [rese](scorte.md#rese-per-turno). Serve per la tela, che si tiene per vestiti e tele: niente altre bende ([Davide, 29 dicembre](decisioni.md#basta-garze-la-tela-si-tiene)).
+> **Paused** by Davide's decision (Dec 27, 18:35): the ore is hauled with the Brak. Veins marked by Durin at the old workings: native iron, copper, galena, graphite; no limestone.
 
-## 5. Telefono a selettore
-
-**Obiettivo** · Da ognuno dei sei punti si chiama un altro punto girando la manopola, squilla solo lì e si parla a voce. Punti: terrazza della forgia, sala di Kacia, laboratorio, cancello con la strong room, postazione di Aron, imbocco dei tunnel secondari.
-
-| Pezzo | Chi | Serve | Stato |
-|---|---|---|---|
-| Sei apparecchi con gancio | Vera e Aeryth | — | ✅ Fatti all'Afternoon del 27 |
-| Centralino a selettore | Aeryth | — | ✅ Sulla parete accanto al tubo acustico |
-| Sala di Kacia, laboratorio, cancello, Aron | Aeryth | — | ✅ Rispondono |
-| Imbocco dei tunnel secondari | Aeryth | 19 metri di linea isolata di Varrik | ✅ Morning del 28: linea stesa, sesto apparecchio montato, suona. Alla prova rispondono Kacia e Nymeris; cancello, Aron e imbocco muti perché non c'era nessuno. **Progetto finito** |
-| Uso negli ordini | Chi è lontano dall'abitante | — | ✅ Evening del 28: due chiamate riuscite. Durin dal centralino: Aron's post muto, Aron risponde dalla sala di Kacia. Nymeris dal telefono del laboratorio chiama il cancello e Arzazi risponde: funziona anche da una stazione all'altra ([Davide, 28 dicembre 12:45](decisioni.md#telefono-al-posto-del-tubo-acustico)) |
-
-## 6. Officina delle canne
-
-**Obiettivo** · Forare e rigare canne da 14,50 mm a macchina.
-
-| Pezzo | Chi | Serve | Stato |
-|---|---|---|---|
-| Deep hole barrel boring rig | Baldrik, Iris | — | ✅ **Completa e pronta a forare** (Iris a Durin, Noon del 28): motore 8, cinghia, linea d'olio, boccole guida, testa di taglio a 14,50 mm, barra lunga, due staffe a V coassiali, pozzetto di ritorno e serbatoio pieno di emulsione |
-| Barre da forare | Durin | — | ✅ Dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28) |
-| Mechanical rifling bench | — | — | ✅ Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare |
-| Canne forate | Iris | Perforatrice pronta | ✅ Evening del 28: le canne da 95 cm sono forate a 14,50 mm e provate col calibro a tampone |
-| Rigatura | Iris | Mechanical rifling bench | ✅ **Midnight del 28**: seconda canna rigata dalla culatta alla volata. 📜 "Two 95-cm barrels stand rifled". **Progetto finito**: le canne rigate restano in magazzino ([Davide, 29 dicembre](decisioni.md#canne-rigate-in-magazzino)) |
-
-## 7. Lega alluminio-litio
-
-**Obiettivo** · Lega alluminio-litio prodotta in casa, in lastre ([Davide, 28 dicembre](decisioni.md#trecento-colpi-coi-materiali-ideali)). Prima le attrezzature, poi i materiali.
+**Obiettivo** · Tipping carts on rails from the digging face to the promenade, pulled by an electric winch: a full load reaches the foot of the skid way without carrying it by hand.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Cella della soda | Vera | Vaso poroso, bacchette di carbone, salgemma | 🔄 Ferme all'Evening del 29; i vasi pieni sono finiti nella seconda carica. **Midnight**: Vera le fa andare tutte e due per rifare la scorta |
-| Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio; la prima carica Nymeris con Drogath | Bauxite macinata, soda forte, completi da lavoro | 🔄 Evening del 29 ✅: prima allumina lavata, asciuga sui vassoi; seconda carica dentro e in pressione. **Midnight**: Drogath la tiene e la lascia raffreddare chiusa, Nymeris cuoce la prima allumina nel forno dei vasi. Al Pre-dawn o al Morning si apre la seconda |
-| Manometro del recipiente a pressione | Iris | Tornio | ✅ Midnight del 28: corpo d'ottone e acciaio con pistone, molla, ago e quadrante, avvitato nel coperchio. Il segno contro la valvola a leva non è narrato: si legge alla prima carica |
-| Grembiuli e guanti per la soda calda | Nyx | 4 pelli finite | ✅ Midnight del 28: i completi sono fatti, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego. Pre-dawn del 29 ✅: appesi accanto al recipiente a pressione |
-| Mattoni refrattari | Lollino; Gromm e Aron alla Great Magma Furnace | Caolino, bauxite | 🔄 Evening del 29 ✅: prima cottura riuscita, seconda dentro. **Midnight**: Gromm riporta a casa la seconda cottura e Aron, e dice quanti sono buoni |
-| Mulino a sfere per la bauxite | Durin con Fabbro; motore di Julia; cinghia di Aron; Drogath alla bauxite | Bauxite sulla terrazza, accanto al big arc furnace; filone segnato da Durin nei tubi profondi | ✅ **Finito alla Midnight del 28**. Morning del 29: Drogath macina altre cariche, in un mucchio accanto al recipiente a pressione: la seconda carica è pronta |
-| Grafite per le celle | Drogath; Gromm col Brak; Iris la taglia | Vena segnata da Durin alle vecchie coltivazioni (📜 "the black baked graphite layer") | ✅ Il mucchio in terrazza è finito al Noon del 29. Gli altri carichi sono alle vecchie coltivazioni: Gromm li porta quando servono altri anodi |
-| Recipiente chiuso di piombo, per la criolite | Durin al laboratorio | Piombo, fluorite, acido | 🔄 Evening del 29 ✅: acido fluoridrico fatto, sigillato nel recipiente di piombo sotto la cappa accesa. **Midnight**: Durin fa la prima criolite, col liquido chiaro e l'allumina di Nymeris |
-| Filtro e vasche per l'allumina | Nymeris | Tela di bast, vasche | ✅ Midnight del 28: vasca di raffreddamento chiusa e calafatata, secondo filtro di tela doppia sopra la vasca di lavaggio, vassoi di lamiera per asciugare; filtro e vasca di decantazione dall'Evening. L'allumina si cuoce nel forno dei vasi, in vasi col coperchio: niente da costruire |
-| Cella grande dell'alluminio | Iris il carbone; Durin con Fabbro la cassa; Nymeris il rame | Mattoni cotti, grafite, criolite, sbarre di rame, corrente da misurare | 🔄 Evening del 29 ✅: pavimento di mattoni posato, anodi appesi, il telaio sale e scende dritto, lampada accesa. **Midnight**: Iris posa il catodo di grafite, Lollino e Arzazi rivestono le pareti, Varrik fa le sbarre, Fabbro mestolo, rompicrosta e stampi. Poi: criolite, e da dove prende la corrente |
-| Minerale di litio | Drogath e Gromm il minerale; Julia la cottura | Pegmatite nei tubi secondari, due chilometri giù, dentro casa | 🔄 Evening del 29 ✅: la prima infornata si è gonfiata in polvere bianca, come deve; la seconda è nel forno. **Midnight**: Nyx concentra l'acido solforico, Gromm porta il litio cotto al laboratorio, Drogath ne macina altro. Poi il litio cotto con l'acido forte |
-| Cella piccola del litio | Iris | Grafite, ferro | ✅ Noon del 29: finita da Iris, vaso e anodo di grafite, catodo e campana d'acciaio nel telaio. Aspetta il sale di litio |
+| Track layout | Durin with Gromm | — | ✅ Measured: 2860 steps to the old workings, slopes from 2 to 4 degrees. It takes 1334 rails of three meters for the two rows, 1340 with curves and joints |
+| Rails and sleepers | To decide | Steel for about 4 km of rail | ⏸️ **Stopped**: too many for the forge. Proposal to Davide: shuttle with the Brak instead of rails. Tool steel on the rack |
+| Tipping carts | Drogath with Fabbro | Steel, hardwood | 🔄 One is ready: the flanged-wheel cart with cradle and lever. A second one is needed |
+| Electric winch | Varrik, new motor from Julia | One motor: the tenth is for the spinning wheel | ⬜ To do: the motor first |
+| Hopper at the foot of the skid way | Lollino with Varrik | Stone, mortar | ⬜ To do |
+| Laying and testing | Drogath and Gromm lay it, then Gromm loads and Varrik is at the winch | All the pieces | ⬜ After rails, winch and hopper |
 
-## 8. Casse e secondo carro
+## 4. Motorized spinning wheel
 
-**Obiettivo** · Il carro arriva, lascia a Kacia la cassa piena, prende quella vuota e riparte ([Davide, 29 dicembre](decisioni.md#casse-per-kacia-e-secondo-carro)). Va nei buchi: fonte e lega vengono prima.
+**Finished.** It runs on its own motor in the textile corner of Zone D. How much spinning wheel and loom give is in the [yields](scorte.md#rese-per-turno). It is for cloth, kept for clothes and cloths: no more bandages ([Davide, Dec 29](decisioni.md#basta-garze-la-tela-si-tiene)).
+
+## 5. Selector telephone
+
+**Obiettivo** · From each of the six points you call another point by turning the dial, only that one rings and you talk by voice. Points: forge terrace, Kacia's hall, laboratory, gate with the strong room, Aron's post, mouth of the secondary tunnels.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Casse tutte uguali, col contenuto scritto sopra | Fabbro | Lamiera d'acciaio, dal ferro nativo | ✅ Evening del 29: il primo gruppo è pronto. **Midnight**: Gromm le porta a Kacia, Fabbro passa agli attrezzi per l'alluminio. Il contenuto si scrive quando si riempiono |
-| Secondo carro, su misura per le casse | Un nano con Fabbro, da scegliere | Acciaio per telaio, ruote a flangia, assi e perni | ⬜ Da fare dopo le casse, gemello del carro con la culla |
+| Six handsets with hook | Vera and Aeryth | — | ✅ Made in the Afternoon of Dec 27 |
+| Selector switchboard | Aeryth | — | ✅ On the wall next to the speaking tube |
+| Kacia's hall, laboratory, gate, Aron | Aeryth | — | ✅ They answer |
+| Mouth of the secondary tunnels | Aeryth | 19 meters of Varrik's insulated line | ✅ Morning of Dec 28: line laid, sixth handset fitted, it rings. In the test Kacia and Nymeris answer; gate, Aron and tunnel mouth silent because nobody was there. **Project finished** |
+| Use in the orders | Whoever is far from the resident | — | ✅ Evening of Dec 28: two calls made. Durin from the switchboard: Aron's post silent, Aron answers from Kacia's hall. Nymeris from the laboratory phone calls the gate and Arzazi answers: it works between stations too ([Davide, Dec 28, 12:45](decisioni.md#telefono-al-posto-del-tubo-acustico)) |
 
-## 9. Strumenti e saldatura
+## 6. Barrel shop
 
-**Obiettivo** · Misurare la corrente e il calore, e saldare l'acciaio: i primi tre passi della [scala tecnologica](tecnologia.md#prossimi-gradini) ([Davide, 29 dicembre](decisioni.md#scala-tecnologica-e-primi-tre-passi)). Va nei buchi: fonte e lega vengono prima, e nessun lavoro della lega aspetta questi pezzi.
+**Obiettivo** · Boring and rifling 14.50 mm barrels by machine.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Strumento ad ago per correnti grandi | Aeryth, che ha fatto quello da 60 ampere; proposta, sceglie il gestore | Dieci nastri di nichel-cromo affiancati per lo shunt (quanto ce n'è è da verificare), morsetti di rame, scala segnata contro lo strumento che c'è | ✅ Noon del 29: fino a 600 ampere, provato sul quadro principale, sulla scheda di Aeryth. Il primo numero grosso esce con la misura a gradini della fonte |
-| Termocoppia per forni e cella | Iris; proposta, sceglie il gestore | Filo di nichel-cromo, filo di nichel dal minerale, tubetto di ceramica, galvanometro | ⬜ Da fare. Prova: l'ago sale e scende col calore del forno, e la scala è segnata |
-| Saldatura ad arco | Varrik o Baldrik; proposta, sceglie il gestore | Corrente e reostati delle forge elettriche, elettrodi di grafite, pinza isolata, bacchetta d'acciaio, maschera scura | ⬜ Da fare; se è pronta prima, serve alla cassa della cella, alle casse e al carro. Prova: due lamiere unite che tengono l'acqua |
+| Deep hole barrel boring rig | Baldrik, Iris | — | ✅ **Complete and ready to bore** (Iris to Durin, Noon of Dec 28): motor 8, belt, oil line, guide bushings, 14.50 mm cutting head, long bar, two coaxial V brackets, return sump and tank full of emulsion |
+| Bars to bore | Durin | — | ✅ Straight, 95 cm long, faced and centered at the horizontal boring machine (Iris, Noon of Dec 28) |
+| Mechanical rifling bench | — | — | ✅ Put back in its place by Ratiba on Dec 27 (it was a game error). For Davide it counts as found and working (Dec 28, 01:16): the rifling of the first bored barrel can rely on it |
+| Bored barrels | Iris | Boring rig ready | ✅ Evening of Dec 28: the 95 cm barrels are bored to 14.50 mm and proofed with the plug gauge |
+| Rifling | Iris | Mechanical rifling bench | ✅ **Midnight of Dec 28**: second barrel rifled from breech to muzzle. 📜 "Two 95-cm barrels stand rifled". **Project finished**: the rifled barrels stay in store ([Davide, Dec 29](decisioni.md#canne-rigate-in-magazzino)) |
 
-## In pausa e in coda
+## 7. Aluminum-lithium alloy
 
-- **Bronzo, poi acciaio inossidabile** · a lega alluminio-litio finita, nessun ordine prima ([Davide, 29 dicembre](decisioni.md#leghe-dopo-quella-della-nave)). Prima del bronzo si verifica quanto stagno resta.
-- **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.
-- **Attrezzi di Aron** · mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire.
-- **Motori** · Il tredicesimo muove il ventilatore della cappa del laboratorio; l'undicesimo muove la ventola della fonte. I prossimi lavori vogliono un motore nuovo. Quanti sono e dove stanno è nelle [scorte](scorte.md).
-- **Vasca dello zinco** · sospesa ([Davide, 28 dicembre 02:11](decisioni.md#vasca-dello-zinco-sospesa)). Lo zinco viene dalla storta. La vasca è costruita e a tenuta, mai usata.
-- **Idee non scelte** · maglio con la Repeated Motion Stone e primo drone, proposte di Claude del 26 dicembre. Non aspettano una risposta.
-- **Bottino del primo carro** · Davide, 24 dicembre: Baldrik tiene nel suo Gear tutto il [bottino](artefatti.md). Quattro piastrelle ceramiche ci sono già; due sono state deposte fuori corsia sulla promenade e passano a lui quando un suo ordine ha spazio. Brak e quattro pietre restano a Gromm.
-- **Mech suit** · manca il controllo dell'equilibrio e batterie che reggano la corrente di spunto. Quando Davide decide.
-- **Silenziatore e fucile da cecchino di Nyx** · decisi il 12 dicembre, mai fatti.
-- **Vetro nel crogiolo col Ray Gun, stazione a quattro celle** · rimandati.
-- **Creste vetrificate fra Cliffs Foot e il relitto** · solchi di slitta d'acciaio, segni di scalpello, attrazione magnetica sugli attrezzi di ferro ([05](../fonti/05.md)). È una missione fuori casa: la decide Davide.
+**Obiettivo** · Aluminum-lithium alloy made at home, in slabs ([Davide, Dec 28](decisioni.md#trecento-colpi-coi-materiali-ideali)). First the equipment, then the materials.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Caustic soda cell | Vera | Porous jar, carbon rods, rock salt | 🔄 Idle in the Evening of Dec 29; the full jars ended up in the second charge. **Midnight of Dec 29**: Vera runs both cells to rebuild the stock |
+| Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the first charge Nymeris with Drogath | Ground bauxite, strong soda, work suits | 🔄 Evening of Dec 29 ✅: first alumina washed, drying on the trays; second charge inside and under pressure. **Midnight of Dec 29**: Drogath holds it and lets it cool down shut, Nymeris roasts the first alumina in the jar kiln. In the Pre-dawn or in the Morning the second one is opened |
+| Pressure gauge of the vessel | Iris | Lathe | ✅ Midnight of Dec 28: brass and steel body with piston, spring, needle and dial, screwed into the lid. The mark against the lever valve is not told: it is read at the first charge |
+| Aprons and gloves for the hot soda | Nyx | 4 finished hides | ✅ Midnight of Dec 28: the suits are made, long apron with straps and elbow-length gauntlets, greased with tallow. Pre-dawn of Dec 29 ✅: hung next to the pressure vessel |
+| Firebricks | Lollino; Gromm and Aron at the Great Magma Furnace | Kaolin, bauxite | 🔄 Evening of Dec 29 ✅: first firing successful, second one inside. **Midnight of Dec 29**: Gromm brings the second firing and Aron home, and says how many are good |
+| Ball mill for the bauxite | Durin with Fabbro; motor from Julia; belt from Aron; Drogath on the bauxite | Bauxite on the terrace, next to the big arc furnace; seam marked by Durin in the deep tubes | ✅ **Finished at the Midnight of Dec 28**. Morning of Dec 29: Drogath grinds more charges, in a heap next to the pressure vessel: the second charge is ready |
+| Graphite for the cells | Drogath; Gromm with the Brak; Iris cuts it | Vein marked by Durin at the old workings (📜 "the black baked graphite layer") | ✅ The heap on the terrace ran out at the Noon of Dec 29. The other loads are at the old workings: Gromm brings them when more anodes are needed |
+| Closed lead vessel, for the cryolite | Durin at the laboratory | Lead, fluorite, acid | 🔄 Evening of Dec 29 ✅: hydrofluoric acid made, sealed in the lead vessel under the running hood. **Midnight of Dec 29**: Durin makes the first cryolite, with Nymeris's clear liquid and alumina |
+| Filter and tubs for the alumina | Nymeris | Bast cloth, tubs | ✅ Midnight of Dec 28: cooling tub closed and caulked, second double-cloth filter above the washing tub, sheet metal drying trays; filter and settling tub since the Evening. The alumina is roasted in the jar kiln, in jars with lids: nothing to build |
+| Big aluminum cell | Iris the carbon; Durin with Fabbro the shell; Nymeris the copper | Fired bricks, graphite, cryolite, copper busbars, current to measure | 🔄 Evening of Dec 29 ✅: brick floor laid, anodes hung, the frame goes up and down straight, lamp lit. **Midnight of Dec 29**: Iris lays the graphite cathode, Lollino and Arzazi line the walls, Varrik makes the busbars, Fabbro ladle, crust breaker and molds. Then: cryolite, and where it gets the current from |
+| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Evening of Dec 29 ✅: the first batch swelled into white powder, as it should; the second one is in the kiln. **Midnight of Dec 29**: Nyx concentrates the sulfuric acid, Gromm takes the roasted lithium to the laboratory, Drogath grinds more. Then the roasted lithium with the strong acid |
+| Small lithium cell | Iris | Graphite, iron | ✅ Noon of Dec 29: finished by Iris, graphite jar and anode, steel cathode and bell in the frame. It waits for the lithium salt |
+
+## 8. Crates and second cart
+
+**Obiettivo** · The cart arrives, leaves Kacia the full crate, takes the empty one and goes again ([Davide, Dec 29](decisioni.md#casse-per-kacia-e-secondo-carro)). It goes in the gaps: source and alloy come first.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Crates all alike, with the contents written on them | Fabbro | Steel sheet, from the native iron | ✅ Evening of Dec 29: the first group is ready. **Midnight of Dec 29**: Gromm takes them to Kacia, Fabbro moves on to the tools for the aluminum. The contents are written when they get filled |
+| Second cart, made to fit the crates | A dwarf with Fabbro, to choose | Steel for frame, flanged wheels, axles and pins | ⬜ To do after the crates, twin of the cart with the cradle |
+
+## 9. Instruments and welding
+
+**Obiettivo** · Measuring current and heat, and welding steel: the first three steps of the [technology ladder](tecnologia.md#prossimi-gradini) ([Davide, Dec 29](decisioni.md#scala-tecnologica-e-primi-tre-passi)). It goes in the gaps: source and alloy come first, and no job of the alloy waits for these pieces.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Needle gauge for heavy currents | Aeryth, who made the 60 ampere one; proposal, the manager chooses | Ten nickel-chromium ribbons side by side for the shunt (how much there is must be checked), copper clamps, scale marked against the gauge we have | ✅ Noon of Dec 29: up to 600 amperes, tested on the main panel, on Aeryth's sheet. The first big number comes out with the stepped measurement of the source |
+| Thermocouple for kilns and cell | Iris; proposal, the manager chooses | Nickel-chromium wire, nickel wire from the ore, small ceramic tube, galvanometer | ⬜ To do. Test: the needle goes up and down with the heat of the kiln, and the scale is marked |
+| Arc welding | Varrik or Baldrik; proposal, the manager chooses | Current and rheostats of the electric forges, graphite electrodes, insulated clamp, steel rod, dark mask | ⬜ To do; if it is ready earlier, it helps the cell shell, the crates and the cart. Test: two joined sheets that hold water |
+
+## In coda
+
+- **Bronze, then stainless steel** · once the aluminum-lithium alloy is finished, no order before that ([Davide, Dec 29](decisioni.md#leghe-dopo-quella-della-nave)). Before the bronze, check how much tin is left.
+- **New motors** · the next jobs need a new motor. How many there are and where they are is in the [stock](scorte.md).
+- **Aron's tools** · awl and steel needles are missing, to make when there is leather to sew.
+- **Loot of the first cart** · Davide, Dec 24: Baldrik keeps all the [loot](artefatti.md) in his Gear. Four ceramic tiles are already there; two were set down off the lane on the promenade and go to him when one of his orders has room. Brak and four stones stay with Gromm.
+- **Nyx's silencer and sniper rifle** · decided on Dec 12, never made.
+
+## In pausa
+
+- **Pneumatic mail** · paused since Dec 27. Wheel and case of Aeryth's fan are ready.
+- **Zinc tank** · on hold ([Davide, Dec 28, 02:11](decisioni.md#vasca-dello-zinco-sospesa)). The zinc comes from the retort. The tank is built and watertight, never used.
+- **Mech suit** · it lacks balance control and batteries that can take the starting current. When Davide decides.
+- **Glass in the crucible with the Ray Gun, four-cell station** · postponed.
+- **Glazed ridges between Cliffs Foot and the wreck** · tracks of a steel sled, chisel marks, magnetic pull on iron tools ([05](../fonti/05.md)). It is a mission away from home: Davide decides.
+- **Ideas not chosen** · trip hammer with the Repeated Motion Stone and first drone, Claude's proposals of Dec 26. They do not wait for an answer.
 
 ## Lavori fissi di ogni giorno
 

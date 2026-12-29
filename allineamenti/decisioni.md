@@ -614,7 +614,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - **Prima sei casse**, tutte uguali, con le maniglie, col contenuto scritto sopra: bauxite, grafite, galena, rame, mattoni, vasi. Si caricano e si scaricano piene: il carro lascia la cassa a Kacia, ne prende una vuota e riparte.
 - **Poi un solo carro in più**, gemello del carro a ruote flangiate con culla, su misura per le casse. Altri per ora no: a tirare i carichi pesanti sono soprattutto Drogath e Gromm, e resterebbero fermi.
-- Fonte e lega vengono prima: questo va nei buchi, un paio di turni di un nano con Fabbro. Turno e persone li sceglie il gestore. Prima si guarda se il ferro basta. [Progetto](progetti.md#8-casse-e-secondo-carro).
+- Fonte e lega vengono prima: questo va nei buchi, un paio di turni di un nano con Fabbro. Turno e persone li sceglie il gestore. Prima si guarda se il ferro basta. [Progetto](progetti.md#8-crates-and-second-cart).
 - **Materiali: tutto in acciaio** (Davide, 04:22). Alla proposta di usare legno duro, o lamiera se il legno è poco, Davide risponde «Ok.» e poi «Il legno è poco..»: le casse si fanno tutte di lamiera d'acciaio, dal ferro nativo. D'acciaio anche il telaio del carro («Ok.»), come ruote a flangia, assi e perni. Non si usano rame, cuoio e acciaio da utensili.
 - **La cassa della cella dell'alluminio ha la precedenza sull'acciaio**: casse e carro si fanno con quello che avanza.
 - I [binari](#fonte-binari-e-gundren) restano in pausa.
@@ -624,7 +624,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 29 dicembre 2026, 04:23-04:35 di Dublino.** «Ok vuoi rivedere la scala tecnologica?» Claude la riscrive campo per campo e chiede se unirla e passare al giro i primi tre passi, da fare nei buchi. Davide: «Ok».
 
 - La scala in vigore è [tecnologia.md](tecnologia.md); quella del 12 dicembre resta come storia. Si corregge quando un campo sale di gradino, non a ogni turno.
-- **Approvati i primi tre passi**: strumento per correnti oltre 60 ampere, termocoppia, saldatura ad arco. Vanno nei buchi, dopo fonte e lega; turno e persone li sceglie il gestore. Dalle 04:48 lo strumento per correnti grandi non aspetta i buchi: serve a [misurare la fonte](#fonte-autonoma-e-potenza-misurata). [Progetto](progetti.md#9-strumenti-e-saldatura).
+- **Approvati i primi tre passi**: strumento per correnti oltre 60 ampere, termocoppia, saldatura ad arco. Vanno nei buchi, dopo fonte e lega; turno e persone li sceglie il gestore. Dalle 04:48 lo strumento per correnti grandi non aspetta i buchi: serve a [misurare la fonte](#fonte-autonoma-e-potenza-misurata). [Progetto](progetti.md#9-instruments-and-welding).
 - Vetro, valvole e calce restano proposte: il vetro se ne riparla a lega finita, e per il calcare la missione la decide Davide.
 - Lo sviluppo tecnico (macchine, carri, invenzioni) resta separato dallo studio dei materiali (04:23: «No tieni lo studio dei materiali separato.»).
 
@@ -641,7 +641,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 29 dicembre 2026, 04:42 di Dublino**: «Varrik può fare un sacco di cose al momento. Non serve specializzarlo in nulla. Se sono lavoro di produzione, di raccolta mineraria, assemblaggio etc va bene. Stesso per Durin e Baldrik. Sono nani, sono bravi. Certo Baldrik ha le sue priorità adesso.»
 
 - Varrik, Durin e Baldrik non hanno un mestiere fisso: produzione, miniera e assemblaggio vanno bene per tutti e tre. Il lavoro si dà a chi è libero e più vicino, e se uno è occupato lo prende un altro.
-- Baldrik per ora segue le sue priorità, prima di tutto la [fonte primaria](progetti.md#2-fonte-primaria-del-brak-ii).
+- Baldrik per ora segue le sue priorità, prima di tutto la [fonte primaria](progetti.md#2-brak-ii-primary-source).
 - Vale per i nostri tre nani. I [mestieri degli abitanti](#mestieri-degli-abitanti) restano com'erano.
 
 ## Canne rigate in magazzino
@@ -662,7 +662,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 **Davide, 29 dicembre 2026, 04:52 di Dublino**: «Okey. Usiamo quei pezzi alieni per costruire la centrale più potente mai vista. Ah. Togliamo quei pannelli di litio alluminio dal brak II»
 
-- **I pezzi alieni si usano sulla fonte.** Sono quelli dell'elenco che Claude gli aveva appena dato, tutti nel Gear di Baldrik: gruppo valvola, condotti di niobio, involucro dell'unità ambientale, rete niobio-YBCO, componente di instradamento. Quali e in che ordine: [progetto](progetti.md#2-fonte-primaria-del-brak-ii). Prima la [fonte autonoma e misurata](#fonte-autonoma-e-potenza-misurata), a gradini.
+- **I pezzi alieni si usano sulla fonte.** Sono quelli dell'elenco che Claude gli aveva appena dato, tutti nel Gear di Baldrik: gruppo valvola, condotti di niobio, involucro dell'unità ambientale, rete niobio-YBCO, componente di instradamento. Quali e in che ordine: [progetto](progetti.md#2-brak-ii-primary-source). Prima la [fonte autonoma e misurata](#fonte-autonoma-e-potenza-misurata), a gradini.
 - **Anche le batterie aliene e le ausiliarie** (Davide, 04:53: «Senza contare che abbiamo anche delle batterie aliene e batterie aliene ausiliare. Hai tutti i pezzi del puzzle già bell inventario.»). La proposta tecnica di Claude è nel [piano della centrale](centrale-aliena.md): pezzi, ordine e prove si rivedono sulle cronache.
 - **I pezzi li dice il narratore.** Davide, 05:00: «Sarebbe meglio farci aiutare dal narratore, con i pezzi richiesti. Tanto li abbiamo tutti.» E alle 05:01 ricorda il trapano coi pezzi alieni di Baldrik. Quindi al Morning Baldrik dice a voce quali pezzi alieni del suo zaino servono alla fonte, e si montano quelli: ciò che nomina vale più del nostro piano. L'ordine del montaggio ha la forma di quello del trapano del [6 dicembre](../storico/registri/07zf-stato-6-dicembre-sera.md): 📝 "Build" la macchina, "from" i pezzi per nome, poi la prova.
 - **La fonte è il cuore, il Brak II è solo il carro.** Davide, 05:04: «Si capirà che la fonte è il pezzo fondamentale vero?», e 05:06: «Il Brak II è solo un carro che facilità lo spostamento della fonte». Negli ordini la centrale si costruisce attorno alla fonte; la cella aliena serve solo ad avviare la pompa.
@@ -675,7 +675,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 **Davide, 29 dicembre 2026, 05:14-05:15 di Dublino.** «Quindi abbiamo già le leghe più importanti?» Claude risponde che quelle di base ci sono e che ne mancano quattro, e propone, dopo la lega della nave, il bronzo e poi l'acciaio inossidabile. Davide: «K».
 
-- **Bronzo**, da rame e stagno, per cuscinetti e ingranaggi; poi **acciaio inossidabile**, da ferro, cromo e nichel, per i recipienti della chimica. Si comincia a [lega alluminio-litio](progetti.md#7-lega-alluminio-litio) finita: nessun ordine prima.
+- **Bronzo**, da rame e stagno, per cuscinetti e ingranaggi; poi **acciaio inossidabile**, da ferro, cromo e nichel, per i recipienti della chimica. Si comincia a [lega alluminio-litio](progetti.md#7-aluminum-lithium-alloy) finita: nessun ordine prima.
 - Prima del bronzo si verifica quanto stagno resta: l'inventario ne dà notizia fino al 16 dicembre, e parte può essere finita in fusibili e stagnature.
 - Acciaio al cobalto, per i magneti, e lega pesante di tungsteno, che vuole prima la polvere pura, sono solo l'ordine proposto per dopo. Calcare e gomma vogliono una missione fuori casa: la decide Davide.
 
@@ -724,3 +724,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Calla e Gundren vanno dove vogliono, upper forge terrace compresa. Sostituisce il divieto del 22 dicembre per Calla («mai sulla upper forge terrace»).
 - Davide ha nominato solo loro due: per gli altri ospiti il riserbo resta com'era. Degli scambi non ha parlato: la regola non cambia.
 - Calla dorme in una stanza comune. Il turno d'arrivo non si sa; al cancello non c'è nessuno fisso, perché Arzazi è ai mattoni. Dal Noon del 29 Kacia le apre se suona, con una riga nell'ordine di Vera.
+
+## Pagina in inglese e a categorie
+
+**Davide, 29 dicembre 2026, 18:50-18:55 di Dublino**: «L'app che abbiamo la possiamo fare totalmente in inglese? In più c'è una maniera per separare le cose in categorie? […] Cliccare su una categoria e si apre la lista. […] Ricordati che non devi rompere nulla e se devi modificare qualcosa, aggiornare e trovi una problematica, risolviamo a monte, non mettiamo pezze.» Poi, sulle categorie proposte: «Mi raccomando non voglio perdere i track che stavi facendo dei service delle macchine e il resto delle cose. Se stai facendo un update deve essere perfetto e non rompere nulla che già funzionava. Ovviamente risolvere i problemi a monte come doppie scritture in file differenti o altre issues.»
+
+- **I testi della pagina si scrivono in inglese alla fonte**, una volta sola, da chi fa il giro: nessuna traduzione e nessuna seconda copia ([che cosa va in inglese e che cosa resta in italiano](../operativa/pagina.md#in-inglese-scritto-una-volta-sola)). A Davide in chat si risponde sempre in italiano.
+- **Categorie che partono chiuse, col conto accanto.** Technology: In progress, Next, Paused, Done. Stock: Metals & Ores, Chemicals, Ammunition, Food, Hides & Cloth, Building & Fuel, Parts & Electrics, Alien Tech, e in fondo Used up. Machines: Power, Furnaces & Foundry, Workshop, Mill & Kilns, Other. Le carenze di Kacia restano sempre in vista.
+- **Doppie scritture tolte.** I conteggi turno per turno in fondo alle scorte ripetevano i registri: sono in [archivio](../storico/scorte-turno-per-turno-27-29-dicembre.md). Dove sono i motori si dice solo nelle scorte. I pezzi alieni stanno solo nel [catalogo](componenti.csv). Il mese di un turno si scrive subito, non lo aggiunge più un programma dopo.
+- **Service delle macchine**: nessuna data è cambiata. Nel [diario di Aron](aron.jsonl) sono passati in inglese solo i nomi di tre macchine aggiunte dopo il catalogo: Motorized spinning wheel, Telephone selector switchboard e Ball mill.

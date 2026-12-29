@@ -1,8 +1,12 @@
-"""I dati della pagina «Atlas oggi», il resoconto per il telefono di Davide. Elaborazione locale, senza rete.
+"""I dati della pagina «Atlas oggi» («Atlas Today»), il resoconto per il telefono di Davide. Elaborazione locale, senza rete.
 
 La pagina è fissa e sta su git, in docs/ (la cartella che GitHub mostra come sito): index.html, pagina.css, pagina.js. A ogni turno cambia solo
 docs/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, attese, progetti, scorte,
 segnalazioni, manutenzione (operativa/pagina.md).
+
+La pagina è in inglese (Davide, 29 dicembre 2026). Qui non si traduce niente: i testi che ci vanno nascono in inglese nei
+file del giro, scritti una volta sola, e `lingua` ferma la chiusura se uno è rimasto in italiano. Un turno si nomina
+sempre «Midnight of Dec 29» (piano.NOMINATO): è il «quando» di un passo e di un'attesa.
 
 Dagli stessi file scrive anche stato.md, il riassunto per chi fa il giro: lo stato non si scrive a mano, così non
 può dire una cosa diversa dalle pagine che tengono i fatti (operativa/dove.md, Davide, 28 dicembre 2026).
@@ -12,7 +16,7 @@ può dire una cosa diversa dalle pagine che tengono i fatti (operativa/dove.md, 
 
 È il passo che chiude il giro. Se i dati hanno un guasto, se le pagine scritte a mano non stanno in piedi (attese
 scadute o fuori forma, rimandi morti, tabelle non aggiornate al turno, una quantità di scorta scritta nei progetti
-invece che nelle scorte) o se i diari della manutenzione e dei
+invece che nelle scorte, un testo della pagina rimasto in italiano) o se i diari della manutenzione e dei
 componenti non sono in ordine, non tocca niente e dice che cosa sistemare.
 """
 import csv
@@ -30,15 +34,17 @@ import piano as spunte
 
 RADICE = Path(__file__).resolve().parents[1]
 PAGINA = Path(__file__).resolve().parents[1] / "docs"  # la pagina fissa: non segue RADICE nelle prove
+FORMA = 2  # il numero della forma di dati.json, uguale in pagina.js: cambia quando cambiano le chiavi, e una pagina rimasta aperta si ricarica da sola
 DUBLINO = ZoneInfo("Europe/Dublin")
 TURNO = re.compile(r"\d{4}-\d\d-\d\d_\d\d")
 ORDINE = ["Vera", "Nyx", "Iris", "Julia", "Varrik", "Aeryth", "Drogath", "Nymeris", "Gromm", "Baldrik", "Durin"]
 FASI = {"02": "Pre-dawn", "06": "Morning", "10": "Noon", "14": "Afternoon", "18": "Evening", "22": "Midnight"}
+# I mesi in italiano servono a stato.md e ai messaggi per chi fa il giro; quelli della pagina stanno in piano.py.
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre",
         "novembre", "dicembre"]
 # Il segno all'inizio di ogni «Stato» in progetti.md.
 SEGNI = {"✅": "fatto", "🔄": "adesso", "⬜": "manca", "⏸": "fermo", "⏹": "fermo"}
-ESITI = {"❌": ("no", "non riuscito"), "⚠️": ("parte", "in parte"), "✅": ("ok", "riuscito")}
+ESITI = {"❌": ("no", "non riuscito"), "⚠️": ("parte", "in parte"), "✅": ("ok", "riuscito")}  # le parole servono a stato.md
 ARTICOLI = {"Midnight": "la ", "Afternoon": "l'", "Evening": "l'"}
 # La pagina è pubblica: nessun indirizzo email nei dati. Nei messaggi per Ratiba sta il segnaposto, e l'indirizzo
 # lo mette la pagina dal telefono di Davide (operativa/pagina.md).
@@ -86,7 +92,7 @@ def pulito(testo):
     testo = re.sub(r"\[([^\]]+)\]\([^)]*\)", "\x00\\1", testo)
     testo = re.sub(r"\s*\(\x00[^()]*\)", "", testo)  # una parentesi che comincia con un rimando è una nota per chi fa il giro
     testo = re.sub(r"[📜📝🗣]\s*", "", testo.replace("\x00", ""))
-    for segno_, parola in (("✅", "✓"), ("⚠️", "in parte"), ("❌", "non riuscito"), ("❗", "")):
+    for segno_, parola in (("✅", "✓"), ("⚠️", "partly"), ("❌", "failed"), ("❗", "")):
         testo = testo.replace(segno_, parola)
     return re.sub(r"  +", " ", testo).strip()
 
@@ -163,7 +169,7 @@ def turni_in(cartella, estensione):
 
 def in_breve(testo, limite=110):
     """La prima cosa detta: fino al primo segno forte, poi tagliata alla parola."""
-    primo = re.split(r"(?<=\D)[;:](?=\s)|(?<=[^\d.])\.(?=\s|$)", testo.strip())[0].strip()
+    primo = re.split(r"(?<=\D)[;:](?=\s)|(?<=[^\d.])\.(?=\s|$)|(?<=\d)\.(?=\s+[A-Z]|$)", testo.strip())[0].strip()
     return primo if len(primo) <= limite else primo[:limite - 1].rsplit(" ", 1)[0] + "…"
 
 
@@ -188,6 +194,9 @@ def segno(stato):
     return "fermo" if re.match(r"\W*Ferm", s) else "adesso"
 
 
+CODE = {"In coda": "prossimo", "In pausa": "fermo"}  # le due liste in fondo a progetti.md: che cosa viene dopo, e che cosa aspetta
+
+
 def progetti():
     testo = leggi("allineamenti/progetti.md")
     importanza = re.search(r"(?m)^\*\*In ordine d'importanza\*\* · (.+)$", testo)
@@ -201,13 +210,13 @@ def progetti():
         nota = [x.strip() for x in corpo.splitlines() if x.strip() and not x.startswith(("|", ">", "**Obiettivo", "**Scorte"))]
         pezzi = [dict(nome=r.get("Pezzo", ""), segno=segno(r.get("Stato", "")),
                       testo=re.sub(r"^(?:✅|🔄|⬜|⏸️?|⏹️?)\s*", "", r.get("Stato", "").strip())) for tavola in tab for r in tavola]
-        finito = "Progetto finito" in corpo or any(x.startswith("**Finito") for x in nota)
+        finito = "Project finished" in corpo or any(x.startswith("**Finished") for x in nota)
         fuori.append(dict(titolo=mm.group(2), obiettivo=ob.group(1) if ob else "", pausa=pausa.group(1) if pausa else "",
                           nota=nota[0] if nota and not tab else "", pezzi=pezzi,
                           tipo="fermo" if pausa else "finito" if finito else "attivo"))
     fuori.sort(key=lambda p: ordine.index(p["titolo"]) if p["titolo"] in ordine else 99)
-    coda = [dict(titolo=a, testo=b) for a, b in
-            re.findall(r"(?m)^- \*\*(.+?)\*\* · (.+)$", sezione(testo, "In pausa e in coda"))]
+    coda = [dict(titolo=a, testo=b, tipo=tipo) for titolo, tipo in CODE.items() for a, b in
+            re.findall(r"(?m)^- \*\*(.+?)\*\* · (.+)$", sezione(testo, titolo))]
     return fuori, coda
 
 
@@ -264,73 +273,57 @@ def attese():
 
 # --- le scorte: la casa delle quantità (operativa/dove.md) ---
 
-TESTE_SCORTE = ["Voce", "Quanto", "Fonte", "Per cosa"]
+TESTE_SCORTE = ["Voce", "Quanto", "Dettagli", "Fonte", "Per cosa"]
 TESTE_RESE = ["Lavoro", "Resa", "Fonte"]
+CORTO = 24  # caratteri di «Quanto»: sulla pagina sta sulla riga chiusa, accanto al nome
+ALIENI, FINITE = "Alien Tech", "Used up"
 
 
-# Un turno nominato senza il mese: «Midnight del 28», «Pre-dawn dell'1», «Pre-dawn del 1°». Il segno del primo del mese
-# fa parte del giorno: dopo il numero non può restare né un'altra cifra né quel segno, altrimenti «1° gennaio» verrebbe
-# preso per un «1» senza mese e il mese gli finirebbe in mezzo.
-TURNO_SENZA_MESE = re.compile(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del(?:l')? ?(\d{1,2})[°º]?(?![\d°º])(?!\s+(?i:" + "|".join(MESI) + r")\b)")
+def per_categoria(titolo, teste):
+    """Una sezione di scorte.md divisa nelle sue categorie, i titoli con ###: [(categoria, [righe])], nell'ordine del
+    file. Se sotto un titolo l'intestazione è ripetuta a metà, le righe dopo non si perdono."""
+    pezzi = re.split(r"(?m)^### +(.+?)[ \t]*$", sezione(leggi("allineamenti/scorte.md"), titolo))
+    leggi_ = lambda corpo: [dict(zip(t_, c)) for t_, righe, _ in tabelle_e_resti(corpo)[0] if t_ == teste for _, c in righe]
+    return [(nome, leggi_(corpo)) for nome, corpo in zip([""] + pezzi[1::2], pezzi[::2]) if nome or leggi_(corpo)]
 
 
-def mese_del_turno(nome, giorno, t):
-    """Il mese dell'ultima volta che è girato un turno con quel nome e quel giorno («Midnight», 28), fino a `t`
-    compreso. None se quel turno non è girato nelle ultime quattro settimane: è un giorno sbagliato o che deve
-    ancora venire, e un mese non gli si mette."""
-    ora, fino = int(next(k for k, v in FASI.items() if v == nome)), quando(t).replace(tzinfo=None)
-    for indietro in range(2):
-        anno, mese = divmod(fino.year * 12 + fino.month - 1 - indietro, 12)
-        try:
-            girato = datetime(anno, mese + 1, giorno, ora)
-        except ValueError:  # un giorno che in quel mese non c'è
-            continue
-        if timedelta(0) <= fino - girato <= timedelta(days=27):
-            return MESI[mese]
-    return None
-
-
-def fonti_col_mese(testo, t):
-    """Il testo di scorte.md col mese scritto in ogni fonte che nomina un turno: «Vera a Kacia, Midnight del 28» diventa
-    «… Midnight del 28 dicembre». Chi fa il giro scrive fase e giorno; il mese lo aggiunge il programma, ed è quello
-    dell'ultima volta che quel turno è girato. Così una voce ferma da un mese non passa per aggiornata oggi. Si
-    toccano solo le celle «Fonte» delle due tabelle; una fonte che ha già il mese resta com'è."""
-    fuori, dentro, colonna = [], False, None
-    completa = lambda mm: mm.group(0) + (" " + mese if (mese := mese_del_turno(mm.group(1), int(mm.group(2)), t)) else "")
-    for riga in testo.split("\n"):
-        if riga.startswith("## "):
-            dentro, colonna = riga[3:].strip() in ("Scorte", "Rese per turno"), None
-        elif dentro and riga.lstrip().startswith("|"):
-            pezzi = re.split(r"(?<!\\)\|", riga)  # ['rientro', cella, cella, ..., 'coda']
-            if re.match(r"^\|[\s:|-]+\|$", riga.strip()):
-                pass
-            elif colonna is None:
-                colonna = next((k for k, c in enumerate(pezzi) if c.strip() == "Fonte"), -1)
-            elif 0 < colonna < len(pezzi):
-                pezzi[colonna] = TURNO_SENZA_MESE.sub(completa, pezzi[colonna])
-                riga = "|".join(pezzi)
-        elif riga.strip():
-            colonna = None  # una riga di testo chiude la tabella
-        fuori.append(riga)
-    return "\n".join(fuori)
+def alieni():
+    """I pezzi alieni uno per uno, dal catalogo e dal diario dei componenti (strumenti/componenti.py): nelle scorte non si
+    riscrivono. Di ognuno il gruppo, chi lo tiene se non è Baldrik, e l'ultima volta che è stato esaminato."""
+    if not (RADICE / componenti.CATALOGO).exists():
+        return []
+    catalogo = componenti.catalogo(RADICE)
+    visti, gruppi = componenti.stato(catalogo, componenti.diario(RADICE)), {}
+    for r in catalogo:
+        gruppi.setdefault(r["gruppo"], []).append(dict(nome=r["nome"][:1].upper() + r["nome"][1:], chi="" if r["chi"] == "Baldrik" else r["chi"],
+                                                       visto=spunte.nome_turno(visti[r["id"]][0]) if visti[r["id"]][0] else ""))
+    return [dict(nome=g, pezzi=p) for g, p in gruppi.items()]
 
 
 def scorte(t):
-    """Le due tabelle di allineamenti/scorte.md, come le mostra la pagina: le voci con quanto ce n'è, le carenze
-    dette da Kacia e le rese di un turno di lavoro. `nuova` segna le voci la cui fonte nomina il turno `t`
-    («Vera a Kacia, Midnight del 28»): sono quelle aggiornate all'ultimo turno."""
-    testo = fonti_col_mese(leggi("allineamenti/scorte.md"), t)  # il mese accanto a ogni turno nominato in una fonte
-    del_turno = re.compile(rf"\b{re.escape(fase(t))} del(?:l')? ?{int(t[8:10])}[°º]?(?![\d°º])(?:\s+(?P<mese>{'|'.join(MESI)})\b)?", re.I)
-    # la fonte nomina il turno con fase e giorno; se scrive anche il mese, dev'essere quello del turno
-    nomina = lambda fonte: any((mm.group("mese") or MESI[int(t[5:7]) - 1]).lower() == MESI[int(t[5:7]) - 1] for mm in del_turno.finditer(fonte))
+    """Le scorte e le rese di allineamenti/scorte.md, per categoria, come le mostra la pagina. Una voce col «Quanto» a 0
+    passa in fondo, in «Used up»; sotto «Alien Tech» c'è anche il catalogo dei componenti. `nuova` segna le voci la cui
+    fonte nomina il turno `t` («Vera to Kacia, Midnight of Dec 28»): sono quelle aggiornate all'ultimo turno."""
     senza = lambda x: pulito(x).strip("—- ")
-    # tutte le tabelle della sezione con quell'intestazione: se qualcuno la ripete a metà, le righe dopo non si perdono
-    prima = lambda titolo, teste: [dict(zip(t_, c)) for t_, corpo, _ in tabelle_e_resti(sezione(testo, titolo))[0] if t_ == teste for _, c in corpo]
-    carenze = re.search(r"(?m)^\*\*(Carenze[^*\n]*)\*\* · (.+)$", sezione(testo, "Scorte"))
-    return dict(voci=[dict(voce=pulito(r["Voce"]), quanto=pulito(r["Quanto"]), fonte=senza(r["Fonte"]), per=senza(r["Per cosa"]),
-                           nuova=nomina(r["Fonte"])) for r in prima("Scorte", TESTE_SCORTE)],
+    voce = lambda r: dict(voce=pulito(r["Voce"]), quanto=pulito(r["Quanto"]), dettagli=senza(r["Dettagli"]), fonte=senza(r["Fonte"]), per=senza(r["Per cosa"]),
+                          nuova=spunte.nomina(r["Fonte"], t))
+    categorie = [(nome, [voce(r) for r in righe]) for nome, righe in per_categoria("Scorte", TESTE_SCORTE)]
+    gruppi = [dict(nome=nome, voci=[x for x in voci if x["quanto"] != "0"]) for nome, voci in categorie]
+    catalogo = alieni()
+    if catalogo:
+        if not any(g["nome"] == ALIENI for g in gruppi):
+            gruppi.append(dict(nome=ALIENI, voci=[]))
+        next(g for g in gruppi if g["nome"] == ALIENI)["catalogo"] = catalogo
+    carenze = re.search(r"(?m)^\*\*(Shortages[^*\n]*)\*\* · (.+)$", sezione(leggi("allineamenti/scorte.md"), "Scorte"))
+    return dict(gruppi=[g for g in gruppi if g["voci"] or g.get("catalogo")], finite=[x for _, voci in categorie for x in voci if x["quanto"] == "0"],
                 carenze=dict(titolo=pulito(carenze.group(1)), testo=pulito(carenze.group(2))) if carenze else None,
-                rese=[dict(lavoro=pulito(r["Lavoro"]), resa=pulito(r["Resa"]), fonte=senza(r["Fonte"])) for r in prima("Rese per turno", TESTE_RESE)])
+                rese=[dict(nome=nome, voci=[dict(lavoro=pulito(r["Lavoro"]), resa=pulito(r["Resa"]), fonte=senza(r["Fonte"])) for r in righe])
+                      for nome, righe in per_categoria("Rese per turno", TESTE_RESE) if righe])
+
+
+def tutte_le_scorte(s):
+    """Le voci delle scorte in fila, comprese quelle finite."""
+    return [x for g in s["gruppi"] for x in g["voci"]] + s["finite"]
 
 
 def dati():
@@ -345,64 +338,57 @@ def dati():
     eventi = [json.loads(r) for r in leggi("allineamenti/aron.jsonl").splitlines() if r.strip()]
     lavori, coda = progetti()
     recenti = passati[-(6 - max(len(prossimi), 1)):]
-    richieste = {}  # turno -> personaggio -> la riga in italiano dell'ordine che aveva
+    richieste = {}  # turno -> personaggio -> la riga breve dell'ordine che aveva
     for f in turni_in("piani", "json")[-8:]:
         p = json.loads(leggi(f"piani/{f}.json"))
         for i, x in enumerate(p.get("destinazioni", [])):
             richieste[x] = {n: v[i] for n, v in p.get("in_breve", {}).items() if i < len(v) and v[i]}
     return dict(turno=t, piano=piano, richieste=richieste, prossimi=prossimi, passati=recenti, esiti={x: esiti(x) for x in recenti}, lettura=lettura,
                 progetti=lavori, coda=coda, aspettano=aspettano(), ratiba=ratiba(), attese=attese(), scorte=scorte(t),
-                beni=m.ricostruisci(elenco, eventi), oggi=m.oggi(eventi[-1]["turno"]))
+                beni=m.ricostruisci(elenco, eventi), oggi=m.oggi(eventi[-1]["turno"]), nomi=m.nomi(RADICE))
 
 
 # --- i dati della pagina ---
 
 def ordine(d, n, i):
-    """L'ordine di un personaggio per la casella i: la riga in italiano e il testo inglese."""
+    """L'ordine di un personaggio per la casella i: la riga breve e il testo che va sul sito."""
     testi, brevi = d["piano"]["testi"].get(n) or [], d["piano"].get("in_breve", {}).get(n) or []
     return (brevi[i] if i < len(brevi) else "") or "", testi[i] if i < len(testi) else None
 
 
 def esito(r, richiesta=""):
     """Una riga d'esito: che cosa si era chiesto, com'è andata, il numero, e per ciò che non è riuscito la frase da sapere."""
-    c, parola = ESITI.get(r["Segno"].strip(), ("parte", "da leggere"))
+    c = ESITI.get(r["Segno"].strip(), ("parte",))[0]
     racconto = pulito(r.get("Che cosa è successo", ""))
     forte = re.findall(r"\*\*(.+?)\*\*", racconto)
     if not forte and c != "ok":  # senza grassetto, la prima frase che dice che cosa manca o non è andato
         forte = [x.strip(" .;:") for x in re.split(r"(?<=[.;:])\s+", piano_testo(racconto))
-                 if re.search(r"\b(non|manca|mancano|resta|restano|ancora|senza|troppo|invece)\b", x, re.I)][:1]
+                 if re.search(r"\b(not|no|never|missing|left|remains?|still|yet|without|too|instead|only|fail\w*)\b|n't\b", x, re.I)][:1]
         forte = [x[:1].upper() + x[1:] for x in forte]
     chiesto = piano_testo(r.get("Ordine", ""))
-    return dict(chi=r["Chi"], segno=c, parola=parola, chiesto=chiesto, richiesta=richiesta or chiesto, numeri=piano_testo(r.get("Numeri", "")).strip("— "),
+    return dict(chi=r["Chi"], segno=c, chiesto=chiesto, richiesta=richiesta or chiesto, numeri=piano_testo(r.get("Numeri", "")).strip("— "),
                 racconto=racconto, nota="" if c == "ok" else " ".join(forte) if forte else in_breve(piano_testo(racconto), 160))
 
 
-def dove_nomina(turno, testo, mese=None):
-    """Dove un testo nomina un turno («Pre-dawn del 1»), o -1. «Pre-dawn del 10» non è il giorno 1; e se dopo il giorno
-    il testo scrive un mese, dev'essere `mese`: «Pre-dawn del 29 gennaio» non è quello del 29 dicembre."""
-    for mm in re.finditer(re.escape(turno) + r"(?!\d)°?(?:\s+(" + "|".join(MESI) + r")\b)?", testo, re.I):
-        if not mese or not mm.group(1) or mm.group(1).lower() == mese:
-            return mm.start()
-    return -1
+def dove_nomina(turno, testo):
+    """Dove un testo nomina quel turno («Pre-dawn of Dec 30»), o -1."""
+    return next((mm.start() for mm in spunte.NOMINATO.finditer(testo) if mm.group(0) == spunte.nome_turno(turno)), -1)
 
 
 def momento(testo, fatto, prossimo):
-    """Il turno a cui le parole legano un passo, e come è scritto: quando è stato fatto, oppure il primo turno previsto da adesso in poi."""
+    """Il turno a cui le parole legano un passo, e come è scritto: quando è stato fatto, oppure il primo turno previsto da
+    adesso in poi. L'anno non è scritto: vale il più vicino a oggi."""
     base, visti = quando(prossimo).replace(tzinfo=None), []
-    for mm in re.finditer(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del (\d{1,2})\b°?(?:\s+((?i:" + "|".join(MESI) + r"))\b)?", testo):
+    for mm in spunte.NOMINATO.finditer(testo):
         giorni = []
-        # se il mese è scritto vale quello, nell'anno più vicino; se non è scritto vale il giorno più vicino a oggi
-        scritto = MESI.index(mm.group(3).lower()) if mm.group(3) else None
-        for mesi in ((-1, 0, 1) if scritto is None else (-12, 0, 12)):
-            anno, mese = divmod(base.year * 12 + (base.month - 1 if scritto is None else scritto) + mesi, 12)
+        for anno in (base.year - 1, base.year, base.year + 1):
             try:
-                giorni.append(datetime(anno, mese + 1, int(mm.group(2))))
-            except ValueError:
+                giorni.append(datetime(anno, spunte.MESI.index(mm.group(2)) + 1, int(mm.group(3))))
+            except ValueError:  # un giorno che in quel mese non c'è: non è un turno
                 pass
-        if not giorni:  # un giorno che in quel mese non c'è: non è un turno
-            continue
-        vicino = min(giorni, key=lambda x: abs(x - base))
-        visti.append((f"{vicino:%Y-%m-%d}_" + next(k for k, v in FASI.items() if v == mm.group(1)), mm.group(0)))
+        if giorni:
+            vicino = min(giorni, key=lambda x: abs(x - base))
+            visti.append((f"{vicino:%Y-%m-%d}_" + next(k for k, v in FASI.items() if v == mm.group(1)), mm.group(0)))
     if fatto:  # un passo fatto è stato fatto in un turno già girato: un turno futuro nominato dopo è un'altra cosa
         return next((x for x in visti if x[0] < prossimo), ("", ""))
     return min((x for x in visti if x[0] >= prossimo), default=("", ""))
@@ -411,31 +397,36 @@ def momento(testo, fatto, prossimo):
 def passo(x, prossimo):
     """Un gradino della scala: nome, segno, il turno (quando si sa) e in una riga che cosa si fa o si è fatto."""
     testo, (turno, q) = pulito(x["testo"]), momento(x["testo"], x["segno"] == "fatto", prossimo)
-    riga = piano = piano_testo(testo)  # senza grassetto: «**Morning del 29: prima carica**» e «**Morning del 29** Fabbro fonde» si leggono come gli altri
+    riga = piano = piano_testo(testo)  # senza grassetto: «**Morning of Dec 29: first charge**» e «**Morning of Dec 29** Fabbro smelts» si leggono come gli altri
     da = re.search(rf"(?:^|[.;]\s+){re.escape(q)}(?!\d)(?:[^:.;]{{0,30}}:)?\s*", piano) if q else None
     if da and (da.start() == 0 or x["segno"] != "fatto"):
         riga = piano[da.end():]  # la frase comincia col nome del turno, con o senza i due punti
     elif q and x["segno"] != "fatto":  # il turno è nominato dentro una frase: vale quella frase
-        k = max(dove_nomina(q, piano), 0)
+        k = max(piano.find(q), 0)
         inizio = max(piano.rfind(". ", 0, k), piano.rfind("; ", 0, k))
         riga = piano[inizio + 2 if inizio >= 0 else 0:]
-    return dict(nome=pulito(x["nome"]), segno=x["segno"], turno=turno, quando=q, corto=in_breve(riga[:1].upper() + riga[1:], 130), testo=testo)
+    return dict(nome=pulito(x["nome"]), segno=x["segno"], turno=turno, corto=in_breve(riga[:1].upper() + riga[1:], 130), testo=testo)
 
 
 def macchine(d, casi):
-    """Le macchine che il narratore deve continuare a nominare: viva, in scadenza, scaduta, fuori dalle mura, non trovata."""
+    """Le macchine che il narratore deve continuare a nominare: viva, in scadenza, scaduta, fuori dalle mura, non trovata.
+    Il gruppo è la categoria sulla pagina e viene da allineamenti/nomi.csv, come l'ordine delle categorie; `vista` è l'ultima volta che il narratore l'ha nominata."""
     oggi, per_ratiba, voci = d["oggi"], {c["chiave"]: c["tipo"] for c in casi if c["chiave"]}, []
     for k, b in m.seguite(d["beni"]).items():
         scade = m.scadenza(b)
         giorni = (scade - oggi).days if scade else None
         if b["assenza"]:
-            stato, dettaglio = "assente", f"Aron non la trova: {turno_in_parole(b['assenza'])}"
+            stato, dettaglio = "assente", f"Aron can't find it: {spunte.nome_turno(b['assenza'])}"
         elif m.viva(b, oggi):
-            stato, dettaglio = ("domani", "scade domani") if giorni == 1 else ("viva", f"ancora {giorni} giorni")
+            stato, dettaglio = ("domani", "expires tomorrow") if giorni == 1 else ("viva", f"{giorni} days left")
         else:
             stato = "fuori" if b["accesso"] in m.FUORI else "scaduta"
-            dettaglio = "ultima menzione ignota" if giorni is None else "scaduta oggi" if giorni == 0 else "scaduta da ieri" if giorni == -1 else f"scaduta da {-giorni} giorni"
-        voci.append(dict(nome=b["bene"], zona=b["settore"], stato=stato, dettaglio=dettaglio, ratiba=per_ratiba.get(k, "") if b["assenza"] else ""))
+            dettaglio = "never named" if giorni is None else "expired today" if giorni == 0 else "expired yesterday" if giorni == -1 else f"expired {-giorni} days ago"
+        ultima = b["menzione"]
+        voci.append(dict(nome=b["bene"], gruppo=d["nomi"].get(k, {}).get("gruppo") or "Other", stato=stato, dettaglio=dettaglio,
+                         vista="" if ultima == "?" else spunte.nome_turno(ultima) if len(ultima) > 10 else f"{spunte.MESI[int(ultima[5:7]) - 1]} {int(ultima[8:10])}", ratiba=per_ratiba.get(k, "") if b["assenza"] else ""))
+    ordine_ = list(dict.fromkeys(r["gruppo"] for r in d["nomi"].values()))
+    voci.sort(key=lambda v: ordine_.index(v["gruppo"]) if v["gruppo"] in ordine_ else len(ordine_))
     return dict(vive=sum(v["stato"] in ("viva", "domani") for v in voci), tutte=len(voci), voci=voci)
 
 
@@ -443,40 +434,35 @@ def foglio(d):
     """Tutto ciò che la pagina mostra, in parole semplici: è il contenuto di docs/dati.json."""
     t = d["turno"]
     prossimo = d["prossimi"][0][1] if d["prossimi"] else (quando(t) + timedelta(hours=4)).strftime("%Y-%m-%d_%H")
-    giorno = lambda x: f"{int(x[8:10])} {MESI[int(x[5:7]) - 1]}"
     persone = []
     for n in ORDINE:
-        ordini = [dict(turno=x, it=it, en=en) for x, (it, en) in ((x, ordine(d, n, i)) for i, x in d["prossimi"]) if en]
+        ordini = [dict(turno=x, breve=breve, testo=testo) for x, (breve, testo) in ((x, ordine(d, n, i)) for i, x in d["prossimi"]) if testo]
         persone.append(dict(nome=n, salute=(d["lettura"].get(n) or {}).get("salute") or "", ordini=ordini))
-    turni = [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=False, esiti=[esito(r, d["richieste"].get(x, {}).get(r["Chi"], "")) for r in d["esiti"][x]]) for x in d["passati"]]
-    turni += [dict(id=x, nome=fase(x), ora=int(x[-2:]), giorno=giorno(x), arriva=True, esiti=[]) for _, x in d["prossimi"]]
+    turni = [dict(id=x, nome=fase(x), arriva=False, esiti=[esito(r, d["richieste"].get(x, {}).get(r["Chi"], "")) for r in d["esiti"][x]]) for x in d["passati"]]
+    turni += [dict(id=x, nome=fase(x), arriva=True, esiti=[]) for _, x in d["prossimi"]]
     # le attese: che cosa è successo finora e che cosa ci si aspetta dal turno che arriva
-    etichetta, aspettative = f"{fase(prossimo)} del {int(prossimo[8:10])}", []
+    aspettative, dal_turno = [], lambda t_, testo, i: re.sub(rf"^{re.escape(spunte.nome_turno(t_))}[^:.;]{{0,30}}:\s*", "", testo[i:]) if i >= 0 else testo
     for a in d["attese"]:
         testo = pulito(a["testo"])
-        i = dove_nomina(etichetta, testo, MESI[int(prossimo[5:7]) - 1])
-        ora = re.sub(rf"^{etichetta}[^:.;]{{0,30}}:\s*", "", testo[i:]) if i >= 0 else testo
-        if i < 0:  # non parla del turno che arriva: va in calendario, riassunta da ciò che dice per la fase in cui scade
-            sua = f"{fase(a['turno'])} del {int(a['turno'][8:10])}"
-            k = dove_nomina(sua, testo, MESI[int(a["turno"][5:7]) - 1])
-            ora = re.sub(rf"^{sua}[^:.;]{{0,30}}:\s*", "", testo[k:]) if k >= 0 else testo
-        aspettative.append(dict(titolo=pulito(a["titolo"]), chi=pulito(a["chi"]), origine=pulito(a["origine"]), turno=a["turno"],
-                                entro=f"Entro {con_articolo(a['turno'])} del {giorno(a['turno'])}", prossimo=i >= 0,
+        i = dove_nomina(prossimo, testo)
+        # se non parla del turno che arriva va in calendario, riassunta da ciò che dice per la fase in cui scade
+        ora = dal_turno(prossimo, testo, i) if i >= 0 else dal_turno(a["turno"], testo, dove_nomina(a["turno"], testo))
+        aspettative.append(dict(titolo=pulito(a["titolo"]), chi=pulito(a["chi"]), origine=pulito(a["origine"]), turno=a["turno"], prossimo=i >= 0,
                                 corto=in_breve(piano_testo(ora[:1].upper() + ora[1:]), 150), ora=ora[:1].upper() + ora[1:],
                                 finora=testo[:i].strip() if i > 0 else ""))
     casi = d["ratiba"]
     messaggi = [messaggio(c["testo"]) for c in casi if c["tipo"] == "da mandare" and c["testo"]]
-    domande = [re.sub(r"^Messaggio a Ratiba:\s*|\s*Testo pronto in (\[[^\]]+\]\([^)]*\)|[^.]*)\.", "", x) for x in d["aspettano"][0]]
+    domande = [re.sub(r"^Message to Ratiba:\s*|\s*Text ready in (\[[^\]]+\]\([^)]*\)|[^.]*)\.", "", x) for x in d["aspettano"][0]]
     scala = [dict(titolo=pulito(p["titolo"]), tipo=p["tipo"], obiettivo=pulito(p["obiettivo"]), nota=pulito(p["pausa"] or p["nota"]),
                   pezzi=[passo(x, prossimo) for x in p["pezzi"]]) for p in d["progetti"]]
     return dict(
-        turno=dict(id=t, nome=fase(t), con_articolo=con_articolo(t)),
+        forma=FORMA, turno=dict(id=t, nome=fase(t)),
         prossimo=dict(id=prossimo, nome=fase(prossimo), quando=quando(prossimo).isoformat(),
                       giro=(quando(t) + timedelta(hours=4, minutes=35)).isoformat()),
         persone=persone, turni=turni, attese=aspettative,
         # una domanda su Ratiba senza un messaggio pronto resta fra le cose che aspettano Davide, in cima
         tocca=[pulito(x) for x in d["aspettano"][1]] + ([] if messaggi else [pulito(x) for x in d["aspettano"][0]]),
-        scala=scala, coda=[dict(titolo=pulito(x["titolo"]), testo=pulito(x["testo"])) for x in d["coda"]],
+        scala=scala, coda=[dict(titolo=pulito(x["titolo"]), testo=pulito(x["testo"]), tipo=x["tipo"]) for x in d["coda"]],
         scorte=d["scorte"], macchine=macchine(d, casi),
         ratiba=dict(domande=[pulito(x[:1].upper() + x[1:]) for x in domande] if messaggi else [], messaggi=messaggi,
                     **{chiave: [pulito(c["nome"]) for c in casi if c["tipo"] == tipo]
@@ -485,7 +471,7 @@ def foglio(d):
 
 def controlla(f, del_piano=None):
     """Che cosa non va nei dati, in parole. Lista vuota: la pagina li può mostrare. Col piano da cui vengono gli
-    ordini si guarda anche che siano stati riletti dal server e che ognuno abbia la sua riga in italiano, scritta
+    ordini si guarda anche che siano stati riletti dal server e che ognuno abbia la sua riga breve, scritta
     per quel testo."""
     guasti = []
     viene = (datetime.strptime(f["turno"]["id"], "%Y-%m-%d_%H") + timedelta(hours=4)).strftime("%Y-%m-%d_%H") if TURNO.fullmatch(f["turno"]["id"]) else ""
@@ -497,7 +483,7 @@ def controlla(f, del_piano=None):
         except ValueError as errore:  # il piano non ha turni dopo quello risolto, o è di un turno che deve ancora venire
             aperte, righe = [f"il piano {del_piano.get('turno')} non copre il turno che arriva ({errore})"], []
         guasti += [f"ordini non ancora riletti dal server · {x}" for x in aperte[:3]]
-        guasti += [f"righe in italiano degli ordini · {x}" for x in righe[:3]]
+        guasti += [f"righe brevi degli ordini · {x}" for x in righe[:3]]
     if EMAIL.search(json.dumps(f, ensure_ascii=False)):
         guasti.append(f"nei dati c'è un indirizzo email, e la pagina è pubblica: nei messaggi va scritto {SEGNAPOSTO}")
     if [p["nome"] for p in f["persone"]] != ORDINE:
@@ -511,7 +497,7 @@ def controlla(f, del_piano=None):
         chi = [r["chi"] for r in x["esiti"]]
         if not x["arriva"] and sorted(chi) != sorted(ORDINE):
             guasti.append(f"{x['id']}: gli esiti sono {len(chi)}, non quelli degli undici" + (": manca " + ", ".join(n for n in ORDINE if n not in chi) if set(ORDINE) - set(chi) else ""))
-    senza = [p["nome"] for p in f["persone"] if not any(o["turno"] == f["prossimo"]["id"] and o["en"] for o in p["ordini"])]
+    senza = [p["nome"] for p in f["persone"] if not any(o["turno"] == f["prossimo"]["id"] and o["testo"] for o in p["ordini"])]
     if senza:
         guasti.append(f"manca l'ordine per {f['prossimo']['id']}: " + ", ".join(senza))
     guasti += [f"{p['nome']}: salute non letta" for p in f["persone"] if not p["salute"].strip()]
@@ -525,8 +511,42 @@ def controlla(f, del_piano=None):
     guasti += [f"esito di {r['chi']}, {x['id']}: segno «{r['segno']}»" for x in f["turni"] for r in x["esiti"] if r["segno"] not in ("ok", "parte", "no")]
     guasti += [f"scala, «{o['titolo']}», passo «{x['nome']}»: segno «{x['segno']}»" for o in f["scala"] for x in o["pezzi"] if x["segno"] not in SEGNI.values()]
     guasti += [f"scala, «{o['titolo']}»: tipo «{o['tipo']}»" for o in f["scala"] if o["tipo"] not in ("attivo", "fermo", "finito")]
+    guasti += [f"coda, «{x['titolo']}»: tipo «{x['tipo']}»" for x in f["coda"] if x["tipo"] not in CODE.values()]
     guasti += [f"macchina «{v['nome']}»: stato «{v['stato']}»" for v in f["macchine"]["voci"] if v["stato"] not in ("viva", "domani", "scaduta", "fuori", "assente")]
     return guasti
+
+
+# Da dove viene ogni parte della pagina: per dire a chi fa il giro dove correggere.
+FONTI = {"persone": "piani, righe brevi", "turni": "registri, tabella degli esiti (o righe brevi del piano)", "attese": "attese.md", "tocca": "attese.md, «In attesa di Davide»",
+         "scala": "allineamenti/progetti.md", "coda": "allineamenti/progetti.md", "scorte": "allineamenti/scorte.md", "macchine": "allineamenti/beni.csv e nomi.csv",
+         "ratiba": "allineamenti/segnalazioni.md"}
+SEGNI_DEI_DATI = ("id", "segno", "tipo", "stato", "turno")  # parole che legge il programma, non Davide
+
+
+def lingua(f):
+    """I testi della pagina rimasti in italiano, o che nominano un turno in una forma che nessun programma riconosce:
+    [dove, che cosa]. La pagina è in inglese (Davide, 29 dicembre 2026) e si corregge il file da cui viene il testo."""
+    guai = []
+
+    def guarda(parte, x, chiave=""):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k not in SEGNI_DEI_DATI and (parte, k) not in (("macchine", "ratiba"), ("persone", "testo")):  # il testo che va sul sito lo guarda check.py
+                    guarda(parte, v, k)
+        elif isinstance(x, list):
+            for v in x:
+                guarda(parte, v, chiave)
+        elif isinstance(x, str) and x:
+            parola, storto = spunte.in_italiano(x), spunte.STORTO.search(x)
+            if parola:
+                guai.append(f"{FONTI[parte]}: la pagina è in inglese, e qui c'è «{parola}»: «{x[:90]}»")
+            elif storto:
+                guai.append(f"{FONTI[parte]}: «{storto.group(0)}» non si riconosce. Un turno si scrive «{spunte.nome_turno(f['turno']['id'])}»: «{x[:90]}»")
+
+    for parte in FONTI:
+        guarda(parte, f[parte])
+    guai = list(dict.fromkeys(guai))
+    return guai[:8] + ([f"altri {len(guai) - 8} testi della pagina da correggere allo stesso modo"] if len(guai) > 8 else [])
 
 
 def incoerenze(d):
@@ -534,7 +554,7 @@ def incoerenze(d):
     «In attesa di Davide» dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare.
     Senza questo controllo «Tocca a te» continuerebbe a chiedere un invio già fatto."""
     pronti = [c for c in d["ratiba"] if c["tipo"] == "da mandare" and c["testo"]]
-    promessi = [x for x in d["aspettano"][0] if "Testo pronto" in x]
+    promessi = [x for x in d["aspettano"][0] if "Text ready" in x]
     if promessi and not pronti:
         return ["attese.md, «In attesa di Davide», dice che c'è un testo pronto per Ratiba, ma in segnalazioni.md nessun caso è da mandare: "
                 "togliere la voce dalle attese, oppure rimettere a posto lo stato del caso"]
@@ -609,34 +629,41 @@ def righe_attese_tutte(testo):
 
 # --- le quantità stanno nelle scorte: nei progetti non si ripetono (Davide, 29 dicembre 2026) ---
 
-PAROLE_NUMERO = "due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti".split()
-MISURE = "mm cm m km metri metro chilometri chilometro gradi grado ampere amperes volt litri litro ore ora minuti minuto turni turno giorni giorno passi passo volte volta".split()
-# parole che contano una scorta, qualunque cosa sia: «6 vasi», «2 carichi», «19 libbre»
-UNITA = "vasi vaso giare giara libbre libbra once oncia carichi carico sacchi sacco lingotti lingotto matasse matassa braccia bende fasci pani".split()
-# parole che la contano solo se dopo viene una voce: «19 metri di linea», «24 barre di acciaio»; «due barre di rinforzo» no
-UNITA_DI = "metri metro giorni barre barra contenitori recipienti casse".split()
-# dopo un numero da solo, nello stato di un pezzo che porta il nome di una scorta: «64 validi», «36 nella cassa»
-DOPO = ("già gia nel nella nello nei nelle sul sulla sullo sui sulle al alla allo ai alle in per ancora da validi valide caricati caricate "
-        "fatti fatte pronti pronte finiti finite cotti cotte crudi crude buoni buone nuovi nuove restano rimasti rimaste").split()
-GENERICHE = {"pezzi", "parti", "resti", "materiali", "attrezzi"}  # prime parole di una voce che non dicono che cos'è
+PAROLE_NUMERO = "two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
+MISURE = ("mm cm m km meters meter kilometers kilometer degrees degree amperes ampere amps volts volt liters liter hours hour minutes minute "
+          "turns turn days day steps step times tests starts stops").split()
+# parole che contano una scorta, qualunque cosa sia: «6 jars», «2 loads», «19 lb»
+UNITA = "jars jar loads load lb pounds pound oz ounces ounce sacks sack ingots ingot skeins skein bundles bundle bricks brick bandages".split()
+# parole che la contano solo se dopo viene una voce: «19 meters of line», «24 bars of steel»; «two bars» da solo no
+UNITA_DI = "meters meter m bars bar containers container vessels vessel crates crate rolls roll baskets basket batches batch spools spool".split()
+# dopo un numero da solo, nello stato di un pezzo che porta il nome di una scorta: «64 valid», «36 in the crate»
+DOPO = ("already in on at from inside still valid loaded made ready finished done fired raw good new left more remain remained stay counted stored").split()
+GENERICHE = {"parts", "pieces", "supplies", "materials", "tools"}  # nomi di una voce che non dicono che cos'è
 NUMERO = (r"(?<![\w.,#/-])(?:\d+(?:[.,]\d+)?(?:\s?-\s?\d+(?:[.,]\d+)?)?|(?:" + "|".join(PAROLE_NUMERO) + r"))(?![\w°ª%]|[.,]\d)")
-BISOGNO = re.compile(r"\b(?:serv\w+|occorr\w+|vogliono|vuole|bast\w+)\s+(?:(?:circa|almeno|altri|altre|ancora|solo|in tutto)\s+)*$", re.I)
-PRIMA_PAROLA = re.compile(r"[A-Za-zÀ-ÿ]+")
-# com'è fatta una cosa o quanto tiene, non quante ce ne sono: «un sacco da 25 libbre», «il forno ha una capacità di 40 mattoni»
-COM_E_FATTA = re.compile(r"\b(?:da|per|capacità di|capienza di|portata di)\s+(?:(?:circa|almeno|fino a)\s+)*$", re.I)
-# dopo «a», un numero conta solo se ci si è arrivati: «salite a 18 mattoni», «da 5 a 6 vasi». «Gatling a otto canne» no
-ARRIVA_A = re.compile(r"\b(?:sal\w+|arriv\w+|pass\w+|port\w+|scend\w+|sces\w+|cal\w+|cresc\w+|aument\w+|ridott\w+|siamo|sono|è|era|erano|da\s+\S+)\s+a\s+$", re.I)
+CIRCA = r"(?:(?:about|around|at least|another|more than|up to|only|all|some|the)\s+)*$"
+BISOGNO = re.compile(r"\b(?:needs?|needed|needing|requires?|required|takes?|wants?|calls? for|enough for|must have)\s+" + CIRCA, re.I)
+# com'è fatta una cosa o quanto tiene, non quante ce ne sono: «a kiln for 40 bricks», «it holds 40 bricks», «a capacity of 40 bricks»
+COM_E_FATTA = re.compile(r"\b(?:for|holds?|fits?|capacity of|room for)\s+" + CIRCA, re.I)
+IN_MEZZO = r"(?:(?!(?:and|or|of|for|in|on|at|with|from|to|the|by|as|is|are)\b)[\w.-]+\s+){0,2}?"  # «18 good fired bricks»
+
+
+def testa(nome, prima=False):
+    """La parola che dice che cos'è una cosa: «Loaded copper primers» → primers, «Jars with lids» → jars. In inglese è
+    l'ultima, prima di ciò che la precisa. Con `prima`, la prima parola del nome: «Crates all alike» → crates."""
+    parole = re.findall(r"[A-Za-z][A-Za-z-]*", re.split(r",|\(|\b(?:with|for|in|of|from|on)\b", piano_testo(nome))[0])
+    return (parole[0 if prima else -1].lower() if parole else "")
 
 
 def nomi_scorte(testo=None):
-    """La prima parola di ogni voce della tabella «Scorte», com'è scritta lì: mattoni, canne, soda. Accanto, le voci
-    che cominciano così."""
+    """La parola che dice che cos'è ogni voce delle «Scorte»: firebricks, barrels, soda. Accanto, le voci che si chiamano
+    così. Una voce che finisce con una parola che si conta si trova anche da lì: «firebricks» anche come «bricks»."""
     nomi = {}
     for tab in tabelle(sezione(leggi("allineamenti/scorte.md") if testo is None else testo, "Scorte")):
         for r in tab:
-            prima = PRIMA_PAROLA.match(piano_testo(r.get("Voce", "")))
-            if prima and prima.group(0).lower() not in GENERICHE:
-                nomi.setdefault(prima.group(0).lower(), []).append(piano_testo(r["Voce"]))
+            voce = piano_testo(r.get("Voce", ""))
+            nome = testa(re.split(r"\band\b", voce)[0])
+            for n in ({nome} | {u for u in UNITA if nome.endswith(u)}) - GENERICHE - {""}:
+                nomi.setdefault(n, []).append(voce)
     return nomi
 
 
@@ -647,34 +674,36 @@ def nudo(testo):
     s = re.sub(r"`[^`]*`", " ", s)
     s = re.sub(r'[📜📝🗣]\s*"[^"]*"', " § ", s)
     s = re.sub(r"\b\d{1,2}:\d\d\b", " § ", s).replace("**", "")
-    s = re.sub(r"\b\d{1,2}°?\s+(?:" + "|".join(MESI) + r")(?:\s+\d{4})?\b", " § ", s, flags=re.I)
-    s = re.sub(r"\b(?:del|dell'|al|all'|dal|dall'|il|l')\s?\d{1,2}°?(?![\w,.]\d|\d)", " § ", s, flags=re.I)
+    s = re.sub(r"\b(?:" + "|".join(spunte.MESI) + r")[a-z]*\.? \d{1,2}\b(?:, \d{4}\b)?", " § ", s)
     return re.sub(r"\s+", " ", s)
 
 
 def quantita(testo, nomi, del_nome=False):
-    """Le quantità di scorta scritte in un testo: [(frase, voci a cui può riferirsi)]. Una quantità è un numero
-    davanti al nome di una voce («18 mattoni»), davanti a una parola che conta le scorte («6 vasi di soda»,
-    «2 carichi»), o davanti a una misura di una voce («19 metri di linea», «24 barre di acciaio»). `del_nome`: il testo è lo stato di un
-    pezzo che porta il nome di una voce, e lì lo è anche un numero da solo («64 validi», «36 nella cassa»).
-    Non lo sono le misure, le date, le ore, quanto ne serve («servono 40 mattoni»), com'è fatta una cosa o quanto
-    tiene («un sacco da 25 libbre», «a otto canne», «una capacità di 40 mattoni») e in quanti si lavora («in due»).
+    """Le quantità di scorta scritte in un testo: [(frase, voci a cui può riferirsi)]. Una quantità è un numero davanti al
+    nome di una voce che si conta («18 fired bricks», «two barrels»), davanti a una parola che conta le scorte («6 jars of
+    soda», «2 loads»), o davanti a una misura di una voce («19 meters of line»). `del_nome`: il testo è lo stato di un pezzo
+    che porta il nome di una voce, e lì lo è anche un numero da solo («64 valid», «36 in the crate»).
+    Non lo sono le misure, le date, le ore, quanto ne serve («it needs 40 bricks»), com'è fatta una cosa o quanto tiene
+    («a 25 lb sack», «a kiln for 40 bricks»), il nome di una cosa («motor 8») e in quanti si lavora («in two»).
     È un aiuto a chi scrive, non lo sostituisce: una frase girata in un altro modo può passare."""
     s, trovate = nudo(testo), []
-    teste = "|".join(map(re.escape, sorted(nomi, key=len, reverse=True))) or r"(?!)"
-    di = rf"(?:\s+(?:\S+\s+){{0,2}}?d(?:i\s+|')(?P<v>{teste})\b)"
-    modelli = [rf"(?P<n>{NUMERO})\s+(?:{'|'.join(UNITA)})\b{di}?", rf"(?P<n>{NUMERO})\s+(?:{'|'.join(UNITA_DI)}){di}", rf"(?P<n>{NUMERO})\s+(?P<v>{teste})\b"]
+    scelta = lambda parole: "|".join(map(re.escape, sorted(parole, key=len, reverse=True))) or r"(?!)"
+    teste, contate = scelta(nomi), scelta(n for n in nomi if n.endswith("s"))  # «two steel sheets» non conta l'acciaio: si contano i plurali
+    di = rf"(?:\s+of\s+(?:\S+\s+){{0,2}}?(?P<v>{teste})\b)"
+    misure = rf"(?!\s+(?:{'|'.join(MISURE)})\b)"
+    modelli = [rf"(?P<n>{NUMERO})\s+(?:{'|'.join(UNITA)})\b{di}?", rf"(?P<n>{NUMERO})\s+(?:{'|'.join(UNITA_DI)}){di}", rf"(?P<n>{NUMERO}){misure}\s+{IN_MEZZO}(?P<v>{contate})\b"]
     if del_nome:
-        modelli.append(rf"(?P<n>{NUMERO})(?!\s+(?:{'|'.join(MISURE)})\b)(?=\s*(?:[,.;:)]|$)|\s+(?:{'|'.join(DOPO)})\b|\s+(?:nell'|sull'|all'))(?P<v>)")
+        modelli.append(rf"(?P<n>{NUMERO}){misure}(?=\s*(?:[,.;:)]|$)|\s+(?:{'|'.join(DOPO)})\b)(?P<v>)")
+    singolari = scelta({n[:-1] for n in nomi if n.endswith("s")} | set(nomi))
     for k, modello in enumerate(modelli):
         for mm in re.finditer(modello, s, re.I):
             prima = s[:mm.start()]
-            if BISOGNO.search(prima) or COM_E_FATTA.search(prima) or (re.search(r"\ba\s+$", prima, re.I) and not ARRIVA_A.search(prima)):
+            if BISOGNO.search(prima) or COM_E_FATTA.search(prima):
                 continue  # quanto ne serve, o com'è fatta una cosa: non è quanto ce n'è
-            if k == 3 and mm.group("n").isalpha() and re.search(r"\b(?:in|tutti e|tutte e)\s+$", prima, re.I):
-                continue  # «lavorano in due»: sono le persone, non le scorte
-            if k == 3 and re.search(r"\b[a-zà-ÿ]{4,}[eoia]\s+$", prima, re.I) and re.search(rf"\b(?:{teste})\s+$", re.sub(r"[eo](\s+)$", r"i\1", prima), re.I):
-                continue  # «motore 8»: è il nome di una cosa, non quante ce ne sono
+            if k == 0 and re.search(r"\b(?:a|an|the|each)\s+(?:[a-z]+\s+)?$", prima, re.I) and re.match(r"\S+\s+(?:lb|pound|oz|ounce|load|brick)\s+(?!of\b)[a-z]", s[mm.start():], re.I):
+                continue  # «a 25 lb sack»: è com'è fatto il sacco
+            if k == 3 and (re.search(r"\b(?:in|all|of)\s+$", prima, re.I) or re.search(rf"\b(?:{singolari})\s+$", prima, re.I)):
+                continue  # «they work in two»: sono le persone; «motor 8»: è il nome di una cosa
             frase = mm.group(0) if k < 3 else " ".join(re.match(r"[^.;:,()§]*", s[mm.start():]).group(0).split()[:5])
             trovate.append((mm.start(), -len(mm.group(0)), frase.strip(), nomi.get((mm.group("v") or "").lower(), [])))
     fuori, fine = [], -1
@@ -691,7 +720,7 @@ def quantita_nei_progetti(testo=None, nomi=None):
     quanto ne serve."""
     testo = leggi("allineamenti/progetti.md") if testo is None else testo
     nomi = nomi_scorte() if nomi is None else nomi
-    porta_il_nome = lambda x: bool((p := PRIMA_PAROLA.match(piano_testo(x))) and p.group(0).lower() in nomi)
+    porta_il_nome = lambda x: bool({testa(x), testa(x, prima=True)} & set(nomi))
     fuori, progetto, teste = [], "", None
     for r in testo.splitlines():
         titolo = re.match(r"^##\s+(?:\d+\.\s+)?(.+)$", r)
@@ -720,25 +749,36 @@ def quantita_nei_progetti(testo=None, nomi=None):
 
 
 def forma_scorte(t):
-    """Le scorte come arrivano sulla pagina: le due tabelle ci sono, ogni voce una volta sola e col suo «Quanto».
-    Dopo un Pre-dawn le carenze sono quelle del rapporto di Kacia di quella notte. Le righe che il lettore non
-    riesce a leggere le dice `righe_non_lette`."""
-    guai, lette, viste = [], scorte(t), set()
-    for titolo, teste, righe in (("Scorte", TESTE_SCORTE, lette["voci"]), ("Rese per turno", TESTE_RESE, lette["rese"])):
-        if not righe:
-            guai.append(f"allineamenti/scorte.md: la tabella di «{titolo}» non si legge, e sulla pagina sparirebbe. Sotto «## {titolo}» comincia con "
-                        f"«| {' | '.join(teste)} |» e la riga di trattini")
-    for x in lette["voci"]:
+    """Le scorte come arrivano sulla pagina: le due sezioni ci sono, ogni tabella sta sotto la sua categoria e ha le sue
+    colonne, ogni voce c'è una volta sola, col suo «Quanto» corto. Dopo un Pre-dawn le carenze sono quelle del rapporto
+    di Kacia di quella notte. Le righe che il lettore non riesce a leggere le dice `righe_non_lette`."""
+    guai, viste, testo = [], set(), leggi("allineamenti/scorte.md")
+    for titolo, teste in (("Scorte", TESTE_SCORTE), ("Rese per turno", TESTE_RESE)):
+        categorie = per_categoria(titolo, teste)
+        guai += [f"allineamenti/scorte.md, «{titolo}»: una tabella ha le colonne «{' | '.join(t_)}», e la pagina legge «{' | '.join(teste)}»"
+                 for t_, _, _ in tabelle_e_resti(sezione(testo, titolo))[0] if t_ != teste]
+        if not any(righe for _, righe in categorie):
+            guai.append(f"allineamenti/scorte.md: la tabella di «{titolo}» non si legge, e sulla pagina sparirebbe. Sotto «## {titolo}» ogni categoria è un titolo "
+                        f"«### …», poi «| {' | '.join(teste)} |» e la riga di trattini")
+        if categorie and not categorie[0][0]:
+            guai.append(f"allineamenti/scorte.md, «{titolo}»: la prima tabella non ha sopra il titolo della sua categoria, «### …»")
+        nomi = [nome for nome, _ in categorie]
+        guai += [f"allineamenti/scorte.md, «{titolo}»: la categoria «{x}» c'è due volte. Le sue righe stanno in una tabella sola" for x in dict.fromkeys(nomi) if nomi.count(x) > 1]
+        if titolo == "Scorte" and FINITE in nomi:
+            guai.append(f"allineamenti/scorte.md: «{FINITE}» lo fa la pagina, con le voci che hanno «Quanto» a 0. La voce resta nella sua categoria")
+    for x in tutte_le_scorte(scorte(t)):
         if x["voce"] in viste:
             guai.append(f"allineamenti/scorte.md, «{x['voce']}»: c'è due volte. Una scorta ha una riga sola")
         viste.add(x["voce"])
         if not x["quanto"].strip("—- "):
-            guai.append(f"allineamenti/scorte.md, «{x['voce']}»: «Quanto» è vuoto. Si scrive la quantità detta dal racconto o dalla scheda, oppure «ignoto»")
-    if t.endswith("_02") and lette["voci"]:  # il rapporto di Kacia arriva al Pre-dawn: le carenze di ieri non restano sulla pagina come se fossero di oggi
-        notte = f"Pre-dawn del {int(t[8:10])} {MESI[int(t[5:7]) - 1]}"  # giorno e mese: il 29 novembre non è il 29 dicembre
-        if not lette["carenze"] or not re.search(rf"{notte}\b", lette["carenze"]["titolo"], re.I):
-            guai.append("allineamenti/scorte.md: le carenze sono " + (f"«{lette['carenze']['titolo']}»" if lette["carenze"] else "sparite")
-                        + f", ma il rapporto di Kacia è arrivato adesso. La riga si riscrive dal rapporto di stanotte: «**Carenze dette da Kacia al {notte}** · …»; "
+            guai.append(f"allineamenti/scorte.md, «{x['voce']}»: «Quanto» è vuoto. Si scrive la quantità detta dal racconto o dalla scheda, oppure «unknown»; 0 se è finita")
+        elif len(x["quanto"]) > CORTO:
+            guai.append(f"allineamenti/scorte.md, «{x['voce']}»: «Quanto» ha {len(x['quanto'])} caratteri, al massimo {CORTO}. Lì va solo il numero con ciò che si conta; il resto sta in «Dettagli»")
+    if t.endswith("_02") and viste:  # il rapporto di Kacia arriva al Pre-dawn: le carenze di ieri non restano sulla pagina come se fossero di oggi
+        carenze = scorte(t)["carenze"]
+        if not carenze or not spunte.nomina(carenze["titolo"], t):
+            guai.append("allineamenti/scorte.md: le carenze sono " + (f"«{carenze['titolo']}»" if carenze else "sparite")
+                        + f", ma il rapporto di Kacia è arrivato adesso. La riga si riscrive dal rapporto di stanotte: «**Shortages, {spunte.nome_turno(t)}** · …»; "
                         "se il rapporto non c'è stato, lo dice quella riga")
     return guai
 
@@ -755,7 +795,7 @@ def righe_non_lette(t):
 def coerenza(t):
     """Che cosa non sta in piedi nelle pagine scritte a mano, dopo il turno `t`. Lista vuota: il giro si può chiudere.
     Ogni fatto ha un posto solo (operativa/dove.md); qui si guarda ciò che un programma può vedere: le attese hanno
-    una forma sola, corta, che guarda avanti; nessuna è scaduta; attese e progetti sono aggiornati al turno; le
+    una forma sola, corta, che guarda avanti, coi turni nominati per intero; nessuna è scaduta; attese e progetti sono aggiornati al turno; le
     quantità stanno solo nelle scorte, e la loro tabella si legge per intero; i rimandi portano a qualcosa."""
     guai, attese_md, viste = [], leggi("attese.md"), set()
     letta = turni_in("letture", "json")[-1:]
@@ -793,6 +833,8 @@ def coerenza(t):
             if si_legge(cella) > LUNGHE[nome]:
                 guai.append(f"{dove}: «{nome}» ha {si_legge(cella)} caratteri, al massimo {LUNGHE[nome]}. Un'attesa dice che cosa ci si aspetta e che cosa si fa: "
                             "la storia sta nel registro, lo stato dei pezzi nei progetti")
+        for storto in dict.fromkeys(mm.group(0) for cella in c for mm in spunte.STORTO.finditer(cella)):  # nessun programma lo vedrebbe: la riga non risulterebbe dovuta
+            guai.append(f"{dove}: «{storto}» non si riconosce. Un turno si scrive «{spunte.nome_turno(t)}», col mese")
         for x in SCADE.findall(c[3]):
             try:
                 spunte.fase(x)  # un giorno che non esiste non è una scadenza: la pagina non saprebbe dove metterla
@@ -819,8 +861,8 @@ def coerenza(t):
                     guai.append(f"allineamenti/progetti.md, «{mm.group(2)}», pezzo «{piano_testo(r['Pezzo'])}»: lo Stato comincia col suo segno, "
                                 "✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo")
     for x in re.findall(r"(?m)^##+ .+$", progetti_md):  # un titolo scritto in un altro modo farebbe sparire dalla pagina tutto il progetto
-        if not re.match(r"## (?:\d+\. \S|In pausa e in coda$|Lavori fissi di ogni giorno$)", x):
-            guai.append(f"allineamenti/progetti.md: il titolo «{x}» non si legge. Un progetto è «## N. Nome»; le altre sezioni sono «## In pausa e in coda» e «## Lavori fissi di ogni giorno»")
+        if not re.match(r"## (?:\d+\. \S|In coda$|In pausa$|Lavori fissi di ogni giorno$)", x):
+            guai.append(f"allineamenti/progetti.md: il titolo «{x}» non si legge. Un progetto è «## N. Nome»; le altre sezioni sono «## In coda», «## In pausa» e «## Lavori fissi di ogni giorno»")
     for teste, corpo, riga in tabelle_e_resti(leggi(f"registri/{t}.md"))[0]:  # il registro del turno: le colonne che la pagina legge
         if "Segno" in teste and any(c not in teste for c in TESTE_REGISTRO):
             guai.append(f"registri/{t}.md, riga {riga}: nella tabella degli esiti manca «{'», «'.join(c for c in TESTE_REGISTRO if c not in teste)}» "
@@ -829,9 +871,9 @@ def coerenza(t):
     guai += [f"registri/{t}.md: «{n}» ha {nomi.count(n)} righe negli esiti, e sulla pagina ne arriverebbe una sola. Ne resta una"
              for n in dict.fromkeys(nomi) if nomi.count(n) > 1]
     guai += [f"attese.md, riga {k}: a questa riga {perche[3:]}" for k, perche in tabelle_e_resti(attese_md)[1] if perche == SENZA_BARRA]
-    for x in sezione(progetti_md, "In pausa e in coda").splitlines():  # una voce scritta in un altro modo non arriverebbe sulla pagina
+    for titolo, x in ((titolo, x) for titolo in CODE for x in sezione(progetti_md, titolo).splitlines()):  # una voce scritta in un altro modo non arriverebbe sulla pagina
         if x.strip() and not re.match(r"^- \*\*.+?\*\* · \S", x):
-            guai.append(f"allineamenti/progetti.md, «In pausa e in coda»: la riga «{piano_testo(x)[:60]}…» non si legge. Ogni voce è «- **Titolo** · testo»")
+            guai.append(f"allineamenti/progetti.md, «{titolo}»: la riga «{piano_testo(x)[:60]}…» non si legge. Ogni voce è «- **Titolo** · testo»")
     guai += righe_non_lette(t) + forma_scorte(t)
     doppie = quantita_nei_progetti()  # ogni numero di scorta ha una casa sola: scorte.md
     guai += [f"allineamenti/progetti.md, {dove}: «{frase}» è una quantità di scorta, e sta solo in allineamenti/scorte.md"
@@ -867,6 +909,7 @@ def stato_md(d, f):
     ultimo = next(x for x in f["turni"] if x["id"] == t)
     contati = {s: sum(r["segno"] == s for r in ultimo["esiti"]) for s in ("ok", "parte", "no")}
     esito = f"{contati['ok']} riusciti su {len(ultimo['esiti'])}" + (f", {contati['parte']} in parte" if contati["parte"] else "") + (f", {contati['no']} no" if contati["no"] else "")
+    segni = {r_["Chi"]: r_["Segno"].strip() for r_ in d["esiti"][t]}
     try:
         aperte = spunte.manca(d["piano"], dopo=t)
     except ValueError:
@@ -884,16 +927,16 @@ def stato_md(d, f):
          + f" ([piano](piani/{d['piano']['turno']}.json)).", ""]
     r += ["## Ordini che girano", "", "| Chi | " + " | ".join(turno_in_parole(x) for _, x in d["prossimi"]) + " |", "|---|" + "---|" * len(d["prossimi"])]
     for p in f["persone"]:
-        suoi = {o["turno"]: o["it"] for o in p["ordini"]}
+        suoi = {o["turno"]: o["breve"] for o in p["ordini"]}
         r.append(f"| {p['nome']} | " + " | ".join(barra(suoi.get(x)) for _, x in d["prossimi"]) + " |")
     r += ["", "## Com'è andato l'ultimo turno", "", f"{turno_in_parole(t).capitalize()}: {esito}. Ordini, racconto e numeri nel [registro](registri/{t}.md)."]
-    r += [f"- **{x['chi']}** · {x['parola']} · {x['nota']}" for x in ultimo["esiti"] if x["segno"] != "ok"]
+    r += [f"- **{x['chi']}** · {ESITI.get(segni[x['chi']], ('', 'da leggere'))[1]} · {x['nota']}" for x in ultimo["esiti"] if x["segno"] != "ok"]
     r += ["", "## Posizioni e salute", "", f"Dalle schede lette dopo {con_articolo(t)} ([lettura](letture/{t}.json)).", "", "| Chi | Dove | Zona | Salute |", "|---|---|---|---|"]
     r += [f"| {n} | {barra((d['lettura'].get(n) or {}).get('luogo'))} | {barra((d['lettura'].get(n) or {}).get('zona'))} | {barra((d['lettura'].get(n) or {}).get('salute'))} |" for n in ORDINE]
     aspetta = d["aspettano"][1] + d["aspettano"][0]
     r += ["", "## In attesa di Davide", "", "Da [attese](attese.md#in-attesa-di-davide)." if aspetta else "Niente ([attese](attese.md#in-attesa-di-davide))."] + ([""] if aspetta else []) + [f"- {x}" for x in aspetta]
     r += ["", "## Attese con una scadenza", "", "Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.", ""]
-    r += [f"- **{a['titolo']}** · {a['entro'][:1].lower() + a['entro'][1:]} · {a['corto']}" for a in f["attese"]] or ["Nessuna."]
+    r += [f"- **{a['titolo']}** · entro {con_articolo(a['turno'])} del {giorno(a['turno'])} · {a['corto']}" for a in f["attese"]] or ["Nessuna."]
     r += ["", "## Progetti", "", "Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).", ""]
     for p in f["scala"]:
         conta = lambda s: sum(x["segno"] == s for x in p["pezzi"])
@@ -905,9 +948,10 @@ def stato_md(d, f):
             adesso = [x["nome"] for x in p["pezzi"] if x["segno"] == "adesso"]
             come = ("si lavora a: " + ", ".join(adesso) if adesso else "niente in lavorazione") + f"; da fare {conta('manca')}, fatti {conta('fatto')}" + (f", fermi {conta('fermo')}" if conta("fermo") else "")
         r.append(f"- **{p['titolo']}** · {come}")
-    if f["coda"]:
-        r += ["", "In pausa e in coda: " + ", ".join(x["titolo"] for x in f["coda"]) + "."]
-    voci_ = f["scorte"]["voci"]
+    for titolo, tipo in CODE.items():
+        if any(x["tipo"] == tipo for x in f["coda"]):
+            r += ["", f"{titolo}: " + ", ".join(x["titolo"] for x in f["coda"] if x["tipo"] == tipo) + "."]
+    voci_ = tutte_le_scorte(f["scorte"])
     nuove = [x["voce"] for x in voci_ if x["nuova"]]
     r += ["", "## Scorte", "", f"Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), {len(voci_)} voci, e quanto rende un turno nelle "
           f"[rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate {al_turno(t)}: " + (", ".join(nuove) if nuove else "nessuna") + "."]
@@ -963,7 +1007,7 @@ def scrivi(con_unica=False):
         guasti = coerenza(d["turno"]) + diari()
         try:
             f = foglio(d)
-            guasti = controlla(f, d["piano"]) + incoerenze(d) + guasti
+            guasti = controlla(f, d["piano"]) + incoerenze(d) + lingua(f) + guasti
         except Exception:  # la pagina non si riesce a comporre: se le pagine a mano hanno già un guasto, la causa è quella
             if not guasti:
                 raise
@@ -975,11 +1019,6 @@ def scrivi(con_unica=False):
         sys.exit(f"{fermo}, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (RADICE / "stato.md").write_text(stato_md(d, f), encoding="utf-8")
-    scorte_md = RADICE / "allineamenti" / "scorte.md"  # il mese delle fonti resta scritto anche nel file, così fra un mese si sa di che mese erano
-    col_mese = fonti_col_mese(scorte_md.read_text(encoding="utf-8"), d["turno"])
-    if col_mese != scorte_md.read_text(encoding="utf-8"):
-        scorte_md.write_text(col_mese, encoding="utf-8")
-        print("allineamenti/scorte.md: aggiunto il mese alle fonti che nominavano un turno senza dirlo")
     print("docs/dati.json:", f["turno"]["id"], "risolto,", f["prossimo"]["id"], "in arrivo,", (PAGINA / "dati.json").stat().st_size, "byte")
     print("stato.md: riscritto dai file del giro,", (RADICE / "stato.md").stat().st_size, "byte")
     if con_unica:

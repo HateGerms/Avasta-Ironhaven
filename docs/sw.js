@@ -1,7 +1,7 @@
 // Atlas oggi come app sul telefono. Con la rete si prende sempre tutto dalla rete, come senza questo file;
 // quello che arriva resta da parte, e senza rete si mostra l'ultimo resoconto letto.
 // Alla prima apertura si mettono subito da parte tutti i pezzi della pagina: basta averla aperta una volta.
-const DA_PARTE = 'atlas-oggi-2';
+const DA_PARTE = 'atlas-oggi-3';
 const PEZZI = ['./', 'index.html', 'pagina.css', 'pagina.js', 'dati.json', 'manifest.webmanifest', 'icona-192.png', 'icona-512.png', 'icona-piena-512.png'];
 // Un resoconto intero: ha tutte le sue parti, le persone sono gli undici, fra i turni risolti c'è quello che il
 // resoconto dà per ultimo, e ogni turno risolto ha un esito per ciascuno degli undici e per nessun altro. Uno monco
