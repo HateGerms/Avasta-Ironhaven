@@ -15,7 +15,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Vera | Kacia apre a Calla se suona e aiuta Nyx; Vera manda le due celle della soda. |
 | Nyx | Guarda se la fibra d'ibisco si stacca e la pulisce tutta; se no lavora il tannino nelle pelli. |
 | Iris | Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio. |
-| Julia | Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi alieni, per nome, fanno da nuclei. |
+| Julia | Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei. |
 | Varrik | Fabbro alle casse d'acciaio per Kacia; Varrik forgia le sbarre di rame isolate e il blocco fusibili per la centrale. |
 | Aeryth | Allarga il voltmetro a 600 volt, riprova i blocchi di sicurezza, avvia la fonte e legge volt e ampere. |
 | Drogath | Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio. |
@@ -62,7 +62,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Pelli nel tannino** · entro l'Evening del 29 dicembre · Noon del 29: Kacia bolle tannino fresco e lo lavora nelle otto pelli
 - **Magma power plant** · entro l'Evening del 29 dicembre · È la sola macchina ancora da far nominare
 - **Stazione di ricarica** · entro l'Evening del 29 dicembre · Evening del 29, spostata dal Noon perché Baldrik monta la centrale e il big arc furnace è acceso
-- **Volt intero** · entro l'Evening del 29 dicembre · Il Volt per ora non si smonta
+- **Smontare il Volt** · entro l'Evening del 29 dicembre · Si smonta, senza un altro sì
 - **Console di L.U.N.A.** · entro il Pre-dawn del 30 dicembre · Un richiamo dentro un lavoro vero, perché il narratore la ricordi
 
 ## Progetti

@@ -50,8 +50,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi alieni, per nome, fanno da nuclei.",
-     "en": "On the Central Promenade set your stepped test load's switches behind the steel and ceramic blast shield and wire it by Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time, calling each aloud, until it runs steady. When Aeryth stops it open every switch and ask Baldrik which of his alien parts, by name, can be the two cores his plant lacks."
+     "it": "Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei.",
+     "en": "On the Central Promenade set your stepped test load's switches behind the steel blast shield and wire it by Varrik's knife switch and a fresh tin fuse to the primary power source's output, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time until it runs steady. When Aeryth stops it open every switch and ask Baldrik which parts, by name, in his pack or his portable alien power plant, can be the two cores the plant on the Brak II lacks."
     }
    ]
   },
@@ -828,14 +828,14 @@
    "finora": ""
   },
   {
-   "titolo": "Volt intero",
+   "titolo": "Smontare il Volt",
    "chi": "Baldrik, Central Promenade",
-   "origine": "Davide, 29 dicembre 12:34",
+   "origine": "Davide, 29 dicembre 13:05",
    "turno": "2026-12-29_18",
    "entro": "Entro l'Evening del 29 dicembre",
    "prossimo": false,
-   "corto": "Il Volt per ora non si smonta",
-   "ora": "Il Volt per ora non si smonta. Al giro delle 14:35 si legge quali pezzi Baldrik nomina a Julia come nuclei: quelli del suo zaino si montano all'Evening; se chiede un pezzo del Volt, prima si riporta a Davide",
+   "corto": "Si smonta, senza un altro sì",
+   "ora": "Si smonta, senza un altro sì. Al giro delle 14:35 si legge quali pezzi Baldrik nomina a Julia come nuclei; se non ne nomina, lo stabilizer control unit. Gli altri pezzi nel suo zaino. Al giro delle 18:35 si controlla il suo Gear e si correggono i lavori fissi che nominano il Volt",
    "finora": ""
   },
   {
@@ -1007,8 +1007,8 @@
      "segno": "adesso",
      "turno": "2026-12-29_14",
      "quando": "Afternoon del 29",
-     "corto": "Julia chiede a Baldrik quali dei suoi pezzi alieni fanno da nuclei",
-     "testo": "Afternoon del 29: Julia chiede a Baldrik quali dei suoi pezzi alieni fanno da nuclei. Quelli del suo zaino si montano all'Evening; se chiede un pezzo del Volt decide Davide"
+     "corto": "Julia chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei",
+     "testo": "Afternoon del 29: Julia chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei. **Evening**: il Volt si smonta e i nuclei si montano sul Brak II"
     },
     {
      "nome": "Uso della fonte",
