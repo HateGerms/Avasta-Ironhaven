@@ -139,7 +139,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Strumento ad ago per correnti grandi | Aeryth, che ha fatto quello da 60 ampere; proposta, sceglie il gestore | Barra di rame o nastro di nichel-cromo più grosso per lo shunt, morsetti di rame, scala segnata contro lo strumento che c'è | ⬜ Da fare, dopo la prova della fonte col motore; **non aspetta i buchi**, serve a misurare la fonte. Prova: l'ago dà un numero, detto a voce, con un carico grosso |
+| Strumento ad ago per correnti grandi | Aeryth, che ha fatto quello da 60 ampere; proposta, sceglie il gestore | Dieci nastri di nichel-cromo affiancati per lo shunt (quanto ce n'è è da verificare), morsetti di rame, scala segnata contro lo strumento che c'è | ⬜ Da fare, dopo la prova della fonte col motore; **non aspetta i buchi**, serve a misurare la fonte. Prova: l'ago dà un numero, detto a voce, con un carico grosso |
 | Termocoppia per forni e cella | Iris; proposta, sceglie il gestore | Filo di nichel-cromo, filo di nichel dal minerale, tubetto di ceramica, galvanometro | ⬜ Da fare. Prova: l'ago sale e scende col calore del forno, e la scala è segnata |
 | Saldatura ad arco | Varrik o Baldrik; proposta, sceglie il gestore | Corrente e reostati delle forge elettriche, elettrodi di grafite, pinza isolata, bacchetta d'acciaio, maschera scura | ⬜ Da fare; se è pronta prima, serve alla cassa della cella, alle casse e al carro. Prova: due lamiere unite che tengono l'acqua |
 

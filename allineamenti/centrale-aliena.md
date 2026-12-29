@@ -76,7 +76,7 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 | Che cosa | Come |
 |---|---|
 | Volt | Ago con filo di nichel-cromo in serie, scala segnata sulle batterie da 12 volt. Aeryth l'ha già fatto il 16 dicembre a passi di due volt; con più filo la scala sale di dieci o cento volte |
-| Ampere | Stesso ago con due barre di rame da scambiare: **600** ampere subito, **6000** dopo. 💡 500 kW, come la Great Dynamo sulla carta, a 100 volt sono 5000 ampere |
+| Ampere | Stesso ago: per **600** ampere dieci nastri di nichel-cromo uguali affiancati, come lo strumento da 60 fatto dieci volte, senza barra di rame; per **6000** una barra di rame, più avanti, quando il rame c'è. 💡 500 kW, come la Great Dynamo sulla carta, a 100 volt sono 5000 ampere |
 | Carico | Strisce d'acciaio uguali in un trogolo d'**acqua dolce** accanto al Brak II, una in più a ogni gradino. Non acqua salata: 💡 con la corrente continua il sale può dare cloro, e la Promenade è al chiuso |
 
 **Prima stima già con i 60 ampere** 💡: si leggono i volt a vuoto e poi a 60. Se calano dell'1%, a un calo del 10% saremmo verso i 600 ampere. Se non si muovono, la fonte è molto più grande di ciò che sappiamo caricarle. Vale se non ha un regolatore suo dentro.
@@ -116,5 +116,5 @@ Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. 
 **Baldrik** (492 caratteri)
 > On the Central Promenade, the primary power source on the Brak II shut and off, fix in place on the cart frame one of your two active rectangular alien power cell blocks, in a steel cradle with contacts of micro YBCO mesh. Wire it through one of your three small cylindrical motor regulator units and a toggle switch to your coolant pump unit, until the pump runs from the Brak II alone. Then bolt your cylindrical air circulation motor unit behind the radiator and run it from the same cell.
 
-**Aeryth** (475 caratteri)
-> At your workbench on the upper forge terrace build a second heavy current moving needle ammeter, twin of your own, with a copper bar shunt, calibrated up to 600 amperes against your ammeter of 60. Then build a moving needle voltmeter with a coil of nickel chromium wire in series, its scale marked in two volt steps against the 12 volt battery bank. Prove both together on the current of the main switchboard, call the volts and amperes aloud, then put both in your own pack.
+**Aeryth** (493 caratteri; prima si guarda quanto nichel-cromo c'è, nelle scorte non è scritto)
+> At your workbench on the upper forge terrace build a second heavy current moving needle ammeter with a shunt of ten equal nickel chromium ribbons side by side, rolling them first at the automated rolling mill, marked up to 600 amperes from your ammeter of 60. Then build a moving needle voltmeter with a nickel chromium wire coil in series, marked in two volt steps against the 12 volt battery bank. Prove both on the main switchboard, call volts and amperes aloud, then put both in your pack.
