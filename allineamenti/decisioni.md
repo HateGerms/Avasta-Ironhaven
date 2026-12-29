@@ -627,3 +627,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Approvati i primi tre passi**: strumento per correnti oltre 60 ampere, termocoppia, saldatura ad arco. Vanno nei buchi, dopo fonte e lega; turno e persone li sceglie il gestore. [Progetto](progetti.md#9-strumenti-e-saldatura).
 - Vetro, valvole e calce restano proposte: il vetro se ne riparla a lega finita, e per il calcare la missione la decide Davide.
 - Lo sviluppo tecnico (macchine, carri, invenzioni) resta separato dallo studio dei materiali (04:23: «No tieni lo studio dei materiali separato.»).
+
+## Basta garze: la tela si tiene
+
+**Davide, 29 dicembre 2026, 04:39 di Dublino**: «Poi ho notato che nyz [Nyx] sta facendo un sacco di garze. Basta. Quei tessuti sono preziosi. Va bene fare cloth, ma si deve tenere per vestiti e tele.»
+
+- Vale per tutti, non solo per Nyx: nessun ordine fa altre garze o bende, e nessuno taglia tela per farne. Se Kacia segnala che le bende scarseggiano, lo si dice a Davide prima di rifarle.
+- La tela di bast e d'ibisco si continua a tessere e si tiene per vestiti e tele. Chi la tesse la consegna a Kacia dicendo che è per quello, 📝 "kept whole for clothing and canvas", perché il narratore non la dia alle bende.
+- Le bende pronte restano in infermeria e si usano; quante sono è nelle [scorte](scorte.md).

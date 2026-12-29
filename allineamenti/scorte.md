@@ -31,8 +31,8 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 | Motori elettrici | 12 finiti: il dodicesimo è sul mulino a sfere; l'undicesimo, con puleggia a gradini, interruttore e fusibile, è sulle lastre accanto al Brak II. Il tredicesimo è avvolto e verniciato, ad asciugare nella nicchia calda di Zone D, da montare | Durin e Julia, Pre-dawn del 29 dicembre | Macchine, prova della fonte |
 | Viveri | razioni per 12-14 giorni, lo stesso numero della notte prima; la carne salata del cinghiale sta alla sua voce | Kacia a Nymeris, Pre-dawn del 29 dicembre | Tutti |
 | Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 2 alla baia di carico | Gromm, Pre-dawn del 28 dicembre | Acciaio |
-| Filo di bast | 1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28 | Vera, Noon del 28 dicembre | Tela, bende |
-| Tela di bast | 14 braccia sulla mensola asciutta al Noon del 28, 7 di Nyx e 7 di Vera; al Pre-dawn del 29 Kacia la dà fra ciò che sta finendo, senza numero | Vera, Noon del 28 dicembre; Kacia a Nymeris, Pre-dawn del 29 dicembre | Bende |
+| Filo di bast | 1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28 | Vera, Noon del 28 dicembre | Tela per vestiti |
+| Tela di bast | 14 braccia sulla mensola asciutta al Noon del 28, 7 di Nyx e 7 di Vera; al Pre-dawn del 29 Kacia la dà fra ciò che sta finendo, senza numero | Vera, Noon del 28 dicembre; Kacia a Nymeris, Pre-dawn del 29 dicembre | Vestiti e tele, mai bende |
 | Bende pulite | 66 arrotolate | Kacia a Nymeris, Pre-dawn del 29 dicembre | Infermeria |
 | Linea telefonica isolata | 65 metri nuovi meno i 19 stesi al Morning del 28 | Aeryth, Morning del 28 dicembre | Telefono finito |
 | Rame grezzo | Malachite non fusa: 1 carico in terrazza e 2 alla baia di carico; alle vecchie coltivazioni ne restava 1 all'Afternoon del 28 | Kacia a Nymeris, Pre-dawn del 29 dicembre | Ottone, sbarre della cella |

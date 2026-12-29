@@ -1248,7 +1248,7 @@
    "titolo": "Filatoio a motore",
    "tipo": "finito",
    "obiettivo": "",
-   "nota": "**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle rese. Serve per bende e tela.",
+   "nota": "**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle rese. Serve per la tela, che si tiene per vestiti e tele: niente altre bende.",
    "pezzi": []
   },
   {
@@ -1573,14 +1573,14 @@
     "voce": "Filo di bast",
     "quanto": "1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28",
     "fonte": "Vera, Noon del 28 dicembre",
-    "per": "Tela, bende",
+    "per": "Tela per vestiti",
     "nuova": false
    },
    {
     "voce": "Tela di bast",
     "quanto": "14 braccia sulla mensola asciutta al Noon del 28, 7 di Nyx e 7 di Vera; al Pre-dawn del 29 Kacia la dà fra ciò che sta finendo, senza numero",
     "fonte": "Vera, Noon del 28 dicembre; Kacia a Nymeris, Pre-dawn del 29 dicembre",
-    "per": "Bende",
+    "per": "Vestiti e tele, mai bende",
     "nuova": true
    },
    {

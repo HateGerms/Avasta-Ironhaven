@@ -72,7 +72,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 ## 4. Filatoio a motore
 
-**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle [rese](scorte.md#rese-per-turno). Serve per bende e tela.
+**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle [rese](scorte.md#rese-per-turno). Serve per la tela, che si tiene per vestiti e tele: niente altre bende ([Davide, 29 dicembre](decisioni.md#basta-garze-la-tela-si-tiene)).
 
 ## 5. Telefono a selettore
 
