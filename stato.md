@@ -15,13 +15,13 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Vera | Kacia finishes the hides already tanned and says how many; Vera makes more soda, because the 5 jars went into the second charge. |
 | Nyx | Concentrates the new sulfuric acid and says how many strong jars there are: it is for the lithium. |
 | Iris | Lollino and Arzazi line the cell with the 80 bricks; Iris lays the three graphite slabs of the cathode. |
-| Julia | Connects the step load to the busbars and closes the strips one at a time, as long as the busbars stay cold. |
+| Julia | Starts a fourteenth electric motor: laminations, coils and varnish. |
 | Varrik | Copper busbars for the aluminum cell, with a big switch; if needed he smelts more malachite. |
-| Aeryth | Finishes the big tank, then starts the source and reads volts and amperes aloud, step by step. |
+| Aeryth | Finishes the big water tank and tests the cooling, with the source switched off. |
 | Drogath | Keeps the second charge under pressure and meanwhile grinds more lithium; light work, because he is tired. |
 | Nymeris | Fabbro makes ladle, crust breaker and molds for the aluminum; Nymeris roasts the alumina in the electric kiln. |
 | Gromm | Takes the 8 crates to Kacia and the roasted lithium to the laboratory, then brings Aron and the last fired bricks home. |
-| Baldrik | Leads the first power test of the plant with the cores fitted, watches the busbars and says how much energy it gave and how far it can go. |
+| Baldrik | Helps with the tank, tightens the whole power plant and says which bars need to be thicker; source off. |
 | Durin | First cryolite, from the fluorite acid and the alumina. |
 
 ## Com'è andato l'ultimo turno
@@ -54,7 +54,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro la Midnight del 29 dicembre · With the cores fitted, first stepped measurement from behind the shield
+- **Alien power plant** · entro la Midnight del 29 dicembre · Source switched off, no power measurement until there is a much more powerful gauge
 - **Aluminum-lithium alloy** · entro la Midnight del 29 dicembre · Cryolite, roasted alumina, cathode and walls of the cell, busbars, concentrated acid, second charge under pressure
 - **Bricks and jars** · entro la Midnight del 29 dicembre · Gromm brings Aron and the second firing home, and says how many bricks are good
 - **Hides in the tannin** · entro la Midnight del 29 dicembre · Kacia finishes the thin ones already tanned and says how many
@@ -66,7 +66,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Fan and big tank, Measured power; da fare 1, fatti 16
+- **Brak II primary source** · si lavora a: Pump driven by the source, Fan and big tank; da fare 1, fatti 16, fermi 1
 - **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Firebricks, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 6
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito
@@ -74,7 +74,7 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 - **Motorized spinning wheel** · finito
 - **Mine rails** · fermo: Paused by Davide's decision (Dec 27, 18:35)
 - **Crates and second cart** · niente in lavorazione; da fare 1, fatti 1
-- **Instruments and welding** · niente in lavorazione; da fare 2, fatti 1
+- **Instruments and welding** · si lavora a: Needle gauge for heavy currents; da fare 2, fatti 0
 
 In coda: Bronze, then stainless steel, New motors, Aron's tools, Loot of the first cart, Nyx's silencer and sniper rifle.
 

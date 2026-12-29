@@ -717,6 +717,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Afternoon del 29: Aeryth lo chiede a Baldrik prima dell'avvio. La fonte si accende solo su quattro lampade, il carico già provato alla Midnight del 28. Niente strisce e niente misura.
 - Le strisce di Julia e la lettura di volt e ampere passano a un turno dopo, quando la stima è nota e gli strumenti risultano adatti.
 
+## Niente misure finché non c'è un misuratore più potente
+
+**Davide, 29 dicembre 2026, 21:04 di Dublino**: «Ok niente misurazioni della potenza ancora. Serve un misuratore molto più potente».
+
+- La misura a gradini esce dagli ordini della Midnight del 29. Lo strumento da 600 ampere e il voltmetro da 600 volt non bastano per la centrale aliena.
+- Scelta del gestore, per prudenza: alla Midnight la fonte resta spenta del tutto, perché Davide non ha detto se l'avvio senza misura va bene.
+- Il misuratore nuovo lo propone il thread della tecnologia; prima di riprendere la misura si sente Davide.
+
 ## Calla e Gundren liberi anche in terrazza
 
 **Davide, 29 dicembre 2026, 08:59-09:01 di Dublino**: «Sta arrivando Calla. […] può dormire in una delle stanze, sai che abbiamo le stanze comuni». E poi: «la terrazza non è chiusa a [Calla], può fare quello che vuole. Lo stesso per Gundren.»

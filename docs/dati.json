@@ -51,8 +51,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_22",
-     "breve": "Connects the step load to the busbars and closes the strips one at a time, as long as the busbars stay cold.",
-     "testo": "On the Central Promenade join your stepped water cooled test load through Varrik's knife switch to the insulated copper bus bars on the Brak II, the primary power source still off. Then behind the blast shield with Baldrik and Aeryth, once the source runs, close your twelve steel strips one at a time, calling each step aloud, as long as Baldrik calls the bus bars cool, until the source carries every strip you closed bright and steady. Open every switch when Aeryth stops it."
+     "breve": "Starts a fourteenth electric motor: laminations, coils and varnish.",
+     "testo": "At your workbench on the upper forge terrace build a fourteenth electric motor like the thirteen you made before, cutting its laminations from the soft iron sheet and winding its coils tight with Varrik's insulated copper wire, then varnish the windings and set them to cure in the warm air by the electric ceramic kiln. Go as far as you can this shift. At the end tell Kacia Binva by telephone how far the new motor has come."
     }
    ]
   },
@@ -73,8 +73,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_22",
-     "breve": "Finishes the big tank, then starts the source and reads volts and amperes aloud, step by step.",
-     "testo": "On the Central Promenade finish your big steel water tank with its lid, fill it from the cistern and join it to the coolant pump, pump and fan running. Then behind the blast shield, your ammeter of 600 amperes and your voltmeter of 600 volts wired to the bus bars, start the primary power source with your masterwork remote control assembly as Baldrik leads. Read volts and amperes aloud, first with the output open, then at each strip Julia closes, until both needles hold steady, then stop it."
+     "breve": "Finishes the big water tank and tests the cooling, with the source switched off.",
+     "testo": "On the Central Promenade, the primary power source switched off and closed all shift, finish your big steel water tank with its lid, rivet and solder every seam, fill it from the cistern and join it to the coolant pump. Run the pump on its cell and the fan on the main panel until the water flows cool through the radiator and every joint stays dry. Then tell Baldrik aloud that the cooling of his power plant is ready."
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_22",
-     "breve": "Leads the first power test of the plant with the cores fitted, watches the busbars and says how much energy it gave and how far it can go.",
-     "testo": "On the Central Promenade, behind the blast shield, lead your team in the first full run of your alien power plant on the Brak II, your two cores set, one active and one auxiliary cell in place. As Aeryth starts the primary power source and Julia closes her strips one at a time, feel with your structural intuition how both cores hold it steady and call aloud that the bus bars stay cool. At the end tell Aeryth how much power it gave and how many Great Dynamos it can reach."
+     "breve": "Helps with the tank, tightens the whole power plant and says which bars need to be thicker; source off.",
+     "testo": "On the Central Promenade, the primary power source switched off and closed all shift, rivet the heavy corners of the big steel water tank with Aeryth until it holds water without a drop. Then go over your alien power plant on the Brak II with your structural intuition, tightening every bolt of the copper bus bars, the fuse block and the hoses, one active and one auxiliary cell in place, so it stands ready for a great load. At the end tell Aeryth aloud which bars you would make thicker."
     }
    ]
   },
@@ -676,11 +676,11 @@
   {
    "titolo": "Alien power plant",
    "chi": "Baldrik, Varrik and Aeryth, Central Promenade",
-   "origine": "Davide, Dec 29, 12:44, 13:05 and 13:12",
+   "origine": "Davide, Dec 29, 13:05, 13:12 and 21:04",
    "turno": "2026-12-29_22",
    "prossimo": true,
-   "corto": "With the cores fitted, first stepped measurement from behind the shield",
-   "ora": "With the cores fitted, first stepped measurement from behind the shield. At the 22:35 round: volts and amperes read aloud, how many steps it held, how much energy Baldrik says, whether only two cells stay and whether the Brak II is still a cart. The numbers go to Davide, who decides what the source is for. If a busbar heats up, that one gets reinforced first. The Light Glass is no longer used: the exception was only for the Evening",
+   "corto": "Source switched off, no power measurement until there is a much more powerful gauge",
+   "ora": "Source switched off, no power measurement until there is a much more powerful gauge. Aeryth finishes the big tank and tests the cooling, Baldrik tightens the power plant. At the 22:35 round: whether the tank holds, which busbars Baldrik would make thicker, whether only two cells stay and whether the Brak II is still a cart. Then the more powerful gauge gets built",
    "finora": ""
   },
   {
@@ -846,9 +846,9 @@
     {
      "nome": "Pump driven by the source",
      "segno": "adesso",
-     "turno": "2026-12-29_22",
-     "corto": "With the measurement, the proof still missing that the source keeps the cell charged",
-     "testo": "Evening of Dec 29 ✓: with the cores fitted the pump runs through the complete power plant, no leaks. **Midnight of Dec 29**: with the measurement, the proof still missing that the source keeps the cell charged"
+     "turno": "",
+     "corto": "Evening of Dec 29 ✓",
+     "testo": "Evening of Dec 29 ✓: with the cores fitted the pump runs through the complete power plant, no leaks. Still missing: the proof that the source keeps the cell charged, at the next start"
     },
     {
      "nome": "Needle voltmeter",
@@ -866,10 +866,10 @@
     },
     {
      "nome": "Measured power",
-     "segno": "adesso",
+     "segno": "fermo",
      "turno": "2026-12-29_22",
-     "corto": "Measured in steps, first with no load and then one strip at a time as long as the busbars stay cold",
-     "testo": "Afternoon of Dec 29 ✓: Baldrik's estimate, \"multiple 500-kW Great Dynamos once properly regulated\". **Midnight of Dec 29**: measured in steps, first with no load and then one strip at a time as long as the busbars stay cold; Aeryth reads volts and amperes aloud, Baldrik says how much energy it gave and how far it can go"
+     "corto": "Source switched off in the Midnight of Dec 29",
+     "testo": "**On hold** (Davide, Dec 29, 21:04): no measurement until there is a much more powerful gauge. Baldrik's estimate stands, \"multiple 500-kW Great Dynamos once properly regulated\"; source switched off in the Midnight of Dec 29"
     },
     {
      "nome": "Alien parts on the source",
@@ -1237,10 +1237,10 @@
    "pezzi": [
     {
      "nome": "Needle gauge for heavy currents",
-     "segno": "fatto",
-     "turno": "2026-12-29_10",
-     "corto": "Up to 600 amperes, tested on the main panel, on Aeryth's sheet",
-     "testo": "Noon of Dec 29: up to 600 amperes, tested on the main panel, on Aeryth's sheet. The first big number comes out with the stepped measurement of the source"
+     "segno": "adesso",
+     "turno": "",
+     "corto": "Noon of Dec 29 ✓",
+     "testo": "Noon of Dec 29 ✓: up to 600 amperes, tested on the main panel, on Aeryth's sheet. Not enough for the alien power plant: Davide wants a much more powerful one (Dec 29, 21:04), design in preparation"
     },
     {
      "nome": "Thermocouple for kilns and cell",
