@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Isola i giunti e guida la prima accensione della centrale; dice che cos'è la fonte e quanta energia può dare.",
-     "en": "On the Central Promenade wrap every mesh splice of your power plant in mica and resin cloth. Then behind the blast shield, your coolant pump running on the plant alone, lead Aeryth and Julia in starting its heart, the primary power source of the alien starship, on Julia's test load. As the meters climb feel with your structural intuition and tell Aeryth and Julia aloud what this source is, how it makes its power, and how many times the energy it can give goes beyond the Great Dynamo."
+     "it": "Isola i giunti, posa il palmo nudo sulla fonte e sull'instradamento e dice che cosa si apre; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare.",
+     "en": "On the Central Promenade wrap your power plant's mesh splices in mica and, its coolant pump running, lay your bare living hand on the primary power source, shut and off, then on your alien power routing component, telling Aeryth what opens or adjusts under your touch. Then behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. With your structural intuition tell them aloud what it is, how it makes power and how many times the Great Dynamo it can give."
     }
    ]
   },
@@ -747,7 +747,7 @@
    "entro": "Entro l'Afternoon del 29 dicembre",
    "prossimo": true,
    "corto": "Giunti isolati, accensione sul carico a gradini, volt e ampere a voce",
-   "ora": "Giunti isolati, accensione sul carico a gradini, volt e ampere a voce; Baldrik dice che cos'è la fonte e quanta energia può dare. Al giro delle 14:35: le parole esatte e i numeri a Davide. All'Evening Varrik porta giù e monta le sbarre isolate; Baldrik i due nuclei, bozza; poi una riga per togliere cunei e telaio, perché il Brak II resti un carro",
+   "ora": "Giunti isolati, accensione sul carico a gradini, volt e ampere a voce; Baldrik dice che cos'è la fonte e quanta energia può dare. Prima, il palmo nudo sulla fonte e sull'instradamento. Al giro delle 14:35: le parole esatte, i numeri e se la control unit è ancora vuota, a Davide. All'Evening Varrik porta giù e monta le sbarre isolate; Baldrik i due nuclei, bozza; poi una riga per togliere cunei e telaio, perché il Brak II resti un carro",
    "finora": ""
   },
   {

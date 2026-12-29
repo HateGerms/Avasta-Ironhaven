@@ -107,6 +107,8 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 Dal Noon del 29 (Baldrik): l'involucro della control unit e lo stabilizer-gimbal actuator housing sono gusci vuoti. Proposta di Claude, per l'Evening, dopo aver letto i volt; se all'Afternoon Baldrik nomina altri pezzi, valgono i suoi.
 
+**Prima di montarli**, si guarda l'esito del [palmo nudo](decisioni.md#il-palmo-nudo-sulla-fonte) all'Afternoon. Il 6 dicembre il circuito cella, control unit, power routing, motore girò con la mano viva di Baldrik sull'instradamento, e poi con una lampada sulle lenti-sensore. Se la control unit di allora è la stessa dell'involucro che ora risulta vuoto (da verificare: il nome è simile), forse non manca un nucleo ma il comando. Le lenti-sensore, "cluster of glasslike sensor lenses", non sono ancora collegate alla centrale.
+
 | Guscio vuoto | Nucleo proposto | Di riserva |
 |---|---|---|
 | "intact alien control unit housing" | "rectangular control-unit module" di Baldrik, mai provato | "intact layered circuitry cluster" |

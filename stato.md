@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio. |
 | Nymeris | Se il recipiente a pressione è freddo lo apre, filtra e fa depositare l'allumina; se no fonde altra malachite. |
 | Gromm | Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath. |
-| Baldrik | Isola i giunti e guida la prima accensione della centrale; dice che cos'è la fonte e quanta energia può dare. |
+| Baldrik | Isola i giunti, posa il palmo nudo sulla fonte e sull'instradamento e dice che cosa si apre; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare. |
 | Durin | Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite. |
 
 ## Com'è andato l'ultimo turno
