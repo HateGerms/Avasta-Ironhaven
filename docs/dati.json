@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_06",
-     "it": "Guida la prova della fonte con l'undicesimo motore e dice che cosa manca per la terrazza.",
-     "en": "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source still needs to drive the terrace."
+     "it": "Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik che cosa serve alla fonte per far girare da sola la sua pompa.",
+     "en": "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source needs to run its pump by itself."
     }
    ]
   },
@@ -747,7 +747,7 @@
    "entro": "Entro il Morning del 29 dicembre",
    "prossimo": true,
    "corto": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik che cosa…",
-   "ora": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik che cosa manca per muovere la terrazza. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. La fonte resta chiusa: aprirla o collegarla alla rete solo col sì di Davide",
+   "ora": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik che cosa serve alla fonte per far girare da sola la pompa. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. La fonte resta chiusa: aprirla o collegarla alla rete solo col sì di Davide",
    "finora": ""
   },
   {
@@ -840,13 +840,13 @@
   }
  ],
  "tocca": [
-  "La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere."
+  "La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima renderla autonoma e misurarne la potenza, poi decidere."
  ],
  "scala": [
   {
    "titolo": "Fonte primaria del Brak II",
    "tipo": "attivo",
-   "obiettivo": "Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte che muove un carico vero (Davide, 27 dicembre: «voglio una cosa funzionante»). L'apertura della fonte resta col sì di Davide, per prudenza.",
+   "obiettivo": "Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte **autonoma**, che fa girare da sola la sua pompa senza il Volt, e di cui si sa **quanto è potente**. L'apertura della fonte resta col sì di Davide, per prudenza.",
    "nota": "",
    "pezzi": [
     {
@@ -943,7 +943,23 @@
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
      "corto": "Il motore come carico al posto delle lampade, due avvii e due arresti",
-     "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. Poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza: ciò che nomina si ordina con le sue parole"
+     "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. La pompa gira ancora col Volt. Poi Baldrik dice a Varrik che cosa serve alla fonte per far girare da sola la pompa: ciò che nomina si ordina con le sue parole"
+    },
+    {
+     "nome": "Pompa mossa dalla fonte",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare",
+     "testo": "Da fare. Prova: la fonte parte e resta accesa col Volt staccato"
+    },
+    {
+     "nome": "Potenza misurata",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare",
+     "testo": "Da fare. Carico a gradini, guardando ogni volta cavi, interruttore e fusibile. Prova: volt e ampere detti a voce con un carico grosso, e quanto regge accesa"
     },
     {
      "nome": "Uso della fonte",
@@ -1342,7 +1358,7 @@
      "turno": "",
      "quando": "",
      "corto": "Da fare, dopo la prova della fonte col motore",
-     "testo": "Da fare, dopo la prova della fonte col motore. Prova: l'ago dà un numero, detto a voce, con un carico grosso"
+     "testo": "Da fare, dopo la prova della fonte col motore; **non aspetta i buchi**, serve a misurare la fonte. Prova: l'ago dà un numero, detto a voce, con un carico grosso"
     },
     {
      "nome": "Termocoppia per forni e cella",

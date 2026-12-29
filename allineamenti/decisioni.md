@@ -654,5 +654,6 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - **Autonoma**: la fonte fa girare da sola la pompa del raffreddamento. Oggi la pompa va sul Volt. Riuscito vuol dire: la fonte parte e resta accesa col Volt staccato.
 - **Quanto è potente**: volt e ampere detti a voce con un carico vero, e quanto regge accesa. Lo strumento di Aeryth arriva a 60 ampere, quindi quello per correnti grandi passa avanti.
+- **Carico a gradini.** Davide, 04:50: «Guarda che molto probabilmente sarà potentissima.» È una sua attesa, non una misura. Claude gestore ne ricava: mai la terrazza intera al primo colpo; a ogni gradino si guarda se cavi, interruttore a coltello e fusibile di Varrik bastano, perché erano fatti per la prova.
 - Primo passo, scelto da Claude gestore: al Morning del 29 cambia l'ultima frase di Baldrik, che dice a Varrik che cosa serve alla fonte per far girare la pompa. La prova col motore resta uguale.
 - L'apertura della fonte resta [col sì di Davide](#apertura-della-fonte-per-prudenza).

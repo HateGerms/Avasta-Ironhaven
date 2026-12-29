@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Alza e porta per Nymeris al recipiente a pressione, poi macina altra bauxite. |
 | Nymeris | Lollino e Arzazi ai mattoni; prima carica del recipiente a pressione, bauxite e soda. |
 | Gromm | Va a prendere gli ultimi tre carichi di grafite e porta su la galena. |
-| Baldrik | Guida la prova della fonte con l'undicesimo motore e dice che cosa manca per la terrazza. |
+| Baldrik | Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik che cosa serve alla fonte per far girare da sola la sua pompa. |
 | Durin | Cerca il minerale di litio nella pegmatite e ne porta a casa un primo carico. |
 
 ## Com'è andato l'ultimo turno
@@ -50,7 +50,7 @@ Dalle schede lette dopo il Pre-dawn ([lettura](letture/2026-12-29_02.json)).
 
 Da [attese](attese.md#in-attesa-di-davide).
 
-- La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.
+- La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima renderla autonoma e misurarne la potenza, poi decidere.
 
 ## Attese con una scadenza
 
@@ -70,7 +70,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Fonte primaria del Brak II** · si lavora a: Motore a vuoto; da fare 1, fatti 11
+- **Fonte primaria del Brak II** · si lavora a: Motore a vuoto; da fare 3, fatti 11
 - **Lega alluminio-litio** · si lavora a: Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Grafite per le celle, Cella grande dell'alluminio, Minerale di litio; da fare 2, fatti 5
 - **Munizioni armor piercing** · fermo: Sospeso (Davide, 28 dicembre, 03:46)
 - **Officina delle canne** · finito
