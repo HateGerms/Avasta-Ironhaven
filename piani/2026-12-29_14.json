@@ -5,7 +5,7 @@
  ],
  "testi": {
   "Vera": [
-   "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to stake the thinnest of the eight hides and see whether the tannin has gone clean through, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia aloud how many jars of strong lye stand full."
+   "In Zone D tell Kacia Binva to let the halfling Calla in if she rings and to see whether the tannin has gone clean through the thinnest hide, her first jobs. Then on the Central Promenade, with the Lexicon, your complete grammar and dictionary of the alien tongue, and the Thirty Six Sided Cube, which holds the aliens' knowledge, read Baldrik aloud the signs on each core and on both housings, which core belongs in which and how it sits, until every sign matches. Put both back in your pack."
   ],
   "Nyx": [
    "In the chemistry laboratory, wearing your custom respirator mask, tell Arzazi to grind yellow sulfur as fine as flour all shift, his first job. Then burn the ground sulfur with refined saltpeter in the lead chamber, charge after charge all shift, its smoke led out into the fumarole, and fill with the sulfuric acid that gathers below the kaolin jars of the stone acid rack, as many jars as you can. Trust your directional sense of smell to keep every joint of the chamber tight."
@@ -17,10 +17,10 @@
    "At the electric ceramic kiln on the upper forge terrace take out the sixteen fired clay jars and tell Lollino aloud how many are sound. Then fill them with the pale lithium powder heaped by the ball mill and roast them in the kiln at its fiercest white heat, load after load all shift, your engineer's eye on the meter, so that the hard crystals puff up and crumble into soft white powder. Keep the roasted lithium powder dry in lidded steel tubs beside the ball mill."
   ],
   "Varrik": [
-   "Carry your insulated copper bus bars, bolted clamps and covered fuse block down to the Central Promenade. With the primary power source shut and off, bolt them on the deck of the Brak II itself, over every mesh splice of Baldrik's alien power plant. Then with your dwarven strength take away the chocks and the frame of basalt and hardwood, until the Brak II floats free and level again, a hovering cart with the whole plant riding on it, and push it along the promenade and back."
+   "Carry your insulated copper bus bars and covered fuse block down to the Central Promenade. The primary power source shut and off, with your structural intuition bolt them on the deck of the Brak II itself, over every splice of Baldrik's alien power plant, a perfect fit beside his cores. Then with your dwarven strength take away the chocks and the frame of basalt and hardwood, until the Brak II floats free and level, the whole plant riding on it, and push it along the promenade."
   ],
   "Aeryth": [
-   "On the Central Promenade build a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank fed with fresh water from the cistern and joined to the coolant pump, both riding on the cart. Then, with the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+   "On the Central Promenade, beside Baldrik's team, build with your precise elven hands a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank of fresh cistern water joined to the coolant pump, both riding on the cart. Then, the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
   ],
   "Drogath": [
    "Come home to the upper forge terrace. With your great troll strength rinse the red mud out of Durin's steel pressure digester, fill it with the ground bauxite heaped beside it and the full jars of strong caustic soda lye you fetch from the chemistry laboratory, wearing the leather lye apron and mitten gauntlets, and bolt the heavy lid down on its twelve nuts. Then switch on its heater and stay by the pressure gauge until it climbs and holds steady, as Nymeris showed you."
@@ -32,7 +32,7 @@
    "With your great troll strength take the last lithium ore up the inclined skid way on the Brak, your hovering cart, and load it with all the dry raw fire bricks on the upper forge terrace. Take them to the Great Magma Furnace, unload the eighty four fired bricks with Aron, stack the raw ones in its volcano heat and tell Aron to keep them there, then to service the magma power plant and name it to you aloud. Bring the fired bricks home on the Brak to Lollino and tell him how many are sound."
   ],
   "Baldrik": [
-   "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. Fit its stabilizer control unit as feedback core into your stabilizer gimbal housing on the Brak II, and as logic core into your alien control unit housing your rectangular control unit module or the Volt's power distribution control unit, whichever wakes it, until the coolant pump runs steady through both housings. Tell Aeryth aloud which two cores work."
+   "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With your master's hands and structural intuition fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads for you into the alien control unit housing, every contact clean and tight, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
   ],
   "Durin": [
    "In the chemistry laboratory, the fan of your steel hood pulling and your respirator mask on, pour strong sulfuric acid over the purple fluorite powder in Varrik's lead retort and warm it gently on the wired hotplate. Lead its vapor through the lead pipe into cold water in the covered lead receiver, as much as the fluorite gives, all shift. Then close the receiver tight, full of strong hydrofluoric acid, mark it with your white chalk as deadly acid, and keep it under the hood."
@@ -40,9 +40,7 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [
-   1
-  ],
+  "Vera": [],
   "Nyx": [
    1
   ],
@@ -52,12 +50,8 @@
   "Julia": [
    1
   ],
-  "Varrik": [
-   1
-  ],
-  "Aeryth": [
-   1
-  ],
+  "Varrik": [],
+  "Aeryth": [],
   "Drogath": [
    1
   ],
@@ -67,21 +61,13 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
  },
  "verificati": {
-  "Vera": {
-   "1": [
-    2642053622,
-    456,
-    1888784673
-   ]
-  },
+  "Vera": {},
   "Nyx": {
    "1": [
     3419326075,
@@ -103,20 +89,8 @@
     1298844905
    ]
   },
-  "Varrik": {
-   "1": [
-    2019633930,
-    480,
-    3483361121
-   ]
-  },
-  "Aeryth": {
-   "1": [
-    2995762920,
-    455,
-    2066691233
-   ]
-  },
+  "Varrik": {},
+  "Aeryth": {},
   "Drogath": {
    "1": [
     4191363328,
@@ -138,13 +112,7 @@
     1330394491
    ]
   },
-  "Baldrik": {
-   "1": [
-    1254969863,
-    492,
-    995784954
-   ]
-  },
+  "Baldrik": {},
   "Durin": {
    "1": [
     19644249,
@@ -155,7 +123,7 @@
  },
  "in_breve": {
   "Vera": [
-   "Kacia apre a Calla e guarda se la pelle più sottile è conciata; Vera torna alle celle della soda e dice quanti vasi ci sono."
+   "Kacia al cancello e alla pelle più sottile; Vera, col Lexicon e il Cubo, legge a Baldrik quale nucleo va in quale guscio."
   ],
   "Nyx": [
    "Arzazi, libero dai mattoni, macina zolfo; Nyx fa acido solforico nella camera di piombo, serve per criolite e litio."
@@ -182,7 +150,7 @@
    "Porta su l'ultimo litio, scambia alla Great Magma Furnace i mattoni crudi con gli 84 cotti e li riporta; Aron passa al magma power plant."
   ],
   "Baldrik": [
-   "Smonta il Volt e monta i due nuclei della centrale; prova con la pompa e dice quali funzionano."
+   "Smonta il Volt e monta i due nuclei, stabilizzatore e logica, coi segni letti da Vera; prova con la pompa e dice quali ha montato."
   ],
   "Durin": [
    "Prima acido per la criolite, dalla fluorite, sotto la cappa nuova."
@@ -191,9 +159,9 @@
  "breve_di": {
   "Vera": [
    [
-    2642053622,
-    456,
-    1888784673
+    477412119,
+    492,
+    1323869630
    ]
   ],
   "Nyx": [
@@ -219,16 +187,16 @@
   ],
   "Varrik": [
    [
-    2019633930,
-    480,
-    3483361121
+    1566416688,
+    482,
+    2458561289
    ]
   ],
   "Aeryth": [
    [
-    2995762920,
-    455,
-    2066691233
+    11692900,
+    485,
+    601678959
    ]
   ],
   "Drogath": [
@@ -254,9 +222,9 @@
   ],
   "Baldrik": [
    [
-    1254969863,
-    492,
-    995784954
+    990601092,
+    490,
+    2479191101
    ]
   ],
   "Durin": [
@@ -269,9 +237,7 @@
  },
  "in_piu": {},
  "riletti_al": {
-  "Vera": {
-   "1": "2026-12-29_14"
-  },
+  "Vera": {},
   "Nyx": {
    "1": "2026-12-29_14"
   },
@@ -281,12 +247,8 @@
   "Julia": {
    "1": "2026-12-29_14"
   },
-  "Varrik": {
-   "1": "2026-12-29_14"
-  },
-  "Aeryth": {
-   "1": "2026-12-29_14"
-  },
+  "Varrik": {},
+  "Aeryth": {},
   "Drogath": {
    "1": "2026-12-29_14"
   },
@@ -296,12 +258,52 @@
   "Gromm": {
    "1": "2026-12-29_14"
   },
-  "Baldrik": {
-   "1": "2026-12-29_14"
-  },
+  "Baldrik": {},
   "Durin": {
    "1": "2026-12-29_14"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-29T17:24+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 29 dicembre 17:23: squadra attorno a Baldrik per un montaggio perfetto, con le doti di ognuno, il Lexicon e un tono positivo",
+   "prima": {
+    "Vera": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to stake the thinnest of the eight hides and see whether the tannin has gone clean through, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia aloud how many jars of strong lye stand full."
+   }
+  },
+  {
+   "ora": "2026-12-29T17:24+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 17:23: squadra attorno a Baldrik per un montaggio perfetto, con le doti di ognuno, il Lexicon e un tono positivo",
+   "prima": {
+    "Baldrik": "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. Fit its stabilizer control unit as feedback core into your stabilizer gimbal housing on the Brak II, and as logic core into your alien control unit housing your rectangular control unit module or the Volt's power distribution control unit, whichever wakes it, until the coolant pump runs steady through both housings. Tell Aeryth aloud which two cores work."
+   }
+  },
+  {
+   "ora": "2026-12-29T17:24+00:00",
+   "chi": [
+    "Varrik"
+   ],
+   "perche": "Davide, 29 dicembre 17:23: squadra attorno a Baldrik per un montaggio perfetto, con le doti di ognuno, il Lexicon e un tono positivo",
+   "prima": {
+    "Varrik": "Carry your insulated copper bus bars, bolted clamps and covered fuse block down to the Central Promenade. With the primary power source shut and off, bolt them on the deck of the Brak II itself, over every mesh splice of Baldrik's alien power plant. Then with your dwarven strength take away the chocks and the frame of basalt and hardwood, until the Brak II floats free and level again, a hovering cart with the whole plant riding on it, and push it along the promenade and back."
+   }
+  },
+  {
+   "ora": "2026-12-29T17:24+00:00",
+   "chi": [
+    "Aeryth"
+   ],
+   "perche": "Davide, 29 dicembre 17:23: squadra attorno a Baldrik per un montaggio perfetto, con le doti di ognuno, il Lexicon e un tono positivo",
+   "prima": {
+    "Aeryth": "On the Central Promenade build a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank fed with fresh water from the cistern and joined to the coolant pump, both riding on the cart. Then, with the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+   }
+  }
+ ]
 }
