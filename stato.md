@@ -12,7 +12,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Noon del 29 dicembre |
 |---|---|
-| Vera | Kacia prepara tannino fresco per le otto pelli; Vera manda le due celle della soda. |
+| Vera | Kacia prepara tannino fresco per le otto pelli e apre a Calla se suona al cancello; Vera manda le due celle della soda. |
 | Nyx | Porta sedici vasi crudi al forno elettrico, poi macina la fluorite per la criolite. |
 | Iris | Costruisce la cella piccola del litio in grafite e acciaio, poi altri anodi. |
 | Julia | Sente da Aron le macchine fatte e lo manda a cuocere i mattoni alla Great Magma Furnace; poi costruisce il carico di prova a gradini per la fonte. |
