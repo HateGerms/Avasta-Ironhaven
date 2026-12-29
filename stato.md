@@ -12,7 +12,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Afternoon del 29 dicembre |
 |---|---|
-| Vera | Kacia apre a Calla se suona e aiuta Nyx; Vera manda le due celle della soda. |
+| Vera | Kacia apre a Calla e aiuta Nyx; Vera, col Cubo e il Lexicon, legge a Baldrik i segni della fonte e dei suoi pezzi prima dell'avvio. |
 | Nyx | Guarda se la fibra d'ibisco si stacca e la pulisce tutta; se no lavora il tannino nelle pelli. |
 | Iris | Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio. |
 | Julia | Prepara il carico a gradini senza collegarlo alla fonte e mette solo quattro lampade; poi chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei. |
@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio. |
 | Nymeris | Se il recipiente a pressione è freddo lo apre, filtra e fa depositare l'allumina; se no fonde altra malachite. |
 | Gromm | Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath. |
-| Baldrik | Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade. |
+| Baldrik | Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo, che ha già svegliato un motore alieno; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade. |
 | Durin | Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite. |
 
 ## Com'è andato l'ultimo turno
@@ -54,7 +54,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Accensione della centrale** · entro l'Afternoon del 29 dicembre · Giunti isolati, stima di Baldrik prima dell'avvio, accensione solo su quattro lampade
+- **Accensione della centrale** · entro l'Afternoon del 29 dicembre · Giunti isolati, stima di Baldrik prima dell'avvio, con Vera che gli legge i segni della fonte col Cubo e il Lexicon (Davide, 13:19), accensione solo…
 - **Lega alluminio-litio** · entro l'Afternoon del 29 dicembre · Recipiente a pressione aperto e filtrato, cappa per la criolite, telaio degli anodi, litio in terrazza e macinato
 - **Mattoni e vasi** · entro l'Afternoon del 29 dicembre · Aron cuoce gli 84 mattoni, Lollino finisce i 16 vasi e pressa con Arzazi per l'ultima volta
 - **Mulino a sfere** · entro l'Afternoon del 29 dicembre · Quanto litio macina Drogath in un turno

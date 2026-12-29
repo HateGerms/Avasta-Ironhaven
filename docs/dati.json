@@ -17,8 +17,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Kacia apre a Calla se suona e aiuta Nyx; Vera manda le due celle della soda.",
-     "en": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
+     "it": "Kacia apre a Calla e aiuta Nyx; Vera, col Cubo e il Lexicon, legge a Baldrik i segni della fonte e dei suoi pezzi prima dell'avvio.",
+     "en": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then on the Central Promenade, before any start, use the Thirty Six Sided Cube, which holds the aliens' knowledge, and your Lexicon of the alien tongue to read Baldrik the signs on the primary power source and its parts, how it works, how it is tuned and what fills its two empty housings. Put both back in your pack and stay behind the blast shield."
     }
    ]
   },
@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade.",
-     "en": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many times beyond the Great Dynamo and all human power it can give. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
+     "it": "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo, che ha già svegliato un motore alieno; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade.",
+     "en": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand, which once woke an alien motor, on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many Great Dynamos it equals. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
     }
    ]
   },
@@ -746,8 +746,8 @@
    "turno": "2026-12-29_14",
    "entro": "Entro l'Afternoon del 29 dicembre",
    "prossimo": true,
-   "corto": "Giunti isolati, stima di Baldrik prima dell'avvio, accensione solo su quattro lampade",
-   "ora": "Giunti isolati, stima di Baldrik prima dell'avvio, accensione solo su quattro lampade; la misura a gradini in un turno dopo. Prima, il palmo nudo sulla fonte e sull'instradamento. Al giro delle 14:35: le parole esatte, la stima, se la control unit è ancora vuota e se restano solo due celle, a Davide. All'Evening Varrik porta giù le sbarre isolate e le monta sul carro; Baldrik toglie cunei e telaio e prova che il Brak II galleggi e si muova con la fonte sopra",
+   "corto": "Giunti isolati, stima di Baldrik prima dell'avvio, con Vera che gli legge i segni della fonte col Cubo e il Lexicon (Davide, 13:19), accensione solo…",
+   "ora": "Giunti isolati, stima di Baldrik prima dell'avvio, con Vera che gli legge i segni della fonte col Cubo e il Lexicon (Davide, 13:19), accensione solo su quattro lampade; la misura a gradini in un turno dopo. Prima, il palmo nudo sulla fonte e sull'instradamento. Al giro delle 14:35: le parole esatte, la stima, se la control unit è ancora vuota e se restano solo due celle, a Davide. All'Evening Varrik porta giù le sbarre isolate e le monta sul carro; Baldrik toglie cunei e telaio e prova che il Brak II galleggi e si muova con la fonte sopra",
    "finora": ""
   },
   {
@@ -1032,7 +1032,7 @@
      "turno": "",
      "quando": "",
      "corto": "Due celle in funzione",
-     "testo": "Due celle in funzione. Vera ne fa ancora all'Afternoon del 29, per la seconda carica del recipiente a pressione"
+     "testo": "Due celle in funzione. Ferme all'Afternoon del 29, perché Vera aiuta Baldrik alla fonte; poi altra soda per la seconda carica del recipiente a pressione"
     },
     {
      "nome": "Recipiente a pressione, dalla bauxite all'allumina",
