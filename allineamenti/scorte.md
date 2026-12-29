@@ -24,24 +24,25 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 29 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
-| Raw copper | over 2 loads | Unsmelted malachite: 2 loads on the terrace, next to the big arc furnace, plus what is left of the first one; 1 more was still at the old workings in the Afternoon of Dec 28 | Gromm, Noon of Dec 29 | Brass, cell busbars |
-| Copper ingots | under 18 | On the terrace. Iris cut clamps and straps for the anodes from them, how many is not told | Iris, Evening of Dec 29 | Cell busbars, wire, brass |
+| Raw copper | about 2 loads | Unsmelted malachite and native copper on the terrace, next to the big arc furnace, minus a small charge melted by Varrik; 1 more was still at the old workings in the Afternoon of Dec 28 | Varrik, Midnight of Dec 29 | Thick busbars, brass |
+| Copper ingots | 0 | The last ones went into the busbars of the aluminum cell | Varrik, Midnight of Dec 29 | Cell busbars, wire, brass |
 | Graphite | 3 loads | Still at the old workings; the heap on the terrace is finished | Iris, Noon of Dec 29 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | In process | The heap is in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
-| Lithium ore | 1 load, 2 batches | One batch roasted, white powder in the lidded steel tubs next to the ball mill; a second one in the kiln; 1 load of broken ore next to the mill, the rest at the vein | Julia, Evening of Dec 29 | Lithium cell |
+| Lithium ore | 2 batches roasted | White powder in lidded steel tubs at the laboratory, next to the acid rack; more ore ground into powder next to the mill, still to roast; the rest at the vein | Gromm and Drogath, Midnight of Dec 29 | Lithium cell |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
 
 ### Chemicals
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Strong sulfuric acid | 2.5 jars and a new lot | 2 full kaolin jars and a half-full one, stoppered, at the laboratory; plus the new acid from the lead chamber on the stone rack, still to concentrate, jars not counted aloud | Nyx, Evening of Dec 29 | Cryolite, laboratory |
+| Strong sulfuric acid | 5.5 jars | 3 new kaolin jars on the stone rack, plus the 2 full ones and the half-full one from before | Nyx to Durin, Midnight of Dec 29 | Lithium, cryolite |
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
-| Hydrofluoric acid | 1 vessel | Lead vessel, sealed and marked, under the running hood at the laboratory | Durin, Evening of Dec 29 | Cryolite |
-| Strong caustic soda | 5 jars in process | The 5 jars are in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina from bauxite |
-| Alumina | 1 charge | Washed, drying on the trays next to the electric forges; the clear liquid is in a lidded steel tub | Nymeris, Evening of Dec 29 | Aluminum cell, cryolite |
+| Hydrofluoric acid | 0 | All used in the first cryolite | Durin, Midnight of Dec 29 | Cryolite |
+| Cryolite | 1 pan in process | Washed, drying on sheet lead at the laboratory | Durin to Nyx, Midnight of Dec 29 | Aluminum cell |
+| Strong caustic soda | 2 jars, 5 in process | 2 full jars at the laboratory; the other 5 are in the second charge of the pressure vessel | Vera to Kacia, Midnight of Dec 29 | Alumina from bauxite |
+| Alumina | 30 jars | Fired white, in a lidded steel tub on the terrace; a second charge is still inside the pressure vessel | Nymeris to Fabbro, Midnight of Dec 29 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
 | Sulfur | not counted | The ground sulfur in the jars had run out by the Pre-dawn of Dec 28, then Arzazi ground more at Noon, how much is not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24) | Kacia to Nymeris, Pre-dawn of Dec 28; Nymeris, Noon of Dec 28; inventory | Powder, primers |
@@ -70,7 +71,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Food supplies | 12-14 days | Rations, the same number as the night before; the salted boar meat is under its own item | Kacia to Nymeris, Pre-dawn of Dec 29 | Everyone |
 | Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
 | Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
-| Finished hides | 8 in process | 8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is checking whether the thinnest is tanned | Kacia to Vera, Evening of Dec 29 | Leather, protective gear |
+| Finished hides | 8 in process | 8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is oiling and stretching the thinnest ones, how many is not told yet | Kacia to Vera, Midnight of Dec 29 | Leather, protective gear |
 | Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
 | Hibiscus bundles | 14 | Soaking, weighted down, in the non-drinking water tubs | Kacia to Vera, Midnight of Dec 28 | Bast fiber, thread, cloth |
@@ -82,9 +83,9 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Firebricks | 80 ready, 84 firing | 18 more are laid in the cell floor; the 80 fired and good ones are on the terrace; the 84 are firing at the Great Magma Furnace | Lollino and Gromm, Evening of Dec 29 | Aluminum cell, which needs 152 (Durin) |
-| Jars with lids | 15, all in use | Fired and good, now holding the lithium inside the electric kiln, plus 1 with a thin crack set aside; 11 raw ones on the rack | Julia, Evening of Dec 29 | Soda, acid, roasting the alumina |
-| Matching steel crates | 8 | Empty, on the terrace | Fabbro to Nymeris, Evening of Dec 29 | Swapping full for empty with Kacia |
+| Firebricks | 80 ready | 98 more are already laid in the cell; the 80 good ones of the second firing are on the terrace | Iris and Gromm, Midnight of Dec 29 | Aluminum cell, which needs 152 (Durin) |
+| Jars with lids | 15 | Fired and good, empty again after the alumina, plus 1 with a thin crack set aside; 11 raw ones on the rack | Nymeris, Midnight of Dec 29 | Soda, acid, roasting the alumina |
+| Matching steel crates | 8 | Empty, in Kacia's stores in Zone D | Gromm, Midnight of Dec 29 | Swapping full for empty with Kacia |
 | Dry firewood | 1 cart | A full Brak cart, next to the pantry and the hearth | Gromm to Kacia, Noon of Dec 28 | Hearth, kitchen |
 | Charcoal | unknown | The reserves are running out | Kacia to Nymeris, Pre-dawn of Dec 28 | Powder |
 
@@ -95,7 +96,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Electric motors | 13 | All finished: the twelfth is on the ball mill; the thirteenth drives the hood fan; the eleventh drives the power plant fan on the Brak II | Aeryth, Evening of Dec 29 | Machines, testing the source |
 | Insulated copper wire | partly used | Varrik's spools | Varrik's Gear | Telephone, motors |
 | Insulated telephone line | 46 m | 65 new meters minus the 19 laid in the Morning of Dec 28 | Aeryth, Morning of Dec 28 | Telephone, finished |
-| Graphite parts for the cell | 9 anodes, 3 slabs | The anodes hang from the frame, the 3 cathode slabs are still to lay, on the terrace | Iris, Evening of Dec 29 | Aluminum cell |
+| Graphite parts for the cell | 9 anodes, 3 slabs | The anodes hang from the frame, the 3 cathode slabs are bolted to the cell floor | Iris, Midnight of Dec 29 | Aluminum cell |
 | Steel balls for the mill | 22 | Tempered | Durin, Midnight of Dec 28 | Ball mill |
 
 ### Alien Tech
@@ -149,6 +150,9 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Strong caustic soda, Vera alone with two cells | 2 jars in one turn | Morning of Dec 29 |
 | Strong caustic soda, Vera alone with two cells | 3 jars in one turn | Noon of Dec 29 |
 | Strong acid, Nymeris | 2 jars and a half from 7 diluted jars, in two and a half hours of boiling | Afternoon of Dec 28 |
+| Strong acid, Nyx on the hotplate | 3 jars in one turn | Midnight of Dec 29 |
+| Strong caustic soda, Vera alone with two cells | 2 jars in one turn | Midnight of Dec 29 |
+| Alumina, Nymeris in the electric kiln | 30 jars fired in one turn, in two loads | Midnight of Dec 29 |
 
 ### Ammunition
 
@@ -186,7 +190,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Firebricks, Lollino | 18 per turn | Noon of Dec 28 |
 | Firebricks, Lollino | 20 per turn | Afternoon of Dec 28 |
 | Firebricks, Lollino and Arzazi together | 30 pressed per turn | Noon of Dec 29 |
-| Bricks at the Great Magma Furnace | 80 good out of 84 in a single firing | Evening of Dec 29 |
+| Bricks at the Great Magma Furnace | 80 good out of 84 in one firing, twice in a row | Midnight of Dec 29 |
 | Steel crates, Fabbro | 8 in two turns | Evening of Dec 29 |
 
 ### Parts & Electrics

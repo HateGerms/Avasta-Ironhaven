@@ -2,35 +2,35 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-29_18 · Evening del 29 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-29_18.md))
+**Ultimo turno verificato** · 2026-12-29_22 · Midnight del 29 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-29_22.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Midnight del 29 dicembre alle 22:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-29_18.json)).
+**Prossimi turni** · Pre-dawn del 30 dicembre alle 02:00 e Morning del 30 dicembre alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-29_22.json)).
 
 ## Ordini che girano
 
-| Chi | Midnight del 29 dicembre |
-|---|---|
-| Vera | Kacia finishes the hides already tanned and says how many; Vera makes more soda, because the 5 jars went into the second charge. |
-| Nyx | Concentrates the new sulfuric acid and says how many strong jars there are: it is for the lithium. |
-| Iris | Lollino and Arzazi line the cell with the 80 bricks; Iris lays the three graphite slabs of the cathode. |
-| Julia | Builds the mightiest ring ammeter she can for the alien power plant: a ring that closes around one busbar without touching it, with three needles. |
-| Varrik | Copper busbars for the aluminum cell, with a big switch; if needed he smelts more malachite. |
-| Aeryth | Finishes the big water tank and tests the cooling, with the source switched off. |
-| Drogath | Keeps the second charge under pressure and meanwhile grinds more lithium; light work, because he is tired. |
-| Nymeris | Fabbro makes ladle, crust breaker and molds for the aluminum; Nymeris roasts the alumina in the electric kiln. |
-| Gromm | Takes the 8 crates to Kacia and the roasted lithium to the laboratory, then brings Aron and the last fired bricks home. |
-| Baldrik | Helps with the tank, tightens the whole power plant and says which bars need to be thicker; source off. |
-| Durin | First cryolite, from the fluorite acid and the alumina. |
+| Chi | Pre-dawn del 30 dicembre | Morning del 30 dicembre |
+|---|---|---|
+| Vera | Second visit to Drone163, with Gromm as escort: shows him the Cube face by face, then sleeps. | Kacia tests the hibiscus fiber; Vera turns Nyx's lithium crust into white lithium salt. |
+| Nyx | Bakes the roasted lithium with the strong sulfuric acid into dry crust, all shift. | Says how many jars of lithium crust are ready, then sleeps until noon. |
+| Iris | Covers the anodes and the open cell against dust, then sleeps. | Lollino and Arzazi finish the cell walls; Iris builds the thermocouple. |
+| Julia | Leaves the ring ammeter on the L.U.N.A. console for Aeryth, then sleeps. | Builds a second, far bigger test load: twenty-four steel strips with their switches. |
+| Varrik | Stacks the best malachite and native copper ready to melt, then sleeps. | Casts new main output busbars, three times as thick, and bolts them on with Baldrik. |
+| Aeryth | Feeds Doghdba and Zippy, then sleeps. | Marks the three scales of the ring ammeter, with the source off. |
+| Drogath | A big hot meal and rest by the hearth, then sleeps. | Fabbro starts the wheels of the second cart; Drogath opens the pressure vessel and grinds bauxite. |
+| Nymeris | Hears Kacia's stock report, sends her to bed and sleeps. | Filters the second charge and dries the new alumina. |
+| Gromm | Escorts Vera to Drone163, then sleeps. | Sends Aron to three machines, then brings home the last malachite and the graphite. |
+| Baldrik | Studies two groups of alien components, then sleeps. | Takes off the thin main busbars, strengthens the inner joints and fits the thick ones with Varrik. |
+| Durin | Spreads the cryolite to dry by the warm hood, then sleeps. | Digs fluorite and grinds it for the next cryolite. |
 
 ## Com'è andato l'ultimo turno
 
-Evening del 29 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-29_18.md).
+Midnight del 29 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-29_22.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo l'Evening ([lettura](letture/2026-12-29_18.json)).
+Dalle schede lette dopo la Midnight ([lettura](letture/2026-12-29_22.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Dalle schede lette dopo l'Evening ([lettura](letture/2026-12-29_18.json)).
 | Nyx | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Aeryth | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
 | Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
@@ -54,27 +54,26 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro la Midnight del 29 dicembre · Source switched off, no power measurement until there is a much more powerful gauge
-- **Aluminum-lithium alloy** · entro la Midnight del 29 dicembre · Cryolite, roasted alumina, cathode and walls of the cell, busbars, concentrated acid, second charge under pressure
-- **Bricks and jars** · entro la Midnight del 29 dicembre · Gromm brings Aron and the second firing home, and says how many bricks are good
-- **Hides in the tannin** · entro la Midnight del 29 dicembre · Kacia finishes the thin ones already tanned and says how many
-- **Recharging station** · entro il Pre-dawn del 30 dicembre · One of the cells taken off the power plant gets charged in the Morning of Dec 30, an order written at the 22:35 round, because at Midnight whoever…
-- **Hibiscus fiber** · entro il Pre-dawn del 30 dicembre · It gets checked again in the Morning of Dec 30, an order written at the 22:35 round
-- **L.U.N.A. console** · entro il Pre-dawn del 30 dicembre · A mention inside a real job, so the narrator remembers it
+- **Hides in the tannin** · entro il Pre-dawn del 30 dicembre · Kacia tells Nymeris how many thin hides are finished
+- **L.U.N.A. console** · entro il Pre-dawn del 30 dicembre · Julia sets the ring ammeter on it, so the narrator remembers it
+- **Alien power plant** · entro il Morning del 30 dicembre · Thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by Julia
+- **Aluminum-lithium alloy** · entro il Morning del 30 dicembre · Nyx bakes the lithium with the acid
+- **Hibiscus fiber** · entro il Morning del 30 dicembre · Kacia tests whether the fiber slips off the stems
+- **Recharging station** · entro l'Afternoon del 30 dicembre · In the Morning the big arc furnace melts copper, and the Noon may have the measurement
 
 ## Progetti
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Fan and big tank; da fare 2, fatti 16
-- **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Firebricks, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 6
+- **Brak II primary source** · si lavora a: Pump driven by the source, Alien parts on the source; da fare 2, fatti 16
+- **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 7
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito
 - **Selector telephone** · finito
 - **Motorized spinning wheel** · finito
 - **Mine rails** · fermo: Paused by Davide's decision (Dec 27, 18:35)
-- **Crates and second cart** · niente in lavorazione; da fare 1, fatti 1
-- **Instruments and welding** · si lavora a: Needle gauge for heavy currents; da fare 2, fatti 0
+- **Crates and second cart** · si lavora a: Second cart, made to fit the crates; da fare 0, fatti 1
+- **Instruments and welding** · si lavora a: Needle gauge for heavy currents, Thermocouple for kilns and cell; da fare 1, fatti 0
 
 In coda: Bronze, then stainless steel, New motors, Aron's tools, Loot of the first cart, Nyx's silencer and sniper rifle.
 
@@ -82,12 +81,13 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 51 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 29: Copper ingots, Ground bauxite, Lithium ore, Strong sulfuric acid, Hydrofluoric acid, Strong caustic soda, Alumina, Finished hides, Firebricks, Jars with lids, Matching steel crates, Electric motors, Graphite parts for the cell, Alien power plant.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 29: Raw copper, Lithium ore, Strong sulfuric acid, Cryolite, Strong caustic soda, Alumina, Finished hides, Firebricks, Jars with lids, Matching steel crates, Graphite parts for the cell, Copper ingots, Hydrofluoric acid.
 - Shortages, Pre-dawn of Dec 29: tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth.
 
 ## Macchine
 
 Il narratore ne ricorda 32 su 32 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
+- Scadono domani: Cooling beds.
 
 ## Ratiba
 

@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [29/12/26 · 18](../registri/2026-12-29_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [29/12/26 · 22](../registri/2026-12-29_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **19**.
 
@@ -19,11 +19,11 @@ Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narrat
 
 ## Scadenze
 
-Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 29/12/26. La data è il giorno della scadenza.
+Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 30/12/26. La data è il giorno della scadenza.
 
 - **Scadute, da far nominare** · nessuna
-- **Scadono domani, 30/12** · nessuna
-- **Poi** · Cooling beds · 31/12; Geared capstan winch 8 to 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Charging and motor testing station · 01/01; Horizontal boring machine · 02/01; Telephone selector switchboard · 02/01; Motorized spinning wheel · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Motorized trip hammer · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Wire drawing bench · 02/01; Screw press · 02/01; Big arc furnace · 03/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Electric ceramic kiln · 03/01; Stamp mill (fuori casa) · 03/01; Older DC motor driven automated rolling mill · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Ball mill · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Lead screw lathe · 03/01; Pillar drill press · 03/01; Second turbine · 03/01
+- **Scadono domani, 31/12** · Cooling beds
+- **Poi** · Geared capstan winch 8 to 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Charging and motor testing station · 01/01; Horizontal boring machine · 02/01; Telephone selector switchboard · 02/01; Motorized spinning wheel · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Motorized trip hammer · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Wire drawing bench · 02/01; Screw press · 02/01; Big arc furnace · 03/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Electric ceramic kiln · 03/01; Stamp mill (fuori casa) · 03/01; Older DC motor driven automated rolling mill · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Ball mill · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Lead screw lathe · 03/01; Pillar drill press · 03/01; Second turbine · 03/01
 
 ## Dimenticate fuori casa
 
@@ -32,7 +32,7 @@ Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 
 - Eastern brick kiln · Tolte cenere e roccia sfaldata, lo dice a Julia · ultima menzione 29/12/26 · 06
 - Great power plant · nominati Great Turbine, Great Dynamo e reostato ad acqua salata · ultima menzione 29/12/26 · 18
 - Stamp mill · Spazzolato e oliato, lo dice a Julia · ultima menzione 29/12/26 · 06
-- Great Magma Furnace · Evening del 29: esce la prima cottura di mattoni, entra la seconda · ultima menzione 29/12/26 · 18
+- Great Magma Furnace · Midnight del 29: scaricata la seconda cottura di mattoni, 80 buoni su 84 · ultima menzione 29/12/26 · 22
 - Magma power plant · nominato pezzo per pezzo, cenere spazzata e oliato · ultima menzione 29/12/26 · 18
 - Iron charcoal retort · Service fatto, lo dice a Julia · ultima menzione 29/12/26 · 10
 
@@ -48,6 +48,8 @@ Nessuna assenza esplicita da verificare.
 
 ## Riscontri agli incarichi di Aron
 
+- [29/12/26 · 22](../registri/2026-12-29_22.md) · Riscontri **2/2**.
+  - Controlli aggiuntivi · Eastern brick kiln, Great power plant, Stamp mill, Great Magma Furnace, Second turbine
 - [28/12/26 · 22](../registri/2026-12-28_22.md) · Riscontri **6/12**.
   - Senza riscontro · Eastern brick kiln, Stamp mill, Cooling beds, Motorized trip hammer, Great Magma Furnace, Mark II Cavern Dynamo
   - Controlli aggiuntivi · Great power plant
@@ -61,6 +63,7 @@ Nessuna assenza esplicita da verificare.
 
 ## Ultimi rapporti di fine giornata
 
+- [29/12/26 · 22](../registri/2026-12-29_22.md) · **assente** · Aron rientra dalla Great Magma Furnace coi mattoni e scende da Kacia; nessuna macchina affidata in questo turno.
 - [28/12/26 · 22](../registri/2026-12-28_22.md) · **assente** · Midnight: Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace. Aron dà a Drogath la cinghia del mulino e parte; nel turno non torna a dire quali ha fatto. Maglio a motore e Mark II Cavern Dynamo chiuse come rimesse da Ratiba.
 - [27/12/26 · 22](../registri/2026-12-27_22.md) · **ricevuto** · Julia chiama Aron al tubo da Zone D. Centrale grande in ordine, lathe bed boring machine e horizontal boring machine spazzolate e oliate, perforatrice per canne ancora da completare.
 - [26/12/26 · 22](../registri/2026-12-26_22.md) · **ricevuto** · Julia chiama Aron al tubo dalla terrazza. Tornio e alesatrice orizzontale in ordine, perforatrice per canne senza giunto del motore, banco di rigatura non montato.
@@ -108,7 +111,7 @@ Fonderia
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [29/12/26 · 10](../registri/2026-12-29_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 03/01/27 | Affiancato | Noon del 29: Nymeris ci fonde la malachite in ventotto lingotti di rame |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [28/12/26 · 14](../registri/2026-12-28_14.md) | [28/12/26 · 14](../registri/2026-12-28_14.md) | 02/01/27 | Affiancato | Aron all'Afternoon del 28: service fatto; aggiunge «noting the cracked seals» senza dire di quale delle tre macchine, da verificare |
-| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [29/12/26 · 18](../registri/2026-12-29_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 03/01/27 | Affiancato | Evening del 29: prima infornata di litio cotta, la seconda dentro |
+| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [29/12/26 · 22](../registri/2026-12-29_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 03/01/27 | Affiancato | Midnight del 29: due infornate di allumina, trenta vasi |
 
 ### Sollevamento sulla terrazza
 
@@ -149,7 +152,7 @@ Pendio est
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Great Magma Furnace](../fonti/05.md#L85) ★ · magma | [29/12/26 · 18](../registri/2026-12-29_18.md) | [29/12/26 · 06](../registri/2026-12-29_06.md) | 03/01/27 | Scorta | Evening del 29: esce la prima cottura di mattoni, entra la seconda |
+| [Great Magma Furnace](../fonti/05.md#L85) ★ · magma | [29/12/26 · 22](../registri/2026-12-29_22.md) | [29/12/26 · 06](../registri/2026-12-29_06.md) | 03/01/27 | Scorta | Midnight del 29: scaricata la seconda cottura di mattoni, 80 buoni su 84 |
 | [Stamp mill](../fonti/05.md#L85) ★ · frantoio | [29/12/26 · 06](../registri/2026-12-29_06.md) | [29/12/26 · 06](../registri/2026-12-29_06.md) | 03/01/27 | Scorta | Spazzolato e oliato, lo dice a Julia |
 
 ### Forno di mattoni
@@ -210,7 +213,7 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [29/12/26 · 18](../registri/2026-12-29_18.md) | — | 03/01/27 | Aron | Evening del 29: fermo, litio e bauxite già macinati |
+| [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [29/12/26 · 22](../registri/2026-12-29_22.md) | — | 03/01/27 | Aron | Midnight del 29: macina litio per tutto il turno |
 
 ★ Macchinario prioritario.
 
