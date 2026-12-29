@@ -15,8 +15,9 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 | Penetratori di tungsteno | 36 nella cassa imbottita, sul banco di caricamento | Iris a Baldrik, Pre-dawn del 28 | Cartucce |
 | Salnitro raffinato | circa 26 libbre secondo Kacia al Pre-dawn del 28, più 22 raffinate al Morning e 8 al Noon; meno i lotti di polvere di Arzazi | Kacia e Nymeris, 28 dicembre | Polvere |
 | Crosta di salnitro grezza | finita: l'ultimo sacco lavorato al Noon del 28 | Nymeris, Noon del 28 | Salnitro |
-| Acido solforico forte | 2 giare di caolino piene e una a metà, tappate, sulla rastrelliera: sono le 7 giare diluite concentrate; camera di piombo accesa dal Noon del 28 | Nymeris a Kacia, Afternoon del 28 | Criolite, laboratorio |
-| Soda caustica forte | 6 vasi pieni col coperchio al laboratorio; due celle in funzione, le manda Vera. Al Pre-dawn del 29 Gromm li porta in terrazza, al recipiente a pressione | Vera a Kacia, Midnight del 28 | Allumina dalla bauxite |
+| Acido solforico forte | 2 giare di caolino piene e una a metà, tappate, al laboratorio: sono le 7 giare diluite concentrate; camera di piombo accesa dal Noon del 28 | Kacia a Nymeris, Pre-dawn del 29 | Criolite, laboratorio |
+| Acido nitrico | un primo piccolo lotto al laboratorio, secondo Kacia; nessun ordine l'ha chiesto e nessuna cronaca lo racconta: da verificare | Kacia a Nymeris, Pre-dawn del 29 | Da decidere |
+| Soda caustica forte | 6 vasi pieni col coperchio in terrazza, in piedi accanto al recipiente a pressione; un resto nella padella al laboratorio, dove restano le due celle | Gromm e Kacia a Nymeris, Pre-dawn del 29 | Allumina dalla bauxite |
 | Zolfo | macinato finito nei vasi al Pre-dawn del 28, poi Arzazi ne ha macinato al Noon, quanto non è detto; croste grezze e pani in Zone D, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 28; Nymeris, Noon del 28; inventario | Polvere, inneschi |
 | Carbone | quantità ignota; le riserve stanno finendo | Kacia a Nymeris, Pre-dawn del 28 | Polvere |
 | Potassa | usata per il clorato all'Evening del 27; resto ignoto | Nymeris | Inneschi |
@@ -24,32 +25,35 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 | Sabot armor piercing | 69 sul banco di caricamento, più 4 fuori misura nella scatola del banco | Iris, Pre-dawn del 28 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
 | Cartucce armor piercing pronte | Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha l'altra Gatling, col caricatore da 40 carico: quante cartucce non è scritto. Le Gatling sono due, una a testa (schede del 16 dicembre, [inventario](inventario.md)). Niente totale, perché le dotazioni in comune non si sommano | Gear, Midnight del 28 | Difesa |
-| Vasi col coperchio vuoti | 16 cotti coi coperchi portati al laboratorio all'Evening del 28, meno quelli riempiti di soda, 2 all'Evening e 1 e un resto alla Midnight; 43 crudi sulla rastrelliera | Vera, Evening e Midnight del 28; Kacia, Pre-dawn del 28 | Soda, acido, cottura dell'allumina |
-| Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
+| Vasi col coperchio vuoti | Cotti: stanno finendo, Kacia non dice quanti; erano 16 all'Evening del 28, meno quelli riempiti di soda. Crudi: 27 ad asciugare sulla rastrelliera | Kacia a Nymeris, Pre-dawn del 29 | Soda, acido, cottura dell'allumina |
+| Acciaio da utensili | 23 barre e grezzi da tornio, scelti | Kacia a Nymeris, Pre-dawn del 29 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
-| Motori elettrici | 12 finiti: il dodicesimo è sul mulino a sfere; l'undicesimo, finito e provato all'Evening del 27, è libero e al Pre-dawn del 29 va accanto al Brak II. Il tredicesimo è avvolto e verniciato, da montare | Julia, Midnight del 28; Durin, Midnight del 28 | Macchine, prova della fonte |
-| Viveri | razioni per 12-14 giorni, più la carne salata del cinghiale | Kacia a Nymeris, Pre-dawn del 28; Vera, Afternoon del 28 | Tutti |
+| Motori elettrici | 12 finiti: il dodicesimo è sul mulino a sfere; l'undicesimo, con puleggia a gradini, interruttore e fusibile, è sulle lastre accanto al Brak II. Il tredicesimo è avvolto e verniciato, ad asciugare nella nicchia calda di Zone D, da montare | Durin e Julia, Pre-dawn del 29 | Macchine, prova della fonte |
+| Viveri | razioni per 12-14 giorni, lo stesso numero della notte prima; la carne salata del cinghiale sta alla sua voce | Kacia a Nymeris, Pre-dawn del 29 | Tutti |
 | Ferro nativo | 4 carichi al big arc furnace, in parte usati da Durin; 2 alla baia di carico | Gromm, Pre-dawn del 28 | Acciaio |
 | Filo di bast | 1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28 | Vera, Noon del 28 | Tela, bende |
-| Tela di bast | 14 braccia sulla mensola asciutta: 7 di Nyx e 7 di Vera; la tela di prima è diventata 66 bende | Nyx, Morning del 28; Vera, Noon del 28 | Bende |
+| Tela di bast | 14 braccia sulla mensola asciutta al Noon del 28, 7 di Nyx e 7 di Vera; al Pre-dawn del 29 Kacia la dà fra ciò che sta finendo, senza numero | Vera, Noon del 28; Kacia a Nymeris, Pre-dawn del 29 | Bende |
+| Bende pulite | 66 arrotolate | Kacia a Nymeris, Pre-dawn del 29 | Infermeria |
 | Linea telefonica isolata | 65 metri nuovi meno i 19 stesi al Morning del 28 | Aeryth, Morning del 28 | Telefono finito |
-| Rame grezzo | 3 carichi alla baia di carico, 1 alle vecchie coltivazioni | Gromm, Noon del 28; Drogath, Afternoon del 28 | Ottone, sbarre della cella |
-| Grafite | 1 carico alla baia di carico, in un mucchio asciutto; 3 ancora alle vecchie coltivazioni. Al Pre-dawn del 29 Gromm porta il carico in terrazza | Gromm, Midnight del 28 | Celle dell'alluminio e del litio |
+| Rame grezzo | Malachite non fusa: 1 carico in terrazza e 2 alla baia di carico; alle vecchie coltivazioni ne restava 1 all'Afternoon del 28 | Kacia a Nymeris, Pre-dawn del 29 | Ottone, sbarre della cella |
+| Lingotti di rame | Finiti in terrazza | Kacia a Nymeris, Pre-dawn del 29 | Sbarre della cella, filo, ottone |
+| Grafite | 1 carico in terrazza, in un mucchio asciutto accanto al motorized lathe; 3 ancora alle vecchie coltivazioni | Gromm, Pre-dawn del 29 | Celle dell'alluminio e del litio |
 | Galena | 2 carichi in terrazza, accanto alle forge elettriche; 1 alla baia di carico. Alle vecchie coltivazioni non ne resta | Gromm, Midnight del 28 | Piombo per il recipiente della criolite |
-| Cinghiale gigante | Macellato: carne salata nella cella del Frozen Ember; tendini appesi ad asciugare; grasso nel calderone del sego; pelle scarnata e nel bagno di tannino dall'Evening del 28. Pesi non detti | Vera, Afternoon del 28; Nyx, Evening del 28 | Viveri, pemmican, cuoio, tendini |
+| Cinghiale gigante | Macellato: carne salata nella cella del Frozen Ember; grasso nel calderone del sego; pelle scarnata e nel bagno di tannino dall'Evening del 28. Pesi non detti | Vera, Afternoon del 28; Nyx, Evening del 28 | Viveri, pemmican, cuoio, tendini |
+| Filo e corda di tendine | Rotoli di filo da cucire e di corda sulla mensola asciutta, dai tendini più asciutti del cinghiale; numero non detto. Gli altri tendini restano appesi nel Drying House | Nyx, Pre-dawn del 29 | Cuciture del cuoio, legature |
 | Pelli finite | Nessuna: le 4 sono diventate 2 completi per la soda calda. Nel bagno di tannino 8 pelli, 2 di cinghiale gigante e 6 di capra e volpe, non ancora conciate fino in fondo | Nyx a Kacia, Midnight del 28 | Cuoio, protezioni |
 | Fasci d'ibisco | 14 fasci a bagno, zavorrati, nelle vasche dell'acqua non potabile | Kacia a Vera, Midnight del 28 | Fibra di bast, filo, tela |
 | Legna secca | un carro del Brak pieno, accanto a dispensa e focolare | Gromm a Kacia, Noon del 28 | Focolare, cucina |
 | Mattoni refrattari | 18 in cottura nel forno dei vasi dall'Evening del 28; gli altri crudi, pressati da Lollino e Arzazi, ad asciugare sulla terrazza. Si contano cotti | Nymeris, Midnight del 28 | Cella dell'alluminio |
 | Montanti di lega alluminio-litio | 4 sul Brak II | Baldrik a Kacia, Noon del 28 | Sabot, quando Davide riapre |
-| Canne da 14,50 mm | 2 da 95 cm forate, provate col calibro a tampone e rigate | Iris a Durin, Midnight del 28 | Da decidere con Davide |
+| Canne da 14,50 mm | 2 da 95 cm forate, provate col calibro a tampone e rigate; oliate e avvolte in tela unta, sulla rastrelliera accanto al mechanical rifling bench | Iris, Pre-dawn del 29 | Da decidere con Davide |
 | Pezzi della fonte | Tutti montati sul Brak II; prima accensione riuscita alla Midnight del 28, due volte. Fusibili di stagno di Varrik: 15 | Baldrik, Varrik e Aeryth, Midnight del 28 | Prova col motore al Morning del 29 |
-| Completi per la soda calda | 2, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego, appesi alla conceria; al Pre-dawn del 29 Nyx li porta al recipiente a pressione | Nyx a Kacia, Midnight del 28 | Recipiente a pressione |
+| Completi per la soda calda | 2, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego, appesi accanto al recipiente a pressione in terrazza | Nyx, Pre-dawn del 29 | Recipiente a pressione |
 | Bauxite macinata | 1 carica macinata fine nel mulino a sfere; bauxite spaccata in un mucchio accanto, quantità non detta | Durin e Drogath, Midnight del 28 | Prima carica del recipiente a pressione |
 | Sfere d'acciaio del mulino | 22, temprate | Durin, Midnight del 28 | Mulino a sfere |
 | Pemmican | Pani nuovi dal grasso del cinghiale, pressati e in dispensa; numero non detto | Kacia a Vera, Midnight del 28 | Viveri |
 
-**Carenze dette da Kacia al Pre-dawn del 28 dicembre** · cuoio e pelli finite, vasi cotti col coperchio, legna stagionata, tendini, zolfo macinato e carbone.
+**Carenze dette da Kacia al Pre-dawn del 29 dicembre** · cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast.
 
 ## Rese per turno
 
@@ -126,3 +130,5 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 
 
 **Midnight del 28** · Fonte primaria: prima accensione, due avvii e due arresti, ampere non detti come numero. Soda forte: 6 vasi. Canne: 2 rigate. Completi per la soda calda: 2. Mulino a sfere finito, 22 sfere, una carica di bauxite macinata. Galena: 2 carichi in terrazza, 1 alla baia di carico. Grafite: 1 carico alla baia di carico, 3 giù. Ibisco a bagno e pemmican fatto, secondo Kacia. Mattoni: 18 in cottura, altri pressati. Tredicesimo motore avvolto. Fusibili di Varrik: 15.
+
+**Pre-dawn del 29** · Rapporto di Kacia a Nymeris: al laboratorio 6 vasi di soda forte e un resto nella padella, acido solforico 2 giare piene e una a metà, un primo piccolo lotto di acido nitrico da verificare, 27 vasi crudi ad asciugare; lingotti di rame finiti in terrazza, malachite non fusa 1 carico in terrazza e 2 alla baia di carico; 23 barre d'acciaio da utensili e grezzi da tornio; 66 bende; viveri per 12-14 giorni. Stanno finendo cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast. In terrazza dal Pre-dawn: i 6 vasi di soda e i 2 completi accanto al recipiente a pressione, 1 carico di grafite accanto al motorized lathe. Undicesimo motore accanto al Brak II. Filo e corda di tendine di Nyx: rotoli non contati.

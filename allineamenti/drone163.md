@@ -10,7 +10,7 @@
 - **Va Vera** e gli parla 📝 "speaking the alien tongue fluently".
 - **Si entra nella stanza** (Davide, 18:23).
 - **Sempre con la scorta in allerta.** La scorta è un troll, Gromm o Drogath (Davide, 18:24: «Forse la scorta migliore è un troll»): resta sulla soglia. Alla sua parola «Home» si esce subito.
-- **Slegato e guarito, per ciò che sappiamo.** Davide non era sicuro che fosse slegato (28 dicembre, 18:28-18:29). Lo dice il [registro dell'Afternoon del 24](../registri/2026-12-24_14.md): Gromm lo ha portato sul letto, slegato e coperto, col chiavistello esterno inserito; le ustioni erano guarite dal Morning del 24. Da allora nessuno è entrato e non risulta che abbia mangiato o bevuto. La prima visita lo conferma coi suoi occhi; l'ordine lo nomina come un fatto, 📝 "Drone163, who rests unbound and healed on his bed". Se la cronaca lo dà legato, ferito o malato: lo si slega e lo si cura al turno dopo, prima di ogni tattica, e si dice a Davide.
+- **Slegato e guarito: visto al Pre-dawn del 29**, 📜 "completely unbound and looking physically healed". Davide non era sicuro che fosse slegato (28 dicembre, 18:28-18:29). Lo dice il [registro dell'Afternoon del 24](../registri/2026-12-24_14.md): Gromm lo ha portato sul letto, slegato e coperto, col chiavistello esterno inserito; le ustioni erano guarite dal Morning del 24. Fino alla visita del Pre-dawn del 29 nessuno era entrato, e non risulta che abbia mangiato o bevuto. L'ordine lo nomina come un fatto, 📝 "Drone163, who rests unbound and healed on his bed". Se la cronaca lo dà legato, ferito o malato: lo si slega e lo si cura al turno dopo, prima di ogni tattica, e si dice a Davide.
 - **Gli si offre qualcosa**, ogni volta.
 - **Si cambia tattica ogni volta**: prima di scrivere l'ordine si guarda il diario qui sotto e si prende una tattica diversa dall'ultima. Se una funziona, la visita dopo parte da lì e fa un passo in più.
 - **Il Cubo e il Lexicon**: Vera li usa quando servono (Davide, 18:27). Negli ordini coi nomi interi, 📝 "the Thirty Six Sided Cube, which holds the aliens' knowledge" e 📝 "the Lexicon, your complete grammar and dictionary of the alien tongue". Restano in mano a Vera.
@@ -18,7 +18,7 @@
 
 ## A che punto siamo
 
-Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.**
+Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.** Al Pre-dawn del 29 ha guardato Vera, non l'offerta. Alla visita dopo si guarda per prima cosa se sale e acqua sono stati toccati.
 
 ## Se qualcosa funziona
 
@@ -47,4 +47,4 @@ Una per visita, nell'ordine; l'esito può cambiare l'ordine.
 | Evening del 25 | Vera con Aeryth, lontana dalla porta sprangata: nome, palmo aperto due volte | nessuna | Silenzio |
 | Morning del 26 | Saluto attraverso la porta chiusa, due colpetti, invito a rispondere con un suono | nessuna | Fermo e in silenzio |
 | Pre-dawn del 27 | Ascolto alla porta chiusa, con Aeryth | nessuna | Respiro lento e regolare, nessuna parola |
-| Pre-dawn del 29 | **Tattica 1**, prima visita dentro la stanza: Vera dice il suo nome nella lingua aliena e resta seduta accanto a lui finché prende ciò che gli offre; Drogath sulla soglia, in allerta, col Ray Gun di Vera in mano | salgemma e una tazza d'acqua salata | Ordinata al giro delle 22:35 del 28: esito al giro delle 02:35 |
+| Pre-dawn del 29 | **Tattica 1**, prima visita dentro la stanza: Vera dice il suo nome nella lingua aliena e resta seduta accanto a lui quasi un'ora; Drogath sulla soglia, in allerta, col Ray Gun di Vera in mano | salgemma e una tazza d'acqua salata, lasciati accanto a lui | Slegato e guarito, seduto sulle pelli, stanza calda e illuminata. Fermo e zitto, gli occhi neri fissi su Vera per tutto il tempo; non tocca sale né acqua. Nessun gradino |
