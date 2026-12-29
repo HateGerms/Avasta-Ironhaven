@@ -598,3 +598,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Nell'ordine si scrive il calore del vulcano, 📝 "in the volcano heat of the Great Magma Furnace": il 19 dicembre, lì, Aron ha buttato legna nel focolare ([registro](../storico/registri/07zzzk-stato-19-dicembre-giorno.md)).
 - Quando cominciare e chi porta giù i mattoni asciutti lo sceglie il gestore. Il pendio est è fuori casa: Aron ci va da solo.
 - I 500 mattoni cotti del [13-14 novembre](../storico/registri/07a-registri-novembre-condensati.md) sono di prima della Great Magma Furnace, quindi con ogni probabilità dell'eastern brick kiln: quanti ne tenga la Great Magma Furnace è da verificare.
+
+## Recipiente di piombo a Varrik
+
+**Davide, 29 dicembre 2026, 04:08 di Dublino**: «1. ok», al primo punto della proposta di Claude: Varrik fa il recipiente di piombo per la criolite al Noon del 29, se Fabbro ha colato i lingotti al Morning.
+
+- Al giro delle 06:35 si guarda se Fabbro ha colato il piombo e quanto. Se ciò che Baldrik dice mancare alla fonte primaria occupa Varrik, la fonte viene prima e il recipiente lo fa un altro nano, scelto dal gestore.
+- Resta in cima allo skid way: la criolite si fa al laboratorio, e portarlo giù è un lavoro del turno dopo.
+- Bozza dell'ordine, da rivedere sulle cronache del Morning: 📝 "On the upper forge terrace roll Fabbro's lead ingots into thick even sheet at the older motorized rolling mill, pouring more lead at the electric arc forges from the galena heaped there if they run short. With your structural intuition build a lidded lead retort, every seam fused tight, and a lead pipe from its lid down into a covered lead receiver, for making cryolite. Then fill both with water until every seam holds tight, empty them and set them at the head of the inclined skid way."
