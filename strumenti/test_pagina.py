@@ -375,6 +375,8 @@ class Pagina(unittest.TestCase):
         self.assertNotIn("|| document.querySelector('.sotto')) return", js)      # un dettaglio aperto non ferma più l'aggiornamento
         self.assertIn(f"\nconst FORMA = {P.FORMA};\n", js)                       # lo stesso numero di chi scrive i dati: altrimenti la pagina li rifiuta tutti
         self.assertEqual(scritto["forma"], P.FORMA)
+        self.assertIn("\nconst DISCORD = 2000;\n", js)                           # una lista più lunga di un messaggio si copia a parti
+        self.assertIn("for (const x of [fogli, liste])", js)                     # coi dati nuovi il tastino non copia la lista di prima
         self.assertIn("if (!nuovi && altraForma) return location.reload();", js)
         radice = (P.PAGINA.parent / "sw.js").read_text(encoding="utf-8")         # il collegamento corto, che rimanda a docs/
         self.assertIn("register('../sw.js')", js)

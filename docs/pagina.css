@@ -190,3 +190,9 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:365px){.mast{gap:6px}.star{width:27px;height:27px}h1{gap:7px;font-size:1.78rem}.dateline{font-size:.76rem}.nav a{font-size:.8rem}.turn,.forecast,.project>summary,.more>summary{padding:13px 12px}.nums{gap:8px;font-size:.78rem}.nums b{font-size:.95rem}.nums span{gap:4px}.rowtop,.project-title{gap:5px}.status{gap:6px}.seg{width:53px;gap:1.5px}.phase{font-size:.94rem}.clock{font-size:.745rem}.pending{gap:8px;font-size:.745rem}.pending .list{gap:9px}.key{gap:8px 11px}.project-title h3{font-size:.935rem}}
 @media(max-width:315px){.seg:not(.project .seg){display:none}.mast{flex-wrap:wrap}.rowtop{flex-wrap:wrap}.nav a{font-size:.72rem}.person dl{display:block}.person dt{margin-top:4px}}
 .inline-act{text-decoration:none}.person p+dl:not(:empty){margin-top:10px}.sheet>.quiet{padding-top:14px;border-top:1px solid var(--line)}
+/* il tastino che copia una lista per Discord */
+.foldbody>.copylist{border-top:0;padding:0 0 9px;text-align:right}.foldbody>.copylist+*{border-top:1px solid var(--faint)}.steps>.copylist{text-align:right;margin:-4px 0 9px}
+.copylist button{display:inline-flex;align-items:center;gap:7px;width:auto;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--sea);font-weight:650;font-size:.8rem}
+.copylist i{position:relative;width:10px;height:12px;border:1.5px solid currentColor;border-radius:2.5px;margin:3px 0 0 3px}
+.copylist i::after{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:12px;border:1.5px solid currentColor;border-right-color:transparent;border-bottom-color:transparent;border-radius:2.5px}
+.copylist .fatto{background:var(--pieno);color:var(--su-pieno);border-color:transparent}

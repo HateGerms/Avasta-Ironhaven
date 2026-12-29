@@ -27,7 +27,42 @@ const voce = (k, v, destra = '') => `<div class="schedule"><div class="line"><h4
 let D;             // i dati del turno
 let vecchi = false; // si sta mostrando l'ultimo resoconto messo da parte, perché quello nuovo non si legge
 const fogli = {};  // i dettagli che si aprono toccando: chiave -> {sopra, titolo, corpo}
+const liste = {};  // ciò che copia il tastino di ogni lista: titolo -> blocchi di testo che non si spezzano
 const apre = (chiave, classe, dentro) => `<button type="button" class="${classe}" aria-haspopup="dialog" data-foglio="${chiave}">${dentro}</button>`;
+
+// --- il tastino che copia una lista, già scritta come la vuole Discord ---
+
+// Un messaggio di Discord tiene 2000 caratteri: una lista più lunga si divide, e il tastino copia una parte per volta.
+// Si copiano nomi e quantità; dove sta una cosa e chi l'ha detto restano sulla pagina.
+const DISCORD = 2000;
+const nudo = s => String(s ?? '').replace(/\*\*|`/g, '').replace(/[*_~|]/g, '\\$&');
+const punto = (k, v = '') => `- ${nudo(k)}${v ? `: **${nudo(v)}**` : ''}`;
+const paragrafo = (k, v = '') => `- **${nudo(k)}**${v ? `: ${nudo(v)}` : ''}`;
+const conTitolo = (nome, righe) => {  // un gruppo resta intero, col suo titolo; si spezza solo se da solo riempie mezzo messaggio
+  const tutte = righe.map((r, k) => k ? r : `**${nudo(nome)}**\n${r}`), unite = tutte.join('\n');
+  return unite.length > DISCORD / 2 ? tutte : unite ? [unite] : [];
+};
+function messaggi(nome) {
+  const piede = `-# ${D.turno.nome} of ${giorno(D.turno.id)}`, posto = DISCORD - nome.length - piede.length - 20, parti = [[]];
+  for (const b of liste[nome]) {
+    if (parti.at(-1).length && [...parti.at(-1), b].join('\n').length > posto) parti.push([]);
+    parti.at(-1).push(b);
+  }
+  return parti.map((p, k) => [`### ${nudo(nome)}${parti.length > 1 ? ` (${k + 1}/${parti.length})` : ''}`, ...p, piede].join('\n'));
+}
+const etichetta = (k, N) => `Copy for Discord${N > 1 ? ` · ${k + 1} of ${N}` : ''}`;
+function tasto(nome, blocchi) {
+  liste[nome] = blocchi;
+  return `<div class="copylist"><button type="button" data-lista="${sicuro(nome)}" data-parte="0"><i aria-hidden="true"></i><span>${etichetta(0, messaggi(nome).length)}</span></button></div>`;
+}
+async function negliAppunti(testo) {
+  try { await navigator.clipboard.writeText(testo); return true; }
+  catch {  // dove il telefono non lo permette, come si faceva prima
+    const t = document.createElement('textarea');
+    t.value = testo; t.readOnly = true; t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(t); t.select();
+    try { return document.execCommand('copy'); } catch { return false; } finally { t.remove(); }
+  }
+}
 
 // --- esiti: com'è andato ogni turno ---
 
@@ -98,16 +133,23 @@ function progetto(p) {
     `${x.corto ? `<p>${sicuro(x.corto)}</p>` : ''}</li>`;
   const gruppi = [['adesso', 'In progress'], ['manca', 'To do'], ['fermo', 'Paused'], ['fatto', 'Done']].filter(([k]) => per(k).length).map(([k, nome]) =>
     `<div class="step-group ${k}"><h4 class="eyebrow">${nome} · ${per(k).length}</h4><ul>${per(k).map(passo).join('')}</ul></div>`).join('');
+  const copia = tasto(`${p.titolo} · ${fatti}/${N}`, [['adesso', 'In progress'], ['manca', 'To do'], ['fermo', 'Paused'], ['fatto', 'Done']].flatMap(([k, nome]) =>
+    conTitolo(nome, per(k).map(x => k === 'fatto' ? punto(x.nome) : paragrafo(x.nome, x.corto)))));
   return `<details class="project"><summary><div class="project-title"><h3>${ricco(p.titolo)}</h3><span aria-label="${fatti} steps done out of ${N}">${conto(fatti, N)}</span>${freccia}</div>` +
-    `${barra(['fatto', 'adesso', 'manca', 'fermo'].flatMap(k => per(k).map(() => k)))}<p>${ricco(sintesi)}</p></summary><div class="steps">${gruppi}</div></details>`;
+    `${barra(['fatto', 'adesso', 'manca', 'fermo'].flatMap(k => per(k).map(() => k)))}<p>${ricco(sintesi)}</p></summary><div class="steps">${copia}${gruppi}</div></details>`;
+}
+
+function riassunto(p) {  // un progetto in corso, per chi lo legge su Discord: a che punto è, che cosa si fa, che cosa manca
+  const nomi = k => p.pezzi.filter(x => x.segno === k).map(x => nudo(x.nome)).join('; '), riga = (nome, k) => nomi(k) ? `\n- ${nome}: ${nomi(k)}` : '';
+  return `**${nudo(p.titolo)}** · ${p.pezzi.filter(x => x.segno === 'fatto').length}/${p.pezzi.length} steps done${riga('In progress', 'adesso')}${riga('To do', 'manca')}${riga('Paused', 'fermo')}`;
 }
 
 function scala() {
   const di = tipo => D.scala.filter(p => p.tipo === tipo), attivi = di('attivo'), coda = tipo => D.coda.filter(x => x.tipo === tipo).map(x => [x.titolo, x.testo]);
-  const elenco = (nome, righe) => righe.length ? altro(nome, righe.map(([k, v]) => voce(k, v)).join(''), String(righe.length)) : '';
+  const elenco = (nome, righe) => righe.length ? altro(nome, tasto(`Technology · ${nome}`, righe.map(([k, v]) => paragrafo(k, v))) + righe.map(([k, v]) => voce(k, v)).join(''), String(righe.length)) : '';
   const chiave = '<div class="key"><span><i></i>Done</span><span class="adesso"><i></i>In progress</span><span class="manca"><i></i>To do</span></div>';
   return parte('scala', titolo('scala', 'Technology', tanti(attivi.length, 'active project', 'active projects')) + '<div class="panel">' +
-    (attivi.length ? altro('In progress', chiave + attivi.map(progetto).join(''), String(attivi.length)) : '') + elenco('Next', coda('prossimo')) +
+    (attivi.length ? altro('In progress', tasto('Technology · In progress', attivi.map(riassunto)) + chiave + attivi.map(progetto).join(''), String(attivi.length)) : '') + elenco('Next', coda('prossimo')) +
     elenco('Paused', [...di('fermo').map(p => [p.titolo, p.nota]), ...coda('fermo')]) + elenco('Done', di('finito').map(p => [p.titolo, p.obiettivo || p.nota])) + '</div>');
 }
 
@@ -119,15 +161,16 @@ function scorte() {
   const nota = righe => righe.filter(([, v]) => v).map(([k, v]) => `<p class="quiet">${k}: ${ricco(v)}</p>`).join('');
   const riga = x => scheda(x.voce, x.quanto, (x.dettagli ? `<p>${ricco(x.dettagli)}</p>` : '') + nota([['For', x.per], ['Source', x.fonte]]));
   const pezzo = x => `<li>${ricco(x.nome)}${nota([['With', x.chi], ['Last examined', x.visto]])}</li>`;  // un componente alieno del catalogo
-  const gruppo = g => altro(g.nome, g.voci.map(riga).join('') + (g.catalogo ?? []).map(c => scheda(c.nome, tanti(c.pezzi.length, 'part', 'parts'), `<ul class="parts">${c.pezzi.map(pezzo).join('')}</ul>`)).join(''),
+  const copia = (nome, voci, catalogo = []) => tasto(`Stock · ${nome}`, [...voci.map(x => punto(x.voce, x.quanto === '0' ? '' : x.quanto)), ...catalogo.flatMap(c => conTitolo(c.nome, c.pezzi.map(p => punto(p.nome))))]);
+  const gruppo = g => altro(g.nome, copia(g.nome, g.voci, g.catalogo) + g.voci.map(riga).join('') + (g.catalogo ?? []).map(c => scheda(c.nome, tanti(c.pezzi.length, 'part', 'parts'), `<ul class="parts">${c.pezzi.map(pezzo).join('')}</ul>`)).join(''),
     String(g.voci.length + somma(g.catalogo ?? [], c => c.pezzi.length)));
   const resa = x => `<div class="schedule"><h4>${ricco(x.lavoro)}</h4><p>${ricco(x.resa)}</p>${nota([['Source', x.fonte]])}</div>`;
   const tutte = S.gruppi.flatMap(g => g.voci), nuove = [...tutte, ...S.finite].filter(x => x.nuova), rese = S.rese ?? [];
   return parte('scorte', titolo('scorte', 'Stock', tanti(tutte.length, 'item', 'items')) + '<div class="panel">' +
     (S.carenze ? `<article class="forecast"><span class="eyebrow">${sicuro(S.carenze.titolo)}</span><p>${ricco(S.carenze.testo)}</p></article>` : '') +
-    (nuove.length ? altro('Updated in the last turn', nuove.map(riga).join(''), String(nuove.length)) : '') + S.gruppi.map(gruppo).join('') +
-    (S.finite.length ? altro('Used up', S.finite.map(riga).join(''), String(S.finite.length)) : '') + '</div>' +
-    (rese.length ? `<div class="panel apart">${altro('What one turn yields', rese.map(g => altro(g.nome, g.voci.map(resa).join(''), String(g.voci.length))).join(''),
+    (nuove.length ? altro('Updated in the last turn', copia('Updated in the last turn', nuove) + nuove.map(riga).join(''), String(nuove.length)) : '') + S.gruppi.map(gruppo).join('') +
+    (S.finite.length ? altro('Used up', copia('Used up', S.finite) + S.finite.map(riga).join(''), String(S.finite.length)) : '') + '</div>' +
+    (rese.length ? `<div class="panel apart">${altro('What one turn yields', rese.map(g => altro(g.nome, tasto(`One turn yields · ${g.nome}`, g.voci.map(x => punto(x.lavoro, x.resa))) + g.voci.map(resa).join(''), String(g.voci.length))).join(''),
       String(somma(rese, g => g.voci.length)))}</div>` : ''));
 }
 
@@ -141,13 +184,14 @@ function macchine() {
     (perRatiba[x.ratiba] ? '' : `<div class="acts"><a class="inline-act" href="#ratiba">To report to Ratiba${freccia}</a></div>`) + '</article>';
   const riga = x => `<div class="schedule"><div class="line"><h4>${sicuro(x.nome)}</h4>${pillola(x.stato === 'assente' ? 'Not found' : x.dettaglio, male[x.stato])}</div>` +
     `${x.vista ? `<p class="quiet">Last named: ${sicuro(x.vista)}</p>` : ''}</div>`;
+  const elenco = (nome, voci) => altro(nome, tasto(`Machines · ${nome}`, voci.map(x => punto(x.nome, x.stato === 'assente' ? 'Not found' : x.dettaglio))) + voci.map(riga).join(''), String(voci.length));
   const gruppi = {};  // le categorie, nell'ordine in cui arrivano
   for (const x of M.voci) (gruppi[x.gruppo] ??= []).push(x);
   return parte('macchine', titolo('macchine', 'Machines', `${M.vive} of ${M.tutte} in good order`) +
     numeri([[M.vive, 'in good order', 'in good order', ''], [di('scaduta', 'fuori').length, 'to be named', 'to be named', 'parte'], [di('assente').length, 'not found', 'not found', 'no']]) +
     `<div class="panel">${di('assente').map(assente).join('')}${di('scaduta', 'domani').map(x => `<article class="forecast">${testa(x, pillola(x.dettaglio, 'warn'))}</article>`).join('')}` +
-    `${di('fuori').length ? altro('To be named, outside the walls', di('fuori').map(riga).join(''), String(di('fuori').length)) : ''}` +
-    `${Object.keys(gruppi).map(g => altro(g, gruppi[g].map(riga).join(''), String(gruppi[g].length))).join('')}</div>`);
+    `${di('fuori').length ? elenco('To be named, outside the walls', di('fuori')) : ''}` +
+    `${Object.keys(gruppi).map(g => elenco(g, gruppi[g])).join('')}</div>`);
 }
 
 // --- per Ratiba ---
@@ -226,11 +270,19 @@ function avvia() {
   };
   const liscio = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
   document.addEventListener('click', async e => {
-    const b = e.target.closest('[data-foglio],[data-chiudi],[data-copia],[data-posta],a[href^="#"]');
+    const b = e.target.closest('[data-foglio],[data-chiudi],[data-copia],[data-lista],[data-posta],a[href^="#"]');
     if (e.target === foglio && e.clientY < foglio.getBoundingClientRect().top || e.target.closest('#chiudi')) return foglio.close();
     if (!b) return;
     if (b.dataset.foglio) return apri(b.dataset.foglio, b);
     if ('chiudi' in b.dataset) return b.closest('.sotto').remove();
+    if (b.dataset.lista) {  // una lista per Discord, una parte per volta se non ci sta in un messaggio
+      const parti = messaggi(b.dataset.lista), k = Number(b.dataset.parte) % parti.length, scritta = b.querySelector('span');
+      const fatto = await negliAppunti(parti[k]), poi = fatto ? (k + 1) % parti.length : k;
+      b.dataset.parte = poi; b.classList.toggle('fatto', fatto);
+      scritta.textContent = !fatto ? 'This browser does not let me copy' : parti.length > 1 ? `Copied ${k + 1} of ${parti.length}` : 'Copied';
+      setTimeout(() => { b.classList.remove('fatto'); scritta.textContent = etichetta(poi, parti.length); }, 2000);
+      return;
+    }
     if (b.dataset.copia) {  // il messaggio per Ratiba
       const t = $(b.dataset.copia);
       const manca = t.value.includes(SEGNAPOSTO);
@@ -272,7 +324,7 @@ function avvia() {
     const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) if (quali.includes(nome(x))) x.parentElement.open = true; };
     const sotto = document.querySelector('.sotto'), nel = foglio.open ? foglio.dataset.chiave : '', inline = sotto?.dataset.chiave;
     const fuori = aperti($('contenuto')), dentro = aperti(nel ? $('foglio-corpo') : sotto), y = scrollY, su = foglio.scrollTop;
-    const prima = D, pulisci = () => { for (const k of Object.keys(fogli)) delete fogli[k]; };
+    const prima = D, pulisci = () => { for (const x of [fogli, liste]) for (const k of Object.keys(x)) delete x[k]; };
     if (nuovi) D = nuovi;
     pulisci();
     let riuscito = true;
