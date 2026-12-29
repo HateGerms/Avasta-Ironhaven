@@ -828,14 +828,14 @@
    "finora": ""
   },
   {
-   "titolo": "Smontare il Volt",
+   "titolo": "Volt intero",
    "chi": "Baldrik, Central Promenade",
-   "origine": "Davide, 29 dicembre 04:57",
+   "origine": "Davide, 29 dicembre 12:34",
    "turno": "2026-12-29_18",
    "entro": "Entro l'Evening del 29 dicembre",
    "prossimo": false,
-   "corto": "Lo stabilizzatore serve e la pompa gira senza il Volt (Noon)",
-   "ora": "Lo stabilizzatore serve e la pompa gira senza il Volt (Noon). Mancano due condizioni: Baldrik dice a Julia quali pezzi sono i nuclei, e i volt di fonte e cella letti e vicini; se no il Volt resta intero. Ogni pezzo esce per nome: cella, \"power-distribution control unit\", \"stabilizer control unit\", interruttore, portafusibile, morsetti, lampada. Al giro delle 18:35: i pezzi nel Gear di Baldrik, poi si correggono i lavori fissi che nominano il Volt",
+   "corto": "Il Volt per ora non si smonta",
+   "ora": "Il Volt per ora non si smonta. Al giro delle 14:35 si legge quali pezzi Baldrik nomina a Julia come nuclei: quelli del suo zaino si montano all'Evening; se chiede un pezzo del Volt, prima si riporta a Davide",
    "finora": ""
   },
   {
@@ -1003,12 +1003,12 @@
      "testo": "Montati al Noon del 29: control unit, instradamento, regolatori, relè, stabilizer gimbal housing, celle. **Mancano** (Baldrik): i nuclei di logica e di regolazione dentro i due involucri, che sono vuoti; sbarre isolate e protezione per i carichi grossi. Varrik forgia le sbarre all'Afternoon; i nuclei all'Evening, dopo aver letto i volt"
     },
     {
-     "nome": "Stabilizzatore dal Volt",
-     "segno": "manca",
-     "turno": "2026-12-29_18",
-     "quando": "Evening del 29",
-     "corto": "Ora serve, perché lo stabilizer-gimbal actuator housing è un guscio vuoto, e la pompa gira senza il Volt",
-     "testo": "Evening del 29: ora serve, perché lo stabilizer-gimbal actuator housing è un guscio vuoto, e la pompa gira senza il Volt. Manca l'ultima condizione: i volt della fonte e di una cella letti e vicini. Va dentro quel guscio come nucleo di regolazione; per la logica il rectangular control-unit module di Baldrik"
+     "nome": "Nuclei di logica e di regolazione",
+     "segno": "adesso",
+     "turno": "2026-12-29_14",
+     "quando": "Afternoon del 29",
+     "corto": "Julia chiede a Baldrik quali dei suoi pezzi alieni fanno da nuclei",
+     "testo": "Afternoon del 29: Julia chiede a Baldrik quali dei suoi pezzi alieni fanno da nuclei. Quelli del suo zaino si montano all'Evening; se chiede un pezzo del Volt decide Davide"
     },
     {
      "nome": "Uso della fonte",

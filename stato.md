@@ -62,14 +62,14 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Pelli nel tannino** · entro l'Evening del 29 dicembre · Noon del 29: Kacia bolle tannino fresco e lo lavora nelle otto pelli
 - **Magma power plant** · entro l'Evening del 29 dicembre · È la sola macchina ancora da far nominare
 - **Stazione di ricarica** · entro l'Evening del 29 dicembre · Evening del 29, spostata dal Noon perché Baldrik monta la centrale e il big arc furnace è acceso
-- **Smontare il Volt** · entro l'Evening del 29 dicembre · Lo stabilizzatore serve e la pompa gira senza il Volt (Noon)
+- **Volt intero** · entro l'Evening del 29 dicembre · Il Volt per ora non si smonta
 - **Console di L.U.N.A.** · entro il Pre-dawn del 30 dicembre · Un richiamo dentro un lavoro vero, perché il narratore la ricordi
 
 ## Progetti
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Fonte primaria del Brak II** · si lavora a: Pompa mossa dalla fonte, Potenza misurata, Pezzi alieni sulla fonte; da fare 3, fatti 14
+- **Fonte primaria del Brak II** · si lavora a: Pompa mossa dalla fonte, Potenza misurata, Pezzi alieni sulla fonte, Nuclei di logica e di regolazione; da fare 2, fatti 14
 - **Lega alluminio-litio** · si lavora a: Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Cella grande dell'alluminio, Minerale di litio; da fare 0, fatti 8
 - **Munizioni armor piercing** · fermo: Sospeso (Davide, 28 dicembre, 03:46)
 - **Officina delle canne** · finito
