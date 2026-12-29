@@ -97,13 +97,11 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 | Turno | Lavoro |
 |---|---|
-| Morning del 29 | Prova col motore, già scritta |
-| Noon | Baldrik monta la centrale coi pezzi che ha nominato, a fonte spenta, e prova la pompa senza il Volt. Aeryth: voltmetro e strumento da 600. Chi è libero: trogolo, strisce e vasca |
-| Afternoon | **Prima accensione della centrale**, senza passi in mezzo ([Davide, 05:08](decisioni.md#la-centrale-più-potente-mai-vista)), se al Noon la pompa gira senza il Volt. Baldrik dice a voce quante volte supera la Great Dynamo; Aeryth dà gli ampere, e i volt di fonte e cella se il voltmetro è pronto. Se gli strumenti nuovi non ci sono si accende lo stesso, sotto i 60 ampere |
-| Evening | Se le due condizioni ci sono: Volt smontato, stabilizzatore e distribuzione sul ramo della pompa. Vasca grande |
-| Midnight | La fonte ricarica la cella e muove la pompa da sola |
-| Pre-dawn e Morning del 30 | Uscita di niobio, confronto fra rete e rame |
-| Poi | Gradini oltre 60 ampere, un gradino per turno; poi corrente ferma, riserva e valvola |
+| Morning del 29 | Prova col motore, e Baldrik nomina i pezzi |
+| Noon | Baldrik monta la centrale coi pezzi nominati, a fonte spenta, e prova la pompa senza il Volt. Aeryth: voltmetro e strumento da 600. Chi è libero: trogolo, strisce e vasca |
+| Afternoon | Se al Noon la pompa ha girato senza il Volt: interblocchi riprovati sui fili nuovi, poi **prima accensione della centrale** sotto i 60 ampere ([Davide, 05:08](decisioni.md#la-centrale-più-potente-mai-vista)). Volt e ampere a voce; Baldrik dice quante volte supera la Great Dynamo. Se gli strumenti nuovi non sono pronti si accende lo stesso |
+| Evening | Uscita forte e vasca grande, dopo aver letto i volt. Il Volt si smonta solo se Baldrik dice che serve lo stabilizzatore, e alle due condizioni sopra; se la centrale va senza, resta intero |
+| Dalla Midnight | Gradini oltre 60 ampere, uno per turno, col confronto fra rete e rame; poi riserva e valvola |
 
 ## A che serve saperlo
 
@@ -123,3 +121,6 @@ Adattandola restano "around the primary power source", "its heart that gives all
 
 **Baldrik all'Afternoon** (474 caratteri; vale se al Noon la centrale è montata e la pompa gira senza il Volt, altrimenti prima si finisce il montaggio)
 > Behind the steel and ceramic blast shield start with Aeryth your alien power plant, the primary power source its heart, the coolant pump running from the plant alone, and feed the test load on its output. As Aeryth reads her heavy current ammeter aloud, feel with your structural intuition how great the power of the source is and tell Aeryth and Varrik aloud how many times it goes beyond the Great Dynamo. Then have Aeryth stop it, keeping the pump running a while longer.
+
+**Aeryth all'Afternoon** (472 caratteri; in coppia con Baldrik, vale se al Noon ha finito il voltmetro)
+> On the Central Promenade, the primary power source shut and off, prove with a lamp each interlock of your wired control box on the new wiring of the coolant pump. Then, behind the steel and ceramic blast shield, as Baldrik leads, start the source with your masterwork remote control assembly, your elven hearing on the coolant loop. Call volts and amperes aloud, first with the output open, then on the test load, until it runs steady, then stop it while the pump runs on.

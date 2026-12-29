@@ -834,8 +834,8 @@
    "turno": "2026-12-29_18",
    "entro": "Entro l'Evening del 29 dicembre",
    "prossimo": false,
-   "corto": "Evening del 29, solo se la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini",
-   "ora": "Evening del 29, solo se la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini; se no si rimanda. Ogni pezzo esce per nome: cella, \"power-distribution control unit\", \"stabilizer control unit\", interruttore, portafusibile, morsetti, lampada. Al giro delle 18:35: i pezzi nel Gear di Baldrik, poi si correggono i lavori fissi che nominano il Volt",
+   "corto": "Evening del 29, solo se Baldrik dice che serve lo stabilizzatore, la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini",
+   "ora": "Evening del 29, solo se Baldrik dice che serve lo stabilizzatore, la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini; se no il Volt resta intero. Ogni pezzo esce per nome: cella, \"power-distribution control unit\", \"stabilizer control unit\", interruttore, portafusibile, morsetti, lampada. Al giro delle 18:35: i pezzi nel Gear di Baldrik, poi si correggono i lavori fissi che nominano il Volt",
    "finora": ""
   },
   {
