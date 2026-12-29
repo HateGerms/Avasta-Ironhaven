@@ -39,7 +39,7 @@ Sviluppare Ironhaven fino a rendere autonome raccolta, scavo, fusione ed esplora
 
 ## Preparazione a lungo termine
 
-Secondo obiettivo: preparare il trasloco del settlement in montagna, nella neve. Servono vestiti pesanti e mimetici per la neve, mantelli di volpe e tante pellicce, maschere degli scout in porcellana bianca e borracce. Ci lavorano Kacia, Nyx, Julia e Aron; per ora va avanti dentro le scorte, senza turni in più.
+Secondo obiettivo: preparare il trasloco del settlement in montagna, nella neve. Servono vestiti pesanti e mimetici per la neve, mantelli di volpe e tante pellicce, maschere degli scout in porcellana bianca e borracce. Ci lavorano Kacia, Nyx, Julia e Aron; per ora va avanti dentro le scorte, senza turni in più, e se ne riparla a lega finita ([Davide, 29 dicembre](decisioni.md#trasloco-in-montagna-prima-la-lega)).
 
 Esplorazione e raccolta nelle altre regioni: di base va Nyx, creato apposta; se serve più gente, Nymeris e Aeryth. In casa i materiali li raccolgono tutti.
 

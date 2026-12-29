@@ -586,3 +586,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Ciò che compare in casa senza un nostro ordine, al laboratorio o al suo banco sulla upper forge terrace, può essere di Gundren: non è un errore del narratore e non si segnala a Ratiba.
 - **Ciò che Gundren produce lo possiamo usare** (Davide, 02:45: «Certo che possiamo.»). Claude aveva proposto di non usarlo senza il suo sì: superato. Nelle [scorte](scorte.md) sta su una riga sua, con scritto che viene da Gundren, e nei nostri ordini si usa come ogni altra scorta.
 - Gundren resta senza casella e senza deleghe da abitante ([personaggi](personaggi.md)): ciò che fa lo si legge solo nelle cronache degli altri.
+
+## Trasloco in montagna: prima la lega
+
+**Davide, 29 dicembre 2026, 04:03 di Dublino**, sul cartellino di Claude «Vuoi aprire adesso il trasloco come progetto vero?»: «No, prima la lega». Il trasloco resta senza turni suoi, come adesso, e se ne riparla quando la [lega alluminio-litio](progetti.md#7-lega-alluminio-litio) è finita. Che cosa serve è negli [obiettivi](obiettivi.md#preparazione-a-lungo-termine).
