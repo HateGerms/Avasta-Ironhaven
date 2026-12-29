@@ -118,7 +118,10 @@ Dal Noon del 29 (Baldrik): l'involucro della control unit e lo stabilizer-gimbal
 
 **Prima di scegliere si sente il narratore.** Davide, 29 dicembre 12:33: «E poi il narratore ce li ha chiesti?» No: al Noon Baldrik ha detto solo che mancano i nuclei di logica e di regolazione, e i pezzi qui sopra sono una deduzione nostra. All'Afternoon Julia gli chiede quali dei suoi pezzi alieni, per nome, possono esserlo. Davide, 12:34: «tutti i pezzi che il narratore ci ha chiesto non serve che smontiamo il [Volt]. Ok.» Quindi **il Volt resta intero**: la bozza qui sotto, che lo smonta, è sospesa, e se Baldrik chiede un suo pezzo decide Davide.
 
-**Baldrik all'Evening** (495 caratteri)
+**Baldrik all'Evening, bozza buona** (da adattare all'esito dell'Afternoon; il Brak II [resta un carro sospeso](decisioni.md#il-brak-ii-resta-un-carro-sospeso))
+> On the Central Promenade, the primary power source shut and off, take away the chocks and the frame of basalt and hardwood, so that the Brak II is again your free hovering cart, the source and every part of your alien power plant bolted on its deck and riding with it. Then push the Brak II along the promenade and back until it floats level under the whole load, the coolant pump still running on the plant.
+
+**Bozza vecchia, sospesa**: smonta il Volt e dice "fixed in place" (495 caratteri)
 > On the Central Promenade, the primary power source shut and off, give your alien power plant its cores, all fixed in place. From the Volt, your portable alien power plant built to be carried on a pack frame, fit the stabilizer control unit into your stabilizer gimbal housing as feedback core, and your rectangular control unit module into your alien control unit housing as logic core. Then run the pump, tell Varrik aloud what the plant still needs, and put all other Volt pieces in your pack.
 
 ## A che serve saperlo
@@ -127,7 +130,7 @@ Dal Noon del 29 (Baldrik): l'involucro della control unit e lo stabilizer-gimbal
 
 ## Bozze per il Noon e l'Afternoon
 
-Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. La cella e i pezzi restano montati, perché la centrale è un impianto fisso (regola 9 di fonti/06.md): per questo c'è "fixed in place". Dopo il montaggio vanno segnati fra gli impianti.
+Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. La cella e i pezzi restano montati, perché la centrale è un impianto (regola 9 di fonti/06.md): per questo c'era "fixed in place", che dal 29 dicembre 12:44 non si usa più. Dopo il montaggio vanno segnati fra gli impianti.
 
 **Il circuito è quello del [6 dicembre](../storico/registri/07zf-stato-6-dicembre-sera.md)**, che Davide ha fatto riguardare (05:29): cella, control unit, instradamento, motore, con la rete di niobio e YBCO. Senza control unit e senza un comando l'instradamento resta chiuso; lo aprì la mano nuda, poi la luce sulle lenti-sensore. Nella centrale la fonte prende il posto della cella e il carico quello del motore; la cella muove solo la pompa.
 

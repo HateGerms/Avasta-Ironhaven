@@ -695,6 +695,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Precedente: il 6 dicembre l'instradamento si aprì solo con la mano viva di Baldrik. Sulla fonte il tocco non è mai stato provato, che funzioni è un'ipotesi.
 - Al giro delle 14:35 a Davide: le parole esatte sul tocco, i numeri, e se la control unit risulta ancora un guscio vuoto. Serve a decidere se segnalarlo a Ratiba.
 
+## Il Brak II resta un carro sospeso
+
+**Davide, 29 dicembre 2026, 12:44 di Dublino**: «Il [Brak II], che sia chiaro, […] deve rimanere un floating cart, cioè l'idea era di tenere questa fonte mobile per il momento, utilizzandola, mettendola sopra al [Brak II], quindi il [Brak II] non deve perdere la sua funzionalità».
+
+- La fonte e i pezzi della centrale viaggiano sul Brak II, montati sul carro e mai a terra. Vale anche per le sbarre di rame di Varrik.
+- Al Noon del 29 il narratore l'ha fermato con cunei e telaio di basalto e legno: all'Evening Baldrik li toglie e prova che il carro si sollevi e si muova con tutto sopra.
+- Negli ordini, per il Brak II e la centrale, niente "fixed in place", "foundation" o "stationary": si scrive che i pezzi sono imbullonati sul carro e viaggiano con lui.
+
 ## Calla e Gundren liberi anche in terrazza
 
 **Davide, 29 dicembre 2026, 08:59-09:01 di Dublino**: «Sta arrivando Calla. […] può dormire in una delle stanze, sai che abbiamo le stanze comuni». E poi: «la terrazza non è chiusa a [Calla], può fare quello che vuole. Lo stesso per Gundren.»
