@@ -141,7 +141,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Needle gauge for heavy currents | Aeryth, who made the 60 ampere one; proposal, the manager chooses | Ten nickel-chromium ribbons side by side for the shunt (how much there is must be checked), copper clamps, scale marked against the gauge we have | 🔄 Noon of Dec 29 ✅: up to 600 amperes, tested on the main panel, on Aeryth's sheet. Not enough for the alien power plant: Davide wants a much more powerful one (Dec 29, 21:04), design in preparation |
+| Needle gauge for heavy currents | Julia the ring, Aeryth the scale | Soft iron sheets, magnetized needles, mica, spring steel; Varrik's insulated wire only for marking the scale | 🔄 Noon of Dec 29 ✅: up to 600 amperes, on Aeryth's sheet, too small for the alien power plant. **Midnight of Dec 29**: Julia builds a [ring ammeter](misuratore-centrale.md) that closes around one busbar without touching it, meant for up to 30,000 and 300,000 amperes. Then Aeryth marks the scale in the Morning, with the source off |
 | Thermocouple for kilns and cell | Iris; proposal, the manager chooses | Nickel-chromium wire, nickel wire from the ore, small ceramic tube, galvanometer | ⬜ To do. Test: the needle goes up and down with the heat of the kiln, and the scale is marked |
 | Arc welding | Varrik or Baldrik; proposal, the manager chooses | Current and rheostats of the electric forges, graphite electrodes, insulated clamp, steel rod, dark mask | ⬜ To do; if it is ready earlier, it helps the cell shell, the crates and the cart. Test: two joined sheets that hold water |
 

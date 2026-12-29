@@ -51,8 +51,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_22",
-     "breve": "Starts a fourteenth electric motor: laminations, coils and varnish.",
-     "testo": "At your workbench on the upper forge terrace build a fourteenth electric motor like the thirteen you made before, cutting its laminations from the soft iron sheet and winding its coils tight with Varrik's insulated copper wire, then varnish the windings and set them to cure in the warm air by the electric ceramic kiln. Go as far as you can this shift. At the end tell Kacia Binva by telephone how far the new motor has come."
+     "breve": "Builds a great ring ammeter for the alien power plant: a ring that closes around one busbar without touching it, with two needles.",
+     "testo": "At your workbench on the upper forge terrace build a great ring ammeter for the alien power plant, a split ring of thin soft iron sheets, varnished and stacked like your motor laminations, that closes around one copper bus bar without touching it. Set in its gap two lodestone magnetized needles on tempered steel springs, the second ten times stiffer, under a mica window. Then lead current through a hundred turns of Varrik's insulated copper wire in the ring until both needles swing true."
     }
    ]
   },
@@ -680,7 +680,7 @@
    "turno": "2026-12-29_22",
    "prossimo": true,
    "corto": "Source switched off, no power measurement until there is a much more powerful gauge",
-   "ora": "Source switched off, no power measurement until there is a much more powerful gauge. Aeryth finishes the big tank and tests the cooling, Baldrik tightens the power plant. At the 22:35 round: whether the tank holds, which busbars Baldrik would make thicker, whether only two cells stay and whether the Brak II is still a cart. Then the more powerful gauge gets built",
+   "ora": "Source switched off, no power measurement until there is a much more powerful gauge. Aeryth finishes the big tank and tests the cooling, Baldrik tightens the power plant. At the 22:35 round: whether the tank holds, which busbars Baldrik would make thicker, whether only two cells stay and whether the Brak II is still a cart. If Julia's ring ammeter is finished, Aeryth marks its scale in the Morning; the measurement restarts only with Davide's yes",
    "finora": ""
   },
   {
@@ -1238,9 +1238,9 @@
     {
      "nome": "Needle gauge for heavy currents",
      "segno": "adesso",
-     "turno": "",
-     "corto": "Noon of Dec 29 ✓",
-     "testo": "Noon of Dec 29 ✓: up to 600 amperes, tested on the main panel, on Aeryth's sheet. Not enough for the alien power plant: Davide wants a much more powerful one (Dec 29, 21:04), design in preparation"
+     "turno": "2026-12-29_22",
+     "corto": "Julia builds a ring ammeter that closes around one busbar without touching it, meant for up to 30,000 and 300,000 amperes",
+     "testo": "Noon of Dec 29 ✓: up to 600 amperes, on Aeryth's sheet, too small for the alien power plant. **Midnight of Dec 29**: Julia builds a ring ammeter that closes around one busbar without touching it, meant for up to 30,000 and 300,000 amperes. Then Aeryth marks the scale in the Morning, with the source off"
     },
     {
      "nome": "Thermocouple for kilns and cell",

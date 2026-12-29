@@ -14,7 +14,7 @@
    "On the upper forge terrace tell Lollino to line the walls of Durin's steel cell casing with the eighty fired bricks in fire clay mortar, and Arzazi to mix the mortar and hand him every brick, their first jobs. Then raise your anode beam high on its two screws, bed your three graphite cathode slabs on the brick floor over the steel collector bars, ram every seam tight with graphite dust and resin, and bolt them down, until your test lamp burns bright through every slab and bar."
   ],
   "Julia": [
-   "At your workbench on the upper forge terrace build a fourteenth electric motor like the thirteen you made before, cutting its laminations from the soft iron sheet and winding its coils tight with Varrik's insulated copper wire, then varnish the windings and set them to cure in the warm air by the electric ceramic kiln. Go as far as you can this shift. At the end tell Kacia Binva by telephone how far the new motor has come."
+   "At your workbench on the upper forge terrace build a great ring ammeter for the alien power plant, a split ring of thin soft iron sheets, varnished and stacked like your motor laminations, that closes around one copper bus bar without touching it. Set in its gap two lodestone magnetized needles on tempered steel springs, the second ten times stiffer, under a mica window. Then lead current through a hundred turns of Varrik's insulated copper wire in the ring until both needles swing true."
   ],
   "Varrik": [
    "On the upper forge terrace forge the heavy copper bus bars of the aluminium cell from Nymeris's ingots at the electric arc forges, melting the malachite heaped by the big arc furnace into more copper if you run short. Clad them in muscovite mica and fired clay insulators, bolt one pair to Iris's anode beam and one pair to the steel collector bars of Durin's casing, both ending in one covered terminal block with a great knife switch, until a lamp burns through each pair."
@@ -98,9 +98,9 @@
   },
   "Julia": {
    "1": [
-    1138058127,
-    426,
-    4206256276
+    3638973636,
+    492,
+    4144736999
    ]
   },
   "Varrik": {
@@ -164,7 +164,7 @@
    "Lollino and Arzazi line the cell with the 80 bricks; Iris lays the three graphite slabs of the cathode."
   ],
   "Julia": [
-   "Starts a fourteenth electric motor: laminations, coils and varnish."
+   "Builds a great ring ammeter for the alien power plant: a ring that closes around one busbar without touching it, with two needles."
   ],
   "Varrik": [
    "Copper busbars for the aluminum cell, with a big switch; if needed he smelts more malachite."
@@ -212,9 +212,9 @@
   ],
   "Julia": [
    [
-    1138058127,
-    426,
-    4206256276
+    3638973636,
+    492,
+    4144736999
    ]
   ],
   "Varrik": [
@@ -306,6 +306,16 @@
    "perche": "Davide, 29 dicembre 21:04: niente misure di potenza finché non c'è un misuratore molto più potente",
    "prima": {
     "Baldrik": "On the Central Promenade, behind the blast shield, lead your team in the first full run of your alien power plant on the Brak II, your two cores set, one active and one auxiliary cell in place. As Aeryth starts the primary power source and Julia closes her strips one at a time, feel with your structural intuition how both cores hold it steady and call aloud that the bus bars stay cool. At the end tell Aeryth how much power it gave and how many Great Dynamos it can reach."
+   }
+  },
+  {
+   "ora": "2026-12-29T21:08+00:00",
+   "chi": [
+    "Julia"
+   ],
+   "perche": "Davide, 29 dicembre 21:04: «Serve un misuratore molto più potente»; proposta del thread tecnologia",
+   "prima": {
+    "Julia": "At your workbench on the upper forge terrace build a fourteenth electric motor like the thirteen you made before, cutting its laminations from the soft iron sheet and winding its coils tight with Varrik's insulated copper wire, then varnish the windings and set them to cure in the warm air by the electric ceramic kiln. Go as far as you can this shift. At the end tell Kacia Binva by telephone how far the new motor has come."
    }
   }
  ],

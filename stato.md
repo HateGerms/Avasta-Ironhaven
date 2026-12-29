@@ -15,7 +15,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Vera | Kacia finishes the hides already tanned and says how many; Vera makes more soda, because the 5 jars went into the second charge. |
 | Nyx | Concentrates the new sulfuric acid and says how many strong jars there are: it is for the lithium. |
 | Iris | Lollino and Arzazi line the cell with the 80 bricks; Iris lays the three graphite slabs of the cathode. |
-| Julia | Starts a fourteenth electric motor: laminations, coils and varnish. |
+| Julia | Builds a great ring ammeter for the alien power plant: a ring that closes around one busbar without touching it, with two needles. |
 | Varrik | Copper busbars for the aluminum cell, with a big switch; if needed he smelts more malachite. |
 | Aeryth | Finishes the big water tank and tests the cooling, with the source switched off. |
 | Drogath | Keeps the second charge under pressure and meanwhile grinds more lithium; light work, because he is tired. |
