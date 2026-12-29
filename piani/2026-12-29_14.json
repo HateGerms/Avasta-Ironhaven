@@ -20,7 +20,7 @@
    "Carry your insulated copper bus bars and covered fuse block down to the Central Promenade. The primary power source shut and off, with your structural intuition bolt them on the deck of the Brak II itself, over every splice of Baldrik's alien power plant, a perfect fit beside his cores. Then with your dwarven strength take away the chocks and the frame of basalt and hardwood, until the Brak II floats free and level, the whole plant riding on it, and push it along the promenade."
   ],
   "Aeryth": [
-   "On the Central Promenade, beside Baldrik's team, build with your precise elven hands a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank of fresh cistern water joined to the coolant pump, both riding on the cart. Then, the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+   "On the Central Promenade use your Light Glass plate to see, zoomed close through your helm, deep into the dark hearts of Baldrik's two alien housings, and guide his hands contact by contact until both cores gleam in place like the day the starship was built. Then with your precise elven hands build a steel fan behind the copper radiator on the Brak II, turned by Julia's eleventh electric motor, and a big steel water tank joined to the coolant pump, until every joint stays dry."
   ],
   "Drogath": [
    "Come home to the upper forge terrace. With your great troll strength rinse the red mud out of Durin's steel pressure digester, fill it with the ground bauxite heaped beside it and the full jars of strong caustic soda lye you fetch from the chemistry laboratory, wearing the leather lye apron and mitten gauntlets, and bolt the heavy lid down on its twelve nuts. Then switch on its heater and stay by the pressure gauge until it climbs and holds steady, as Nymeris showed you."
@@ -32,7 +32,7 @@
    "With your great troll strength take the last lithium ore up the inclined skid way on the Brak, your hovering cart, and load it with all the dry raw fire bricks on the upper forge terrace. Take them to the Great Magma Furnace, unload the eighty four fired bricks with Aron, stack the raw ones in its volcano heat and tell Aron to keep them there, then to service the magma power plant and name it to you aloud. Bring the fired bricks home on the Brak to Lollino and tell him how many are sound."
   ],
   "Baldrik": [
-   "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With your master's hands and structural intuition fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads for you into the alien control unit housing, every contact clean and tight, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
+   "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With master's hands and structural intuition, Aeryth's eyes guiding you, fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads into the alien control unit housing, every contact clean, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
   ],
   "Durin": [
    "In the chemistry laboratory, the fan of your steel hood pulling and your respirator mask on, pour strong sulfuric acid over the purple fluorite powder in Varrik's lead retort and warm it gently on the wired hotplate. Lead its vapor through the lead pipe into cold water in the covered lead receiver, as much as the fluorite gives, all shift. Then close the receiver tight, full of strong hydrofluoric acid, mark it with your white chalk as deadly acid, and keep it under the hood."
@@ -55,9 +55,7 @@
   "Varrik": [
    1
   ],
-  "Aeryth": [
-   1
-  ],
+  "Aeryth": [],
   "Drogath": [
    1
   ],
@@ -67,9 +65,7 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
@@ -110,13 +106,7 @@
     2458561289
    ]
   },
-  "Aeryth": {
-   "1": [
-    11692900,
-    485,
-    601678959
-   ]
-  },
+  "Aeryth": {},
   "Drogath": {
    "1": [
     4191363328,
@@ -138,13 +128,7 @@
     1330394491
    ]
   },
-  "Baldrik": {
-   "1": [
-    990601092,
-    490,
-    2479191101
-   ]
-  },
+  "Baldrik": {},
   "Durin": {
    "1": [
     19644249,
@@ -170,7 +154,7 @@
    "Monta le sbarre isolate e i fusibili sul Brak II, toglie cunei e telaio e prova che il carro galleggi e si muova."
   ],
   "Aeryth": [
-   "Ventola e vasca grande per raffreddare la fonte, sul Brak II, provate a fonte spenta."
+   "Con la Light Glass del suo elmo guarda dentro i due gusci bui e guida le mani di Baldrik; poi ventola e vasca grande sul Brak II."
   ],
   "Drogath": [
    "Torna in terrazza, sciacqua il recipiente a pressione e avvia la seconda carica di bauxite."
@@ -182,7 +166,7 @@
    "Porta su l'ultimo litio, scambia alla Great Magma Furnace i mattoni crudi con gli 84 cotti e li riporta; Aron passa al magma power plant."
   ],
   "Baldrik": [
-   "Smonta il Volt e monta i due nuclei, stabilizzatore e logica, coi segni letti da Vera; prova con la pompa e dice quali ha montato."
+   "Smonta il Volt e monta i due nuclei, coi segni letti da Vera e gli occhi di Aeryth; prova con la pompa e dice quali ha montato."
   ],
   "Durin": [
    "Prima acido per la criolite, dalla fluorite, sotto la cappa nuova."
@@ -226,9 +210,9 @@
   ],
   "Aeryth": [
    [
-    11692900,
-    485,
-    601678959
+    2964404478,
+    481,
+    1806278665
    ]
   ],
   "Drogath": [
@@ -254,9 +238,9 @@
   ],
   "Baldrik": [
    [
-    990601092,
-    490,
-    2479191101
+    568871265,
+    495,
+    3681114574
    ]
   ],
   "Durin": [
@@ -284,9 +268,7 @@
   "Varrik": {
    "1": "2026-12-29_14"
   },
-  "Aeryth": {
-   "1": "2026-12-29_14"
-  },
+  "Aeryth": {},
   "Drogath": {
    "1": "2026-12-29_14"
   },
@@ -296,9 +278,7 @@
   "Gromm": {
    "1": "2026-12-29_14"
   },
-  "Baldrik": {
-   "1": "2026-12-29_14"
-  },
+  "Baldrik": {},
   "Durin": {
    "1": "2026-12-29_14"
   }
@@ -343,6 +323,26 @@
    "perche": "Davide, 29 dicembre 17:23: squadra attorno a Baldrik per un montaggio perfetto, con le doti di ognuno, il Lexicon e un tono positivo",
    "prima": {
     "Aeryth": "On the Central Promenade build a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank fed with fresh water from the cistern and joined to the coolant pump, both riding on the cart. Then, with the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+   }
+  },
+  {
+   "ora": "2026-12-29T17:28+00:00",
+   "chi": [
+    "Aeryth"
+   ],
+   "perche": "Davide, 29 dicembre 17:27: Light Glass solo per questo caso, un po' romanzata, esito positivo",
+   "prima": {
+    "Aeryth": "On the Central Promenade, beside Baldrik's team, build with your precise elven hands a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank of fresh cistern water joined to the coolant pump, both riding on the cart. Then, the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+   }
+  },
+  {
+   "ora": "2026-12-29T17:28+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 17:27: Light Glass solo per questo caso, un po' romanzata, esito positivo",
+   "prima": {
+    "Baldrik": "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With your master's hands and structural intuition fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads for you into the alien control unit housing, every contact clean and tight, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
    }
   }
  ]
