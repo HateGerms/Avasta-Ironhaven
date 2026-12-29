@@ -19,8 +19,6 @@ const parte = (id, dentro) => `<section id="${id}" aria-labelledby="${id}-titolo
 const numeri = righe => `<div class="nums">${righe.map(([n, uno, molti, classe]) => `<span class="${n ? classe : 'zero'}"><i></i><b>${n}</b> ${n === 1 ? uno : molti}</span>`).join('')}</div>`;
 const altro = (nome, corpo, nota = '') =>
   `<details class="more"><summary class="sumline"><span>${sicuro(nome)}</span><span class="quiet">${sicuro(nota)}</span>${freccia}</summary><div class="foldbody">${corpo}</div></details>`;
-// Una voce che dice subito il suo numero e il resto quando la si tocca.
-const scheda = (nome, valore, corpo) => `<details class="item"><summary class="sumline"><span>${ricco(nome)}</span><b class="qty">${ricco(valore)}</b>${freccia}</summary><div class="itembody">${corpo}</div></details>`;
 const somma = (righe, quanto) => righe.reduce((n, x) => n + quanto(x), 0);
 const voce = (k, v, destra = '') => `<div class="schedule"><div class="line"><h4>${ricco(k)}</h4>${destra}</div>${v ? `<p>${ricco(v)}</p>` : ''}</div>`;
 
@@ -33,10 +31,10 @@ const apre = (chiave, classe, dentro) => `<button type="button" class="${classe}
 // --- il tastino che copia una lista, già scritta come la vuole Discord ---
 
 // Un messaggio di Discord tiene 2000 caratteri: una lista più lunga si divide, e il tastino copia una parte per volta.
-// Si copiano nomi e quantità; dove sta una cosa e chi l'ha detto restano sulla pagina.
+// Nelle scorte si copia quello che si vede: quantità, descrizione, a che serve e chi l'ha detto.
 const DISCORD = 2000;
 const nudo = s => String(s ?? '').replace(/\*\*|`/g, '').replace(/[*_~|]/g, '\\$&');
-const punto = (k, v = '') => `- ${nudo(k)}${v ? `: **${nudo(v)}**` : ''}`;
+const punto = (k, v = '', nota = '') => `- ${nudo(k)}${v ? `: **${nudo(v)}**` : ''}${nota ? ` · *${nudo(nota)}*` : ''}`;
 const paragrafo = (k, v = '') => `- **${nudo(k)}**${v ? `: ${nudo(v)}` : ''}`;
 const conTitolo = (nome, righe) => {  // un gruppo resta intero, col suo titolo; si spezza solo se da solo riempie mezzo messaggio
   const tutte = righe.map((r, k) => k ? r : `**${nudo(nome)}**\n${r}`), unite = tutte.join('\n');
@@ -50,10 +48,14 @@ function messaggi(nome) {
   }
   return parti.map((p, k) => [`### ${nudo(nome)}${parti.length > 1 ? ` (${k + 1}/${parti.length})` : ''}`, ...p, piede].join('\n'));
 }
-const etichetta = (k, N) => `Copy for Discord${N > 1 ? ` · ${k + 1} of ${N}` : ''}`;
+// Solo l'icona, come sul sito di Avasta (Davide, 29 dicembre 2026); accanto, la parte che copia se sono più d'una.
+const disegno = (d, classe) => `<svg class="${classe}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const ICONE = disegno('M10.5 8.5h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM5.5 15.5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2', 'prima') + disegno('M5 12.5l4.5 4.5L19 7.5', 'dopo');
+const etichetta = (k, N) => N > 1 ? `${k + 1}/${N}` : '';
 function tasto(nome, blocchi) {
   liste[nome] = blocchi;
-  return `<div class="copylist"><button type="button" data-lista="${sicuro(nome)}" data-parte="0"><i aria-hidden="true"></i><span>${etichetta(0, messaggi(nome).length)}</span></button></div>`;
+  const parti = messaggi(nome).length;
+  return `<div class="copylist${parti > 1 ? ' larga' : ''}"><button type="button" data-lista="${sicuro(nome)}" data-parte="0" aria-label="Copy the list">${ICONE}<span role="status">${etichetta(0, parti)}</span></button></div>`;
 }
 async function negliAppunti(testo) {
   try { await navigator.clipboard.writeText(testo); return true; }
@@ -158,11 +160,15 @@ function scala() {
 function scorte() {
   const S = D.scorte;
   if (!S?.gruppi?.length) return '';
-  const nota = righe => righe.filter(([, v]) => v).map(([k, v]) => `<p class="quiet">${k}: ${ricco(v)}</p>`).join('');
-  const riga = x => scheda(x.voce, x.quanto, (x.dettagli ? `<p>${ricco(x.dettagli)}</p>` : '') + nota([['For', x.per], ['Source', x.fonte]]));
+  const insieme = righe => righe.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join(' · '), nota = righe => insieme(righe) ? `<p class="quiet">${ricco(insieme(righe))}</p>` : '';
+  // Aperta la categoria si vede tutto, senza una seconda tendina per voce (Davide, 29 dicembre 2026).
+  const riga = x => `<div class="schedule"><div class="line"><h4>${ricco(x.voce)}</h4><b class="qty">${ricco(x.quanto)}</b></div>${x.dettagli ? `<p>${ricco(x.dettagli)}</p>` : ''}${nota([['For', x.per], ['Source', x.fonte]])}</div>`;
   const pezzo = x => `<li>${ricco(x.nome)}${nota([['With', x.chi], ['Last examined', x.visto]])}</li>`;  // un componente alieno del catalogo
-  const copia = (nome, voci, catalogo = []) => tasto(`Stock · ${nome}`, [...voci.map(x => punto(x.voce, x.quanto === '0' ? '' : x.quanto)), ...catalogo.flatMap(c => conTitolo(c.nome, c.pezzi.map(p => punto(p.nome))))]);
-  const gruppo = g => altro(g.nome, copia(g.nome, g.voci, g.catalogo) + g.voci.map(riga).join('') + (g.catalogo ?? []).map(c => scheda(c.nome, tanti(c.pezzi.length, 'part', 'parts'), `<ul class="parts">${c.pezzi.map(pezzo).join('')}</ul>`)).join(''),
+  const pezzi = c => `<div class="schedule"><div class="line"><h4>${ricco(c.nome)}</h4><b class="qty">${tanti(c.pezzi.length, 'part', 'parts')}</b></div><ul class="parts">${c.pezzi.map(pezzo).join('')}</ul></div>`;
+  const sotto = x => [x.dettagli && nudo(x.dettagli), x.per && `For: ${nudo(x.per)}`, x.fonte && `*${nudo(x.fonte)}*`].filter(Boolean).join(' · ');
+  const copia = (nome, voci, catalogo = []) => tasto(`Stock · ${nome}`, [...voci.map(x => punto(x.voce, x.quanto) + (sotto(x) ? `\n  - ${sotto(x)}` : '')),
+    ...catalogo.flatMap(c => conTitolo(c.nome, c.pezzi.map(p => punto(p.nome, '', insieme([['With', p.chi], ['Last examined', p.visto]])))))]);
+  const gruppo = g => altro(g.nome, copia(g.nome, g.voci, g.catalogo) + g.voci.map(riga).join('') + (g.catalogo ?? []).map(pezzi).join(''),
     String(g.voci.length + somma(g.catalogo ?? [], c => c.pezzi.length)));
   const resa = x => `<div class="schedule"><h4>${ricco(x.lavoro)}</h4><p>${ricco(x.resa)}</p>${nota([['Source', x.fonte]])}</div>`;
   const tutte = S.gruppi.flatMap(g => g.voci), nuove = [...tutte, ...S.finite].filter(x => x.nuova), rese = S.rese ?? [];
@@ -170,7 +176,7 @@ function scorte() {
     (S.carenze ? `<article class="forecast"><span class="eyebrow">${sicuro(S.carenze.titolo)}</span><p>${ricco(S.carenze.testo)}</p></article>` : '') +
     (nuove.length ? altro('Updated in the last turn', copia('Updated in the last turn', nuove) + nuove.map(riga).join(''), String(nuove.length)) : '') + S.gruppi.map(gruppo).join('') +
     (S.finite.length ? altro('Used up', copia('Used up', S.finite) + S.finite.map(riga).join(''), String(S.finite.length)) : '') + '</div>' +
-    (rese.length ? `<div class="panel apart">${altro('What one turn yields', rese.map(g => altro(g.nome, tasto(`One turn yields · ${g.nome}`, g.voci.map(x => punto(x.lavoro, x.resa))) + g.voci.map(resa).join(''), String(g.voci.length))).join(''),
+    (rese.length ? `<div class="panel apart">${altro('What one turn yields', rese.map(g => altro(g.nome, tasto(`One turn yields · ${g.nome}`, g.voci.map(x => punto(x.lavoro, x.resa, x.fonte))) + g.voci.map(resa).join(''), String(g.voci.length))).join(''),
       String(somma(rese, g => g.voci.length)))}</div>` : ''));
 }
 
@@ -184,7 +190,7 @@ function macchine() {
     (perRatiba[x.ratiba] ? '' : `<div class="acts"><a class="inline-act" href="#ratiba">To report to Ratiba${freccia}</a></div>`) + '</article>';
   const riga = x => `<div class="schedule"><div class="line"><h4>${sicuro(x.nome)}</h4>${pillola(x.stato === 'assente' ? 'Not found' : x.dettaglio, male[x.stato])}</div>` +
     `${x.vista ? `<p class="quiet">Last named: ${sicuro(x.vista)}</p>` : ''}</div>`;
-  const elenco = (nome, voci) => altro(nome, tasto(`Machines · ${nome}`, voci.map(x => punto(x.nome, x.stato === 'assente' ? 'Not found' : x.dettaglio))) + voci.map(riga).join(''), String(voci.length));
+  const elenco = (nome, voci) => altro(nome, tasto(`Machines · ${nome}`, voci.map(x => punto(x.nome, x.stato === 'assente' ? 'Not found' : x.dettaglio, x.vista && `last named ${x.vista}`))) + voci.map(riga).join(''), String(voci.length));
   const gruppi = {};  // le categorie, nell'ordine in cui arrivano
   for (const x of M.voci) (gruppi[x.gruppo] ??= []).push(x);
   return parte('macchine', titolo('macchine', 'Machines', `${M.vive} of ${M.tutte} in good order`) +
@@ -279,8 +285,9 @@ function avvia() {
       const parti = messaggi(b.dataset.lista), k = Number(b.dataset.parte) % parti.length, scritta = b.querySelector('span');
       const fatto = await negliAppunti(parti[k]), poi = fatto ? (k + 1) % parti.length : k;
       b.dataset.parte = poi; b.classList.toggle('fatto', fatto);
-      scritta.textContent = !fatto ? 'This browser does not let me copy' : parti.length > 1 ? `Copied ${k + 1} of ${parti.length}` : 'Copied';
-      setTimeout(() => { b.classList.remove('fatto'); scritta.textContent = etichetta(poi, parti.length); }, 2000);
+      b.setAttribute('aria-label', fatto ? 'Copied' : 'Copy the list');
+      if (!fatto) scritta.textContent = 'Cannot copy here';
+      setTimeout(() => { b.classList.remove('fatto'); b.setAttribute('aria-label', 'Copy the list'); scritta.textContent = etichetta(poi, parti.length); }, 1600);
       return;
     }
     if (b.dataset.copia) {  // il messaggio per Ratiba

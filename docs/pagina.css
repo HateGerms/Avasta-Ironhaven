@@ -111,15 +111,10 @@ details[open]>summary .arrow{transform:rotate(-45deg);margin-bottom:-4px}
 .schedule p::first-letter,.panel>.forecast>p::first-letter{text-transform:uppercase}
 .schedule p.quiet{font-size:.79rem;color:var(--sub);margin-top:4px}
 /* le categorie: riquadri dentro il riquadro della parte, e ogni voce si apre coi suoi dettagli */
-.foldbody>.item,.foldbody>.more,.foldbody>.project{padding:0}
-.item>summary,.foldbody .more>summary,.foldbody .project>summary{padding:12px 0;min-height:46px}
-.item>summary{font-weight:550;font-size:.89rem}
-.item>summary>span{min-width:0}
+.foldbody>.more,.foldbody>.project{padding:0}
+.foldbody .more>summary,.foldbody .project>summary{padding:12px 0;min-height:46px}
 .qty{margin-left:auto;text-align:right;font-weight:650;font-size:.86rem;color:var(--sea);font-variant-numeric:tabular-nums}
-.itembody{padding:0 0 12px}
-.itembody p{font-size:.875rem;line-height:1.42;color:var(--text)}
-.itembody p.quiet{font-size:.79rem;color:var(--sub);margin-top:4px}
-.parts{padding-left:13px;border-left:2px solid var(--faint)}
+.parts{margin-top:5px;padding-left:13px;border-left:2px solid var(--faint)}
 .parts li{font-size:.86rem;line-height:1.4;color:var(--text);padding:6px 0}
 .parts li p.quiet{margin-top:1px;font-size:.76rem}
 .foldbody .foldbody{padding:0 0 6px 12px}
@@ -190,9 +185,13 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:365px){.mast{gap:6px}.star{width:27px;height:27px}h1{gap:7px;font-size:1.78rem}.dateline{font-size:.76rem}.nav a{font-size:.8rem}.turn,.forecast,.project>summary,.more>summary{padding:13px 12px}.nums{gap:8px;font-size:.78rem}.nums b{font-size:.95rem}.nums span{gap:4px}.rowtop,.project-title{gap:5px}.status{gap:6px}.seg{width:53px;gap:1.5px}.phase{font-size:.94rem}.clock{font-size:.745rem}.pending{gap:8px;font-size:.745rem}.pending .list{gap:9px}.key{gap:8px 11px}.project-title h3{font-size:.935rem}}
 @media(max-width:315px){.seg:not(.project .seg){display:none}.mast{flex-wrap:wrap}.rowtop{flex-wrap:wrap}.nav a{font-size:.72rem}.person dl{display:block}.person dt{margin-top:4px}}
 .inline-act{text-decoration:none}.person p+dl:not(:empty){margin-top:10px}.sheet>.quiet{padding-top:14px;border-top:1px solid var(--line)}
-/* il tastino che copia una lista per Discord */
-.foldbody>.copylist{border-top:0;padding:0 0 9px;text-align:right}.foldbody>.copylist+*{border-top:1px solid var(--faint)}.steps>.copylist{text-align:right;margin:-4px 0 9px}
-.copylist button{display:inline-flex;align-items:center;gap:7px;width:auto;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--sea);font-weight:650;font-size:.8rem}
-.copylist i{position:relative;width:10px;height:12px;border:1.5px solid currentColor;border-radius:2.5px;margin:3px 0 0 3px}
-.copylist i::after{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:12px;border:1.5px solid currentColor;border-right-color:transparent;border-bottom-color:transparent;border-radius:2.5px}
+/* il tastino che copia una lista: sta sulla riga della categoria aperta, accanto al conto, e non ruba una riga alla lista */
+.more,.steps{position:relative}
+.copylist{position:absolute;top:7px;right:62px}.foldbody .more>.foldbody>.copylist{top:3px;right:47px}.steps>.copylist{top:5px;right:0}.steps>.copylist+.step-group h4{line-height:38px;margin:0 46px 3px 0;padding:0}.steps>.copylist+.step-group{padding-top:5px}
+.foldbody>.copylist,.foldbody>.copylist+*{border-top:0;padding-top:0}.foldbody>.copylist{padding:0}.foldbody>.copylist+*{border-top:1px solid var(--faint)}.foldbody>.copylist+.schedule{padding-top:12px}
+.more[open]:has(>.foldbody>.copylist)>summary>span:first-child{margin-right:50px}.more[open]:has(>.foldbody>.larga)>summary>span:first-child{margin-right:74px}
+.copylist button{display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;min-width:38px;height:38px;padding:0 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--sub);font-weight:650;font-size:.76rem;font-variant-numeric:tabular-nums}
+.copylist button::before{content:"";position:absolute;inset:-4px}
+.copylist svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.copylist .dopo,.copylist .fatto .prima{display:none}.copylist .fatto .dopo{display:block}.copylist span:empty{display:none}
 .copylist .fatto{background:var(--pieno);color:var(--su-pieno);border-color:transparent}
