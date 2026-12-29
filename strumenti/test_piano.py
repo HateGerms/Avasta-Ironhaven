@@ -608,6 +608,32 @@ class TestTurniGirati(unittest.TestCase):
         p = json.loads(self.f.read_text(encoding="utf-8"))
         self.assertEqual((p["testi"]["Nyx"], p["in_breve"]["Nyx"]), (["Sleep well, Nyx.", "Different text."], ["Nyx dorme.", "Nyx fa altro."]))
 
+    def test_un_dopo_che_non_esiste_si_rifiuta_anche_se_il_turno_girato_si_sa_gia(self):
+        vera = piano.RADICE
+        piano.RADICE = self.cartella
+        try:
+            (self.cartella / "piani").mkdir()
+            (self.cartella / "letture").mkdir()
+            f = self.cartella / "piani" / "2026-12-28_22.json"
+            f.write_text(self.f.read_text(encoding="utf-8"), encoding="utf-8")
+            (self.cartella / "letture" / "2026-12-29_02.json").write_text("{}", encoding="utf-8")  # il Pre-dawn è girato: il programma lo sa da sé
+            prima = f.read_bytes()
+            nuovo = self.file("nuovo.txt", "Different text.")
+            for dopo in ("2026-02-31_06", "2026-12-33_06", "2026-12-29_03", "2026-12-28_18"):
+                for comando in (["manca", str(f)], ["segna-tutti", str(f), self.file("lette.json", self.scorse)], ["correggi", str(f), "Nyx", "2", nuovo, "prova", "sintesi"]):
+                    with self.assertRaisesRegex(ValueError, "--dopo vuole un turno da 2026-12-28_22 in poi"):
+                        piano.terminale(comando + ["--dopo", dopo])
+                    self.assertEqual(f.read_bytes(), prima, (comando[0], dopo))
+            self.assertEqual(piano.terminale(["manca", str(f), "--dopo", "2026-12-28_22"])[1], 1)  # un --dopo vero ma vecchio: vale il turno già girato
+            # un piano con un turno già girato non si rifà da capo
+            with self.assertRaisesRegex(ValueError, "Pre-dawn è già girato, la sua lettura è salvata. Il piano non si rifà da capo"):
+                piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])
+            self.assertEqual(f.read_bytes(), prima)
+            (self.cartella / "letture" / "2026-12-29_02.json").unlink()                              # prima che giri, rifarlo da capo si può
+            self.assertTrue(piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])[0].endswith("2026-12-28_22.json"))
+        finally:
+            piano.RADICE = vera
+
     def test_le_righe_in_italiano_dei_turni_girati_si_possono_ripetere_ma_non_cambiare(self):
         piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"])
         legame = json.loads(self.f.read_text(encoding="utf-8"))["breve_di"]["Iris"][0]

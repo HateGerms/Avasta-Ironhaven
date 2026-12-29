@@ -2,7 +2,7 @@
 
 [Progetti](progetti.md) · [Stato](../stato.md) · [Inventario completo](inventario.md)
 
-Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. Una riga per voce, quattro celle; la «Fonte» dice chi l'ha detto e a che turno, col nome della fase e il giorno («Vera a Kacia, Midnight del 28»), e da lì [«Atlas oggi»](../operativa/pagina.md) mostra le voci aggiornate all'ultimo turno. Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «ignoto». Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto.
+Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. Una riga per voce, quattro celle; una voce presa dalle schede porta «Gear» nella fonte e si rilegge quando quel Gear cambia; la «Fonte» dice chi l'ha detto e a che turno, col nome della fase e il giorno («Vera a Kacia, Midnight del 28»), e da lì [«Atlas oggi»](../operativa/pagina.md) mostra le voci aggiornate all'ultimo turno. Sotto la tabella, la riga «**Carenze dette da Kacia al Pre-dawn del …** · …» porta la notte del rapporto e si riscrive a ogni Pre-dawn. Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «ignoto». Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto.
 
 ## Scorte
 
@@ -17,13 +17,13 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 | Crosta di salnitro grezza | finita: l'ultimo sacco lavorato al Noon del 28 | Nymeris, Noon del 28 | Salnitro |
 | Acido solforico forte | 2 giare di caolino piene e una a metà, tappate, sulla rastrelliera: sono le 7 giare diluite concentrate; camera di piombo accesa dal Noon del 28 | Nymeris a Kacia, Afternoon del 28 | Criolite, laboratorio |
 | Soda caustica forte | 6 vasi pieni col coperchio al laboratorio; due celle in funzione, le manda Vera. Al Pre-dawn del 29 Gromm li porta in terrazza, al recipiente a pressione | Vera a Kacia, Midnight del 28 | Allumina dalla bauxite |
-| Zolfo | pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 27; inventario | Polvere, inneschi |
-| Carbone | ignoto, non chiesto al Pre-dawn | — | Polvere |
+| Zolfo | macinato finito nei vasi al Pre-dawn del 28, poi Arzazi ne ha macinato al Noon, quanto non è detto; croste grezze e pani in Zone D, peso non detto (195 libbre di zolfo pulito al 24 dicembre) | Kacia a Nymeris, Pre-dawn del 28; Nymeris, Noon del 28; inventario | Polvere, inneschi |
+| Carbone | quantità ignota; le riserve stanno finendo | Kacia a Nymeris, Pre-dawn del 28 | Polvere |
 | Potassa | usata per il clorato all'Evening del 27; resto ignoto | Nymeris | Inneschi |
 | Ipoclorito | fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto | Nymeris, Midnight del 26 | Antisettico, inneschi |
 | Sabot armor piercing | 69 sul banco di caricamento, più 4 fuori misura nella scatola del banco | Iris, Pre-dawn del 28 | Munizioni |
 | Bossoli da 14,50 mm | 64 validi | Iris | Munizioni |
-| Cartucce armor piercing pronte | Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4 | Gear, 26 dicembre | Difesa |
+| Cartucce armor piercing pronte | Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha una Gatling col caricatore da 40 carico, numero non scritto: se è la stessa di Drogath è da verificare. Niente totale, perché le dotazioni in comune non si sommano | Gear, Midnight del 28 | Difesa |
 | Vasi col coperchio vuoti | 16 cotti coi coperchi portati al laboratorio all'Evening del 28, meno quelli riempiti di soda, 2 all'Evening e 1 e un resto alla Midnight; 43 crudi sulla rastrelliera | Vera, Evening e Midnight del 28; Kacia, Pre-dawn del 28 | Soda, acido, cottura dell'allumina |
 | Acciaio da utensili | 24 barre sulla rastrelliera accanto alle forge elettriche | Drogath a Baldrik, Pre-dawn del 27 | Utensili, selettori |
 | Filo di rame isolato | bobine di Varrik in parte usate | Gear di Varrik | Telefono, motori |
@@ -49,7 +49,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 | Sfere d'acciaio del mulino | 22, temprate | Durin, Midnight del 28 | Mulino a sfere |
 | Pemmican | Pani nuovi dal grasso del cinghiale, pressati e in dispensa; numero non detto | Kacia a Vera, Midnight del 28 | Viveri |
 
-**Carenze dette da Kacia al Pre-dawn del 27** · pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
+**Carenze dette da Kacia al Pre-dawn del 28** · cuoio e pelli finite, vasi cotti col coperchio, legna stagionata, tendini, zolfo macinato e carbone.
 
 ## Rese per turno
 

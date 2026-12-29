@@ -8,7 +8,7 @@ terminale come li chiama il giro: lettura leggera e `gear.py ricomponi`, `manute
 `piano.py scadenze`, `nuovo`, `correggi`, `breve`, `segna`, `segna-tutti`, `manca`, e `pagina.py`. Il sito è finto:
 due caselle a testa, che scorrono quando il turno gira. Nei primi sei turni mette alla prova i casi storti, ognuno
 nella sua fase: giro interrotto e ripreso, casella non salvata, caselle scambiate, scheda senza turno, intestazioni
-perse, quantità di scorta scritta nei progetti, ordine corretto con e senza riga in italiano, casella in più scritta a mano da Davide e poi adottata, server
+perse, lettura salvata senza registro, carenze della notte prima, quantità di scorta scritta nei progetti, ordine corretto con e senza riga in italiano, casella in più scritta a mano da Davide e poi adottata, server
 che non rilegge un personaggio, `--dopo` sbagliato. Se nel diario di Aron ci sono macchine segnate assenti, al primo
 turno le chiude come dopo una risposta dello sviluppatore, e guarda che valgano come nominate (Davide, 28 dicembre). Dopo ogni turno della giornata, e intorno al cambio del mese,
 rifà tutte le prove, l'autotest di check.py e i controlli di manutenzione, componenti e pagina.
@@ -210,6 +210,11 @@ def registra(turno, citati, richieste, chiudi=False):
         testo, quante = re.subn(modello, r"\g<1>" + turno + r"\g<2>", pagina_a_mano.read_text(encoding="utf-8"))
         assert quante == 1, pagina_a_mano
         pagina_a_mano.write_text(re.sub(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]", nuova_scadenza, testo), encoding="utf-8")
+    if turno.endswith("_02"):  # al Pre-dawn arriva il rapporto di Kacia: la riga delle carenze prende la notte nuova
+        scorte = COPIA / "allineamenti" / "scorte.md"
+        testo, quante = re.subn(r"(\*\*Carenze dette da Kacia al Pre-dawn del )\d+(\*\*)", r"\g<1>" + str(g) + r"\g<2>", scorte.read_text(encoding="utf-8"))
+        assert quante == 1, scorte
+        scorte.write_text(testo, encoding="utf-8")
     return assenti
 
 
@@ -351,6 +356,9 @@ def un_turno(turno, piena, con_prove, primo=False):
             if turno in p.get("destinazioni", []):
                 in_breve = {n: v[p["destinazioni"].index(turno)] for n, v in (p.get("in_breve") or {}).items() if len(v) > p["destinazioni"].index(turno)}
     citati = leggi_schede(turno, girati, piena)
+    if piena:  # le schede si salvano prima del registro: un giro fermo qui non si chiude come se il turno non fosse girato
+        rc, o = giro("strumenti/pagina.py")
+        dico("con la lettura salvata e il registro ancora da scrivere il giro non si chiude", rc != 0 and "è rimasto a metà" in o and "non toccati" in o, o[-300:])
     chiuse = registra(turno, citati, in_breve, chiudi=primo)
     if turno.endswith("_02"):
         al_predawn(turno, piena)
@@ -369,13 +377,20 @@ def un_turno(turno, piena, con_prove, primo=False):
         # le quantità stanno solo nelle scorte: un numero di scorta scritto nei progetti ferma la chiusura, e così una riga delle scorte che la pagina non leggerebbe
         for pagina_a_mano, guasta, atteso, nome in (
                 (COPIA / "allineamenti" / "progetti.md", lambda t: t + "\nProva: al laboratorio ci sono 8 vasi di soda forte.\n", "«8 vasi", "una quantità di scorta scritta nei progetti ferma la chiusura del giro"),
-                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|\n", "|---|---|---|---|\n| Prova | 3 vasi |\n", 1), "«Prova»: ha 2 celle, ne servono 4", "e così una riga delle scorte con una cella in meno")):
+                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|\n", "|---|---|---|---|\n| Prova | 3 vasi |\n", 1), "questa riga di tabella non viene letta, ha 2 celle", "e così una riga delle scorte con due celle in meno")):
             buona = pagina_a_mano.read_text(encoding="utf-8")
             pagina_a_mano.write_text(guasta(buona), encoding="utf-8")
             rc, o = giro("strumenti/pagina.py")
             dico(nome, rc != 0 and atteso in o and "stato.md non toccati" in o, o[-400:])
             pagina_a_mano.write_text(buona, encoding="utf-8")
         (COPIA / "stato.md").write_text("# Stato\n\nScritto a mano, con un fatto che le altre pagine non dicono.\n", encoding="utf-8")
+    if piena and turno.endswith("_02"):  # dopo un Pre-dawn le carenze di ieri non restano sulla pagina come se fossero di oggi
+        scorte = COPIA / "allineamenti" / "scorte.md"
+        buone = scorte.read_text(encoding="utf-8")
+        scorte.write_text(re.sub(r"(Carenze dette da Kacia al Pre-dawn del )\d+", r"\g<1>" + str((int(turno[8:10]) + 26) % 28 + 1), buone, count=1), encoding="utf-8")
+        rc, o = giro("strumenti/pagina.py")
+        dico("dopo un Pre-dawn le carenze della notte prima fermano la chiusura", rc != 0 and "il rapporto di Kacia è arrivato adesso" in o and "stato.md non toccati" in o, o[-300:])
+        scorte.write_text(buone, encoding="utf-8")
     rc, o = giro("strumenti/pagina.py")
     scritto = (COPIA / "stato.md").read_text(encoding="utf-8")
     dico(f"lo stato lo scrive il programma ({turno})", rc == 0 and f"**Ultimo turno verificato** · {turno} ·" in scritto and "Scritto a mano" not in scritto, scritto[:200])

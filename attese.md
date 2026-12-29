@@ -5,12 +5,12 @@
 
 Qui sta solo ciò che si aspetta: che cosa guardare, quando, e che cosa fare se è andata o no. Una riga per cosa, in una forma sola. L'ultima cella comincia con `[scade AAAA-MM-GG_OO]`, `[ogni Fase]`, `[ogni giro]` oppure `[se …]`; se parla di un turno lo nomina («Morning del 29: …») e dice che cosa guarda il giro («Al giro delle 06:35: …»). La storia sta nei registri, lo stato dei pezzi nei [progetti](allineamenti/progetti.md), i numeri nelle [scorte](allineamenti/scorte.md), le macchine nella [manutenzione](allineamenti/manutenzione.md). Una riga verificata si chiude o prende la scadenza nuova: `strumenti/pagina.py` non chiude il giro con una riga scaduta, troppo lunga o fuori forma.
 
+Le voci di «In attesa di Davide» compaiono in cima alla [pagina per il telefono](operativa/pagina.md) e nello [stato](stato.md): una per riga, col trattino, e nella sezione non sta altro. Se non c'è niente si scrive «Niente.», senza trattino. Restano di Davide alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori.
+
 ## In attesa di Davide
 
 - La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.
 - Le due canne da 14,50 mm sono rigate: che cosa farne.
-
-Restano sue alleanze, guerra, rischi grossi, personaggi, missioni fuori casa e rapporti con gli altri giocatori. Le voci qui sopra compaiono in cima alla [pagina per il telefono](operativa/pagina.md) e nello [stato](stato.md): una per riga, col trattino. Se non c'è niente si scrive «Niente.», senza trattino.
 
 ## Con una scadenza
 

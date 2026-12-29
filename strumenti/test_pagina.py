@@ -106,6 +106,19 @@ class Pagina(unittest.TestCase):
         f = P.passo(dict(nome="Radiatore", segno="fatto", testo="Afternoon del 28: imbullonato sul telaio; 3,5 litri"), dopo)
         self.assertEqual((f["turno"], f["corto"]), ("2026-12-28_14", "Imbullonato sul telaio"))
 
+    def test_un_passo_prende_la_frase_del_suo_turno_anche_in_grassetto_o_senza_due_punti(self):
+        prossimo = "2026-12-29_02"
+        passo = lambda segno, testo: P.passo(dict(nome="Pezzo", segno=segno, testo=testo), prossimo)
+        casi = (("adesso", "Finito all'Afternoon del 28, manometro dalla Midnight. **Morning del 29: prima carica**, bauxite macinata e soda forte. Poi si filtra", ("2026-12-29_06", "Prima carica, bauxite macinata e soda forte")),
+                ("manca", "Da fare. Piombo 🔄: la galena è alla baia; **Morning del 29** Fabbro la fonde nei crogioli e cola lingotti. Fluorite: sacchi", ("2026-12-29_06", "Fabbro la fonde nei crogioli e cola lingotti")),
+                ("adesso", "**Morning del 29**: Iris taglia gli anodi", ("2026-12-29_06", "Iris taglia gli anodi")),
+                ("adesso", "Banco pronto. Al Morning del 29 Julia monta il primo lotto; poi si conta", ("2026-12-29_06", "Al Morning del 29 Julia monta il primo lotto")),
+                ("fatto", "**Midnight del 28**: seconda canna rigata dalla culatta alla volata", ("2026-12-28_22", "Seconda canna rigata dalla culatta alla volata")),
+                ("fatto", "Due celle in funzione. Al Pre-dawn del 29 Gromm porta i vasi accanto al recipiente", ("", "Due celle in funzione")))  # un passo fatto non porta la data di un turno che deve ancora girare
+        for segno, testo, atteso in casi:
+            x = passo(segno, testo)
+            self.assertEqual((x["turno"], x["corto"]), atteso, testo)
+
     def test_un_attesa_dice_che_cosa_ci_si_aspetta_dal_turno_che_arriva(self):
         d = self.fino_a("2026-12-28_14", "2026-12-28_14")
         d["attese"] = [dict(titolo="Forno dei vasi", chi="Vera", origine="Kacia", turno="2026-12-28_22",
@@ -432,7 +445,8 @@ class UnFattoUnPosto(unittest.TestCase):
                 (("Imbocco dei tunnel", "Linea", "✅ Morning del 28: 19 metri di linea stesi, suona"), ["«19 metri di linea»"]),
                 (("Polvere nera", "—", "⏹️ Varrik ha dato a Gundren 13 contenitori di polvere (circa 19 libbre in grani)"), ["«13 contenitori di polvere»", "«19 libbre»"]),
                 (("Recipiente di piombo", "Piombo", "⬜ Da fare. Acido ✅: 2 giare e mezza. Piombo 🔄: 1 carico alla baia"), ["«2 giare»", "«1 carico»"]),
-                (("Cella della soda", "Vaso poroso", "✅ Vera da sola con due celle: da 5 a 6 vasi in un turno"), ["«6 vasi»"]))
+                (("Cella della soda", "Vaso poroso", "✅ Vera da sola con due celle: da 5 a 6 vasi in un turno"), ["«6 vasi»"]),
+                (("Mattoni refrattari", "Caolino", "🔄 Scorte salite a 18 mattoni"), ["«18 mattoni»"]))
         for riga, attesi in casi:
             guai = self.pezzi(riga)
             self.assertEqual(len(guai), len(attesi), (riga, guai))
@@ -444,6 +458,9 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertIn("allineamenti/progetti.md, in cima: «18 mattoni»", fuori[0])
         self.assertIn("«In pausa e in coda», voce «Motori»", fuori[1])
         self.assertEqual(self.pezzi(fuori="## In pausa e in coda\n\n- **Motori** · il motore 11 è libero, poi il motore 12."), [])  # il nome di una cosa, non quante sono
+        storta = self.pezzi(fuori="## In pausa e in coda\n\n- **Posta pneumatica** · in pausa.\n- Mech suit: manca l'equilibrio.")  # una voce scritta in un altro modo non arriverebbe sulla pagina
+        self.assertEqual(len(storta), 1)
+        self.assertIn("«In pausa e in coda»: la riga «- Mech suit: manca l'equilibrio.…» non si legge. Ogni voce è «- **Titolo** · testo»", storta[0])
         tante = self.pezzi(*[("Cella della soda", "—", f"✅ {n} vasi di soda forte") for n in range(2, 13)])
         self.assertEqual((len(tante), tante[-1]), (9, "allineamenti/progetti.md: altre 3 quantità di scorta, da togliere allo stesso modo"))
 
@@ -459,28 +476,98 @@ class UnFattoUnPosto(unittest.TestCase):
                  ("Sei apparecchi con gancio", "—", "✅ Fatti; coperchio sui dodici bulloni, una carica ogni due giorni fino al 29 dicembre circa"),
                  ("Polvere nera", "—", "⏹️ **Produzione chiusa** (Davide, 28 dicembre 13:19). Evening del 28 ✅: tutta a Gundren, vedi il passo 1 della scala"),
                  ("Gatling", "—", "✅ A otto canne, montata sul carro da 2000 libbre; l'ultimo sacco da 25 libbre è finito, la Gatling a otto canne spara"),
-                 ("Recipiente a pressione", "Bauxite", "🔄 I due recipienti sono in pressione; il telaio ha due barre di rinforzo e quattro contenitori vuoti accanto"))
+                 ("Recipiente a pressione", "Bauxite", "🔄 I due recipienti sono in pressione; il telaio ha due barre di rinforzo e quattro contenitori vuoti accanto"),
+                 ("Mattoni refrattari", "Caolino", "🔄 Lollino e Arzazi lavorano in due. Il forno ha una capacità di 40 mattoni, è un forno per 40 mattoni"))
         self.assertEqual(self.pezzi(*buone, fuori="Tre o quattro progetti aperti insieme. La storia dei passi da 1 a 25 resta nella scala.\n\n> **In pausa** (27 dicembre, 18:35): il minerale si porta col Brak."), [])
         # la prima parola di una voce che non dice che cos'è («Pezzi della fonte») non fa di «due pezzi» una scorta
         self.assertEqual(self.pezzi(("Coperchio", "—", "✅ In due pezzi, chiuso con 12 bulloni")), [])
 
     def test_la_tabella_delle_scorte_si_legge_per_intero(self):
         f = self.finta / "allineamenti" / "scorte.md"
-        casi = ((("| Polvere nera | Tutta a Gundren | — | — |", "| Polvere nera | Tutta a Gundren | 13 | contenitori | — | — |"), "«Polvere nera»: ha 6 celle, ne servono 4"),
-                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | 12 finiti | Julia | Macchine |\n| Motori elettrici | 13 | Julia | Macchine |"), "«Motori elettrici»: c'è due volte"),
-                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | — | Julia | Macchine |"), "«Motori elettrici»: «Quanto» è vuoto"),
-                (("| Voce | Quanto | Fonte | Per cosa |", "| Voce | Quanto | Per cosa |"), "la tabella di «Scorte» ha le colonne «Voce | Quanto | Per cosa»"),
-                (("| Lavoro | Resa | Fonte |\n|---|---|---|\n", ""), "la tabella di «Rese per turno» ha le colonne «Mattoni refrattari, Lollino | 18 per turno | Noon del 28»"),
-                (("## Rese per turno\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |\n| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 |\n", "## Rese per turno\n"), "la tabella di «Rese per turno» non si legge"),
-                (("| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |", "| Mattoni refrattari, Lollino | 18 per turno |"), "«Mattoni refrattari, Lollino»: ha 2 celle, ne servono 3"))
-        for (vecchio, nuovo), atteso in casi:
+        casi = ((("| Polvere nera | Tutta a Gundren | — | — |", "| Polvere nera | Tutta a Gundren | 13 | contenitori | — | — |"), "riga 11: questa riga di tabella non viene letta, ha 6 celle e la sua tabella ne ha 4", 1),
+                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | 12 finiti | Julia | Macchine |\n| Motori elettrici | 13 | Julia | Macchine |"), "«Motori elettrici»: c'è due volte", 1),
+                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | — | Julia | Macchine |"), "«Motori elettrici»: «Quanto» è vuoto", 1),
+                (("| Voce | Quanto | Fonte | Per cosa |", "| Voce | Quanto | Per cosa |"), "la tabella di «Scorte» non si legge, e sulla pagina sparirebbe", 8),
+                (("| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n", "| Voce | Quanto | Fonte | Per cosa |\n"), "riga 6: questa riga di tabella non viene letta, non ha sopra un'intestazione", 9),  # senza la riga di trattini
+                (("| Polvere nera |", "\n\n| Polvere nera |"), "riga 13: questa riga di tabella non viene letta", 3),                                   # due righe vuote la spezzano
+                (("## Rese per turno\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |\n| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 |\n", "## Rese per turno\n"), "la tabella di «Rese per turno» non si legge", 1),
+                (("| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |", "| Mattoni refrattari, Lollino | 18 per turno |"), "questa riga di tabella non viene letta, ha 2 celle e la sua tabella ne ha 3", 1))
+        for (vecchio, nuovo), atteso, quanti in casi:
             self.assertEqual(self.SCORTE.count(vecchio), 1, vecchio)
             f.write_text(self.SCORTE.replace(vecchio, nuovo), encoding="utf-8")
             guai = self.guai()
-            self.assertEqual(len(guai), 1, (nuovo, guai))
-            self.assertIn(atteso, guai[0])
-        f.write_text(self.SCORTE.replace("| Polvere nera |", "\n| Polvere nera |"), encoding="utf-8")  # una riga vuota non spezza la tabella
-        self.assertEqual((self.guai(), len(P.scorte("2026-12-29_02")["voci"])), ([], 7))
+            self.assertEqual(len(guai), quanti, (nuovo, guai))
+            self.assertTrue(any(atteso in g for g in guai), (atteso, guai))
+        for buona in (self.SCORTE.replace("| Polvere nera |", "\n| Polvere nera |"),       # una riga vuota non spezza la tabella
+                      self.SCORTE.replace("| Polvere nera |", "  | Polvere nera |")):       # una riga rientrata si legge come le altre
+            f.write_text(buona, encoding="utf-8")
+            self.assertEqual((self.guai(), len(P.scorte("2026-12-29_02")["voci"])), ([], 7))
+
+    def test_le_carenze_dopo_un_predawn_sono_quelle_della_notte(self):
+        f = self.finta / "allineamenti" / "scorte.md"
+        f.write_text(self.SCORTE.replace("Carenze dette da Kacia al Pre-dawn del 29", "Carenze dette da Kacia al Pre-dawn del 28"), encoding="utf-8")
+        guai = self.guai()
+        self.assertEqual(len(guai), 1)
+        self.assertIn("le carenze sono «Carenze dette da Kacia al Pre-dawn del 28», ma il rapporto di Kacia è arrivato adesso", guai[0])
+        self.assertIn("«**Carenze dette da Kacia al Pre-dawn del 29** · …»", guai[0])
+        self.progetti("2026-12-29_06")
+        (self.finta / "registri" / "2026-12-29_06.md").write_text("# Morning del 29\n", encoding="utf-8")
+        self.assertEqual(self.guai(righe=self.righe[1:], turno="2026-12-29_06", aggiornate="2026-12-29_06"), [])  # fuori dal Pre-dawn non si chiede
+
+    def test_la_fonte_di_una_scorta_puo_dire_il_mese(self):
+        f = self.finta / "allineamenti" / "scorte.md"
+        for fonte, nuova in (("Nymeris, Midnight del 28", True), ("Nymeris, Midnight del 28 dicembre", True), ("Nymeris, Midnight del 28 novembre", False), ("Nymeris, Midnight del 2", False)):
+            f.write_text(self.SCORTE.replace("Nymeris, Midnight del 28", fonte), encoding="utf-8")
+            self.assertEqual(P.scorte("2026-12-28_22")["voci"][0]["nuova"], nuova, fonte)
+
+    def test_una_riga_di_tabella_che_non_si_legge_ferma_la_chiusura(self):
+        pezzi = "\n## 7. Lega\n\n| Pezzo | Chi | Serve | Stato |\n|---|---|---|---|\n| Pompa | Baldrik | — | ✅ Provata |\n| Mattoni | Lollino con Arzazi | Caolino | 🔄 In cottura |\n| Filtro | Nymeris | Tela | ⬜ Da fare |\n"
+        f = self.finta / "allineamenti" / "progetti.md"
+        base = f.read_text(encoding="utf-8")
+        f.write_text(base + pezzi, encoding="utf-8")
+        self.assertEqual(self.guai(), [])
+        f.write_text(base + pezzi.replace("Lollino con Arzazi", "Lollino | Arzazi"), encoding="utf-8")  # una barra dritta dentro una cella
+        guai = self.guai()
+        self.assertEqual(len(guai), 1)
+        self.assertIn("allineamenti/progetti.md, riga 8: questa riga di tabella non viene letta, ha 5 celle e la sua tabella ne ha 4 (Pezzo | Chi | Serve | Stato)", guai[0])
+        f.write_text(base + pezzi.replace("| Mattoni |", " | Mattoni |"), encoding="utf-8")              # uno spazio davanti: si legge lo stesso, e i pezzi restano tre
+        self.assertEqual(self.guai(), [])
+        self.assertEqual([len(t) for t in P.tabelle(P.leggi("allineamenti/progetti.md"))], [3])
+        (self.finta / "registri" / "2026-12-29_02.md").write_text("# Pre-dawn del 29\n\n| Chi | Segno |\n|---|---|\n| Vera | ✅ |\n| Nyx | ✅ | in più |\n", encoding="utf-8")
+        self.assertIn("registri/2026-12-29_02.md, riga 6: questa riga di tabella non viene letta", self.guai()[0])
+
+    def test_un_attesa_rientrata_si_legge_e_una_data_che_non_esiste_no(self):
+        self.progetti("2026-12-29_06")
+        (self.finta / "registri" / "2026-12-29_06.md").write_text("# Morning del 29\n", encoding="utf-8")
+        rientrata = self.guai(righe=[" " + self.righe[0]] + self.righe[1:], turno="2026-12-29_06", aggiornate="2026-12-29_06")
+        self.assertEqual(len(rientrata), 1)                                   # la riga rientrata non sparisce: la sua scadenza si vede
+        self.assertIn("«Forno»: scadeva al Morning del 29", rientrata[0])
+        for data in ("2026-12-33_06", "2027-02-31_06"):
+            guai = self.guai(righe=[self.righe[0].replace("2026-12-29_06", data)] + self.righe[1:], turno="2026-12-29_06", aggiornate="2026-12-29_06")
+            self.assertEqual(len(guai), 1, guai)
+            self.assertIn(f"«Forno»: «[scade {data}]» non è un turno che esiste", guai[0])
+
+    def test_una_voce_per_davide_senza_trattino_non_sparisce_in_silenzio(self):
+        f = self.finta / "attese.md"
+        def con(sezione):
+            self.guai()
+            f.write_text(f.read_text(encoding="utf-8").replace("## In attesa di Davide\n\nNiente.\n", "## In attesa di Davide\n\n" + sezione), encoding="utf-8")
+            return P.coerenza("2026-12-29_02")
+        self.assertEqual(con("- La fonte: rete o cella?\n- Le canne: che cosa farne.\n"), [])
+        senza = con("- La fonte: rete o cella?\nLe canne: che cosa farne.\n")
+        self.assertEqual(len(senza), 1)
+        self.assertIn("la riga «Le canne: che cosa farne.…» non comincia col trattino, e così non arriva a «Tocca a te»", senza[0])
+        self.assertIn("è vuota. Se non c'è niente si scrive «Niente.»", con("")[0])
+        self.assertIn("c'è «Niente.» insieme a delle voci", con("Niente.\n- La fonte: rete o cella?\n")[0])
+
+    def test_una_lettura_piu_nuova_del_registro_ferma_la_chiusura(self):
+        (self.finta / "letture").mkdir()
+        (self.finta / "letture" / "2026-12-29_02.json").write_text("{}", encoding="utf-8")
+        self.assertEqual(self.guai(), [])                                     # lettura e registro dello stesso turno: a posto
+        (self.finta / "letture" / "2026-12-29_06.json").write_text("{}", encoding="utf-8")
+        guai = self.guai()
+        self.assertEqual(len(guai), 1)
+        self.assertIn("letture/2026-12-29_06.json c'è già, ma il registro di quel turno no: il giro dopo il Morning del 29 è rimasto a metà", guai[0])
 
     def test_un_rimando_morto_si_vede_in_qualunque_pagina_viva(self):
         (self.finta / "operativa" / "nota.md").write_text("Vedi la [decisione](../allineamenti/decisioni.md#non-piu) e il [piano](../allineamenti/decisioni.md#doppio).\n", encoding="utf-8")

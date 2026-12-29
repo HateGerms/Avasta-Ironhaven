@@ -246,6 +246,14 @@ def salva_nuovo(risolto, testi, sostituisci=False, radice=None, brevi=None):
     uscita = Path(radice or RADICE) / "piani" / f"{risolto}.json"
     if uscita.exists() and not sostituisci:
         raise FileExistsError(f"{uscita} esiste già, con le sue spunte: un giro interrotto riparte da lì. Per rifarlo da capo: --sostituisci")
+    if uscita.exists():  # rifarlo da capo riscriverebbe anche un turno già girato, e ne butterebbe le spunte
+        try:
+            girati = [d for d in json.loads(uscita.read_text(encoding="utf-8"))["destinazioni"] if (Path(radice or RADICE) / "letture" / f"{d}.json").is_file()]
+        except (ValueError, KeyError, TypeError):
+            girati = []
+        if girati:
+            raise ValueError(f"{uscita}: {fase(max(girati))} è già girato, la sua lettura è salvata. Il piano non si rifà da capo: "
+                             "ciò che deve ancora girare si corregge una casella alla volta, con piano.py correggi")
     uscita.write_text(json.dumps(nuovo(risolto, testi, brevi=brevi), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return uscita
 
@@ -496,6 +504,8 @@ def terminale(a):
         raise ValueError(f"Il piano {f} non c'è")
     p, guai = json.loads(f.read_text(encoding="utf-8")), []
     controlla_piano(p)
+    if dopo is not None:
+        _future(p, dopo)  # un --dopo scritto male si ferma qui, anche quando il programma sa già da sé qual è l'ultimo turno girato
     visto = girato(p, f)
     if visto and (dopo is None or dopo < visto):
         dopo = visto  # la lettura di quel turno è già salvata: è girato, anche senza --dopo

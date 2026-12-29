@@ -34,10 +34,12 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 
 `python3 strumenti/pagina.py` chiude il giro, e si rifiuta dicendo che cosa sistemare:
 
-- un'attesa scaduta, più lunga del limite, senza `[scade …]`, `[ogni …]` o `[se …]`, scritta due volte o rimasta fuori dalla sua tabella; le attese senza la sezione «In attesa di Davide»;
+- la lettura di un turno già salvata senza il suo registro: il giro è rimasto a metà e si riprende da lì;
+- una riga di tabella che il programma non riesce a leggere, nei progetti, nelle scorte, nelle segnalazioni o nel registro: una cella in più o in meno, la riga di trattini che manca, due righe vuote in mezzo. Resterebbe nel file e sparirebbe dalla pagina. Una riga rientrata si legge come le altre;
+- un'attesa scaduta, con una data che non esiste, più lunga del limite, senza `[scade …]`, `[ogni …]` o `[se …]`, scritta due volte o rimasta fuori dalla sua tabella; in «In attesa di Davide» una riga che non è una voce col trattino né «Niente.»; in coda ai progetti una riga che non è «- **Titolo** · testo»;
 - attese o progetti non aggiornati al turno dell'ultimo registro, o un pezzo di un progetto senza il suo segno;
-- una quantità di scorta scritta nei progetti: un numero davanti al nome di una voce delle scorte («18 mattoni»), davanti a vasi, giare, libbre, carichi, sacchi e simili («6 vasi di soda»), o da solo nello stato di un pezzo che porta il nome di una voce («64 validi»). Misure, date, ore e «servono 40 mattoni» passano;
-- una riga delle scorte che la pagina non leggerebbe: celle in più o in meno, una voce scritta due volte, «Quanto» vuoto;
+- una quantità di scorta scritta nei progetti: un numero davanti al nome di una voce delle scorte («18 mattoni»), davanti a vasi, giare, libbre, carichi, sacchi e simili («6 vasi di soda»), o da solo nello stato di un pezzo che porta il nome di una voce («64 validi»). Misure, date, ore, «servono 40 mattoni», «una capacità di 40 mattoni» e «lavorano in due» passano. È un aiuto, non capisce l'italiano: una frase girata in un altro modo può sfuggirgli o fermarlo a torto;
+- nelle scorte una voce scritta due volte o col «Quanto» vuoto, una delle due tabelle che manca; dopo un Pre-dawn, le carenze ancora della notte prima;
 - un rimando che porta a una pagina o a un titolo che non c'è più;
 - ordini non riletti dal server dopo l'ultimo turno girato, o senza la riga in italiano;
 - una voce per Ratiba che dice «testo pronto» quando nessun caso è da mandare;

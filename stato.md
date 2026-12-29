@@ -83,8 +83,8 @@ In pausa e in coda: Posta pneumatica, Attrezzi di Aron, Motori, Vasca dello zinc
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 40 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 28: Soda caustica forte, Vasi col coperchio vuoti, Motori elettrici, Grafite, Galena, Pelli finite, Fasci d'ibisco, Mattoni refrattari, Canne da 14,50 mm, Pezzi della fonte, Completi per la soda calda, Bauxite macinata, Sfere d'acciaio del mulino, Pemmican.
-- Carenze dette da Kacia al Pre-dawn del 27: pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 40 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 28: Soda caustica forte, Cartucce armor piercing pronte, Vasi col coperchio vuoti, Motori elettrici, Grafite, Galena, Pelli finite, Fasci d'ibisco, Mattoni refrattari, Canne da 14,50 mm, Pezzi della fonte, Completi per la soda calda, Bauxite macinata, Sfere d'acciaio del mulino, Pemmican.
+- Carenze dette da Kacia al Pre-dawn del 28: cuoio e pelli finite, vasi cotti col coperchio, legna stagionata, tendini, zolfo macinato e carbone.
 
 ## Macchine
 

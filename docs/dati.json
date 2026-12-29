@@ -879,7 +879,7 @@
      "segno": "fatto",
      "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
-     "corto": "Midnight del 28: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte…",
+     "corto": "Due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte e spente dal…",
      "testo": "**Midnight del 28**: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte e spente dal pulsante d'arresto. \"All four caged electric lamps burn bright and steady from the primary power source alone!\" Radiatore tiepido, giunti asciutti. Ampere non detti come numero"
     },
     {
@@ -887,7 +887,7 @@
      "segno": "adesso",
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
-     "corto": "Morning del 29: il motore come carico al posto delle lampade, due avvii e due arresti",
+     "corto": "Il motore come carico al posto delle lampade, due avvii e due arresti",
      "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. Poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza: ciò che nomina si ordina con le sue parole"
     },
     {
@@ -909,8 +909,8 @@
     {
      "nome": "Cella della soda",
      "segno": "fatto",
-     "turno": "2026-12-29_02",
-     "quando": "Pre-dawn del 29",
+     "turno": "",
+     "quando": "",
      "corto": "Due celle in funzione",
      "testo": "Due celle in funzione. Al Pre-dawn del 29 Gromm porta i vasi di soda forte dal laboratorio accanto al recipiente a pressione; Vera continua a farne"
     },
@@ -919,7 +919,7 @@
      "segno": "adesso",
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
-     "corto": "Finito all'Afternoon del 28, manometro dalla Midnight",
+     "corto": "Prima carica, bauxite macinata e soda forte, coperchio sui dodici bulloni e sulla guarnizione di piombo, in pressione tutto il…",
      "testo": "Finito all'Afternoon del 28, manometro dalla Midnight. **Morning del 29: prima carica**, bauxite macinata e soda forte, coperchio sui dodici bulloni e sulla guarnizione di piombo, in pressione tutto il turno col riscaldatore. Poi si lascia raffreddare chiuso e si filtra"
     },
     {
@@ -967,7 +967,7 @@
      "segno": "manca",
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
-     "corto": "Da fare",
+     "corto": "Fabbro la fonde nei crogioli col ferro nativo, che prende lo zolfo, e cola lingotti",
      "testo": "Da fare. Acido ✓: l'acido forte è pronto. Piombo 🔄: la galena è accanto alle forge elettriche e alla baia di carico; **Morning del 29** Fabbro la fonde nei crogioli col ferro nativo, che prende lo zolfo, e cola lingotti. Fluorite: sacchi mai usati sulla terrazza e vena nella pegmatite"
     },
     {
@@ -983,7 +983,7 @@
      "segno": "adesso",
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
-     "corto": "Morning del 29: Iris taglia dalla grafite gli anodi con le aste filettate e le lastre di catodo per il fondo",
+     "corto": "Iris taglia dalla grafite gli anodi con le aste filettate e le lastre di catodo per il fondo",
      "testo": "**Morning del 29**: Iris taglia dalla grafite gli anodi con le aste filettate e le lastre di catodo per il fondo. Poi: cassa d'acciaio chiodata (Durin con Fabbro), rivestimento di mattoni (Lollino), sbarre di rame (Varrik), e da dove prende la corrente"
     },
     {
@@ -991,7 +991,7 @@
      "segno": "adesso",
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
-     "corto": "Morning del 29: Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo…",
+     "corto": "Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo carico",
      "testo": "**Morning del 29**: Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo carico. Mai trovato finora"
     },
     {
@@ -1135,7 +1135,7 @@
      "segno": "fatto",
      "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
-     "corto": "Midnight del 28: seconda canna rigata dalla culatta alla volata",
+     "corto": "Seconda canna rigata dalla culatta alla volata",
      "testo": "**Midnight del 28**: seconda canna rigata dalla culatta alla volata. \"Two 95-cm barrels stand rifled\". **Progetto finito**: che cosa fare delle canne rigate lo decide Davide"
     }
    ]
@@ -1192,7 +1192,7 @@
    "titolo": "Filatoio a motore",
    "tipo": "finito",
    "obiettivo": "",
-   "nota": "**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle rese. Serve per bende e tela, che Kacia dà per carenti.",
+   "nota": "**Finito.** Gira col suo motore nell'angolo tessile di Zone D. Quanto rendono filatoio e telaio è nelle rese. Serve per bende e tela.",
    "pezzi": []
   },
   {
@@ -1361,15 +1361,15 @@
    },
    {
     "voce": "Zolfo",
-    "quanto": "pani di zolfo in dispensa, peso non detto (195 libbre di zolfo pulito al 24 dicembre)",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 27; inventario",
+    "quanto": "macinato finito nei vasi al Pre-dawn del 28, poi Arzazi ne ha macinato al Noon, quanto non è detto; croste grezze e pani in Zone D, peso non detto (195 libbre di zolfo pulito al 24 dicembre)",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 28; Nymeris, Noon del 28; inventario",
     "per": "Polvere, inneschi",
     "nuova": false
    },
    {
     "voce": "Carbone",
-    "quanto": "ignoto, non chiesto al Pre-dawn",
-    "fonte": "",
+    "quanto": "quantità ignota; le riserve stanno finendo",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 28",
     "per": "Polvere",
     "nuova": false
    },
@@ -1403,10 +1403,10 @@
    },
    {
     "voce": "Cartucce armor piercing pronte",
-    "quanto": "Drogath 40 da 14,50 mm più 25 nella Gatling; Durin 9; Varrik 9; Nymeris 4",
-    "fonte": "Gear, 26 dicembre",
+    "quanto": "Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha una Gatling col caricatore da 40 carico, numero non scritto: se è la stessa di Drogath è da verificare. Niente totale, perché le dotazioni in comune non si sommano",
+    "fonte": "Gear, Midnight del 28",
     "per": "Difesa",
-    "nuova": false
+    "nuova": true
    },
    {
     "voce": "Vasi col coperchio vuoti",
@@ -1578,8 +1578,8 @@
    }
   ],
   "carenze": {
-   "titolo": "Carenze dette da Kacia al Pre-dawn del 27",
-   "testo": "pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata."
+   "titolo": "Carenze dette da Kacia al Pre-dawn del 28",
+   "testo": "cuoio e pelli finite, vasi cotti col coperchio, legna stagionata, tendini, zolfo macinato e carbone."
   },
   "rese": [
    {
