@@ -587,9 +587,9 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Ciò che Gundren produce lo possiamo usare** (Davide, 02:45: «Certo che possiamo.»). Claude aveva proposto di non usarlo senza il suo sì: superato. Nelle [scorte](scorte.md) sta su una riga sua, con scritto che viene da Gundren, e nei nostri ordini si usa come ogni altra scorta.
 - Gundren resta senza casella e senza deleghe da abitante ([personaggi](personaggi.md)): ciò che fa lo si legge solo nelle cronache degli altri.
 
-## Trasloco in montagna: prima la lega
+## Trasloco in montagna: sospeso
 
-**Davide, 29 dicembre 2026, 04:03 di Dublino**, sul cartellino di Claude «Vuoi aprire adesso il trasloco come progetto vero?»: «No, prima la lega». Il trasloco resta senza turni suoi, come adesso, e se ne riparla quando la [lega alluminio-litio](progetti.md#7-lega-alluminio-litio) è finita. Che cosa serve è negli [obiettivi](obiettivi.md#preparazione-a-lungo-termine).
+**Davide, 29 dicembre 2026, 04:38 di Dublino**: «Trasloco? Quando mai l ho confermato? Trasloco sospeso.» Non è un obiettivo e non c'è una data per riparlarne: si riapre solo se lo dice Davide. Nessun ordine lo prepara, nemmeno dentro le scorte (vestiti da neve, mantelli di volpe, maschere bianche). Sostituisce la voce delle 04:03 («No, prima la lega») e il «secondo obiettivo» che il repo portava dal [10 dicembre](../storico/04-ironhaven-stato-attuale.md). Nelle pagine di storia e nelle fonti il trasloco resta scritto com'era, e non vale più.
 
 ## Mattoni alla Great Magma Furnace
 
