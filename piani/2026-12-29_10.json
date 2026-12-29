@@ -32,7 +32,7 @@
    "At the Great Magma Furnace tell Aron to keep the eighty four fire bricks in its volcano heat all shift until they are fired through, his first job. Then with the Brak, your hovering cart, go home and down the secondary tubes to the muscovite pegmatite intrusion, load the Brak full with the lithium ore Drogath heaped at the foot of the vein and with your great troll strength bring it up the inclined skid way to the upper forge terrace, heaped beside the ball mill, as many loads as you can."
   ],
   "Baldrik": [
-   "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many times beyond the Great Dynamo and all human power it can give. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
+   "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand, which once woke an alien motor, on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many Great Dynamos it equals. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
   ],
   "Durin": [
    "Carry Varrik's lead retort with its pipe and covered lead receiver and Nyx's basket of fluorite powder from the upper forge terrace down to the chemistry laboratory and set the retort on a steel stand over the wired hotplate under the fume cover. Then with your structural intuition build a steel hood lined with sheet lead around it, with a fan driven by Julia's thirteenth electric motor blowing every fume out through the wall into the draught of the fumarole, until it pulls strong."
@@ -65,9 +65,7 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
@@ -130,13 +128,7 @@
     2285878514
    ]
   },
-  "Baldrik": {
-   "1": [
-    3776786696,
-    491,
-    2588243269
-   ]
-  },
+  "Baldrik": {},
   "Durin": {
    "1": [
     1638741361,
@@ -174,7 +166,7 @@
    "Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath."
   ],
   "Baldrik": [
-   "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade."
+   "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo, che ha già svegliato un motore alieno; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade."
   ],
   "Durin": [
    "Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite."
@@ -246,9 +238,9 @@
   ],
   "Baldrik": [
    [
-    3776786696,
-    491,
-    2588243269
+    3233862086,
+    486,
+    2845170759
    ]
   ],
   "Durin": [
@@ -286,9 +278,7 @@
   "Gromm": {
    "1": "2026-12-29_10"
   },
-  "Baldrik": {
-   "1": "2026-12-29_10"
-  },
+  "Baldrik": {},
   "Durin": {
    "1": "2026-12-29_10"
   }
@@ -393,6 +383,16 @@
    "perche": "Davide, 29 dicembre 13:19: Vera con Baldrik, col Lexicon e il Cubo",
    "prima": {
     "Vera": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
+   }
+  },
+  {
+   "ora": "2026-12-29T13:20+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 13:20: ricordare che la sua mano ha già aperto un motore alieno",
+   "prima": {
+    "Baldrik": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many times beyond the Great Dynamo and all human power it can give. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
    }
   }
  ]
