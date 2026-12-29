@@ -114,6 +114,8 @@ Dal Noon del 29 (Baldrik): l'involucro della control unit e lo stabilizer-gimbal
 | "intact alien control unit housing" | "rectangular control-unit module" di Baldrik, mai provato | "intact layered circuitry cluster" |
 | "heavy stabilizer-gimbal actuator housing" | "stabilizer control unit" del Volt, che ha già regolato un motore il 17 dicembre | "compact layered sensor-and-relay module" |
 
+**Alternativa per la control unit, proposta e non ancora approvata da Davide** (coordinatore, 29 dicembre 11:52): il "power-distribution control unit" del Volt, provato con Roger il 16 dicembre, al posto del modulo mai provato. La bozza qui sotto usa ancora il modulo: si sceglie al giro delle 14:35. Il "salvaged alien stabilizer and regulator box" della stazione di ricarica resta dov'è, perché serve a ricaricare le celle.
+
 **Baldrik all'Evening** (495 caratteri)
 > On the Central Promenade, the primary power source shut and off, give your alien power plant its cores, all fixed in place. From the Volt, your portable alien power plant built to be carried on a pack frame, fit the stabilizer control unit into your stabilizer gimbal housing as feedback core, and your rectangular control unit module into your alien control unit housing as logic core. Then run the pump, tell Varrik aloud what the plant still needs, and put all other Volt pieces in your pack.
 
