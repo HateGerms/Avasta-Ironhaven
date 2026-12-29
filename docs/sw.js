@@ -3,8 +3,18 @@
 // Alla prima apertura si mettono subito da parte tutti i pezzi della pagina: basta averla aperta una volta.
 const DA_PARTE = 'atlas-oggi-2';
 const PEZZI = ['./', 'index.html', 'pagina.css', 'pagina.js', 'dati.json', 'manifest.webmanifest', 'icona-192.png', 'icona-512.png', 'icona-piena-512.png'];
-// Un resoconto buono ha il turno, i turni e le persone: uno monco non prende il posto dell'ultimo buono.
-const buoni = async r => { try { const d = await r.clone().json(); return !!(d && d.turno && d.turno.id && Array.isArray(d.turni) && Array.isArray(d.persone)); } catch { return false; } };
+// Un resoconto intero: ha tutte le sue parti, le persone sono gli undici, e ogni turno risolto ha un esito per ciascuno
+// di loro e per nessun altro. Uno monco non prende il posto dell'ultimo buono. Queste righe stanno uguali, parola per
+// parola, in pagina.js e in sw.js, e gli undici sono quelli di strumenti/pagina.py: lo controlla test_pagina.py.
+const UNDICI = ['Vera', 'Nyx', 'Iris', 'Julia', 'Varrik', 'Aeryth', 'Drogath', 'Nymeris', 'Gromm', 'Baldrik', 'Durin'];
+const intero = d => {
+  const liste = ['persone', 'turni', 'attese', 'tocca', 'scala', 'coda'], undici = nomi => nomi.length === UNDICI.length && UNDICI.every(n => nomi.includes(n));
+  if (!(d && d.turno && d.turno.id && d.prossimo && d.prossimo.id && liste.every(k => Array.isArray(d[k])))) return false;
+  if (!(d.macchine && Array.isArray(d.macchine.voci) && d.ratiba && Array.isArray(d.ratiba.messaggi))) return false;
+  return undici(d.persone.map(p => p && p.nome)) && d.turni.some(t => t && !t.arriva) &&
+    d.turni.every(t => t && t.id && Array.isArray(t.esiti) && (t.arriva || undici(t.esiti.map(e => e && e.chi))));
+};
+const buoni = async r => { try { return intero(await r.clone().json()); } catch { return false; } };
 const dati = url => new URL(url, location.href).pathname.endsWith('/dati.json');
 self.addEventListener('install', e => {
   self.skipWaiting();
@@ -25,6 +35,7 @@ self.addEventListener('fetch', e => {
     try {
       const r = await fetch(e.request);
       if (r.ok && (!dati(e.request.url) || await buoni(r))) { await c.put(e.request, r.clone()); return r; }
+      if (r.ok) return r;  // un resoconto monco non si mette da parte e passa com'è: la pagina lo scarta, mostra l'ultimo buono e lo dice
       return (dati(e.request.url) || r.status >= 500) && await serbato() || r;
     } catch { return await serbato() || Response.error(); }
   })());

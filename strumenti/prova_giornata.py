@@ -392,7 +392,20 @@ def un_turno(turno, piena, con_prove, primo=False):
         rc, o = giro("strumenti/pagina.py")
         dico("dopo un Pre-dawn le carenze della notte prima fermano la chiusura", rc != 0 and "il rapporto di Kacia è arrivato adesso" in o and "stato.md non toccati" in o, o[-300:])
         scorte.write_text(buone, encoding="utf-8")
+    # il giro scrive la fonte di una scorta con fase e giorno; il mese lo aggiunge il programma quando chiude
+    scorte, quando_e = COPIA / "allineamenti" / "scorte.md", datetime.strptime(turno, "%Y-%m-%d_%H")
+    fonte = f"Prova del giro, {FASI[turno[-2:]]} del {quando_e.day}"
+    testo, quante = re.subn(r"(?ms)(^## Scorte\n.*?^\|[-|: ]+\|\n\|[^|\n]*\|[^|\n]*\|)[^|\n]*(\|)", lambda m: f"{m.group(1)} {fonte} {m.group(2)}", scorte.read_text(encoding="utf-8"), count=1)
+    assert quante == 1, scorte
+    scorte.write_text(testo, encoding="utf-8")
     rc, o = giro("strumenti/pagina.py")
+    col_mese, chiuse_le_scorte = f"{fonte} {MESI[quando_e.month - 1]}", scorte.read_text(encoding="utf-8")
+    sulla_pagina = json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))["scorte"]
+    senza_mese = [v["fonte"] for v in sulla_pagina["voci"] + sulla_pagina["rese"]
+                  if re.search(r"(?:" + "|".join(FASI.values()) + r") del(?:l')? ?\d{1,2}(?!\d)(?! (?:" + "|".join(MESI) + r"))", v["fonte"])]
+    dico(f"il mese nella fonte di una scorta lo scrive il programma, nel file e sulla pagina ({turno})",
+         rc == 0 and f"| {col_mese} |" in chiuse_le_scorte and [(v["fonte"], v["nuova"]) for v in sulla_pagina["voci"] if v["fonte"].startswith("Prova del giro")] == [(col_mese, True)]
+         and not senza_mese, senza_mese or o[-300:])
     scritto = (COPIA / "stato.md").read_text(encoding="utf-8")
     dico(f"lo stato lo scrive il programma ({turno})", rc == 0 and f"**Ultimo turno verificato** · {turno} ·" in scritto and "Scritto a mano" not in scritto, scritto[:200])
     dati = json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))

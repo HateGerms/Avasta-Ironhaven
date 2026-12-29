@@ -280,10 +280,11 @@ function avvia() {
     ultima = Date.now();
     try {
       const nuovi = await leggi(), prima = vecchi;
+      if (!nuovi) { vecchi = true; return dico(); }  // arrivati monchi: resta in pagina l'ultimo resoconto buono, e lo si dice
       vecchi = false;
       if (JSON.stringify(nuovi) === JSON.stringify(D)) return prima && dico();
       if (ridisegna(nuovi)) serba(nuovi);  // da parte va solo un resoconto che si è disegnato bene
-    } catch {}  // rete assente o dati monchi: resta ciò che c'è, si riprova dopo
+    } catch {}  // rete assente: resta ciò che c'è, si riprova dopo
   };
   document.addEventListener('visibilitychange', fresca);
   setInterval(() => { if (Date.now() >= new Date(D.prossimo.giro)) fresca(); }, 12e4);
@@ -297,14 +298,25 @@ function avvia() {
 
 // --- si parte: i dati stanno dentro la pagina (file unico di prova) oppure accanto, in dati.json ---
 
-// Dati buoni: hanno il turno, i turni e le persone, e soprattutto si lasciano disegnare. L'ultimo resoconto che si è
+// Dati buoni: sono interi (vedi sotto), e soprattutto si lasciano disegnare. L'ultimo resoconto che si è
 // disegnato bene resta da parte in questo telefono, e si mostra quando quello nuovo non arriva, arriva monco o non si
 // riesce a disegnare: è la pagina stessa a dire se i dati vanno bene, non un elenco di voci da tenere allineato.
-function buoni(d) { return !!(d && d.turno && d.turno.id && d.prossimo && Array.isArray(d.turni) && Array.isArray(d.persone)); }
+// Un resoconto intero: ha tutte le sue parti, le persone sono gli undici, e ogni turno risolto ha un esito per ciascuno
+// di loro e per nessun altro. Uno monco non prende il posto dell'ultimo buono. Queste righe stanno uguali, parola per
+// parola, in pagina.js e in sw.js, e gli undici sono quelli di strumenti/pagina.py: lo controlla test_pagina.py.
+const UNDICI = ['Vera', 'Nyx', 'Iris', 'Julia', 'Varrik', 'Aeryth', 'Drogath', 'Nymeris', 'Gromm', 'Baldrik', 'Durin'];
+const intero = d => {
+  const liste = ['persone', 'turni', 'attese', 'tocca', 'scala', 'coda'], undici = nomi => nomi.length === UNDICI.length && UNDICI.every(n => nomi.includes(n));
+  if (!(d && d.turno && d.turno.id && d.prossimo && d.prossimo.id && liste.every(k => Array.isArray(d[k])))) return false;
+  if (!(d.macchine && Array.isArray(d.macchine.voci) && d.ratiba && Array.isArray(d.ratiba.messaggi))) return false;
+  return undici(d.persone.map(p => p && p.nome)) && d.turni.some(t => t && !t.arriva) &&
+    d.turni.every(t => t && t.id && Array.isArray(t.esiti) && (t.arriva || undici(t.esiti.map(e => e && e.chi))));
+};
+function buoni(d) { return intero(d); }
+// I dati di adesso; null quando arrivano ma non sono un resoconto intero. Senza rete l'errore sale a chi chiama.
 async function leggi() {
-  const d = await (await fetch('dati.json', {cache: 'no-cache'})).json();
-  if (!buoni(d)) throw new Error('dati.json monco');
-  return d;
+  const r = await fetch('dati.json', {cache: 'no-cache'});
+  try { const d = await r.json(); return buoni(d) ? d : null; } catch { return null; }
 }
 function serba(d) { try { localStorage.setItem('atlas-dati', JSON.stringify(d)); } catch {} }
 function serbati() { try { const d = JSON.parse(localStorage.getItem('atlas-dati')); return buoni(d) ? d : null; } catch { return null; } }

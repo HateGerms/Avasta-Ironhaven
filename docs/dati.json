@@ -1355,35 +1355,35 @@
    {
     "voce": "Polvere nera",
     "quanto": "Tutta a Gundren dall'Evening del 28: 13 contenitori, cioè 6 vasi di polvere fine in grani, circa 18 libbre, 1 vaso da una libbra di polvere grossa, 4 recipienti di polvere appena macinata e i 2 vasi del banco di caricamento. Alcuni nel suo zaino, gli altri in una cassa imbottita accanto al banco di caricamento",
-    "fonte": "Varrik a Gundren, Evening del 28",
+    "fonte": "Varrik a Gundren, Evening del 28 dicembre",
     "per": "Di Gundren (Davide, 28 dicembre 13:19); il magazine vault è vuoto",
     "nuova": false
    },
    {
     "voce": "Miscela d'innesco",
     "quanto": "28 once, umida, in bacinella coperta al laboratorio",
-    "fonte": "Nymeris a Kacia, Midnight del 27",
+    "fonte": "Nymeris a Kacia, Midnight del 27 dicembre",
     "per": "Inneschi",
     "nuova": false
    },
    {
     "voce": "Inneschi di rame caricati",
     "quanto": "167, duri e asciutti, sul banco di caricamento",
-    "fonte": "Julia, Pre-dawn del 28",
+    "fonte": "Julia, Pre-dawn del 28 dicembre",
     "per": "Prime cartucce",
     "nuova": false
    },
    {
     "voce": "Coppette d'innesco d'ottone con incudinetta",
     "quanto": "64, nella scatola di Iris",
-    "fonte": "Iris, Midnight del 27",
+    "fonte": "Iris, Midnight del 27 dicembre",
     "per": "Cartucce",
     "nuova": false
    },
    {
     "voce": "Penetratori di tungsteno",
     "quanto": "36 nella cassa imbottita, sul banco di caricamento",
-    "fonte": "Iris a Baldrik, Pre-dawn del 28",
+    "fonte": "Iris a Baldrik, Pre-dawn del 28 dicembre",
     "per": "Cartucce",
     "nuova": false
    },
@@ -1397,42 +1397,42 @@
    {
     "voce": "Crosta di salnitro grezza",
     "quanto": "finita: l'ultimo sacco lavorato al Noon del 28",
-    "fonte": "Nymeris, Noon del 28",
+    "fonte": "Nymeris, Noon del 28 dicembre",
     "per": "Salnitro",
     "nuova": false
    },
    {
     "voce": "Acido solforico forte",
     "quanto": "2 giare di caolino piene e una a metà, tappate, al laboratorio: sono le 7 giare diluite concentrate; camera di piombo accesa dal Noon del 28",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Criolite, laboratorio",
     "nuova": true
    },
    {
     "voce": "Acido nitrico",
     "quanto": "un primo piccolo lotto al laboratorio, secondo Kacia. Nessun nostro ordine l'ha chiesto: viene probabilmente da Gundren, che lavora a progetti suoi di chimica (Davide, 29 dicembre 02:44)",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Da Gundren, probabilmente; lo possiamo usare (Davide, 29 dicembre)",
     "nuova": true
    },
    {
     "voce": "Soda caustica forte",
     "quanto": "6 vasi pieni col coperchio in terrazza, in piedi accanto al recipiente a pressione; un resto nella padella al laboratorio, dove restano le due celle",
-    "fonte": "Gromm e Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Gromm e Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Allumina dalla bauxite",
     "nuova": true
    },
    {
     "voce": "Zolfo",
     "quanto": "macinato finito nei vasi al Pre-dawn del 28, poi Arzazi ne ha macinato al Noon, quanto non è detto; croste grezze e pani in Zone D, peso non detto (195 libbre di zolfo pulito al 24 dicembre)",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 28; Nymeris, Noon del 28; inventario",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 28 dicembre; Nymeris, Noon del 28 dicembre; inventario",
     "per": "Polvere, inneschi",
     "nuova": false
    },
    {
     "voce": "Carbone",
     "quanto": "quantità ignota; le riserve stanno finendo",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 28",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 28 dicembre",
     "per": "Polvere",
     "nuova": false
    },
@@ -1446,14 +1446,14 @@
    {
     "voce": "Ipoclorito",
     "quanto": "fiaschetta e tre vasetti di Nymeris pieni, resto in un recipiente coperto",
-    "fonte": "Nymeris, Midnight del 26",
+    "fonte": "Nymeris, Midnight del 26 dicembre",
     "per": "Antisettico, inneschi",
     "nuova": false
    },
    {
     "voce": "Sabot armor piercing",
     "quanto": "69 sul banco di caricamento, più 4 fuori misura nella scatola del banco",
-    "fonte": "Iris, Pre-dawn del 28",
+    "fonte": "Iris, Pre-dawn del 28 dicembre",
     "per": "Munizioni",
     "nuova": false
    },
@@ -1467,21 +1467,21 @@
    {
     "voce": "Cartucce armor piercing pronte",
     "quanto": "Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha l'altra Gatling, col caricatore da 40 carico: quante cartucce non è scritto. Le Gatling sono due, una a testa (schede del 16 dicembre, inventario). Niente totale, perché le dotazioni in comune non si sommano",
-    "fonte": "Gear, Midnight del 28",
+    "fonte": "Gear, Midnight del 28 dicembre",
     "per": "Difesa",
     "nuova": false
    },
    {
     "voce": "Vasi col coperchio vuoti",
     "quanto": "Cotti: stanno finendo, Kacia non dice quanti; erano 16 all'Evening del 28, meno quelli riempiti di soda. Crudi: 27 ad asciugare sulla rastrelliera",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Soda, acido, cottura dell'allumina",
     "nuova": true
    },
    {
     "voce": "Acciaio da utensili",
     "quanto": "23 barre e grezzi da tornio, scelti",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Utensili, selettori",
     "nuova": true
    },
@@ -1495,168 +1495,168 @@
    {
     "voce": "Motori elettrici",
     "quanto": "12 finiti: il dodicesimo è sul mulino a sfere; l'undicesimo, con puleggia a gradini, interruttore e fusibile, è sulle lastre accanto al Brak II. Il tredicesimo è avvolto e verniciato, ad asciugare nella nicchia calda di Zone D, da montare",
-    "fonte": "Durin e Julia, Pre-dawn del 29",
+    "fonte": "Durin e Julia, Pre-dawn del 29 dicembre",
     "per": "Macchine, prova della fonte",
     "nuova": true
    },
    {
     "voce": "Viveri",
     "quanto": "razioni per 12-14 giorni, lo stesso numero della notte prima; la carne salata del cinghiale sta alla sua voce",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Tutti",
     "nuova": true
    },
    {
     "voce": "Ferro nativo",
     "quanto": "4 carichi al big arc furnace, in parte usati da Durin; 2 alla baia di carico",
-    "fonte": "Gromm, Pre-dawn del 28",
+    "fonte": "Gromm, Pre-dawn del 28 dicembre",
     "per": "Acciaio",
     "nuova": false
    },
    {
     "voce": "Filo di bast",
     "quanto": "1 matassa sullo scaffale: Vera ne ha tessute 8 al Noon del 28",
-    "fonte": "Vera, Noon del 28",
+    "fonte": "Vera, Noon del 28 dicembre",
     "per": "Tela, bende",
     "nuova": false
    },
    {
     "voce": "Tela di bast",
     "quanto": "14 braccia sulla mensola asciutta al Noon del 28, 7 di Nyx e 7 di Vera; al Pre-dawn del 29 Kacia la dà fra ciò che sta finendo, senza numero",
-    "fonte": "Vera, Noon del 28; Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Vera, Noon del 28 dicembre; Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Bende",
     "nuova": true
    },
    {
     "voce": "Bende pulite",
     "quanto": "66 arrotolate",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Infermeria",
     "nuova": true
    },
    {
     "voce": "Linea telefonica isolata",
     "quanto": "65 metri nuovi meno i 19 stesi al Morning del 28",
-    "fonte": "Aeryth, Morning del 28",
+    "fonte": "Aeryth, Morning del 28 dicembre",
     "per": "Telefono finito",
     "nuova": false
    },
    {
     "voce": "Rame grezzo",
     "quanto": "Malachite non fusa: 1 carico in terrazza e 2 alla baia di carico; alle vecchie coltivazioni ne restava 1 all'Afternoon del 28",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Ottone, sbarre della cella",
     "nuova": true
    },
    {
     "voce": "Lingotti di rame",
     "quanto": "Finiti in terrazza",
-    "fonte": "Kacia a Nymeris, Pre-dawn del 29",
+    "fonte": "Kacia a Nymeris, Pre-dawn del 29 dicembre",
     "per": "Sbarre della cella, filo, ottone",
     "nuova": true
    },
    {
     "voce": "Grafite",
     "quanto": "1 carico in terrazza, in un mucchio asciutto accanto al motorized lathe; 3 ancora alle vecchie coltivazioni",
-    "fonte": "Gromm, Pre-dawn del 29",
+    "fonte": "Gromm, Pre-dawn del 29 dicembre",
     "per": "Celle dell'alluminio e del litio",
     "nuova": true
    },
    {
     "voce": "Galena",
     "quanto": "2 carichi in terrazza, accanto alle forge elettriche; 1 alla baia di carico. Alle vecchie coltivazioni non ne resta",
-    "fonte": "Gromm, Midnight del 28",
+    "fonte": "Gromm, Midnight del 28 dicembre",
     "per": "Piombo per il recipiente della criolite",
     "nuova": false
    },
    {
     "voce": "Cinghiale gigante",
     "quanto": "Macellato: carne salata nella cella del Frozen Ember; grasso nel calderone del sego; pelle scarnata e nel bagno di tannino dall'Evening del 28. Pesi non detti",
-    "fonte": "Vera, Afternoon del 28; Nyx, Evening del 28",
+    "fonte": "Vera, Afternoon del 28 dicembre; Nyx, Evening del 28 dicembre",
     "per": "Viveri, pemmican, cuoio, tendini",
     "nuova": false
    },
    {
     "voce": "Filo e corda di tendine",
     "quanto": "Rotoli di filo da cucire e di corda sulla mensola asciutta, dai tendini più asciutti del cinghiale; numero non detto. Gli altri tendini restano appesi nel Drying House",
-    "fonte": "Nyx, Pre-dawn del 29",
+    "fonte": "Nyx, Pre-dawn del 29 dicembre",
     "per": "Cuciture del cuoio, legature",
     "nuova": true
    },
    {
     "voce": "Pelli finite",
     "quanto": "Nessuna: le 4 sono diventate 2 completi per la soda calda. Nel bagno di tannino 8 pelli, 2 di cinghiale gigante e 6 di capra e volpe, non ancora conciate fino in fondo",
-    "fonte": "Nyx a Kacia, Midnight del 28",
+    "fonte": "Nyx a Kacia, Midnight del 28 dicembre",
     "per": "Cuoio, protezioni",
     "nuova": false
    },
    {
     "voce": "Fasci d'ibisco",
     "quanto": "14 fasci a bagno, zavorrati, nelle vasche dell'acqua non potabile",
-    "fonte": "Kacia a Vera, Midnight del 28",
+    "fonte": "Kacia a Vera, Midnight del 28 dicembre",
     "per": "Fibra di bast, filo, tela",
     "nuova": false
    },
    {
     "voce": "Legna secca",
     "quanto": "un carro del Brak pieno, accanto a dispensa e focolare",
-    "fonte": "Gromm a Kacia, Noon del 28",
+    "fonte": "Gromm a Kacia, Noon del 28 dicembre",
     "per": "Focolare, cucina",
     "nuova": false
    },
    {
     "voce": "Mattoni refrattari",
     "quanto": "18 in cottura nel forno dei vasi dall'Evening del 28; gli altri crudi, pressati da Lollino e Arzazi, ad asciugare sulla terrazza. Si contano cotti",
-    "fonte": "Nymeris, Midnight del 28",
+    "fonte": "Nymeris, Midnight del 28 dicembre",
     "per": "Cella dell'alluminio",
     "nuova": false
    },
    {
     "voce": "Montanti di lega alluminio-litio",
     "quanto": "4 sul Brak II",
-    "fonte": "Baldrik a Kacia, Noon del 28",
+    "fonte": "Baldrik a Kacia, Noon del 28 dicembre",
     "per": "Sabot, quando Davide riapre",
     "nuova": false
    },
    {
     "voce": "Canne da 14,50 mm",
     "quanto": "2 da 95 cm forate, provate col calibro a tampone e rigate; oliate e avvolte in tela unta, sulla rastrelliera accanto al mechanical rifling bench",
-    "fonte": "Iris, Pre-dawn del 29",
+    "fonte": "Iris, Pre-dawn del 29 dicembre",
     "per": "Da decidere con Davide",
     "nuova": true
    },
    {
     "voce": "Pezzi della fonte",
     "quanto": "Tutti montati sul Brak II; prima accensione riuscita alla Midnight del 28, due volte. Fusibili di stagno di Varrik: 15",
-    "fonte": "Baldrik, Varrik e Aeryth, Midnight del 28",
+    "fonte": "Baldrik, Varrik e Aeryth, Midnight del 28 dicembre",
     "per": "Prova col motore al Morning del 29",
     "nuova": false
    },
    {
     "voce": "Completi per la soda calda",
     "quanto": "2, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego, appesi accanto al recipiente a pressione in terrazza",
-    "fonte": "Nyx, Pre-dawn del 29",
+    "fonte": "Nyx, Pre-dawn del 29 dicembre",
     "per": "Recipiente a pressione",
     "nuova": true
    },
    {
     "voce": "Bauxite macinata",
     "quanto": "1 carica macinata fine nel mulino a sfere; bauxite spaccata in un mucchio accanto, quantità non detta",
-    "fonte": "Durin e Drogath, Midnight del 28",
+    "fonte": "Durin e Drogath, Midnight del 28 dicembre",
     "per": "Prima carica del recipiente a pressione",
     "nuova": false
    },
    {
     "voce": "Sfere d'acciaio del mulino",
     "quanto": "22, temprate",
-    "fonte": "Durin, Midnight del 28",
+    "fonte": "Durin, Midnight del 28 dicembre",
     "per": "Mulino a sfere",
     "nuova": false
    },
    {
     "voce": "Pemmican",
     "quanto": "Pani nuovi dal grasso del cinghiale, pressati e in dispensa; numero non detto",
-    "fonte": "Kacia a Vera, Midnight del 28",
+    "fonte": "Kacia a Vera, Midnight del 28 dicembre",
     "per": "Viveri",
     "nuova": false
    }
@@ -1679,47 +1679,47 @@
    {
     "lavoro": "Sabot, Iris al banco con Lollino",
     "resa": "sei in un turno",
-    "fonte": "Midnight del 25"
+    "fonte": "Midnight del 25 dicembre"
    },
    {
     "lavoro": "Salnitro, Nymeris",
     "resa": "un carico di crosta raffinato per turno",
-    "fonte": "Afternoon ed Evening del 26"
+    "fonte": "Afternoon ed Evening del 26 dicembre"
    },
    {
     "lavoro": "Crosta di salnitro, Nyx alle pozze",
     "resa": "4 sacchi, circa 130 libbre",
-    "fonte": "Pre-dawn del 27"
+    "fonte": "Pre-dawn del 27 dicembre"
    },
    {
     "lavoro": "Salnitro, Nymeris sulla piastra a un fuoco",
     "resa": "circa 65 libbre di crosta per turno, in due cotte",
-    "fonte": "Morning del 27"
+    "fonte": "Morning del 27 dicembre"
    },
    {
     "lavoro": "Sabot, Iris coi grezzi di Fabbro",
     "resa": "15 buoni e 2 scarti per turno",
-    "fonte": "Morning del 27"
+    "fonte": "Morning del 27 dicembre"
    },
    {
     "lavoro": "Vasi col coperchio, Vera con Lollino",
     "resa": "7 per turno",
-    "fonte": "Morning del 27"
+    "fonte": "Morning del 27 dicembre"
    },
    {
     "lavoro": "Ferro nativo, Drogath scava e Gromm porta col Brak",
     "resa": "2 carichi del Brak per turno, a due chilometri",
-    "fonte": "Morning del 27"
+    "fonte": "Morning del 27 dicembre"
    },
    {
     "lavoro": "Polvere, Arzazi con Julia",
     "resa": "una carica da 4 libbre nel turno di scuola",
-    "fonte": "Morning del 27"
+    "fonte": "Morning del 27 dicembre"
    },
    {
     "lavoro": "Antisettico, Nymeris alla cella",
     "resa": "quattro recipienti pieni in un turno",
-    "fonte": "Midnight del 26"
+    "fonte": "Midnight del 26 dicembre"
    },
    {
     "lavoro": "Bossoli, una persona alla pressa",
@@ -1749,17 +1749,17 @@
    {
     "lavoro": "Filo di bast, Vera o Nyx al filatoio a motore",
     "resa": "6-8 matasse",
-    "fonte": "Evening e Midnight del 27"
+    "fonte": "Evening e Midnight del 27 dicembre"
    },
    {
     "lavoro": "Tela di bast, Vera al telaio",
     "resa": "5 braccia da 6 matasse",
-    "fonte": "Midnight del 27"
+    "fonte": "Midnight del 27 dicembre"
    },
    {
     "lavoro": "Linea telefonica isolata, Varrik",
     "resa": "65-75 metri",
-    "fonte": "Noon-Midnight del 27"
+    "fonte": "Noon-Midnight del 27 dicembre"
    },
    {
     "lavoro": "Penetratori di tungsteno, Iris al tornio",
@@ -1769,112 +1769,112 @@
    {
     "lavoro": "Miscela d'innesco, Nymeris",
     "resa": "28 once da 16 di clorato",
-    "fonte": "Midnight del 27"
+    "fonte": "Midnight del 27 dicembre"
    },
    {
     "lavoro": "Rame, Drogath scava e Gromm porta col Brak",
     "resa": "3 carichi scavati; 2 portati alla baia dopo aver spostato lo scudo",
-    "fonte": "Morning del 28"
+    "fonte": "Morning del 28 dicembre"
    },
    {
     "lavoro": "Salnitro, Nymeris",
     "resa": "22 libbre raffinate da circa 70 di crosta",
-    "fonte": "Morning del 28"
+    "fonte": "Morning del 28 dicembre"
    },
    {
     "lavoro": "Soda caustica, Julia alla cella",
     "resa": "3 vasi diluiti in quasi tre ore",
-    "fonte": "Morning del 28"
+    "fonte": "Morning del 28 dicembre"
    },
    {
     "lavoro": "Soda caustica forte, Julia",
     "resa": "1 vaso e mezzo da 4 vasi di soda diluita; la cella dà circa 1 vaso diluito per turno mentre si bolle",
-    "fonte": "Noon del 28"
+    "fonte": "Noon del 28 dicembre"
    },
    {
     "lavoro": "Salnitro, Nymeris",
     "resa": "8 libbre raffinate da 25 di crosta",
-    "fonte": "Noon del 28"
+    "fonte": "Noon del 28 dicembre"
    },
    {
     "lavoro": "Grafite, Drogath da solo",
     "resa": "4 carichi in un turno",
-    "fonte": "Noon del 28"
+    "fonte": "Noon del 28 dicembre"
    },
    {
     "lavoro": "Tela di bast, Vera al telaio",
     "resa": "7 braccia da 8 matasse",
-    "fonte": "Noon del 28"
+    "fonte": "Noon del 28 dicembre"
    },
    {
     "lavoro": "Mattoni refrattari, Lollino",
     "resa": "18 per turno",
-    "fonte": "Noon del 28"
+    "fonte": "Noon del 28 dicembre"
    },
    {
     "lavoro": "Caccia grossa, Nyx e Gromm",
     "resa": "un cinghiale gigante e un carro di legna secca in un turno, a 1,2 chilometri",
-    "fonte": "Noon del 28"
+    "fonte": "Noon del 28 dicembre"
    },
    {
     "lavoro": "Galena, Drogath da solo",
     "resa": "3 carichi in un turno",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Soda caustica forte, Julia con due celle",
     "resa": "da 1 vaso e mezzo a 3 vasi in un turno, costruendo intanto la seconda cella",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Acido forte, Nymeris",
     "resa": "2 giare e mezza da 7 giare diluite, in due ore e mezza di bollitura",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Mattoni refrattari, Lollino",
     "resa": "20 per turno",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Fibra d'ibisco, Nyx e Gromm col Brak",
     "resa": "14 fasci da 7 macchie in un turno, a 1,2 chilometri",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Canne forate, Iris alla perforatrice",
     "resa": "una canna e mezza per turno, più il calibro a tampone",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Cavi pesanti, Varrik",
     "resa": "20 metri a trefoli coi capicorda più l'interruttore a coltello in un turno",
-    "fonte": "Afternoon del 28"
+    "fonte": "Afternoon del 28 dicembre"
    },
    {
     "lavoro": "Galena, Drogath carica e Gromm porta col Brak",
     "resa": "2 carichi per turno, a due chilometri, col rientro di Drogath",
-    "fonte": "Evening del 28"
+    "fonte": "Evening del 28 dicembre"
    },
    {
     "lavoro": "Soda caustica forte, Julia e Vera con due celle",
     "resa": "da 3 a 5 vasi in un turno, con la lezione",
-    "fonte": "Evening del 28"
+    "fonte": "Evening del 28 dicembre"
    },
    {
     "lavoro": "Canne, Iris",
     "resa": "mezza foratura e una rigatura intera in un turno",
-    "fonte": "Evening del 28"
+    "fonte": "Evening del 28 dicembre"
    },
    {
     "lavoro": "Pelli, Nyx alla conceria",
     "resa": "una pelle grossa scarnata e 4 pelli asciutte ammorbidite in un turno",
-    "fonte": "Evening del 28"
+    "fonte": "Evening del 28 dicembre"
    },
    {
     "lavoro": "Montaggio elettrico della fonte, tre persone",
     "resa": "cavi, interruttore, quadro, strumento e prova di 4 interblocchi in un turno",
-    "fonte": "Evening del 28"
+    "fonte": "Evening del 28 dicembre"
    },
    {
     "lavoro": "Motore elettrico, Julia",
@@ -1884,32 +1884,32 @@
    {
     "lavoro": "Soda caustica forte, Vera da sola con due celle",
     "resa": "da 5 a 6 vasi in un turno",
-    "fonte": "Midnight del 28"
+    "fonte": "Midnight del 28 dicembre"
    },
    {
     "lavoro": "Completi da lavoro di cuoio, Nyx",
     "resa": "2 completi da 4 pelli in un turno",
-    "fonte": "Midnight del 28"
+    "fonte": "Midnight del 28 dicembre"
    },
    {
     "lavoro": "Sfere del mulino, Fabbro",
     "resa": "22 forgiate e temprate in un turno",
-    "fonte": "Midnight del 28"
+    "fonte": "Midnight del 28 dicembre"
    },
    {
     "lavoro": "Mulino a sfere, Durin",
     "resa": "una carica di bauxite macinata fine nel turno del montaggio",
-    "fonte": "Midnight del 28"
+    "fonte": "Midnight del 28 dicembre"
    },
    {
     "lavoro": "Minerale, Gromm da solo col Brak",
     "resa": "2 carichi su per lo skid way e 2 viaggi a due chilometri caricando da solo",
-    "fonte": "Midnight del 28"
+    "fonte": "Midnight del 28 dicembre"
    },
    {
     "lavoro": "Canna e manometro, Iris",
     "resa": "una rigatura intera e un manometro montato in un turno",
-    "fonte": "Midnight del 28"
+    "fonte": "Midnight del 28 dicembre"
    },
    {
     "lavoro": "Viaggio da Ironhaven al confine di Cliffs Foot",

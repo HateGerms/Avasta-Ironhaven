@@ -327,6 +327,10 @@ class Pagina(unittest.TestCase):
         self.assertIn("e.waitUntil(caches.open(DA_PARTE)", sw)
         self.assertIn("k.startsWith('atlas-oggi-') && k !== DA_PARTE", sw)       # le raccolte di prima si buttano, solo le sue
         self.assertIn("await buoni(r)", sw)                                      # un resoconto monco non sostituisce quello buono
+        intero = lambda testo: re.search(r"(?s)\nconst UNDICI = (\[.*?\]);\nconst intero = d => \{.*?\n\};\n", testo)
+        self.assertEqual(intero(sw).group(0), intero((P.PAGINA / "pagina.js").read_text(encoding="utf-8")).group(0))  # pagina e programma di servizio giudicano un resoconto allo stesso modo
+        self.assertEqual(json.loads(intero(sw).group(1).replace("'", '"')), P.ORDINE)  # e gli undici sono quelli del programma che scrive i dati
+        self.assertIn("return intero(await r.clone().json())", sw)
         js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
         for pezzo in ("localStorage.setItem('atlas-dati'", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)", "if (ridisegna(nuovi)) serba(nuovi)", "function mostra(dati)"):
             self.assertIn(pezzo, js)
@@ -456,11 +460,11 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertEqual([x["voce"] for x in s["voci"] if x["nuova"]], ["Soda caustica forte"])    # la fonte nomina il turno
         self.assertEqual([x["voce"] for x in P.scorte("2026-12-28_22")["voci"] if x["nuova"]], ["Mattoni refrattari", "Canne da 14,50 mm"])
         self.assertEqual(len(s["voci"]), 7)
-        self.assertEqual(s["voci"][2], dict(voce="Canne da 14,50 mm", quanto="2 da 95 cm, rigate", fonte="Iris a Durin, Evening e Midnight del 28", per="Da decidere con Davide", nuova=False))
+        self.assertEqual(s["voci"][2], dict(voce="Canne da 14,50 mm", quanto="2 da 95 cm, rigate", fonte="Iris a Durin, Evening e Midnight del 28 dicembre", per="Da decidere con Davide", nuova=False))  # il mese lo aggiunge il programma
         self.assertEqual((s["voci"][4]["fonte"], s["voci"][4]["per"]), ("", ""))                    # un trattino è una cella vuota
         self.assertEqual(s["carenze"], dict(titolo="Carenze dette da Kacia al Pre-dawn del 29 dicembre", testo="bende pulite, tela."))
-        self.assertEqual(s["rese"], [dict(lavoro="Mattoni refrattari, Lollino", resa="18 per turno", fonte="Noon del 28"),
-                                     dict(lavoro="Soda caustica forte, Vera", resa="da 5 a 6 vasi", fonte="Midnight del 28")])
+        self.assertEqual(s["rese"], [dict(lavoro="Mattoni refrattari, Lollino", resa="18 per turno", fonte="Noon del 28 dicembre"),
+                                     dict(lavoro="Soda caustica forte, Vera", resa="da 5 a 6 vasi", fonte="Midnight del 28 dicembre")])
 
     def test_una_quantita_di_scorta_nei_progetti_ferma_la_chiusura(self):
         casi = ((("Cella della soda", "Vaso poroso", "✅ Due celle in funzione; **6 vasi di soda forte** al laboratorio alla Midnight del 28"), ["«6 vasi di soda» è una quantità di scorta, e sta solo in allineamenti/scorte.md, alla voce «Soda caustica forte»"]),
@@ -541,6 +545,31 @@ class UnFattoUnPosto(unittest.TestCase):
         self.progetti("2026-12-29_06")
         (self.finta / "registri" / "2026-12-29_06.md").write_text("# Morning del 29\n", encoding="utf-8")
         self.assertEqual(self.guai(righe=self.righe[1:], turno="2026-12-29_06", aggiornate="2026-12-29_06"), [])  # fuori dal Pre-dawn non si chiede
+
+    def test_il_mese_delle_fonti_lo_scrive_il_programma(self):
+        testo = self.SCORTE.replace("| Linea telefonica isolata | 65 metri nuovi | Aeryth | Telefono |", "| Linea telefonica isolata | 65 metri nuovi, al Pre-dawn del 29 se ne stendono altri | Aeryth, Evening e Midnight del 31 | Telefono |")
+        dopo = P.fonti_col_mese(testo, "2027-01-02_06")
+        cambiate = [(a, b) for a, b in zip(testo.split("\n"), dopo.split("\n")) if a != b]
+        self.assertEqual([b for _, b in cambiate], [
+            "| Mattoni refrattari | 18 in cottura nel forno dei vasi | Nymeris, Midnight del 28 dicembre | Cella dell'alluminio |",
+            "| Soda caustica forte | 6 vasi pieni al laboratorio | Vera a Kacia, Pre-dawn del 29 dicembre | Allumina |",
+            "| Canne da 14,50 mm | 2 da 95 cm, rigate | Iris a Durin, Evening e Midnight del 28 dicembre | Da decidere con [Davide](decisioni.md#doppio) |",
+            "| Linea telefonica isolata | 65 metri nuovi, al Pre-dawn del 29 se ne stendono altri | Aeryth, Evening e Midnight del 31 dicembre | Telefono |",  # solo la fonte, e il mese di prima
+            "| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 dicembre |",
+            "| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 dicembre |"])
+        self.assertEqual(P.fonti_col_mese(dopo, "2027-01-02_06"), dopo)                                  # una fonte col mese resta com'è
+        self.assertIn("Vera a Kacia, Pre-dawn del 2 gennaio", P.fonti_col_mese(testo.replace("Pre-dawn del 29 |", "Pre-dawn del 2 |"), "2027-01-02_06"))
+        self.assertEqual(P.mese_del_turno("Midnight", 28, "2027-03-01_02"), "febbraio")
+        self.assertEqual(P.mese_del_turno("Pre-dawn", 1, "2027-01-01_02"), "gennaio")                     # il turno appena girato
+        self.assertEqual(P.mese_del_turno("Midnight", 31, "2027-01-01_02"), "dicembre")                   # e quello di ieri, a cavallo dell'anno
+        self.assertIsNone(P.mese_del_turno("Morning", 30, "2026-12-29_02"))                              # un turno che deve ancora venire: non il 30 novembre
+        self.assertIsNone(P.mese_del_turno("Midnight", 31, "2027-03-01_02"))                             # febbraio non ha il 31, e il 31 gennaio è troppo indietro
+        self.assertIn("| Vera a Kacia, Morning del 30 |", P.fonti_col_mese(testo.replace("Pre-dawn del 29 |", "Morning del 30 |"), "2026-12-29_02"))  # resta com'è
+        # una voce ferma da un mese esatto non passa per aggiornata: la sua fonte ha il mese di allora
+        f = self.finta / "allineamenti" / "scorte.md"
+        f.write_text(P.fonti_col_mese(self.SCORTE, "2026-12-29_02"), encoding="utf-8")
+        self.assertEqual([x["voce"] for x in P.scorte("2027-01-28_22")["voci"] if x["nuova"]], [])
+        self.assertEqual([x["voce"] for x in P.scorte("2026-12-28_22")["voci"] if x["nuova"]], ["Mattoni refrattari", "Canne da 14,50 mm"])
 
     def test_la_fonte_di_una_scorta_puo_dire_il_mese(self):
         f = self.finta / "allineamenti" / "scorte.md"

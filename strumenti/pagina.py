@@ -268,11 +268,55 @@ TESTE_SCORTE = ["Voce", "Quanto", "Fonte", "Per cosa"]
 TESTE_RESE = ["Lavoro", "Resa", "Fonte"]
 
 
+TURNO_SENZA_MESE = re.compile(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del(?:l')? ?(\d{1,2})°?(?!\d)(?!\s+(?i:" + "|".join(MESI) + r")\b)")
+
+
+def mese_del_turno(nome, giorno, t):
+    """Il mese dell'ultima volta che è girato un turno con quel nome e quel giorno («Midnight», 28), fino a `t`
+    compreso. None se quel turno non è girato nelle ultime quattro settimane: è un giorno sbagliato o che deve
+    ancora venire, e un mese non gli si mette."""
+    ora, fino = int(next(k for k, v in FASI.items() if v == nome)), quando(t).replace(tzinfo=None)
+    for indietro in range(2):
+        anno, mese = divmod(fino.year * 12 + fino.month - 1 - indietro, 12)
+        try:
+            girato = datetime(anno, mese + 1, giorno, ora)
+        except ValueError:  # un giorno che in quel mese non c'è
+            continue
+        if timedelta(0) <= fino - girato <= timedelta(days=27):
+            return MESI[mese]
+    return None
+
+
+def fonti_col_mese(testo, t):
+    """Il testo di scorte.md col mese scritto in ogni fonte che nomina un turno: «Vera a Kacia, Midnight del 28» diventa
+    «… Midnight del 28 dicembre». Chi fa il giro scrive fase e giorno; il mese lo aggiunge il programma, ed è quello
+    dell'ultima volta che quel turno è girato. Così una voce ferma da un mese non passa per aggiornata oggi. Si
+    toccano solo le celle «Fonte» delle due tabelle; una fonte che ha già il mese resta com'è."""
+    fuori, dentro, colonna = [], False, None
+    completa = lambda mm: mm.group(0) + (" " + mese if (mese := mese_del_turno(mm.group(1), int(mm.group(2)), t)) else "")
+    for riga in testo.split("\n"):
+        if riga.startswith("## "):
+            dentro, colonna = riga[3:].strip() in ("Scorte", "Rese per turno"), None
+        elif dentro and riga.lstrip().startswith("|"):
+            pezzi = re.split(r"(?<!\\)\|", riga)  # ['rientro', cella, cella, ..., 'coda']
+            if re.match(r"^\|[\s:|-]+\|$", riga.strip()):
+                pass
+            elif colonna is None:
+                colonna = next((k for k, c in enumerate(pezzi) if c.strip() == "Fonte"), -1)
+            elif 0 < colonna < len(pezzi):
+                pezzi[colonna] = TURNO_SENZA_MESE.sub(completa, pezzi[colonna])
+                riga = "|".join(pezzi)
+        elif riga.strip():
+            colonna = None  # una riga di testo chiude la tabella
+        fuori.append(riga)
+    return "\n".join(fuori)
+
+
 def scorte(t):
     """Le due tabelle di allineamenti/scorte.md, come le mostra la pagina: le voci con quanto ce n'è, le carenze
     dette da Kacia e le rese di un turno di lavoro. `nuova` segna le voci la cui fonte nomina il turno `t`
     («Vera a Kacia, Midnight del 28»): sono quelle aggiornate all'ultimo turno."""
-    testo = leggi("allineamenti/scorte.md")
+    testo = fonti_col_mese(leggi("allineamenti/scorte.md"), t)  # il mese accanto a ogni turno nominato in una fonte
     del_turno = re.compile(rf"\b{re.escape(fase(t))} del(?:l')? ?{int(t[8:10])}°?(?!\d)(?:\s+(?P<mese>{'|'.join(MESI)})\b)?", re.I)
     # la fonte nomina il turno con fase e giorno; se scrive anche il mese, dev'essere quello del turno
     nomina = lambda fonte: any((mm.group("mese") or MESI[int(t[5:7]) - 1]).lower() == MESI[int(t[5:7]) - 1] for mm in del_turno.finditer(fonte))
@@ -928,6 +972,11 @@ def scrivi(con_unica=False):
         sys.exit(f"{fermo}, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (RADICE / "stato.md").write_text(stato_md(d, f), encoding="utf-8")
+    scorte_md = RADICE / "allineamenti" / "scorte.md"  # il mese delle fonti resta scritto anche nel file, così fra un mese si sa di che mese erano
+    col_mese = fonti_col_mese(scorte_md.read_text(encoding="utf-8"), d["turno"])
+    if col_mese != scorte_md.read_text(encoding="utf-8"):
+        scorte_md.write_text(col_mese, encoding="utf-8")
+        print("allineamenti/scorte.md: aggiunto il mese alle fonti che nominavano un turno senza dirlo")
     print("docs/dati.json:", f["turno"]["id"], "risolto,", f["prossimo"]["id"], "in arrivo,", (PAGINA / "dati.json").stat().st_size, "byte")
     print("stato.md: riscritto dai file del giro,", (RADICE / "stato.md").stat().st_size, "byte")
     if con_unica:

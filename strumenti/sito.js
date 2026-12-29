@@ -40,6 +40,8 @@ window.__eTurno = a => { const h = a.querySelector('h3'); return h && /\d{4} ·/
 window.__tx = e => ((e && (e.innerText || e.textContent)) || '').trim();
 const PRIMA = 'Edit instruction for the coming turn';
 const SECONDA = 'Edit optional instruction for the following turn';
+const AGGIUNGI = 'Add optional instruction for the following turn';
+const APERTO = 'campo di scrittura gia aperto, non si sa di quale casella: ricaricare la pagina';
 
 // Va alla scheda cliccando il collegamento del sito. Il collegamento alla zona (?view=zone) non va toccato.
 window.__vai = async (id) => {
@@ -81,19 +83,21 @@ window.__L = async (nome) => {
 };
 
 // Scrive la prima casella, solo se è vuota, e la rilegge dalla pagina.
+// Prima di scrivere la destinazione dev'essere certa: la prima casella già piena ferma tutto, e un campo di scrittura
+// trovato già aperto non si usa mai, perché non si sa di quale casella è. Si scrive solo nel campo che si apre col
+// pulsante della prima casella, quando prima non ce n'era nessuno. (Prima, con la casella piena e il campo della
+// seconda aperto, l'ordine finiva nella seconda.)
 window.__scrivi = async (nome, testo) => {
   await window.__vai(window.__IDS[nome]);
-  let aside = asideH();
+  const aside = asideH();
   if (!aside || aside.querySelector('h1').innerText.trim().split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
-  let ta = aside.querySelector('textarea');
-  if (!ta) {
-    const ed = aside.querySelector(`button[aria-label="${PRIMA}"]`);
-    if (ed) return {nome, errore: 'casella gia piena', uguale: ed.innerText.trim() === testo};
-    const give = [...aside.querySelectorAll('button')].find(b => /new instructions/i.test(b.innerText));
-    if (!give) return {nome, errore: 'nessun pulsante'};
-    give.click();
-    for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
-  }
+  const ed = aside.querySelector(`button[aria-label="${PRIMA}"]`);
+  if (ed) return {nome, errore: 'casella gia piena', uguale: ed.innerText.trim() === testo};
+  if (aside.querySelector('textarea')) return {nome, errore: APERTO};
+  const give = [...aside.querySelectorAll('button')].find(b => /new instructions/i.test(b.innerText));
+  if (!give) return {nome, errore: 'nessun pulsante'};
+  give.click();
+  let ta; for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
   if (!ta || ta.value) return {nome, errore: 'textarea assente o non vuota'};
   Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, testo);
   ta.dispatchEvent(new Event('input', {bubbles: true}));
@@ -105,13 +109,15 @@ window.__scrivi = async (nome, testo) => {
 };
 
 // Scrive la seconda casella, solo se è vuota. Il pulsante compare quando la prima è piena.
+// Come per la prima: un campo trovato già aperto non si usa, si scrive solo in quello che si apre col suo pulsante.
 window.__scrivi2 = async (nome, testo) => {
   await window.__vai(window.__IDS[nome]);
   const aside = asideH();
   if (!aside || aside.querySelector('h1').innerText.trim().split(' ')[0] !== nome) return {nome, errore: 'pagina sbagliata'};
   const gia = aside.querySelector(`button[aria-label="${SECONDA}"]`);
   if (gia) return {nome, errore: 'seconda gia piena', uguale: gia.innerText.trim() === testo};
-  const add = aside.querySelector('button[aria-label="Add optional instruction for the following turn"]');
+  if (aside.querySelector('textarea')) return {nome, errore: APERTO};
+  const add = aside.querySelector(`button[aria-label="${AGGIUNGI}"]`);
   if (!add) return {nome, errore: 'pulsante seconda assente'};
   add.click();
   let ta; for (let i = 0; i < 20 && !(ta = aside.querySelector('textarea')); i++) await new Promise(r => setTimeout(r, 200));
@@ -176,19 +182,35 @@ window.__correggi2 = async (nome, vecchio, testo) => {
 };
 
 // Rilegge le caselle dal server, senza passare dalla pagina aperta. Vale per i testi, non per il Gear.
-// Le caselle si cercano solo dentro il pannello del personaggio: uno solo, col suo nome e con la parte «Instructions»
-// arrivata. Se manca (sessione scaduta, errore del sito, pagina a metà, due pannelli) dà «errore»:
-// caselle che non si vedono non sono caselle vuote.
+// Risponde solo se la risposta lo conferma punto per punto, come quella vera (guardata il 29 dicembre: un solo
+// pannello con un nome, dentro un blocco che la pagina mostra dopo, col titolo «Instructions» e i pulsanti delle caselle):
+// - nella risposta c'è un solo pannello con un nome, ed è il suo: accanto a quello di un altro non si sceglie;
+// - nel pannello c'è il titolo «Instructions», una volta sola;
+// - ogni casella si vede: o ha il suo testo, uno solo, o ha ciò che la dà per vuota. Per la prima è la scritta
+//   «Give the character new instructions!» nel pannello (così nei giri dal 17 al 23 dicembre, letti dal server:
+//   storico/passaggio/13-accesso-claude.md); per la seconda è il pulsante che la aggiunge.
+//   Il solo titolo, senza niente sotto, non vuol dire «caselle vuote».
+// In ogni altro caso (sessione scaduta, errore del sito, pagina a metà) dà «errore», col perché.
 window.__server = async (nome) => {
   const dove = '/dashboard/characters/' + window.__IDS[nome];
   const r = await fetch(dove, {cache: 'no-store'});
   const d = new DOMParser().parseFromString(await r.text(), 'text/html');
-  const suoi = [...d.querySelectorAll('aside')].filter(a => a.querySelector('h1') && a.querySelector('h1').textContent.trim().split(' ')[0] === nome);
-  const as = suoi.length === 1 ? suoi[0] : null;
-  const istruzioni = as && [...as.querySelectorAll('h2')].some(h => h.textContent.trim().toUpperCase() === 'INSTRUCTIONS');
-  if (!r.ok || new URL(r.url).pathname !== dove || !istruzioni) return {nome, errore: 'il server non ha dato la sua scheda'};
-  const bt = l => { const b = as.querySelector(`button[aria-label="${l}"]`); return b ? b.textContent.trim() : null; };
-  return {nome, prima: bt(PRIMA), seconda: bt(SECONDA)};
+  const no = perche => ({nome, errore: 'il server non ha dato la sua scheda', perche});
+  if (!r.ok || new URL(r.url).pathname !== dove) return no('la risposta non viene dalla sua pagina');
+  const chi = h => h.textContent.trim().split(' ')[0];
+  const pannelli = [...d.querySelectorAll('aside')].filter(a => a.querySelector('h1'));
+  const altri = [...d.querySelectorAll('h1')].map(chi).filter(n => n !== nome && n in window.__IDS);
+  if (pannelli.length !== 1 || chi(pannelli[0].querySelector('h1')) !== nome || altri.length) return no('non un solo pannello, il suo');
+  const as = pannelli[0];
+  if ([...as.querySelectorAll('h2')].filter(h => h.textContent.trim().toUpperCase() === 'INSTRUCTIONS').length !== 1) return no('il titolo delle istruzioni manca o e ripetuto');
+  const testi = l => [...new Set([...as.querySelectorAll(`button[aria-label="${l}"]`)].map(b => b.textContent.trim()).filter(Boolean))];
+  const prime = testi(PRIMA), seconde = testi(SECONDA);
+  const daScrivere = /new\s+instructions/i.test(as.textContent);
+  const daAggiungere = !!as.querySelector(`button[aria-label="${AGGIUNGI}"]`);
+  if (prime.length > 1 || seconde.length > 1) return no('due testi per la stessa casella');
+  if (!prime.length && (!daScrivere || seconde.length)) return no('la prima casella non si vede, ne piena ne vuota');
+  if (prime.length && !seconde.length && !daAggiungere) return no('la seconda casella non si vede, ne piena ne vuota');
+  return {nome, prima: prime[0] ?? null, seconda: seconde[0] ?? null};
 };
 
 // Impronta di un testo, uguale a gear.hh in Python: serve a confrontare pagina e file senza copiare il testo.
