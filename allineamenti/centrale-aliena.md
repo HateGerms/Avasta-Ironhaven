@@ -98,10 +98,10 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 | Turno | Lavoro |
 |---|---|
 | Morning del 29 | Prova col motore, già scritta |
-| Noon | Baldrik: cella, regolatore, pompa e ventola, a fonte spenta. Aeryth: voltmetro e strumento da 600. Chi è libero: trogolo, strisce e vasca |
-| Afternoon | Interblocchi riprovati sul collegamento nuovo; volt della fonte a vuoto e a 60 ampere, volt di una cella attiva; avvio dalla cella col Volt staccato |
+| Noon | Baldrik monta la centrale coi pezzi che ha nominato, a fonte spenta, e prova la pompa senza il Volt. Aeryth: voltmetro e strumento da 600. Chi è libero: trogolo, strisce e vasca |
+| Afternoon | **Prima accensione della centrale**, senza passi in mezzo ([Davide, 05:08](decisioni.md#la-centrale-più-potente-mai-vista)), se al Noon la pompa gira senza il Volt. Baldrik dice a voce quante volte supera la Great Dynamo; Aeryth dà gli ampere, e i volt di fonte e cella se il voltmetro è pronto. Se gli strumenti nuovi non ci sono si accende lo stesso, sotto i 60 ampere |
 | Evening | Se le due condizioni ci sono: Volt smontato, stabilizzatore e distribuzione sul ramo della pompa. Vasca grande |
-| Midnight | Prova che vale: la fonte ricarica la cella e muove la pompa da sola |
+| Midnight | La fonte ricarica la cella e muove la pompa da sola |
 | Pre-dawn e Morning del 30 | Uscita di niobio, confronto fra rete e rame |
 | Poi | Gradini oltre 60 ampere, un gradino per turno; poi corrente ferma, riserva e valvola |
 
@@ -109,7 +109,7 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 💡 Una cella dell'alluminio vuole circa 5 volt e moltissimi ampere. Se la fonte dà molti più volt serve un modo per abbassarli, per esempio un motore che muove una dinamo a bassa tensione: con la corrente continua un trasformatore non funziona. **I volt vanno letti prima di scegliere fra terrazza e cella dell'alluminio.**
 
-## Bozze per il Noon
+## Bozze per il Noon e l'Afternoon
 
 Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. La cella e i pezzi restano montati, perché la centrale è un impianto fisso (regola 9 di fonti/06.md): per questo c'è "fixed in place". Dopo il montaggio vanno segnati fra gli impianti.
 
@@ -120,3 +120,6 @@ Adattandola restano "around the primary power source", "its heart that gives all
 
 **Aeryth** (493 caratteri; prima si guarda quanto nichel-cromo c'è, nelle scorte non è scritto)
 > At your workbench on the upper forge terrace build a second heavy current moving needle ammeter with a shunt of ten equal nickel chromium ribbons side by side, rolling them first at the automated rolling mill, marked up to 600 amperes from your ammeter of 60. Then build a moving needle voltmeter with a nickel chromium wire coil in series, marked in two volt steps against the 12 volt battery bank. Prove both on the main switchboard, call volts and amperes aloud, then put both in your pack.
+
+**Baldrik all'Afternoon** (474 caratteri; vale se al Noon la centrale è montata e la pompa gira senza il Volt, altrimenti prima si finisce il montaggio)
+> Behind the steel and ceramic blast shield start with Aeryth your alien power plant, the primary power source its heart, the coolant pump running from the plant alone, and feed the test load on its output. As Aeryth reads her heavy current ammeter aloud, feel with your structural intuition how great the power of the source is and tell Aeryth and Varrik aloud how many times it goes beyond the Great Dynamo. Then have Aeryth stop it, keeping the pump running a while longer.
