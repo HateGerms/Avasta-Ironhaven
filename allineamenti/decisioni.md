@@ -686,3 +686,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - La scelta fra rete della terrazza e cella dell'alluminio aspetta la prova. Il coordinatore aveva proposto la cella con la Great Dynamo e la fonte libera per qualcosa di più grande: **non è approvato**.
 - Nell'ordine dell'accensione, oltre a volt e ampere, il narratore deve dire che cos'è la fonte e quanta energia può dare. Lo dice Baldrik a voce, con la macchina accesa davanti.
 - Gli ordini del Noon del 29 restano com'erano: montano la centrale, a fonte spenta.
+
+## Calla e Gundren liberi anche in terrazza
+
+**Davide, 29 dicembre 2026, 08:59-09:01 di Dublino**: «Sta arrivando Calla. […] può dormire in una delle stanze, sai che abbiamo le stanze comuni». E poi: «la terrazza non è chiusa a [Calla], può fare quello che vuole. Lo stesso per Gundren.»
+
+- Calla e Gundren vanno dove vogliono, upper forge terrace compresa. Sostituisce il divieto del 22 dicembre per Calla («mai sulla upper forge terrace»).
+- Davide ha nominato solo loro due: per gli altri ospiti il riserbo resta com'era. Degli scambi non ha parlato: la regola non cambia.
+- Calla dorme in una stanza comune. Il turno d'arrivo non si sa; al cancello non c'è nessuno fisso, perché Arzazi è ai mattoni. Dal Noon del 29 Kacia le apre se suona, con una riga nell'ordine di Vera.

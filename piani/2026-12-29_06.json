@@ -5,7 +5,7 @@
  ],
  "testi": {
   "Vera": [
-   "In Zone D tell Kacia Binva to boil a fresh strong batch of bark tannin liquor at the leather workshop and work it by hand into the eight hides, her first job. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
+   "In Zone D tell Kacia Binva to boil a fresh strong batch of bark tannin liquor at the leather workshop and work it by hand into the eight hides, and to let the halfling Calla in if she rings at the gate. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
   ],
   "Nyx": [
    "In Zone D take the sixteen driest raw lidded jars from the drying rack and with your fast reflexes and sure feet carry them, two at a time in your goat hide backpack, up the inclined skid way to the electric ceramic kiln on the upper forge terrace for Lollino to fire. Then in your charcoal respirator mask pound the fluorite from the sacks on the upper forge terrace into fine powder, as much as you can, heaping it in a dry covered basket beside the electric arc forges."
@@ -40,9 +40,7 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [
-   1
-  ],
+  "Vera": [],
   "Nyx": [
    1
   ],
@@ -75,13 +73,7 @@
   ]
  },
  "verificati": {
-  "Vera": {
-   "1": [
-    4171039728,
-    446,
-    1696840641
-   ]
-  },
+  "Vera": {},
   "Nyx": {
    "1": [
     958165333,
@@ -155,7 +147,7 @@
  },
  "in_breve": {
   "Vera": [
-   "Kacia prepara tannino fresco per le otto pelli; Vera manda le due celle della soda."
+   "Kacia prepara tannino fresco per le otto pelli e apre a Calla se suona al cancello; Vera manda le due celle della soda."
   ],
   "Nyx": [
    "Porta sedici vasi crudi al forno elettrico, poi macina la fluorite per la criolite."
@@ -191,9 +183,9 @@
  "breve_di": {
   "Vera": [
    [
-    4171039728,
-    446,
-    1696840641
+    634792516,
+    490,
+    4230168371
    ]
   ],
   "Nyx": [
@@ -269,9 +261,7 @@
  },
  "in_piu": {},
  "riletti_al": {
-  "Vera": {
-   "1": "2026-12-29_06"
-  },
+  "Vera": {},
   "Nyx": {
    "1": "2026-12-29_06"
   },
@@ -303,5 +293,17 @@
    "1": "2026-12-29_06"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-29T09:02+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 29 dicembre 08:59: sta arrivando Calla; al cancello non c'è nessuno fisso, Kacia le apre",
+   "prima": {
+    "Vera": "In Zone D tell Kacia Binva to boil a fresh strong batch of bark tannin liquor at the leather workshop and work it by hand into the eight hides, her first job. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
+   }
+  }
+ ]
 }
