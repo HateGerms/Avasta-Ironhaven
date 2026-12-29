@@ -1,8 +1,8 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [29/12/26 · 02](../registri/2026-12-29_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [29/12/26 · 06](../registri/2026-12-29_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **14**.
+**15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **17**.
 
 **Lo scopo è far ammettere al narratore che le macchine esistono** (Davide, 28 dicembre 2026). Una macchina che il narratore nomina, in qualunque cronaca, vale come controllata. Dopo 5 giorni senza una menzione torna fra quelle da far nominare.
 
@@ -23,7 +23,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · Magma power plant (fuori casa) · 23/11; Storta di ferro del carbone (fuori casa) · 28/12
 - **Scadono domani, 30/12** · nessuna
-- **Poi** · Cooling beds · 31/12; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Big arc furnace · 02/01; Eastern brick kiln (fuori casa) · 02/01; Great power plant (fuori casa) · 02/01; Centralino del telefono · 02/01; Forno da ceramica elettrico · 02/01; Filatoio a motore · 02/01; Stamp mill (fuori casa) · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized trip hammer · 02/01; Great Magma Furnace (fuori casa) · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Mulino a sfere · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01; Mechanical rifling bench · 03/01; Tornio a vite madre · 03/01
+- **Poi** · Cooling beds · 31/12; Geared capstan winch 8 a 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Stazione di ricarica e prova · 01/01; Horizontal boring machine · 02/01; Big arc furnace · 02/01; Great power plant (fuori casa) · 02/01; Centralino del telefono · 02/01; Filatoio a motore · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Older DC motor driven automated rolling mill · 02/01; Motorized trip hammer · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Storta dello zinco · 02/01; Wire drawing bench · 02/01; Trapano a colonna · 02/01; Seconda turbina · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Forno da ceramica elettrico · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Mulino a sfere · 03/01; Mechanical rifling bench · 03/01; Tornio a vite madre · 03/01
 
 **Proposta per Aron** · Energia · Magma power plant. Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte. Sono fuori casa: Aron ci va da solo, senza scorta.
 
@@ -33,14 +33,16 @@ Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 
 
 - Magma power plant · Magma adit. Potenza ignota · ultima menzione 18/11/26
 - Storta di ferro del carbone · Storta vuota. Fabbro ha riportato il carbone nell'Afternoon · ultima menzione 23/12/26 · 18
-- Eastern brick kiln · Vicino al magma adit. Tre mole da verificare · ultima menzione 28/12/26 · 22
 - Great power plant · Great Turbine e Great Dynamo del pendio est ispezionate e oliate · ultima menzione 28/12/26 · 10
-- Stamp mill · Eastern slope · ultima menzione 28/12/26 · 22
-- Great Magma Furnace · Eastern slope · ultima menzione 28/12/26 · 22
+- Eastern brick kiln · Tolte cenere e roccia sfaldata, lo dice a Julia · ultima menzione 29/12/26 · 06
+- Stamp mill · Spazzolato e oliato, lo dice a Julia · ultima menzione 29/12/26 · 06
+- Great Magma Furnace · Tolte cenere e roccia sfaldata, lo dice a Julia · ultima menzione 29/12/26 · 06
 
 ### Incarichi senza esito
 
+- Magma power plant · 29/12/26 · 06
 - Cooling beds · 28/12/26 · 14
+- Storta di ferro del carbone · 29/12/26 · 06
 
 ## Macchinari segnalati come assenti
 
@@ -110,7 +112,7 @@ Fonderia
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [28/12/26 · 22](../registri/2026-12-28_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 02/01/27 | Affiancato | Spento durante la lavorazione alle forge elettriche |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Storta dello zinco](../fonti/05.md#L73) · ret_zinco | [28/12/26 · 14](../registri/2026-12-28_14.md) | [28/12/26 · 14](../registri/2026-12-28_14.md) | 02/01/27 | Affiancato | Aron all'Afternoon del 28: service fatto; aggiunge «noting the cracked seals» senza dire di quale delle tre macchine, da verificare |
-| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [28/12/26 · 22](../registri/2026-12-28_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 02/01/27 | Affiancato | Midnight del 28: in cottura coi diciotto mattoni refrattari di Lollino, che la sorveglia |
+| [Forno da ceramica elettrico](../fonti/05.md#L87) ★ · ceramica | [29/12/26 · 06](../registri/2026-12-29_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 03/01/27 | Affiancato | Morning del 29: freddo, Lollino scarica i mattoni cotti |
 
 ### Sollevamento sulla terrazza
 
@@ -151,8 +153,8 @@ Pendio est
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Great Magma Furnace](../fonti/05.md#L85) ★ · magma | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Scorta | Eastern slope |
-| [Stamp mill](../fonti/05.md#L85) ★ · frantoio | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Scorta | Eastern slope |
+| [Great Magma Furnace](../fonti/05.md#L85) ★ · magma | [29/12/26 · 06](../registri/2026-12-29_06.md) | [29/12/26 · 06](../registri/2026-12-29_06.md) | 03/01/27 | Scorta | Tolte cenere e roccia sfaldata, lo dice a Julia |
+| [Stamp mill](../fonti/05.md#L85) ★ · frantoio | [29/12/26 · 06](../registri/2026-12-29_06.md) | [29/12/26 · 06](../registri/2026-12-29_06.md) | 03/01/27 | Scorta | Spazzolato e oliato, lo dice a Julia |
 
 ### Forno di mattoni
 
@@ -160,7 +162,7 @@ Pendio est
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Eastern brick kiln](../fonti/05.md#L86) · brick | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Scorta | Vicino al magma adit. Tre mole da verificare |
+| [Eastern brick kiln](../fonti/05.md#L86) · brick | [29/12/26 · 06](../registri/2026-12-29_06.md) | [29/12/26 · 06](../registri/2026-12-29_06.md) | 03/01/27 | Scorta | Tolte cenere e roccia sfaldata, lo dice a Julia |
 
 ### Officina meccanica
 
@@ -168,7 +170,7 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [29/12/26 · 02](../registri/2026-12-29_02.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 03/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
+| [Tornio a vite madre](../fonti/05.md#L65) ★ · tornio | [29/12/26 · 06](../registri/2026-12-29_06.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 03/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
 | [Milling machine](../fonti/05.md#L66) ★ · fresa | [28/12/26 · 10](../registri/2026-12-28_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 02/01/27 | Affiancato | Ispezionata e oliata, in ordine |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | [28/12/26 · 10](../registri/2026-12-28_10.md) | [27/12/26 · 22](../registri/2026-12-27_22.md) | 02/01/27 | Affiancato | Spazzolata e oliata |
 | [Trapano a colonna](../fonti/05.md#L69) ★ · trapano | [28/12/26 · 06](../registri/2026-12-28_06.md) | [28/12/26 · 06](../registri/2026-12-28_06.md) | 02/01/27 | Affiancato | Service fatto, lo dice a Varrik |
@@ -212,12 +214,15 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Mulino a sfere](../registri/2026-12-28_22.md) ★ · mulino | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Aron | Midnight del 28: finito da Durin con controventi, cappelli dei cuscinetti, portello e puleggia; dodicesimo motore, cinghia di tela di bast di Aron, ventidue sfere di Fabbro. Prima carica di bauxite macinata fine |
+| [Mulino a sfere](../registri/2026-12-28_22.md) ★ · mulino | [29/12/26 · 06](../registri/2026-12-29_06.md) | — | 03/01/27 | Aron | Morning del 29: Drogath macina altre cariche di bauxite |
 
 ★ Macchinario prioritario.
 
 ## Storico recente delle ispezioni
 
+- [29/12/26 · 06](../registri/2026-12-29_06.md) · Stamp mill · Spazzolato e oliato, lo dice a Julia
+- [29/12/26 · 06](../registri/2026-12-29_06.md) · Eastern brick kiln · Tolte cenere e roccia sfaldata, lo dice a Julia
+- [29/12/26 · 06](../registri/2026-12-29_06.md) · Great Magma Furnace · Tolte cenere e roccia sfaldata, lo dice a Julia
 - [28/12/26 · 14](../registri/2026-12-28_14.md) · Gantry crane · Service fatto, lo dice a Varrik
 - [28/12/26 · 14](../registri/2026-12-28_14.md) · Storta dello zinco · Service fatto, lo dice a Varrik
 - [28/12/26 · 10](../registri/2026-12-28_10.md) · Great power plant · Great Turbine e Great Dynamo del pendio est ispezionate e oliate
