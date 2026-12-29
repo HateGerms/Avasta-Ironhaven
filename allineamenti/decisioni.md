@@ -657,3 +657,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Carico a gradini.** Davide, 04:50: «Guarda che molto probabilmente sarà potentissima.» È una sua attesa, non una misura. Claude gestore ne ricava: mai la terrazza intera al primo colpo; a ogni gradino si guarda se cavi, interruttore a coltello e fusibile di Varrik bastano, perché erano fatti per la prova.
 - Primo passo, scelto da Claude gestore: al Morning del 29 cambia l'ultima frase di Baldrik, che dice a Varrik che cosa serve alla fonte per far girare la pompa. La prova col motore resta uguale.
 - L'apertura della fonte resta [col sì di Davide](#apertura-della-fonte-per-prudenza).
+
+## La centrale più potente mai vista
+
+**Davide, 29 dicembre 2026, 04:52 di Dublino**: «Okey. Usiamo quei pezzi alieni per costruire la centrale più potente mai vista. Ah. Togliamo quei pannelli di litio alluminio dal brak II»
+
+- **I pezzi alieni si usano sulla fonte.** Sono quelli dell'elenco che Claude gli aveva appena dato, tutti nel Gear di Baldrik: gruppo valvola, condotti di niobio, involucro dell'unità ambientale, rete niobio-YBCO, componente di instradamento. Quali e in che ordine: [progetto](progetti.md#2-fonte-primaria-del-brak-ii). Prima la [fonte autonoma e misurata](#fonte-autonoma-e-potenza-misurata), a gradini.
+- Non ha parlato di aprire la fonte: l'apertura resta [col suo sì](#apertura-della-fonte-per-prudenza). Riprodurre i pezzi alieni, L.U.N.A. e l'androide restano sospesi.
+- **La lega scende dal Brak II.** «Pannelli» sono i montanti contati da Baldrik al [Noon del 28](../registri/2026-12-28_10.md). Il posto lo sceglie Claude gestore: upper forge terrace, accanto alle canne. Dal Noon del 29, in una riga dentro l'ordine di chi è già sulla promenade.

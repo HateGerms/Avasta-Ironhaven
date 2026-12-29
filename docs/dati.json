@@ -806,6 +806,17 @@
    "finora": ""
   },
   {
+   "titolo": "Lega via dal Brak II",
+   "chi": "Chi è già sulla Central Promenade",
+   "origine": "Davide, 29 dicembre 04:52",
+   "turno": "2026-12-29_10",
+   "entro": "Entro il Noon del 29 dicembre",
+   "prossimo": false,
+   "corto": "Una riga dentro un lavoro vero, i montanti di lega slegati dal Brak II e portati in terrazza accanto alle canne, senza toccare le legature della fonte",
+   "ora": "Una riga dentro un lavoro vero, i montanti di lega slegati dal Brak II e portati in terrazza accanto alle canne, senza toccare le legature della fonte. Al giro delle 10:35: se è fatto cambia il posto nelle scorte e si rilegge la voce del Brak II nel Gear di Baldrik",
+   "finora": ""
+  },
+  {
    "titolo": "Stazione di ricarica",
    "chi": "Chi è al banco, col Volt di Baldrik",
    "origine": "Davide, 26 dicembre 18:49",
@@ -960,6 +971,14 @@
      "quando": "",
      "corto": "Da fare",
      "testo": "Da fare. Carico a gradini, guardando ogni volta cavi, interruttore e fusibile. Prova: volt e ampere detti a voce con un carico grosso, e quanto regge accesa"
+    },
+    {
+     "nome": "Pezzi alieni sulla fonte",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare, dopo la prova col motore",
+     "testo": "Da fare, dopo la prova col motore. Quali montare per primi e in che ordine è ancora da proporre"
     },
     {
      "nome": "Uso della fonte",
@@ -1119,7 +1138,7 @@
      "turno": "",
      "quando": "",
      "corto": "Produzione sospesa (Davide, 28 dicembre, 03:37)",
-     "testo": "**Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. Quelli fatti sono sul banco di caricamento. Sul Brak II restano montanti di lega non tagliati (Baldrik a Kacia, Noon del 28)"
+     "testo": "**Produzione sospesa** (Davide, 28 dicembre, 03:37): prima i materiali della lega. Quelli fatti sono sul banco di caricamento. I montanti di lega non tagliati si tolgono dal Brak II"
     },
     {
      "nome": "Bossoli da 14,50 mm",

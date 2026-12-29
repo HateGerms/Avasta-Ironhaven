@@ -62,6 +62,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Pelli nel tannino** · entro il Morning del 29 dicembre · Kacia gira le pelli nel bagno e rinforza il tannino
 - **Aron sul pendio est** · entro il Morning del 29 dicembre · Aron dice a Julia quali macchine del pendio est ha fatto, poi va al magma adit per magma power plant e «the iron retort beside it»
 - **Arzazi ai mattoni** · entro il Morning del 29 dicembre · Nymeris lo dà di nuovo ai mattoni
+- **Lega via dal Brak II** · entro il Noon del 29 dicembre · Una riga dentro un lavoro vero, i montanti di lega slegati dal Brak II e portati in terrazza accanto alle canne, senza toccare le legature della fonte
 - **Stazione di ricarica** · entro il Noon del 29 dicembre · Tocca al Volt, una riga dentro il lavoro di chi è al banco, con le parole dei lavori fissi
 - **Fibra d'ibisco** · entro l'Evening del 29 dicembre · Si fa guardare se la fibra dei 14 fasci a bagno si stacca
 - **Console di L.U.N.A.** · entro il Pre-dawn del 30 dicembre · Un richiamo dentro un lavoro vero, perché il narratore la ricordi
@@ -70,7 +71,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Fonte primaria del Brak II** · si lavora a: Motore a vuoto; da fare 3, fatti 11
+- **Fonte primaria del Brak II** · si lavora a: Motore a vuoto; da fare 4, fatti 11
 - **Lega alluminio-litio** · si lavora a: Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Grafite per le celle, Cella grande dell'alluminio, Minerale di litio; da fare 2, fatti 5
 - **Munizioni armor piercing** · fermo: Sospeso (Davide, 28 dicembre, 03:46)
 - **Officina delle canne** · finito
