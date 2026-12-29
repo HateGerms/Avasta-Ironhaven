@@ -15,7 +15,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Vera | Kacia finishes the hides already tanned and says how many; Vera makes more soda, because the 5 jars went into the second charge. |
 | Nyx | Concentrates the new sulfuric acid and says how many strong jars there are: it is for the lithium. |
 | Iris | Lollino and Arzazi line the cell with the 80 bricks; Iris lays the three graphite slabs of the cathode. |
-| Julia | Builds a great ring ammeter for the alien power plant: a ring that closes around one busbar without touching it, with two needles. |
+| Julia | Builds the mightiest ring ammeter she can for the alien power plant: a ring that closes around one busbar without touching it, with three needles. |
 | Varrik | Copper busbars for the aluminum cell, with a big switch; if needed he smelts more malachite. |
 | Aeryth | Finishes the big water tank and tests the cooling, with the source switched off. |
 | Drogath | Keeps the second charge under pressure and meanwhile grinds more lithium; light work, because he is tired. |
@@ -66,7 +66,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Fan and big tank; da fare 1, fatti 16, fermi 1
+- **Brak II primary source** · si lavora a: Pump driven by the source, Fan and big tank; da fare 2, fatti 16
 - **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Firebricks, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 6
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito

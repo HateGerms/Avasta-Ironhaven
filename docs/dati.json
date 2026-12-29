@@ -51,8 +51,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_22",
-     "breve": "Builds a great ring ammeter for the alien power plant: a ring that closes around one busbar without touching it, with two needles.",
-     "testo": "At your workbench on the upper forge terrace build a great ring ammeter for the alien power plant, a split ring of thin soft iron sheets, varnished and stacked like your motor laminations, that closes around one copper bus bar without touching it. Set in its gap two lodestone magnetized needles on tempered steel springs, the second ten times stiffer, under a mica window. Then lead current through a hundred turns of Varrik's insulated copper wire in the ring until both needles swing true."
+     "breve": "Builds the mightiest ring ammeter she can for the alien power plant: a ring that closes around one busbar without touching it, with three needles.",
+     "testo": "At your workbench on the upper forge terrace build the mightiest ring ammeter you can for the alien power plant, a split ring of soft iron sheets, stacked like your motor laminations, that closes around one copper bus bar without touching it. Set in its gap three lodestone magnetized needles on tempered steel springs, each ten times stiffer than the last, under mica. Then lead current through a hundred turns of Varrik's insulated copper wire in the ring until the needles swing true."
     }
    ]
   },
@@ -676,11 +676,11 @@
   {
    "titolo": "Alien power plant",
    "chi": "Baldrik, Varrik and Aeryth, Central Promenade",
-   "origine": "Davide, Dec 29, 13:05, 13:12 and 21:04",
+   "origine": "Davide, Dec 29, 13:05, 13:12, 21:04 and 21:14",
    "turno": "2026-12-29_22",
    "prossimo": true,
    "corto": "Source switched off, no power measurement until there is a much more powerful gauge",
-   "ora": "Source switched off, no power measurement until there is a much more powerful gauge. Aeryth finishes the big tank and tests the cooling, Baldrik tightens the power plant. At the 22:35 round: whether the tank holds, which busbars Baldrik would make thicker, whether only two cells stay and whether the Brak II is still a cart. If Julia's ring ammeter is finished, Aeryth marks its scale in the Morning; the measurement restarts only with Davide's yes",
+   "ora": "Source switched off, no power measurement until there is a much more powerful gauge. Aeryth finishes the big tank and tests the cooling, Baldrik tightens the power plant. At the 22:35 round: whether the tank holds, which busbars Baldrik would make thicker, whether only two cells stay and whether the Brak II is still a cart. If Julia's ring ammeter is finished, Aeryth marks its scale in the Morning; then the stepped measurement, with Davide's yes (21:14)",
    "finora": ""
   },
   {
@@ -866,10 +866,10 @@
     },
     {
      "nome": "Measured power",
-     "segno": "fermo",
+     "segno": "manca",
      "turno": "2026-12-29_22",
      "corto": "Source switched off in the Midnight of Dec 29",
-     "testo": "**On hold** (Davide, Dec 29, 21:04): no measurement until there is a much more powerful gauge. Baldrik's estimate stands, \"multiple 500-kW Great Dynamos once properly regulated\"; source switched off in the Midnight of Dec 29"
+     "testo": "Baldrik's estimate stands, \"multiple 500-kW Great Dynamos once properly regulated\". The stepped measurement comes as soon as the ring ammeter is finished and its scale is marked (Davide, Dec 29, 21:14). Source switched off in the Midnight of Dec 29"
     },
     {
      "nome": "Alien parts on the source",
@@ -1239,8 +1239,8 @@
      "nome": "Needle gauge for heavy currents",
      "segno": "adesso",
      "turno": "2026-12-29_22",
-     "corto": "Julia builds a ring ammeter that closes around one busbar without touching it, meant for up to 30,000 and 300,000 amperes",
-     "testo": "Noon of Dec 29 ✓: up to 600 amperes, on Aeryth's sheet, too small for the alien power plant. **Midnight of Dec 29**: Julia builds a ring ammeter that closes around one busbar without touching it, meant for up to 30,000 and 300,000 amperes. Then Aeryth marks the scale in the Morning, with the source off"
+     "corto": "Julia builds a ring ammeter that closes around one busbar without touching it, the most powerful she can make, with three…",
+     "testo": "Noon of Dec 29 ✓: up to 600 amperes, on Aeryth's sheet, too small for the alien power plant. **Midnight of Dec 29**: Julia builds a ring ammeter that closes around one busbar without touching it, the most powerful she can make, with three needles, each ten times stiffer than the last. Then Aeryth marks the scale in the Morning, with the source off"
     },
     {
      "nome": "Thermocouple for kilns and cell",

@@ -55,4 +55,4 @@ Julia ha già fatto tredici motori con lamierini impilati, vernice e filo: l'ane
 
 ## Dopo
 
-Si torna a misurare solo quando Davide dice sì, con l'anello tarato, le sbarre rinforzate, il carico più grande e la vasca piena.
+Davide, 29 dicembre 21:14: «Fai il più potente possibile. Poi fai la misurazione.» L'ordine di Julia ora chiede tre aghi, ognuno dieci volte più rigido del precedente: la bozza di Aeryth va adattata. La misura si fa con l'anello tarato, le sbarre rinforzate, il carico più grande e la vasca piena.

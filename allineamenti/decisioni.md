@@ -723,7 +723,8 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - La misura a gradini esce dagli ordini della Midnight del 29. Lo strumento da 600 ampere e il voltmetro da 600 volt non bastano per la centrale aliena.
 - Scelta del gestore, per prudenza: alla Midnight la fonte resta spenta del tutto, perché Davide non ha detto se l'avvio senza misura va bene.
-- Il [misuratore ad anello](misuratore-centrale.md) è una proposta di Claude: Julia lo costruisce alla Midnight del 29, Aeryth lo tara al Morning del 30. Prima di riprendere la misura si sente Davide.
+- Il [misuratore ad anello](misuratore-centrale.md) è una proposta di Claude: Julia lo costruisce alla Midnight del 29, Aeryth lo tara al Morning del 30. 
+- **Davide, 21:14**: «Fai il più potente possibile. Poi fai la misurazione.» L'ordine di Julia chiede il più potente che sa fare, con tre aghi. La misura ha già il suo sì: si fa appena l'anello è finito e tarato, a gradini, con una cella attiva e una ausiliaria.
 
 ## Calla e Gundren liberi anche in terrazza
 
