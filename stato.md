@@ -51,7 +51,6 @@ Dalle schede lette dopo il Pre-dawn ([lettura](letture/2026-12-29_02.json)).
 Da [attese](attese.md#in-attesa-di-davide).
 
 - La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.
-- Le due canne da 14,50 mm sono rigate: che cosa farne.
 
 ## Attese con una scadenza
 

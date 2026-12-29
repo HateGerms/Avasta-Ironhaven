@@ -47,7 +47,7 @@ Due tabelle per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 | Mattoni refrattari | 18 in cottura nel forno dei vasi dall'Evening del 28; gli altri crudi, pressati da Lollino e Arzazi, ad asciugare sulla terrazza. Si contano cotti | Nymeris, Midnight del 28 dicembre | Cella dell'alluminio |
 | Montanti di lega alluminio-litio | 4 sul Brak II | Baldrik a Kacia, Noon del 28 dicembre | Sabot, quando Davide riapre |
 | Cavalletti per fucili di lega alluminio-litio | 5 | Gear di Varrik, Pre-dawn del 29 dicembre | Fucili; sono pezzi finiti, non materiale |
-| Canne da 14,50 mm | 2 da 95 cm forate, provate col calibro a tampone e rigate; oliate e avvolte in tela unta, sulla rastrelliera accanto al mechanical rifling bench | Iris, Pre-dawn del 29 dicembre | Da decidere con Davide |
+| Canne da 14,50 mm | 2 da 95 cm forate, provate col calibro a tampone e rigate; oliate e avvolte in tela unta, sulla rastrelliera accanto al mechanical rifling bench | Iris, Pre-dawn del 29 dicembre | In magazzino, per ora non si usano |
 | Pezzi della fonte | Tutti montati sul Brak II; prima accensione riuscita alla Midnight del 28, due volte. Fusibili di stagno di Varrik: 15 | Baldrik, Varrik e Aeryth, Midnight del 28 dicembre | Prova col motore al Morning del 29 |
 | Completi per la soda calda | 2, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego, appesi accanto al recipiente a pressione in terrazza | Nyx, Pre-dawn del 29 dicembre | Recipiente a pressione |
 | Bauxite macinata | 1 carica macinata fine nel mulino a sfere; bauxite spaccata in un mucchio accanto, quantità non detta | Durin e Drogath, Midnight del 28 dicembre | Prima carica del recipiente a pressione |

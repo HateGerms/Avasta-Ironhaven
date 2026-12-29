@@ -10,7 +10,6 @@ Le voci di «In attesa di Davide» compaiono in cima alla [pagina per il telefon
 ## In attesa di Davide
 
 - La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.
-- Le due canne da 14,50 mm sono rigate: che cosa farne.
 
 ## Con una scadenza
 

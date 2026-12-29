@@ -96,7 +96,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Barre da forare | Durin | — | ✅ Dritte, da 95 cm, intestate e centrate all'alesatrice orizzontale (Iris, Noon del 28) |
 | Mechanical rifling bench | — | — | ✅ Rimesso dov'era da Ratiba il 27 sera (era un errore del gioco). Per Davide vale come trovato e funzionante (28 dicembre, 01:16): la rigatura della prima canna forata ci può contare |
 | Canne forate | Iris | Perforatrice pronta | ✅ Evening del 28: le canne da 95 cm sono forate a 14,50 mm e provate col calibro a tampone |
-| Rigatura | Iris | Mechanical rifling bench | ✅ **Midnight del 28**: seconda canna rigata dalla culatta alla volata. 📜 "Two 95-cm barrels stand rifled". **Progetto finito**: che cosa fare delle canne rigate lo decide Davide |
+| Rigatura | Iris | Mechanical rifling bench | ✅ **Midnight del 28**: seconda canna rigata dalla culatta alla volata. 📜 "Two 95-cm barrels stand rifled". **Progetto finito**: le canne rigate restano in magazzino ([Davide, 29 dicembre](decisioni.md#canne-rigate-in-magazzino)) |
 
 ## 7. Lega alluminio-litio
 

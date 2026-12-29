@@ -643,3 +643,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Varrik, Durin e Baldrik non hanno un mestiere fisso: produzione, miniera e assemblaggio vanno bene per tutti e tre. Il lavoro si dà a chi è libero e più vicino, e se uno è occupato lo prende un altro.
 - Baldrik per ora segue le sue priorità, prima di tutto la [fonte primaria](progetti.md#2-fonte-primaria-del-brak-ii).
 - Vale per i nostri tre nani. I [mestieri degli abitanti](#mestieri-degli-abitanti) restano com'erano.
+
+## Canne rigate in magazzino
+
+**Davide, 29 dicembre 2026, 04:46 di Dublino**: «Le canne rigate niente per il momento. Che vadano in magazzino. (Nella upper terrace)» Le due canne da 14,50 mm sono già lì dal [Pre-dawn del 29](../registri/2026-12-29_02.md), oliate e avvolte sulla rastrelliera accanto al mechanical rifling bench: non serve un ordine. Non si montano e non si usano finché Davide non lo dice.

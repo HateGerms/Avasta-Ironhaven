@@ -840,8 +840,7 @@
   }
  ],
  "tocca": [
-  "La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere.",
-  "Le due canne da 14,50 mm sono rigate: che cosa farne."
+  "La fonte primaria si è accesa. Dopo la prova col motore del Morning: collegarla alla rete della terrazza o tenerla per la cella dell'alluminio? Consiglio: prima sentire da Baldrik che cosa manca, poi decidere."
  ],
  "scala": [
   {
@@ -1192,7 +1191,7 @@
      "turno": "2026-12-28_22",
      "quando": "Midnight del 28",
      "corto": "Seconda canna rigata dalla culatta alla volata",
-     "testo": "**Midnight del 28**: seconda canna rigata dalla culatta alla volata. \"Two 95-cm barrels stand rifled\". **Progetto finito**: che cosa fare delle canne rigate lo decide Davide"
+     "testo": "**Midnight del 28**: seconda canna rigata dalla culatta alla volata. \"Two 95-cm barrels stand rifled\". **Progetto finito**: le canne rigate restano in magazzino"
     }
    ]
   },
@@ -1685,7 +1684,7 @@
     "voce": "Canne da 14,50 mm",
     "quanto": "2 da 95 cm forate, provate col calibro a tampone e rigate; oliate e avvolte in tela unta, sulla rastrelliera accanto al mechanical rifling bench",
     "fonte": "Iris, Pre-dawn del 29 dicembre",
-    "per": "Da decidere con Davide",
+    "per": "In magazzino, per ora non si usano",
     "nuova": true
    },
    {
