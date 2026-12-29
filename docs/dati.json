@@ -828,6 +828,17 @@
    "finora": ""
   },
   {
+   "titolo": "Smontare il Volt",
+   "chi": "Baldrik, Central Promenade",
+   "origine": "Davide, 29 dicembre 04:57",
+   "turno": "2026-12-29_18",
+   "entro": "Entro l'Evening del 29 dicembre",
+   "prossimo": false,
+   "corto": "Evening del 29, solo se la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini",
+   "ora": "Evening del 29, solo se la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini; se no si rimanda. Ogni pezzo esce per nome: cella, \"power-distribution control unit\", \"stabilizer control unit\", interruttore, portafusibile, morsetti, lampada. Al giro delle 18:35: i pezzi nel Gear di Baldrik, poi si correggono i lavori fissi che nominano il Volt",
+   "finora": ""
+  },
+  {
    "titolo": "Fibra d'ibisco",
    "chi": "Kacia in Zone D, poi Vera e Nyx al filatoio",
    "origine": "Davide, 28 dicembre 00:22",
@@ -1005,12 +1016,12 @@
      "testo": "Da fare, dopo aver misurato la fonte: prima l'uscita forte, niobio, instradamento e rete micro-YBCO. Ordine proposto nel piano della centrale; l'involucro ambientale e le reti spezzate non servono"
     },
     {
-     "nome": "Stabilizzatore",
+     "nome": "Stabilizzatore dal Volt",
      "segno": "manca",
-     "turno": "",
-     "quando": "",
-     "corto": "Da fare, solo quando la pompa gira senza il Volt e i volt della fonte sono letti",
-     "testo": "Da fare, solo quando la pompa gira senza il Volt e i volt della fonte sono letti"
+     "turno": "2026-12-29_18",
+     "quando": "Evening del 29",
+     "corto": "Da fare, dall'Evening del 29: solo se la pompa gira senza il Volt e i volt della fonte e di una cella attiva sono letti e vicini",
+     "testo": "Da fare, dall'Evening del 29: solo se la pompa gira senza il Volt e i volt della fonte e di una cella attiva sono letti e vicini. Va sul ramo della pompa, non sull'uscita forte. Dal Volt ogni pezzo esce per nome e resta a Baldrik"
     },
     {
      "nome": "Uso della fonte",

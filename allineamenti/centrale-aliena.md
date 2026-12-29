@@ -4,7 +4,7 @@
 
 > È una proposta, da rivedere a ogni giro su ciò che racconta il narratore: di Davide sono le decisioni, non l'ordine dei pezzi. A che punto è ogni pezzo sta nel progetto.
 
-Proposta tecnica di Claude, 29 dicembre 2026, mattina presto. Mette in ordine ciò che Davide ha deciso fra le 04:48 e le 04:53: fonte senza il Volt, potenza misurata, pezzi e batterie aliene usati per «la centrale più potente mai vista». L'ordine e i collegamenti sono proposte. La fonte resta chiusa: tutto si monta da fuori.
+Proposta tecnica di Claude, 29 dicembre 2026, mattina presto. Mette in ordine ciò che Davide ha deciso fra le 04:48 e le 04:53: fonte senza il Volt, potenza misurata, pezzi e batterie aliene usati per «la centrale più potente mai vista». Alle 04:55 aggiunge lo stabilizzatore: si prende dal Volt, col suo sì delle 04:57. L'ordine e i collegamenti sono proposte. La fonte resta chiusa: tutto si monta da fuori.
 
 Segni: 📜 detto dal narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore.
 
@@ -30,13 +30,14 @@ La catena segue la ricetta di Roger per le celle (📜 17 dicembre): "seated thr
 | 1. Pompa | Una delle due celle attive | Culla d'acciaio sul telaio, contatti di rete micro-YBCO come nella stazione di ricarica |
 | 1. Pompa | Primo "motor-regulator unit" | Fra cella e pompa |
 | 1. Aria | "air-circulation motor unit" e secondo "motor-regulator unit" | Ventola dietro il radiatore: 💡 è il modo più rapido per smaltire più calore |
-| 2. Ricarica | "relay-regulator unit" | Fra uscita della fonte e cella, **solo dopo aver letto i volt** |
+| 2. Ricarica | "stabilizer control unit" e "power-distribution control unit", **presi dal Volt** | Su un ramo piccolo dell'uscita, verso cella e pompa, **solo dopo aver letto i volt** |
+| 2. Ricarica | "relay-regulator unit" | Fra stabilizzatore e cella: apre quando la cella è piena |
 | 3. Uscita forte | Condotti corti di niobio | Barre dai morsetti della fonte al componente di instradamento. Non nel raffreddamento: nelle nostre carte sono conduttori, non tubi |
 | 3. Uscita forte | "power-routing component" | 📜 "directs high current": divide l'uscita fra le macchine. Resta sigillato; prima una prova con una lampada su una cella |
 | 3. Uscita forte | Rocchetti interi di micro-YBCO | 📜 "carries current without loss": in parallelo ai cavi di rame, dopo il confronto qui sotto |
-| 4. Corrente ferma | "rectangular control-unit module" | 📜 le unità di controllo "regulate power and signals": è il candidato a fare da stabilizzatore, al posto di quelli del Volt e della stazione |
+| 4. Corrente ferma | "rectangular control-unit module" | 📜 una control unit "regulates power and signals": da provare sull'uscita forte, dove lo stabilizzatore del Volt non va messo |
 | 4. Corrente ferma | Capsule al tantalio | Sull'uscita, contro i salti come quello dell'ago all'avvio. Solo dopo i volt: un condensatore ha un limite di tensione |
-| 5. Riserva | Seconda cella attiva, cella rettangolare e tre ausiliarie | Banco di riserva per pompa e punte di carico. Prima passano una alla volta dalla stazione, per sapere quanta carica hanno |
+| 5. Riserva | Seconda cella attiva, cella del Volt, cella rettangolare e tre ausiliarie | Banco di riserva per pompa e punte di carico. Prima passano una alla volta dalla stazione, per sapere quanta carica hanno |
 | 6. Acqua | "valve-actuator assembly" con "small cylindrical actuator motor" | Regola l'acqua della vasca grande, fatto in modo che da ferma resti **aperta** |
 
 **Fuori**: reti spezzate, perché sono rotte, e "environmental-control unit housing", che è un involucro per l'aria. I sotto-pannelli di sensori (📜 "monitor diagnostics") possono venire alla fine, come quadro della centrale.
@@ -48,10 +49,27 @@ La catena segue la ricetta di Roger per le celle (📜 17 dicembre): "seated thr
 L'acqua deve girare prima dell'avvio e ancora un po' dopo l'arresto. Collegare la pompa solo all'uscita della fonte quindi non basta: serve la cella.
 
 - Cella, regolatore di motore, pompa: sempre collegati. La pompa non cambia mai alimentazione in corsa, quindi nessun buco fa scattare il relè.
-- Uscita della fonte, fusibile, relè regolatore, cella: a fonte accesa la cella si ricarica. È come batteria e alternatore in un'automobile.
+- Uscita della fonte, fusibile, stabilizzatore, relè regolatore, cella: a fonte accesa la cella si ricarica. È come batteria e alternatore in un'automobile.
 - Il relè di Aeryth che sente la pompa resta, spostato sul collegamento nuovo e riprovato con la lampada prima dell'avvio.
 
 **Prova che vale**: Volt portato via, avvio dalla cella, poi si stacca la cella e la pompa continua con la sola fonte. La cella si riattacca prima dell'arresto.
+
+## Lo stabilizzatore del Volt
+
+**È quello giusto per il ramo della pompa.** Ha già lavorato: un motore dall'uscita regolata al Morning del 17 dicembre, le lampade, e la nostra pompa in tutte le prove del 28. Quello della stazione resta dov'è, altrimenti si ferma la ricarica delle celle.
+
+**Non per l'uscita forte.** Finora ha regolato una cella sola. Che regga la fonte intera non lo dice nessuna prova, ed è l'unico già provato che possiamo spostare. Un carico di strisce, un motore o la cella dell'alluminio si possono provare anche senza.
+
+**Deciso da Davide, 29 dicembre, 04:57**: «Sì, smontiamolo», dall'Evening se la pompa gira senza il Volt, sapendo che si perde la centrale da zaino.
+
+**Quando**: dall'Evening del 29, a due condizioni. La prima è quella di Davide, la seconda è una prudenza mia.
+
+1. La pompa gira sul Brak II con la cella nuova, senza il Volt.
+2. I volt sono letti, sulla fonte **e su una cella attiva**. Se sono vicini, lo stabilizzatore lavora come ha sempre fatto. Se la fonte ne dà molti di più, non si collega finché non c'è un modo per abbassarli.
+
+**Che cosa si perde**: il Volt come centrale da zaino, per luce e attrezzi fuori casa. Telaio, interruttore, portafusibile e lampada restano da parte per rifarlo, ma manca un secondo stabilizzatore. Cambiano anche due lavori fissi, la ricarica del Volt alla stazione e la sua lucidatura al Pre-dawn. La ricarica prevista al Noon del 29 serve lo stesso, perché la sua cella passa alla centrale già piena.
+
+Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 ## Quanto è potente
 
@@ -81,9 +99,11 @@ L'acqua deve girare prima dell'avvio e ancora un po' dopo l'arresto. Collegare l
 |---|---|
 | Morning del 29 | Prova col motore, già scritta |
 | Noon | Baldrik: cella, regolatore, pompa e ventola, a fonte spenta. Aeryth: voltmetro e strumento da 600. Chi è libero: trogolo, strisce e vasca |
-| Afternoon | Volt a vuoto e a 60 ampere; poi relè regolatore e prova senza Volt, se i volt vanno bene alla cella |
-| Evening e Midnight | Vasca grande, uscita di niobio, confronto fra rete e rame |
-| Dal 30 | Gradini oltre 60 ampere, un gradino per turno; poi corrente ferma, riserva e valvola |
+| Afternoon | Interblocchi riprovati sul collegamento nuovo; volt della fonte a vuoto e a 60 ampere, volt di una cella attiva; avvio dalla cella col Volt staccato |
+| Evening | Se le due condizioni ci sono: Volt smontato, stabilizzatore e distribuzione sul ramo della pompa. Vasca grande |
+| Midnight | Prova che vale: la fonte ricarica la cella e muove la pompa da sola |
+| Pre-dawn e Morning del 30 | Uscita di niobio, confronto fra rete e rame |
+| Poi | Gradini oltre 60 ampere, un gradino per turno; poi corrente ferma, riserva e valvola |
 
 ## A che serve saperlo
 

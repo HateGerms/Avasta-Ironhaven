@@ -64,6 +64,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Arzazi ai mattoni** · entro il Morning del 29 dicembre · Nymeris lo dà di nuovo ai mattoni
 - **Lega via dal Brak II** · entro il Noon del 29 dicembre · Una riga dentro un lavoro vero, i montanti di lega slegati dal Brak II e portati in terrazza accanto alle canne, senza toccare le legature della fonte
 - **Stazione di ricarica** · entro il Noon del 29 dicembre · Tocca al Volt, una riga dentro il lavoro di chi è al banco, con le parole dei lavori fissi
+- **Smontare il Volt** · entro l'Evening del 29 dicembre · Evening del 29, solo se la pompa gira senza il Volt e i volt di fonte e cella sono letti e vicini
 - **Fibra d'ibisco** · entro l'Evening del 29 dicembre · Si fa guardare se la fibra dei 14 fasci a bagno si stacca
 - **Console di L.U.N.A.** · entro il Pre-dawn del 30 dicembre · Un richiamo dentro un lavoro vero, perché il narratore la ricordi
 
