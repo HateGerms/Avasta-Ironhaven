@@ -103,6 +103,18 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 | Evening | Uscita forte e vasca grande, dopo aver letto i volt. Il Volt si smonta solo se Baldrik dice che serve lo stabilizzatore, e alle due condizioni sopra; se la centrale va senza, resta intero |
 | Dalla Midnight | Gradini oltre 60 ampere, uno per turno, col confronto fra rete e rame; poi riserva e valvola |
 
+## I nuclei che mancano
+
+Dal Noon del 29 (Baldrik): l'involucro della control unit e lo stabilizer-gimbal actuator housing sono gusci vuoti. Proposta di Claude, per l'Evening, dopo aver letto i volt; se all'Afternoon Baldrik nomina altri pezzi, valgono i suoi.
+
+| Guscio vuoto | Nucleo proposto | Di riserva |
+|---|---|---|
+| "intact alien control unit housing" | "rectangular control-unit module" di Baldrik, mai provato | "intact layered circuitry cluster" |
+| "heavy stabilizer-gimbal actuator housing" | "stabilizer control unit" del Volt, che ha già regolato un motore il 17 dicembre | "compact layered sensor-and-relay module" |
+
+**Baldrik all'Evening** (495 caratteri)
+> On the Central Promenade, the primary power source shut and off, give your alien power plant its cores, all fixed in place. From the Volt, your portable alien power plant built to be carried on a pack frame, fit the stabilizer control unit into your stabilizer gimbal housing as feedback core, and your rectangular control unit module into your alien control unit housing as logic core. Then run the pump, tell Varrik aloud what the plant still needs, and put all other Volt pieces in your pack.
+
 ## A che serve saperlo
 
 💡 Una cella dell'alluminio vuole circa 5 volt e moltissimi ampere. Se la fonte dà molti più volt serve un modo per abbassarli, per esempio un motore che muove una dinamo a bassa tensione: con la corrente continua un trasformatore non funziona. **I volt vanno letti prima di scegliere fra terrazza e cella dell'alluminio.**
