@@ -14,7 +14,7 @@
    "On the upper forge terrace tell Lollino to finish firing the sixteen lidded jars in the electric ceramic kiln and leave it shut to cool, and to press fire bricks with Arzazi all shift, their first jobs. Then with your elven precision build over Durin's steel casing the anode beam of the aluminium cell, a stiff steel frame that holds your nine carbon anode rods in two rows, each in its own copper clamp, raised and lowered together by two hand turned screws, until it moves true and level."
   ],
   "Julia": [
-   "On the Central Promenade set the switches of your stepped test load behind the steel and ceramic blast shield and wire it through Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, still shut and off. Then, as Baldrik leads the start and Aeryth reads her meters aloud, close the knife switch and then your steel strips one at a time, calling each step aloud, until the source carries them steady. Open every switch when Aeryth stops it."
+   "On the Central Promenade set your stepped test load's switches behind the steel and ceramic blast shield and wire it by Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time, calling each aloud, until it runs steady. When Aeryth stops it open every switch and ask Baldrik which of his alien parts, by name, can be the two cores his plant lacks."
   ],
   "Varrik": [
    "At the electric arc forges on the upper forge terrace tell Fabbro to rivet equal steel crates with handles for Kacia Binva's stores from the plate left over, as many as he can, his first job. Then from ten of Nymeris's copper ingots forge heavy copper bus bars for Baldrik's power plant, each clad in muscovite mica and fired clay insulators, with bolted clamps for its mesh splices and a covered block of heavy tin fuses, until every bar tests sound on the main switchboard."
@@ -49,9 +49,7 @@
   "Iris": [
    1
   ],
-  "Julia": [
-   1
-  ],
+  "Julia": [],
   "Varrik": [
    1
   ],
@@ -96,13 +94,7 @@
     1008048044
    ]
   },
-  "Julia": {
-   "1": [
-    3703691740,
-    483,
-    100432411
-   ]
-  },
+  "Julia": {},
   "Varrik": {
    "1": [
     778224892,
@@ -164,7 +156,7 @@
    "Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio."
   ],
   "Julia": [
-   "Collega il carico a gradini alla fonte e chiude le strisce una alla volta durante l'accensione."
+   "Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi alieni, per nome, fanno da nuclei."
   ],
   "Varrik": [
    "Fabbro alle casse d'acciaio per Kacia; Varrik forgia le sbarre di rame isolate e il blocco fusibili per la centrale."
@@ -212,9 +204,9 @@
   ],
   "Julia": [
    [
-    3703691740,
-    483,
-    100432411
+    3082577552,
+    491,
+    1134165585
    ]
   ],
   "Varrik": [
@@ -278,9 +270,7 @@
   "Iris": {
    "1": "2026-12-29_10"
   },
-  "Julia": {
-   "1": "2026-12-29_10"
-  },
+  "Julia": {},
   "Varrik": {
    "1": "2026-12-29_10"
   },
@@ -323,6 +313,16 @@
    "perche": "Testo riportato sotto i 495 caratteri",
    "prima": {
     "Baldrik": "On the Central Promenade wrap your power plant's mesh splices in mica and, its coolant pump running, lay your bare living hand on the primary power source, shut and off, then on your alien power routing component, telling Aeryth aloud what opens or adjusts under your touch. Then behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. With your structural intuition tell them aloud what it is, how it makes power and how many times beyond the Great Dynamo it can give."
+   }
+  },
+  {
+   "ora": "2026-12-29T12:33+00:00",
+   "chi": [
+    "Julia"
+   ],
+   "perche": "Davide, 29 dicembre 12:33: i nuclei li ha chiesti il narratore? Si fa dire a Baldrik quali pezzi sono, prima di smontare il Volt",
+   "prima": {
+    "Julia": "On the Central Promenade set the switches of your stepped test load behind the steel and ceramic blast shield and wire it through Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, still shut and off. Then, as Baldrik leads the start and Aeryth reads her meters aloud, close the knife switch and then your steel strips one at a time, calling each step aloud, until the source carries them steady. Open every switch when Aeryth stops it."
    }
   }
  ]
