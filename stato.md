@@ -12,7 +12,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Evening del 29 dicembre |
 |---|---|
-| Vera | Kacia apre a Calla e guarda se la pelle più sottile è conciata; Vera torna alle celle della soda e dice quanti vasi ci sono. |
+| Vera | Kacia al cancello e alla pelle più sottile; Vera, col Lexicon e il Cubo, legge a Baldrik quale nucleo va in quale guscio. |
 | Nyx | Arzazi, libero dai mattoni, macina zolfo; Nyx fa acido solforico nella camera di piombo, serve per criolite e litio. |
 | Iris | Lollino posa i primi 18 mattoni nella cassa della cella; Iris finisce i morsetti e appende i nove anodi al telaio. |
 | Julia | Svuota il forno elettrico, dice quanti vasi sono buoni e cuoce la polvere di litio. |
@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Torna in terrazza, sciacqua il recipiente a pressione e avvia la seconda carica di bauxite. |
 | Nymeris | Fabbro continua le casse per Kacia e dice quante sono; Nymeris lava l'allumina e la mette ad asciugare. |
 | Gromm | Porta su l'ultimo litio, scambia alla Great Magma Furnace i mattoni crudi con gli 84 cotti e li riporta; Aron passa al magma power plant. |
-| Baldrik | Smonta il Volt e monta i due nuclei della centrale; prova con la pompa e dice quali funzionano. |
+| Baldrik | Smonta il Volt e monta i due nuclei, stabilizzatore e logica, coi segni letti da Vera; prova con la pompa e dice quali ha montato. |
 | Durin | Prima acido per la criolite, dalla fluorite, sotto la cappa nuova. |
 
 ## Com'è andato l'ultimo turno

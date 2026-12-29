@@ -111,7 +111,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Cella della soda | Vera | Vaso poroso, bacchette di carbone, salgemma | ✅ Due celle in funzione. Vera ne fa altra all'Evening del 29, dopo la seconda carica del recipiente a pressione |
+| Cella della soda | Vera | Vaso poroso, bacchette di carbone, salgemma | ✅ Due celle in funzione. Ferme all'Evening del 29, perché Vera legge i segni dei nuclei a Baldrik; i vasi pieni vanno nella seconda carica del recipiente a pressione, poi ne serve altra |
 | Recipiente a pressione, dalla bauxite all'allumina | Durin con Fabbro il corpo, Varrik il coperchio; la prima carica Nymeris con Drogath | Bauxite macinata, soda forte, completi da lavoro | 🔄 Afternoon del 29 ✅: prima carica filtrata, l'allumina bianca si deposita. **Evening**: Nymeris la lava e la asciuga, Drogath avvia la seconda carica. Poi l'allumina si cuoce nel forno dei vasi |
 | Manometro del recipiente a pressione | Iris | Tornio | ✅ Midnight del 28: corpo d'ottone e acciaio con pistone, molla, ago e quadrante, avvitato nel coperchio. Il segno contro la valvola a leva non è narrato: si legge alla prima carica |
 | Grembiuli e guanti per la soda calda | Nyx | 4 pelli finite | ✅ Midnight del 28: i completi sono fatti, grembiule lungo con le cinghie e manopole fino al gomito, ingrassati col sego. Pre-dawn del 29 ✅: appesi accanto al recipiente a pressione |

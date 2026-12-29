@@ -17,8 +17,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_18",
-     "it": "Kacia apre a Calla e guarda se la pelle più sottile è conciata; Vera torna alle celle della soda e dice quanti vasi ci sono.",
-     "en": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to stake the thinnest of the eight hides and see whether the tannin has gone clean through, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia aloud how many jars of strong lye stand full."
+     "it": "Kacia al cancello e alla pelle più sottile; Vera, col Lexicon e il Cubo, legge a Baldrik quale nucleo va in quale guscio.",
+     "en": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings and to see whether the tannin has gone clean through the thinnest hide, her first jobs. Then on the Central Promenade, with the Lexicon, your complete grammar and dictionary of the alien tongue, and the Thirty Six Sided Cube, which holds the aliens' knowledge, read Baldrik aloud the signs on each core and on both housings, which core belongs in which and how it sits, until every sign matches. Put both back in your pack."
     }
    ]
   },
@@ -62,7 +62,7 @@
     {
      "turno": "2026-12-29_18",
      "it": "Monta le sbarre isolate e i fusibili sul Brak II, toglie cunei e telaio e prova che il carro galleggi e si muova.",
-     "en": "Carry your insulated copper bus bars, bolted clamps and covered fuse block down to the Central Promenade. With the primary power source shut and off, bolt them on the deck of the Brak II itself, over every mesh splice of Baldrik's alien power plant. Then with your dwarven strength take away the chocks and the frame of basalt and hardwood, until the Brak II floats free and level again, a hovering cart with the whole plant riding on it, and push it along the promenade and back."
+     "en": "Carry your insulated copper bus bars and covered fuse block down to the Central Promenade. The primary power source shut and off, with your structural intuition bolt them on the deck of the Brak II itself, over every splice of Baldrik's alien power plant, a perfect fit beside his cores. Then with your dwarven strength take away the chocks and the frame of basalt and hardwood, until the Brak II floats free and level, the whole plant riding on it, and push it along the promenade."
     }
    ]
   },
@@ -73,7 +73,7 @@
     {
      "turno": "2026-12-29_18",
      "it": "Ventola e vasca grande per raffreddare la fonte, sul Brak II, provate a fonte spenta.",
-     "en": "On the Central Promenade build a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank fed with fresh water from the cistern and joined to the coolant pump, both riding on the cart. Then, with the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+     "en": "On the Central Promenade, beside Baldrik's team, build with your precise elven hands a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank of fresh cistern water joined to the coolant pump, both riding on the cart. Then, the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
     }
    ]
   },
@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_18",
-     "it": "Smonta il Volt e monta i due nuclei della centrale; prova con la pompa e dice quali funzionano.",
-     "en": "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. Fit its stabilizer control unit as feedback core into your stabilizer gimbal housing on the Brak II, and as logic core into your alien control unit housing your rectangular control unit module or the Volt's power distribution control unit, whichever wakes it, until the coolant pump runs steady through both housings. Tell Aeryth aloud which two cores work."
+     "it": "Smonta il Volt e monta i due nuclei, stabilizzatore e logica, coi segni letti da Vera; prova con la pompa e dice quali ha montato.",
+     "en": "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With your master's hands and structural intuition fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads for you into the alien control unit housing, every contact clean and tight, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
     }
    ]
   },
@@ -1021,7 +1021,7 @@
      "turno": "",
      "quando": "",
      "corto": "Due celle in funzione",
-     "testo": "Due celle in funzione. Vera ne fa altra all'Evening del 29, dopo la seconda carica del recipiente a pressione"
+     "testo": "Due celle in funzione. Ferme all'Evening del 29, perché Vera legge i segni dei nuclei a Baldrik; i vasi pieni vanno nella seconda carica del recipiente a pressione, poi ne serve altra"
     },
     {
      "nome": "Recipiente a pressione, dalla bauxite all'allumina",
