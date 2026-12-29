@@ -1,0 +1,182 @@
+{
+ "turno": "2026-12-29_10",
+ "destinazioni": [
+  "2026-12-29_14"
+ ],
+ "testi": {
+  "Vera": [
+   "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
+  ],
+  "Nyx": [
+   "In Zone D feel the fourteen bundles of hibiscus stems soaking under their weights, and if the bast peels free strip it from every stem with your steel skinning knife, rinse it and hang it to dry for thread, all fourteen bundles, otherwise weight them down again and work the bark tannin by hand into the eight hides at the leather workshop, turning and scraping them all shift. At the end show Kacia Binva what you finished and leave it with her, kept whole for clothing and canvas."
+  ],
+  "Iris": [
+   "On the upper forge terrace tell Lollino to finish firing the sixteen lidded jars in the electric ceramic kiln and leave it shut to cool, and to press fire bricks with Arzazi all shift, their first jobs. Then with your elven precision build over Durin's steel casing the anode beam of the aluminium cell, a stiff steel frame that holds your nine carbon anode rods in two rows, each in its own copper clamp, raised and lowered together by two hand turned screws, until it moves true and level."
+  ],
+  "Julia": [
+   "On the Central Promenade set the switches of your stepped test load behind the steel and ceramic blast shield and wire it through Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, still shut and off. Then, as Baldrik leads the start and Aeryth reads her meters aloud, close the knife switch and then your steel strips one at a time, calling each step aloud, until the source carries them steady. Open every switch when Aeryth stops it."
+  ],
+  "Varrik": [
+   "At the electric arc forges on the upper forge terrace tell Fabbro to rivet equal steel crates with handles for Kacia Binva's stores from the plate left over, as many as he can, his first job. Then from ten of Nymeris's copper ingots forge heavy copper bus bars for Baldrik's power plant, each clad in muscovite mica and fired clay insulators, with bolted clamps for its mesh splices and a covered block of heavy tin fuses, until every bar tests sound on the main switchboard."
+  ],
+  "Aeryth": [
+   "At your workbench wind longer nickel chromium coils that widen your moving needle voltmeter to 600 volts. Then on the Central Promenade prove with a lamp each interlock of your wired control box on the new pump wiring and, behind the blast shield as Baldrik leads, start the primary power source with your masterwork remote control assembly. Call volts and amperes aloud, first with the output open, then at each strip Julia closes, until it runs steady, then stop it while the pump runs on."
+  ],
+  "Drogath": [
+   "Walk home up the secondary tubes to the upper forge terrace and with your great troll strength unbolt and lift the heavy lid of Durin's steel pressure digester for Nymeris and pour for her as she shows you. Then sweep the ball mill clean and grind in it the first load of lithium ore Durin brought home, the lilac lepidolite and the pale spodumene, charge after charge, as much as you can, heaping the fine powder dry on its own, away from the bauxite."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace feel Durin's steel pressure digester, and if it is cold open it in a lye protective set with Drogath lifting the lid, run the charge through the double cloth filter, washing the red mud, and pour the clear liquor into the lidded cooling tub, stirring it cool so the white alumina settles, otherwise smelt the malachite heaped at the big arc furnace into copper ingots. At the end tell Iris aloud what you have ready."
+  ],
+  "Gromm": [
+   "At the Great Magma Furnace tell Aron to keep the eighty four fire bricks in its volcano heat all shift until they are fired through, his first job. Then with the Brak, your hovering cart, go home and down the secondary tubes to the muscovite pegmatite intrusion, load the Brak full with the lithium ore Drogath heaped at the foot of the vein and with your great troll strength bring it up the inclined skid way to the upper forge terrace, heaped beside the ball mill, as many loads as you can."
+  ],
+  "Baldrik": [
+   "On the Central Promenade wrap every mesh splice of your power plant in mica and resin cloth. Then behind the blast shield, your coolant pump running on the plant alone, lead Aeryth and Julia in starting its heart, the primary power source of the alien starship, on Julia's test load. As the meters climb feel with your structural intuition and tell Aeryth and Julia aloud what this source is, how it makes its power, and how many times the energy it can give goes beyond the Great Dynamo."
+  ],
+  "Durin": [
+   "Carry Varrik's lead retort with its pipe and covered lead receiver and Nyx's basket of fluorite powder from the upper forge terrace down to the chemistry laboratory and set the retort on a steel stand over the wired hotplate under the fume cover. Then with your structural intuition build a steel hood lined with sheet lead around it, with a fan driven by Julia's thirteenth electric motor blowing every fume out through the wall into the draught of the fumarole, until it pulls strong."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Kacia apre a Calla se suona e aiuta Nyx; Vera manda le due celle della soda."
+  ],
+  "Nyx": [
+   "Guarda se la fibra d'ibisco si stacca e la pulisce tutta; se no lavora il tannino nelle pelli."
+  ],
+  "Iris": [
+   "Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio."
+  ],
+  "Julia": [
+   "Collega il carico a gradini alla fonte e chiude le strisce una alla volta durante l'accensione."
+  ],
+  "Varrik": [
+   "Fabbro alle casse d'acciaio per Kacia; Varrik forgia le sbarre di rame isolate e il blocco fusibili per la centrale."
+  ],
+  "Aeryth": [
+   "Allarga il voltmetro a 600 volt, riprova i blocchi di sicurezza, avvia la fonte e legge volt e ampere."
+  ],
+  "Drogath": [
+   "Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio."
+  ],
+  "Nymeris": [
+   "Se il recipiente a pressione è freddo lo apre, filtra e fa depositare l'allumina; se no fonde altra malachite."
+  ],
+  "Gromm": [
+   "Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath."
+  ],
+  "Baldrik": [
+   "Isola i giunti e guida la prima accensione della centrale; dice che cos'è la fonte e quanta energia può dare."
+  ],
+  "Durin": [
+   "Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite."
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    1014301927,
+    425,
+    2108384238
+   ]
+  ],
+  "Nyx": [
+   [
+    3768881338,
+    482,
+    3366181943
+   ]
+  ],
+  "Iris": [
+   [
+    3780851539,
+    491,
+    1008048044
+   ]
+  ],
+  "Julia": [
+   [
+    3703691740,
+    483,
+    100432411
+   ]
+  ],
+  "Varrik": [
+   [
+    778224892,
+    475,
+    1805720361
+   ]
+  ],
+  "Aeryth": [
+   [
+    3004464299,
+    491,
+    1890006610
+   ]
+  ],
+  "Drogath": [
+   [
+    2706505813,
+    452,
+    3466861460
+   ]
+  ],
+  "Nymeris": [
+   [
+    97324760,
+    443,
+    2113289961
+   ]
+  ],
+  "Gromm": [
+   [
+    243877747,
+    493,
+    2285878514
+   ]
+  ],
+  "Baldrik": [
+   [
+    2638139885,
+    488,
+    2499291646
+   ]
+  ],
+  "Durin": [
+   [
+    1638741361,
+    486,
+    2761109008
+   ]
+  ]
+ }
+}
