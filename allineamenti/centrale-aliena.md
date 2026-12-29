@@ -27,13 +27,13 @@ La catena segue la ricetta di Roger per le celle (📜 17 dicembre): "seated thr
 
 | Passo | Pezzo di Baldrik | Dove va |
 |---|---|---|
-| 1. Pompa | Una delle due celle attive | Culla d'acciaio sul telaio, contatti di rete micro-YBCO come nella stazione di ricarica |
+| 1. Pompa | Una delle due celle attive | Culla d'acciaio sul telaio, contatti di rete micro-YBCO come nella stazione di ricarica, fusibile di stagno accanto |
 | 1. Pompa | Primo "motor-regulator unit" | Fra cella e pompa |
 | 1. Aria | "air-circulation motor unit" e secondo "motor-regulator unit" | Ventola dietro il radiatore: 💡 è il modo più rapido per smaltire più calore |
 | 2. Ricarica | "stabilizer control unit" e "power-distribution control unit", **presi dal Volt** | Su un ramo piccolo dell'uscita, verso cella e pompa, **solo dopo aver letto i volt** |
 | 2. Ricarica | "relay-regulator unit" | Fra stabilizzatore e cella: apre quando la cella è piena |
 | 3. Uscita forte | Condotti corti di niobio | Barre dai morsetti della fonte al componente di instradamento. Non nel raffreddamento: nelle nostre carte sono conduttori, non tubi |
-| 3. Uscita forte | "power-routing component" | 📜 "directs high current": divide l'uscita fra le macchine. Resta sigillato; prima una prova con una lampada su una cella |
+| 3. Uscita forte | "power-routing component" | 📜 "directs high current": divide l'uscita fra le macchine. Resta sigillato. Già provato il 6 dicembre nel trapano alieno: cella, control unit, instradamento, motore. Si apre con una mano viva ([registro](../storico/registri/07zf-stato-6-dicembre-sera.md)) o con una lampada sulle lenti-sensore collegate alla control unit, e senza comando si chiude. Si comanda con la lampada, accesa da dietro lo scudo. 💡 Se la lampada passa dal relè della pompa di Aeryth, quando la pompa si ferma l'uscita forte si chiude da sola. Servono le lenti-sensore e la control unit di Baldrik |
 | 3. Uscita forte | Rocchetti interi di micro-YBCO | 📜 "carries current without loss": in parallelo ai cavi di rame, dopo il confronto qui sotto |
 | 4. Corrente ferma | "rectangular control-unit module" | 📜 una control unit "regulates power and signals": da provare sull'uscita forte, dove lo stabilizzatore del Volt non va messo |
 | 4. Corrente ferma | Capsule al tantalio | Sull'uscita, contro i salti come quello dell'ago all'avvio. Solo dopo i volt: un condensatore ha un limite di tensione |
@@ -75,7 +75,7 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 | Che cosa | Come |
 |---|---|
-| Volt | Ago con filo di nichel-cromo in serie, scala segnata sulle batterie da 12 volt. Aeryth l'ha già fatto il 16 dicembre a passi di due volt; con più filo la scala sale di dieci o cento volte |
+| Volt | Ago con filo di nichel-cromo in serie, scala segnata sulle batterie da 12 volt. Aeryth l'ha già fatto il 16 dicembre a passi di due volt; con più filo la scala sale di dieci o cento volte. **Mai una cella diretta sull'ago**: il [6 dicembre](../storico/registri/07ze-stato-6-dicembre-giorno.md) fece da corto e bruciò il galvanometro. Sempre col filo in serie, dalla scala più larga |
 | Ampere | Stesso ago: per **600** ampere dieci nastri di nichel-cromo uguali affiancati, come lo strumento da 60 fatto dieci volte, senza barra di rame; per **6000** una barra di rame, più avanti, quando il rame c'è. 💡 500 kW, come la Great Dynamo sulla carta, a 100 volt sono 5000 ampere |
 | Carico | Strisce d'acciaio uguali in un trogolo d'**acqua dolce** accanto al Brak II, una in più a ogni gradino. Non acqua salata: 💡 con la corrente continua il sale può dare cloro, e la Promenade è al chiuso |
 
@@ -111,10 +111,10 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 ## Bozze per il Noon
 
-Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. Su Baldrik check.py ricorda che una cella torna nello zaino: qui è voluto che resti, perché il Brak II è un impianto fisso (regola 9 di fonti/06.md), e per questo c'è "fix in place". Dopo il montaggio i pezzi vanno segnati fra gli impianti.
+Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. La cella e i pezzi restano montati, perché il Brak II è un impianto fisso (regola 9 di fonti/06.md): per questo c'è "fixed in place". Dopo il montaggio vanno segnati fra gli impianti.
 
-**Baldrik** (492 caratteri)
-> On the Central Promenade, the primary power source on the Brak II shut and off, fix in place on the cart frame one of your two active rectangular alien power cell blocks, in a steel cradle with contacts of micro YBCO mesh. Wire it through one of your three small cylindrical motor regulator units and a toggle switch to your coolant pump unit, until the pump runs from the Brak II alone. Then bolt your cylindrical air circulation motor unit behind the radiator and run it from the same cell.
+**Baldrik** (481 caratteri; monta i pezzi che nomina lui al Morning, sul modello del trapano del 6 dicembre. Se il regolatore di motore non muove la pompa, il ripiego è la catena del trapano)
+> On the Central Promenade, the primary power source shut and off, build the Brak II into one alien power plant from the source, one of your active alien power cell blocks whose energy is far beyond any dynamo, one motor regulator unit, your coolant pump unit and the alien parts you named to Varrik this morning, all fixed in place on the cart frame. Then run the pump from the Brak II alone, reading with your structural intuition what the plant still needs, and tell Varrik aloud.
 
 **Aeryth** (493 caratteri; prima si guarda quanto nichel-cromo c'è, nelle scorte non è scritto)
 > At your workbench on the upper forge terrace build a second heavy current moving needle ammeter with a shunt of ten equal nickel chromium ribbons side by side, rolling them first at the automated rolling mill, marked up to 600 amperes from your ammeter of 60. Then build a moving needle voltmeter with a nickel chromium wire coil in series, marked in two volt steps against the 12 volt battery bank. Prove both on the main switchboard, call volts and amperes aloud, then put both in your pack.
