@@ -559,3 +559,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Un piano non si scrive sopra un turno girato.** Con il turno risolto sbagliato, `piano.py nuovo` creava un secondo piano per un turno già chiuso, e sulla pagina la richiesta di quel turno cambiava. Ora si rifiuta se la lettura di uno dei turni di quel piano è già salvata, anche quando il file non c'era. Un piano per un turno che deve ancora girare si scrive come prima.
 - **Il mese scritto in un'attesa conta.** «Pre-dawn del 30 gennaio» non è più preso per il Pre-dawn del 30 dicembre, né da `piano.py scadenze` né dalla pagina, e un passo con il mese scritto prende quel mese. Senza mese tutto resta com'era: le scadenze dei prossimi turni escono identiche a prima.
 - **Lasciati in elenco**, secondo la regola del controllo di prima: il titolo di un progetto con un solo cancelletto; la sola riga di trattini ripetuta a metà di una tabella, o un'intestazione ripetuta con una colonna dal nome diverso; un'attesa senza la barra davanti e con una riga vuota sopra; un secondo titolo «In attesa di Davide»; un dodicesimo esito con un nome che non è uno degli undici.
+
+## Gundren lavora a progetti suoi
+
+**Davide, 29 dicembre 2026, 02:44 di Dublino**, dopo il giro del Pre-dawn, in cui Kacia ha nominato un primo piccolo lotto di acido nitrico che nessun nostro ordine aveva chiesto: «Guarda che Gundren sta lavorando anche lui a progetti suoi. Chimica probabilmente.»
+
+- Ciò che compare in casa senza un nostro ordine, al laboratorio o al suo banco sulla upper forge terrace, può essere di Gundren: non è un errore del narratore e non si segnala a Ratiba.
+- Lettura di Claude, da confermare con Davide: le sue cose non si contano fra le nostre e non si usano nei nostri ordini senza il sì di Davide. Nelle [scorte](scorte.md) stanno su una riga a parte, con scritto che sono sue.
+- Gundren resta senza casella e senza deleghe da abitante ([personaggi](personaggi.md)): ciò che fa lo si legge solo nelle cronache degli altri.
