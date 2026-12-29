@@ -1306,6 +1306,30 @@
      "testo": "Dopo rotaie, argano e tramoggia"
     }
    ]
+  },
+  {
+   "titolo": "Casse e secondo carro",
+   "tipo": "attivo",
+   "obiettivo": "Il carro arriva, lascia a Kacia la cassa piena, prende quella vuota e riparte. Va nei buchi: fonte e lega vengono prima.",
+   "nota": "",
+   "pezzi": [
+    {
+     "nome": "Casse tutte uguali, col contenuto scritto sopra",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare",
+     "testo": "Da fare. Prima si chiede a Kacia se il legno buono basta"
+    },
+    {
+     "nome": "Secondo carro, su misura per le casse",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare dopo le casse, gemello del carro con la culla",
+     "testo": "Da fare dopo le casse, gemello del carro con la culla"
+    }
+   ]
   }
  ],
  "coda": [

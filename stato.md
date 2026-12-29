@@ -78,6 +78,7 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 - **Telefono a selettore** · finito
 - **Filatoio a motore** · finito
 - **Binari della miniera** · fermo: In pausa per decisione di Davide (27 dicembre, 18:35)
+- **Casse e secondo carro** · niente in lavorazione; da fare 2, fatti 0
 
 In pausa e in coda: Posta pneumatica, Attrezzi di Aron, Motori, Vasca dello zinco, Idee non scelte, Bottino del primo carro, Mech suit, Silenziatore e fucile da cecchino di Nyx, Vetro nel crogiolo col Ray Gun, stazione a quattro celle, Creste vetrificate fra Cliffs Foot e il relitto.
 

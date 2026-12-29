@@ -117,6 +117,15 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Minerale di litio | Durin | Pegmatite nei tubi secondari, due chilometri giù, dentro casa | 🔄 **Morning del 29**: Durin legge la muscovite pegmatite intrusion, segna col gesso lepidolite e spodumene e ne porta a casa un primo carico. Mai trovato finora |
 | Cella piccola del litio | Da assegnare | Grafite, ferro | ⬜ Da fare |
 
+## 8. Casse e secondo carro
+
+**Obiettivo** · Il carro arriva, lascia a Kacia la cassa piena, prende quella vuota e riparte ([Davide, 29 dicembre](decisioni.md#casse-per-kacia-e-secondo-carro)). Va nei buchi: fonte e lega vengono prima.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Casse tutte uguali, col contenuto scritto sopra | Un nano con Fabbro, da scegliere | Legno duro, angoli e maniglie d'acciaio | ⬜ Da fare. Prima si chiede a Kacia se il legno buono basta |
+| Secondo carro, su misura per le casse | Un nano con Fabbro, da scegliere | Legno duro, acciaio, ruote a flangia | ⬜ Da fare dopo le casse, gemello del carro con la culla |
+
 ## In pausa e in coda
 
 - **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.

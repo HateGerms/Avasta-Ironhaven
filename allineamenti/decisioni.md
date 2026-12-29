@@ -607,3 +607,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Al giro delle 06:35 si guarda se Fabbro ha colato il piombo e quanto. Se ciò che Baldrik dice mancare alla fonte primaria occupa Varrik, la fonte viene prima e il recipiente lo fa un altro nano, scelto dal gestore.
 - Resta in cima allo skid way: la criolite si fa al laboratorio, e portarlo giù è un lavoro del turno dopo.
 - Bozza dell'ordine, da rivedere sulle cronache del Morning: 📝 "On the upper forge terrace roll Fabbro's lead ingots into thick even sheet at the older motorized rolling mill, pouring more lead at the electric arc forges from the galena heaped there if they run short. With your structural intuition build a lidded lead retort, every seam fused tight, and a lead pipe from its lid down into a covered lead receiver, for making cryolite. Then fill both with water until every seam holds tight, empty them and set them at the head of the inclined skid way."
+
+## Casse per Kacia e secondo carro
+
+**Davide, 29 dicembre 2026, 04:17-04:18 di Dublino**: «Mi sa che qua servono altri carri. E dei contenitori come casse da lasciare in magazzino con Kacia.» Claude propone, Davide: «Y».
+
+- **Prima sei casse**, tutte uguali, di legno con angoli d'acciaio e maniglie, col contenuto scritto sopra: bauxite, grafite, galena, rame, mattoni, vasi. Si caricano e si scaricano piene: il carro lascia la cassa a Kacia, ne prende una vuota e riparte.
+- **Poi un solo carro in più**, gemello del carro a ruote flangiate con culla, su misura per le casse. Altri per ora no: a tirare i carichi pesanti sono soprattutto Drogath e Gromm, e resterebbero fermi.
+- Fonte e lega vengono prima: questo va nei buchi, un paio di turni di un nano con Fabbro. Turno e persone li sceglie il gestore. Prima si verifica se il legno buono basta: il conto non c'è nelle [scorte](scorte.md). [Progetto](progetti.md#8-casse-e-secondo-carro).
+- I [binari](#fonte-binari-e-gundren) restano in pausa.
