@@ -92,7 +92,7 @@ Grande caverna dentro un vulcano, zona **Volcanic Mouth**, angolo sud-est (🎭 
 | Zone D | **Cella fredda**, accanto alla pantry; dal Noon del 19 "the Frost, your cold larder" | §1 |
 | Zone D | **leather workshop** col dry worktable, trenta metri sotto Zone D (Julia, Afternoon del 17) | Fossa da concia e rastrelliere: Nyx, Julia, Kacia |
 | Zone D | **Reptile's room**: 📜 "a three-by-three-meter room with a one-meter doorway", scavata da Durin col Ray Gun (Evening del 17; quella sera i muri erano ancora troppo caldi); porta d'acciaio montata da Lollino con Gromm (📜 "Everything is tight and square", Morning del 18); letto di pietra ❓ | Libera: Reptile se n'è andato in buoni rapporti (Arzazi, Morning del 23) |
-| Zone D | **Recinto** (📜 "the stone-and-timber pen in Zone D") | Gli otto cuccioli di dinosauro e il cinghiale di Calla; chiuso al Morning del 23 (Arzazi) |
+| Zone D | **Recinto** (📜 "the stone-and-timber pen in Zone D") | Spazio per gli otto cuccioli di dinosauro e il cinghiale di Calla; chiuso al Morning del 23 (Arzazi). Se gli animali siano ancora lì non si sa: può averli portati con sé (Davide, 29 dicembre 09:13); ultima menzione alla Midnight del 26 |
 | Zone D | **Essiccatoio della polvere** (📜 "the warm rock niche above the volcanic steam vent"), ripiani e sportello di rame | Asciuga la polvere nera senza fiamme (Julia, Evening del 22) ✅ |
 | Fondo della caverna | **condensation pools** | Acqua potabile |
 | Tubo laterale | **fallback tube**, ottanta metri al buio con la corda guida | 📜 "spark-proof magazine vault" (salnitro e zolfo macinati) e 📜 "stone proofing bunker" (prove di inneschi e polvere, 21-23 dic) |
