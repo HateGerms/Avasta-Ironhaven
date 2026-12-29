@@ -31,6 +31,7 @@ OGNI_GIRO = re.compile(r"\[ogni giro\]")
 OGNI_FASE = re.compile(r"\[ogni (" + "|".join(TURNI) + r")\]")
 SE = re.compile(r"^\[se [^\]]+\]")
 CHIAVE = re.compile(r"\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)")
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 NUOVI_DA = "2026-12-28_22"  # da questo piano in poi ogni spunta porta l'impronta del testo riletto dal server
 
 
@@ -88,6 +89,13 @@ def destinazioni(risolto):
     return [(t + timedelta(hours=h)).strftime("%Y-%m-%d_%H") for h in passi]
 
 
+def nomina(testo, turno):
+    """Vero se un testo nomina quel turno, «Pre-dawn del 30»: non «del 300», e se dopo il giorno c'è scritto un mese
+    dev'essere il suo. «Pre-dawn del 30 gennaio» non è il Pre-dawn del 30 dicembre."""
+    modello = re.escape(f"{fase(turno)} del {int(turno[8:10])}") + r"(?!\d)°?(?:\s+(" + "|".join(MESI) + r")\b)?"
+    return any(not mm.group(1) or mm.group(1).lower() == MESI[int(turno[5:7]) - 1] for mm in re.finditer(modello, testo, re.I))
+
+
 def righe_attese(testo):
     """Righe delle tabelle di attese.md, quelle con la prima colonna «Cosa»."""
     dentro, viste = False, 0
@@ -125,10 +133,9 @@ def perche(riga, dest):
     risolto = (datetime.strptime(min(dest), "%Y-%m-%d_%H") - timedelta(hours=4)).strftime("%Y-%m-%d_%H")
     da_farsi = re.split(r"(?<!\\)\|", riga.strip().strip("|"))[-1]
     nome = lambda x: f"{fase(x)} del {int(x[8:10])}"
-    c_e = lambda n: re.search(re.escape(n) + r"(?!\d)", da_farsi, re.I)
-    verifiche = [n for n in (nome(risolto), f"giro delle {risolto[-2:]}:35") if c_e(n)]
+    verifiche = ([nome(risolto)] if nomina(da_farsi, risolto) else []) + [n for n in (f"giro delle {risolto[-2:]}:35",) if re.search(re.escape(n) + r"(?!\d)", da_farsi, re.I)]
     ordini = (["ogni giro"] if OGNI_GIRO.search(riga) else []) + [f"ogni {f}" for f in OGNI_FASE.findall(riga) if f in fasi]
-    ordini += [n for n in map(nome, dest) if c_e(n)]
+    ordini += [nome(d) for d in dest if nomina(da_farsi, d)]
     scadute = [f"scade {x}" for x in SCADE.findall(riga) if x <= ultima]
     return verifiche, ordini, scadute
 
@@ -246,12 +253,16 @@ def salva_nuovo(risolto, testi, sostituisci=False, radice=None, brevi=None):
     uscita = Path(radice or RADICE) / "piani" / f"{risolto}.json"
     if uscita.exists() and not sostituisci:
         raise FileExistsError(f"{uscita} esiste già, con le sue spunte: un giro interrotto riparte da lì. Per rifarlo da capo: --sostituisci")
-    if uscita.exists():  # rifarlo da capo riscriverebbe anche un turno già girato, e ne butterebbe le spunte
-        # i suoi turni si ricavano dal turno risolto, non dal file: anche un piano rovinato non si rifà sopra un turno girato
-        girati = [d for d in destinazioni(risolto) if (Path(radice or RADICE) / "letture" / f"{d}.json").is_file()]
-        if girati:
-            raise ValueError(f"{uscita}: {fase(max(girati))} è già girato, la sua lettura è salvata. Il piano non si rifà da capo: "
-                             "ciò che deve ancora girare si corregge una casella alla volta, con piano.py correggi")
+    # I turni di un piano si ricavano dal turno risolto, non dal file. Se la lettura di uno è già salvata, quel turno è
+    # girato: il piano non si rifà da capo (ne butterebbe le spunte) e non si scrive nemmeno per la prima volta, perché
+    # con un turno risolto sbagliato cambierebbe sulla pagina le richieste di un turno già chiuso.
+    girati = [d for d in destinazioni(risolto) if (Path(radice or RADICE) / "letture" / f"{d}.json").is_file()]
+    if girati and uscita.exists():
+        raise ValueError(f"{uscita}: {fase(max(girati))} è già girato, la sua lettura è salvata. Il piano non si rifà da capo: "
+                         "ciò che deve ancora girare si corregge una casella alla volta, con piano.py correggi")
+    if girati:
+        raise ValueError(f"{uscita} non si scrive: è il piano di dopo {fase(risolto)} del {int(risolto[8:10])}, e {fase(max(girati))} è già girato, la sua lettura è salvata. "
+                         "Il turno appena risolto è un altro? Il piano si scrive col suo: piano.py nuovo <ultimo turno risolto> <file>")
     uscita.write_text(json.dumps(nuovo(risolto, testi, brevi=brevi), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return uscita
 

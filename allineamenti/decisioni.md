@@ -551,3 +551,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Gatling.** Sono due, una a Gromm e una a Drogath (stato del 2 dicembre e [inventario](inventario.md), schede del 16): tolto il dubbio dalla riga delle cartucce. Quante ne ha Gromm nel caricatore non è scritto.
 - **Rete di sicurezza.** Se il programma inciampa in qualcosa che non conosce non scrive niente e lo dice in una riga, col punto in cui si è fermato.
 - **Regola per i prossimi controlli** (Davide: «stiamo un po' esagerando», «Serve?»): un caso riprodotto solo rompendo apposta un file si corregge se costa poco e non aggiunge lavoro al giro; il resto si elenca e si lascia.
+
+## Ottavo controllo di ChatGPT: due punti e un elenco
+
+**Davide, 29 dicembre 2026, 02:07 di Dublino.** Passa a Claude il controllo di ChatGPT sul commit `10eeea5`: le dieci correzioni sono confermate e il giro simulato passa. Restano due punti a cui dare la precedenza e alcuni casi che anche ChatGPT lascerebbe in elenco, perché nascono solo da file rotti apposta. Claude ha rifatto le due prove su `10eeea5`: vere tutte e due.
+
+- **Un piano non si scrive sopra un turno girato.** Con il turno risolto sbagliato, `piano.py nuovo` creava un secondo piano per un turno già chiuso, e sulla pagina la richiesta di quel turno cambiava. Ora si rifiuta se la lettura di uno dei turni di quel piano è già salvata, anche quando il file non c'era. Un piano per un turno che deve ancora girare si scrive come prima.
+- **Il mese scritto in un'attesa conta.** «Pre-dawn del 30 gennaio» non è più preso per il Pre-dawn del 30 dicembre, né da `piano.py scadenze` né dalla pagina, e un passo con il mese scritto prende quel mese. Senza mese tutto resta com'era: le scadenze dei prossimi turni escono identiche a prima.
+- **Lasciati in elenco**, secondo la regola del controllo di prima: il titolo di un progetto con un solo cancelletto; la sola riga di trattini ripetuta a metà di una tabella, o un'intestazione ripetuta con una colonna dal nome diverso; un'attesa senza la barra davanti e con una riga vuota sopra; un secondo titolo «In attesa di Davide»; un dodicesimo esito con un nome che non è uno degli undici.

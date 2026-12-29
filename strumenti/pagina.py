@@ -330,23 +330,30 @@ def esito(r, richiesta=""):
                 racconto=racconto, nota="" if c == "ok" else " ".join(forte) if forte else in_breve(piano_testo(racconto), 160))
 
 
-def dove_nomina(turno, testo):
-    """Dove un testo nomina un turno («Pre-dawn del 1»), o -1. «Pre-dawn del 10» non è il giorno 1."""
-    mm = re.search(re.escape(turno) + r"(?!\d)", testo)
-    return mm.start() if mm else -1
+def dove_nomina(turno, testo, mese=None):
+    """Dove un testo nomina un turno («Pre-dawn del 1»), o -1. «Pre-dawn del 10» non è il giorno 1; e se dopo il giorno
+    il testo scrive un mese, dev'essere `mese`: «Pre-dawn del 29 gennaio» non è quello del 29 dicembre."""
+    for mm in re.finditer(re.escape(turno) + r"(?!\d)°?(?:\s+(" + "|".join(MESI) + r")\b)?", testo, re.I):
+        if not mese or not mm.group(1) or mm.group(1).lower() == mese:
+            return mm.start()
+    return -1
 
 
 def momento(testo, fatto, prossimo):
     """Il turno a cui le parole legano un passo, e come è scritto: quando è stato fatto, oppure il primo turno previsto da adesso in poi."""
     base, visti = quando(prossimo).replace(tzinfo=None), []
-    for mm in re.finditer(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del (\d{1,2})\b", testo):
+    for mm in re.finditer(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del (\d{1,2})\b°?(?:\s+((?i:" + "|".join(MESI) + r"))\b)?", testo):
         giorni = []
-        for mesi in (-1, 0, 1):  # il mese non è scritto: vale il giorno più vicino a oggi
-            anno, mese = divmod(base.year * 12 + base.month - 1 + mesi, 12)
+        # se il mese è scritto vale quello, nell'anno più vicino; se non è scritto vale il giorno più vicino a oggi
+        scritto = MESI.index(mm.group(3).lower()) if mm.group(3) else None
+        for mesi in ((-1, 0, 1) if scritto is None else (-12, 0, 12)):
+            anno, mese = divmod(base.year * 12 + (base.month - 1 if scritto is None else scritto) + mesi, 12)
             try:
                 giorni.append(datetime(anno, mese + 1, int(mm.group(2))))
             except ValueError:
                 pass
+        if not giorni:  # un giorno che in quel mese non c'è: non è un turno
+            continue
         vicino = min(giorni, key=lambda x: abs(x - base))
         visti.append((f"{vicino:%Y-%m-%d}_" + next(k for k, v in FASI.items() if v == mm.group(1)), mm.group(0)))
     if fatto:  # un passo fatto è stato fatto in un turno già girato: un turno futuro nominato dopo è un'altra cosa
@@ -400,11 +407,11 @@ def foglio(d):
     etichetta, aspettative = f"{fase(prossimo)} del {int(prossimo[8:10])}", []
     for a in d["attese"]:
         testo = pulito(a["testo"])
-        i = dove_nomina(etichetta, testo)
+        i = dove_nomina(etichetta, testo, MESI[int(prossimo[5:7]) - 1])
         ora = re.sub(rf"^{etichetta}[^:.;]{{0,30}}:\s*", "", testo[i:]) if i >= 0 else testo
         if i < 0:  # non parla del turno che arriva: va in calendario, riassunta da ciò che dice per la fase in cui scade
             sua = f"{fase(a['turno'])} del {int(a['turno'][8:10])}"
-            k = dove_nomina(sua, testo)
+            k = dove_nomina(sua, testo, MESI[int(a["turno"][5:7]) - 1])
             ora = re.sub(rf"^{sua}[^:.;]{{0,30}}:\s*", "", testo[k:]) if k >= 0 else testo
         aspettative.append(dict(titolo=pulito(a["titolo"]), chi=pulito(a["chi"]), origine=pulito(a["origine"]), turno=a["turno"],
                                 entro=f"Entro {con_articolo(a['turno'])} del {giorno(a['turno'])}", prossimo=i >= 0,

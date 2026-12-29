@@ -648,6 +648,17 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertEqual(len(guai), 1)
         self.assertIn("attese.md, riga 13: a questa riga manca la barra dritta all'inizio", guai[0])
 
+    def test_il_mese_scritto_dopo_il_giorno_conta(self):
+        testo = "Pre-dawn del 29 gennaio: un richiamo dentro un lavoro vero"
+        self.assertEqual(P.dove_nomina("Pre-dawn del 29", testo, "dicembre"), -1)   # non è il Pre-dawn del 29 dicembre
+        self.assertEqual(P.dove_nomina("Pre-dawn del 29", testo, "gennaio"), 0)
+        self.assertEqual(P.dove_nomina("Pre-dawn del 29", "Pre-dawn del 29: un richiamo", "dicembre"), 0)  # senza mese vale come prima
+        passo = lambda testo: P.passo(dict(nome="Pezzo", segno="adesso", testo=testo), "2026-12-29_02")
+        self.assertEqual(passo("Morning del 29 gennaio: prima carica")["turno"], "2027-01-29_06")
+        self.assertEqual(passo("Morning del 29 dicembre: prima carica")["turno"], "2026-12-29_06")
+        self.assertEqual(passo("Morning del 29: prima carica")["turno"], "2026-12-29_06")
+        self.assertEqual(passo("Morning del 31 febbraio: una data che non c'è")["turno"], "")
+
     def test_il_giorno_1_non_e_il_giorno_10(self):
         testo = "Pre-dawn del 10: Kacia conta. Pre-dawn del 1: Vera visita il drone"
         self.assertEqual(P.dove_nomina("Pre-dawn del 1", testo), testo.index("Pre-dawn del 1:"))

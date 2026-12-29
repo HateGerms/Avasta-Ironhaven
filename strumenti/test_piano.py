@@ -635,10 +635,30 @@ class TestTurniGirati(unittest.TestCase):
                     piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])
                 self.assertEqual(f.read_bytes(), rovinato)
             f.write_bytes(prima)
+            # col turno risolto sbagliato: il piano «di dopo il Pre-dawn» non esiste, ma il suo turno, il Morning, è già girato
+            (self.cartella / "letture" / "2026-12-29_06.json").write_text("{}", encoding="utf-8")
+            morning = self.file("morning.json", {"testi": {n: [t[1]] for n, t in self.testi.items()}, "in_breve": {n: ["Sintesi non verificata"] for n in self.testi}})
+            with self.assertRaisesRegex(ValueError, "2026-12-29_02.json non si scrive: è il piano di dopo Pre-dawn del 29, e Morning è già girato"):
+                piano.terminale(["nuovo", "2026-12-29_02", morning])
+            self.assertFalse((self.cartella / "piani" / "2026-12-29_02.json").exists())                # la richiesta del turno chiuso resta quella di allora
+            noon = self.file("noon.json", {"testi": {n: [f"Do the noon work of {n}."] for n in self.testi}, "in_breve": {n: [f"{n} lavora."] for n in self.testi}})
+            self.assertTrue(piano.terminale(["nuovo", "2026-12-29_06", noon])[0].endswith("2026-12-29_06.json"))  # il piano per un turno che deve ancora girare si scrive
+            (self.cartella / "piani" / "2026-12-29_06.json").unlink()
+            (self.cartella / "letture" / "2026-12-29_06.json").unlink()
             (self.cartella / "letture" / "2026-12-29_02.json").unlink()                              # prima che giri, rifarlo da capo si può
             self.assertTrue(piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])[0].endswith("2026-12-28_22.json"))
         finally:
             piano.RADICE = vera
+
+    def test_il_mese_scritto_in_un_attesa_conta(self):
+        self.assertTrue(piano.nomina("Pre-dawn del 30: un richiamo", "2026-12-30_02"))
+        self.assertTrue(piano.nomina("Pre-dawn del 30 dicembre: un richiamo", "2026-12-30_02"))
+        self.assertFalse(piano.nomina("Pre-dawn del 30 gennaio: un richiamo", "2026-12-30_02"))
+        self.assertFalse(piano.nomina("Pre-dawn del 300: no", "2026-12-30_02"))
+        riga = "| **Console** | Vera | Davide | [scade 2027-01-30_02] Pre-dawn del 30 gennaio: un richiamo dentro un lavoro vero |"
+        self.assertEqual(piano.perche(riga, ["2026-12-30_02", "2026-12-30_06"]), ([], [], []))        # un mese prima non è da ordinare
+        self.assertEqual(piano.perche(riga, ["2027-01-30_02"])[1:], (["Pre-dawn del 30"], ["scade 2027-01-30_02"]))
+        self.assertEqual(piano.perche(riga.replace(" gennaio", ""), ["2026-12-30_02", "2026-12-30_06"])[1], ["Pre-dawn del 30"])  # senza mese vale come prima
 
     def test_le_righe_in_italiano_dei_turni_girati_si_possono_ripetere_ma_non_cambiare(self):
         piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"])
