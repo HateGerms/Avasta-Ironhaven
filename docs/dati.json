@@ -50,8 +50,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Collega il carico a gradini alla fonte e chiude le strisce una alla volta durante l'accensione.",
-     "en": "On the Central Promenade set the switches of your stepped test load behind the steel and ceramic blast shield and wire it through Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, still shut and off. Then, as Baldrik leads the start and Aeryth reads her meters aloud, close the knife switch and then your steel strips one at a time, calling each step aloud, until the source carries them steady. Open every switch when Aeryth stops it."
+     "it": "Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi alieni, per nome, fanno da nuclei.",
+     "en": "On the Central Promenade set your stepped test load's switches behind the steel and ceramic blast shield and wire it by Varrik's double pole knife switch and a fresh tin fuse to the output of the primary power source, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time, calling each aloud, until it runs steady. When Aeryth stops it open every switch and ask Baldrik which of his alien parts, by name, can be the two cores his plant lacks."
     }
    ]
   },
@@ -835,7 +835,7 @@
    "entro": "Entro l'Evening del 29 dicembre",
    "prossimo": false,
    "corto": "Lo stabilizzatore serve e la pompa gira senza il Volt (Noon)",
-   "ora": "Lo stabilizzatore serve e la pompa gira senza il Volt (Noon). Manca una condizione: i volt di fonte e cella letti e vicini; se no il Volt resta intero. Ogni pezzo esce per nome: cella, \"power-distribution control unit\", \"stabilizer control unit\", interruttore, portafusibile, morsetti, lampada. Al giro delle 18:35: i pezzi nel Gear di Baldrik, poi si correggono i lavori fissi che nominano il Volt",
+   "ora": "Lo stabilizzatore serve e la pompa gira senza il Volt (Noon). Mancano due condizioni: Baldrik dice a Julia quali pezzi sono i nuclei, e i volt di fonte e cella letti e vicini; se no il Volt resta intero. Ogni pezzo esce per nome: cella, \"power-distribution control unit\", \"stabilizer control unit\", interruttore, portafusibile, morsetti, lampada. Al giro delle 18:35: i pezzi nel Gear di Baldrik, poi si correggono i lavori fissi che nominano il Volt",
    "finora": ""
   },
   {

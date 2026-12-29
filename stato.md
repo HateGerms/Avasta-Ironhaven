@@ -15,7 +15,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Vera | Kacia apre a Calla se suona e aiuta Nyx; Vera manda le due celle della soda. |
 | Nyx | Guarda se la fibra d'ibisco si stacca e la pulisce tutta; se no lavora il tannino nelle pelli. |
 | Iris | Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio. |
-| Julia | Collega il carico a gradini alla fonte e chiude le strisce una alla volta durante l'accensione. |
+| Julia | Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi alieni, per nome, fanno da nuclei. |
 | Varrik | Fabbro alle casse d'acciaio per Kacia; Varrik forgia le sbarre di rame isolate e il blocco fusibili per la centrale. |
 | Aeryth | Allarga il voltmetro a 600 volt, riprova i blocchi di sicurezza, avvia la fonte e legge volt e ampere. |
 | Drogath | Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio. |
