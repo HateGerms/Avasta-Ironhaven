@@ -32,7 +32,7 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 
 `python3 strumenti/pagina.py` chiude il giro, e si rifiuta dicendo che cosa sistemare:
 
-- un'attesa scaduta, più lunga del limite, senza `[scade …]`, `[ogni …]` o `[se …]`, o scritta due volte;
+- un'attesa scaduta, più lunga del limite, senza `[scade …]`, `[ogni …]` o `[se …]`, scritta due volte o rimasta fuori dalla sua tabella; le attese senza la sezione «In attesa di Davide»;
 - attese o progetti non aggiornati al turno dell'ultimo registro, o un pezzo di un progetto senza il suo segno;
 - un rimando che porta a una pagina o a un titolo che non c'è più;
 - ordini non riletti dal server dopo l'ultimo turno girato, o senza la riga in italiano;
