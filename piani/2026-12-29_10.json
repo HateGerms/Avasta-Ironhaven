@@ -32,7 +32,7 @@
    "At the Great Magma Furnace tell Aron to keep the eighty four fire bricks in its volcano heat all shift until they are fired through, his first job. Then with the Brak, your hovering cart, go home and down the secondary tubes to the muscovite pegmatite intrusion, load the Brak full with the lithium ore Drogath heaped at the foot of the vein and with your great troll strength bring it up the inclined skid way to the upper forge terrace, heaped beside the ball mill, as many loads as you can."
   ],
   "Baldrik": [
-   "On the Central Promenade wrap every mesh splice of your power plant in mica and resin cloth. Then behind the blast shield, your coolant pump running on the plant alone, lead Aeryth and Julia in starting its heart, the primary power source of the alien starship, on Julia's test load. As the meters climb feel with your structural intuition and tell Aeryth and Julia aloud what this source is, how it makes its power, and how many times the energy it can give goes beyond the Great Dynamo."
+   "On the Central Promenade wrap your power plant's mesh splices in mica and, its coolant pump running, lay your bare living hand on the primary power source, shut and off, then on your alien power routing component, telling Aeryth aloud what opens or adjusts under your touch. Then behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. With your structural intuition tell them aloud what it is, how it makes power and how many times beyond the Great Dynamo it can give."
   ],
   "Durin": [
    "Carry Varrik's lead retort with its pipe and covered lead receiver and Nyx's basket of fluorite powder from the upper forge terrace down to the chemistry laboratory and set the retort on a steel stand over the wired hotplate under the fume cover. Then with your structural intuition build a steel hood lined with sheet lead around it, with a fan driven by Julia's thirteenth electric motor blowing every fume out through the wall into the draught of the fumarole, until it pulls strong."
@@ -67,9 +67,7 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
@@ -138,13 +136,7 @@
     2285878514
    ]
   },
-  "Baldrik": {
-   "1": [
-    2638139885,
-    488,
-    2499291646
-   ]
-  },
+  "Baldrik": {},
   "Durin": {
    "1": [
     1638741361,
@@ -182,7 +174,7 @@
    "Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath."
   ],
   "Baldrik": [
-   "Isola i giunti e guida la prima accensione della centrale; dice che cos'è la fonte e quanta energia può dare."
+   "Isola i giunti, posa il palmo nudo sulla fonte e sull'instradamento e dice che cosa si apre; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare."
   ],
   "Durin": [
    "Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite."
@@ -254,9 +246,9 @@
   ],
   "Baldrik": [
    [
-    2638139885,
-    488,
-    2499291646
+    1384292800,
+    504,
+    1284946673
    ]
   ],
   "Durin": [
@@ -296,12 +288,22 @@
   "Gromm": {
    "1": "2026-12-29_10"
   },
-  "Baldrik": {
-   "1": "2026-12-29_10"
-  },
+  "Baldrik": {},
   "Durin": {
    "1": "2026-12-29_10"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-29T11:51+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 11:50: sì alla prova del palmo nudo sulla fonte e sull'instradamento, prima dell'accensione",
+   "prima": {
+    "Baldrik": "On the Central Promenade wrap every mesh splice of your power plant in mica and resin cloth. Then behind the blast shield, your coolant pump running on the plant alone, lead Aeryth and Julia in starting its heart, the primary power source of the alien starship, on Julia's test load. As the meters climb feel with your structural intuition and tell Aeryth and Julia aloud what this source is, how it makes its power, and how many times the energy it can give goes beyond the Great Dynamo."
+   }
+  }
+ ]
 }

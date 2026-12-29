@@ -687,6 +687,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Nell'ordine dell'accensione, oltre a volt e ampere, il narratore deve dire che cos'è la fonte e quanta energia può dare. Lo dice Baldrik a voce, con la macchina accesa davanti.
 - Gli ordini del Noon del 29 restano com'erano: montano la centrale, a fonte spenta.
 
+## Il palmo nudo sulla fonte
+
+**Davide, 29 dicembre 2026, 11:48 di Dublino**: «Tieni presente anche che i motori alieni si aprivano toccandoli letteralmente, quindi può essere che anche la fonte col contatto del palmo possa accendersi o possa avere delle regolazioni.» Alle 11:50, alla proposta di provarlo all'Afternoon: «Sì».
+
+- Baldrik, con la pompa in moto e la fonte spenta, posa la mano nuda sulla fonte e poi sul power routing component e dice che cosa si apre o si regola. L'accensione viene dopo, da dietro lo scudo.
+- Precedente: il 6 dicembre l'instradamento si aprì solo con la mano viva di Baldrik. Sulla fonte il tocco non è mai stato provato, che funzioni è un'ipotesi.
+- Al giro delle 14:35 a Davide: le parole esatte sul tocco, i numeri, e se la control unit risulta ancora un guscio vuoto. Serve a decidere se segnalarlo a Ratiba.
+
 ## Calla e Gundren liberi anche in terrazza
 
 **Davide, 29 dicembre 2026, 08:59-09:01 di Dublino**: «Sta arrivando Calla. […] può dormire in una delle stanze, sai che abbiamo le stanze comuni». E poi: «la terrazza non è chiusa a [Calla], può fare quello che vuole. Lo stesso per Gundren.»
