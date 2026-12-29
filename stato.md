@@ -2,49 +2,49 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-29_10 · Noon del 29 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-29_10.md))
+**Ultimo turno verificato** · 2026-12-29_14 · Afternoon del 29 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-29_14.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Afternoon del 29 dicembre alle 14:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-29_10.json)).
+**Prossimi turni** · Evening del 29 dicembre alle 18:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-29_14.json)).
 
 ## Ordini che girano
 
-| Chi | Afternoon del 29 dicembre |
+| Chi | Evening del 29 dicembre |
 |---|---|
-| Vera | Kacia apre a Calla e aiuta Nyx; Vera, col Cubo e il Lexicon, legge a Baldrik i segni della fonte e dei suoi pezzi prima dell'avvio. |
-| Nyx | Guarda se la fibra d'ibisco si stacca e la pulisce tutta; se no lavora il tannino nelle pelli. |
-| Iris | Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio. |
-| Julia | Prepara il carico a gradini senza collegarlo alla fonte e mette solo quattro lampade; poi chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei. |
-| Varrik | Fabbro alle casse d'acciaio per Kacia; Varrik forgia le sbarre di rame isolate e il blocco fusibili per la centrale. |
-| Aeryth | Allarga il voltmetro a 600 volt e riprova i blocchi di sicurezza; chiede a Baldrik come funziona la centrale e quanto è potente, poi avvia la fonte solo su quattro lampade. |
-| Drogath | Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio. |
-| Nymeris | Se il recipiente a pressione è freddo lo apre, filtra e fa depositare l'allumina; se no fonde altra malachite. |
-| Gromm | Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath. |
-| Baldrik | Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo, che ha già svegliato un motore alieno; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade. |
-| Durin | Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite. |
+| Vera | Kacia apre a Calla e guarda se la pelle più sottile è conciata; Vera torna alle celle della soda e dice quanti vasi ci sono. |
+| Nyx | Arzazi, libero dai mattoni, macina zolfo; Nyx fa acido solforico nella camera di piombo, serve per criolite e litio. |
+| Iris | Lollino posa i primi 18 mattoni nella cassa della cella; Iris finisce i morsetti e appende i nove anodi al telaio. |
+| Julia | Svuota il forno elettrico, dice quanti vasi sono buoni e cuoce la polvere di litio. |
+| Varrik | Monta le sbarre isolate e i fusibili sul Brak II, toglie cunei e telaio e prova che il carro galleggi e si muova. |
+| Aeryth | Ventola e vasca grande per raffreddare la fonte, sul Brak II, provate a fonte spenta. |
+| Drogath | Torna in terrazza, sciacqua il recipiente a pressione e avvia la seconda carica di bauxite. |
+| Nymeris | Fabbro continua le casse per Kacia e dice quante sono; Nymeris lava l'allumina e la mette ad asciugare. |
+| Gromm | Porta su l'ultimo litio, scambia alla Great Magma Furnace i mattoni crudi con gli 84 cotti e li riporta; Aron passa al magma power plant. |
+| Baldrik | Smonta il Volt e monta i due nuclei della centrale; prova con la pompa e dice quali funzionano. |
+| Durin | Prima acido per la criolite, dalla fluorite, sotto la cappa nuova. |
 
 ## Com'è andato l'ultimo turno
 
-Noon del 29 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-29_10.md).
+Afternoon del 29 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-29_14.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo il Noon ([lettura](letture/2026-12-29_10.json)).
+Dalle schede lette dopo l'Afternoon ([lettura](letture/2026-12-29_14.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Zone D | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, Zone D | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Julia | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
 | Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
 | Drogath | secondary geological tubes, muscovite pegmatite intrusion | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Gromm | Great Magma Furnace, eastern slopes | Volcanic Mouth | Healthy |
+| Gromm | secondary geological tubes | Volcanic Mouth | Healthy |
 | Baldrik | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
-| Durin | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Durin | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
 
 ## In attesa di Davide
 
@@ -54,23 +54,22 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Accensione della centrale** · entro l'Afternoon del 29 dicembre · Giunti isolati, stima di Baldrik prima dell'avvio, con Vera che gli legge i segni della fonte col Cubo e il Lexicon (Davide, 13:19), accensione solo…
-- **Lega alluminio-litio** · entro l'Afternoon del 29 dicembre · Recipiente a pressione aperto e filtrato, cappa per la criolite, telaio degli anodi, litio in terrazza e macinato
-- **Mattoni e vasi** · entro l'Afternoon del 29 dicembre · Aron cuoce gli 84 mattoni, Lollino finisce i 16 vasi e pressa con Arzazi per l'ultima volta
-- **Mulino a sfere** · entro l'Afternoon del 29 dicembre · Quanto litio macina Drogath in un turno
-- **Fibra d'ibisco** · entro l'Afternoon del 29 dicembre · Nyx guarda se la fibra dei 14 fasci si stacca, se sì la pulisce e la appende, se no lavora il tannino nelle pelli
-- **Pelli nel tannino** · entro l'Evening del 29 dicembre · Noon del 29: Kacia bolle tannino fresco e lo lavora nelle otto pelli
+- **Centrale aliena** · entro l'Evening del 29 dicembre · Nuclei montati, sbarre sul carro, cunei e telaio via, ventola e vasca grande
+- **Lega alluminio-litio** · entro l'Evening del 29 dicembre · Allumina lavata, seconda carica, acido dalla fluorite, litio cotto, anodi appesi, acido solforico
+- **Mattoni e vasi** · entro l'Evening del 29 dicembre · Gromm riporta gli 84 mattoni cotti e dice quanti sono buoni, lascia i crudi
+- **Pelli nel tannino** · entro l'Evening del 29 dicembre · Kacia guarda se la pelle più sottile è conciata
 - **Magma power plant** · entro l'Evening del 29 dicembre · È la sola macchina ancora da far nominare
-- **Stazione di ricarica** · entro l'Evening del 29 dicembre · Evening del 29, spostata dal Noon perché Baldrik monta la centrale e il big arc furnace è acceso
-- **Smontare il Volt** · entro l'Evening del 29 dicembre · Si smonta, senza un altro sì
+- **Smontare il Volt** · entro l'Evening del 29 dicembre · Ordinato
+- **Stazione di ricarica** · entro la Midnight del 29 dicembre · Spostata perché il Volt si smonta all'Evening
+- **Fibra d'ibisco** · entro il Pre-dawn del 30 dicembre · Afternoon del 29: la fibra era ancora attaccata, 14 fasci di nuovo a mollo
 - **Console di L.U.N.A.** · entro il Pre-dawn del 30 dicembre · Un richiamo dentro un lavoro vero, perché il narratore la ricordi
 
 ## Progetti
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Fonte primaria del Brak II** · si lavora a: Pompa mossa dalla fonte, Potenza misurata, Pezzi alieni sulla fonte, Nuclei di logica e di regolazione; da fare 2, fatti 14
-- **Lega alluminio-litio** · si lavora a: Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Cella grande dell'alluminio, Minerale di litio; da fare 0, fatti 8
+- **Fonte primaria del Brak II** · si lavora a: Pompa mossa dalla fonte, Ventola e vasca grande, Potenza misurata, Pezzi alieni sulla fonte, Nuclei di logica e di regolazione; da fare 1, fatti 14
+- **Lega alluminio-litio** · si lavora a: Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Recipiente chiuso di piombo, per la criolite, Cella grande dell'alluminio, Minerale di litio; da fare 0, fatti 7
 - **Munizioni armor piercing** · fermo: Sospeso (Davide, 28 dicembre, 03:46)
 - **Officina delle canne** · finito
 - **Telefono a selettore** · finito
@@ -83,7 +82,7 @@ In pausa e in coda: Bronzo, poi acciaio inossidabile, Posta pneumatica, Attrezzi
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 49 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Noon del 29: Soda caustica forte, Vasi col coperchio vuoti, Rame grezzo, Lingotti di rame, Grafite, Galena, Mattoni refrattari, Montanti di lega alluminio-litio, Pezzi della fonte, Lingotti di piombo, Pezzi di grafite per la cella, Minerale di litio, Fluorite macinata.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 50 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Afternoon del 29: Vasi col coperchio vuoti, Motori elettrici, Lingotti di rame, Pelli finite, Mattoni refrattari, Pezzi della fonte, Minerale di litio, Allumina, Fluorite macinata.
 - Carenze dette da Kacia al Pre-dawn del 29 dicembre: cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast.
 
 ## Macchine
