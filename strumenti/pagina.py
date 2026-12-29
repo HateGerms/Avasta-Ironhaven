@@ -10,8 +10,9 @@ può dire una cosa diversa dalle pagine che tengono i fatti (operativa/dove.md, 
     python3 strumenti/pagina.py            riscrive docs/dati.json e stato.md
     python3 strumenti/pagina.py --unica    in più docs/unica.html, un file solo da guardare senza pubblicare niente
 
-È il passo che chiude il giro. Se i dati hanno un guasto, o le pagine scritte a mano non stanno in piedi (attese
-scadute o fuori forma, rimandi morti, tabelle non aggiornate al turno), non tocca niente e dice che cosa sistemare.
+È il passo che chiude il giro. Se i dati hanno un guasto, se le pagine scritte a mano non stanno in piedi (attese
+scadute o fuori forma, rimandi morti, tabelle non aggiornate al turno) o se i diari della manutenzione e dei
+componenti non sono in ordine, non tocca niente e dice che cosa sistemare.
 """
 import csv
 from datetime import datetime, timedelta
@@ -21,6 +22,7 @@ import re
 import sys
 from zoneinfo import ZoneInfo
 
+import componenti
 import manutenzione as m
 import piano as spunte
 
@@ -525,6 +527,20 @@ def coerenza(t):
     return guai
 
 
+def diari():
+    """I due diari tenuti dai programmi devono essere in ordine: la manutenzione (diario di Aron, la sua pagina, il
+    richiamo nelle attese, l'ultimo evento dello stesso turno dell'ultimo registro) e i componenti alieni. Sono i
+    controlli di `manutenzione.py --controlla` e `componenti.py --controlla`, fatti qui: chi chiude il giro non li
+    può saltare."""
+    guai = []
+    for nome, modulo in (("manutenzione", m), ("componenti", componenti)):
+        try:
+            modulo.aggiorna(RADICE, controlla=True)
+        except ValueError as errore:
+            guai.append(f"{nome}: {errore}. Per vederlo da solo: python3 strumenti/{nome}.py --controlla")
+    return guai
+
+
 def stato_md(d, f):
     """stato.md, il riassunto per chi fa il giro: scritto qui dai file che tengono i fatti, mai a mano. Ciò che dice
     lo dicono già registro, piano, letture, attese, progetti, manutenzione e segnalazioni: così non può smentirli."""
@@ -604,7 +620,7 @@ def unica(f):
 def scrivi(con_unica=False):
     d = dati()
     f = foglio(d)
-    guasti = controlla(f, d["piano"]) + incoerenze(d) + coerenza(d["turno"])
+    guasti = controlla(f, d["piano"]) + incoerenze(d) + coerenza(d["turno"]) + diari()
     if guasti:
         sys.exit("docs/dati.json e stato.md non toccati, i dati hanno un guasto:\n- " + "\n- ".join(guasti))
     (PAGINA / "dati.json").write_text(json.dumps(f, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

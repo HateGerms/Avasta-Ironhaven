@@ -36,7 +36,8 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 - attese o progetti non aggiornati al turno dell'ultimo registro;
 - un rimando che porta a una pagina o a un titolo che non c'è più;
 - ordini non riletti dal server dopo l'ultimo turno girato, o senza la riga in italiano;
-- una voce per Ratiba che dice «testo pronto» quando nessun caso è da mandare.
+- una voce per Ratiba che dice «testo pronto» quando nessun caso è da mandare;
+- il diario di Aron senza l'evento del turno, o la sua pagina e il suo richiamo nelle attese non allineati; il diario dei componenti in disordine.
 
 Lo stato scritto a mano non c'è più: il programma lo riscrive ogni volta, e una correzione fatta lì sparirebbe al giro dopo.
 

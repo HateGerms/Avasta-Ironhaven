@@ -120,6 +120,15 @@ class Pagina(unittest.TestCase):
         fibra = P.foglio(d)["attese"][0]
         self.assertEqual((fibra["prossimo"], fibra["corto"]), (False, "Si guarda se la fibra si stacca"))
 
+    def test_la_chiusura_guarda_anche_i_diari_dei_programmi(self):
+        self.assertEqual(P.diari(), [])
+        diario = self.finta / "allineamenti" / "aron.jsonl"
+        righe = diario.read_text(encoding="utf-8").splitlines()
+        diario.write_text("\n".join(righe[:-1]) + "\n", encoding="utf-8")  # manca l'evento dell'ultimo turno
+        guai = P.diari()
+        self.assertEqual(len(guai), 1)
+        self.assertTrue(guai[0].startswith("manutenzione: "), guai[0])
+
     def test_cio_che_aspetta_davide_sta_nelle_attese(self):
         f = self.finta / "attese.md"
         testo = f.read_text(encoding="utf-8")
