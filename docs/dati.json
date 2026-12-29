@@ -72,8 +72,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_18",
-     "it": "Ventola e vasca grande per raffreddare la fonte, sul Brak II, provate a fonte spenta.",
-     "en": "On the Central Promenade, beside Baldrik's team, build with your precise elven hands a strong steel fan behind the copper radiator on the deck of the Brak II, turned by Julia's eleventh electric motor on a long cable from the electrical branch, and a big covered steel water tank of fresh cistern water joined to the coolant pump, both riding on the cart. Then, the primary power source shut and off, run pump and fan together until the water comes back cool and every joint stays dry."
+     "it": "Con la Light Glass del suo elmo guarda dentro i due gusci bui e guida le mani di Baldrik; poi ventola e vasca grande sul Brak II.",
+     "en": "On the Central Promenade use your Light Glass plate to see, zoomed close through your helm, deep into the dark hearts of Baldrik's two alien housings, and guide his hands contact by contact until both cores gleam in place like the day the starship was built. Then with your precise elven hands build a steel fan behind the copper radiator on the Brak II, turned by Julia's eleventh electric motor, and a big steel water tank joined to the coolant pump, until every joint stays dry."
     }
    ]
   },
@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_18",
-     "it": "Smonta il Volt e monta i due nuclei, stabilizzatore e logica, coi segni letti da Vera; prova con la pompa e dice quali ha montato.",
-     "en": "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With your master's hands and structural intuition fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads for you into the alien control unit housing, every contact clean and tight, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
+     "it": "Smonta il Volt e monta i due nuclei, coi segni letti da Vera e gli occhi di Aeryth; prova con la pompa e dice quali ha montato.",
+     "en": "On the Central Promenade, the primary power source shut and off, take the Volt, your portable alien power plant, apart into your pack. With master's hands and structural intuition, Aeryth's eyes guiding you, fit its stabilizer control unit into the stabilizer gimbal housing on the Brak II and the logic core whose signs Vera reads into the alien control unit housing, every contact clean, until the coolant pump runs smooth through this perfect assembly. Tell your team which two cores you set."
     }
    ]
   },
@@ -747,7 +747,7 @@
    "entro": "Entro l'Evening del 29 dicembre",
    "prossimo": true,
    "corto": "Nuclei montati, sbarre sul carro, cunei e telaio via, ventola e vasca grande",
-   "ora": "Nuclei montati, sbarre sul carro, cunei e telaio via, ventola e vasca grande. Al giro delle 18:35: quali nuclei funzionano, se il Brak II galleggia, se restano solo due celle. Se c'è tutto, alla Midnight la misura a gradini, volt e ampere a voce; se manca un pezzo, prima il pezzo",
+   "ora": "Nuclei montati, sbarre sul carro, cunei e telaio via, ventola e vasca grande. Aeryth usa la Light Glass, eccezione di Davide solo per questo caso (17:27). Al giro delle 18:35: quali nuclei funzionano, se il Brak II galleggia, se restano solo due celle. Se c'è tutto, alla Midnight la misura a gradini, volt e ampere a voce; se manca un pezzo, prima il pezzo",
    "finora": ""
   },
   {

@@ -17,11 +17,11 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Iris | Lollino posa i primi 18 mattoni nella cassa della cella; Iris finisce i morsetti e appende i nove anodi al telaio. |
 | Julia | Svuota il forno elettrico, dice quanti vasi sono buoni e cuoce la polvere di litio. |
 | Varrik | Monta le sbarre isolate e i fusibili sul Brak II, toglie cunei e telaio e prova che il carro galleggi e si muova. |
-| Aeryth | Ventola e vasca grande per raffreddare la fonte, sul Brak II, provate a fonte spenta. |
+| Aeryth | Con la Light Glass del suo elmo guarda dentro i due gusci bui e guida le mani di Baldrik; poi ventola e vasca grande sul Brak II. |
 | Drogath | Torna in terrazza, sciacqua il recipiente a pressione e avvia la seconda carica di bauxite. |
 | Nymeris | Fabbro continua le casse per Kacia e dice quante sono; Nymeris lava l'allumina e la mette ad asciugare. |
 | Gromm | Porta su l'ultimo litio, scambia alla Great Magma Furnace i mattoni crudi con gli 84 cotti e li riporta; Aron passa al magma power plant. |
-| Baldrik | Smonta il Volt e monta i due nuclei, stabilizzatore e logica, coi segni letti da Vera; prova con la pompa e dice quali ha montato. |
+| Baldrik | Smonta il Volt e monta i due nuclei, coi segni letti da Vera e gli occhi di Aeryth; prova con la pompa e dice quali ha montato. |
 | Durin | Prima acido per la criolite, dalla fluorite, sotto la cappa nuova. |
 
 ## Com'è andato l'ultimo turno
