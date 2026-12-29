@@ -123,8 +123,8 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Casse tutte uguali, col contenuto scritto sopra | Un nano con Fabbro, da scegliere | Legno duro, angoli e maniglie d'acciaio | ⬜ Da fare. Prima si chiede a Kacia se il legno buono basta |
-| Secondo carro, su misura per le casse | Un nano con Fabbro, da scegliere | Legno duro, acciaio, ruote a flangia | ⬜ Da fare dopo le casse, gemello del carro con la culla |
+| Casse tutte uguali, col contenuto scritto sopra | Un nano con Fabbro, da scegliere | Lamiera d'acciaio, dal ferro nativo | ⬜ Da fare, con l'acciaio che avanza dalla cassa della cella dell'alluminio |
+| Secondo carro, su misura per le casse | Un nano con Fabbro, da scegliere | Acciaio per telaio, ruote a flangia, assi e perni | ⬜ Da fare dopo le casse, gemello del carro con la culla |
 
 ## In pausa e in coda
 

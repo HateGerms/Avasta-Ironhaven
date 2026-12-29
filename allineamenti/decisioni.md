@@ -612,7 +612,9 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 **Davide, 29 dicembre 2026, 04:17-04:18 di Dublino**: «Mi sa che qua servono altri carri. E dei contenitori come casse da lasciare in magazzino con Kacia.» Claude propone, Davide: «Y».
 
-- **Prima sei casse**, tutte uguali, di legno con angoli d'acciaio e maniglie, col contenuto scritto sopra: bauxite, grafite, galena, rame, mattoni, vasi. Si caricano e si scaricano piene: il carro lascia la cassa a Kacia, ne prende una vuota e riparte.
+- **Prima sei casse**, tutte uguali, con le maniglie, col contenuto scritto sopra: bauxite, grafite, galena, rame, mattoni, vasi. Si caricano e si scaricano piene: il carro lascia la cassa a Kacia, ne prende una vuota e riparte.
 - **Poi un solo carro in più**, gemello del carro a ruote flangiate con culla, su misura per le casse. Altri per ora no: a tirare i carichi pesanti sono soprattutto Drogath e Gromm, e resterebbero fermi.
-- Fonte e lega vengono prima: questo va nei buchi, un paio di turni di un nano con Fabbro. Turno e persone li sceglie il gestore. Prima si verifica se il legno buono basta: il conto non c'è nelle [scorte](scorte.md). [Progetto](progetti.md#8-casse-e-secondo-carro).
+- Fonte e lega vengono prima: questo va nei buchi, un paio di turni di un nano con Fabbro. Turno e persone li sceglie il gestore. Prima si guarda se il ferro basta. [Progetto](progetti.md#8-casse-e-secondo-carro).
+- **Materiali: tutto in acciaio** (Davide, 04:22). Alla proposta di usare legno duro, o lamiera se il legno è poco, Davide risponde «Ok.» e poi «Il legno è poco..»: le casse si fanno tutte di lamiera d'acciaio, dal ferro nativo. D'acciaio anche il telaio del carro («Ok.»), come ruote a flangia, assi e perni. Non si usano rame, cuoio e acciaio da utensili.
+- **La cassa della cella dell'alluminio ha la precedenza sull'acciaio**: casse e carro si fanno con quello che avanza.
 - I [binari](#fonte-binari-e-gundren) restano in pausa.
