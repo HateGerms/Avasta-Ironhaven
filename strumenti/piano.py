@@ -247,10 +247,8 @@ def salva_nuovo(risolto, testi, sostituisci=False, radice=None, brevi=None):
     if uscita.exists() and not sostituisci:
         raise FileExistsError(f"{uscita} esiste già, con le sue spunte: un giro interrotto riparte da lì. Per rifarlo da capo: --sostituisci")
     if uscita.exists():  # rifarlo da capo riscriverebbe anche un turno già girato, e ne butterebbe le spunte
-        try:
-            girati = [d for d in json.loads(uscita.read_text(encoding="utf-8"))["destinazioni"] if (Path(radice or RADICE) / "letture" / f"{d}.json").is_file()]
-        except (ValueError, KeyError, TypeError):
-            girati = []
+        # i suoi turni si ricavano dal turno risolto, non dal file: anche un piano rovinato non si rifà sopra un turno girato
+        girati = [d for d in destinazioni(risolto) if (Path(radice or RADICE) / "letture" / f"{d}.json").is_file()]
         if girati:
             raise ValueError(f"{uscita}: {fase(max(girati))} è già girato, la sua lettura è salvata. Il piano non si rifà da capo: "
                              "ciò che deve ancora girare si corregge una casella alla volta, con piano.py correggi")

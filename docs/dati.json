@@ -1403,7 +1403,7 @@
    },
    {
     "voce": "Cartucce armor piercing pronte",
-    "quanto": "Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha una Gatling col caricatore da 40 carico, numero non scritto: se è la stessa di Drogath è da verificare. Niente totale, perché le dotazioni in comune non si sommano",
+    "quanto": "Nei Gear, come le dà ogni scheda: Drogath 40 da 14,50 mm in una borsa, più 25 nel caricatore della Gatling; Baldrik 36 da 14,50 mm in un caricatore; Aeryth 30 metalliche in sei lastrine da 5, più 15 di carta; Varrik 8 in un caricatore più 1 nel fucile; Durin 9 in un caricatore, in comune con Varrik; Nymeris 4. Gromm ha l'altra Gatling, col caricatore da 40 carico: quante cartucce non è scritto. Le Gatling sono due, una a testa (schede del 16 dicembre, inventario). Niente totale, perché le dotazioni in comune non si sommano",
     "fonte": "Gear, Midnight del 28",
     "per": "Difesa",
     "nuova": true
@@ -1578,7 +1578,7 @@
    }
   ],
   "carenze": {
-   "titolo": "Carenze dette da Kacia al Pre-dawn del 28",
+   "titolo": "Carenze dette da Kacia al Pre-dawn del 28 dicembre",
    "testo": "cuoio e pelli finite, vasi cotti col coperchio, legna stagionata, tendini, zolfo macinato e carbone."
   },
   "rese": [

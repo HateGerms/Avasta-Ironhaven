@@ -539,3 +539,15 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Carenze.** Dopo un Pre-dawn la riga delle carenze porta quella notte, altrimenti il giro non si chiude: così non resta indietro di un giorno.
 - **Quantità nei progetti.** Passano «lavorano in due» e «una capacità di 40 mattoni»; «salite a 18 mattoni» si ferma. Resta un aiuto a chi scrive: non capisce l'italiano.
 - **Lasciato com'è.** La fonte di una scorta dice fase e giorno: se scrive anche il mese il programma lo guarda, ma una voce ferma da un mese esatto senza il mese scritto risulterebbe aggiornata per un turno. La riga delle cartucce è copiata a mano dai Gear: può restare indietro se una scheda cambia; si potrebbe farla scrivere al programma dalle letture, in inglese com'è sulla scheda. I tre casi rinviati del quinto controllo restano rinviati.
+
+## Settimo controllo di ChatGPT: i casi limite
+
+**Davide, 29 dicembre 2026, 01:47-01:50 di Dublino.** Passa a Claude il nuovo controllo di ChatGPT sul commit `84cb1c6`: prove tutte verdi e problemi di prima corretti, ma dieci casi limite ancora aperti, riprodotti rompendo apposta una riga in una copia. Nei file veri non c'era nessuna perdita. Davide: «Ritocca», poi «Fai tutti i cambi adesso. Non serve aspettare il giro». Prima, all'01:28: «Apprezzo ma secondo me stiamo un po' esagerando». Claude ha rifatto le dieci prove sul commit `84cb1c6`: tutte vere, con gli stessi numeri.
+
+- **Decisioni per Davide.** Una voce rientrata di uno spazio passava il controllo e spariva dalla pagina, perché controllo e pagina leggevano in due modi. Ora leggono le stesse righe.
+- **Tabelle.** Un'intestazione ripetuta a metà non fa più perdere le righe dopo, nelle scorte e nei progetti. Una riga senza la barra davanti ferma la chiusura, anche nelle attese. Una colonna con un altro nome nei progetti o negli esiti del registro ferma la chiusura, e così il titolo di un progetto che non è «## N. Nome» e un personaggio con due righe negli esiti.
+- **Date.** «Pre-dawn del 1» non si confonde più con «Pre-dawn del 10». Le carenze portano giorno e mese della notte («Pre-dawn del 29 dicembre»). Un file o una scadenza col mese 13 o l'ora 11 danno un messaggio che dice il file, non un errore del programma.
+- **Piano.** Con un turno già girato il piano non si rifà da capo nemmeno se il file è rovinato: i suoi turni si ricavano dal turno risolto.
+- **Gatling.** Sono due, una a Gromm e una a Drogath (stato del 2 dicembre e [inventario](inventario.md), schede del 16): tolto il dubbio dalla riga delle cartucce. Quante ne ha Gromm nel caricatore non è scritto.
+- **Rete di sicurezza.** Se il programma inciampa in qualcosa che non conosce non scrive niente e lo dice in una riga, col punto in cui si è fermato.
+- **Regola per i prossimi controlli** (Davide: «stiamo un po' esagerando», «Serve?»): un caso riprodotto solo rompendo apposta un file si corregge se costa poco e non aggiunge lavoro al giro; il resto si elenca e si lascia.

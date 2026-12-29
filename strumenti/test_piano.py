@@ -629,6 +629,12 @@ class TestTurniGirati(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Pre-dawn è già girato, la sua lettura è salvata. Il piano non si rifà da capo"):
                 piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])
             self.assertEqual(f.read_bytes(), prima)
+            for rovinato in (prima[:300], json.dumps({**json.loads(prima), "destinazioni": ["2026-12-29_06"]}).encode()):  # troncato, o senza il turno girato
+                f.write_bytes(rovinato)
+                with self.assertRaisesRegex(ValueError, "Pre-dawn è già girato"):  # i turni del piano si ricavano dal turno risolto, non dal file
+                    piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])
+                self.assertEqual(f.read_bytes(), rovinato)
+            f.write_bytes(prima)
             (self.cartella / "letture" / "2026-12-29_02.json").unlink()                              # prima che giri, rifarlo da capo si può
             self.assertTrue(piano.terminale(["nuovo", "2026-12-28_22", self.file("testi.json", {"testi": self.testi, "in_breve": self.brevi}), "--sostituisci"])[0].endswith("2026-12-28_22.json"))
         finally:

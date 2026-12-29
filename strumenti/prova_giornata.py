@@ -212,7 +212,7 @@ def registra(turno, citati, richieste, chiudi=False):
         pagina_a_mano.write_text(re.sub(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]", nuova_scadenza, testo), encoding="utf-8")
     if turno.endswith("_02"):  # al Pre-dawn arriva il rapporto di Kacia: la riga delle carenze prende la notte nuova
         scorte = COPIA / "allineamenti" / "scorte.md"
-        testo, quante = re.subn(r"(\*\*Carenze dette da Kacia al Pre-dawn del )\d+(\*\*)", r"\g<1>" + str(g) + r"\g<2>", scorte.read_text(encoding="utf-8"))
+        testo, quante = re.subn(r"(?m)^(\*\*Carenze dette da Kacia al Pre-dawn del )[^*]*(\*\*)", r"\g<1>" + f"{g} {mese}" + r"\g<2>", scorte.read_text(encoding="utf-8"))
         assert quante == 1, scorte
         scorte.write_text(testo, encoding="utf-8")
     return assenti
@@ -387,7 +387,8 @@ def un_turno(turno, piena, con_prove, primo=False):
     if piena and turno.endswith("_02"):  # dopo un Pre-dawn le carenze di ieri non restano sulla pagina come se fossero di oggi
         scorte = COPIA / "allineamenti" / "scorte.md"
         buone = scorte.read_text(encoding="utf-8")
-        scorte.write_text(re.sub(r"(Carenze dette da Kacia al Pre-dawn del )\d+", r"\g<1>" + str((int(turno[8:10]) + 26) % 28 + 1), buone, count=1), encoding="utf-8")
+        ieri = datetime.strptime(turno, "%Y-%m-%d_%H") - timedelta(days=1)  # il titolo della notte prima, giorno e mese
+        scorte.write_text(re.sub(r"(?m)^(\*\*Carenze dette da Kacia al Pre-dawn del )[^*]*", r"\g<1>" + f"{ieri.day} {MESI[ieri.month - 1]}", buone, count=1), encoding="utf-8")
         rc, o = giro("strumenti/pagina.py")
         dico("dopo un Pre-dawn le carenze della notte prima fermano la chiusura", rc != 0 and "il rapporto di Kacia è arrivato adesso" in o and "stato.md non toccati" in o, o[-300:])
         scorte.write_text(buone, encoding="utf-8")
