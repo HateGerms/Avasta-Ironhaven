@@ -769,7 +769,7 @@
    "entro": "Entro il Morning del 29 dicembre",
    "prossimo": true,
    "corto": "Se il forno è freddo Lollino scarica e conta i 18 mattoni cotti, poi pressa con Arzazi",
-   "ora": "Se il forno è freddo Lollino scarica e conta i 18 mattoni cotti, poi pressa con Arzazi. Al giro delle 06:35: quanti ne sono usciti; nel forno vanno poi gli altri mattoni asciutti. I vasi ci hanno messo un turno intero a raffreddare da spenti",
+   "ora": "Se il forno è freddo Lollino scarica e conta i 18 mattoni cotti, poi pressa con Arzazi. Al giro delle 06:35: quanti ne sono usciti; gli altri mattoni asciutti vanno alla Great Magma Furnace, senza legna: si sceglie chi li porta e quando. I vasi ci hanno messo un turno intero a raffreddare da spenti",
    "finora": ""
   },
   {
@@ -1000,7 +1000,7 @@
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
      "corto": "Se il forno è freddo Lollino li scarica e li conta, poi ancora mattoni",
-     "testo": "Midnight del 28: la prima infornata cuoce nel forno dei vasi, Lollino la sorveglia; lui e Arzazi ne pressano altri tutto il turno. Morning del 29: se il forno è freddo Lollino li scarica e li conta, poi ancora mattoni. Si contano cotti"
+     "testo": "Midnight del 28: la prima infornata cuoce nel forno dei vasi, Lollino la sorveglia; lui e Arzazi ne pressano altri tutto il turno. Morning del 29: se il forno è freddo Lollino li scarica e li conta, poi ancora mattoni. Si contano cotti. Le prossime cotture alla Great Magma Furnace, col calore del vulcano e senza legna"
     },
     {
      "nome": "Mulino a sfere per la bauxite",

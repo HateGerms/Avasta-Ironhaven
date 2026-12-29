@@ -590,3 +590,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 ## Trasloco in montagna: prima la lega
 
 **Davide, 29 dicembre 2026, 04:03 di Dublino**, sul cartellino di Claude «Vuoi aprire adesso il trasloco come progetto vero?»: «No, prima la lega». Il trasloco resta senza turni suoi, come adesso, e se ne riparla quando la [lega alluminio-litio](progetti.md#7-lega-alluminio-litio) è finita. Che cosa serve è negli [obiettivi](obiettivi.md#preparazione-a-lungo-termine).
+
+## Mattoni alla Great Magma Furnace
+
+**Davide, 29 dicembre 2026, 04:06 di Dublino**: «No niente legna. Abbiamo la great magma furnace.» Poco prima, alle 04:05: «Si facevamo centinaia di mattoni alla volta. Sull altra fornace.» I mattoni si cuociono alla Great Magma Furnace, sul pendio est, e non si brucia legna. Lo aveva già detto il [17 dicembre](../storico/registri/07zzza-stato-17-dicembre-giorno.md).
+
+- Nell'ordine si scrive il calore del vulcano, 📝 "in the volcano heat of the Great Magma Furnace": il 19 dicembre, lì, Aron ha buttato legna nel focolare ([registro](../storico/registri/07zzzk-stato-19-dicembre-giorno.md)).
+- Quando cominciare e chi porta giù i mattoni asciutti lo sceglie il gestore. Il pendio est è fuori casa: Aron ci va da solo.
+- I 500 mattoni cotti del [13-14 novembre](../storico/registri/07a-registri-novembre-condensati.md) sono di prima della Great Magma Furnace, quindi con ogni probabilità dell'eastern brick kiln: quanti ne tenga la Great Magma Furnace è da verificare.
