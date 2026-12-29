@@ -26,7 +26,7 @@
    "On the upper forge terrace stay by Durin's steel pressure digester all shift with the gauge needle held steady under its lever weight, while beside you the electric motor of the ball mill grinds the lithium ore heaped there, load after load, into pale powder. At the end switch off the digester heater and leave its lid bolted shut to cool."
   ],
   "Nymeris": [
-   "On the upper forge terrace tell Fabbro to forge a long steel ladle, a crust breaker and ten steel ingot moulds for Durin's aluminium cell, his first job. Then open the electric ceramic kiln, pour Julia's roasted lithium from the fifteen clay jars into the lidded steel tubs, fill them with your dry white alumina and fire them in the kiln at its fiercest white heat, load after load all shift. Pour the fired alumina into a clean lidded steel tub and tell Fabbro how many jars you fired."
+   "On the upper forge terrace tell Fabbro to forge a long steel ladle, a crust breaker and ten steel ingot moulds for Durin's aluminium cell, his first job. Then open the electric ceramic kiln, pour Julia's roasted lithium from the fifteen clay jars into the lidded steel tubs, fill the jars with your dry alumina and fire them in the kiln at its fiercest white heat, load after load all shift. Pour the fired alumina into a clean lidded steel tub and tell Fabbro how many jars you fired."
   ],
   "Gromm": [
    "On the upper forge terrace load the Brak, your hovering cart, with Fabbro's eight steel crates and the lidded steel tubs of roasted lithium powder, and take the crates down to Kacia Binva's stores in Zone D, the tubs to the chemistry laboratory by the acid rack. Then go to the Great Magma Furnace and tell Aron to take the eighty four fire bricks out of the heat, load the sound ones on the Brak and bring them and Aron home to the upper forge terrace, telling Lollino how many are sound."
@@ -152,9 +152,9 @@
   ],
   "Nymeris": [
    [
-    1176820542,
-    487,
-    2703303541
+    1402878364,
+    485,
+    1460293749
    ]
   ],
   "Gromm": [
@@ -178,5 +178,17 @@
     1200926525
    ]
   ]
- }
+ },
+ "correzioni": [
+  {
+   "ora": "2026-12-29T18:38+00:00",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "«them» poteva voler dire le vasche: ora dice i vasi",
+   "prima": {
+    "Nymeris": "On the upper forge terrace tell Fabbro to forge a long steel ladle, a crust breaker and ten steel ingot moulds for Durin's aluminium cell, his first job. Then open the electric ceramic kiln, pour Julia's roasted lithium from the fifteen clay jars into the lidded steel tubs, fill them with your dry white alumina and fire them in the kiln at its fiercest white heat, load after load all shift. Pour the fired alumina into a clean lidded steel tub and tell Fabbro how many jars you fired."
+   }
+  }
+ ]
 }
