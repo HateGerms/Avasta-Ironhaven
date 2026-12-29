@@ -25,17 +25,16 @@ const voce = (k, v, destra = '') => `<div class="schedule"><div class="line"><h4
 let D;             // i dati del turno
 let vecchi = false; // si sta mostrando l'ultimo resoconto messo da parte, perché quello nuovo non si legge
 const fogli = {};  // i dettagli che si aprono toccando: chiave -> {sopra, titolo, corpo}
-const liste = {};  // ciò che copia il tastino di ogni lista: titolo -> blocchi di testo che non si spezzano
+const liste = {};  // ciò che copia il tastino di ogni categoria delle scorte: titolo -> blocchi di testo che non si spezzano
 const apre = (chiave, classe, dentro) => `<button type="button" class="${classe}" aria-haspopup="dialog" data-foglio="${chiave}">${dentro}</button>`;
 
-// --- il tastino che copia una lista, già scritta come la vuole Discord ---
+// --- il tastino che copia una categoria delle scorte, già scritta come la vuole Discord. Sta solo lì (Davide, 29 dicembre 2026) ---
 
 // Un messaggio di Discord tiene 2000 caratteri: una lista più lunga si divide, e il tastino copia una parte per volta.
-// Nelle scorte si copia quello che si vede: quantità, descrizione, a che serve e chi l'ha detto.
+// Si copia quello che si vede: quantità, descrizione, a che serve e chi l'ha detto.
 const DISCORD = 2000;
 const nudo = s => String(s ?? '').replace(/\*\*|`/g, '').replace(/[*_~|]/g, '\\$&');
 const punto = (k, v = '', nota = '') => `- ${nudo(k)}${v ? `: **${nudo(v)}**` : ''}${nota ? ` · *${nudo(nota)}*` : ''}`;
-const paragrafo = (k, v = '') => `- **${nudo(k)}**${v ? `: ${nudo(v)}` : ''}`;
 const conTitolo = (nome, righe) => {  // un gruppo resta intero, col suo titolo; si spezza solo se da solo riempie mezzo messaggio
   const tutte = righe.map((r, k) => k ? r : `**${nudo(nome)}**\n${r}`), unite = tutte.join('\n');
   return unite.length > DISCORD / 2 ? tutte : unite ? [unite] : [];
@@ -135,23 +134,16 @@ function progetto(p) {
     `${x.corto ? `<p>${sicuro(x.corto)}</p>` : ''}</li>`;
   const gruppi = [['adesso', 'In progress'], ['manca', 'To do'], ['fermo', 'Paused'], ['fatto', 'Done']].filter(([k]) => per(k).length).map(([k, nome]) =>
     `<div class="step-group ${k}"><h4 class="eyebrow">${nome} · ${per(k).length}</h4><ul>${per(k).map(passo).join('')}</ul></div>`).join('');
-  const copia = tasto(`${p.titolo} · ${fatti}/${N}`, [['adesso', 'In progress'], ['manca', 'To do'], ['fermo', 'Paused'], ['fatto', 'Done']].flatMap(([k, nome]) =>
-    conTitolo(nome, per(k).map(x => k === 'fatto' ? punto(x.nome) : paragrafo(x.nome, x.corto)))));
   return `<details class="project"><summary><div class="project-title"><h3>${ricco(p.titolo)}</h3><span aria-label="${fatti} steps done out of ${N}">${conto(fatti, N)}</span>${freccia}</div>` +
-    `${barra(['fatto', 'adesso', 'manca', 'fermo'].flatMap(k => per(k).map(() => k)))}<p>${ricco(sintesi)}</p></summary><div class="steps">${copia}${gruppi}</div></details>`;
-}
-
-function riassunto(p) {  // un progetto in corso, per chi lo legge su Discord: a che punto è, che cosa si fa, che cosa manca
-  const nomi = k => p.pezzi.filter(x => x.segno === k).map(x => nudo(x.nome)).join('; '), riga = (nome, k) => nomi(k) ? `\n- ${nome}: ${nomi(k)}` : '';
-  return `**${nudo(p.titolo)}** · ${p.pezzi.filter(x => x.segno === 'fatto').length}/${p.pezzi.length} steps done${riga('In progress', 'adesso')}${riga('To do', 'manca')}${riga('Paused', 'fermo')}`;
+    `${barra(['fatto', 'adesso', 'manca', 'fermo'].flatMap(k => per(k).map(() => k)))}<p>${ricco(sintesi)}</p></summary><div class="steps">${gruppi}</div></details>`;
 }
 
 function scala() {
   const di = tipo => D.scala.filter(p => p.tipo === tipo), attivi = di('attivo'), coda = tipo => D.coda.filter(x => x.tipo === tipo).map(x => [x.titolo, x.testo]);
-  const elenco = (nome, righe) => righe.length ? altro(nome, tasto(`Technology · ${nome}`, righe.map(([k, v]) => paragrafo(k, v))) + righe.map(([k, v]) => voce(k, v)).join(''), String(righe.length)) : '';
+  const elenco = (nome, righe) => righe.length ? altro(nome, righe.map(([k, v]) => voce(k, v)).join(''), String(righe.length)) : '';
   const chiave = '<div class="key"><span><i></i>Done</span><span class="adesso"><i></i>In progress</span><span class="manca"><i></i>To do</span></div>';
   return parte('scala', titolo('scala', 'Technology', tanti(attivi.length, 'active project', 'active projects')) + '<div class="panel">' +
-    (attivi.length ? altro('In progress', tasto('Technology · In progress', attivi.map(riassunto)) + chiave + attivi.map(progetto).join(''), String(attivi.length)) : '') + elenco('Next', coda('prossimo')) +
+    (attivi.length ? altro('In progress', chiave + attivi.map(progetto).join(''), String(attivi.length)) : '') + elenco('Next', coda('prossimo')) +
     elenco('Paused', [...di('fermo').map(p => [p.titolo, p.nota]), ...coda('fermo')]) + elenco('Done', di('finito').map(p => [p.titolo, p.obiettivo || p.nota])) + '</div>');
 }
 
@@ -176,7 +168,7 @@ function scorte() {
     (S.carenze ? `<article class="forecast"><span class="eyebrow">${sicuro(S.carenze.titolo)}</span><p>${ricco(S.carenze.testo)}</p></article>` : '') +
     (nuove.length ? altro('Updated in the last turn', copia('Updated in the last turn', nuove) + nuove.map(riga).join(''), String(nuove.length)) : '') + S.gruppi.map(gruppo).join('') +
     (S.finite.length ? altro('Used up', copia('Used up', S.finite) + S.finite.map(riga).join(''), String(S.finite.length)) : '') + '</div>' +
-    (rese.length ? `<div class="panel apart">${altro('What one turn yields', rese.map(g => altro(g.nome, tasto(`One turn yields · ${g.nome}`, g.voci.map(x => punto(x.lavoro, x.resa, x.fonte))) + g.voci.map(resa).join(''), String(g.voci.length))).join(''),
+    (rese.length ? `<div class="panel apart">${altro('What one turn yields', rese.map(g => altro(g.nome, g.voci.map(resa).join(''), String(g.voci.length))).join(''),
       String(somma(rese, g => g.voci.length)))}</div>` : ''));
 }
 
@@ -190,7 +182,7 @@ function macchine() {
     (perRatiba[x.ratiba] ? '' : `<div class="acts"><a class="inline-act" href="#ratiba">To report to Ratiba${freccia}</a></div>`) + '</article>';
   const riga = x => `<div class="schedule"><div class="line"><h4>${sicuro(x.nome)}</h4>${pillola(x.stato === 'assente' ? 'Not found' : x.dettaglio, male[x.stato])}</div>` +
     `${x.vista ? `<p class="quiet">Last named: ${sicuro(x.vista)}</p>` : ''}</div>`;
-  const elenco = (nome, voci) => altro(nome, tasto(`Machines · ${nome}`, voci.map(x => punto(x.nome, x.stato === 'assente' ? 'Not found' : x.dettaglio, x.vista && `last named ${x.vista}`))) + voci.map(riga).join(''), String(voci.length));
+  const elenco = (nome, voci) => altro(nome, voci.map(riga).join(''), String(voci.length));
   const gruppi = {};  // le categorie, nell'ordine in cui arrivano
   for (const x of M.voci) (gruppi[x.gruppo] ??= []).push(x);
   return parte('macchine', titolo('macchine', 'Machines', `${M.vive} of ${M.tutte} in good order`) +
