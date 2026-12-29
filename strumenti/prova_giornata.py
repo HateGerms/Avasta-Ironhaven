@@ -39,7 +39,8 @@ from check import ORDINE  # noqa: E402
 assert gear.RADICE == COPIA and piano.RADICE == COPIA, "la prova deve lavorare sulla copia"
 FASI = gear.FASI
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
-MEMORIA_DEL_SITO = {}  # ciò che la pagina vera tiene in localStorage: il Gear visto al turno prima
+# Ciò che la pagina vera tiene in localStorage: il Gear visto al turno prima, già dal primo turno simulato.
+MEMORIA_DEL_SITO = {n: {"a": None, "b": s["voci"]} for n, s in gear.carica(gear.ultima()).items() if n in ORDINE}
 esiti, fatti = [], []
 
 
