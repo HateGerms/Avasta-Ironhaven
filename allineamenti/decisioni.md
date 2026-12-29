@@ -624,7 +624,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 29 dicembre 2026, 04:23-04:35 di Dublino.** «Ok vuoi rivedere la scala tecnologica?» Claude la riscrive campo per campo e chiede se unirla e passare al giro i primi tre passi, da fare nei buchi. Davide: «Ok».
 
 - La scala in vigore è [tecnologia.md](tecnologia.md); quella del 12 dicembre resta come storia. Si corregge quando un campo sale di gradino, non a ogni turno.
-- **Approvati i primi tre passi**: strumento per correnti oltre 60 ampere, termocoppia, saldatura ad arco. Vanno nei buchi, dopo fonte e lega; turno e persone li sceglie il gestore. [Progetto](progetti.md#9-strumenti-e-saldatura).
+- **Approvati i primi tre passi**: strumento per correnti oltre 60 ampere, termocoppia, saldatura ad arco. Vanno nei buchi, dopo fonte e lega; turno e persone li sceglie il gestore. Dalle 04:48 lo strumento per correnti grandi non aspetta i buchi: serve a [misurare la fonte](#fonte-autonoma-e-potenza-misurata). [Progetto](progetti.md#9-strumenti-e-saldatura).
 - Vetro, valvole e calce restano proposte: il vetro se ne riparla a lega finita, e per il calcare la missione la decide Davide.
 - Lo sviluppo tecnico (macchine, carri, invenzioni) resta separato dallo studio dei materiali (04:23: «No tieni lo studio dei materiali separato.»).
 
@@ -647,3 +647,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 ## Canne rigate in magazzino
 
 **Davide, 29 dicembre 2026, 04:46 di Dublino**: «Le canne rigate niente per il momento. Che vadano in magazzino. (Nella upper terrace)» Le due canne da 14,50 mm sono già lì dal [Pre-dawn del 29](../registri/2026-12-29_02.md), oliate e avvolte sulla rastrelliera accanto al mechanical rifling bench: non serve un ordine. Non si montano e non si usano finché Davide non lo dice.
+
+## Fonte autonoma e potenza misurata
+
+**Davide, 29 dicembre 2026, 04:48 di Dublino**: «La fonte deve essere autonoma. Senza far affidamento sull uso esterno del volt. E bisogna capire quanto sia potente. È una centrale elettrica aliena. Perdio.»
+
+- **Autonoma**: la fonte fa girare da sola la pompa del raffreddamento. Oggi la pompa va sul Volt. Riuscito vuol dire: la fonte parte e resta accesa col Volt staccato.
+- **Quanto è potente**: volt e ampere detti a voce con un carico vero, e quanto regge accesa. Lo strumento di Aeryth arriva a 60 ampere, quindi quello per correnti grandi passa avanti.
+- Primo passo, scelto da Claude gestore: al Morning del 29 cambia l'ultima frase di Baldrik, che dice a Varrik che cosa serve alla fonte per far girare la pompa. La prova col motore resta uguale.
+- L'apertura della fonte resta [col sì di Davide](#apertura-della-fonte-per-prudenza).

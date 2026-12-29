@@ -37,7 +37,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 ## 2. Fonte primaria del Brak II
 
-**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte che muove un carico vero (Davide, 27 dicembre: «voglio una cosa funzionante»). L'apertura della fonte resta col sì di Davide, per prudenza.
+**Obiettivo** · Prima accensione controllata della fonte aliena, con raffreddamento funzionante e arresto provato: **raggiunto alla Midnight del 28**. Ora una fonte **autonoma**, che fa girare da sola la sua pompa senza il Volt, e di cui si sa **quanto è potente** ([Davide, 29 dicembre](decisioni.md#fonte-autonoma-e-potenza-misurata)). L'apertura della fonte resta col sì di Davide, per prudenza.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
@@ -52,7 +52,9 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Strumento ad ago per le prove | Aeryth | Nastro di nichel-cromo per lo shunt, galvanometro del quadro per la scala | ✅ Noon del 28: 📜 "heavy-current moving-needle ammeter … calibrated up to 60 amperes", sulla scheda di Aeryth, tarato contro lo strumento del quadro principale |
 | Scudo d'acciaio e ceramica | Baldrik | — | ✅ In piedi davanti al Brak II sulla Central Promenade dal Morning del 28 |
 | Prima accensione | Baldrik, Aeryth al quadro e al comando a distanza, Varrik alle lampade di prova | Montaggio riuscito; Davide avvisato al giro delle 14:35 e alle 18:52 del 28 | ✅ **Midnight del 28**: due avvii e due arresti di fila da dietro lo scudo, pompa sul Volt, le quattro lampade accese dalla sola fonte e spente dal pulsante d'arresto. 📜 "All four caged electric lamps burn bright and steady from the primary power source alone!" Radiatore tiepido, giunti asciutti. Ampere non detti come numero |
-| Motore a vuoto | Baldrik guida, Aeryth avvia e legge lo strumento, Varrik collega il motore | Undicesimo motore di Julia, finito e provato all'Evening del 27: dal Pre-dawn del 29 è sulle lastre accanto al Brak II, con puleggia a gradini, interruttore e fusibile | 🔄 **Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. Poi Baldrik dice a Varrik che cosa manca alla fonte per muovere la terrazza: ciò che nomina si ordina con le sue parole |
+| Motore a vuoto | Baldrik guida, Aeryth avvia e legge lo strumento, Varrik collega il motore | Undicesimo motore di Julia, finito e provato all'Evening del 27: dal Pre-dawn del 29 è sulle lastre accanto al Brak II, con puleggia a gradini, interruttore e fusibile | 🔄 **Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. La pompa gira ancora col Volt. Poi Baldrik dice a Varrik che cosa serve alla fonte per far girare da sola la pompa: ciò che nomina si ordina con le sue parole |
+| Pompa mossa dalla fonte | Baldrik, Varrik e Aeryth | Ciò che Baldrik dice al Morning | ⬜ Da fare. Prova: la fonte parte e resta accesa col Volt staccato |
+| Potenza misurata | Aeryth, con Varrik ai carichi | [Strumento per correnti grandi](#9-strumenti-e-saldatura), carichi veri | ⬜ Da fare. Prova: volt e ampere detti a voce con un carico grosso, e quanto regge accesa |
 | Uso della fonte | Da decidere con Davide | Ciò che Baldrik dice mancare | ⬜ Rete della terrazza oppure cella dell'alluminio: domanda aperta a Davide. La fonte resta chiusa: aprirla solo col suo sì |
 
 ## 3. Binari della miniera
@@ -132,7 +134,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Strumento ad ago per correnti grandi | Aeryth, che ha fatto quello da 60 ampere; proposta, sceglie il gestore | Barra di rame o nastro di nichel-cromo più grosso per lo shunt, morsetti di rame, scala segnata contro lo strumento che c'è | ⬜ Da fare, dopo la prova della fonte col motore. Prova: l'ago dà un numero, detto a voce, con un carico grosso |
+| Strumento ad ago per correnti grandi | Aeryth, che ha fatto quello da 60 ampere; proposta, sceglie il gestore | Barra di rame o nastro di nichel-cromo più grosso per lo shunt, morsetti di rame, scala segnata contro lo strumento che c'è | ⬜ Da fare, dopo la prova della fonte col motore; **non aspetta i buchi**, serve a misurare la fonte. Prova: l'ago dà un numero, detto a voce, con un carico grosso |
 | Termocoppia per forni e cella | Iris; proposta, sceglie il gestore | Filo di nichel-cromo, filo di nichel dal minerale, tubetto di ceramica, galvanometro | ⬜ Da fare. Prova: l'ago sale e scende col calore del forno, e la scala è segnata |
 | Saldatura ad arco | Varrik o Baldrik; proposta, sceglie il gestore | Corrente e reostati delle forge elettriche, elettrodi di grafite, pinza isolata, bacchetta d'acciaio, maschera scura | ⬜ Da fare; se è pronta prima, serve alla cassa della cella, alle casse e al carro. Prova: due lamiere unite che tengono l'acqua |
 
