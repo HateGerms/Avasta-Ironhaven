@@ -1,0 +1,260 @@
+{
+ "turno": "2026-12-29_22",
+ "destinazioni": [
+  "2026-12-30_02",
+  "2026-12-30_06"
+ ],
+ "testi": {
+  "Vera": [
+   "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed. Speaking the alien tongue fluently, show him the Thirty Six Sided Cube, which holds the aliens' knowledge, face by face, wait for his answer at each and give him fresh salted water, telling Gromm aloud all he does. Then put the Thirty Six Sided Cube back in your pack, take back your Ray Gun, go to your own sleeping place and sleep until dawn.",
+   "In Zone D tell Kacia Binva to test the hibiscus stems in the soaking tubs, if the fiber slips off to strip, rinse and hang it, otherwise to weigh them down again, her first job. Then in the chemistry laboratory stir Nyx's grey lithium crust into hot clean water, strain it through double bast cloth, and stir in potash leached from the white wood ash of the hearth until white lithium salt settles. Wash it, dry it on sheet lead and tell Kacia how many jars it fills."
+  ],
+  "Nyx": [
+   "In the chemistry laboratory, your custom respirator mask on, stir the white roasted lithium powder from the lidded steel tubs into the strong sulfuric acid of your three kaolin jars in the shallow lead lined pan, and bake it slowly on the wired hotplate under Durin's running steel hood, load after load all shift, until every load is one dry grey crust and your directional sense of smell finds no more acid in it. Heap the crust in a clean lidded clay jar beside the stone acid rack.",
+   "With your directional sense of smell check that no crust still smells of acid, and tell Vera Corvino aloud how many jars of grey lithium crust you baked. Then walk to your own sleeping place and sleep until noon."
+  ],
+  "Iris": [
+   "Before you sleep, cover your nine graphite anodes and the open aluminium cell on the upper forge terrace with clean bast cloth so no dust settles on the bricks and the bus bars. Then go to your own sleeping place and sleep until dawn.",
+   "On the upper forge terrace tell Lollino to finish the walls of the aluminium cell with the eighty fired bricks Gromm brought, and Arzazi to mix the fire clay mortar and hand him every brick, their first jobs. Then build a thermocouple for the cell and the kiln, a nickel chromium wire and an iron wire fused at one tip inside a thin fired clay tube, wired to a moving needle galvanometer, and mark its scale in the electric ceramic kiln, until the needle climbs and falls with the heat."
+  ],
+  "Julia": [
+   "Before you sleep, wrap your great ring ammeter in soft cloth and set it on the L.U.N.A. console with its twenty seven relays, beside the main switchboard on the upper forge terrace, for Aeryth to mark its scales. Then go to your own sleeping place and sleep until dawn.",
+   "At your workbench on the upper forge terrace build a second, far bigger bank for your water cooled test load, twenty four broad steel strips cut from the sheet steel, each on its own ceramic insulator with its own heavy copper blade switch, in a long steel trough with room for a deep flow of water. Prove every strip and switch one by one with a lamp on the branch circuit, then leave every switch open. At the end tell Aeryth aloud how many strips stand ready."
+  ],
+  "Varrik": [
+   "Before you sleep, pick the richest green malachite and native copper heaped beside the big arc furnace on the upper forge terrace and stack it at its mouth, ready to melt. Then go to your own sleeping place and sleep until dawn.",
+   "At the big arc furnace on the upper forge terrace melt the malachite and native copper stacked there and cast it into new main output bus bars, three times as thick as those on the Brak II. Forge them true, clad them in muscovite mica and fired clay insulators and carry them down to the Central Promenade. There, the primary power source switched off, bolt them with Baldrik from the power routing component through the fuse block to the output terminals, until a lamp burns through each bar."
+  ],
+  "Aeryth": [
+   "Before you sleep, with your elven night vision go to the gatehouse and give Doghdba and Zippy fresh water, food and clean litter. Then go to your own sleeping place and sleep until dawn.",
+   "At the main switchboard on the upper forge terrace mark the scales of Julia's great ring ammeter. Lead current through its hundred turns of insulated copper wire with your ammeter of 600 amperes beside it, and ink every mark of the first needle at a hundred times that reading, the second needle at ten times the first and the third at ten times the second, until all marks agree. Call the highest mark aloud to Julia, then put the great ring ammeter in your own pack."
+  ],
+  "Drogath": [
+   "Before you sleep, go down to Zone D, eat a great hot meal of the salted giant boar meat by the hearth and rest your tired arms and shoulders in its warmth. Then go to your own sleeping place and sleep until dawn.",
+   "On the upper forge terrace tell Fabbro to forge four flanged steel wheels and two axles for the second crate cart, his first job. Then with your great troll strength unbolt the cold lid of Durin's steel pressure digester and lift and pour for Nymeris as she shows you. Then load the ball mill with broken bauxite and its steel grinding balls and grind charge after charge, as many as you can, heaping the fine powder dry beside the digester."
+  ],
+  "Nymeris": [
+   "In Zone D ask Kacia Binva to tell you aloud how many thin hides are finished into supple leather, how many jars of strong lye and strong acid, how many copper ingots, tool steel bars, clean bandages and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn.",
+   "On the upper forge terrace, in a lye protective set, lead Drogath in opening Durin's steel pressure digester, cold and its gauge at zero, and pour the second charge through your double cloth filter. Wash the red mud with hot clean water and keep it aside, stir the clear liquor in the cooling tub until the white alumina settles out, then wash it and spread it on the sheet steel trays to dry. Pour the clear liquor back into its lidded steel tub."
+  ],
+  "Gromm": [
+   "Go with Vera Corvino to the strong room by Gate 2, unbolt its door for her and with your great troll strength stand alert in the doorway while she sits inside with Drone163, holding her Ray Gun for her, your eyes on him, ready to say Home and lead her out. When she comes out give her back her Ray Gun and bolt the door from outside. Then go to your own sleeping place and sleep until dawn.",
+   "In Zone D tell Aron to go up to the upper forge terrace and service the cooling beds, the geared capstan winch and the lathe bed boring machine, his first job, and to tell Kacia Binva aloud at the end which he serviced. Then with the Brak, your hovering cart, go through the secondary tubes to the old ore workings and bring home the last load of green malachite and the three loads of black baked graphite, heaped dry beside the big arc furnace, as many loads as you can."
+  ],
+  "Baldrik": [
+   "Before you sleep, in Zone D polish and study your three small cylindrical motor regulator units and your dense cylindrical motor component, naming aloud with your structural intuition what each part does, and record what you learn in your Alien Machine Handbook, then put them back in your own pack. Then go to your own sleeping place and sleep until dawn.",
+   "On the Central Promenade, the primary power source switched off and closed all shift, unbolt the thin main output bus bars of your alien power plant on the Brak II and clean and widen every seat for thicker ones, then double the inner joints with your micro YBCO mesh. When Varrik brings the thick bars down, bolt them home with him, one active and one auxiliary cell in place. At the end tell Varrik aloud with your structural intuition how great a load the plant can now carry."
+  ],
+  "Durin": [
+   "Before you sleep, in the chemistry laboratory rake the white cryolite thin across the sheet lead beside your warm steel hood so it dries through, and lay clean cloth over it. Then go to your own sleeping place and sleep until dawn.",
+   "With your heavy tungsten alloyed steel dwarven mining pick go down the secondary tubes to the muscovite pegmatite intrusion where the fluorite lies and dig a full sack of the cleanest purple fluorite, guided by your natural sense of direction. Carry it home to the chemistry laboratory, crush it and grind it to fine powder in a covered basket, as much as you can, and set it beside the stone acid rack for your next cryolite."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Second visit to Drone163, with Gromm as escort: shows him the Cube face by face, then sleeps.",
+   "Kacia tests the hibiscus fiber; Vera turns Nyx's lithium crust into white lithium salt."
+  ],
+  "Nyx": [
+   "Bakes the roasted lithium with the strong sulfuric acid into dry crust, all shift.",
+   "Says how many jars of lithium crust are ready, then sleeps until noon."
+  ],
+  "Iris": [
+   "Covers the anodes and the open cell against dust, then sleeps.",
+   "Lollino and Arzazi finish the cell walls; Iris builds the thermocouple."
+  ],
+  "Julia": [
+   "Leaves the ring ammeter on the L.U.N.A. console for Aeryth, then sleeps.",
+   "Builds a second, far bigger test load: twenty-four steel strips with their switches."
+  ],
+  "Varrik": [
+   "Stacks the best malachite and native copper ready to melt, then sleeps.",
+   "Casts new main output busbars, three times as thick, and bolts them on with Baldrik."
+  ],
+  "Aeryth": [
+   "Feeds Doghdba and Zippy, then sleeps.",
+   "Marks the three scales of the ring ammeter, with the source off."
+  ],
+  "Drogath": [
+   "A big hot meal and rest by the hearth, then sleeps.",
+   "Fabbro starts the wheels of the second cart; Drogath opens the pressure vessel and grinds bauxite."
+  ],
+  "Nymeris": [
+   "Hears Kacia's stock report, sends her to bed and sleeps.",
+   "Filters the second charge and dries the new alumina."
+  ],
+  "Gromm": [
+   "Escorts Vera to Drone163, then sleeps.",
+   "Sends Aron to three machines, then brings home the last malachite and the graphite."
+  ],
+  "Baldrik": [
+   "Studies two groups of alien components, then sleeps.",
+   "Takes off the thin main busbars, strengthens the inner joints and fits the thick ones with Varrik."
+  ],
+  "Durin": [
+   "Spreads the cryolite to dry by the warm hood, then sleeps.",
+   "Digs fluorite and grinds it for the next cryolite."
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    3401448363,
+    471,
+    3108356852
+   ],
+   [
+    678477532,
+    467,
+    1172866093
+   ]
+  ],
+  "Nyx": [
+   [
+    4060742867,
+    485,
+    1322435542
+   ],
+   [
+    1952996355,
+    212,
+    1971989494
+   ]
+  ],
+  "Iris": [
+   [
+    26426400,
+    234,
+    2941995661
+   ],
+   [
+    169025678,
+    486,
+    3005230299
+   ]
+  ],
+  "Julia": [
+   [
+    2056952279,
+    269,
+    1974951674
+   ],
+   [
+    1814244274,
+    462,
+    2913732741
+   ]
+  ],
+  "Varrik": [
+   [
+    1419592075,
+    228,
+    402814314
+   ],
+   [
+    1322590844,
+    493,
+    659188687
+   ]
+  ],
+  "Aeryth": [
+   [
+    2869255087,
+    186,
+    1964328744
+   ],
+   [
+    3126764716,
+    468,
+    4119244317
+   ]
+  ],
+  "Drogath": [
+   [
+    1218966393,
+    212,
+    2718527220
+   ],
+   [
+    50469799,
+    441,
+    1656828502
+   ]
+  ],
+  "Nymeris": [
+   [
+    385628497,
+    330,
+    3590336332
+   ],
+   [
+    3345700687,
+    447,
+    2688129418
+   ]
+  ],
+  "Gromm": [
+   [
+    3962082784,
+    390,
+    102696465
+   ],
+   [
+    3349738668,
+    472,
+    4248774043
+   ]
+  ],
+  "Baldrik": [
+   [
+    3382523132,
+    356,
+    1172604845
+   ],
+   [
+    273365932,
+    479,
+    2279430751
+   ]
+  ],
+  "Durin": [
+   [
+    1067137722,
+    231,
+    270528263
+   ],
+   [
+    2442576885,
+    426,
+    3894982286
+   ]
+  ]
+ }
+}
