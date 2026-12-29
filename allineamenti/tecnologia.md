@@ -43,7 +43,7 @@ Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o 
 
 ## Prossimi gradini
 
-**Proposte di Claude, non ancora approvate da Davide.** Fonte e lega vengono prima ([decisione](decisioni.md#trasloco-in-montagna-prima-la-lega)): i primi tre passi servono proprio a loro, gli altri aspettano che la lega sia finita.
+**I primi tre sono approvati** ([Davide, 29 dicembre](decisioni.md#scala-tecnologica-e-primi-tre-passi)): vanno nei buchi, servono a fonte e lega, e il loro stato è nel [progetto](progetti.md#9-strumenti-e-saldatura). **Gli altri sono proposte di Claude**, non ancora approvate, e aspettano che la lega sia finita.
 
 | Passo | A che cosa serve | Su che cosa poggia | Prova di riuscita |
 |---|---|---|---|
