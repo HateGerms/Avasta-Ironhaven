@@ -37,7 +37,7 @@ La catena segue la ricetta di Roger per le celle (📜 17 dicembre): "seated thr
 | 3. Uscita forte | Rocchetti interi di micro-YBCO | 📜 "carries current without loss": in parallelo ai cavi di rame, dopo il confronto qui sotto |
 | 4. Corrente ferma | "rectangular control-unit module" | 📜 una control unit "regulates power and signals": da provare sull'uscita forte, dove lo stabilizzatore del Volt non va messo |
 | 4. Corrente ferma | Capsule al tantalio | Sull'uscita, contro i salti come quello dell'ago all'avvio. Solo dopo i volt: un condensatore ha un limite di tensione |
-| 5. Riserva | Seconda cella attiva, cella del Volt, cella rettangolare e tre ausiliarie | Banco di riserva per pompa e punte di carico. Prima passano una alla volta dalla stazione, per sapere quanta carica hanno |
+| 5. Riserva | Una cella ausiliaria | Con quella attiva della pompa fa due, e [non di più](decisioni.md#due-batterie-aliene-nella-centrale-non-di-più): tutte le altre restano nello zaino di Baldrik |
 | 6. Acqua | "valve-actuator assembly" con "small cylindrical actuator motor" | Regola l'acqua della vasca grande, fatto in modo che da ferma resti **aperta** |
 
 **Fuori**: reti spezzate, perché sono rotte, e "environmental-control unit housing", che è un involucro per l'aria. I sotto-pannelli di sensori (📜 "monitor diagnostics") possono venire alla fine, come quadro della centrale.

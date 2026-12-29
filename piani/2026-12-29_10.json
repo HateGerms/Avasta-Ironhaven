@@ -32,7 +32,7 @@
    "At the Great Magma Furnace tell Aron to keep the eighty four fire bricks in its volcano heat all shift until they are fired through, his first job. Then with the Brak, your hovering cart, go home and down the secondary tubes to the muscovite pegmatite intrusion, load the Brak full with the lithium ore Drogath heaped at the foot of the vein and with your great troll strength bring it up the inclined skid way to the upper forge terrace, heaped beside the ball mill, as many loads as you can."
   ],
   "Baldrik": [
-   "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all but one alien power cell block and, the pump running on it, lay your bare living hand on the primary power source, shut and off, then on your power routing component, telling Aeryth what opens or adjusts at your touch. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them aloud what it is, how it makes power and how many times the Great Dynamo it can give."
+   "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component, telling Aeryth what your touch opens or adjusts. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them what it is, how it makes power and how many times the Great Dynamo it can give."
   ],
   "Durin": [
    "Carry Varrik's lead retort with its pipe and covered lead receiver and Nyx's basket of fluorite powder from the upper forge terrace down to the chemistry laboratory and set the retort on a steel stand over the wired hotplate under the fume cover. Then with your structural intuition build a steel hood lined with sheet lead around it, with a fan driven by Julia's thirteenth electric motor blowing every fume out through the wall into the draught of the fumarole, until it pulls strong."
@@ -174,7 +174,7 @@
    "Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath."
   ],
   "Baldrik": [
-   "Isola i giunti, lascia una sola cella aliena, posa il palmo nudo sulla fonte e sull'instradamento; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare."
+   "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo sulla fonte e sull'instradamento; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare."
   ],
   "Durin": [
    "Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite."
@@ -246,9 +246,9 @@
   ],
   "Baldrik": [
    [
-    166972254,
-    491,
-    1693953953
+    2936375714,
+    492,
+    2087502427
    ]
   ],
   "Durin": [
@@ -343,6 +343,16 @@
    "perche": "Davide, 29 dicembre 13:07: una sola batteria aliena, non di più",
    "prima": {
     "Baldrik": "On the Central Promenade wrap your power plant's mesh splices in mica and, its coolant pump running, lay your bare living hand on the primary power source, shut and off, then on your alien power routing component, telling Aeryth what opens or adjusts under your touch. Then behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. With your structural intuition tell them aloud what it is, how it makes power and how many times the Great Dynamo it can give."
+   }
+  },
+  {
+   "ora": "2026-12-29T13:08+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 13:08: una cella attiva e una ausiliaria, non di più",
+   "prima": {
+    "Baldrik": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all but one alien power cell block and, the pump running on it, lay your bare living hand on the primary power source, shut and off, then on your power routing component, telling Aeryth what opens or adjusts at your touch. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them aloud what it is, how it makes power and how many times the Great Dynamo it can give."
    }
   }
  ]

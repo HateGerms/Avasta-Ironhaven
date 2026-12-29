@@ -703,6 +703,13 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Al Noon del 29 il narratore l'ha fermato con cunei e telaio di basalto e legno: all'Evening Baldrik li toglie e prova che il carro si sollevi e si muova con tutto sopra.
 - Negli ordini, per il Brak II e la centrale, niente "fixed in place", "foundation" o "stationary": si scrive che i pezzi sono imbullonati sul carro e viaggiano con lui.
 
+## Due batterie aliene nella centrale, non di più
+
+**Davide, 29 dicembre 2026, 13:07-13:08 di Dublino**: «quando sarà il momento di usare le batterie aliene, una e una, non di più, ok? Non farti fregare dal narratore che te le fa mettere tutte.» Poi, alla domanda di Claude: «una attiva e una ausiliare.»
+
+- Nella centrale sul Brak II restano **una cella attiva e una ausiliaria**. Tutte le altre stanno nello zaino di Baldrik, compresa quella del Volt quando si smonta. Se il narratore ne chiede altre, no.
+- Al Noon del 29 Baldrik le aveva collegate tutte, perché il nostro ordine diceva "active and auxiliary alien power cells". Dall'Afternoon stacca quelle in più.
+
 ## Calla e Gundren liberi anche in terrazza
 
 **Davide, 29 dicembre 2026, 08:59-09:01 di Dublino**: «Sta arrivando Calla. […] può dormire in una delle stanze, sai che abbiamo le stanze comuni». E poi: «la terrazza non è chiusa a [Calla], può fare quello che vuole. Lo stesso per Gundren.»
