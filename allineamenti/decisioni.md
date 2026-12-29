@@ -670,3 +670,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Il Volt si smonta per lo stabilizzatore.** Davide, 04:55: «Molto probabilmente ci toccherà smontare il nrak e prenderlo da li», «Scusa. Il Volt.» Poi, alle 04:57, sul cartellino «Smontiamo il Volt per lo stabilizzatore, se le prove di oggi riescono?»: «Sì, smontiamolo». Vale con le condizioni del cartellino: dall'Evening del 29, quando la pompa gira senza il Volt; si perde la centrale da zaino per luce e attrezzi fuori casa. Fino ad allora il Volt resta intero. Claude gestore aggiunge: prima si leggono i volt della fonte e di una cella attiva, e se la fonte ne dà molti di più lo stabilizzatore non si collega.
 - Non ha parlato di aprire la fonte: l'apertura resta [col suo sì](#apertura-della-fonte-per-prudenza). Riprodurre i pezzi alieni, L.U.N.A. e l'androide restano sospesi.
 - **La lega scende dal Brak II.** «Pannelli» sono i montanti contati da Baldrik al [Noon del 28](../registri/2026-12-28_10.md). Il posto lo sceglie Claude gestore: upper forge terrace, accanto alle canne. Dal Noon del 29, in una riga dentro l'ordine di chi è già sulla promenade.
+
+## Leghe dopo quella della nave
+
+**Davide, 29 dicembre 2026, 05:14-05:15 di Dublino.** «Quindi abbiamo già le leghe più importanti?» Claude risponde che quelle di base ci sono e che ne mancano quattro, e propone, dopo la lega della nave, il bronzo e poi l'acciaio inossidabile. Davide: «K».
+
+- **Bronzo**, da rame e stagno, per cuscinetti e ingranaggi; poi **acciaio inossidabile**, da ferro, cromo e nichel, per i recipienti della chimica. Si comincia a [lega alluminio-litio](progetti.md#7-lega-alluminio-litio) finita: nessun ordine prima.
+- Prima del bronzo si verifica quanto stagno resta: l'inventario ne dà notizia fino al 16 dicembre, e parte può essere finita in fusibili e stagnature.
+- Acciaio al cobalto, per i magneti, e lega pesante di tungsteno, che vuole prima la polvere pura, sono solo l'ordine proposto per dopo. Calcare e gomma vogliono una missione fuori casa: la decide Davide.

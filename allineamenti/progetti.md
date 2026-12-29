@@ -145,6 +145,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 ## In pausa e in coda
 
+- **Bronzo, poi acciaio inossidabile** · a lega alluminio-litio finita, nessun ordine prima ([Davide, 29 dicembre](decisioni.md#leghe-dopo-quella-della-nave)). Prima del bronzo si verifica quanto stagno resta.
 - **Posta pneumatica** · in pausa dal 27 dicembre. Ruota e cassa del ventilatore di Aeryth pronte.
 - **Attrezzi di Aron** · mancano lesina e aghi d'acciaio, da fare quando c'è cuoio da cucire.
 - **Motori** · Julia monta il tredicesimo al Morning del 29, dopo la notte nella nicchia calda; l'undicesimo fa da carico alla fonte. Quanti sono e dove stanno è nelle [scorte](scorte.md).
