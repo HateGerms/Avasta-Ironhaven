@@ -12,6 +12,7 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 | Che cosa aspetta una decisione di Davide | [attese](../attese.md#in-attesa-di-davide), in cima | Il giro |
 | **I numeri**: quanto c'è di ogni cosa e quanto rende un turno | [scorte](../allineamenti/scorte.md), e solo lì | Il giro, con la fonte: chi l'ha detto e a che turno |
 | Com'è fatta Ironhaven: la mappa e l'inventario | [inventario](../allineamenti/inventario.md) | Riallineato ogni tanto, con la data in cima: è un riferimento, e i suoi numeri sono quelli di quel giorno. Quelli di adesso stanno nelle scorte |
+| A che gradino è ogni campo della tecnologia e che cosa conviene sviluppare dopo | [scala tecnologica](../allineamenti/tecnologia.md) | Si corregge quando un campo sale di gradino o Davide cambia le priorità, non a ogni turno |
 | Le macchine: nominate, in scadenza, non trovate | diario di Aron, da cui la [manutenzione](../allineamenti/manutenzione.md) | `manutenzione.py` |
 | Gli ordini e le loro righe in italiano | `piani/<turno>.json` | `piano.py` |
 | Posto, salute e Gear di ognuno | `letture/<turno>.json` | `gear.py` |
