@@ -268,7 +268,10 @@ TESTE_SCORTE = ["Voce", "Quanto", "Fonte", "Per cosa"]
 TESTE_RESE = ["Lavoro", "Resa", "Fonte"]
 
 
-TURNO_SENZA_MESE = re.compile(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del(?:l')? ?(\d{1,2})°?(?!\d)(?!\s+(?i:" + "|".join(MESI) + r")\b)")
+# Un turno nominato senza il mese: «Midnight del 28», «Pre-dawn dell'1», «Pre-dawn del 1°». Il segno del primo del mese
+# fa parte del giorno: dopo il numero non può restare né un'altra cifra né quel segno, altrimenti «1° gennaio» verrebbe
+# preso per un «1» senza mese e il mese gli finirebbe in mezzo.
+TURNO_SENZA_MESE = re.compile(r"(Pre-dawn|Morning|Noon|Afternoon|Evening|Midnight) del(?:l')? ?(\d{1,2})[°º]?(?![\d°º])(?!\s+(?i:" + "|".join(MESI) + r")\b)")
 
 
 def mese_del_turno(nome, giorno, t):
@@ -317,7 +320,7 @@ def scorte(t):
     dette da Kacia e le rese di un turno di lavoro. `nuova` segna le voci la cui fonte nomina il turno `t`
     («Vera a Kacia, Midnight del 28»): sono quelle aggiornate all'ultimo turno."""
     testo = fonti_col_mese(leggi("allineamenti/scorte.md"), t)  # il mese accanto a ogni turno nominato in una fonte
-    del_turno = re.compile(rf"\b{re.escape(fase(t))} del(?:l')? ?{int(t[8:10])}°?(?!\d)(?:\s+(?P<mese>{'|'.join(MESI)})\b)?", re.I)
+    del_turno = re.compile(rf"\b{re.escape(fase(t))} del(?:l')? ?{int(t[8:10])}[°º]?(?![\d°º])(?:\s+(?P<mese>{'|'.join(MESI)})\b)?", re.I)
     # la fonte nomina il turno con fase e giorno; se scrive anche il mese, dev'essere quello del turno
     nomina = lambda fonte: any((mm.group("mese") or MESI[int(t[5:7]) - 1]).lower() == MESI[int(t[5:7]) - 1] for mm in del_turno.finditer(fonte))
     senza = lambda x: pulito(x).strip("—- ")

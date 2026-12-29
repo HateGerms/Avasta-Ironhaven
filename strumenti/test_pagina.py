@@ -331,6 +331,9 @@ class Pagina(unittest.TestCase):
         self.assertEqual(intero(sw).group(0), intero((P.PAGINA / "pagina.js").read_text(encoding="utf-8")).group(0))  # pagina e programma di servizio giudicano un resoconto allo stesso modo
         self.assertEqual(json.loads(intero(sw).group(1).replace("'", '"')), P.ORDINE)  # e gli undici sono quelli del programma che scrive i dati
         self.assertIn("return intero(await r.clone().json())", sw)
+        self.assertIn("!t.arriva && t.id === d.turno.id", intero(sw).group(0))                                  # il turno dato per ultimo dev'essere fra i risolti…
+        scritto = json.loads((P.PAGINA / "dati.json").read_text(encoding="utf-8"))
+        self.assertIn(scritto["turno"]["id"], [t["id"] for t in scritto["turni"] if not t["arriva"]])             # …e nei dati veri c'è sempre
         js = (P.PAGINA / "pagina.js").read_text(encoding="utf-8")
         for pezzo in ("localStorage.setItem('atlas-dati'", "function ridisegna(nuovi)", "foglio.dataset.chiave", "riempi(nel)", "if (ridisegna(nuovi)) serba(nuovi)", "function mostra(dati)"):
             self.assertIn(pezzo, js)
@@ -570,6 +573,21 @@ class UnFattoUnPosto(unittest.TestCase):
         f.write_text(P.fonti_col_mese(self.SCORTE, "2026-12-29_02"), encoding="utf-8")
         self.assertEqual([x["voce"] for x in P.scorte("2027-01-28_22")["voci"] if x["nuova"]], [])
         self.assertEqual([x["voce"] for x in P.scorte("2026-12-28_22")["voci"] if x["nuova"]], ["Mattoni refrattari", "Canne da 14,50 mm"])
+
+    def test_il_primo_del_mese_col_suo_segno(self):
+        riga = "## Scorte\n\n| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n| Prova | 3 vasi | {} | Prova |\n"
+        fonte = lambda testo: P.celle(testo.split("\n")[4])[2]
+        for scritta, attesa in (("Vera, Pre-dawn del 1°", "Vera, Pre-dawn del 1° gennaio"), ("Vera, Pre-dawn del 1º", "Vera, Pre-dawn del 1º gennaio"),
+                                ("Vera, Pre-dawn dell'1", "Vera, Pre-dawn dell'1 gennaio"), ("Vera, Pre-dawn del 1", "Vera, Pre-dawn del 1 gennaio"),
+                                ("Vera, Pre-dawn del 1° dicembre", "Vera, Pre-dawn del 1° dicembre"),      # ha già il suo mese: non si tocca
+                                ("Vera, Pre-dawn del 1° gennaio", "Vera, Pre-dawn del 1° gennaio")):
+            una = P.fonti_col_mese(riga.format(scritta), "2027-01-01_02")
+            self.assertEqual(fonte(una), attesa)
+            self.assertEqual(P.fonti_col_mese(una, "2027-01-01_02"), una)                                # rifatto, non cambia più niente
+        (self.finta / "allineamenti" / "scorte.md").write_text(self.SCORTE.replace("Nymeris, Midnight del 28", "Nymeris, Pre-dawn del 1°").replace("Vera a Kacia, Pre-dawn del 29", "Vera a Kacia, Pre-dawn del 1° dicembre"), encoding="utf-8")
+        s = P.scorte("2027-01-01_02")
+        self.assertEqual([(x["voce"], x["fonte"]) for x in s["voci"] if x["nuova"]], [("Mattoni refrattari", "Nymeris, Pre-dawn del 1° gennaio")])  # quella del primo dicembre non è di oggi
+        self.assertEqual(s["voci"][1]["fonte"], "Vera a Kacia, Pre-dawn del 1° dicembre")
 
     def test_la_fonte_di_una_scorta_puo_dire_il_mese(self):
         f = self.finta / "allineamenti" / "scorte.md"

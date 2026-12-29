@@ -32,6 +32,7 @@ shutil.copytree(VERA, COPIA, ignore=shutil.ignore_patterns(".git", "__pycache__"
 sys.path.insert(0, str(COPIA / "strumenti"))
 import gear   # noqa: E402  (quelli della copia)
 import piano  # noqa: E402
+import pagina  # noqa: E402
 import manutenzione  # noqa: E402
 from check import ORDINE  # noqa: E402
 
@@ -394,15 +395,14 @@ def un_turno(turno, piena, con_prove, primo=False):
         scorte.write_text(buone, encoding="utf-8")
     # il giro scrive la fonte di una scorta con fase e giorno; il mese lo aggiunge il programma quando chiude
     scorte, quando_e = COPIA / "allineamenti" / "scorte.md", datetime.strptime(turno, "%Y-%m-%d_%H")
-    fonte = f"Prova del giro, {FASI[turno[-2:]]} del {quando_e.day}"
+    fonte = f"Prova del giro, {FASI[turno[-2:]]} del {quando_e.day}" + ("°" if quando_e.day == 1 else "")  # il primo del mese col suo segno
     testo, quante = re.subn(r"(?ms)(^## Scorte\n.*?^\|[-|: ]+\|\n\|[^|\n]*\|[^|\n]*\|)[^|\n]*(\|)", lambda m: f"{m.group(1)} {fonte} {m.group(2)}", scorte.read_text(encoding="utf-8"), count=1)
     assert quante == 1, scorte
     scorte.write_text(testo, encoding="utf-8")
     rc, o = giro("strumenti/pagina.py")
     col_mese, chiuse_le_scorte = f"{fonte} {MESI[quando_e.month - 1]}", scorte.read_text(encoding="utf-8")
     sulla_pagina = json.loads((COPIA / "docs" / "dati.json").read_text(encoding="utf-8"))["scorte"]
-    senza_mese = [v["fonte"] for v in sulla_pagina["voci"] + sulla_pagina["rese"]
-                  if re.search(r"(?:" + "|".join(FASI.values()) + r") del(?:l')? ?\d{1,2}(?!\d)(?! (?:" + "|".join(MESI) + r"))", v["fonte"])]
+    senza_mese = [v["fonte"] for v in sulla_pagina["voci"] + sulla_pagina["rese"] if pagina.TURNO_SENZA_MESE.search(v["fonte"])]  # con la stessa regola del programma
     dico(f"il mese nella fonte di una scorta lo scrive il programma, nel file e sulla pagina ({turno})",
          rc == 0 and f"| {col_mese} |" in chiuse_le_scorte and [(v["fonte"], v["nuova"]) for v in sulla_pagina["voci"] if v["fonte"].startswith("Prova del giro")] == [(col_mese, True)]
          and not senza_mese, senza_mese or o[-300:])

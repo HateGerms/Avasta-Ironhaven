@@ -3,15 +3,16 @@
 // Alla prima apertura si mettono subito da parte tutti i pezzi della pagina: basta averla aperta una volta.
 const DA_PARTE = 'atlas-oggi-2';
 const PEZZI = ['./', 'index.html', 'pagina.css', 'pagina.js', 'dati.json', 'manifest.webmanifest', 'icona-192.png', 'icona-512.png', 'icona-piena-512.png'];
-// Un resoconto intero: ha tutte le sue parti, le persone sono gli undici, e ogni turno risolto ha un esito per ciascuno
-// di loro e per nessun altro. Uno monco non prende il posto dell'ultimo buono. Queste righe stanno uguali, parola per
-// parola, in pagina.js e in sw.js, e gli undici sono quelli di strumenti/pagina.py: lo controlla test_pagina.py.
+// Un resoconto intero: ha tutte le sue parti, le persone sono gli undici, fra i turni risolti c'è quello che il
+// resoconto dà per ultimo, e ogni turno risolto ha un esito per ciascuno degli undici e per nessun altro. Uno monco
+// non prende il posto dell'ultimo buono. Queste righe stanno uguali, parola per parola, in pagina.js e in sw.js,
+// e gli undici sono quelli di strumenti/pagina.py: lo controlla test_pagina.py.
 const UNDICI = ['Vera', 'Nyx', 'Iris', 'Julia', 'Varrik', 'Aeryth', 'Drogath', 'Nymeris', 'Gromm', 'Baldrik', 'Durin'];
 const intero = d => {
   const liste = ['persone', 'turni', 'attese', 'tocca', 'scala', 'coda'], undici = nomi => nomi.length === UNDICI.length && UNDICI.every(n => nomi.includes(n));
   if (!(d && d.turno && d.turno.id && d.prossimo && d.prossimo.id && liste.every(k => Array.isArray(d[k])))) return false;
   if (!(d.macchine && Array.isArray(d.macchine.voci) && d.ratiba && Array.isArray(d.ratiba.messaggi))) return false;
-  return undici(d.persone.map(p => p && p.nome)) && d.turni.some(t => t && !t.arriva) &&
+  return undici(d.persone.map(p => p && p.nome)) && d.turni.some(t => t && !t.arriva && t.id === d.turno.id) &&
     d.turni.every(t => t && t.id && Array.isArray(t.esiti) && (t.arriva || undici(t.esiti.map(e => e && e.chi))));
 };
 const buoni = async r => { try { return intero(await r.clone().json()); } catch { return false; } };
