@@ -21,6 +21,7 @@ componenti non sono in ordine, non tocca niente e dice che cosa sistemare.
 """
 import csv
 from datetime import datetime, timedelta
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -34,7 +35,7 @@ import piano as spunte
 
 RADICE = Path(__file__).resolve().parents[1]
 PAGINA = Path(__file__).resolve().parents[1] / "docs"  # la pagina fissa: non segue RADICE nelle prove
-FORMA = 2  # il numero della forma di dati.json, uguale in pagina.js: cambia quando cambiano le chiavi, e una pagina rimasta aperta si ricarica da sola
+FORMA = 3  # il numero della forma di dati.json, uguale in pagina.js: cambia quando cambiano le chiavi
 DUBLINO = ZoneInfo("Europe/Dublin")
 TURNO = re.compile(r"\d{4}-\d\d-\d\d_\d\d")
 ORDINE = ["Vera", "Nyx", "Iris", "Julia", "Varrik", "Aeryth", "Drogath", "Nymeris", "Gromm", "Baldrik", "Durin"]
@@ -430,6 +431,11 @@ def macchine(d, casi):
     return dict(vive=sum(v["stato"] in ("viva", "domani") for v in voci), tutte=len(voci), voci=voci)
 
 
+def impronta():
+    """L'impronta del disegno. Sta nei dati: un'app rimasta aperta sul telefono vede che è cambiata e si ricarica da sola."""
+    return hashlib.sha256(b"".join((PAGINA / f).read_bytes() for f in ("index.html", "pagina.css", "pagina.js"))).hexdigest()[:12]
+
+
 def foglio(d):
     """Tutto ciò che la pagina mostra, in parole semplici: è il contenuto di docs/dati.json."""
     t = d["turno"]
@@ -456,7 +462,7 @@ def foglio(d):
     scala = [dict(titolo=pulito(p["titolo"]), tipo=p["tipo"], obiettivo=pulito(p["obiettivo"]), nota=pulito(p["pausa"] or p["nota"]),
                   pezzi=[passo(x, prossimo) for x in p["pezzi"]]) for p in d["progetti"]]
     return dict(
-        forma=FORMA, turno=dict(id=t, nome=fase(t)),
+        forma=FORMA, pagina=impronta(), turno=dict(id=t, nome=fase(t)),
         prossimo=dict(id=prossimo, nome=fase(prossimo), quando=quando(prossimo).isoformat(),
                       giro=(quando(t) + timedelta(hours=4, minutes=35)).isoformat()),
         persone=persone, turni=turni, attese=aspettative,

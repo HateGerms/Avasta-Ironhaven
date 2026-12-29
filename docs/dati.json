@@ -1,5 +1,6 @@
 {
- "forma": 2,
+ "forma": 3,
+ "pagina": "d4f39cf42a80",
  "turno": {
   "id": "2026-12-29_18",
   "nome": "Evening"
@@ -1369,6 +1370,14 @@
       "nuova": false
      },
      {
+      "voce": "Ground bauxite",
+      "quanto": "In process",
+      "dettagli": "The heap is in the second charge of the pressure vessel",
+      "fonte": "Drogath, Evening of Dec 29",
+      "per": "Alumina",
+      "nuova": true
+     },
+     {
       "voce": "Lithium ore",
       "quanto": "1 load, 2 batches",
       "dettagli": "One batch roasted, white powder in the lidded steel tubs next to the ball mill; a second one in the kiln; 1 load of broken ore next to the mill, the rest at the vein",
@@ -1411,6 +1420,14 @@
       "dettagli": "Lead vessel, sealed and marked, under the running hood at the laboratory",
       "fonte": "Durin, Evening of Dec 29",
       "per": "Cryolite",
+      "nuova": true
+     },
+     {
+      "voce": "Strong caustic soda",
+      "quanto": "5 jars in process",
+      "dettagli": "The 5 jars are in the second charge of the pressure vessel",
+      "fonte": "Drogath, Evening of Dec 29",
+      "per": "Alumina from bauxite",
       "nuova": true
      },
      {
@@ -1558,6 +1575,14 @@
       "fonte": "Kacia to Vera, Midnight of Dec 28",
       "per": "Food",
       "nuova": false
+     },
+     {
+      "voce": "Finished hides",
+      "quanto": "8 in process",
+      "dettagli": "8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is checking whether the thinnest is tanned",
+      "fonte": "Kacia to Vera, Evening of Dec 29",
+      "per": "Leather, protective gear",
+      "nuova": true
      },
      {
       "voce": "Sinew thread and cord",
@@ -2002,28 +2027,12 @@
   ],
   "finite": [
    {
-    "voce": "Ground bauxite",
-    "quanto": "0",
-    "dettagli": "The heap is in the second charge of the pressure vessel",
-    "fonte": "Drogath, Evening of Dec 29",
-    "per": "Alumina",
-    "nuova": true
-   },
-   {
     "voce": "Lead ingots",
     "quanto": "0",
     "dettagli": "All 10 went into the cryolite vessel",
     "fonte": "Varrik, Noon of Dec 29",
     "per": "More vessels, if needed",
     "nuova": false
-   },
-   {
-    "voce": "Strong caustic soda",
-    "quanto": "0",
-    "dettagli": "The 5 jars are in the second charge of the pressure vessel",
-    "fonte": "Drogath, Evening of Dec 29",
-    "per": "Alumina from bauxite",
-    "nuova": true
    },
    {
     "voce": "Raw saltpeter crust",
@@ -2040,14 +2049,6 @@
     "fonte": "Varrik to Gundren, Evening of Dec 28",
     "per": "Gundren's (Davide, Dec 28, 13:19); the magazine vault is empty",
     "nuova": false
-   },
-   {
-    "voce": "Finished hides",
-    "quanto": "0",
-    "dettagli": "8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is checking whether the thinnest is tanned",
-    "fonte": "Kacia to Vera, Evening of Dec 29",
-    "per": "Leather, protective gear",
-    "nuova": true
    }
   ],
   "carenze": {

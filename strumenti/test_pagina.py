@@ -377,7 +377,9 @@ class Pagina(unittest.TestCase):
         self.assertEqual(scritto["forma"], P.FORMA)
         self.assertIn("\nconst DISCORD = 2000;\n", js)                           # una lista più lunga di un messaggio si copia a parti
         self.assertIn("for (const x of [fogli, liste])", js)                     # coi dati nuovi il tastino non copia la lista di prima
-        self.assertIn("if (!nuovi && altraForma) return location.reload();", js)
+        self.assertEqual(scritto["pagina"], P.impronta())                        # cambiato il disegno, i dati si riscrivono: è così che l'app aperta se ne accorge
+        self.assertRegex(js, r"if \(disegnoNuovo\) \{[^}]*\n +await Promise\.allSettled\(\['pagina\.js', 'pagina\.css'\][^\n]*cache: 'reload'[^\n]*\n +return location\.reload\(\);")
+        self.assertIn("await fetch(e.request, {cache: 'no-cache'})", sw)
         radice = (P.PAGINA.parent / "sw.js").read_text(encoding="utf-8")         # il collegamento corto, che rimanda a docs/
         self.assertIn("register('../sw.js')", js)
         self.assertIn("c.add(new Request('./'", radice)

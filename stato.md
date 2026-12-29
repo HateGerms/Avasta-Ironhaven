@@ -82,7 +82,7 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 51 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 29: Copper ingots, Lithium ore, Strong sulfuric acid, Hydrofluoric acid, Alumina, Firebricks, Jars with lids, Matching steel crates, Electric motors, Graphite parts for the cell, Alien power plant, Ground bauxite, Strong caustic soda, Finished hides.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 51 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 29: Copper ingots, Ground bauxite, Lithium ore, Strong sulfuric acid, Hydrofluoric acid, Strong caustic soda, Alumina, Finished hides, Firebricks, Jars with lids, Matching steel crates, Electric motors, Graphite parts for the cell, Alien power plant.
 - Shortages, Pre-dawn of Dec 29: tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth.
 
 ## Macchine
