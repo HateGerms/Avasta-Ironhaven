@@ -5,7 +5,7 @@
  ],
  "testi": {
   "Vera": [
-   "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
+   "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then on the Central Promenade, before any start, use the Thirty Six Sided Cube, which holds the aliens' knowledge, and your Lexicon of the alien tongue to read Baldrik the signs on the primary power source and its parts, how it works, how it is tuned and what fills its two empty housings. Put both back in your pack and stay behind the blast shield."
   ],
   "Nyx": [
    "In Zone D feel the fourteen bundles of hibiscus stems soaking under their weights, and if the bast peels free strip it from every stem with your steel skinning knife, rinse it and hang it to dry for thread, all fourteen bundles, otherwise weight them down again and work the bark tannin by hand into the eight hides at the leather workshop, turning and scraping them all shift. At the end show Kacia Binva what you finished and leave it with her, kept whole for clothing and canvas."
@@ -40,9 +40,7 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [
-   1
-  ],
+  "Vera": [],
   "Nyx": [
    1
   ],
@@ -75,13 +73,7 @@
   ]
  },
  "verificati": {
-  "Vera": {
-   "1": [
-    1014301927,
-    425,
-    2108384238
-   ]
-  },
+  "Vera": {},
   "Nyx": {
    "1": [
     3768881338,
@@ -155,7 +147,7 @@
  },
  "in_breve": {
   "Vera": [
-   "Kacia apre a Calla se suona e aiuta Nyx; Vera manda le due celle della soda."
+   "Kacia apre a Calla e aiuta Nyx; Vera, col Cubo e il Lexicon, legge a Baldrik i segni della fonte e dei suoi pezzi prima dell'avvio."
   ],
   "Nyx": [
    "Guarda se la fibra d'ibisco si stacca e la pulisce tutta; se no lavora il tannino nelle pelli."
@@ -191,9 +183,9 @@
  "breve_di": {
   "Vera": [
    [
-    1014301927,
-    425,
-    2108384238
+    3731301402,
+    488,
+    4096987957
    ]
   ],
   "Nyx": [
@@ -269,9 +261,7 @@
  },
  "in_piu": {},
  "riletti_al": {
-  "Vera": {
-   "1": "2026-12-29_10"
-  },
+  "Vera": {},
   "Nyx": {
    "1": "2026-12-29_10"
   },
@@ -393,6 +383,16 @@
    "perche": "Davide, 29 dicembre 13:12: prima della misura Baldrik stima come funziona la centrale e quanto è potente",
    "prima": {
     "Baldrik": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component, telling Aeryth what your touch opens or adjusts. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them what it is, how it makes power and how many times the Great Dynamo it can give."
+   }
+  },
+  {
+   "ora": "2026-12-29T13:20+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 29 dicembre 13:19: Vera con Baldrik, col Lexicon e il Cubo",
+   "prima": {
+    "Vera": "In Zone D tell Kacia Binva to let the halfling Calla in if she rings at the gate and to help Nyx with the hibiscus stems, her first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift on strong brine as Julia taught you, boiling their lye down to strong caustic soda lye, as many jars as you can. At the end tell Kacia Binva aloud how many jars of strong lye stand full in the laboratory."
    }
   }
  ]
