@@ -2,7 +2,7 @@
 
 [Attese](../attese.md) · [Procedura](../strumenti/componenti.md) · [Catalogo](componenti.csv) · [Diario](componenti.jsonl)
 
-**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano. Il Volt lo esamina chi lo ha nel Gear: ora Baldrik, fra i suoi componenti.
+**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano. Il Volt è smontato dall'Evening del 29 dicembre: i pezzi rimasti sono di Baldrik, fra i suoi componenti.
 
 **Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «three small cylindrical motor-regulator units»; «dense cylindrical motor component»
 
@@ -53,7 +53,7 @@
 | smooth sealed cylindrical alien component | Baldrik | Altro | mai | — |
 | two active rectangular alien power-cell blocks | Baldrik | Energia | 2026-12-27_02 | lucidate coi terminali, fredde al tatto da scollegate, riposte nello zaino |
 | heavy cylindrical power-routing component packed with layered circuitry | Baldrik | Energia | 2026-12-28_02 | lucidato ed esaminato da Baldrik: involucro, geometria dei contatti e circuiti visibili, sigillo non forzato; annotato nell'Alien Machine Handbook |
-| VOLT portable alien power plant assembly (riveted steel pack frame mounted with sealed alien power-cell block, power-distribution control unit, stabilizer control unit, toggle switch, fuse holder, terminals, and filament lamp) | Baldrik | Volt | 2026-12-28_02 | lucidato da Varrik accanto a Baldrik, tre parti nominate a voce, consegnato a Baldrik che lo ripone nello zaino |
+| disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, power-distribution control unit, toggle switch, fuse holder, terminals, and filament lamp packed in pack) | Baldrik | Volt | 2026-12-28_02 | lucidato da Varrik accanto a Baldrik, tre parti nominate a voce, consegnato a Baldrik che lo ripone nello zaino |
 | cylindrical tantalum-jacketed capacitor capsules | Baldrik | Energia | 2026-12-29_02 | lucidati involucri e contatti sotto il Cavern Glow-Lamp 2; nominati a voce involucri metallici sigillati, tappi isolati e terminali, accumulo di energia ad alta densità; disegnati nell'Alien Machine Handbook e riposti nello zaino |
 | four small, heavy cylindrical motors | Baldrik | Motori | 2026-12-29_02 | lucidati; nominati a voce involucri sigillati, cuscinetti alle testate, alberi scanalati, collari di montaggio e codini a più capi di rame e maglia superconduttrice, per azionamenti compatti con alimentazione regolata a più capi; disegnati nell'Alien Machine Handbook e riposti nello zaino |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Gundren | Energia | mai | — |

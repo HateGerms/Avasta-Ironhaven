@@ -122,6 +122,8 @@ Dal Noon del 29 (Baldrik): l'involucro della control unit e lo stabilizer-gimbal
 
 **Il tocco non serve**: palmo nudo sulla fonte spenta e sull'instradamento, nessun effetto ([registro](../registri/2026-12-29_14.md)).
 
+**Montati all'Evening del 29** ([registro](../registri/2026-12-29_18.md)): stabilizer control unit nello stabilizer gimbal housing, rectangular control-unit module nel control unit housing. La pompa gira attraverso la centrale completa e il Brak II galleggia. Il Volt è in pezzi nello zaino di Baldrik. Prima misura alla Midnight.
+
 ## A che serve saperlo
 
 💡 Una cella dell'alluminio vuole circa 5 volt e moltissimi ampere. Se la fonte dà molti più volt serve un modo per abbassarli, per esempio un motore che muove una dinamo a bassa tensione: con la corrente continua un trasformatore non funziona. **I volt vanno letti prima di scegliere fra terrazza e cella dell'alluminio.**

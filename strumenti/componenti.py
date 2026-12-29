@@ -18,9 +18,8 @@ PER_SERA = {"Baldrik": 3, "Varrik": 1}  # due o tre per sera a Baldrik, senza el
 USCITI = ("Gundren",)  # componenti passati ad altri: restano nel catalogo ma fuori dalla rotazione
 TURNO = re.compile(r"^\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)$")
 # Nei blocchi passano solo lettere, numeri, spazi e . , ' ! ?: il trattino e le parentesi del Gear vanno tolti.
-# Il Volt si nomina sempre come dice la direttiva, coi suoi tre pezzi alieni.
-BLOCCO = {"volt": "the Volt, your portable alien power plant, with its sealed alien power cell block, "
-                  "power distribution control unit and stabilizer control unit"}
+# Dall'Evening del 29 dicembre il Volt è smontato: si nominano i pezzi alieni rimasti, senza il nome dell'insieme.
+BLOCCO = {"volt": "the sealed alien power cell block and the power distribution control unit from your old pack frame"}
 ID = re.compile(r"^[a-z0-9_]+$")
 
 
@@ -129,7 +128,7 @@ def vista(cat, eventi):
         "Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik "
         "capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da "
         "`python3 strumenti/componenti.py`: non modificarla a mano."
-        + (f" Il Volt lo esamina chi lo ha nel Gear: ora {del_volt}, fra i suoi componenti." if del_volt else ""),
+        + (f" Il Volt è smontato dall'Evening del 29 dicembre: i pezzi rimasti sono di {del_volt}, fra i suoi componenti." if del_volt else ""),
         "",
         "**Prossimo Pre-dawn** · " + " · ".join(
             f"{chi}: " + "; ".join(f"«{r['nome']}»" for r in prossimi(cat, eventi, chi)) for chi in con_pezzi),

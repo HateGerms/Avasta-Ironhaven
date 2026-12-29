@@ -93,7 +93,7 @@ class TestComponenti(unittest.TestCase):
             with self.subTest(id=r["id"]):
                 self.assertRegex(c.nel_blocco(r), r"^[A-Za-z0-9 .,'!?]+$")
         volt = next(r for r in cat if r["id"] == "volt")
-        self.assertTrue(c.nel_blocco(volt).startswith("the Volt, your portable alien power plant"))
+        self.assertTrue(c.nel_blocco(volt).startswith("the sealed alien power cell block"))
         self.assertEqual(c.nel_blocco({"id": "x", "nome": "one unpowered auxiliary power-cell block (shared with Gromm)"}),
                          "one unpowered auxiliary power cell block shared with Gromm")
 

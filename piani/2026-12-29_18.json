@@ -40,30 +40,118 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [],
-  "Nyx": [],
-  "Iris": [],
-  "Julia": [],
-  "Varrik": [],
-  "Aeryth": [],
-  "Drogath": [],
-  "Nymeris": [],
-  "Gromm": [],
-  "Baldrik": [],
-  "Durin": []
+  "Vera": [
+   1
+  ],
+  "Nyx": [
+   1
+  ],
+  "Iris": [
+   1
+  ],
+  "Julia": [
+   1
+  ],
+  "Varrik": [
+   1
+  ],
+  "Aeryth": [
+   1
+  ],
+  "Drogath": [
+   1
+  ],
+  "Nymeris": [
+   1
+  ],
+  "Gromm": [
+   1
+  ],
+  "Baldrik": [
+   1
+  ],
+  "Durin": [
+   1
+  ]
  },
  "verificati": {
-  "Vera": {},
-  "Nyx": {},
-  "Iris": {},
-  "Julia": {},
-  "Varrik": {},
-  "Aeryth": {},
-  "Drogath": {},
-  "Nymeris": {},
-  "Gromm": {},
-  "Baldrik": {},
-  "Durin": {}
+  "Vera": {
+   "1": [
+    3020398560,
+    458,
+    1104992481
+   ]
+  },
+  "Nyx": {
+   "1": [
+    2131976581,
+    471,
+    920255192
+   ]
+  },
+  "Iris": {
+   "1": [
+    1898093323,
+    481,
+    2999292930
+   ]
+  },
+  "Julia": {
+   "1": [
+    581481640,
+    478,
+    1728830835
+   ]
+  },
+  "Varrik": {
+   "1": [
+    2497264021,
+    474,
+    1229095976
+   ]
+  },
+  "Aeryth": {
+   "1": [
+    2730056110,
+    495,
+    3951530237
+   ]
+  },
+  "Drogath": {
+   "1": [
+    203832925,
+    340,
+    3542870602
+   ]
+  },
+  "Nymeris": {
+   "1": [
+    1402878364,
+    485,
+    1460293749
+   ]
+  },
+  "Gromm": {
+   "1": [
+    4050194941,
+    489,
+    2713844456
+   ]
+  },
+  "Baldrik": {
+   "1": [
+    1090396909,
+    475,
+    946691384
+   ]
+  },
+  "Durin": {
+   "1": [
+    3448365062,
+    492,
+    1200926525
+   ]
+  }
  },
  "in_breve": {
   "Vera": [
@@ -190,5 +278,42 @@
     "Nymeris": "On the upper forge terrace tell Fabbro to forge a long steel ladle, a crust breaker and ten steel ingot moulds for Durin's aluminium cell, his first job. Then open the electric ceramic kiln, pour Julia's roasted lithium from the fifteen clay jars into the lidded steel tubs, fill them with your dry white alumina and fire them in the kiln at its fiercest white heat, load after load all shift. Pour the fired alumina into a clean lidded steel tub and tell Fabbro how many jars you fired."
    }
   }
- ]
+ ],
+ "in_piu": {},
+ "riletti_al": {
+  "Vera": {
+   "1": "2026-12-29_18"
+  },
+  "Nyx": {
+   "1": "2026-12-29_18"
+  },
+  "Iris": {
+   "1": "2026-12-29_18"
+  },
+  "Julia": {
+   "1": "2026-12-29_18"
+  },
+  "Varrik": {
+   "1": "2026-12-29_18"
+  },
+  "Aeryth": {
+   "1": "2026-12-29_18"
+  },
+  "Drogath": {
+   "1": "2026-12-29_18"
+  },
+  "Nymeris": {
+   "1": "2026-12-29_18"
+  },
+  "Gromm": {
+   "1": "2026-12-29_18"
+  },
+  "Baldrik": {
+   "1": "2026-12-29_18"
+  },
+  "Durin": {
+   "1": "2026-12-29_18"
+  }
+ },
+ "aperti": []
 }

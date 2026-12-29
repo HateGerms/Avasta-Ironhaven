@@ -25,7 +25,7 @@ Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o 
 
 | Campo | Gradino | Che cosa c'è | Che cosa manca | Prossimo passo |
 |---|---|---|---|---|
-| Energia | 4 | Great power plant, magma power plant, linea e quadro principale, il Volt, stazione di ricarica; [fonte aliena](progetti.md#2-fonte-primaria-del-brak-ii) accesa alla Midnight del 28 | La potenza vera di centrali e fonte, mai misurata | Misurare la corrente |
+| Energia | 4 | Great power plant, magma power plant, linea e quadro principale, stazione di ricarica; [fonte aliena](progetti.md#2-fonte-primaria-del-brak-ii) accesa alla Midnight del 28 | La potenza vera di centrali e fonte, mai misurata | Misurare la corrente |
 | Metalli | 4 | Big arc furnace, forge elettriche, Great Magma Furnace, laminatoio, maglio, trafila, storta dello zinco; acciai al cromo, al nichel-cromo e al tungsteno, ottone | Alluminio e litio, acciaio inossidabile; carburi falliti il 9 dicembre per mancanza di polveri pure | [Lega alluminio-litio](progetti.md#7-lega-alluminio-litio) |
 | Officina | 4 | Tornio che filetta, fresatrice, alesatrice, trapano, cesoia, pressa, mola, perforatrice e banco di rigatura; micrometro, calibri, piani di riscontro | Saldatura, rettificatrice, cuscinetti a sfere: mai nominati nelle cronache | Saldatura ad arco |
 | Elettricità e misure | 4 | Motori, filo isolato e filo al nichel-cromo fatti in casa, strumenti ad ago, manometro, telefono a selettore, comando a distanza, allarmi | Un modo di misurare il calore: il Light Glass [non lo mostra più](decisioni.md#nerf-del-light-glass). Strumento per correnti oltre 60 ampere. Magneti permanenti | Strumento grande e termocoppia |
@@ -38,7 +38,7 @@ Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o 
 | Viveri | 2 | Cella fredda, Drying House, sale, pemmican | Affumicatoio, barattoli, colture e allevamento | Tenere le scorte |
 | Tessuti e cuoio | 3 | Filatoio a motore, telaio, conceria | Calce per il pelo; tela e cuoio finiscono spesso | Fibra d'ibisco e pelli in lavorazione |
 | Medicina | 4 | Penicillina, antisettico, bende, kit da campo | Siringhe, fiale e termometri, che vogliono il vetro | Prima il vetro |
-| Tecnologia aliena | fuori scala | Celle ricaricate, il Volt, la fonte accesa, i carri che galleggiano, il Frost | Rifare i pezzi: [sospeso](decisioni.md#progetti-tecnologici-e-ritmo-di-avasta) finché Davide non decide | Conoscere i [componenti](componenti.md) |
+| Tecnologia aliena | fuori scala | Celle ricaricate, la centrale coi nuclei montati, i carri che galleggiano, il Frost | Rifare i pezzi: [sospeso](decisioni.md#progetti-tecnologici-e-ritmo-di-avasta) finché Davide non decide | Conoscere i [componenti](componenti.md) |
 | Armi | 4 | Ray Gun, Gatling, fucili, canne da 14,50 mm rigate, linea delle munizioni | Le [munizioni](progetti.md#1-munizioni-armor-piercing) sono sospese per decisione di Davide | Nessuno, finché Davide non riapre |
 
 ## Prossimi gradini
