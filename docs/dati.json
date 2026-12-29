@@ -1330,6 +1330,38 @@
      "testo": "Da fare dopo le casse, gemello del carro con la culla"
     }
    ]
+  },
+  {
+   "titolo": "Strumenti e saldatura",
+   "tipo": "attivo",
+   "obiettivo": "Misurare la corrente e il calore, e saldare l'acciaio: i primi tre passi della scala tecnologica. Va nei buchi: fonte e lega vengono prima, e nessun lavoro della lega aspetta questi pezzi.",
+   "nota": "",
+   "pezzi": [
+    {
+     "nome": "Strumento ad ago per correnti grandi",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare, dopo la prova della fonte col motore",
+     "testo": "Da fare, dopo la prova della fonte col motore. Prova: l'ago dà un numero, detto a voce, con un carico grosso"
+    },
+    {
+     "nome": "Termocoppia per forni e cella",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare",
+     "testo": "Da fare. Prova: l'ago sale e scende col calore del forno, e la scala è segnata"
+    },
+    {
+     "nome": "Saldatura ad arco",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare",
+     "testo": "Da fare; se è pronta prima, serve alla cassa della cella, alle casse e al carro. Prova: due lamiere unite che tengono l'acqua"
+    }
+   ]
   }
  ],
  "coda": [

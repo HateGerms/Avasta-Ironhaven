@@ -618,3 +618,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Materiali: tutto in acciaio** (Davide, 04:22). Alla proposta di usare legno duro, o lamiera se il legno è poco, Davide risponde «Ok.» e poi «Il legno è poco..»: le casse si fanno tutte di lamiera d'acciaio, dal ferro nativo. D'acciaio anche il telaio del carro («Ok.»), come ruote a flangia, assi e perni. Non si usano rame, cuoio e acciaio da utensili.
 - **La cassa della cella dell'alluminio ha la precedenza sull'acciaio**: casse e carro si fanno con quello che avanza.
 - I [binari](#fonte-binari-e-gundren) restano in pausa.
+
+## Scala tecnologica e primi tre passi
+
+**Davide, 29 dicembre 2026, 04:23-04:35 di Dublino.** «Ok vuoi rivedere la scala tecnologica?» Claude la riscrive campo per campo e chiede se unirla e passare al giro i primi tre passi, da fare nei buchi. Davide: «Ok».
+
+- La scala in vigore è [tecnologia.md](tecnologia.md); quella del 12 dicembre resta come storia. Si corregge quando un campo sale di gradino, non a ogni turno.
+- **Approvati i primi tre passi**: strumento per correnti oltre 60 ampere, termocoppia, saldatura ad arco. Vanno nei buchi, dopo fonte e lega; turno e persone li sceglie il gestore. [Progetto](progetti.md#9-strumenti-e-saldatura).
+- Vetro, valvole e calce restano proposte: il vetro se ne riparla a lega finita, e per il calcare la missione la decide Davide.
+- Lo sviluppo tecnico (macchine, carri, invenzioni) resta separato dallo studio dei materiali (04:23: «No tieni lo studio dei materiali separato.»).
