@@ -85,7 +85,7 @@ In pausa e in coda: Posta pneumatica, Attrezzi di Aron, Motori, Vasca dello zinc
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 44 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Pre-dawn del 29: Acido solforico forte, Acido nitrico, Soda caustica forte, Vasi col coperchio vuoti, Acciaio da utensili, Motori elettrici, Viveri, Tela di bast, Bende pulite, Rame grezzo, Lingotti di rame, Grafite, Filo e corda di tendine, Canne da 14,50 mm, Completi per la soda calda.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 45 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Pre-dawn del 29: Acido solforico forte, Acido nitrico, Soda caustica forte, Vasi col coperchio vuoti, Acciaio da utensili, Motori elettrici, Viveri, Tela di bast, Bende pulite, Rame grezzo, Lingotti di rame, Grafite, Filo e corda di tendine, Cavalletti per fucili di lega alluminio-litio, Canne da 14,50 mm, Completi per la soda calda.
 - Carenze dette da Kacia al Pre-dawn del 29 dicembre: cuoio da cinghie conciato, pelli finite, vasi cotti col coperchio, legna stagionata, lingotti di rame e tela di bast.
 
 ## Macchine

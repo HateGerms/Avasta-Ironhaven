@@ -635,3 +635,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Vale per tutti, non solo per Nyx: nessun ordine fa altre garze o bende, e nessuno taglia tela per farne. Se Kacia segnala che le bende scarseggiano, lo si dice a Davide prima di rifarle.
 - La tela di bast e d'ibisco si continua a tessere e si tiene per vestiti e tele. Chi la tesse la consegna a Kacia dicendo che è per quello, 📝 "kept whole for clothing and canvas", perché il narratore non la dia alle bende.
 - Le bende pronte restano in infermeria e si usano; quante sono è nelle [scorte](scorte.md).
+
+## I tre nani fanno di tutto
+
+**Davide, 29 dicembre 2026, 04:42 di Dublino**: «Varrik può fare un sacco di cose al momento. Non serve specializzarlo in nulla. Se sono lavoro di produzione, di raccolta mineraria, assemblaggio etc va bene. Stesso per Durin e Baldrik. Sono nani, sono bravi. Certo Baldrik ha le sue priorità adesso.»
+
+- Varrik, Durin e Baldrik non hanno un mestiere fisso: produzione, miniera e assemblaggio vanno bene per tutti e tre. Il lavoro si dà a chi è libero e più vicino, e se uno è occupato lo prende un altro.
+- Baldrik per ora segue le sue priorità, prima di tutto la [fonte primaria](progetti.md#2-fonte-primaria-del-brak-ii).
+- Vale per i nostri tre nani. I [mestieri degli abitanti](#mestieri-degli-abitanti) restano com'erano.
