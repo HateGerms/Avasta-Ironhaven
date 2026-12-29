@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Atlas oggi</title>
-<meta name="claude:search" content="Resoconto di una partita al gioco Avasta, per il telefono. In cima gli esiti degli ultimi turni, con ciò che è andato storto; poi le aspettative, la scala tecnologica con i passi fatti e quelli che mancano, le macchine da tenere vive e i messaggi per lo sviluppatore. Chiara e sobria, senza immagini: testata blu notte, verde mare per ciò che è riuscito, ambra per ciò che è in corso.">
+<meta name="claude:search" content="Resoconto di una partita al gioco Avasta, per il telefono. In cima gli esiti degli ultimi turni, con ciò che è andato storto; poi le aspettative, la scala tecnologica con i passi fatti e quelli che mancano, le scorte, le macchine da tenere vive e i messaggi per lo sviluppatore. Chiara e sobria, senza immagini: testata blu notte, verde mare per ciò che è riuscito, ambra per ciò che è in corso.">
 <!-- Questa pagina è fissa. A ogni turno cambia solo dati.json, che scrive strumenti/pagina.py. Come funziona: operativa/pagina.md -->
 <meta name="theme-color" content="#102a34">
 <link rel="manifest" href="manifest.webmanifest">
@@ -21,13 +21,13 @@
 </div>
 </header>
 <nav class="navigation" aria-label="Le parti del resoconto"><div class="wrap nav" id="nav">
-<a href="#esiti" aria-current="location">Esiti</a><a href="#aspettative">Attese</a><a href="#scala">Tecnologia</a><a href="#macchine">Macchine</a><a href="#ratiba">Ratiba</a>
+<a href="#esiti" aria-current="location">Esiti</a><a href="#aspettative">Attese</a><a href="#scala">Tecnologia</a><a href="#scorte">Scorte</a><a href="#macchine">Macchine</a><a href="#ratiba">Ratiba</a>
 </div></nav>
 <main class="wrap">
 <div id="avviso" class="notice" role="status" hidden></div>
 <div id="tocca" class="notice" hidden></div>
 <div id="contenuto"></div>
-<footer><p id="origine"></p><p>Esiti dai registri · Attese, passi e macchine dai file del giro</p></footer>
+<footer><p id="origine"></p><p>Esiti dai registri · Attese, passi, scorte e macchine dai file del giro</p></footer>
 </main>
 <dialog id="foglio" aria-labelledby="foglio-titolo">
 <div class="sheet-h sheet-line"><div><span class="eyebrow" id="foglio-sopra"></span><h2 id="foglio-titolo"></h2></div>

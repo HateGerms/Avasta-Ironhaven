@@ -81,6 +81,11 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
 In pausa e in coda: Posta pneumatica, Attrezzi di Aron, Motori, Vasca dello zinco, Idee non scelte, Bottino del primo carro, Mech suit, Silenziatore e fucile da cecchino di Nyx, Vetro nel crogiolo col Ray Gun, stazione a quattro celle, Creste vetrificate fra Cliffs Foot e il relitto.
 
+## Scorte
+
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 40 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 28: Soda caustica forte, Vasi col coperchio vuoti, Motori elettrici, Grafite, Galena, Pelli finite, Fasci d'ibisco, Mattoni refrattari, Canne da 14,50 mm, Pezzi della fonte, Completi per la soda calda, Bauxite macinata, Sfere d'acciaio del mulino, Pemmican.
+- Carenze dette da Kacia al Pre-dawn del 27: pelli conciate e cuoio, vasi di scorta, bende pulite, tela di bast e stoffa, tendini, legna stagionata.
+
 ## Macchine
 
 Il narratore ne ricorda 30 su 32 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).

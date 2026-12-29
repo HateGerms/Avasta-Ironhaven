@@ -107,6 +107,22 @@ function scala() {
     `<div class="panel">${attivi.map(progetto).join('')}${elenco('In pausa e in coda', fermi)}${elenco('Obiettivi raggiunti', finiti)}</div>`);
 }
 
+// --- scorte: quanto c'è di ogni cosa e quanto rende un turno. I numeri stanno solo qui, non nei passi della scala ---
+
+function scorte() {
+  const S = D.scorte;
+  if (!S?.voci?.length) return '';  // un resoconto di prima che ci fosse questa parte
+  const sotto = x => [x.per && `Per: ${x.per}`, x.fonte && `Fonte: ${x.fonte}`].filter(Boolean).join(' · ');
+  const riga = (nome, quanto, nota) => `<div class="schedule"><h4>${ricco(nome)}</h4><p>${ricco(quanto)}</p>${nota ? `<p class="quiet">${sicuro(nota)}</p>` : ''}</div>`;
+  const voce_ = x => riga(x.voce, x.quanto, sotto(x)), in_ordine = (righe, chiave) => [...righe].sort((a, b) => a[chiave].localeCompare(b[chiave], 'it'));
+  const nuove = S.voci.filter(x => x.nuova), rese = S.rese ?? [];
+  return parte('scorte', titolo('scorte', 'Scorte', tanti(S.voci.length, 'voce', 'voci')) + '<div class="panel">' +
+    (S.carenze ? `<article class="forecast"><span class="eyebrow">${sicuro(S.carenze.titolo)}</span><p>${ricco(S.carenze.testo)}</p></article>` : '') +
+    (nuove.length ? altro("Aggiornate all'ultimo turno", nuove.map(voce_).join(''), String(nuove.length)) : '') +
+    altro('Tutte le scorte', in_ordine(S.voci, 'voce').map(voce_).join(''), String(S.voci.length)) +
+    (rese.length ? altro('Quanto rende un turno', in_ordine(rese, 'lavoro').map(x => riga(x.lavoro, x.resa, x.fonte && `Fonte: ${x.fonte}`)).join(''), String(rese.length)) : '') + '</div>');
+}
+
 // --- macchine da tenere vive nel racconto ---
 
 function macchine() {
@@ -152,7 +168,7 @@ function disegna() {
   const tue = [...D.tocca.map(ricco), ...(D.ratiba.messaggi.length ? [`<a href="#ratiba">${D.ratiba.messaggi.length > 1 ? 'Messaggi' : 'Messaggio'} per Ratiba da mandare</a>`] : [])];
   $('tocca').innerHTML = `<b>Tocca a te</b><ul>${tue.map(x => `<li>${x}</li>`).join('')}</ul>`;
   $('tocca').hidden = !tue.length;
-  $('contenuto').innerHTML = esiti() + aspettative() + scala() + macchine() + ratiba();
+  $('contenuto').innerHTML = esiti() + aspettative() + scala() + scorte() + macchine() + ratiba();
   const feriti = D.persone.filter(p => p.salute !== 'Healthy').map(p => `${p.nome}, ${p.salute || 'salute non letta'}`);
   $('origine').textContent = `Resoconto dopo ${D.turno.con_articolo} del ${quando(D.turno.id)} · ${feriti.length ? `Da curare: ${feriti.join('; ')}` : 'Tutti in salute'}`;
 }
@@ -233,8 +249,9 @@ function avvia() {
   // Ridisegna la pagina lasciandoti dove eri: restano aperti i riquadri e il dettaglio che stavi leggendo, che prende
   // i dati nuovi (un ordine corretto non resta quello di prima), e resta il punto a cui eri arrivato.
   function ridisegna(nuovi) {
-    const aperti = el => [...(el?.querySelectorAll('details[open] > summary') ?? [])].map(x => x.textContent);
-    const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) if (quali.includes(x.textContent)) x.parentElement.open = true; };
+    const nome = x => (x.querySelector('h3, span') ?? x).textContent;  // il nome del riquadro senza il conto accanto: se il conto cambia resta aperto
+    const aperti = el => [...(el?.querySelectorAll('details[open] > summary') ?? [])].map(nome);
+    const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) if (quali.includes(nome(x))) x.parentElement.open = true; };
     const sotto = document.querySelector('.sotto'), nel = foglio.open ? foglio.dataset.chiave : '', inline = sotto?.dataset.chiave;
     const fuori = aperti($('contenuto')), dentro = aperti(nel ? $('foglio-corpo') : sotto), y = scrollY, su = foglio.scrollTop;
     const prima = D, pulisci = () => { for (const k of Object.keys(fogli)) delete fogli[k]; };

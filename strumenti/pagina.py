@@ -1,7 +1,7 @@
 """I dati della pagina «Atlas oggi», il resoconto per il telefono di Davide. Elaborazione locale, senza rete.
 
 La pagina è fissa e sta su git, in docs/ (la cartella che GitHub mostra come sito): index.html, pagina.css, pagina.js. A ogni turno cambia solo
-docs/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, attese, progetti,
+docs/dati.json, che questo programma riscrive dai file del giro: registri, piano, letture, attese, progetti, scorte,
 segnalazioni, manutenzione (operativa/pagina.md).
 
 Dagli stessi file scrive anche stato.md, il riassunto per chi fa il giro: lo stato non si scrive a mano, così non
@@ -11,7 +11,8 @@ può dire una cosa diversa dalle pagine che tengono i fatti (operativa/dove.md, 
     python3 strumenti/pagina.py --unica    in più docs/unica.html, un file solo da guardare senza pubblicare niente
 
 È il passo che chiude il giro. Se i dati hanno un guasto, se le pagine scritte a mano non stanno in piedi (attese
-scadute o fuori forma, rimandi morti, tabelle non aggiornate al turno) o se i diari della manutenzione e dei
+scadute o fuori forma, rimandi morti, tabelle non aggiornate al turno, una quantità di scorta scritta nei progetti
+invece che nelle scorte) o se i diari della manutenzione e dei
 componenti non sono in ordine, non tocca niente e dice che cosa sistemare.
 """
 import csv
@@ -229,6 +230,27 @@ def attese():
     return sorted(fuori, key=lambda x: x["turno"])
 
 
+# --- le scorte: la casa delle quantità (operativa/dove.md) ---
+
+TESTE_SCORTE = ["Voce", "Quanto", "Fonte", "Per cosa"]
+TESTE_RESE = ["Lavoro", "Resa", "Fonte"]
+
+
+def scorte(t):
+    """Le due tabelle di allineamenti/scorte.md, come le mostra la pagina: le voci con quanto ce n'è, le carenze
+    dette da Kacia e le rese di un turno di lavoro. `nuova` segna le voci la cui fonte nomina il turno `t`
+    («Vera a Kacia, Midnight del 28»): sono quelle aggiornate all'ultimo turno."""
+    testo = leggi("allineamenti/scorte.md")
+    del_turno = re.compile(rf"\b{re.escape(fase(t))} del(?:l')? ?{int(t[8:10])}(?!\d)")
+    senza = lambda x: pulito(x).strip("—- ")
+    prima = lambda titolo, teste: next((tab for tab in tabelle(sezione(testo, titolo)) if tab and list(tab[0]) == teste), [])
+    carenze = re.search(r"(?m)^\*\*(Carenze[^*\n]*)\*\* · (.+)$", sezione(testo, "Scorte"))
+    return dict(voci=[dict(voce=pulito(r["Voce"]), quanto=pulito(r["Quanto"]), fonte=senza(r["Fonte"]), per=senza(r["Per cosa"]),
+                           nuova=bool(del_turno.search(r["Fonte"]))) for r in prima("Scorte", TESTE_SCORTE)],
+                carenze=dict(titolo=pulito(carenze.group(1)), testo=pulito(carenze.group(2))) if carenze else None,
+                rese=[dict(lavoro=pulito(r["Lavoro"]), resa=pulito(r["Resa"]), fonte=senza(r["Fonte"])) for r in prima("Rese per turno", TESTE_RESE)])
+
+
 def dati():
     passati = turni_in("registri", "md")
     t = passati[-1]
@@ -247,7 +269,7 @@ def dati():
         for i, x in enumerate(p.get("destinazioni", [])):
             richieste[x] = {n: v[i] for n, v in p.get("in_breve", {}).items() if i < len(v) and v[i]}
     return dict(turno=t, piano=piano, richieste=richieste, prossimi=prossimi, passati=recenti, esiti={x: esiti(x) for x in recenti}, lettura=lettura,
-                progetti=lavori, coda=coda, aspettano=aspettano(), ratiba=ratiba(), attese=attese(),
+                progetti=lavori, coda=coda, aspettano=aspettano(), ratiba=ratiba(), attese=attese(), scorte=scorte(t),
                 beni=m.ricostruisci(elenco, eventi), oggi=m.oggi(eventi[-1]["turno"]))
 
 
@@ -354,7 +376,7 @@ def foglio(d):
         # una domanda su Ratiba senza un messaggio pronto resta fra le cose che aspettano Davide, in cima
         tocca=[pulito(x) for x in d["aspettano"][1]] + ([] if messaggi else [pulito(x) for x in d["aspettano"][0]]),
         scala=scala, coda=[dict(titolo=pulito(x["titolo"]), testo=pulito(x["testo"])) for x in d["coda"]],
-        macchine=macchine(d, casi),
+        scorte=d["scorte"], macchine=macchine(d, casi),
         ratiba=dict(domande=[pulito(x[:1].upper() + x[1:]) for x in domande] if messaggi else [], messaggi=messaggi,
                     **{chiave: [pulito(c["nome"]) for c in casi if c["tipo"] == tipo]
                        for chiave, tipo in (("mandati", "mandato"), ("aperti", "aperto"), ("risolti", "risolto"))}))
@@ -484,11 +506,152 @@ def righe_attese_tutte(testo):
     return fuori
 
 
+# --- le quantità stanno nelle scorte: nei progetti non si ripetono (Davide, 29 dicembre 2026) ---
+
+PAROLE_NUMERO = "due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti".split()
+MISURE = "mm cm m km metri metro chilometri chilometro gradi grado ampere amperes volt litri litro ore ora minuti minuto turni turno giorni giorno passi passo volte volta".split()
+# parole che contano una scorta, qualunque cosa sia: «6 vasi», «2 carichi», «19 libbre»
+UNITA = "vasi vaso giare giara libbre libbra once oncia carichi carico sacchi sacco lingotti lingotto matasse matassa braccia bende fasci pani".split()
+# parole che la contano solo se dopo viene una voce: «19 metri di linea», «24 barre di acciaio»; «due barre di rinforzo» no
+UNITA_DI = "metri metro giorni barre barra contenitori recipienti casse".split()
+# dopo un numero da solo, nello stato di un pezzo che porta il nome di una scorta: «64 validi», «36 nella cassa»
+DOPO = ("già gia nel nella nello nei nelle sul sulla sullo sui sulle al alla allo ai alle in per ancora da validi valide caricati caricate "
+        "fatti fatte pronti pronte finiti finite cotti cotte crudi crude buoni buone nuovi nuove restano rimasti rimaste").split()
+GENERICHE = {"pezzi", "parti", "resti", "materiali", "attrezzi"}  # prime parole di una voce che non dicono che cos'è
+NUMERO = (r"(?<![\w.,#/-])(?:\d+(?:[.,]\d+)?(?:\s?-\s?\d+(?:[.,]\d+)?)?|(?:" + "|".join(PAROLE_NUMERO) + r"))(?![\w°ª%]|[.,]\d)")
+BISOGNO = re.compile(r"\b(?:serv\w+|occorr\w+|vogliono|vuole|bast\w+)\s+(?:(?:circa|almeno|altri|altre|ancora|solo|in tutto)\s+)*$", re.I)
+PRIMA_PAROLA = re.compile(r"[A-Za-zÀ-ÿ]+")
+
+
+def nomi_scorte(testo=None):
+    """La prima parola di ogni voce della tabella «Scorte», com'è scritta lì: mattoni, canne, soda. Accanto, le voci
+    che cominciano così."""
+    nomi = {}
+    for tab in tabelle(sezione(leggi("allineamenti/scorte.md") if testo is None else testo, "Scorte")):
+        for r in tab:
+            prima = PRIMA_PAROLA.match(piano_testo(r.get("Voce", "")))
+            if prima and prima.group(0).lower() not in GENERICHE:
+                nomi.setdefault(prima.group(0).lower(), []).append(piano_testo(r["Voce"]))
+    return nomi
+
+
+def nudo(testo):
+    """Un testo senza ciò che ha cifre ma non è una quantità: rimandi, codice, frasi citate dal racconto, ore, date."""
+    s = re.sub(r"(?s)<!--(\w+)-->.*?<!--/\1-->", " ", testo)
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    s = re.sub(r"`[^`]*`", " ", s)
+    s = re.sub(r'[📜📝🗣]\s*"[^"]*"', " § ", s)
+    s = re.sub(r"\b\d{1,2}:\d\d\b", " § ", s).replace("**", "")
+    s = re.sub(r"\b\d{1,2}°?\s+(?:" + "|".join(MESI) + r")(?:\s+\d{4})?\b", " § ", s, flags=re.I)
+    s = re.sub(r"\b(?:del|dell'|al|all'|dal|dall'|il|l')\s?\d{1,2}°?(?![\w,.]\d|\d)", " § ", s, flags=re.I)
+    return re.sub(r"\s+", " ", s)
+
+
+def quantita(testo, nomi, del_nome=False):
+    """Le quantità di scorta scritte in un testo: [(frase, voci a cui può riferirsi)]. Una quantità è un numero
+    davanti al nome di una voce («18 mattoni»), davanti a una parola che conta le scorte («6 vasi di soda»,
+    «2 carichi»), o davanti a una misura di una voce («19 metri di linea», «24 barre di acciaio»). `del_nome`: il testo è lo stato di un
+    pezzo che porta il nome di una voce, e lì lo è anche un numero da solo («64 validi», «36 nella cassa»).
+    Non lo sono le misure, le date, le ore, quanto ne serve («servono 40 mattoni») e com'è fatta una cosa («un sacco
+    da 25 libbre», «a otto canne»)."""
+    s, trovate = nudo(testo), []
+    teste = "|".join(map(re.escape, sorted(nomi, key=len, reverse=True))) or r"(?!)"
+    di = rf"(?:\s+(?:\S+\s+){{0,2}}?d(?:i\s+|')(?P<v>{teste})\b)"
+    modelli = [rf"(?P<n>{NUMERO})\s+(?:{'|'.join(UNITA)})\b{di}?", rf"(?P<n>{NUMERO})\s+(?:{'|'.join(UNITA_DI)}){di}", rf"(?P<n>{NUMERO})\s+(?P<v>{teste})\b"]
+    if del_nome:
+        modelli.append(rf"(?P<n>{NUMERO})(?!\s+(?:{'|'.join(MISURE)})\b)(?=\s*(?:[,.;:)]|$)|\s+(?:{'|'.join(DOPO)})\b|\s+(?:nell'|sull'|all'))(?P<v>)")
+    for k, modello in enumerate(modelli):
+        for mm in re.finditer(modello, s, re.I):
+            prima = s[:mm.start()]
+            if BISOGNO.search(prima):
+                continue  # quanto ne serve non è quanto ce n'è
+            if re.search(r"\bda\s+(?:circa\s+)?$", prima, re.I) or (re.search(r"\ba\s+$", prima, re.I) and not re.search(r"\bda\s+\S+\s+a\s+$", prima, re.I)):
+                continue  # com'è fatta una cosa, non quante ce ne sono: «sacco da 25 libbre», «Gatling a otto canne». «Da 5 a 6 vasi» invece conta
+            if k == 3 and re.search(r"\b[a-zà-ÿ]{4,}[eoia]\s+$", prima, re.I) and re.search(rf"\b(?:{teste})\s+$", re.sub(r"[eo](\s+)$", r"i\1", prima), re.I):
+                continue  # «motore 8»: è il nome di una cosa, non quante ce ne sono
+            frase = mm.group(0) if k < 3 else " ".join(re.match(r"[^.;:,()§]*", s[mm.start():]).group(0).split()[:5])
+            trovate.append((mm.start(), -len(mm.group(0)), frase.strip(), nomi.get((mm.group("v") or "").lower(), [])))
+    fuori, fine = [], -1
+    for inizio, lunga, frase, voci in sorted(trovate):  # una quantità per punto del testo: la frase più lunga
+        if inizio >= fine:
+            fuori.append((frase, voci))
+            fine = inizio - lunga
+    return fuori
+
+
+def quantita_nei_progetti(testo=None, nomi=None):
+    """Dove, in progetti.md, c'è una quantità di scorta: [(dove, frase, voci)]. Si guardano lo «Stato» dei pezzi e
+    le righe fuori dalle tabelle. Non i titoli, i nomi dei pezzi, chi li fa, né la colonna «Serve»: lì si dice
+    quanto ne serve."""
+    testo = leggi("allineamenti/progetti.md") if testo is None else testo
+    nomi = nomi_scorte() if nomi is None else nomi
+    porta_il_nome = lambda x: bool((p := PRIMA_PAROLA.match(piano_testo(x))) and p.group(0).lower() in nomi)
+    fuori, progetto, teste = [], "", None
+    for r in testo.splitlines():
+        titolo = re.match(r"^##\s+(?:\d+\.\s+)?(.+)$", r)
+        if titolo:
+            progetto, teste = titolo.group(1).strip(), None
+        elif r.startswith("|"):
+            if re.match(r"^\|[\s:|-]+\|$", r.strip()):
+                continue
+            c = celle(r)
+            if teste is None:
+                teste = c
+            elif len(c) == len(teste) and "Stato" in teste:
+                riga = dict(zip(teste, c))
+                pezzo = piano_testo(riga.get("Pezzo", ""))
+                fuori += [(f"«{progetto}», pezzo «{pezzo}»", frase, voci) for frase, voci in quantita(riga["Stato"], nomi, porta_il_nome(pezzo))]
+        elif r.strip() and not r.startswith("#"):
+            teste = None
+            if re.match(r"^\*\*(Ultimo aggiornamento|In ordine d'importanza)\*\*", r):
+                continue
+            voce = re.match(r"^- \*\*(.+?)\*\* · (.+)$", r)
+            if voce:
+                fuori += [(f"«{progetto}», voce «{voce.group(1)}»", frase, voci) for frase, voci in quantita(voce.group(2), nomi, porta_il_nome(voce.group(1)))]
+            else:
+                fuori += [(f"«{progetto}»" if progetto else "in cima", frase, voci) for frase, voci in quantita(r, nomi)]
+    return fuori
+
+
+def forma_scorte():
+    """Le due tabelle di scorte.md si devono leggere per intero: la pagina le mostra, e una riga con una cella in
+    più o in meno sparirebbe senza che nessuno lo dica."""
+    guai, vuole, lette, viste = [], {"Scorte": TESTE_SCORTE, "Rese per turno": TESTE_RESE}, {"Scorte": 0, "Rese per turno": 0}, set()
+    sezione_, teste = "", None
+    for k, r in enumerate(leggi("allineamenti/scorte.md").splitlines(), 1):
+        if r.startswith("## "):
+            sezione_, teste = r[3:].strip(), None
+        elif not r.startswith("|"):
+            teste = teste if not r.strip() else None  # una riga vuota non spezza la tabella, una riga di testo sì
+        elif sezione_ not in vuole or re.match(r"^\|[\s:|-]+\|$", r.strip()):
+            continue
+        elif teste is None:
+            teste = celle(r)
+            if teste != vuole[sezione_] and not lette[sezione_]:
+                guai.append(f"allineamenti/scorte.md, riga {k}: la tabella di «{sezione_}» ha le colonne «{' | '.join(teste)}», e la pagina legge «{' | '.join(vuole[sezione_])}»")
+        elif teste == vuole[sezione_]:
+            c = celle(r)
+            if len(c) != len(teste):
+                guai.append(f"allineamenti/scorte.md, riga {k}, «{piano_testo(c[0])}»: ha {len(c)} celle, ne servono {len(teste)} ({' | '.join(teste)}). "
+                            "Così la pagina non la legge: una barra dritta dentro una cella si scrive \\|")
+                continue
+            lette[sezione_] += 1
+            if sezione_ == "Scorte":
+                nome = piano_testo(c[0])
+                if nome in viste:
+                    guai.append(f"allineamenti/scorte.md, «{nome}»: c'è due volte. Una scorta ha una riga sola")
+                viste.add(nome)
+                if not c[1].strip("—- "):
+                    guai.append(f"allineamenti/scorte.md, «{nome}»: «Quanto» è vuoto. Si scrive la quantità detta dal racconto o dalla scheda, oppure «ignoto»")
+    guai += [f"allineamenti/scorte.md: la tabella di «{x}» non si legge. Comincia con «| {' | '.join(vuole[x])} |» e la riga di trattini" for x in vuole if not lette[x] and not any(f"«{x}»" in g for g in guai)]
+    return guai
+
+
 def coerenza(t):
     """Che cosa non sta in piedi nelle pagine scritte a mano, dopo il turno `t`. Lista vuota: il giro si può chiudere.
     Ogni fatto ha un posto solo (operativa/dove.md); qui si guarda ciò che un programma può vedere: le attese hanno
-    una forma sola, corta, che guarda avanti; nessuna è scaduta; attese e progetti sono aggiornati al turno; i
-    rimandi portano a qualcosa."""
+    una forma sola, corta, che guarda avanti; nessuna è scaduta; attese e progetti sono aggiornati al turno; le
+    quantità stanno solo nelle scorte, e la loro tabella si legge per intero; i rimandi portano a qualcosa."""
     guai, attese_md, viste = [], leggi("attese.md"), set()
     if not re.search(r"(?m)^## In attesa di Davide\s*$", attese_md):  # da lì vengono «Tocca a te» sulla pagina e la sua parte dello stato
         guai.append("attese.md: manca la sezione «## In attesa di Davide». Ci va una voce per riga col trattino, oppure «Niente.»")
@@ -529,6 +692,13 @@ def coerenza(t):
             if "Stato" in r and not r["Stato"].strip().startswith(tuple(SEGNI)):
                 guai.append(f"allineamenti/progetti.md, «{mm.group(2)}», pezzo «{piano_testo(r.get('Pezzo', ''))}»: lo Stato comincia col suo segno, "
                             "✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo")
+    guai += forma_scorte()
+    doppie = quantita_nei_progetti()  # ogni numero di scorta ha una casa sola: scorte.md
+    guai += [f"allineamenti/progetti.md, {dove}: «{frase}» è una quantità di scorta, e sta solo in allineamenti/scorte.md"
+             + (f", alla voce «{voci[0]}»" if len(voci) == 1 else "") + ". Qui si toglie il numero e resta lo stato del pezzo; quanto ne serve va nella colonna «Serve»"
+             for dove, frase, voci in doppie[:8]]
+    if len(doppie) > 8:
+        guai.append(f"allineamenti/progetti.md: altre {len(doppie) - 8} quantità di scorta, da togliere allo stesso modo")
     titoli = {}
     for percorso in pagine_vive() + [f"registri/{t}.md"]:
         guai += rimandi_morti(percorso, titoli)
@@ -597,6 +767,12 @@ def stato_md(d, f):
         r.append(f"- **{p['titolo']}** · {come}")
     if f["coda"]:
         r += ["", "In pausa e in coda: " + ", ".join(x["titolo"] for x in f["coda"]) + "."]
+    voci_ = f["scorte"]["voci"]
+    nuove = [x["voce"] for x in voci_ if x["nuova"]]
+    r += ["", "## Scorte", "", f"Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), {len(voci_)} voci, e quanto rende un turno nelle "
+          f"[rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate {al_turno(t)}: " + (", ".join(nuove) if nuove else "nessuna") + "."]
+    if f["scorte"]["carenze"]:
+        r.append(f"- {f['scorte']['carenze']['titolo']}: {f['scorte']['carenze']['testo'].rstrip('.')}.")
     voci = f["macchine"]["voci"]
     elenco = lambda stato, quante=10: ", ".join([v["nome"] for v in voci if v["stato"] == stato][:quante]) + (" e altre" if sum(v["stato"] == stato for v in voci) > quante else "")
     r += ["", "## Macchine", "", f"Il narratore ne ricorda {f['macchine']['vive']} su {f['macchine']['tutte']} ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md))."]

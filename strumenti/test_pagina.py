@@ -52,6 +52,9 @@ class Pagina(unittest.TestCase):
         self.assertEqual(len(f["turni"]), 6)
         self.assertEqual(len(f["attese"]), len(d["attese"]))
         self.assertEqual(f["macchine"]["tutte"], len(P.m.seguite(d["beni"])))
+        self.assertGreater(len(f["scorte"]["voci"]), 20)                       # le scorte arrivano sulla pagina, coi numeri
+        self.assertTrue(all(x["voce"] and x["quanto"] for x in f["scorte"]["voci"]))
+        self.assertGreater(len(f["scorte"]["rese"]), 20)
         json.dumps(f)
 
     def test_ogni_messaggio_da_mandare_e_nei_dati(self):
@@ -317,6 +320,17 @@ class UnFattoUnPosto(unittest.TestCase):
     scrive il programma."""
 
     TESTA = "| Cosa | Chi e dove | Da dove nasce | Quando, e che cosa si guarda |\n|---|---|---|---|\n"
+    SCORTE = ("# Scorte e rese\n\n## Scorte\n\n| Voce | Quanto | Fonte | Per cosa |\n|---|---|---|---|\n"
+              "| Mattoni refrattari | 18 in cottura nel forno dei vasi | Nymeris, Midnight del 28 | Cella dell'alluminio |\n"
+              "| Soda caustica forte | 6 vasi pieni al laboratorio | Vera a Kacia, Pre-dawn del 29 | Allumina |\n"
+              "| Canne da 14,50 mm | 2 da 95 cm, rigate | Iris a Durin, Evening e Midnight del 28 | Da decidere con [Davide](decisioni.md#doppio) |\n"
+              "| Linea telefonica isolata | 65 metri nuovi | Aeryth | Telefono |\n"
+              "| Polvere nera | Tutta a Gundren | — | — |\n"
+              "| Motori elettrici | 12 finiti | Julia | Macchine |\n"
+              "| Pezzi della fonte | Tutti montati | Baldrik | Prova |\n\n"
+              "**Carenze dette da Kacia al Pre-dawn del 29** · bende pulite, tela.\n\n"
+              "## Rese per turno\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |\n"
+              "| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 |\n\n**Midnight del 28** · Soda forte: 6 vasi.\n")
 
     def setUp(self):
         self.vera, self.finta = VERA, Path(tempfile.mkdtemp())
@@ -325,6 +339,7 @@ class UnFattoUnPosto(unittest.TestCase):
         (self.finta / "registri" / "2026-12-29_02.md").write_text("# Pre-dawn del 29\n", encoding="utf-8")
         (self.finta / "allineamenti" / "decisioni.md").write_text("# Decisioni\n\n## Fibra d'ibisco: vicino casa\n\n## 7. Lega alluminio-litio\n\n## Doppio\n\n## Doppio\n", encoding="utf-8")
         self.progetti("2026-12-29_02")
+        (self.finta / "allineamenti" / "scorte.md").write_text(self.SCORTE, encoding="utf-8")
         self.righe = ["| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning del 29: scarica i mattoni. Al giro delle 06:35: quanti |",
                       "| **Drone** | Vera | Davide | [ogni Pre-dawn] Una visita al giorno, secondo il [piano](allineamenti/decisioni.md#7-lega-alluminio-litio) |",
                       "| **Ospiti** | Zone D | — | [se compaiono in una cronaca] Riserbo |"]
@@ -391,6 +406,82 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertEqual(len(guai), 1)
         self.assertIn("«Fonte», pezzo «Radiatore»: lo Stato comincia col suo segno", guai[0])
 
+    def pezzi(self, *righe, fuori=""):
+        """Scrive in progetti.md un progetto con quei pezzi (nome, serve, stato) e rende i guai della chiusura."""
+        f = self.finta / "allineamenti" / "progetti.md"
+        f.write_text("**Ultimo aggiornamento** · un turno (`2026-12-29_02`).\n\n" + fuori + "\n\n## 7. Lega alluminio-litio\n\n| Pezzo | Chi | Serve | Stato |\n|---|---|---|---|\n"
+                     + "".join(f"| {nome} | Vera | {serve} | {stato} |\n" for nome, serve, stato in righe), encoding="utf-8")
+        return self.guai()
+
+    def test_le_scorte_si_leggono_con_carenze_e_rese(self):
+        s = P.scorte("2026-12-29_02")
+        self.assertEqual([x["voce"] for x in s["voci"] if x["nuova"]], ["Soda caustica forte"])    # la fonte nomina il turno
+        self.assertEqual([x["voce"] for x in P.scorte("2026-12-28_22")["voci"] if x["nuova"]], ["Mattoni refrattari", "Canne da 14,50 mm"])
+        self.assertEqual(len(s["voci"]), 7)
+        self.assertEqual(s["voci"][2], dict(voce="Canne da 14,50 mm", quanto="2 da 95 cm, rigate", fonte="Iris a Durin, Evening e Midnight del 28", per="Da decidere con Davide", nuova=False))
+        self.assertEqual((s["voci"][4]["fonte"], s["voci"][4]["per"]), ("", ""))                    # un trattino è una cella vuota
+        self.assertEqual(s["carenze"], dict(titolo="Carenze dette da Kacia al Pre-dawn del 29", testo="bende pulite, tela."))
+        self.assertEqual(s["rese"], [dict(lavoro="Mattoni refrattari, Lollino", resa="18 per turno", fonte="Noon del 28"),
+                                     dict(lavoro="Soda caustica forte, Vera", resa="da 5 a 6 vasi", fonte="Midnight del 28")])
+
+    def test_una_quantita_di_scorta_nei_progetti_ferma_la_chiusura(self):
+        casi = ((("Cella della soda", "Vaso poroso", "✅ Due celle in funzione; **6 vasi di soda forte** al laboratorio alla Midnight del 28"), ["«6 vasi di soda» è una quantità di scorta, e sta solo in allineamenti/scorte.md, alla voce «Soda caustica forte»"]),
+                (("Mattoni refrattari", "Caolino", "🔄 Midnight del 28: i 18 mattoni cuociono nel forno dei vasi"), ["pezzo «Mattoni refrattari»: «18 mattoni»"]),
+                (("Mattoni refrattari", "Caolino", "🔄 Lollino: 18 al Noon; 20 cotti all'Afternoon, e altri due."), ["«18 al Noon»", "«20 cotti all'Afternoon»", "«due»"]),
+                (("Canne forate", "Perforatrice", "✅ Evening del 28: due canne da 95 cm forate a 14,50 mm"), ["«due canne»"]),
+                (("Imbocco dei tunnel", "Linea", "✅ Morning del 28: 19 metri di linea stesi, suona"), ["«19 metri di linea»"]),
+                (("Polvere nera", "—", "⏹️ Varrik ha dato a Gundren 13 contenitori di polvere (circa 19 libbre in grani)"), ["«13 contenitori di polvere»", "«19 libbre»"]),
+                (("Recipiente di piombo", "Piombo", "⬜ Da fare. Acido ✅: 2 giare e mezza. Piombo 🔄: 1 carico alla baia"), ["«2 giare»", "«1 carico»"]),
+                (("Cella della soda", "Vaso poroso", "✅ Vera da sola con due celle: da 5 a 6 vasi in un turno"), ["«6 vasi»"]))
+        for riga, attesi in casi:
+            guai = self.pezzi(riga)
+            self.assertEqual(len(guai), len(attesi), (riga, guai))
+            for guaio, atteso in zip(guai, attesi):
+                self.assertIn(atteso, guaio)
+                self.assertIn("Qui si toglie il numero e resta lo stato del pezzo; quanto ne serve va nella colonna «Serve»", guaio)
+        fuori = self.pezzi(fuori="**Obiettivo** · 300 colpi completi. Al 28 dicembre: 18 mattoni cotti.\n\n## In pausa e in coda\n\n- **Motori** · dodici finiti; il dodicesimo è sul mulino a sfere.")
+        self.assertEqual([g.split(": «")[1].split("»")[0] for g in fuori], ["18 mattoni", "dodici finiti"])
+        self.assertIn("allineamenti/progetti.md, in cima: «18 mattoni»", fuori[0])
+        self.assertIn("«In pausa e in coda», voce «Motori»", fuori[1])
+        self.assertEqual(self.pezzi(fuori="## In pausa e in coda\n\n- **Motori** · il motore 11 è libero, poi il motore 12."), [])  # il nome di una cosa, non quante sono
+        tante = self.pezzi(*[("Cella della soda", "—", f"✅ {n} vasi di soda forte") for n in range(2, 13)])
+        self.assertEqual((len(tante), tante[-1]), (9, "allineamenti/progetti.md: altre 3 quantità di scorta, da togliere allo stesso modo"))
+
+    def test_misure_date_e_bisogni_non_sono_quantita_di_scorta(self):
+        buone = (("Tracciato", "—", "✅ Misurato: 2860 passi fino alle vecchie coltivazioni, pendenze da 2 a 4 gradi. Servono 1334 rotaie da tre metri per le due file, 1340 con curve e giunti"),
+                 ("Motore a vuoto", "Undicesimo motore di Julia", "🔄 **Morning del 29**: il motore 11 come carico al posto delle lampade, due avvii e due arresti"),
+                 ("Radiatore", "Tubi di rame", "✅ Afternoon del 28: 3,5 litri d'acqua, aria spurgata; 📜 \"calibrated up to 60 amperes\" e 📜 \"Two 95-cm barrels stand rifled\""),
+                 ("Mattoni refrattari", "40 mattoni cotti", "🔄 Morning del 29: se il forno è freddo Lollino li scarica e li conta. Servono almeno 40 mattoni cotti per la cella (Davide, 28 dicembre 13:19)"),
+                 ("Canne forate", "Perforatrice", "✅ Evening del 28: le canne da 95 cm sono forate a 14,50 mm; seconda canna rigata il 28 dicembre 2026, vedi `2026-12-28_22`"),
+                 ("Bossoli da 14,50 mm", "Coppette d'ottone", "✅ Fatti e contati validi il 20 dicembre"),
+                 ("Imbocco dei tunnel", "19 metri di linea: Varrik ne ha 65 nuovi", "✅ Morning del 28: linea stesa, sesto apparecchio montato"),
+                 ("Cella della soda", "Vaso poroso", "✅ Due celle in funzione. Al Pre-dawn del 29 Gromm porta i vasi di soda forte al recipiente ([decisione](decisioni.md#7-lega-alluminio-litio))"),
+                 ("Sei apparecchi con gancio", "—", "✅ Fatti; coperchio sui dodici bulloni, una carica ogni due giorni fino al 29 dicembre circa"),
+                 ("Polvere nera", "—", "⏹️ **Produzione chiusa** (Davide, 28 dicembre 13:19). Evening del 28 ✅: tutta a Gundren, vedi il passo 1 della scala"),
+                 ("Gatling", "—", "✅ A otto canne, montata sul carro da 2000 libbre; l'ultimo sacco da 25 libbre è finito, la Gatling a otto canne spara"),
+                 ("Recipiente a pressione", "Bauxite", "🔄 I due recipienti sono in pressione; il telaio ha due barre di rinforzo e quattro contenitori vuoti accanto"))
+        self.assertEqual(self.pezzi(*buone, fuori="Tre o quattro progetti aperti insieme. La storia dei passi da 1 a 25 resta nella scala.\n\n> **In pausa** (27 dicembre, 18:35): il minerale si porta col Brak."), [])
+        # la prima parola di una voce che non dice che cos'è («Pezzi della fonte») non fa di «due pezzi» una scorta
+        self.assertEqual(self.pezzi(("Coperchio", "—", "✅ In due pezzi, chiuso con 12 bulloni")), [])
+
+    def test_la_tabella_delle_scorte_si_legge_per_intero(self):
+        f = self.finta / "allineamenti" / "scorte.md"
+        casi = ((("| Polvere nera | Tutta a Gundren | — | — |", "| Polvere nera | Tutta a Gundren | 13 | contenitori | — | — |"), "«Polvere nera»: ha 6 celle, ne servono 4"),
+                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | 12 finiti | Julia | Macchine |\n| Motori elettrici | 13 | Julia | Macchine |"), "«Motori elettrici»: c'è due volte"),
+                (("| Motori elettrici | 12 finiti | Julia | Macchine |", "| Motori elettrici | — | Julia | Macchine |"), "«Motori elettrici»: «Quanto» è vuoto"),
+                (("| Voce | Quanto | Fonte | Per cosa |", "| Voce | Quanto | Per cosa |"), "la tabella di «Scorte» ha le colonne «Voce | Quanto | Per cosa»"),
+                (("| Lavoro | Resa | Fonte |\n|---|---|---|\n", ""), "la tabella di «Rese per turno» ha le colonne «Mattoni refrattari, Lollino | 18 per turno | Noon del 28»"),
+                (("## Rese per turno\n\n| Lavoro | Resa | Fonte |\n|---|---|---|\n| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |\n| Soda caustica forte, Vera | da 5 a 6 vasi | Midnight del 28 |\n", "## Rese per turno\n"), "la tabella di «Rese per turno» non si legge"),
+                (("| Mattoni refrattari, Lollino | 18 per turno | Noon del 28 |", "| Mattoni refrattari, Lollino | 18 per turno |"), "«Mattoni refrattari, Lollino»: ha 2 celle, ne servono 3"))
+        for (vecchio, nuovo), atteso in casi:
+            self.assertEqual(self.SCORTE.count(vecchio), 1, vecchio)
+            f.write_text(self.SCORTE.replace(vecchio, nuovo), encoding="utf-8")
+            guai = self.guai()
+            self.assertEqual(len(guai), 1, (nuovo, guai))
+            self.assertIn(atteso, guai[0])
+        f.write_text(self.SCORTE.replace("| Polvere nera |", "\n| Polvere nera |"), encoding="utf-8")  # una riga vuota non spezza la tabella
+        self.assertEqual((self.guai(), len(P.scorte("2026-12-29_02")["voci"])), ([], 7))
+
     def test_un_rimando_morto_si_vede_in_qualunque_pagina_viva(self):
         (self.finta / "operativa" / "nota.md").write_text("Vedi la [decisione](../allineamenti/decisioni.md#non-piu) e il [piano](../allineamenti/decisioni.md#doppio).\n", encoding="utf-8")
         (self.finta / "storico").mkdir()
@@ -424,6 +515,9 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertIn(f"**Ultimo turno verificato** · {d['turno']} ·", scritto)
         for n in P.ORDINE:
             self.assertIn(f"| {n} | ", scritto)
+        parte = scritto[scritto.index("## Scorte"):scritto.index("## Macchine")]  # le scorte: dove stanno e quali sono cambiate, senza i numeri
+        self.assertIn(f"{len(d['scorte']['voci'])} voci", parte)
+        self.assertEqual(P.quantita(parte, P.nomi_scorte()), [])
 
 
 class SuGit(unittest.TestCase):

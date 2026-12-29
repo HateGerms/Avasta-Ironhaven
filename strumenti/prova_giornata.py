@@ -8,7 +8,7 @@ terminale come li chiama il giro: lettura leggera e `gear.py ricomponi`, `manute
 `piano.py scadenze`, `nuovo`, `correggi`, `breve`, `segna`, `segna-tutti`, `manca`, e `pagina.py`. Il sito è finto:
 due caselle a testa, che scorrono quando il turno gira. Nei primi sei turni mette alla prova i casi storti, ognuno
 nella sua fase: giro interrotto e ripreso, casella non salvata, caselle scambiate, scheda senza turno, intestazioni
-perse, ordine corretto con e senza riga in italiano, casella in più scritta a mano da Davide e poi adottata, server
+perse, quantità di scorta scritta nei progetti, ordine corretto con e senza riga in italiano, casella in più scritta a mano da Davide e poi adottata, server
 che non rilegge un personaggio, `--dopo` sbagliato. Se nel diario di Aron ci sono macchine segnate assenti, al primo
 turno le chiude come dopo una risposta dello sviluppatore, e guarda che valgano come nominate (Davide, 28 dicembre). Dopo ogni turno della giornata, e intorno al cambio del mese,
 rifà tutte le prove, l'autotest di check.py e i controlli di manutenzione, componenti e pagina.
@@ -366,6 +366,15 @@ def un_turno(turno, piena, con_prove, primo=False):
         rc, o = giro("strumenti/pagina.py")
         dico("e così una tabella delle attese con un'altra forma", rc != 0 and "Le attese hanno una forma sola" in o, o[-300:])
         attese.write_text(buone, encoding="utf-8")
+        # le quantità stanno solo nelle scorte: un numero di scorta scritto nei progetti ferma la chiusura, e così una riga delle scorte che la pagina non leggerebbe
+        for pagina_a_mano, guasta, atteso, nome in (
+                (COPIA / "allineamenti" / "progetti.md", lambda t: t + "\nProva: al laboratorio ci sono 8 vasi di soda forte.\n", "«8 vasi", "una quantità di scorta scritta nei progetti ferma la chiusura del giro"),
+                (COPIA / "allineamenti" / "scorte.md", lambda t: t.replace("|---|---|---|---|\n", "|---|---|---|---|\n| Prova | 3 vasi |\n", 1), "«Prova»: ha 2 celle, ne servono 4", "e così una riga delle scorte con una cella in meno")):
+            buona = pagina_a_mano.read_text(encoding="utf-8")
+            pagina_a_mano.write_text(guasta(buona), encoding="utf-8")
+            rc, o = giro("strumenti/pagina.py")
+            dico(nome, rc != 0 and atteso in o and "stato.md non toccati" in o, o[-400:])
+            pagina_a_mano.write_text(buona, encoding="utf-8")
         (COPIA / "stato.md").write_text("# Stato\n\nScritto a mano, con un fatto che le altre pagine non dicono.\n", encoding="utf-8")
     rc, o = giro("strumenti/pagina.py")
     scritto = (COPIA / "stato.md").read_text(encoding="utf-8")
