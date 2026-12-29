@@ -2,7 +2,7 @@
 
 Mondo **Atlas** · Ora di Dublino · Repository pubblico dal 28 dicembre 2026, `HateGerms/Avasta-Ironhaven` · ID `1509516611` · ramo `main`
 
-**Resoconto per Davide** · [Atlas oggi](https://hategerms.github.io/Avasta-Ironhaven/), la pagina per il telefono: si aggiorna a ogni giro ([come](operativa/pagina.md)).
+**Resoconto per Davide** · [Atlas oggi](https://hategerms.github.io/Avasta-Ironhaven/), la pagina per il telefono, in inglese («Atlas Today»): si aggiorna a ogni giro ([come](operativa/pagina.md)).
 
 ## 1. Memoria operativa
 

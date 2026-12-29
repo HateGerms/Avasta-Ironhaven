@@ -19,7 +19,7 @@ FRESCA = 5  # giorni: una macchina citata di recente è già viva e non ha bisog
 ROTAZIONE = ("Aron", "Affiancato", "Specialista", "Verifica")  # Specialista e Verifica: guardare e oliare, senza riparazioni
 FUORI = ("Scorta",)  # fuori casa, elencate a parte: Aron ci va da solo, senza scorta (Davide, 28 dicembre 2026)
 DATI = ("id", "settore", "bene", "fonte", "menzione", "accesso", "critico", "condizione", "postazione")
-NOMI = "allineamenti/nomi.csv"  # id, modello: come il narratore chiama ogni macchina
+NOMI = "allineamenti/nomi.csv"  # id, gruppo, modello: la categoria sulla pagina e come il narratore chiama ogni macchina
 STORICO = {
     "2026-12-23_10": "07zzzzze-stato-23-dicembre-giorno",
     "2026-12-23_14": "07zzzzzf-stato-23-dicembre-pomeriggio",
@@ -373,19 +373,24 @@ def sezione_scadenze(beni, t):
     return linee
 
 
-def modelli(radice):
-    """Come il narratore chiama ogni macchina: espressioni regolari da allineamenti/nomi.csv."""
+def nomi(radice):
+    """Le righe di allineamenti/nomi.csv: di ogni macchina intera la categoria e come la chiama il narratore."""
     p = Path(radice) / NOMI
     if not p.exists():
         return {}
     with p.open(encoding="utf-8", newline="") as f:
         righe = list(csv.DictReader(f))
-    mod = {}
+    viste = {}
     for r in righe:
-        esigi(set(r) == {"id", "modello"} and r["id"] and r["modello"] and r["id"] not in mod,
+        esigi(set(r) == {"id", "gruppo", "modello"} and all(r.values()) and r["id"] not in viste,
               "Riga di nomi.csv incompleta o ripetuta")
-        mod[r["id"]] = re.compile(r["modello"], re.I)
-    return mod
+        viste[r["id"]] = r
+    return viste
+
+
+def modelli(radice):
+    """Come il narratore chiama ogni macchina: espressioni regolari da allineamenti/nomi.csv."""
+    return {k: re.compile(r["modello"], re.I) for k, r in nomi(radice).items()}
 
 
 RICHIESTA = "[ripete il nostro ordine] "

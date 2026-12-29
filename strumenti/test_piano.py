@@ -99,10 +99,10 @@ class TestPiano(unittest.TestCase):
             self.assertEqual(json.loads(f.read_text(encoding="utf-8"))["riletti"]["Nyx"], [])
             lette = json.dumps({n: [piano.impronta(f"Do the work of {n}."), None] for n in ORDINE})
             fatto = giro("segna-tutti", str(f), json.dumps(lette))  # scritto due volte, come lo rende il browser
-            self.assertEqual(fatto.returncode, 1)                   # gli ordini ci sono, mancano le righe in italiano
-            self.assertEqual(fatto.stdout.count("manca la riga in italiano"), len(ORDINE))
+            self.assertEqual(fatto.returncode, 1)                   # gli ordini ci sono, mancano le righe brevi
+            self.assertEqual(fatto.stdout.count("manca la riga breve"), len(ORDINE))
             righe = Path(d) / "righe.json"
-            righe.write_text(json.dumps({n: [f"Il lavoro di {n}."] for n in ORDINE}), encoding="utf-8")
+            righe.write_text(json.dumps({n: [f"The work of {n}."] for n in ORDINE}), encoding="utf-8")
             fatto = giro("breve", str(f), str(righe))
             self.assertEqual((fatto.returncode, fatto.stdout.strip()), (0, "completo"))
 
@@ -197,10 +197,10 @@ class TestPiano(unittest.TestCase):
         attese = ATTESE + """
 | Cosa | Chi | Quando |
 |---|---|---|
-| Ibisco | Kacia | [scade 2026-12-29_18] Midnight del 28: la chiede Vera. Al giro delle 22:35: se i fasci sono a bagno |
+| Ibisco | Kacia | [scade 2026-12-29_18] Midnight of Dec 28: la chiede Vera. Al giro delle 22:35: se i fasci sono a bagno |
 | Macchine | Aron | [scade 2026-12-30_14] al giro delle 22:35 quali ha fatto |
-| Mulino | Durin | [scade 2026-12-30_14] Pre-dawn del 29: riposo. Poi le sfere |
-| Lontana | — | [scade 2026-12-30_14] Midnight del 280 e giro delle 06:35 |
+| Mulino | Durin | [scade 2026-12-30_14] Pre-dawn of Dec 29: riposo. Poi le sfere |
+| Lontana | — | [scade 2026-12-30_14] Midnight of Dec 280 e giro delle 06:35 |
 """
         nomi = lambda dest: [r.split("|")[1].strip() for r in piano.scadenze(dest, attese)]
         self.assertEqual(nomi(["2026-12-29_02", "2026-12-29_06"]), ["Fonte", "Volt", "Stazione", "Ibisco", "Macchine", "Mulino"])
@@ -217,9 +217,9 @@ class TestPiano(unittest.TestCase):
     # --- dopo il terzo controllo di ChatGPT, 28 dicembre 2026 ---
 
     def notte(self, turno="2026-12-28_22"):
-        """Un piano della Midnight, di quelli nuovi: due caselle a testa, con le righe in italiano."""
+        """Un piano della Midnight, di quelli nuovi: due caselle a testa, con le righe brevi."""
         testi = {n: [f"Sleep, {n}.", f"Morning work of {n}."] for n in ORDINE}
-        return piano.nuovo(turno, testi, brevi={n: [f"{n} dorme.", f"{n} lavora."] for n in ORDINE})
+        return piano.nuovo(turno, testi, brevi={n: [f"{n} sleeps.", f"{n} works."] for n in ORDINE})
 
     def sul_sito(self, p, dopo=None):
         """Ciò che il server restituisce quando sul sito c'è tutto il piano."""
@@ -320,25 +320,25 @@ class TestPiano(unittest.TestCase):
         self.assertEqual(piano.segna_tutti(p, vecchie), [])
         self.assertTrue(piano.completo(p))
 
-    def test_correggi_non_lascia_la_riga_in_italiano_di_prima(self):
+    def test_correggi_non_lascia_la_riga_breve_di_prima(self):
         p = self.notte()
         piano.segna_tutti(p, self.sul_sito(p))
         self.assertEqual(piano.brevi_mancanti(p), [])
         piano.correggi(p, "Julia", 2, "Run the brine cells.", "Davide", "2026-12-29T02:40Z")
-        self.assertEqual(p["in_breve"]["Julia"], ["Julia dorme.", ""])
-        self.assertEqual(piano.brevi_mancanti(p), ["Julia casella 2: manca la riga in italiano"])
+        self.assertEqual(p["in_breve"]["Julia"], ["Julia sleeps.", ""])
+        self.assertEqual(piano.brevi_mancanti(p), ["Julia casella 2: manca la riga breve"])
         self.assertEqual(piano.manca(p), ["Julia casella 2: da rileggere dal sito"])
-        piano.correggi(p, "Iris", 2, "Rifle the third barrel.", "Davide", "2026-12-29T02:41Z", "Iris riga la terza canna.")
-        self.assertEqual(p["in_breve"]["Iris"][1], "Iris riga la terza canna.")
-        piano.metti_brevi(p, {"Julia": ["Julia dorme.", "Julia manda le celle."]})
+        piano.correggi(p, "Iris", 2, "Rifle the third barrel.", "Davide", "2026-12-29T02:41Z", "Iris rifles the third barrel.")
+        self.assertEqual(p["in_breve"]["Iris"][1], "Iris rifles the third barrel.")
+        piano.metti_brevi(p, {"Julia": ["Julia sleeps.", "Julia runs the cells."]})
         self.assertEqual(piano.brevi_mancanti(p), [])
         p["testi"]["Nyx"][0] = "A text changed by hand."          # cambiato senza passare da correggi
-        self.assertEqual(piano.brevi_mancanti(p), ["Nyx casella 1: la riga in italiano parla del testo di prima"])
+        self.assertEqual(piano.brevi_mancanti(p), ["Nyx casella 1: la riga breve parla del testo di prima"])
         self.assertEqual(piano.brevi_mancanti(p, dopo="2026-12-29_02"), [])  # la casella girata non si guarda più
         senza = piano.nuovo("2026-12-29_06", {n: ["Work."] for n in ORDINE})
         self.assertEqual(len(piano.brevi_mancanti(senza)), len(ORDINE))
         with self.assertRaisesRegex(ValueError, "non l'ordine"):
-            piano.nuovo("2026-12-28_22", {n: ["Sleep.", None] for n in ORDINE}, brevi={"Vera": ["Dorme.", "Lavora."]})
+            piano.nuovo("2026-12-28_22", {n: ["Sleep.", None] for n in ORDINE}, brevi={"Vera": ["Sleeps.", "Works."]})
 
     # --- dopo il quarto controllo di ChatGPT, 28 dicembre 2026: ciò che arriva storto si rifiuta prima di toccare il piano ---
 
@@ -356,9 +356,9 @@ class TestPiano(unittest.TestCase):
             self.assertIn("non c'è", o)
             self.assertEqual(f.read_text(encoding="utf-8"), prima)
             (Path(d) / "nuovo.txt").write_text("You, Nyx, tan the hides this morning.\n", encoding="utf-8")
-            rc, o = self.da_terminale("correggi", f, "Nyx", 2, Path(d) / "nuovo.txt", "prova", "Nyx concia le pelli.")
+            rc, o = self.da_terminale("correggi", f, "Nyx", 2, Path(d) / "nuovo.txt", "prova", "Nyx tans the hides.")
             dopo = json.loads(f.read_text(encoding="utf-8"))
-            self.assertEqual((dopo["testi"]["Nyx"][1], dopo["in_breve"]["Nyx"][1]), ("You, Nyx, tan the hides this morning.", "Nyx concia le pelli."))
+            self.assertEqual((dopo["testi"]["Nyx"][1], dopo["in_breve"]["Nyx"][1]), ("You, Nyx, tan the hides this morning.", "Nyx tans the hides."))
             for comando in (("nuovo", "2026-12-29_06", Path(d) / "manca.json"), ("breve", f, Path(d) / "manca.json"), ("segna-tutti", f, Path(d) / "manca.json"), ("manca", Path(d) / "manca.json")):
                 rc, o = self.da_terminale(*comando)
                 self.assertNotEqual(rc, 0, comando)
@@ -440,13 +440,13 @@ class TestPiano(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     uso()
 
-    def test_in_un_piano_nuovo_la_riga_in_italiano_porta_l_impronta(self):
+    def test_in_un_piano_nuovo_la_riga_breve_porta_l_impronta(self):
         p = self.notte()
         piano.segna_tutti(p, self.sul_sito(p))
         p["testi"]["Nyx"][1] = "Changed by hand."
         piano.segna(p, "Nyx", 2, "Changed by hand.")
         p["breve_di"]["Nyx"][1] = None                          # tolta l'impronta: la riga di prima passerebbe per buona
-        self.assertEqual(piano.brevi_mancanti(p), ["Nyx casella 2: la riga in italiano non è legata al suo testo, rimetterla con piano.py breve"])
+        self.assertEqual(piano.brevi_mancanti(p), ["Nyx casella 2: la riga breve non è legata al suo testo, rimetterla con piano.py breve"])
         del p["breve_di"]
         self.assertEqual(len(piano.brevi_mancanti(p)), 2 * len(ORDINE))
         vecchio = self.notte("2026-12-27_22"); del vecchio["breve_di"]   # un piano di prima resta com'era
@@ -456,17 +456,17 @@ class TestPiano(unittest.TestCase):
         attese = ATTESE + """
 | Cosa | Chi | Quando |
 |---|---|---|
-| Ibisco | Kacia | [scade 2026-12-29_18] Midnight del 28: la chiede Vera. Al giro delle 22:35: se i fasci sono a bagno |
-| Canne, due forate alla Midnight del 28 | Iris | [scade 2026-12-29_02] Al giro delle 22:35: se sono due la riga si chiude |
-| Forno | Lollino | [scade 2026-12-29_06] Per il Morning del 29: il controllo per primo |
-| Lampada, di Baldrik dal Pre-dawn del 29 | Baldrik, vista alla Midnight del 28 | Al bisogno |
+| Ibisco | Kacia | [scade 2026-12-29_18] Midnight of Dec 28: la chiede Vera. Al giro delle 22:35: se i fasci sono a bagno |
+| Canne, due forate alla Midnight of Dec 28 | Iris | [scade 2026-12-29_02] Al giro delle 22:35: se sono due la riga si chiude |
+| Forno | Lollino | [scade 2026-12-29_06] Per il Morning of Dec 29: il controllo per primo |
+| Lampada, di Baldrik dal Pre-dawn of Dec 29 | Baldrik, vista alla Midnight of Dec 28 | Al bisogno |
 | Console | — | [scade 2026-12-29_02] richiamo |
 """
         dest = ["2026-12-29_02", "2026-12-29_06"]
         perche = {r.split("|")[1].strip().split(",")[0]: piano.perche(r, dest) for r in piano.righe_attese(attese)}
-        self.assertEqual(perche["Ibisco"], (["Midnight del 28", "giro delle 22:35"], [], []))
+        self.assertEqual(perche["Ibisco"], (["Midnight of Dec 28", "giro delle 22:35"], [], []))
         self.assertEqual(perche["Canne"], (["giro delle 22:35"], [], ["scade 2026-12-29_02"]))
-        self.assertEqual(perche["Forno"], ([], ["Morning del 29"], ["scade 2026-12-29_06"]))
+        self.assertEqual(perche["Forno"], ([], ["Morning of Dec 29"], ["scade 2026-12-29_06"]))
         self.assertEqual(perche["Volt"][:2], ([], ["ogni Pre-dawn"]))
         self.assertEqual(perche["Lampada"], ([], [], []))  # nomi nella storia, non nel da farsi
         gruppi = [[r.split("|")[1].strip().split(",")[0] for _, r in righe] for _, righe in piano.dovute(dest, attese)]
@@ -478,7 +478,7 @@ class TestPiano(unittest.TestCase):
         condizioni = piano.a_condizione()
         self.assertTrue(all(f"- {cosa} · {che}" in fatto.stdout for cosa, che in condizioni) and (not condizioni or "SE SUCCEDE" in fatto.stdout))
         self.assertEqual([t for t, _ in piano.a_condizione("| Cosa | Chi e dove | Da dove nasce | Quando, e che cosa si guarda |\n|---|---|---|---|\n"
-                                                           "| **Ospiti** | Zone D | — | [se compaiono in una cronaca] Riserbo |\n| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning del 29 |\n")], ["**Ospiti**"])
+                                                           "| **Ospiti** | Zone D | — | [se compaiono in una cronaca] Riserbo |\n| **Forno** | Lollino | Vera | [scade 2026-12-29_06] Morning of Dec 29 |\n")], ["**Ospiti**"])
 
 
 def scheda(n, voci, scene=("Una scena",), **altro):
@@ -562,7 +562,7 @@ class TestTurniGirati(unittest.TestCase):
     def setUp(self):
         self.cartella = Path(tempfile.mkdtemp())
         self.testi = {n: [f"Sleep well, {n}.", f"Do the morning work of {n}."] for n in ORDINE}
-        self.brevi = {n: [f"{n} dorme.", f"{n} lavora."] for n in ORDINE}
+        self.brevi = {n: [f"{n} sleeps.", f"{n} works."] for n in ORDINE}
         self.p = piano.nuovo("2026-12-28_22", json.loads(json.dumps(self.testi)), brevi=self.brevi)
         piano.segna_tutti(self.p, {n: [gear.impronta_testo(t[0]), gear.impronta_testo(t[1])] for n, t in self.testi.items()})
         self.f = self.cartella / "piano.json"
@@ -597,16 +597,16 @@ class TestTurniGirati(unittest.TestCase):
         nuovo = self.file("nuovo.txt", "Different text.")
         for comando in (["correggi", str(self.f), "Nyx", "1", nuovo, "prova", "sintesi", "--dopo", "2026-12-29_02"],
                         ["segna", str(self.f), "Nyx", "1", *map(str, gear.impronta_testo(self.testi["Nyx"][0])), "--dopo", "2026-12-29_02"],
-                        ["breve", str(self.f), self.file("righe.json", {"Nyx": ["Nyx fa altro.", "Nyx lavora."]}), "--dopo", "2026-12-29_02"]):
+                        ["breve", str(self.f), self.file("righe.json", {"Nyx": ["Nyx does something else.", "Nyx lavora."]}), "--dopo", "2026-12-29_02"]):
             with self.assertRaisesRegex(ValueError, "già girato"):
                 piano.terminale(comando)
             self.assertEqual(self.f.read_bytes(), prima, comando[0])
         # la casella che deve ancora girare si corregge, e torna da rileggere
         self.assertEqual(piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"]), ("completo", 0))
-        scritto, codice = piano.terminale(["correggi", str(self.f), "Nyx", "2", nuovo, "prova", "Nyx fa altro.", "--dopo", "2026-12-29_02"])
+        scritto, codice = piano.terminale(["correggi", str(self.f), "Nyx", "2", nuovo, "prova", "Nyx does something else.", "--dopo", "2026-12-29_02"])
         self.assertEqual((scritto, codice), ("Nyx casella 2: da rileggere dal sito", 1))
         p = json.loads(self.f.read_text(encoding="utf-8"))
-        self.assertEqual((p["testi"]["Nyx"], p["in_breve"]["Nyx"]), (["Sleep well, Nyx.", "Different text."], ["Nyx dorme.", "Nyx fa altro."]))
+        self.assertEqual((p["testi"]["Nyx"], p["in_breve"]["Nyx"]), (["Sleep well, Nyx.", "Different text."], ["Nyx sleeps.", "Nyx does something else."]))
 
     def test_un_dopo_che_non_esiste_si_rifiuta_anche_se_il_turno_girato_si_sa_gia(self):
         vera = piano.RADICE
@@ -637,11 +637,11 @@ class TestTurniGirati(unittest.TestCase):
             f.write_bytes(prima)
             # col turno risolto sbagliato: il piano «di dopo il Pre-dawn» non esiste, ma il suo turno, il Morning, è già girato
             (self.cartella / "letture" / "2026-12-29_06.json").write_text("{}", encoding="utf-8")
-            morning = self.file("morning.json", {"testi": {n: [t[1]] for n, t in self.testi.items()}, "in_breve": {n: ["Sintesi non verificata"] for n in self.testi}})
-            with self.assertRaisesRegex(ValueError, "2026-12-29_02.json non si scrive: è il piano di dopo Pre-dawn del 29, e Morning è già girato"):
+            morning = self.file("morning.json", {"testi": {n: [t[1]] for n, t in self.testi.items()}, "in_breve": {n: ["Unchecked summary"] for n in self.testi}})
+            with self.assertRaisesRegex(ValueError, "2026-12-29_02.json non si scrive: è il piano di dopo Pre-dawn of Dec 29, e Morning è già girato"):
                 piano.terminale(["nuovo", "2026-12-29_02", morning])
             self.assertFalse((self.cartella / "piani" / "2026-12-29_02.json").exists())                # la richiesta del turno chiuso resta quella di allora
-            noon = self.file("noon.json", {"testi": {n: [f"Do the noon work of {n}."] for n in self.testi}, "in_breve": {n: [f"{n} lavora."] for n in self.testi}})
+            noon = self.file("noon.json", {"testi": {n: [f"Do the noon work of {n}."] for n in self.testi}, "in_breve": {n: [f"{n} works."] for n in self.testi}})
             self.assertTrue(piano.terminale(["nuovo", "2026-12-29_06", noon])[0].endswith("2026-12-29_06.json"))  # il piano per un turno che deve ancora girare si scrive
             (self.cartella / "piani" / "2026-12-29_06.json").unlink()
             (self.cartella / "letture" / "2026-12-29_06.json").unlink()
@@ -651,22 +651,41 @@ class TestTurniGirati(unittest.TestCase):
             piano.RADICE = vera
 
     def test_il_mese_scritto_in_un_attesa_conta(self):
-        self.assertTrue(piano.nomina("Pre-dawn del 30: un richiamo", "2026-12-30_02"))
-        self.assertTrue(piano.nomina("Pre-dawn del 30 dicembre: un richiamo", "2026-12-30_02"))
-        self.assertFalse(piano.nomina("Pre-dawn del 30 gennaio: un richiamo", "2026-12-30_02"))
-        self.assertFalse(piano.nomina("Pre-dawn del 300: no", "2026-12-30_02"))
-        riga = "| **Console** | Vera | Davide | [scade 2027-01-30_02] Pre-dawn del 30 gennaio: un richiamo dentro un lavoro vero |"
+        self.assertTrue(piano.nomina("Pre-dawn of Dec 30: a mention", "2026-12-30_02"))
+        self.assertFalse(piano.nomina("Pre-dawn of Jan 30: a mention", "2026-12-30_02"))
+        self.assertFalse(piano.nomina("Pre-dawn of Dec 300: no", "2026-12-30_02"))
+        riga = "| **Console** | Vera | Davide | [scade 2027-01-30_02] Pre-dawn of Jan 30: un richiamo dentro un lavoro vero |"
         self.assertEqual(piano.perche(riga, ["2026-12-30_02", "2026-12-30_06"]), ([], [], []))        # un mese prima non è da ordinare
-        self.assertEqual(piano.perche(riga, ["2027-01-30_02"])[1:], (["Pre-dawn del 30"], ["scade 2027-01-30_02"]))
-        self.assertEqual(piano.perche(riga.replace(" gennaio", ""), ["2026-12-30_02", "2026-12-30_06"])[1], ["Pre-dawn del 30"])  # senza mese vale come prima
+        self.assertEqual(piano.perche(riga, ["2027-01-30_02"])[1:], (["Pre-dawn of Jan 30"], ["scade 2027-01-30_02"]))
+        self.assertEqual(piano.perche(riga.replace("Jan 30", "Dec 30"), ["2026-12-30_02", "2026-12-30_06"])[1], ["Pre-dawn of Dec 30"])
 
-    def test_le_righe_in_italiano_dei_turni_girati_si_possono_ripetere_ma_non_cambiare(self):
+    def test_un_turno_si_nomina_in_una_forma_sola(self):
+        """La pagina è in inglese (Davide, 29 dicembre 2026): «Midnight of Dec 28», e le altre forme si riconoscono come sbagliate."""
+        self.assertEqual(piano.nome_turno("2026-12-28_22"), "Midnight of Dec 28")
+        self.assertEqual([piano.nome_turno(f"2027-{m:02}-05_06").split()[2] for m in range(1, 13)], list(piano.MESI))
+        for storta in ("Midnight del 28", "Evening del 29 dicembre", "Pre-dawn dell'1", "Midnight of 28", "Midnight of the 28th: rest", "Midnight of December 28", "Midnight, Dec 28", "Midnight on Dec 28"):
+            self.assertTrue(piano.STORTO.search(storta), storta)
+            self.assertFalse(piano.NOMINATO.search(storta), storta)
+        for buona in ("Midnight of Dec 28", "in the Evening and Midnight of Dec 27", "at the Noon of Dec 28, 14 bundles", "Morning, then sleep", "At Midnight 80 bricks were ready", "Dec 28, 03:46"):
+            self.assertFalse(piano.STORTO.search(buona), buona)
+
+    def test_una_riga_breve_in_italiano_si_rifiuta(self):
+        p = piano.nuovo("2026-12-29_06", {n: ["Work."] for n in ORDINE})
+        with self.assertRaisesRegex(ValueError, "Vera casella 1: la riga breve va scritta in inglese, e qui c'è «della»"):
+            piano.metti_brevi(p, {"Vera": ["Vera finisce i pezzi della cella."]})
+        piano.metti_brevi(p, {"Vera": ["Vera runs the two soda cells; Kacia finishes the hides and says how many."]})
+        self.assertEqual(p["in_breve"]["Vera"], ["Vera runs the two soda cells; Kacia finishes the hides and says how many."])
+        for inglese in ("One firing gave 80 good bricks out of 84.", "Al dente, per hour, in a line.", "", "see `turno`"):
+            self.assertIsNone(piano.in_italiano(inglese), inglese)
+        self.assertEqual(piano.in_italiano("Iris prova la terza canna."), "la")
+
+    def test_le_righe_brevi_dei_turni_girati_si_possono_ripetere_ma_non_cambiare(self):
         piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"])
         legame = json.loads(self.f.read_text(encoding="utf-8"))["breve_di"]["Iris"][0]
-        scritto, codice = piano.terminale(["breve", str(self.f), self.file("righe.json", {"Iris": ["Iris dorme.", "Iris prova la canna."]}), "--dopo", "2026-12-29_02"])
+        scritto, codice = piano.terminale(["breve", str(self.f), self.file("righe.json", {"Iris": ["Iris sleeps.", "Iris tests the barrel."]}), "--dopo", "2026-12-29_02"])
         self.assertEqual((scritto, codice), ("completo", 0))
         p = json.loads(self.f.read_text(encoding="utf-8"))
-        self.assertEqual((p["in_breve"]["Iris"], p["breve_di"]["Iris"][0]), (["Iris dorme.", "Iris prova la canna."], legame))
+        self.assertEqual((p["in_breve"]["Iris"], p["breve_di"]["Iris"][0]), (["Iris sleeps.", "Iris tests the barrel."], legame))
 
     def test_un_piano_del_repo_sa_da_solo_quali_turni_sono_girati(self):
         f = piano.RADICE / "piani" / "2026-12-28_18.json"  # il suo solo turno, la Midnight del 28, ha la lettura salvata

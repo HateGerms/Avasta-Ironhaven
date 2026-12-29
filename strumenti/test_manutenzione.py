@@ -90,8 +90,8 @@ class Manutenzione(unittest.TestCase):
 
     def scrivi_nomi_e_lettura(self, turno, scene):
         (self.root / "allineamenti" / "nomi.csv").write_text(
-            "id,modello\n" + "".join(f"{b['id']},{b['id']}\n" for b in self.catalogo if b['id'] not in ("tornio", "fresa"))
-            + "tornio,\\blathe\\b(?![- ]bed)(?! tool)\nfresa,milling machine\n", encoding="utf-8")
+            "id,gruppo,modello\n" + "".join(f"{b['id']},Workshop,{b['id']}\n" for b in self.catalogo if b['id'] not in ("tornio", "fresa"))
+            + "tornio,Workshop,\\blathe\\b(?![- ]bed)(?! tool)\nfresa,Workshop,milling machine\n", encoding="utf-8")
         d = self.root / "letture"
         d.mkdir(exist_ok=True)
         (d / (turno + ".json")).write_text(json.dumps({"Iris": {"scene": scene, "intestazione": "use the milling machine"}}),

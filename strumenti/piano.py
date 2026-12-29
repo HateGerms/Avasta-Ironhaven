@@ -2,9 +2,9 @@
 e spunta delle caselle rilette dal sito. Nessun accesso al gioco.
 
     python3 strumenti/piano.py scadenze 2026-12-27_06             # righe delle attese dovute: da verificare, da ordinare, scadute, a condizione
-    python3 strumenti/piano.py nuovo 2026-12-27_02 testi.json       # crea piani/<turno risolto>.json, con le righe in italiano
-    python3 strumenti/piano.py breve piani/X.json righe.json        # mette o cambia le righe in italiano
-    python3 strumenti/piano.py correggi piani/X.json Nyx 1 testo.txt "perché" "riga in italiano"
+    python3 strumenti/piano.py nuovo 2026-12-27_02 testi.json       # crea piani/<turno risolto>.json, con le righe brevi
+    python3 strumenti/piano.py breve piani/X.json righe.json        # mette o cambia le righe brevi
+    python3 strumenti/piano.py correggi piani/X.json Nyx 1 testo.txt "perché" "riga breve"
     python3 strumenti/piano.py segna-tutti piani/X.json impronte.json [--dopo TURNO] [--in-piu Nyx,Iris]   # ciò che dà window.__serverImpronte()
     python3 strumenti/piano.py segna piani/X.json Nyx 1 IMPRONTA LUNGHEZZA [SECONDA IMPRONTA]
     python3 strumenti/piano.py manca piani/X.json [--dopo TURNO]   # che cosa manca per chiudere il piano
@@ -31,7 +31,19 @@ OGNI_GIRO = re.compile(r"\[ogni giro\]")
 OGNI_FASE = re.compile(r"\[ogni (" + "|".join(TURNI) + r")\]")
 SE = re.compile(r"^\[se [^\]]+\]")
 CHIAVE = re.compile(r"\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)")
-MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+# Come si nomina un turno in ciò che i programmi leggono: «Midnight of Dec 28», sempre col mese (Davide, 29 dicembre 2026:
+# la pagina è in inglese). È la sola forma, e sta solo qui: chi la cerca e chi la scrive passano da queste righe.
+MESI = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+NOMINATO = re.compile(r"\b(" + "|".join(TURNI) + r") of (" + "|".join(MESI) + r") (\d{1,2})(?!\d)")
+# Lo stesso turno scritto in un altro modo («Midnight del 28», «Midnight of 28», «Midnight of December 28»): nessun
+# programma lo vedrebbe, e ciò che dice non arriverebbe dove deve.
+STORTO = re.compile(r"\b(?:" + "|".join(TURNI) + r")(?: del(?:l')? ?\d{1,2}[°º]?|,? (?:of|on) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b(?!:\d)|,? (?:of |on )?(?:"
+                    + "|".join(MESI) + r")[a-z]+ \d{1,2}|,? (?:on )?(?:" + "|".join(MESI) + r") \d{1,2})(?!\d)")
+# Parole che l'inglese non ha: bastano a vedere una riga rimasta in italiano. Minuscole, perché «Al» o «Il» possono
+# essere altro; «per», «come», «in», «a» sono anche inglesi e non ci sono.
+ITALIANO = re.compile(r"[àèéìòù]|\b(?:il|lo|la|le|gli|un|che|di|del|dello|della|dei|degli|delle|nel|nello|nella|nei|nelle|sul|sulla|sui|sulle|al|allo|alla|ai|alle|"
+                      r"dal|dalla|dai|dalle|una|uno|con|sono|dopo|anche|ancora|poi|ogni|senza|questo|questa|quello|quella|altri|altre|tre|quattro|"
+                      r"cinque|vasi|mattoni|lingotti|libbre|carichi|turno|fatto|fatti|finito|finiti|manca|resta|porta|prende|dorme)\b")
 NUOVI_DA = "2026-12-28_22"  # da questo piano in poi ogni spunta porta l'impronta del testo riletto dal server
 
 
@@ -89,11 +101,21 @@ def destinazioni(risolto):
     return [(t + timedelta(hours=h)).strftime("%Y-%m-%d_%H") for h in passi]
 
 
+def nome_turno(turno):
+    """2026-12-28_22 -> Midnight of Dec 28."""
+    return f"{fase(turno)} of {MESI[int(turno[5:7]) - 1]} {int(turno[8:10])}"
+
+
 def nomina(testo, turno):
-    """Vero se un testo nomina quel turno, «Pre-dawn del 30»: non «del 300», e se dopo il giorno c'è scritto un mese
-    dev'essere il suo. «Pre-dawn del 30 gennaio» non è il Pre-dawn del 30 dicembre."""
-    modello = re.escape(f"{fase(turno)} del {int(turno[8:10])}") + r"(?!\d)°?(?:\s+(" + "|".join(MESI) + r")\b)?"
-    return any(not mm.group(1) or mm.group(1).lower() == MESI[int(turno[5:7]) - 1] for mm in re.finditer(modello, testo, re.I))
+    """Vero se un testo nomina quel turno, «Pre-dawn of Dec 30»: non il «30 gennaio», e non «Dec 300»."""
+    return any(mm.group(0) == nome_turno(turno) for mm in NOMINATO.finditer(testo))
+
+
+def in_italiano(testo):
+    """La parola che dice che una riga è rimasta in italiano, o None. Un aiuto, non un traduttore: vede le parole
+    più comuni, e una riga di due parole può sfuggirgli."""
+    trovata = ITALIANO.search(re.sub(r"`[^`]*`|\]\([^)]*\)", " ", testo or ""))
+    return trovata.group(0) if trovata else None
 
 
 def righe_attese(testo):
@@ -125,17 +147,17 @@ def per_il_terminale(riga, n=200):
 
 def perche(riga, dest):
     """Perché una riga delle attese tocca al giro che scrive i turni `dest`. Rende tre liste di motivi:
-    verifiche, se l'ultima cella (il da farsi) nomina il turno appena risolto o questo giro («Midnight del 28»,
-    «al giro delle 22:35»): prima si legge la cronaca, e ciò che è riuscito si chiude, non si ordina di nuovo;
+    verifiche, se l'ultima cella (il da farsi) nomina il turno appena risolto o questo giro («Midnight of Dec 28»,
+    «22:35 round», e «giro delle 22:35» nelle righe che restano in italiano): prima si legge la cronaca, e ciò che è riuscito si chiude, non si ordina di nuovo;
     ordini, se la riga vale a ogni giro o a questa fase, o se il da farsi nomina un turno da scrivere adesso;
     scadute, se la sua scadenza è arrivata. I nomi dei turni si cercano solo nel da farsi: nelle altre celle sono storia."""
     fasi, ultima = {fase(d) for d in dest}, max(dest)
     risolto = (datetime.strptime(min(dest), "%Y-%m-%d_%H") - timedelta(hours=4)).strftime("%Y-%m-%d_%H")
     da_farsi = re.split(r"(?<!\\)\|", riga.strip().strip("|"))[-1]
-    nome = lambda x: f"{fase(x)} del {int(x[8:10])}"
-    verifiche = ([nome(risolto)] if nomina(da_farsi, risolto) else []) + [n for n in (f"giro delle {risolto[-2:]}:35",) if re.search(re.escape(n) + r"(?!\d)", da_farsi, re.I)]
+    ora = f"{risolto[-2:]}:35"
+    verifiche = ([nome_turno(risolto)] if nomina(da_farsi, risolto) else []) + ([f"giro delle {ora}"] if re.search(rf"\bgiro delle {ora}(?!\d)|(?<!\d){ora} round\b", da_farsi, re.I) else [])
     ordini = (["ogni giro"] if OGNI_GIRO.search(riga) else []) + [f"ogni {f}" for f in OGNI_FASE.findall(riga) if f in fasi]
-    ordini += [nome(d) for d in dest if nomina(da_farsi, d)]
+    ordini += [nome_turno(d) for d in dest if nomina(da_farsi, d)]
     scadute = [f"scade {x}" for x in SCADE.findall(riga) if x <= ultima]
     return verifiche, ordini, scadute
 
@@ -186,7 +208,7 @@ def _un_ripiego(testi):
 
 def nuovo(risolto, testi, note="", brevi=None):
     """testi = {nome: [prima, seconda o None]}, una voce per ciascuno degli undici. La prima casella c'è sempre.
-    brevi = {nome: [riga, riga]}: le righe in italiano per Davide, una per ogni casella che ha un ordine."""
+    brevi = {nome: [riga, riga]}: le righe brevi per Davide, in inglese, una per ogni casella che ha un ordine."""
     dest = destinazioni(risolto)
     if set(testi) != set(ORDINE):
         raise ValueError("Servono i testi di tutti gli undici")
@@ -202,34 +224,36 @@ def nuovo(risolto, testi, note="", brevi=None):
 
 
 def _breve(p, nome, casella, riga):
-    """La riga in italiano di una casella, legata al testo di cui parla: se il testo cambia, la riga non vale più."""
+    """La riga breve di una casella, legata al testo di cui parla: se il testo cambia, la riga non vale più."""
     _casella(p, nome, casella)
     righe = p.setdefault("in_breve", {}).setdefault(nome, [])
     di = p.setdefault("breve_di", {}).setdefault(nome, [])
     for lista, vuoto in ((righe, ""), (di, None)):
         lista += [vuoto] * (casella - len(lista))
     riga = " ".join((riga or "").split())
+    if in_italiano(riga):  # la riga va sulla pagina, che è in inglese (Davide, 29 dicembre 2026)
+        raise ValueError(f"{nome} casella {casella}: la riga breve va scritta in inglese, e qui c'è «{in_italiano(riga)}»: «{riga[:80]}»")
     righe[casella - 1], di[casella - 1] = riga, impronta(p["testi"][nome][casella - 1]) if riga else None
 
 
 def metti_brevi(p, brevi):
-    """Mette le righe in italiano: brevi = {nome: [riga, riga]}. Ogni casella che ha un ordine vuole la sua."""
+    """Mette le righe brevi: brevi = {nome: [riga, riga]}. Ogni casella che ha un ordine vuole la sua."""
     controlla_piano(p)
     if not isinstance(brevi, dict) or set(brevi) - set(ORDINE):
-        raise ValueError("Le righe in italiano sono {nome: [riga, riga]}, coi nomi degli undici")
+        raise ValueError("Le righe brevi sono {nome: [riga, riga]}, coi nomi degli undici")
     for n, righe in brevi.items():
         if not isinstance(righe, list) or len(righe) > len(p["destinazioni"]):
-            raise ValueError(f"{n}: le righe in italiano sono una per casella, al massimo {len(p['destinazioni'])}")
+            raise ValueError(f"{n}: le righe brevi sono una per casella, al massimo {len(p['destinazioni'])}")
         for i, riga in enumerate(righe, 1):
             if (riga or "").strip() and not p["testi"][n][i - 1]:
-                raise ValueError(f"{n} casella {i}: c'è la riga in italiano ma non l'ordine")
+                raise ValueError(f"{n} casella {i}: c'è la riga breve ma non l'ordine")
             if p["testi"][n][i - 1]:
                 _breve(p, n, i, riga)
     return p
 
 
 def brevi_mancanti(p, dopo=None):
-    """Le righe in italiano che mancano o che parlano di un testo di prima, per le caselle che devono ancora girare."""
+    """Le righe brevi che mancano o che parlano di un testo di prima, per le caselle che devono ancora girare."""
     fuori = []
     for n in ORDINE:
         righe, di = (p.get("in_breve") or {}).get(n) or [], (p.get("breve_di") or {}).get(n) or []
@@ -239,11 +263,11 @@ def brevi_mancanti(p, dopo=None):
                 continue
             legata = di[i - 1] if i <= len(di) else None
             if not (righe[i - 1] if i <= len(righe) else "").strip():
-                fuori.append(f"{n} casella {i}: manca la riga in italiano")
+                fuori.append(f"{n} casella {i}: manca la riga breve")
             elif legata is None and not storico(p):  # in un piano nuovo ogni riga porta l'impronta del testo di cui parla
-                fuori.append(f"{n} casella {i}: la riga in italiano non è legata al suo testo, rimetterla con piano.py breve")
+                fuori.append(f"{n} casella {i}: la riga breve non è legata al suo testo, rimetterla con piano.py breve")
             elif legata is not None and not stessa(legata, impronta(t)):
-                fuori.append(f"{n} casella {i}: la riga in italiano parla del testo di prima")
+                fuori.append(f"{n} casella {i}: la riga breve parla del testo di prima")
     return fuori
 
 
@@ -261,7 +285,7 @@ def salva_nuovo(risolto, testi, sostituisci=False, radice=None, brevi=None):
         raise ValueError(f"{uscita}: {fase(max(girati))} è già girato, la sua lettura è salvata. Il piano non si rifà da capo: "
                          "ciò che deve ancora girare si corregge una casella alla volta, con piano.py correggi")
     if girati:
-        raise ValueError(f"{uscita} non si scrive: è il piano di dopo {fase(risolto)} del {int(risolto[8:10])}, e {fase(max(girati))} è già girato, la sua lettura è salvata. "
+        raise ValueError(f"{uscita} non si scrive: è il piano di dopo {nome_turno(risolto)}, e {fase(max(girati))} è già girato, la sua lettura è salvata. "
                          "Il turno appena risolto è un altro? Il piano si scrive col suo: piano.py nuovo <ultimo turno risolto> <file>")
     uscita.write_text(json.dumps(nuovo(risolto, testi, brevi=brevi), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return uscita
@@ -357,7 +381,7 @@ def segna_tutti(p, lette, dopo=None, in_piu=()):
 
 def correggi(p, nome, casella, testo, perche, ora, breve=None):
     """Cambia un ordine già nel piano: il testo di prima resta in `correzioni` e la casella torna da rileggere.
-    La riga in italiano parlava dell'ordine di prima: prende quella nuova, `breve`, oppure resta vuota e la pagina
+    La riga breve parlava dell'ordine di prima: prende quella nuova, `breve`, oppure resta vuota e la pagina
     non si aggiorna finché non la si scrive."""
     _casella(p, nome, casella)
     prima = p["testi"][nome][casella - 1]
@@ -496,7 +520,7 @@ def terminale(a):
         for titolo, righe in dovute(fissi):
             if righe:
                 if scritti and titolo.startswith("ORDINARE"):  # al Pre-dawn il Morning è già sul sito
-                    nomi = [f"{fase(d)} del {int(d[8:10])}" for d in scritti]
+                    nomi = [nome_turno(d) for d in scritti]
                     titolo = ("GIÀ ORDINATO: " + " e ".join(nomi) + (" è già nel piano" if len(nomi) == 1 else " sono già nel piano") + ". "
                               "Qui si guarda solo che l'ordine ci sia; si corregge ciò che il turno appena risolto ha cambiato, il resto non si riscrive.")
                 fuori += [titolo] + [f"- [{' · '.join(motivi)}] {per_il_terminale(r)}" for motivi, r in righe]
@@ -562,7 +586,7 @@ def terminale(a):
                  datetime.now().astimezone().isoformat(timespec="minutes"), fissi[5])
     if comando != "manca":
         f.write_text(json.dumps(p, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    resto = manca(p, dopo) + brevi_mancanti(p, dopo)  # «completo»: ordini riletti e righe in italiano a posto
+    resto = manca(p, dopo) + brevi_mancanti(p, dopo)  # «completo»: ordini riletti e righe brevi a posto
     return "\n".join(guai + [x for x in resto if x not in guai]) or "completo", 1 if guai or resto else 0
 
 
