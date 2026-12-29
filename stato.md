@@ -57,6 +57,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Accensione della centrale** · entro l'Afternoon del 29 dicembre · Giunti isolati, accensione sul carico a gradini, volt e ampere a voce
 - **Lega alluminio-litio** · entro l'Afternoon del 29 dicembre · Recipiente a pressione aperto e filtrato, cappa per la criolite, telaio degli anodi, litio in terrazza e macinato
 - **Mattoni e vasi** · entro l'Afternoon del 29 dicembre · Aron cuoce gli 84 mattoni, Lollino finisce i 16 vasi e pressa con Arzazi per l'ultima volta
+- **Mulino a sfere** · entro l'Afternoon del 29 dicembre · Quanto litio macina Drogath in un turno
 - **Fibra d'ibisco** · entro l'Afternoon del 29 dicembre · Nyx guarda se la fibra dei 14 fasci si stacca, se sì la pulisce e la appende, se no lavora il tannino nelle pelli
 - **Pelli nel tannino** · entro l'Evening del 29 dicembre · Noon del 29: Kacia bolle tannino fresco e lo lavora nelle otto pelli
 - **Magma power plant** · entro l'Evening del 29 dicembre · È la sola macchina ancora da far nominare
