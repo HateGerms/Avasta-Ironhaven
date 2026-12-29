@@ -14,13 +14,13 @@
    "On the upper forge terrace tell Lollino to finish firing the sixteen lidded jars in the electric ceramic kiln and leave it shut to cool, and to press fire bricks with Arzazi all shift, their first jobs. Then with your elven precision build over Durin's steel casing the anode beam of the aluminium cell, a stiff steel frame that holds your nine carbon anode rods in two rows, each in its own copper clamp, raised and lowered together by two hand turned screws, until it moves true and level."
   ],
   "Julia": [
-   "On the Central Promenade set your stepped test load's switches behind the steel blast shield and wire it by Varrik's knife switch and a fresh tin fuse to the primary power source's output, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time until it runs steady. When Aeryth stops it open every switch and ask Baldrik which parts, by name, in his pack or his portable alien power plant, can be the two cores the plant on the Brak II lacks."
+   "On the Central Promenade set your stepped test load's switches behind the steel blast shield and lead its cables to Varrik's knife switch, every switch open and nothing joined to the primary power source this shift. For Aeryth's start hang only four filament lamps on the source through a fresh tin fuse, until they burn steady. When she stops it ask Baldrik which parts, by name, in his pack or his portable alien power plant, can be the two cores the plant on the Brak II lacks."
   ],
   "Varrik": [
    "At the electric arc forges on the upper forge terrace tell Fabbro to rivet equal steel crates with handles for Kacia Binva's stores from the plate left over, as many as he can, his first job. Then from ten of Nymeris's copper ingots forge heavy copper bus bars for Baldrik's power plant, each clad in muscovite mica and fired clay insulators, with bolted clamps for its mesh splices and a covered block of heavy tin fuses, until every bar tests sound on the main switchboard."
   ],
   "Aeryth": [
-   "At your workbench wind longer nickel chromium coils that widen your moving needle voltmeter to 600 volts. Then on the Central Promenade prove with a lamp each interlock of your wired control box on the new pump wiring and, behind the blast shield as Baldrik leads, start the primary power source with your masterwork remote control assembly. Call volts and amperes aloud, first with the output open, then at each strip Julia closes, until it runs steady, then stop it while the pump runs on."
+   "At your workbench wind nickel chromium coils that widen your moving needle voltmeter to 600 volts. Then on the Central Promenade prove each interlock of your wired control box on the new pump wiring and ask Baldrik how this alien power plant works and how mighty it is beside steam, magma and the Great Dynamo. Only then, behind the blast shield as he leads, start the primary power source with your masterwork remote control assembly on four lamps alone, until they burn steady, then stop it."
   ],
   "Drogath": [
    "Walk home up the secondary tubes to the upper forge terrace and with your great troll strength unbolt and lift the heavy lid of Durin's steel pressure digester for Nymeris and pour for her as she shows you. Then sweep the ball mill clean and grind in it the first load of lithium ore Durin brought home, the lilac lepidolite and the pale spodumene, charge after charge, as much as you can, heaping the fine powder dry on its own, away from the bauxite."
@@ -32,7 +32,7 @@
    "At the Great Magma Furnace tell Aron to keep the eighty four fire bricks in its volcano heat all shift until they are fired through, his first job. Then with the Brak, your hovering cart, go home and down the secondary tubes to the muscovite pegmatite intrusion, load the Brak full with the lithium ore Drogath heaped at the foot of the vein and with your great troll strength bring it up the inclined skid way to the upper forge terrace, heaped beside the ball mill, as many loads as you can."
   ],
   "Baldrik": [
-   "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component, telling Aeryth what your touch opens or adjusts. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them what it is, how it makes power and how many times the Great Dynamo it can give."
+   "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many times beyond the Great Dynamo and all human power it can give. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
   ],
   "Durin": [
    "Carry Varrik's lead retort with its pipe and covered lead receiver and Nyx's basket of fluorite powder from the upper forge terrace down to the chemistry laboratory and set the retort on a steel stand over the wired hotplate under the fume cover. Then with your structural intuition build a steel hood lined with sheet lead around it, with a fan driven by Julia's thirteenth electric motor blowing every fume out through the wall into the draught of the fumarole, until it pulls strong."
@@ -49,15 +49,11 @@
   "Iris": [
    1
   ],
-  "Julia": [
-   1
-  ],
+  "Julia": [],
   "Varrik": [
    1
   ],
-  "Aeryth": [
-   1
-  ],
+  "Aeryth": [],
   "Drogath": [
    1
   ],
@@ -67,9 +63,7 @@
   "Gromm": [
    1
   ],
-  "Baldrik": [
-   1
-  ],
+  "Baldrik": [],
   "Durin": [
    1
   ]
@@ -96,13 +90,7 @@
     1008048044
    ]
   },
-  "Julia": {
-   "1": [
-    2348307940,
-    490,
-    3162642151
-   ]
-  },
+  "Julia": {},
   "Varrik": {
    "1": [
     778224892,
@@ -110,13 +98,7 @@
     1805720361
    ]
   },
-  "Aeryth": {
-   "1": [
-    3004464299,
-    491,
-    1890006610
-   ]
-  },
+  "Aeryth": {},
   "Drogath": {
    "1": [
     2706505813,
@@ -138,13 +120,7 @@
     2285878514
    ]
   },
-  "Baldrik": {
-   "1": [
-    2936375714,
-    492,
-    2087502427
-   ]
-  },
+  "Baldrik": {},
   "Durin": {
    "1": [
     1638741361,
@@ -164,13 +140,13 @@
    "Lollino e Arzazi a vasi e mattoni; Iris costruisce il telaio che regge gli anodi sopra la cella dell'alluminio."
   ],
   "Julia": [
-   "Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei."
+   "Prepara il carico a gradini senza collegarlo alla fonte e mette solo quattro lampade; poi chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei."
   ],
   "Varrik": [
    "Fabbro alle casse d'acciaio per Kacia; Varrik forgia le sbarre di rame isolate e il blocco fusibili per la centrale."
   ],
   "Aeryth": [
-   "Allarga il voltmetro a 600 volt, riprova i blocchi di sicurezza, avvia la fonte e legge volt e ampere."
+   "Allarga il voltmetro a 600 volt e riprova i blocchi di sicurezza; chiede a Baldrik come funziona la centrale e quanto è potente, poi avvia la fonte solo su quattro lampade."
   ],
   "Drogath": [
    "Torna in terrazza, apre il recipiente a pressione con Nymeris, poi macina il minerale di litio."
@@ -182,7 +158,7 @@
    "Lascia Aron ai mattoni nella fornace, poi porta in terrazza il litio scavato da Drogath."
   ],
   "Baldrik": [
-   "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo sulla fonte e sull'instradamento; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare."
+   "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade."
   ],
   "Durin": [
    "Porta il recipiente di piombo e la fluorite al laboratorio e costruisce la cappa col ventilatore per la criolite."
@@ -212,9 +188,9 @@
   ],
   "Julia": [
    [
-    2348307940,
-    490,
-    3162642151
+    638987794,
+    480,
+    3441659543
    ]
   ],
   "Varrik": [
@@ -226,9 +202,9 @@
   ],
   "Aeryth": [
    [
-    3004464299,
-    491,
-    1890006610
+    223194921,
+    493,
+    534807504
    ]
   ],
   "Drogath": [
@@ -254,9 +230,9 @@
   ],
   "Baldrik": [
    [
-    2936375714,
-    492,
-    2087502427
+    3776786696,
+    491,
+    2588243269
    ]
   ],
   "Durin": [
@@ -278,15 +254,11 @@
   "Iris": {
    "1": "2026-12-29_10"
   },
-  "Julia": {
-   "1": "2026-12-29_10"
-  },
+  "Julia": {},
   "Varrik": {
    "1": "2026-12-29_10"
   },
-  "Aeryth": {
-   "1": "2026-12-29_10"
-  },
+  "Aeryth": {},
   "Drogath": {
    "1": "2026-12-29_10"
   },
@@ -296,9 +268,7 @@
   "Gromm": {
    "1": "2026-12-29_10"
   },
-  "Baldrik": {
-   "1": "2026-12-29_10"
-  },
+  "Baldrik": {},
   "Durin": {
    "1": "2026-12-29_10"
   }
@@ -363,6 +333,36 @@
    "perche": "Davide, 29 dicembre 13:08: una cella attiva e una ausiliaria, non di più",
    "prima": {
     "Baldrik": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all but one alien power cell block and, the pump running on it, lay your bare living hand on the primary power source, shut and off, then on your power routing component, telling Aeryth what opens or adjusts at your touch. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them aloud what it is, how it makes power and how many times the Great Dynamo it can give."
+   }
+  },
+  {
+   "ora": "2026-12-29T13:13+00:00",
+   "chi": [
+    "Aeryth"
+   ],
+   "perche": "Davide, 29 dicembre 13:12: prima della misura Baldrik stima come funziona la centrale e quanto è potente",
+   "prima": {
+    "Aeryth": "At your workbench wind longer nickel chromium coils that widen your moving needle voltmeter to 600 volts. Then on the Central Promenade prove with a lamp each interlock of your wired control box on the new pump wiring and, behind the blast shield as Baldrik leads, start the primary power source with your masterwork remote control assembly. Call volts and amperes aloud, first with the output open, then at each strip Julia closes, until it runs steady, then stop it while the pump runs on."
+   }
+  },
+  {
+   "ora": "2026-12-29T13:13+00:00",
+   "chi": [
+    "Julia"
+   ],
+   "perche": "Davide, 29 dicembre 13:12: prima della misura Baldrik stima come funziona la centrale e quanto è potente",
+   "prima": {
+    "Julia": "On the Central Promenade set your stepped test load's switches behind the steel blast shield and wire it by Varrik's knife switch and a fresh tin fuse to the primary power source's output, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time until it runs steady. When Aeryth stops it open every switch and ask Baldrik which parts, by name, in his pack or his portable alien power plant, can be the two cores the plant on the Brak II lacks."
+   }
+  },
+  {
+   "ora": "2026-12-29T13:13+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 13:12: prima della misura Baldrik stima come funziona la centrale e quanto è potente",
+   "prima": {
+    "Baldrik": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component, telling Aeryth what your touch opens or adjusts. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them what it is, how it makes power and how many times the Great Dynamo it can give."
    }
   }
  ]
