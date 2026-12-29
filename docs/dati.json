@@ -50,8 +50,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Collega il carico a gradini alla fonte e chiude le strisce una alla volta; a fonte spenta chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei.",
-     "en": "On the Central Promenade set your stepped test load's switches behind the steel blast shield and wire it by Varrik's knife switch and a fresh tin fuse to the primary power source's output, shut and off. As Baldrik leads the start, close the knife switch, then your steel strips one at a time until it runs steady. When Aeryth stops it open every switch and ask Baldrik which parts, by name, in his pack or his portable alien power plant, can be the two cores the plant on the Brak II lacks."
+     "it": "Prepara il carico a gradini senza collegarlo alla fonte e mette solo quattro lampade; poi chiede a Baldrik quali pezzi, nello zaino o nel Volt, fanno da nuclei.",
+     "en": "On the Central Promenade set your stepped test load's switches behind the steel blast shield and lead its cables to Varrik's knife switch, every switch open and nothing joined to the primary power source this shift. For Aeryth's start hang only four filament lamps on the source through a fresh tin fuse, until they burn steady. When she stops it ask Baldrik which parts, by name, in his pack or his portable alien power plant, can be the two cores the plant on the Brak II lacks."
     }
    ]
   },
@@ -72,8 +72,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Allarga il voltmetro a 600 volt, riprova i blocchi di sicurezza, avvia la fonte e legge volt e ampere.",
-     "en": "At your workbench wind longer nickel chromium coils that widen your moving needle voltmeter to 600 volts. Then on the Central Promenade prove with a lamp each interlock of your wired control box on the new pump wiring and, behind the blast shield as Baldrik leads, start the primary power source with your masterwork remote control assembly. Call volts and amperes aloud, first with the output open, then at each strip Julia closes, until it runs steady, then stop it while the pump runs on."
+     "it": "Allarga il voltmetro a 600 volt e riprova i blocchi di sicurezza; chiede a Baldrik come funziona la centrale e quanto è potente, poi avvia la fonte solo su quattro lampade.",
+     "en": "At your workbench wind nickel chromium coils that widen your moving needle voltmeter to 600 volts. Then on the Central Promenade prove each interlock of your wired control box on the new pump wiring and ask Baldrik how this alien power plant works and how mighty it is beside steam, magma and the Great Dynamo. Only then, behind the blast shield as he leads, start the primary power source with your masterwork remote control assembly on four lamps alone, until they burn steady, then stop it."
     }
    ]
   },
@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_14",
-     "it": "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo sulla fonte e sull'instradamento; poi guida l'accensione e dice che cos'è la fonte e quanta energia può dare.",
-     "en": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component, telling Aeryth what your touch opens or adjusts. Behind the blast shield lead Aeryth and Julia in starting the source until it runs steady. Tell them what it is, how it makes power and how many times the Great Dynamo it can give."
+     "it": "Isola i giunti, lascia una cella attiva e una ausiliaria, posa il palmo nudo; spiega ad Aeryth come funziona la centrale e quanto può dare, poi guida l'accensione su quattro lampade.",
+     "en": "On the Central Promenade wrap your plant's splices in mica, unhook into your pack all alien power cells but one active and one auxiliary and, the pump running, lay your bare living hand on the primary power source, shut off, then on your power routing component. Tell Aeryth what your touch opens, how the alien plant works and how many times beyond the Great Dynamo and all human power it can give. Behind the blast shield lead her in starting it on four lamps alone until they burn steady."
     }
    ]
   },
@@ -746,8 +746,8 @@
    "turno": "2026-12-29_14",
    "entro": "Entro l'Afternoon del 29 dicembre",
    "prossimo": true,
-   "corto": "Giunti isolati, accensione sul carico a gradini, volt e ampere a voce",
-   "ora": "Giunti isolati, accensione sul carico a gradini, volt e ampere a voce; Baldrik dice che cos'è la fonte e quanta energia può dare. Prima, il palmo nudo sulla fonte e sull'instradamento. Al giro delle 14:35: le parole esatte, i numeri, se la control unit è ancora vuota e se restano solo due celle, a Davide. All'Evening Varrik porta giù le sbarre isolate e le monta sul carro; Baldrik toglie cunei e telaio e prova che il Brak II galleggi e si muova con la fonte sopra",
+   "corto": "Giunti isolati, stima di Baldrik prima dell'avvio, accensione solo su quattro lampade",
+   "ora": "Giunti isolati, stima di Baldrik prima dell'avvio, accensione solo su quattro lampade; la misura a gradini in un turno dopo. Prima, il palmo nudo sulla fonte e sull'instradamento. Al giro delle 14:35: le parole esatte, la stima, se la control unit è ancora vuota e se restano solo due celle, a Davide. All'Evening Varrik porta giù le sbarre isolate e le monta sul carro; Baldrik toglie cunei e telaio e prova che il Brak II galleggi e si muova con la fonte sopra",
    "finora": ""
   },
   {
@@ -991,8 +991,8 @@
      "segno": "adesso",
      "turno": "2026-12-29_14",
      "quando": "Afternoon del 29",
-     "corto": "Accensione col carico, volt e ampere a voce, e Baldrik dice che cos'è la fonte e quanta energia può dare",
-     "testo": "Carico a gradini di Julia ✓ (Noon del 29), accanto al Brak II. **Afternoon del 29**: accensione col carico, volt e ampere a voce, e Baldrik dice che cos'è la fonte e quanta energia può dare"
+     "corto": "Prima la stima di Baldrik, con la fonte accesa solo su quattro lampade",
+     "testo": "Carico a gradini di Julia ✓ (Noon del 29). **Afternoon del 29**: prima la stima di Baldrik, con la fonte accesa solo su quattro lampade. Volt e ampere in un turno dopo"
     },
     {
      "nome": "Pezzi alieni sulla fonte",
