@@ -71,7 +71,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Fonte primaria del Brak II** · si lavora a: Motore a vuoto; da fare 4, fatti 11
+- **Fonte primaria del Brak II** · si lavora a: Motore a vuoto; da fare 8, fatti 11
 - **Lega alluminio-litio** · si lavora a: Recipiente a pressione, dalla bauxite all'allumina, Mattoni refrattari, Grafite per le celle, Cella grande dell'alluminio, Minerale di litio; da fare 2, fatti 5
 - **Munizioni armor piercing** · fermo: Sospeso (Davide, 28 dicembre, 03:46)
 - **Officina delle canne** · finito

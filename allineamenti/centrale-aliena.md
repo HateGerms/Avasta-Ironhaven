@@ -1,0 +1,100 @@
+# La centrale aliena: autonoma, misurata, potente
+
+[Progetto](progetti.md#2-fonte-primaria-del-brak-ii) · [Attese](../attese.md) · [Decisioni](decisioni.md#la-centrale-più-potente-mai-vista)
+
+> È una proposta, da rivedere a ogni giro su ciò che racconta il narratore: di Davide sono le decisioni, non l'ordine dei pezzi. A che punto è ogni pezzo sta nel progetto.
+
+Proposta tecnica di Claude, 29 dicembre 2026, mattina presto. Mette in ordine ciò che Davide ha deciso fra le 04:48 e le 04:53: fonte senza il Volt, potenza misurata, pezzi e batterie aliene usati per «la centrale più potente mai vista». L'ordine e i collegamenti sono proposte. La fonte resta chiusa: tutto si monta da fuori.
+
+Segni: 📜 detto dal narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore.
+
+## In breve
+
+1. **Autonoma**: una cella aliena fissa sul Brak II avvia la pompa, poi la fonte la tiene carica. Il Volt torna libero.
+2. **Misurata**: lo strumento per correnti grandi non basta da solo, perché la potenza è volt per ampere e i volt non li ha mai letti nessuno. Servono un voltmetro e un carico a gradini.
+3. **Potente**: i pezzi alieni non aumentano ciò che la fonte sa dare, ma ci permettono di tirarlo fuori. I limiti di oggi sono nostri: acqua, cavi, fusibile.
+
+## Che cosa sappiamo
+
+- 📜 Midnight del 28: due avvii, quattro lampade ferme, radiatore tiepido. Ampere mai detti con un numero, volt mai nominati.
+- 📜 Strumento di Aeryth fino a 60 ampere. Pompa sul Volt. Nel circuito 3,5 litri d'acqua.
+- 💡 L'ago magnetico è salito e si è fermato: la corrente è quasi di sicuro continua.
+- Non si sa: volt, durata, carico massimo, se la fonte produce energia o la conserva. Neppure la carica delle quattro celle nel sacco.
+
+## I pezzi: dove e in che ordine
+
+La catena segue la ricetta di Roger per le celle (📜 17 dicembre): "seated through Niobium and YBCO conductive mesh into a regulated power-routing and stabilizer interface".
+
+| Passo | Pezzo di Baldrik | Dove va |
+|---|---|---|
+| 1. Pompa | Una delle due celle attive | Culla d'acciaio sul telaio, contatti di rete micro-YBCO come nella stazione di ricarica |
+| 1. Pompa | Primo "motor-regulator unit" | Fra cella e pompa |
+| 1. Aria | "air-circulation motor unit" e secondo "motor-regulator unit" | Ventola dietro il radiatore: 💡 è il modo più rapido per smaltire più calore |
+| 2. Ricarica | "relay-regulator unit" | Fra uscita della fonte e cella, **solo dopo aver letto i volt** |
+| 3. Uscita forte | Condotti corti di niobio | Barre dai morsetti della fonte al componente di instradamento. Non nel raffreddamento: nelle nostre carte sono conduttori, non tubi |
+| 3. Uscita forte | "power-routing component" | 📜 "directs high current": divide l'uscita fra le macchine. Resta sigillato; prima una prova con una lampada su una cella |
+| 3. Uscita forte | Rocchetti interi di micro-YBCO | 📜 "carries current without loss": in parallelo ai cavi di rame, dopo il confronto qui sotto |
+| 4. Corrente ferma | "rectangular control-unit module" | 📜 le unità di controllo "regulate power and signals": è il candidato a fare da stabilizzatore, al posto di quelli del Volt e della stazione |
+| 4. Corrente ferma | Capsule al tantalio | Sull'uscita, contro i salti come quello dell'ago all'avvio. Solo dopo i volt: un condensatore ha un limite di tensione |
+| 5. Riserva | Seconda cella attiva, cella rettangolare e tre ausiliarie | Banco di riserva per pompa e punte di carico. Prima passano una alla volta dalla stazione, per sapere quanta carica hanno |
+| 6. Acqua | "valve-actuator assembly" con "small cylindrical actuator motor" | Regola l'acqua della vasca grande, fatto in modo che da ferma resti **aperta** |
+
+**Fuori**: reti spezzate, perché sono rotte, e "environmental-control unit housing", che è un involucro per l'aria. I sotto-pannelli di sensori (📜 "monitor diagnostics") possono venire alla fine, come quadro della centrale.
+
+**Confronto rete e rame**: stessa corrente, sotto i 60 ampere, prima nel cavo di rame e poi nella rete, leggendo i volt ai due capi. Vince chi ne perde meno. 💡 Nella realtà lo YBCO conduce senza perdite solo a freddo intenso, quindi si prova prima di fidarsi. Se va, risparmia rame: i lingotti in terrazza sono finiti e servono alle sbarre dell'alluminio.
+
+## La pompa senza il Volt
+
+L'acqua deve girare prima dell'avvio e ancora un po' dopo l'arresto. Collegare la pompa solo all'uscita della fonte quindi non basta: serve la cella.
+
+- Cella, regolatore di motore, pompa: sempre collegati. La pompa non cambia mai alimentazione in corsa, quindi nessun buco fa scattare il relè.
+- Uscita della fonte, fusibile, relè regolatore, cella: a fonte accesa la cella si ricarica. È come batteria e alternatore in un'automobile.
+- Il relè di Aeryth che sente la pompa resta, spostato sul collegamento nuovo e riprovato con la lampada prima dell'avvio.
+
+**Prova che vale**: Volt portato via, avvio dalla cella, poi si stacca la cella e la pompa continua con la sola fonte. La cella si riattacca prima dell'arresto.
+
+## Quanto è potente
+
+| Che cosa | Come |
+|---|---|
+| Volt | Ago con filo di nichel-cromo in serie, scala segnata sulle batterie da 12 volt. Aeryth l'ha già fatto il 16 dicembre a passi di due volt; con più filo la scala sale di dieci o cento volte |
+| Ampere | Stesso ago con due barre di rame da scambiare: **600** ampere subito, **6000** dopo. 💡 500 kW, come la Great Dynamo sulla carta, a 100 volt sono 5000 ampere |
+| Carico | Strisce d'acciaio uguali in un trogolo d'**acqua dolce** accanto al Brak II, una in più a ogni gradino. Non acqua salata: 💡 con la corrente continua il sale può dare cloro, e la Promenade è al chiuso |
+
+**Prima stima già con i 60 ampere** 💡: si leggono i volt a vuoto e poi a 60. Se calano dell'1%, a un calo del 10% saremmo verso i 600 ampere. Se non si muovono, la fonte è molto più grande di ciò che sappiamo caricarle. Vale se non ha un regolatore suo dentro.
+
+**Gradini**: 60, 120, 250, 500 ampere, poi si decide. A ognuno Aeryth dice volt e ampere a voce, e si va avanti quando l'acqua smette di scaldarsi.
+
+**Ci si ferma** se i volt calano più del 10%, se il radiatore fuma, se un cavo scotta o se salta il fusibile.
+
+**Produce o conserva?** Un turno intero allo stesso carico: volt fermi, probabilmente produce; volt che scendono piano, è una riserva.
+
+### Protezioni
+
+- **Acqua**: 3,5 litri sono pochi. 💡 Con 10 kW di calore salgono di 60 gradi in circa un minuto e mezzo, se il radiatore non smaltisce. Oltre i 60 ampere si va con ventola e vasca grande: 📜 Baldrik aveva già detto "a proper cooling radiator or a big reservoir".
+- **Fusibile**: nuovo a ogni gradino, poco sopra il carico previsto. Quelli di Varrik, come cavi e interruttore, sono fatti per le prove e la loro portata non è mai stata detta.
+- **Tutti dietro lo scudo**, comando a distanza, forno ad arco grande spento.
+
+## Ordine dei turni proposto
+
+| Turno | Lavoro |
+|---|---|
+| Morning del 29 | Prova col motore, già scritta |
+| Noon | Baldrik: cella, regolatore, pompa e ventola, a fonte spenta. Aeryth: voltmetro e strumento da 600. Chi è libero: trogolo, strisce e vasca |
+| Afternoon | Volt a vuoto e a 60 ampere; poi relè regolatore e prova senza Volt, se i volt vanno bene alla cella |
+| Evening e Midnight | Vasca grande, uscita di niobio, confronto fra rete e rame |
+| Dal 30 | Gradini oltre 60 ampere, un gradino per turno; poi corrente ferma, riserva e valvola |
+
+## A che serve saperlo
+
+💡 Una cella dell'alluminio vuole circa 5 volt e moltissimi ampere. Se la fonte dà molti più volt serve un modo per abbassarli, per esempio un motore che muove una dinamo a bassa tensione: con la corrente continua un trasformatore non funziona. **I volt vanno letti prima di scegliere fra terrazza e cella dell'alluminio.**
+
+## Bozze per il Noon
+
+Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. Su Baldrik check.py ricorda che una cella torna nello zaino: qui è voluto che resti, perché il Brak II è un impianto fisso (regola 9 di fonti/06.md), e per questo c'è "fix in place". Dopo il montaggio i pezzi vanno segnati fra gli impianti.
+
+**Baldrik** (492 caratteri)
+> On the Central Promenade, the primary power source on the Brak II shut and off, fix in place on the cart frame one of your two active rectangular alien power cell blocks, in a steel cradle with contacts of micro YBCO mesh. Wire it through one of your three small cylindrical motor regulator units and a toggle switch to your coolant pump unit, until the pump runs from the Brak II alone. Then bolt your cylindrical air circulation motor unit behind the radiator and run it from the same cell.
+
+**Aeryth** (475 caratteri)
+> At your workbench on the upper forge terrace build a second heavy current moving needle ammeter, twin of your own, with a copper bar shunt, calibrated up to 600 amperes against your ammeter of 60. Then build a moving needle voltmeter with a coil of nickel chromium wire in series, its scale marked in two volt steps against the 12 volt battery bank. Prove both together on the current of the main switchboard, call the volts and amperes aloud, then put both in your own pack.

@@ -16,7 +16,7 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 | Le macchine: nominate, in scadenza, non trovate | diario di Aron, da cui la [manutenzione](../allineamenti/manutenzione.md) | `manutenzione.py` |
 | Gli ordini e le loro righe in italiano | `piani/<turno>.json` | `piano.py` |
 | Posto, salute e Gear di ognuno | `letture/<turno>.json` | `gear.py` |
-| Il piano per un tema, come [Drone163](../allineamenti/drone163.md), col suo diario | La pagina del tema | Il giro |
+| Il piano per un tema, come [Drone163](../allineamenti/drone163.md) o la [centrale aliena](../allineamenti/centrale-aliena.md), col suo diario se ce l'ha | La pagina del tema | Il giro |
 | I lavori fissi di ogni giorno e le loro parole | [progetti](../allineamenti/progetti.md#lavori-fissi-di-ogni-giorno) | Quando Davide li cambia |
 | Le decisioni di Davide | [decisioni](../allineamenti/decisioni.md), in ordine di tempo | Si aggiunge, non si riscrive |
 | I casi per Ratiba | [segnalazioni](../allineamenti/segnalazioni.md) | Il giro, o quando Davide riferisce |

@@ -957,12 +957,36 @@
      "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. La pompa gira ancora col Volt. Poi Baldrik dice a Varrik che cosa serve alla fonte per far girare da sola la pompa: ciò che nomina si ordina con le sue parole"
     },
     {
+     "nome": "Cella d'avvio con regolatore",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare, a fonte chiusa e spenta",
+     "testo": "Da fare, a fonte chiusa e spenta. Prova: la pompa gira dal Brak II col Volt staccato"
+    },
+    {
      "nome": "Pompa mossa dalla fonte",
      "segno": "manca",
      "turno": "",
      "quando": "",
+     "corto": "Da fare, solo dopo aver letto i volt",
+     "testo": "Da fare, solo dopo aver letto i volt. Prova: la fonte parte e resta accesa col Volt staccato e tiene carica la cella"
+    },
+    {
+     "nome": "Voltmetro ad ago",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare insieme allo strumento per correnti grandi",
+     "testo": "Da fare insieme allo strumento per correnti grandi: senza volt la potenza non si calcola"
+    },
+    {
+     "nome": "Ventola e vasca grande",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
      "corto": "Da fare",
-     "testo": "Da fare. Prova: la fonte parte e resta accesa col Volt staccato"
+     "testo": "Da fare. Serve prima di passare i 60 ampere"
     },
     {
      "nome": "Potenza misurata",
@@ -977,8 +1001,16 @@
      "segno": "manca",
      "turno": "",
      "quando": "",
-     "corto": "Da fare, dopo la prova col motore",
-     "testo": "Da fare, dopo la prova col motore. Quali montare per primi e in che ordine è ancora da proporre"
+     "corto": "Da fare, dopo aver misurato la fonte",
+     "testo": "Da fare, dopo aver misurato la fonte: prima l'uscita forte, niobio, instradamento e rete micro-YBCO. Ordine proposto nel piano della centrale; l'involucro ambientale e le reti spezzate non servono"
+    },
+    {
+     "nome": "Stabilizzatore",
+     "segno": "manca",
+     "turno": "",
+     "quando": "",
+     "corto": "Da fare, solo quando la pompa gira senza il Volt e i volt della fonte sono letti",
+     "testo": "Da fare, solo quando la pompa gira senza il Volt e i volt della fonte sono letti"
     },
     {
      "nome": "Uso della fonte",
