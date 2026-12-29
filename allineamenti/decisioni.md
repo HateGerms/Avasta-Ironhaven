@@ -565,5 +565,5 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 29 dicembre 2026, 02:44 di Dublino**, dopo il giro del Pre-dawn, in cui Kacia ha nominato un primo piccolo lotto di acido nitrico che nessun nostro ordine aveva chiesto: «Guarda che Gundren sta lavorando anche lui a progetti suoi. Chimica probabilmente.»
 
 - Ciò che compare in casa senza un nostro ordine, al laboratorio o al suo banco sulla upper forge terrace, può essere di Gundren: non è un errore del narratore e non si segnala a Ratiba.
-- Lettura di Claude, da confermare con Davide: le sue cose non si contano fra le nostre e non si usano nei nostri ordini senza il sì di Davide. Nelle [scorte](scorte.md) stanno su una riga a parte, con scritto che sono sue.
+- **Ciò che Gundren produce lo possiamo usare** (Davide, 02:45: «Certo che possiamo.»). Claude aveva proposto di non usarlo senza il suo sì: superato. Nelle [scorte](scorte.md) sta su una riga sua, con scritto che viene da Gundren, e nei nostri ordini si usa come ogni altra scorta.
 - Gundren resta senza casella e senza deleghe da abitante ([personaggi](personaggi.md)): ciò che fa lo si legge solo nelle cronache degli altri.
