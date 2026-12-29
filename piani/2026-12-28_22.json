@@ -43,7 +43,7 @@
   ],
   "Baldrik": [
    "Before you sleep, in Zone D polish and study your cylindrical tantalum jacketed capacitor capsules and your four small, heavy cylindrical motors, naming aloud with your structural intuition what each part does, and record what you learn in your Alien Machine Handbook, then put them back in your own pack. Then go to your own sleeping place and sleep until dawn.",
-   "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source needs to run its pump by itself."
+   "Behind the blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady from the source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud the alien parts in your pack the source needs to run its own pump and give full power."
   ],
   "Durin": [
    "Before you sleep, carry Julia's eleventh electric motor with its stepped pulley, toggle switch and fuse from her workbench on the upper forge terrace down to the Central Promenade in Zone D and set it on the flagstones beside the Brak II for Varrik. Then go to your own sleeping place and sleep until dawn.",
@@ -89,8 +89,7 @@
    2
   ],
   "Baldrik": [
-   1,
-   2
+   1
   ],
   "Durin": [
    1,
@@ -211,11 +210,6 @@
     1088077862,
     362,
     703284277
-   ],
-   "2": [
-    3433469582,
-    494,
-    2827953151
    ]
   },
   "Durin": {
@@ -270,7 +264,7 @@
   ],
   "Baldrik": [
    "Lucida e studia due componenti alieni, poi dorme.",
-   "Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik che cosa serve alla fonte per far girare da sola la sua pompa."
+   "Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik quali pezzi alieni del suo zaino servono alla fonte per muovere da sola la pompa e dare tutta la potenza."
   ],
   "Durin": [
    "Porta l'undicesimo motore accanto al Brak II, poi dorme.",
@@ -393,9 +387,9 @@
     703284277
    ],
    [
-    3433469582,
-    494,
-    2827953151
+    792743801,
+    491,
+    1406139428
    ]
   ],
   "Durin": [
@@ -441,9 +435,7 @@
   "Gromm": {
    "2": "2026-12-29_02"
   },
-  "Baldrik": {
-   "2": "2026-12-29_02"
-  },
+  "Baldrik": {},
   "Durin": {
    "2": "2026-12-29_02"
   }
@@ -457,6 +449,16 @@
    "perche": "Davide, 29 dicembre 04:48: la fonte deve essere autonoma, senza il Volt; Baldrik dice che cosa serve alla fonte per far girare da sola la pompa",
    "prima": {
     "Baldrik": "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source still needs to drive the terrace."
+   }
+  },
+  {
+   "ora": "2026-12-29T05:02+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 29 dicembre 05:00: farsi aiutare dal narratore coi pezzi richiesti; Baldrik dice quali pezzi alieni del suo zaino servono alla fonte",
+   "prima": {
+    "Baldrik": "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source needs to run its pump by itself."
    }
   }
  ]
