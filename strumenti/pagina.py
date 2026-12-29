@@ -490,6 +490,8 @@ def coerenza(t):
     una forma sola, corta, che guarda avanti; nessuna è scaduta; attese e progetti sono aggiornati al turno; i
     rimandi portano a qualcosa."""
     guai, attese_md, viste = [], leggi("attese.md"), set()
+    if not re.search(r"(?m)^## In attesa di Davide\s*$", attese_md):  # da lì vengono «Tocca a te» sulla pagina e la sua parte dello stato
+        guai.append("attese.md: manca la sezione «## In attesa di Davide». Ci va una voce per riga col trattino, oppure «Niente.»")
     for k, teste, c in righe_attese_tutte(attese_md):
         dove = f"attese.md, riga {k}"
         if teste is None:  # una riga vuota in mezzo spezza la tabella, e ciò che viene dopo non lo legge più nessuno
@@ -521,6 +523,12 @@ def coerenza(t):
         if not segnato or segnato.group(1) != t:
             guai.append(f"{percorso}: è aggiornato a {segnato.group(1) if segnato else 'un turno non scritto'}, ma l'ultimo registro è di {t}. "
                         f"Si rilegge e si aggiorna, poi in cima si scrive {come}")
+    progetti_md = leggi("allineamenti/progetti.md")
+    for mm in re.finditer(r"(?m)^## (\d+)\. (.+)$", progetti_md):  # la pagina e lo stato leggono il segno di ogni pezzo
+        for r in (tabelle(sezione(progetti_md, f"{mm.group(1)}. {mm.group(2)}")) or [[]])[0]:
+            if "Stato" in r and not r["Stato"].strip().startswith(tuple(SEGNI)):
+                guai.append(f"allineamenti/progetti.md, «{mm.group(2)}», pezzo «{piano_testo(r.get('Pezzo', ''))}»: lo Stato comincia col suo segno, "
+                            "✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo")
     titoli = {}
     for percorso in pagine_vive() + [f"registri/{t}.md"]:
         guai += rimandi_morti(percorso, titoli)

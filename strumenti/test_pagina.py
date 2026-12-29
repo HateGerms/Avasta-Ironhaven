@@ -375,6 +375,22 @@ class UnFattoUnPosto(unittest.TestCase):
         self.assertEqual((len(spezzata), all("fuori da una tabella" in g for g in spezzata)), (2, True))
         self.assertEqual(len(self.guai(self.righe[:2] + [""] + self.righe[2:])), 1)  # anche se dopo il vuoto ne resta una sola
 
+    def test_senza_la_sezione_di_davide_la_chiusura_si_ferma(self):
+        self.guai()
+        f = self.finta / "attese.md"
+        f.write_text(f.read_text(encoding="utf-8").replace("## In attesa di Davide", "## Decisioni che aspettano"), encoding="utf-8")
+        guai = P.coerenza("2026-12-29_02")
+        self.assertEqual(len(guai), 1)
+        self.assertIn("manca la sezione «## In attesa di Davide»", guai[0])
+
+    def test_un_pezzo_senza_segno_ferma_la_chiusura(self):
+        f = self.finta / "allineamenti" / "progetti.md"
+        f.write_text(f.read_text(encoding="utf-8") + "\n## 1. Fonte\n\n| Pezzo | Chi | Serve | Stato |\n|---|---|---|---|\n"
+                     "| Pompa | Baldrik | — | ✅ Provata |\n| **Radiatore** | Baldrik | Rame | Imbullonato, manca l'acqua |\n", encoding="utf-8")
+        guai = self.guai()
+        self.assertEqual(len(guai), 1)
+        self.assertIn("«Fonte», pezzo «Radiatore»: lo Stato comincia col suo segno", guai[0])
+
     def test_un_rimando_morto_si_vede_in_qualunque_pagina_viva(self):
         (self.finta / "operativa" / "nota.md").write_text("Vedi la [decisione](../allineamenti/decisioni.md#non-piu) e il [piano](../allineamenti/decisioni.md#doppio).\n", encoding="utf-8")
         (self.finta / "storico").mkdir()

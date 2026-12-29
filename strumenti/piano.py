@@ -480,7 +480,7 @@ def terminale(a):
             if righe:
                 if scritti and titolo.startswith("ORDINARE"):  # al Pre-dawn il Morning è già sul sito
                     nomi = [f"{fase(d)} del {int(d[8:10])}" for d in scritti]
-                    titolo = ("GIÀ ORDINATO: " + " e ".join(nomi) + (" è già scritto" if len(nomi) == 1 else " sono già scritti") + " e sul sito. "
+                    titolo = ("GIÀ ORDINATO: " + " e ".join(nomi) + (" è già nel piano" if len(nomi) == 1 else " sono già nel piano") + ". "
                               "Qui si guarda solo che l'ordine ci sia; si corregge ciò che il turno appena risolto ha cambiato, il resto non si riscrive.")
                 fuori += [titolo] + [f"- [{' · '.join(motivi)}] {per_il_terminale(r)}" for motivi, r in righe]
         condizioni = a_condizione()
