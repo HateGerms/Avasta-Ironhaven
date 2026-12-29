@@ -5,8 +5,9 @@
 Due elenchi per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. **Le righe sono in inglese**, perché vanno così come sono su [«Atlas oggi»](../operativa/pagina.md) (Davide, 29 dicembre 2026); le intestazioni delle colonne restano queste.
 
 - **Una riga per voce, sotto la sua categoria.** Il titolo con `###` è la categoria che si apre sulla pagina: una voce si sposta spostando la riga, una categoria nuova nasce con un titolo nuovo e la sua tabella.
-- **«Quanto» è corto**, al massimo 24 caratteri: il numero e che cosa si conta («18 bars», «under 18»). Dove sta e come sta va in «Dettagli», che sulla pagina si apre toccando la voce. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «unknown».
-- **Una voce finita ha «Quanto» 0** e resta al suo posto: sulla pagina passa da sola nel gruppo «Used up», e torna nella categoria quando il numero cambia.
+- **«Quanto» è corto**, al massimo 24 caratteri: il numero e che cosa si conta («18 bars», «under 18»). Dove sta e come sta va in «Dettagli», che sulla pagina si legge sotto il nome. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «unknown».
+- **Ciò che è in lavorazione ha «In process»**, col numero se è stato detto («8 in process»): non ce n'è di pronto, ma non è perso, e sulla pagina resta nella sua categoria (Davide, 29 dicembre 2026).
+- **0 è solo per una voce finita davvero.** La riga resta al suo posto: sulla pagina passa da sola nel gruppo «Used up», e torna nella categoria quando il numero cambia.
 - **La «Fonte»** dice chi l'ha detto e a che turno, col mese («Vera to Kacia, Midnight of Dec 28»): da lì la pagina segna le voci aggiornate all'ultimo turno. Una voce presa dalle schede porta «Gear» nella fonte e si rilegge quando quel Gear cambia.
 - **«Alien Tech»** qui tiene solo ciò che è montato: i pezzi alieni uno per uno stanno nel [catalogo dei componenti](componenti.csv), e la pagina li aggiunge da lì.
 - **La riga «Shortages»**, sotto i titoli, porta la notte del rapporto di Kacia («**Shortages, Pre-dawn of Dec 29** · …») e si riscrive a ogni Pre-dawn.
@@ -27,7 +28,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Copper ingots | under 18 | On the terrace. Iris cut clamps and straps for the anodes from them, how many is not told | Iris, Evening of Dec 29 | Cell busbars, wire, brass |
 | Graphite | 3 loads | Still at the old workings; the heap on the terrace is finished | Iris, Noon of Dec 29 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
-| Ground bauxite | 0 | The heap is in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina |
+| Ground bauxite | In process | The heap is in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
 | Lithium ore | 1 load, 2 batches | One batch roasted, white powder in the lidded steel tubs next to the ball mill; a second one in the kiln; 1 load of broken ore next to the mill, the rest at the vein | Julia, Evening of Dec 29 | Lithium cell |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
@@ -39,7 +40,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Strong sulfuric acid | 2.5 jars and a new lot | 2 full kaolin jars and a half-full one, stoppered, at the laboratory; plus the new acid from the lead chamber on the stone rack, still to concentrate, jars not counted aloud | Nyx, Evening of Dec 29 | Cryolite, laboratory |
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 1 vessel | Lead vessel, sealed and marked, under the running hood at the laboratory | Durin, Evening of Dec 29 | Cryolite |
-| Strong caustic soda | 0 | The 5 jars are in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina from bauxite |
+| Strong caustic soda | 5 jars in process | The 5 jars are in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina from bauxite |
 | Alumina | 1 charge | Washed, drying on the trays next to the electric forges; the clear liquid is in a lidded steel tub | Nymeris, Evening of Dec 29 | Aluminum cell, cryolite |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
@@ -69,7 +70,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Food supplies | 12-14 days | Rations, the same number as the night before; the salted boar meat is under its own item | Kacia to Nymeris, Pre-dawn of Dec 29 | Everyone |
 | Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
 | Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
-| Finished hides | 0 | 8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is checking whether the thinnest is tanned | Kacia to Vera, Evening of Dec 29 | Leather, protective gear |
+| Finished hides | 8 in process | 8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is checking whether the thinnest is tanned | Kacia to Vera, Evening of Dec 29 | Leather, protective gear |
 | Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
 | Hibiscus bundles | 14 | Soaking, weighted down, in the non-drinking water tubs | Kacia to Vera, Midnight of Dec 28 | Bast fiber, thread, cloth |

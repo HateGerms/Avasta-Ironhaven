@@ -34,7 +34,7 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const c = await caches.open(DA_PARTE), serbato = () => c.match(e.request, {ignoreSearch: true});
     try {
-      const r = await fetch(e.request);
+      const r = await fetch(e.request, {cache: 'no-cache'});  // chiede sempre se c'è una versione nuova: GitHub lascia tenere i file dieci minuti
       if (r.ok && (!dati(e.request.url) || await buoni(r))) { await c.put(e.request, r.clone()); return r; }
       if (r.ok) return r;  // un resoconto monco non si mette da parte e passa com'è: la pagina lo scarta, mostra l'ultimo buono e lo dice
       return (dati(e.request.url) || r.status >= 500) && await serbato() || r;

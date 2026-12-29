@@ -17,8 +17,8 @@ const conto = (n, N) => `<span class="val">${n}<span> / ${N}</span></span>`;
 const titolo = (id, nome, nota) => `<div class="title"><h2 id="${id}-titolo">${nome}</h2><span>${sicuro(nota)}</span></div>`;
 const parte = (id, dentro) => `<section id="${id}" aria-labelledby="${id}-titolo">${dentro}</section>`;
 const numeri = righe => `<div class="nums">${righe.map(([n, uno, molti, classe]) => `<span class="${n ? classe : 'zero'}"><i></i><b>${n}</b> ${n === 1 ? uno : molti}</span>`).join('')}</div>`;
-const altro = (nome, corpo, nota = '') =>
-  `<details class="more"><summary class="sumline"><span>${sicuro(nome)}</span><span class="quiet">${sicuro(nota)}</span>${freccia}</summary><div class="foldbody">${corpo}</div></details>`;
+const altro = (nome, corpo, nota = '', aperta = false) =>
+  `<details class="more"${aperta ? ' open' : ''}><summary class="sumline"><span>${sicuro(nome)}</span><span class="quiet">${sicuro(nota)}</span>${freccia}</summary><div class="foldbody">${corpo}</div></details>`;
 const somma = (righe, quanto) => righe.reduce((n, x) => n + quanto(x), 0);
 const voce = (k, v, destra = '') => `<div class="schedule"><div class="line"><h4>${ricco(k)}</h4>${destra}</div>${v ? `<p>${ricco(v)}</p>` : ''}</div>`;
 
@@ -143,7 +143,7 @@ function scala() {
   const elenco = (nome, righe) => righe.length ? altro(nome, righe.map(([k, v]) => voce(k, v)).join(''), String(righe.length)) : '';
   const chiave = '<div class="key"><span><i></i>Done</span><span class="adesso"><i></i>In progress</span><span class="manca"><i></i>To do</span></div>';
   return parte('scala', titolo('scala', 'Technology', tanti(attivi.length, 'active project', 'active projects')) + '<div class="panel">' +
-    (attivi.length ? altro('In progress', chiave + attivi.map(progetto).join(''), String(attivi.length)) : '') + elenco('Next', coda('prossimo')) +
+    (attivi.length ? altro('In progress', chiave + attivi.map(progetto).join(''), String(attivi.length), true) : '') + elenco('Next', coda('prossimo')) +
     elenco('Paused', [...di('fermo').map(p => [p.titolo, p.nota]), ...coda('fermo')]) + elenco('Done', di('finito').map(p => [p.titolo, p.obiettivo || p.nota])) + '</div>');
 }
 
@@ -320,7 +320,7 @@ function avvia() {
     const nome = x => { const nomi = []; for (let d = x.parentElement; d; d = d.parentElement.closest('details')) { const s = d.querySelector(':scope > summary'); nomi.unshift((s.querySelector('h3, span') ?? s).textContent); }
       return (x.closest('section')?.id ?? '') + ' › ' + nomi.join(' › '); };
     const aperti = el => [...(el?.querySelectorAll('details[open] > summary') ?? [])].map(nome);
-    const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) if (quali.includes(nome(x))) x.parentElement.open = true; };
+    const riapri = (el, quali) => { for (const x of el?.querySelectorAll('details > summary') ?? []) x.parentElement.open = quali.includes(nome(x)); };
     const sotto = document.querySelector('.sotto'), nel = foglio.open ? foglio.dataset.chiave : '', inline = sotto?.dataset.chiave;
     const fuori = aperti($('contenuto')), dentro = aperti(nel ? $('foglio-corpo') : sotto), y = scrollY, su = foglio.scrollTop;
     const prima = D, pulisci = () => { for (const x of [fogli, liste]) for (const k of Object.keys(x)) delete x[k]; };
@@ -349,7 +349,10 @@ function avvia() {
     ultima = Date.now();
     try {
       const nuovi = await leggi(), prima = vecchi;
-      if (!nuovi && altraForma) return location.reload();
+      if (disegnoNuovo) {  // prima si riprendono i file: ricaricando e basta il browser può riusare per dieci minuti quelli che ha già
+        await Promise.allSettled(['pagina.js', 'pagina.css'].map(f => fetch(f, {cache: 'reload'})));
+        return location.reload();
+      }
       if (!nuovi) { vecchi = true; return dico(); }  // arrivati monchi: resta in pagina l'ultimo resoconto buono, e lo si dice
       vecchi = false;
       if (JSON.stringify(nuovi) === JSON.stringify(D)) return prima && dico();
@@ -383,15 +386,15 @@ const intero = d => {
   return undici(d.persone.map(p => p && p.nome)) && d.turni.some(t => t && !t.arriva && t.id === d.turno.id) &&
     d.turni.every(t => t && t.id && Array.isArray(t.esiti) && (t.arriva || undici(t.esiti.map(e => e && e.chi))));
 };
-// La forma dei dati ha un numero, FORMA in strumenti/pagina.py. Se i dati ne hanno un altro è cambiata la pagina: una rimasta aperta
-// si ricarica, invece di disegnarli a metà.
-const FORMA = 2;
-let altraForma = false;
+// La forma dei dati ha un numero, FORMA in strumenti/pagina.py: dati di un'altra forma non si disegnano a metà. I dati portano anche
+// l'impronta del disegno: se cambia mentre l'app è aperta, la pagina si ricarica da sola e prende quello nuovo.
+const FORMA = 3;
+let disegnoNuovo = false;
 function buoni(d) { return intero(d) && d.forma === FORMA; }
 // I dati di adesso; null quando arrivano ma non sono un resoconto intero. Senza rete l'errore sale a chi chiama.
 async function leggi() {
   const r = await fetch('dati.json', {cache: 'no-cache'});
-  try { const d = await r.json(); altraForma = d.forma !== FORMA; return buoni(d) ? d : null; } catch { return null; }
+  try { const d = await r.json(); disegnoNuovo = Boolean(D) && d.pagina !== D.pagina; return buoni(d) ? d : null; } catch { return null; }
 }
 function serba(d) { try { localStorage.setItem(`atlas-dati-${FORMA}`, JSON.stringify(d)); localStorage.removeItem('atlas-dati'); } catch {} }
 function serbati() { try { const d = JSON.parse(localStorage.getItem(`atlas-dati-${FORMA}`)); return buoni(d) ? d : null; } catch { return null; } }
