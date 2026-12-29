@@ -39,6 +39,7 @@ Le voci di «In attesa di Davide» compaiono in cima alla [pagina per il telefon
 
 | Cosa | Chi e dove | Da dove nasce | Quando, e che cosa si guarda |
 |---|---|---|---|
+| **Quanti mattoni per cottura** | Lollino, Arzazi e chi scarica la Great Magma Furnace | Davide, 29 dicembre 04:13 | [se si scarica una cottura alla Great Magma Furnace] Chi scarica dice il numero, che va nelle [rese](allineamenti/scorte.md#rese-per-turno). Il confronto è col forno elettrico, 18 mattoni o 16 vasi: se ne escono di più si lascia il forno elettrico e si rivedono il ritmo e il posto di Arzazi ([decisione](allineamenti/decisioni.md#mattoni-alla-great-magma-furnace)), e si dice a Davide |
 | **Macchina dichiarata assente** | Aron | [Procedura](allineamenti/segnalazioni.md) | [se Aron, chiesta una macchina per nome, dice che non c'è] Si segna l'assenza nel diario, si verificano le prove e si prepara per Davide il testo per Ratiba, con data e turno. Una macchina solo non nominata non è assente |
 | **Drone137** | Relitto | Gromm: ha sparato da est ed è stato respinto | [se c'è un nuovo contatto] Lo si dice a Davide. Nessun nuovo tentativo di cattura |
 | **Mirfak e Oziggies** | Fuori dalla nave | Usciti dal portello all'Afternoon del 23 col fumo, non più visti | [se ricompaiono in una cronaca] Se tornano a mani vuote, Nymeris cura Mirfak |

@@ -598,6 +598,7 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Nell'ordine si scrive il calore del vulcano, 📝 "in the volcano heat of the Great Magma Furnace": il 19 dicembre, lì, Aron ha buttato legna nel focolare ([registro](../storico/registri/07zzzk-stato-19-dicembre-giorno.md)).
 - Quando cominciare e chi porta giù i mattoni asciutti lo sceglie il gestore. Il pendio est è fuori casa: Aron ci va da solo.
 - I 500 mattoni cotti del [13-14 novembre](../storico/registri/07a-registri-novembre-condensati.md) sono di prima della Great Magma Furnace, quindi con ogni probabilità dell'eastern brick kiln: quanti ne tenga la Great Magma Furnace è da verificare.
+- **Si contano a ogni cottura** (Davide, 04:13: «dobbiamo monitorare quanti ne fa. Perché se ne fa più di 16, allora stiamo sprecando un'infinità di tempo anche con Arzazi»). Chi scarica dice a voce il numero. Servono anche quanti ne pressano Lollino e Arzazi insieme in un turno, finora non detto, e quanti ne vuole la cella dell'alluminio, mai scritto. I numeri vanno nelle [scorte e rese](scorte.md); se la fornace ne cuoce più del forno elettrico, il gestore rivede il ritmo e il posto di Arzazi. Il confronto si segue nelle [attese](../attese.md).
 
 ## Recipiente di piombo a Varrik
 
