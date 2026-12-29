@@ -116,8 +116,8 @@
    "ordini": [
     {
      "turno": "2026-12-29_06",
-     "it": "Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik che cosa serve alla fonte per far girare da sola la sua pompa.",
-     "en": "Behind the steel and ceramic blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady and free from the primary power source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud what the source needs to run its pump by itself."
+     "it": "Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik quali pezzi alieni del suo zaino servono alla fonte per muovere da sola la pompa e dare tutta la potenza.",
+     "en": "Behind the blast shield lead Aeryth and Varrik in starting Julia's eleventh electric motor from the primary power source on the Brak II. Run your coolant pump unit on the Volt, your portable alien power plant built to be carried on a pack frame, then have Aeryth start the source, until the motor runs steady from the source alone and stops at her stop button, two starts in a row. Then tell Varrik aloud the alien parts in your pack the source needs to run its own pump and give full power."
     }
    ]
   },
@@ -746,8 +746,8 @@
    "turno": "2026-12-29_06",
    "entro": "Entro il Morning del 29 dicembre",
    "prossimo": true,
-   "corto": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik che cosa…",
-   "ora": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik che cosa serve alla fonte per far girare da sola la pompa. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. La fonte resta chiusa: aprirla o collegarla alla rete solo col sì di Davide",
+   "corto": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik quali…",
+   "ora": "La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik quali pezzi alieni del suo zaino servono alla fonte per muovere da sola la pompa e dare tutta la potenza. Al giro delle 06:35: esito, e ciò che Baldrik dice mancare si ordina con le sue parole. La fonte resta chiusa: aprirla o collegarla alla rete solo col sì di Davide",
    "finora": ""
   },
   {
@@ -965,7 +965,7 @@
      "turno": "2026-12-29_06",
      "quando": "Morning del 29",
      "corto": "Il motore come carico al posto delle lampade, due avvii e due arresti",
-     "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. La pompa gira ancora col Volt. Poi Baldrik dice a Varrik che cosa serve alla fonte per far girare da sola la pompa: ciò che nomina si ordina con le sue parole"
+     "testo": "**Morning del 29**: il motore come carico al posto delle lampade, due avvii e due arresti. La pompa gira ancora col Volt. Poi Baldrik dice a Varrik quali pezzi alieni del suo zaino servono alla fonte per muovere da sola la pompa e dare tutta la potenza: ciò che nomina si monta, con le sue parole"
     },
     {
      "nome": "Cella d'avvio con regolatore",

@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Alza e porta per Nymeris al recipiente a pressione, poi macina altra bauxite. |
 | Nymeris | Lollino e Arzazi ai mattoni; prima carica del recipiente a pressione, bauxite e soda. |
 | Gromm | Va a prendere gli ultimi tre carichi di grafite e porta su la galena. |
-| Baldrik | Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik che cosa serve alla fonte per far girare da sola la sua pompa. |
+| Baldrik | Guida la prova della fonte col motore, due avvii e due arresti; poi dice a Varrik quali pezzi alieni del suo zaino servono alla fonte per muovere da sola la pompa e dare tutta la potenza. |
 | Durin | Cerca il minerale di litio nella pegmatite e ne porta a casa un primo carico. |
 
 ## Com'è andato l'ultimo turno
@@ -56,7 +56,7 @@ Da [attese](attese.md#in-attesa-di-davide).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Collaudo della fonte** · entro il Morning del 29 dicembre · La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik che cosa…
+- **Collaudo della fonte** · entro il Morning del 29 dicembre · La fonte fa girare a vuoto l'undicesimo motore, che dal Pre-dawn è accanto al Brak II, due avvii e due arresti, poi Baldrik dice a Varrik quali…
 - **Lega alluminio-litio** · entro il Morning del 29 dicembre · Prima carica del recipiente a pressione, piombo dalla galena, grafite tagliata per la cella, minerale di litio dalla pegmatite
 - **Forno dei mattoni** · entro il Morning del 29 dicembre · Se il forno è freddo Lollino scarica e conta i 18 mattoni cotti, poi pressa con Arzazi
 - **Pelli nel tannino** · entro il Morning del 29 dicembre · Kacia gira le pelli nel bagno e rinforza il tannino
