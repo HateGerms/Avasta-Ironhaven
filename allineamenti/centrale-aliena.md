@@ -111,10 +111,12 @@ Se al Morning Baldrik nomina un altro pezzo, vale quello che dice lui.
 
 ## Bozze per il Noon
 
-Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. La cella e i pezzi restano montati, perché il Brak II è un impianto fisso (regola 9 di fonti/06.md): per questo c'è "fixed in place". Dopo il montaggio vanno segnati fra gli impianti.
+Da adattare a ciò che racconta il Morning. Lunghezza e caratteri sono a posto. La cella e i pezzi restano montati, perché la centrale è un impianto fisso (regola 9 di fonti/06.md): per questo c'è "fixed in place". Dopo il montaggio vanno segnati fra gli impianti.
 
-**Baldrik** (489 caratteri; monta i pezzi che nomina lui al Morning, sul modello del trapano del 6 dicembre. Se il regolatore di motore non muove la pompa, il ripiego è la catena del trapano. Davide, 05:04: «Si capirà che la fonte è il pezzo fondamentale vero?» Quindi adattandola restano "as its heart that gives all its power" e "only to start the pump")
-> On the Central Promenade build the Brak II into one alien power plant with the primary power source, shut and off, as its heart that gives all its power. Around it, all fixed in place on the cart frame, set one active alien power cell block, whose energy is far beyond any dynamo, only to start the pump, a motor regulator unit, your coolant pump unit and the alien parts you named to Varrik today. Then run the pump from the Brak II alone and tell Varrik aloud what the plant still needs.
+**Baldrik** (490 caratteri; monta i pezzi che nomina lui al Morning, sul modello del trapano del 6 dicembre. Se il regolatore di motore non muove la pompa, il ripiego è la catena del trapano)
+> On the Central Promenade build one alien power plant around the primary power source, shut and off, its heart that gives all its power, the Brak II only the cart that carries it. On a steel frame around the source, all fixed in place, set one active alien power cell block, whose energy is far beyond any dynamo, only to start the pump, a motor regulator unit, your coolant pump unit and the parts you named today. Then run the pump from the plant alone and tell Varrik what it still needs.
+
+Adattandola restano "around the primary power source", "its heart that gives all its power", "the Brak II only the cart that carries it" e "only to start the pump" ([Davide](decisioni.md#la-centrale-più-potente-mai-vista)).
 
 **Aeryth** (493 caratteri; prima si guarda quanto nichel-cromo c'è, nelle scorte non è scritto)
 > At your workbench on the upper forge terrace build a second heavy current moving needle ammeter with a shunt of ten equal nickel chromium ribbons side by side, rolling them first at the automated rolling mill, marked up to 600 amperes from your ammeter of 60. Then build a moving needle voltmeter with a nickel chromium wire coil in series, marked in two volt steps against the 12 volt battery bank. Prove both on the main switchboard, call volts and amperes aloud, then put both in your pack.
