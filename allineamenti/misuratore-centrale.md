@@ -61,4 +61,4 @@ Davide, 29 dicembre 21:14: «Fai il più potente possibile. Poi fai la misurazio
 
 - Midnight del 29: Julia costruisce l'anello, con tre aghi.
 - Morning del 30: Aeryth lo tara fino a circa **3.000 ampere** sul secondo ago. Oltre, la bobina scotta e il nucleo di ferro dolce si satura: il terzo ago resta senza scala.
-- Per andare oltre 💡: nucleo più grosso e fessura più larga, e per tararlo meno spire di filo più spesso, che non scaldi. Si decide dopo la prima misura, prevista al Noon del 30.
+- Per andare oltre 💡: nucleo più grosso e fessura più larga, e per tararlo meno spire di filo più spesso, che non scaldi. Se serve lo dice Baldrik al Noon del 30, prima di misurare (Davide, 30 dicembre 09:40).

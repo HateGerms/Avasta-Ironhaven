@@ -14,13 +14,13 @@
    "On the upper forge terrace tell Lollino to coil lidded clay jars all shift and set them to dry, his first job. Then dry the new brick walls of the aluminium cell by electricity, a coil of nickel chromium wire from the wire drawing bench laid inside on fired clay supports and wired through a tin fuse to the main switchboard, the anode beam raised high above it. Feed it gently, then more, your thermocouple in the bricks, until the needle holds steady and the mortar rings hard and dry."
   ],
   "Julia": [
-   "Behind the blast shield on the Central Promenade join your test load to the thick output bus bars of the Brak II through Varrik's knife switch, water flowing over the strips, and when Gromm brings your new trough join its twelve proved strips beside it. Once Aeryth starts the source, close your steel strips one at a time, calling each aloud, as long as Baldrik calls the bars cool, until the source carries every strip you closed bright and steady. Open every switch when she stops it."
+   "On the Central Promenade set your test load behind the blast shield, joined to nothing yet, and when Gromm brings your new trough stand it beside the first. Join the copper leads and water hoses of the two troughs together, every switch open, let water flow through both until every joint stays dry, and prove each strip that has a switch with a small lamp and battery. At the end tell Baldrik aloud how many strips stand ready for the day he wants them."
   ],
   "Varrik": [
    "At the big arc furnace on the upper forge terrace melt the fresh load of green malachite Gromm heaped there and pour it into copper ingots, load after load. From the first of them forge twelve heavy copper blade switches like those Julia made, for the twelve steel strips that still wait for theirs, and prove each one with a lamp. At the end tell Nymeris aloud how many switches and how many copper ingots stand ready."
   ],
   "Aeryth": [
-   "On the Central Promenade close Julia's great ring ammeter around one thick output bus bar of the Brak II and wire your voltmeter of 600 volts across the output, pump and fan running. Then behind the blast shield start the primary power source with your masterwork remote control assembly as Baldrik leads. Read volts and amperes aloud, first with the output open, then at each strip Julia closes, until every strip is closed or the ring reads three thousand amperes, then stop it."
+   "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged electric lamps alone, pump and fan running, let it run steady, then stop it. Ask Baldrik, stunned, how mighty this thing in your hands must be if it now gives its utmost."
   ],
   "Drogath": [
    "With your massive high carbon steel troll pick go through the secondary tubes to the old ore workings and with your great troll strength dig all shift at the copper vein Durin marked, rich in malachite, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of copper ore you dug."
@@ -32,7 +32,7 @@
    "On the upper forge terrace load Julia's new steel trough with its twenty four strips on the Brak, your hovering cart, and bring it down to her at the blast shield on the Central Promenade. Then go through the secondary tubes to the old ore workings and haul home the two loads of black baked graphite and the copper ore Drogath digs, as many loads as you can, heaped dry beside the big arc furnace."
   ],
   "Baldrik": [
-   "On the Central Promenade, behind the blast shield, lead your team in the first full run of your alien power plant on the Brak II, your two cores set, one active and one auxiliary cell in place. As Aeryth starts the primary power source and Julia closes her strips one at a time, feel with your structural intuition how both cores hold it steady and call aloud that the bus bars stay cool. At the end tell Aeryth how much power it gave and how many Great Dynamos it can reach."
+   "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth start it from behind the blast shield on four electric lamps alone. Feel with your structural intuition how both cores hold it steady. Then, awestruck, tell Aeryth aloud if it can now give its utmost, how many Great Dynamos it must equal, and if her ring ammeter is enough or you need a stronger gauge."
   ],
   "Durin": [
    "In the chemistry laboratory, the fan of your steel hood pulling and your respirator mask on, pour the strong sulfuric acid left in the kaolin jars over your purple fluorite powder in Varrik's lead retort and warm it gently on the wired hotplate. Lead its vapor through the lead pipe into cold water in the covered lead receiver, all shift. Then close the receiver tight, full of strong hydrofluoric acid, mark it with your white chalk as deadly acid, and keep it under the hood."
@@ -98,9 +98,9 @@
   },
   "Julia": {
    "1": [
-    1326663888,
-    487,
-    812500163
+    298614019,
+    454,
+    1407943084
    ]
   },
   "Varrik": {
@@ -112,9 +112,9 @@
   },
   "Aeryth": {
    "1": [
-    2111663695,
-    480,
-    1133524260
+    1019963818,
+    490,
+    899409095
    ]
   },
   "Drogath": {
@@ -140,9 +140,9 @@
   },
   "Baldrik": {
    "1": [
-    1090396909,
-    475,
-    946691384
+    1246222009,
+    484,
+    1065277828
    ]
   },
   "Durin": {
@@ -164,13 +164,13 @@
    "Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars"
   ],
   "Julia": [
-   "Joins the test load to the alien power plant and closes the strips one at a time"
+   "Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later"
   ],
   "Varrik": [
    "Copper ingots at the big arc furnace, then the 12 switches still missing"
   ],
   "Aeryth": [
-   "Starts the source from behind the shield and reads volts and amperes, stopping at 3,000 amperes"
+   "Starts the source on four lamps only, no measurement, and asks Baldrik, stunned, how mighty it must be"
   ],
   "Drogath": [
    "Digs more malachite at the old ore workings"
@@ -182,7 +182,7 @@
    "Brings the new load bank to the promenade, then hauls home graphite and copper ore"
   ],
   "Baldrik": [
-   "Leads the first full measurement of the power plant and tells its power"
+   "Checks every piece, watches the source run, then says if it gives its utmost and if a stronger gauge is needed"
   ],
   "Durin": [
    "More hydrofluoric acid from the ground fluorite, for the second cryolite batch"
@@ -212,9 +212,9 @@
   ],
   "Julia": [
    [
-    1326663888,
-    487,
-    812500163
+    298614019,
+    454,
+    1407943084
    ]
   ],
   "Varrik": [
@@ -226,9 +226,9 @@
   ],
   "Aeryth": [
    [
-    2111663695,
-    480,
-    1133524260
+    1019963818,
+    490,
+    899409095
    ]
   ],
   "Drogath": [
@@ -254,9 +254,9 @@
   ],
   "Baldrik": [
    [
-    1090396909,
-    475,
-    946691384
+    1246222009,
+    484,
+    1065277828
    ]
   ],
   "Durin": [
@@ -303,5 +303,37 @@
    "1": "2026-12-30_06"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-30T09:42+00:00",
+   "chi": [
+    "Aeryth"
+   ],
+   "perche": "Davide, 30 dicembre 09:39-09:40: prima si chiede a Baldrik, poi si misura; la fonte si accende se è pronta",
+   "prima": {
+    "Aeryth": "On the Central Promenade close Julia's great ring ammeter around one thick output bus bar of the Brak II and wire your voltmeter of 600 volts across the output, pump and fan running. Then behind the blast shield start the primary power source with your masterwork remote control assembly as Baldrik leads. Read volts and amperes aloud, first with the output open, then at each strip Julia closes, until every strip is closed or the ring reads three thousand amperes, then stop it."
+   }
+  },
+  {
+   "ora": "2026-12-30T09:42+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 30 dicembre 09:39-09:40: prima si chiede a Baldrik, poi si misura; la fonte si accende se è pronta",
+   "prima": {
+    "Baldrik": "On the Central Promenade, behind the blast shield, lead your team in the first full run of your alien power plant on the Brak II, your two cores set, one active and one auxiliary cell in place. As Aeryth starts the primary power source and Julia closes her strips one at a time, feel with your structural intuition how both cores hold it steady and call aloud that the bus bars stay cool. At the end tell Aeryth how much power it gave and how many Great Dynamos it can reach."
+   }
+  },
+  {
+   "ora": "2026-12-30T09:42+00:00",
+   "chi": [
+    "Julia"
+   ],
+   "perche": "Davide, 30 dicembre 09:39-09:40: prima si chiede a Baldrik, poi si misura; la fonte si accende se è pronta",
+   "prima": {
+    "Julia": "Behind the blast shield on the Central Promenade join your test load to the thick output bus bars of the Brak II through Varrik's knife switch, water flowing over the strips, and when Gromm brings your new trough join its twelve proved strips beside it. Once Aeryth starts the source, close your steel strips one at a time, calling each aloud, as long as Baldrik calls the bars cool, until the source carries every strip you closed bright and steady. Open every switch when she stops it."
+   }
+  }
+ ]
 }

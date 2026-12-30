@@ -15,13 +15,13 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Vera | Kacia cleans and hangs the hibiscus fiber, Aron services two machines, Vera makes more caustic soda lye |
 | Nyx | More sulfuric acid from the lead chamber, with Arzazi grinding sulfur |
 | Iris | Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars |
-| Julia | Joins the test load to the alien power plant and closes the strips one at a time |
+| Julia | Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later |
 | Varrik | Copper ingots at the big arc furnace, then the 12 switches still missing |
-| Aeryth | Starts the source from behind the shield and reads volts and amperes, stopping at 3,000 amperes |
+| Aeryth | Starts the source on four lamps only, no measurement, and asks Baldrik, stunned, how mighty it must be |
 | Drogath | Digs more malachite at the old ore workings |
 | Nymeris | Roasts the second lithium load and fires the second alumina charge; Fabbro starts the second cart frame |
 | Gromm | Brings the new load bank to the promenade, then hauls home graphite and copper ore |
-| Baldrik | Leads the first full measurement of the power plant and tells its power |
+| Baldrik | Checks every piece, watches the source run, then says if it gives its utmost and if a stronger gauge is needed |
 | Durin | More hydrofluoric acid from the ground fluorite, for the second cryolite batch |
 
 ## Com'è andato l'ultimo turno
@@ -56,7 +56,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro il Noon del 30 dicembre · First stepped measurement from behind the shield, with two cells and the Brak II still a cart (Davide's yes, 21:14)
+- **Alien power plant** · entro il Noon del 30 dicembre · Source started on four lamps only, no measurement, with two cells and the Brak II still a cart
 - **Aluminum-lithium alloy** · entro il Noon del 30 dicembre · Walls dried, second alumina and lithium fired, acid for the second cryolite, more soda
 - **Hibiscus fiber** · entro il Noon del 30 dicembre · Kacia cleans the fiber and hangs it
 - **Recharging station** · entro l'Afternoon del 30 dicembre · In the Morning the big arc furnace melts copper, and the Noon may have the measurement
@@ -67,7 +67,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Measured power; da fare 1, fatti 17
+- **Brak II primary source** · si lavora a: Pump driven by the source; da fare 2, fatti 17
 - **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 7
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito

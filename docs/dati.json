@@ -51,8 +51,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Joins the test load to the alien power plant and closes the strips one at a time",
-     "testo": "Behind the blast shield on the Central Promenade join your test load to the thick output bus bars of the Brak II through Varrik's knife switch, water flowing over the strips, and when Gromm brings your new trough join its twelve proved strips beside it. Once Aeryth starts the source, close your steel strips one at a time, calling each aloud, as long as Baldrik calls the bars cool, until the source carries every strip you closed bright and steady. Open every switch when she stops it."
+     "breve": "Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later",
+     "testo": "On the Central Promenade set your test load behind the blast shield, joined to nothing yet, and when Gromm brings your new trough stand it beside the first. Join the copper leads and water hoses of the two troughs together, every switch open, let water flow through both until every joint stays dry, and prove each strip that has a switch with a small lamp and battery. At the end tell Baldrik aloud how many strips stand ready for the day he wants them."
     }
    ]
   },
@@ -73,8 +73,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Starts the source from behind the shield and reads volts and amperes, stopping at 3,000 amperes",
-     "testo": "On the Central Promenade close Julia's great ring ammeter around one thick output bus bar of the Brak II and wire your voltmeter of 600 volts across the output, pump and fan running. Then behind the blast shield start the primary power source with your masterwork remote control assembly as Baldrik leads. Read volts and amperes aloud, first with the output open, then at each strip Julia closes, until every strip is closed or the ring reads three thousand amperes, then stop it."
+     "breve": "Starts the source on four lamps only, no measurement, and asks Baldrik, stunned, how mighty it must be",
+     "testo": "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged electric lamps alone, pump and fan running, let it run steady, then stop it. Ask Baldrik, stunned, how mighty this thing in your hands must be if it now gives its utmost."
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Leads the first full measurement of the power plant and tells its power",
-     "testo": "On the Central Promenade, behind the blast shield, lead your team in the first full run of your alien power plant on the Brak II, your two cores set, one active and one auxiliary cell in place. As Aeryth starts the primary power source and Julia closes her strips one at a time, feel with your structural intuition how both cores hold it steady and call aloud that the bus bars stay cool. At the end tell Aeryth how much power it gave and how many Great Dynamos it can reach."
+     "breve": "Checks every piece, watches the source run, then says if it gives its utmost and if a stronger gauge is needed",
+     "testo": "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth start it from behind the blast shield on four electric lamps alone. Feel with your structural intuition how both cores hold it steady. Then, awestruck, tell Aeryth aloud if it can now give its utmost, how many Great Dynamos it must equal, and if her ring ammeter is enough or you need a stronger gauge."
     }
    ]
   },
@@ -675,12 +675,12 @@
  "attese": [
   {
    "titolo": "Alien power plant",
-   "chi": "Baldrik, Varrik and Aeryth, Central Promenade",
-   "origine": "Davide, Dec 29, 13:05, 13:12, 21:04 and 21:14",
+   "chi": "Baldrik, Aeryth and Julia, Central Promenade",
+   "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_10",
    "prossimo": true,
-   "corto": "First stepped measurement from behind the shield, with two cells and the Brak II still a cart (Davide's yes, 21:14)",
-   "ora": "First stepped measurement from behind the shield, with two cells and the Brak II still a cart (Davide's yes, 21:14). At the 10:35 round: volts, amperes and power go to Davide. If every strip is closed and the source still holds, the number is a minimum: Julia finishes the other 12 strips. If a fuse blows, stronger fuses come first. If the needle reaches 3,000 amperes, the next ring has a thicker core",
+   "corto": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart",
+   "ora": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart. At the 10:35 round: Baldrik's answer goes to Davide. If the gauge is enough for him, the stepped measurement comes next; if he wants a stronger one, a ring with a thicker core gets built first",
    "finora": ""
   },
   {
@@ -856,10 +856,10 @@
     },
     {
      "nome": "Measured power",
-     "segno": "adesso",
+     "segno": "manca",
      "turno": "2026-12-30_10",
-     "corto": "First stepped measurement, from behind the shield",
-     "testo": "**Noon of Dec 30**: first stepped measurement, from behind the shield. Aeryth starts the source and reads volts and amperes, Julia closes one strip at a time, Baldrik watches the busbars; it stops at 3,000 amperes, where the gauge ends. Baldrik's estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
+     "corto": "The source runs on four lamps only, and Baldrik says if it gives its utmost and if a gauge stronger than 3,000 amperes is needed",
+     "testo": "First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik says if it gives its utmost and if a gauge stronger than 3,000 amperes is needed. His estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
     },
     {
      "nome": "Alien parts on the source",
