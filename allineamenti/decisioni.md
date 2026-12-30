@@ -807,3 +807,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Ogni Pre-dawn, dal 31 dicembre, Baldrik guarda la centrale e legge a Durin i numeri dal pannello alieno già montato. Nessun pezzo nuovo.
 - I numeri sono quelli dell'ultima misura, scritti come ciò che la centrale **ha dato**, mai come massimo. Si aggiornano dopo ogni misura.
 - Solo un controllo a vista: non si accende, non si apre e non si smonta niente.
+
+## Studiare i segni del pannello alieno
+
+**Davide, 30 dicembre 2026, 15:52 di Dublino**: «che si studino magari quei segni un attimino meglio. […] non sappiamo cosa si riesca a fare da quel pannello?»
+
+- **Che cosa si sa**: il pannello è montato dal Noon del 30 e acceso mostra 📜 "active output numbers". All'Afternoon Vera ne traduce una frase sola, il nucleo passa alla fase di alta potenza. I segni sulle parti della centrale li ha già letti all'Afternoon del 29: 📜 "coolant return flows, tuning limits". Se dal pannello si comanda qualcosa, nessuno l'ha mai raccontato.
+- **Alla prossima misura** Vera, col Lexicon e il Thirty Six Sided Cube, legge segni, fase e numeri e dice con parole sue a che cosa serve il pannello. Domanda aperta, senza suggerire comandi né limiti.
+- **Solo leggere**: nessuno tocca il pannello durante la misura. Se la misura slitta, lo studio si fa lo stesso, a centrale spenta.
