@@ -23,7 +23,7 @@
   ],
   "Varrik": [
    "Before you sleep, pick the richest green malachite and native copper heaped beside the big arc furnace on the upper forge terrace and stack it at its mouth, ready to melt. Then go to your own sleeping place and sleep until dawn.",
-   "At the big arc furnace on the upper forge terrace melt the malachite and native copper stacked there and cast it into new main output bus bars, three times as thick as those on the Brak II. Forge them true, clad them in muscovite mica and fired clay insulators and carry them down to the Central Promenade. There, the primary power source switched off, bolt them with Baldrik from the power routing component through the fuse block to the output terminals, until a lamp burns through each bar."
+   "At the big arc furnace on the upper forge terrace melt the malachite and native copper stacked there and cast it into new main output bus bars, as thick as the copper allows. Forge them true, clad them in muscovite mica and fired clay insulators and carry them down to the Central Promenade. There, the primary power source switched off, bolt them with Baldrik from the power routing component through the fuse block to the output terminals, until a lamp burns through each bar."
   ],
   "Aeryth": [
    "Before you sleep, with your elven night vision go to the gatehouse and give Doghdba and Zippy fresh water, food and clean litter. Then go to your own sleeping place and sleep until dawn.",
@@ -43,7 +43,7 @@
   ],
   "Baldrik": [
    "Before you sleep, in Zone D polish and study your three small cylindrical motor regulator units and your dense cylindrical motor component, naming aloud with your structural intuition what each part does, and record what you learn in your Alien Machine Handbook, then put them back in your own pack. Then go to your own sleeping place and sleep until dawn.",
-   "On the Central Promenade, the primary power source switched off and closed all shift, unbolt the thin main output bus bars of your alien power plant on the Brak II and clean and widen every seat for thicker ones, then double the inner joints with your micro YBCO mesh. When Varrik brings the thick bars down, bolt them home with him, one active and one auxiliary cell in place. At the end tell Varrik aloud with your structural intuition how great a load the plant can now carry."
+   "On the Central Promenade, the primary power source switched off and closed all shift, couple your three small cylindrical motor regulator units back into their slots on your alien power plant on the Brak II. Then unbolt its thin main output bus bars, widen every seat, double the inner joints with your micro YBCO mesh, and bolt home the thick bars with Varrik when he brings them down, one active and one auxiliary cell in place. Then tell Varrik aloud how great a load the plant can carry."
   ],
   "Durin": [
    "Before you sleep, in the chemistry laboratory rake the white cryolite thin across the sheet lead beside your warm steel hood so it dries through, and lay clean cloth over it. Then go to your own sleeping place and sleep until dawn.",
@@ -69,8 +69,7 @@
    2
   ],
   "Varrik": [
-   1,
-   2
+   1
   ],
   "Aeryth": [
    1,
@@ -89,8 +88,7 @@
    2
   ],
   "Baldrik": [
-   1,
-   2
+   1
   ],
   "Durin": [
    1,
@@ -151,11 +149,6 @@
     1419592075,
     228,
     402814314
-   ],
-   "2": [
-    1322590844,
-    493,
-    659188687
    ]
   },
   "Aeryth": {
@@ -211,11 +204,6 @@
     3382523132,
     356,
     1172604845
-   ],
-   "2": [
-    273365932,
-    479,
-    2279430751
    ]
   },
   "Durin": {
@@ -250,7 +238,7 @@
   ],
   "Varrik": [
    "Stacks the best malachite and native copper ready to melt, then sleeps.",
-   "Casts new main output busbars, three times as thick, and bolts them on with Baldrik."
+   "Casts new main output busbars, as thick as the copper allows, and bolts them on with Baldrik."
   ],
   "Aeryth": [
    "Feeds Doghdba and Zippy, then sleeps.",
@@ -270,7 +258,7 @@
   ],
   "Baldrik": [
    "Studies two groups of alien components, then sleeps.",
-   "Takes off the thin main busbars, strengthens the inner joints and fits the thick ones with Varrik."
+   "Puts the three motor regulators back on the power plant, strengthens the inner joints and fits the thick busbars with Varrik."
   ],
   "Durin": [
    "Spreads the cryolite to dry by the warm hood, then sleeps.",
@@ -333,9 +321,9 @@
     402814314
    ],
    [
-    1322590844,
-    493,
-    659188687
+    57942783,
+    478,
+    349836836
    ]
   ],
   "Aeryth": [
@@ -393,9 +381,9 @@
     1172604845
    ],
    [
-    273365932,
-    479,
-    2279430751
+    622130530,
+    491,
+    4094025377
    ]
   ],
   "Durin": [
@@ -430,8 +418,7 @@
    "2": "2026-12-29_22"
   },
   "Varrik": {
-   "1": "2026-12-29_22",
-   "2": "2026-12-29_22"
+   "1": "2026-12-29_22"
   },
   "Aeryth": {
    "1": "2026-12-29_22",
@@ -450,13 +437,34 @@
    "2": "2026-12-29_22"
   },
   "Baldrik": {
-   "1": "2026-12-29_22",
-   "2": "2026-12-29_22"
+   "1": "2026-12-29_22"
   },
   "Durin": {
    "1": "2026-12-29_22",
    "2": "2026-12-29_22"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-30T02:37+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Al Pre-dawn ha smontato dalla centrale i tre regolatori di motore per lucidarli: li rimonta prima di tutto",
+   "prima": {
+    "Baldrik": "On the Central Promenade, the primary power source switched off and closed all shift, unbolt the thin main output bus bars of your alien power plant on the Brak II and clean and widen every seat for thicker ones, then double the inner joints with your micro YBCO mesh. When Varrik brings the thick bars down, bolt them home with him, one active and one auxiliary cell in place. At the end tell Varrik aloud with your structural intuition how great a load the plant can now carry."
+   }
+  },
+  {
+   "ora": "2026-12-30T02:37+00:00",
+   "chi": [
+    "Varrik"
+   ],
+   "perche": "Al Pre-dawn il mucchio del rame è «depleted»: spesse quanto il rame permette",
+   "prima": {
+    "Varrik": "At the big arc furnace on the upper forge terrace melt the malachite and native copper stacked there and cast it into new main output bus bars, three times as thick as those on the Brak II. Forge them true, clad them in muscovite mica and fired clay insulators and carry them down to the Central Promenade. There, the primary power source switched off, bolt them with Baldrik from the power routing component through the fuse block to the output terminals, until a lamp burns through each bar."
+   }
+  }
+ ]
 }

@@ -20,6 +20,10 @@ TURNO = re.compile(r"^\d{4}-\d\d-\d\d_(?:02|06|10|14|18|22)$")
 # Nei blocchi passano solo lettere, numeri, spazi e . , ' ! ?: il trattino e le parentesi del Gear vanno tolti.
 # Dall'Evening del 29 dicembre il Volt è smontato: si nominano i pezzi alieni rimasti, senza il nome dell'insieme.
 BLOCCO = {"volt": "the sealed alien power cell block and the power distribution control unit from your old pack frame"}
+# Pezzi montati sulla centrale aliena del Brak II: non si propongono, perché al Pre-dawn del 30 dicembre Baldrik
+# per lucidarli ne ha smontati tre. Se un pezzo torna nello zaino si toglie da qui.
+MONTATI = {"instradamento", "regolatori_motore", "rele_regolatore", "gimbal", "control_unit_intatta",
+           "modulo_controllo", "pompa", "valvola", "control_ambiente", "condotti_niobio", "celle_attive"}
 ID = re.compile(r"^[a-z0-9_]+$")
 
 
@@ -106,7 +110,7 @@ def prossimi(cat, eventi, chi, n=None):
     """Prima i componenti mai esaminati, nell'ordine del catalogo, poi quelli esaminati da più tempo."""
     n = PER_SERA[chi] if n is None else n
     st = stato(cat, eventi)
-    suoi = [(i, r) for i, r in enumerate(cat) if r["chi"] == chi]
+    suoi = [(i, r) for i, r in enumerate(cat) if r["chi"] == chi and r["id"] not in MONTATI]
     suoi.sort(key=lambda x: (st[x[1]["id"]][0] is not None, st[x[1]["id"]][0] or "", x[0]))
     return [r for _, r in suoi[:n]]
 
@@ -129,6 +133,8 @@ def vista(cat, eventi):
         "capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da "
         "`python3 strumenti/componenti.py`: non modificarla a mano."
         + (f" Il Volt è smontato dall'Evening del 29 dicembre: i pezzi rimasti sono di {del_volt}, fra i suoi componenti." if del_volt else ""),
+        "",
+        "**Montati sulla centrale, mai proposti** · " + "; ".join(r["nome"] for r in cat if r["id"] in MONTATI) + ".",
         "",
         "**Prossimo Pre-dawn** · " + " · ".join(
             f"{chi}: " + "; ".join(f"«{r['nome']}»" for r in prossimi(cat, eventi, chi)) for chi in con_pezzi),

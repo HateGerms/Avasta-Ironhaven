@@ -4,15 +4,15 @@
 
 **Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano. Il Volt è smontato dall'Evening del 29 dicembre: i pezzi rimasti sono di Baldrik, fra i suoi componenti.
 
-**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «three small cylindrical motor-regulator units»; «dense cylindrical motor component»
+**Montati sulla centrale, mai proposti** · two active rectangular alien power-cell blocks; heavy cylindrical power-routing component packed with layered circuitry; three small cylindrical motor-regulator units; heavy stabilizer-gimbal actuator housing; unpowered cylindrical coolant pump unit; cylindrical valve-actuator assembly; intact alien control unit housing; rectangular control-unit module; layered environmental-control unit housing; cylindrical relay-regulator unit; short Niobium conduit lengths.
 
-**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; three small cylindrical motor regulator units; dense cylindrical motor component
+**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «intact cylindrical motor unit»; «small cylindrical actuator motor»
+
+**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; intact cylindrical motor unit; small cylindrical actuator motor
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
 | heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks | Baldrik | Energy | mai | — |
-| three small cylindrical motor-regulator units | Baldrik | Motors | mai | — |
-| dense cylindrical motor component | Baldrik | Motors | mai | — |
 | intact cylindrical motor unit | Baldrik | Motors | mai | — |
 | small cylindrical actuator motor | Baldrik | Motors | mai | — |
 | cylindrical air-circulation motor unit | Baldrik | Motors | mai | — |
@@ -56,5 +56,7 @@
 | disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, power-distribution control unit, toggle switch, fuse holder, terminals, and filament lamp packed in pack) | Baldrik | Old VOLT | 2026-12-28_02 | lucidato da Varrik accanto a Baldrik, tre parti nominate a voce, consegnato a Baldrik che lo ripone nello zaino |
 | cylindrical tantalum-jacketed capacitor capsules | Baldrik | Energy | 2026-12-29_02 | lucidati involucri e contatti sotto il Cavern Glow-Lamp 2; nominati a voce involucri metallici sigillati, tappi isolati e terminali, accumulo di energia ad alta densità; disegnati nell'Alien Machine Handbook e riposti nello zaino |
 | four small, heavy cylindrical motors | Baldrik | Motors | 2026-12-29_02 | lucidati; nominati a voce involucri sigillati, cuscinetti alle testate, alberi scanalati, collari di montaggio e codini a più capi di rame e maglia superconduttrice, per azionamenti compatti con alimentazione regolata a più capi; disegnati nell'Alien Machine Handbook e riposti nello zaino |
+| three small cylindrical motor-regulator units | Baldrik | Motors | 2026-12-30_02 | staccati dalla centrale, lucidati e controllati ai terminali; nominati a voce regolatori di corrente e di fase per singoli motori o carichi; annotati nell'Alien Machine Handbook e messi nello zaino |
+| dense cylindrical motor component | Baldrik | Motors | 2026-12-30_02 | lucidato; nominato a voce gruppo di azionamento rotante compatto ad alta densità; annotato nell'Alien Machine Handbook e messo nello zaino |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Gundren | Energy | mai | — |
 | one recharged rectangular, sealed power-cell block | Gundren | Energy | 2026-12-27_02 | lucidata coi terminali, fredda al tatto da scollegata, riposta nello zaino |

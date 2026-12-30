@@ -97,6 +97,13 @@ class TestComponenti(unittest.TestCase):
         self.assertEqual(c.nel_blocco({"id": "x", "nome": "one unpowered auxiliary power-cell block (shared with Gromm)"}),
                          "one unpowered auxiliary power cell block shared with Gromm")
 
+    def test_i_pezzi_montati_non_si_propongono(self):
+        cat = c.catalogo()
+        self.assertTrue(c.MONTATI <= {r["id"] for r in cat})
+        proposti = {r["id"] for r in c.prossimi(cat, [], "Baldrik", n=len(cat))}
+        self.assertFalse(proposti & c.MONTATI)
+        self.assertIn("motore_denso", proposti)
+
     def test_catalogo_e_pagina_del_repo(self):
         cat = c.catalogo()
         # Dal Pre-dawn del 28 dicembre anche il Volt è di Baldrik.
