@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Closed cooling loop, all aboard the cart, with a copper pocket in the tank for one Frozen Ember",
-     "testo": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank, then lead its water by pump, rubber hoses and quick couplings through the radiator, along Varrik's bus bars and back into the tank, one closed loop going round and round. Run pump and fan until every joint is tight and dry."
+     "breve": "Tank and fan motor bolted aboard the cart, closed cooling loop, a copper pocket for one Frozen Ember",
+     "testo": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Bolt aboard the great water tank and the fan's motor, wired to the plant's own output, solder a deep copper pocket, shut below and open above, into the tank and lead its water by pump and rubber hoses through the radiator, along Varrik's bus bars and back into the tank, one closed loop. Run the pump until every joint is dry."
     }
    ]
   },
@@ -866,7 +866,7 @@
      "segno": "adesso",
      "turno": "2026-12-30_18",
      "corto": "A water pipe on each busbar, cable and switch jaw, on rubber hoses",
-     "testo": "Afternoon of Dec 30: Baldrik asks for heavier busbar cooling and a larger radiator. **Evening of Dec 30**: a water pipe on each busbar, cable and switch jaw, on rubber hoses; one closed water loop, all aboard the cart; a copper pocket in the tank; steel sheets for the radiator. Against the busbar one Frozen Ember chills only the spot it touches: at the Midnight one single Ember goes into the pocket, in moving water"
+     "testo": "Afternoon of Dec 30: Baldrik asks for heavier busbar cooling and a larger radiator. **Evening of Dec 30**: a water pipe on each busbar, cable and switch jaw, on rubber hoses; one closed water loop, all aboard the cart, with the tank and the fan's motor bolted on and wired to the plant; a copper pocket in the tank; steel sheets for the radiator. Against the busbar one Frozen Ember chills only the spot it touches: at the Midnight one single Ember goes into the pocket, in moving water"
     },
     {
      "nome": "Alien parts on the source",

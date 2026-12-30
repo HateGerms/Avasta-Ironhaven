@@ -32,7 +32,7 @@
    "On the Central Promenade behind the blast shield, well clear of the Brak II, hew with your steel troll pick and your great troll strength a deep square basin into the solid basalt floor, longer than a troll and as deep as your waist, its walls smooth and tight, for the great salt water load tank of Julia. Haul the broken stone away on the Brak, your hovering cart, then fill the basin with water from the cistern and see that it holds. Tell Baldrik aloud how deep it is."
   ],
   "Baldrik": [
-   "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank, then lead its water by pump, rubber hoses and quick couplings through the radiator, along Varrik's bus bars and back into the tank, one closed loop going round and round. Run pump and fan until every joint is tight and dry."
+   "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Bolt aboard the great water tank and the fan's motor, wired to the plant's own output, solder a deep copper pocket, shut below and open above, into the tank and lead its water by pump and rubber hoses through the radiator, along Varrik's bus bars and back into the tank, one closed loop. Run the pump until every joint is dry."
   ],
   "Durin": [
    "On the upper forge terrace make steel from the native iron heaped by the big arc furnace, melting it in the furnace with your dwarven eye for the right heat, and with Drogath roll the glowing slabs in the older automated rolling mill into wide thin steel sheets, sheet after sheet all shift. They are for a great new radiator for the alien power plant, far broader than the first. At the end cut and stack them and tell Drogath aloud how many sheets stand ready."
@@ -140,9 +140,9 @@
   },
   "Baldrik": {
    "1": [
-    3247704559,
-    483,
-    47258510
+    527304292,
+    489,
+    1495917795
    ]
   },
   "Durin": {
@@ -182,7 +182,7 @@
    "Hews the basalt basin for the salt water load, away from the plant"
   ],
   "Baldrik": [
-   "Closed cooling loop, all aboard the cart, with a copper pocket in the tank for one Frozen Ember"
+   "Tank and fan motor bolted aboard the cart, closed cooling loop, a copper pocket for one Frozen Ember"
   ],
   "Durin": [
    "Steel sheets for a much larger radiator"
@@ -254,9 +254,9 @@
   ],
   "Baldrik": [
    [
-    3247704559,
-    483,
-    47258510
+    527304292,
+    489,
+    1495917795
    ]
   ],
   "Durin": [
@@ -333,6 +333,16 @@
    "perche": "Davide, 15:42: la centrale si porta in giro, niente acqua della caverna: circuito chiuso a bordo",
    "prima": {
     "Baldrik": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank and join the tank by wide pipe and rubber hoses to the Zone D cistern, so fresh cold water always flows in, through the radiator and along Varrik's bus bars, then off into the drain, all on quick couplings. Run pump and fan until every joint is tight and dry."
+   }
+  },
+  {
+   "ora": "2026-12-30T15:46+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "vasca e motore della ventola sul carro, ventola alimentata dalla centrale: prima era attaccata alla corrente della caverna",
+   "prima": {
+    "Baldrik": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank, then lead its water by pump, rubber hoses and quick couplings through the radiator, along Varrik's bus bars and back into the tank, one closed loop going round and round. Run pump and fan until every joint is tight and dry."
    }
   }
  ]

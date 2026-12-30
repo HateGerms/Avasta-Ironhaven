@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Lets the pressure vessel cool, then rolls steel sheet with Durin |
 | Nymeris | Smelts the three loads of malachite into copper ingots |
 | Gromm | Hews the basalt basin for the salt water load, away from the plant |
-| Baldrik | Closed cooling loop, all aboard the cart, with a copper pocket in the tank for one Frozen Ember |
+| Baldrik | Tank and fan motor bolted aboard the cart, closed cooling loop, a copper pocket for one Frozen Ember |
 | Durin | Steel sheets for a much larger radiator |
 
 ## Com'è andato l'ultimo turno

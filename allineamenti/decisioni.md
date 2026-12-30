@@ -797,5 +797,5 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 30 dicembre 2026, 15:42 di Dublino**: «questa fonte deve essere portata in giro, quindi deve essere maneggiabile, non deve essere collegata a risorse d'acqua della caverna.»
 
 - Il raffreddamento è un **circuito chiuso**, tutto a bordo del Brak II: niente cisterna, scarico o tubi fissi verso la caverna, né negli ordini né nelle proposte.
-- Ogni pezzo nuovo della centrale deve viaggiare col carro e lasciarlo maneggiabile.
+- Ogni pezzo della centrale deve viaggiare col carro e lasciarlo maneggiabile. Fino all'Afternoon del 30 il motore della ventola stava a terra, attaccato alla corrente della caverna: all'Evening sale a bordo, insieme alla vasca, e lo alimenta la centrale.
 - Il carico di prova ad acqua salata può restare fermo a terra: serve a misurare e non fa parte della centrale.
