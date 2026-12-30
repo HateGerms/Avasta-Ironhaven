@@ -799,3 +799,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Il raffreddamento è un **circuito chiuso**, tutto a bordo del Brak II: niente cisterna, scarico o tubi fissi verso la caverna, né negli ordini né nelle proposte.
 - Ogni pezzo della centrale deve viaggiare col carro e lasciarlo maneggiabile. Fino all'Afternoon del 30 il motore della ventola stava a terra, attaccato alla corrente della caverna: all'Evening sale a bordo, insieme alla vasca, e lo alimenta la centrale.
 - Il carico di prova ad acqua salata può restare fermo a terra: serve a misurare e non fa parte della centrale.
+
+## I numeri della centrale letti prima di dormire
+
+**Davide, 30 dicembre 2026, 15:50 di Dublino**: «per ricordare al narratore la potenza, può leggere magari da un display la potenza e assicurarsi che la centrale vada bene, una sorta di manutenzioncina, però che legga i numeri, cioè che ricordi al narratore i numeri della centrale. […] vedi tu.»
+
+- Ogni Pre-dawn, dal 31 dicembre, Baldrik guarda la centrale e legge a Durin i numeri dal pannello alieno già montato. Nessun pezzo nuovo.
+- I numeri sono quelli dell'ultima misura, scritti come ciò che la centrale **ha dato**, mai come massimo. Si aggiornano dopo ogni misura.
+- Solo un controllo a vista: non si accende, non si apre e non si smonta niente.
