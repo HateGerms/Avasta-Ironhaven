@@ -767,3 +767,4 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Se il narratore elenca lui i pezzi che servono, probabilmente sta leggendo lo zaino: ogni pezzo si prova da solo, prima di darlo per necessario.
 - **I pezzi già montati sulla centrale restano**: «ma va bene, sono pezzi investiti nella centrale».
 - Al Noon del 30 «your Frozen Embers» ne ha fatte usare sette. All'Afternoon è una sola.
+- **Quanto rende una Frozen Ember**: all'Afternoon del 30 una sola tiene gelato soltanto il punto che tocca. Per raffreddare le sbarre si usa acqua che scorre.

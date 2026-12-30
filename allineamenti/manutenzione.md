@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [30/12/26 · 10](../registri/2026-12-30_10.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [30/12/26 · 14](../registri/2026-12-30_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **21**.
 
@@ -108,10 +108,10 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [30/12/26 · 10](../registri/2026-12-30_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Noon del 30: 32 lingotti di rame |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [30/12/26 · 14](../registri/2026-12-30_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Noon del 30: 32 lingotti di rame |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [28/12/26 · 14](../registri/2026-12-28_14.md) | [28/12/26 · 14](../registri/2026-12-28_14.md) | 02/01/27 | Affiancato | Aron all'Afternoon del 28: service fatto; aggiunge «noting the cracked seals» senza dire di quale delle tre macchine, da verificare |
-| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [30/12/26 · 10](../registri/2026-12-30_10.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Noon del 30: 15 vasi di litio e 15 di allumina |
+| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [30/12/26 · 14](../registri/2026-12-30_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Afternoon del 30: 16 vasi cotti, nessuno rotto |
 
 ### Sollevamento sulla terrazza
 
