@@ -56,3 +56,9 @@ Julia ha già fatto tredici motori con lamierini impilati, vernice e filo: l'ane
 ## Dopo
 
 Davide, 29 dicembre 21:14: «Fai il più potente possibile. Poi fai la misurazione.» L'ordine di Julia ora chiede tre aghi, ognuno dieci volte più rigido del precedente: la bozza di Aeryth va adattata. La misura si fa con l'anello tarato, le sbarre rinforzate, il carico più grande e la vasca piena.
+
+## Com'è venuto
+
+- Midnight del 29: Julia costruisce l'anello, con tre aghi.
+- Morning del 30: Aeryth lo tara fino a circa **3.000 ampere** sul secondo ago. Oltre, la bobina scotta e il nucleo di ferro dolce si satura: il terzo ago resta senza scala.
+- Per andare oltre 💡: nucleo più grosso e fessura più larga, e per tararlo meno spire di filo più spesso, che non scaldi. Si decide dopo la prima misura, prevista al Noon del 30.

@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [30/12/26 · 02](../registri/2026-12-30_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [30/12/26 · 06](../registri/2026-12-30_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **19**.
 
@@ -23,7 +23,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · nessuna
 - **Scadono domani, 31/12** · Cooling beds
-- **Poi** · Geared capstan winch 8 to 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Charging and motor testing station · 01/01; Horizontal boring machine · 02/01; Telephone selector switchboard · 02/01; Motorized spinning wheel · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Motorized trip hammer · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Wire drawing bench · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Electric ceramic kiln · 03/01; Stamp mill (fuori casa) · 03/01; Older DC motor driven automated rolling mill · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Ball mill · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Lead screw lathe · 03/01; Pillar drill press · 03/01; Second turbine · 03/01; Big arc furnace · 04/01
+- **Poi** · Geared capstan winch 8 to 1 · 01/01; Lathe bed boring machine · 01/01; Bench shear · 01/01; Charging and motor testing station · 01/01; Horizontal boring machine · 02/01; Telephone selector switchboard · 02/01; Motorized spinning wheel · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Motorized trip hammer · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Deep hole barrel boring rig · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Older DC motor driven automated rolling mill · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Lead screw lathe · 03/01; Pillar drill press · 03/01; Second turbine · 03/01; Big arc furnace · 04/01; Electric ceramic kiln · 04/01; Ball mill · 04/01; Wire drawing bench · 04/01
 
 ## Dimenticate fuori casa
 
@@ -108,10 +108,10 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [30/12/26 · 02](../registri/2026-12-30_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Pre-dawn del 30: Varrik prepara malachite e rame nativo alla bocca, pronti da fondere |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [30/12/26 · 06](../registri/2026-12-30_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Morning del 30: fonde malachite e rame per le sbarre |
 | [Cooling beds](../fonti/05.md#L62) · letti | [26/12/26 · 06](../registri/2026-12-26_06.md) | — | 31/12/26 | Affiancato | Zinco freddo prelevato da Durin e Fabbro |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [28/12/26 · 14](../registri/2026-12-28_14.md) | [28/12/26 · 14](../registri/2026-12-28_14.md) | 02/01/27 | Affiancato | Aron all'Afternoon del 28: service fatto; aggiunge «noting the cracked seals» senza dire di quale delle tre macchine, da verificare |
-| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [29/12/26 · 22](../registri/2026-12-29_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 03/01/27 | Affiancato | Midnight del 29: due infornate di allumina, trenta vasi |
+| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [30/12/26 · 06](../registri/2026-12-30_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Morning del 30: usato da Iris per provare la termocoppia |
 
 ### Sollevamento sulla terrazza
 
@@ -130,7 +130,7 @@ Fonderia, Upper forge terrace
 |---|---|---|---|---|---|
 | [Motorized trip hammer](../fonti/05.md#L64) · maglio | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Affiancato | Rimessa da Ratiba il 28 dicembre (Davide, 20:42) |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [27/12/26 · 10](../registri/2026-12-27_10.md) | — | 01/01/27 | Affiancato | Lollino la pulisce e olia, movimento scorrevole confermato da Iris |
-| [Wire drawing bench](../fonti/05.md#L67) · trafila | [28/12/26 · 14](../registri/2026-12-28_14.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 02/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
+| [Wire drawing bench](../fonti/05.md#L67) · trafila | [30/12/26 · 06](../registri/2026-12-30_06.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 04/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [29/12/26 · 10](../registri/2026-12-29_10.md) | — | 03/01/27 | Affiancato | In uso per la lamiera di piombo |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [28/12/26 · 06](../registri/2026-12-28_06.md) | [28/12/26 · 06](../registri/2026-12-28_06.md) | 02/01/27 | Affiancato | Service fatto, lo dice a Varrik |
 | [Screw press](../fonti/05.md#L81) · vite | [28/12/26 · 06](../registri/2026-12-28_06.md) | [28/12/26 · 06](../registri/2026-12-28_06.md) | 02/01/27 | Affiancato | Service fatto, lo dice a Varrik |
@@ -213,7 +213,7 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [29/12/26 · 22](../registri/2026-12-29_22.md) | — | 03/01/27 | Aron | Midnight del 29: macina litio per tutto il turno |
+| [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [30/12/26 · 06](../registri/2026-12-30_06.md) | — | 04/01/27 | Aron | Morning del 30: macina bauxite |
 
 ★ Macchinario prioritario.
 
