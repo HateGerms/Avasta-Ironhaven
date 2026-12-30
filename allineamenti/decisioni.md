@@ -754,6 +754,6 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - **Obiettivo finale** (Davide, 09:45): «io voglio questa centrale, ok, aliena, che sia utilizzata alla massima potenza, cioè questo è l'obiettivo finale, poi vedi tu.» I passi li sceglie il gestore; aprire la fonte resta solo col suo sì.
 - **Pezzi alieni e artefatti si usano** dove servono (Davide, 09:45: «Se devono essere usati pezzi alieni, usiamo i pezzi alieni.» · «E anche gli artefatti.»). La massima potenza è «in potenziale» (09:45): la capacità della centrale. Restano una cella attiva e una ausiliaria.
-- **Negli ordini non si accenna a ciò che manca** (Davide, 09:48: «se tu gli dici al narratore che manca ancora qualcosa, il narratore ci dirà che manca ancora qualcosa»). Si chiede in positivo: «adesso che ci sono i nuclei è a posto?» Baldrik risponde da sé, non gli si fa dichiarare che è pronta.
+- **Negli ordini non si accenna a ciò che manca** (Davide, 09:48: «se tu gli dici al narratore che manca ancora qualcosa, il narratore ci dirà che manca ancora qualcosa»). Si chiede in positivo: «adesso che ci sono i nuclei è a posto?» **La risposta non si pilota** (Davide, 09:49-09:50: «lascia che sia lui a rispondere, non pilotare la risposta tu» · «deve essere più o meno il narratore a dirgliela»): nell'ordine di chi risponde non si scrive che cosa dice.
 - La centrale si dimensiona per l'intera nave e per un'intera città, non per prove piccole.
 - Prima Baldrik risponde, poi si misura.

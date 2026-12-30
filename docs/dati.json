@@ -73,8 +73,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it can feed a great ship and a whole city",
-     "testo": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, so the YBCO mesh Baldrik lays runs freezing cold and carries every ampere. When Baldrik calls it ready, wake the primary power source from behind the blast shield with your masterwork remote control assembly on Varrik's four lamps, then stop it. Put the Frozen Embers back in your pack and ask him, stunned, if this mighty thing can feed a great ship and a whole city."
+     "breve": "Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it is ready now and how much power it holds",
+     "testo": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, wake the primary power source from behind the blast shield with your masterwork remote control assembly on Varrik's four lamps, then stop it and put the Frozen Embers back in your pack. Then ask Baldrik, stunned, you said it equalled several of our Great Dynamos even before, so now that the cores and pieces are in, is it ready, and how much power must it hold now?"
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Swaps the tin fuses for alien parts, lays micro-YBCO mesh on the busbars, then says if the plant gives its utmost and what is missing",
-     "testo": "On the Central Promenade, source off, raise the alien power plant on the Brak II to its utmost with your alien parts. Fit your dense cylindrical relay assembly and your power distribution control unit in place of the tin fuses, and lay micro YBCO mesh along the output bus bars, keeping one active and one auxiliary cell. Have Aeryth wake it, then tell her, awestruck, if it now gives its utmost and what gauge, cooling and parts it still needs to feed a great ship and a whole city."
+     "breve": "Swaps the tin fuses for alien parts, adds micro-YBCO mesh and an alien panel as gauge, then gives his own new estimate",
+     "testo": "On the Central Promenade, source off, fit your dense relay assembly and power distribution control unit in place of the tin fuses, lay micro YBCO mesh along the output bus bars and wire in your sensor and monitor sub panel as gauge. Then, both cores set, one active and one auxiliary cell in, have Aeryth wake your alien power plant on the Brak II. When she asks you if it is ready and how much power it holds now, give her your own honest new estimate aloud, in your own words."
     }
    ]
   },
@@ -679,8 +679,8 @@
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_10",
    "prossimo": true,
-   "corto": "Alien parts in place of the tin fuses, busbars with micro-YBCO mesh chilled by the Frozen Embers (back in Aeryth's pack afterwards), then source…",
-   "ora": "Alien parts in place of the tin fuses, busbars with micro-YBCO mesh chilled by the Frozen Embers (back in Aeryth's pack afterwards), then source started on four lamps only, no measurement, with two cells and the Brak II still a cart. At the 10:35 round: Baldrik's answer goes to Davide. The gauge, fuses, busbars and cooling he names for a whole ship and a whole city get built first, in the Afternoon; then the stepped measurement. Gauge: the technology thread proposes a solid copper bar in place of the ring, up to 60,000 amperes",
+   "corto": "Alien parts in place of the tin fuses, busbars chilled by the Frozen Embers, source woken on four lamps, no measurement, two cells",
+   "ora": "Alien parts in place of the tin fuses, busbars chilled by the Frozen Embers, source woken on four lamps, no measurement, two cells. At the 10:35 round: Baldrik's new estimate goes to Davide. If he calls it ready, the stepped measurement comes next, with the alien panel as gauge or a solid copper bar gauge up to 60,000 amperes; if he names a limit himself, that one gets solved first",
    "finora": ""
   },
   {
@@ -858,8 +858,8 @@
      "nome": "Measured power",
      "segno": "manca",
      "turno": "2026-12-30_10",
-     "corto": "The source runs on four lamps only, and Baldrik says if it gives its utmost and what gauge, fuses, busbars and cooling it takes",
-     "testo": "First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik says if it gives its utmost and what gauge, fuses, busbars and cooling it takes. His estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
+     "corto": "The source runs on four lamps only, and Baldrik gives his own new estimate",
+     "testo": "First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik gives his own new estimate; an alien sensor panel goes in as its gauge. His estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
     },
     {
      "nome": "Alien parts on the source",
@@ -879,8 +879,8 @@
      "nome": "Use of the source",
      "segno": "manca",
      "turno": "2026-12-30_10",
-     "corto": "In the Noon of Dec 30 Baldrik names what is missing to get there",
-     "testo": "It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). In the Noon of Dec 30 Baldrik names what is missing to get there. The source stays shut: opening it only with his yes"
+     "corto": "In the Noon of Dec 30 Aeryth asks Baldrik if the plant, with its cores in, is all set for it",
+     "testo": "It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). In the Noon of Dec 30 Aeryth asks Baldrik if the plant, with its cores in, is all set for it. The source stays shut: opening it only with his yes"
     }
    ]
   },
