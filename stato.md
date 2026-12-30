@@ -55,6 +55,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
 - **Alien power plant** · entro l'Evening del 30 dicembre · Water pipes on the busbars, closed loop aboard the cart, pocket for one Frozen Ember, steel, salt water load, solid bar gauge
+- **Alien artifacts for the plant** · entro l'Evening del 30 dicembre · At the 18:35 round, Midnight orders
 - **Aluminum-lithium alloy** · entro l'Evening del 30 dicembre · Lithium baked with acid, more soda, third charge cooling
 - **Hibiscus fiber** · entro l'Evening del 30 dicembre · Kacia spins the fiber into thread
 - **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn
