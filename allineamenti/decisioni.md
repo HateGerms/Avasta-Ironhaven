@@ -782,3 +782,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - Al Pre-dawn nessuno lucida o esamina più i pezzi del Volt, né quelli montati sulla centrale né quelli nello zaino di Baldrik. Il programma non li propone (`FERMI` in `strumenti/componenti.py`).
 - Degli altri componenti alieni nello zaino Davide non ha parlato: la loro rotazione resta.
+
+## Niente limiti negli ordini sulla centrale
+
+**Davide, 30 dicembre 2026, 15:30-15:32 di Dublino**: «guarda che probabilmente massima potenza arriva a tanto di più, ok?» Poi, sì alla lettura del pannello: «Sì, cioè dobbiamo stare attenti a non darci troppi limiti, altrimenti il narratore li accoglie.»
+
+- **Negli ordini sulla centrale niente tetti, massimi, soglie o parti che potrebbero non reggere**, e nessuna domanda su quale sia il limite: il narratore prenderebbe per vero il limite che scriviamo noi.
+- Raffreddamento e carico più grandi si scrivono come cose fatte, non come rimedi a un difetto. Il fondo scala di uno strumento si nomina solo a chi lo costruisce, mai nell'ordine della misura.
+- Le precauzioni restano: scudo, comando a distanza, grande forno ad arco spento.
+- **Alla prossima misura Vera legge ad alta voce dal pannello alieno in che fase è il nucleo e che numero segna**, senza suggerirle la risposta. All'Afternoon ha detto solo «The core glyphs are shifting to high output phase»: il megawatt letto è un minimo.
