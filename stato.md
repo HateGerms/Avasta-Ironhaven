@@ -2,49 +2,50 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-29_22 · Midnight del 29 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-29_22.md))
+**Ultimo turno verificato** · 2026-12-30_02 · Pre-dawn del 30 dicembre 2026 · Atlas · 10 riusciti su 11, 1 in parte ([registro](registri/2026-12-30_02.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Pre-dawn del 30 dicembre alle 02:00 e Morning del 30 dicembre alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-29_22.json)).
+**Prossimi turni** · Morning del 30 dicembre alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-29_22.json)).
 
 ## Ordini che girano
 
-| Chi | Pre-dawn del 30 dicembre | Morning del 30 dicembre |
-|---|---|---|
-| Vera | Second visit to Drone163, with Gromm as escort: shows him the Cube face by face, then sleeps. | Kacia tests the hibiscus fiber; Vera turns Nyx's lithium crust into white lithium salt. |
-| Nyx | Bakes the roasted lithium with the strong sulfuric acid into dry crust, all shift. | Says how many jars of lithium crust are ready, then sleeps until noon. |
-| Iris | Covers the anodes and the open cell against dust, then sleeps. | Lollino and Arzazi finish the cell walls; Iris builds the thermocouple. |
-| Julia | Leaves the ring ammeter on the L.U.N.A. console for Aeryth, then sleeps. | Builds a second, far bigger test load: twenty-four steel strips with their switches. |
-| Varrik | Stacks the best malachite and native copper ready to melt, then sleeps. | Casts new main output busbars, three times as thick, and bolts them on with Baldrik. |
-| Aeryth | Feeds Doghdba and Zippy, then sleeps. | Marks the three scales of the ring ammeter, with the source off. |
-| Drogath | A big hot meal and rest by the hearth, then sleeps. | Fabbro starts the wheels of the second cart; Drogath opens the pressure vessel and grinds bauxite. |
-| Nymeris | Hears Kacia's stock report, sends her to bed and sleeps. | Filters the second charge and dries the new alumina. |
-| Gromm | Escorts Vera to Drone163, then sleeps. | Sends Aron to three machines, then brings home the last malachite and the graphite. |
-| Baldrik | Studies two groups of alien components, then sleeps. | Takes off the thin main busbars, strengthens the inner joints and fits the thick ones with Varrik. |
-| Durin | Spreads the cryolite to dry by the warm hood, then sleeps. | Digs fluorite and grinds it for the next cryolite. |
+| Chi | Morning del 30 dicembre |
+|---|---|
+| Vera | Kacia tests the hibiscus fiber; Vera turns Nyx's lithium crust into white lithium salt. |
+| Nyx | Says how many jars of lithium crust are ready, then sleeps until noon. |
+| Iris | Lollino and Arzazi finish the cell walls; Iris builds the thermocouple. |
+| Julia | Builds a second, far bigger test load: twenty-four steel strips with their switches. |
+| Varrik | Casts new main output busbars, as thick as the copper allows, and bolts them on with Baldrik. |
+| Aeryth | Marks the three scales of the ring ammeter, with the source off. |
+| Drogath | Fabbro starts the wheels of the second cart; Drogath opens the pressure vessel and grinds bauxite. |
+| Nymeris | Filters the second charge and dries the new alumina. |
+| Gromm | Sends Aron to three machines, then brings home the last malachite and the graphite. |
+| Baldrik | Puts the three motor regulators back on the power plant, strengthens the inner joints and fits the thick busbars with Varrik. |
+| Durin | Digs fluorite and grinds it for the next cryolite. |
 
 ## Com'è andato l'ultimo turno
 
-Midnight del 29 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-29_22.md).
+Pre-dawn del 30 dicembre: 10 riusciti su 11, 1 in parte. Ordini, racconto e numeri nel [registro](registri/2026-12-30_02.md).
+- **Baldrik** · in parte · Polishes and names them, writes them in the Handbook
 
 ## Posizioni e salute
 
-Dalle schede lette dopo la Midnight ([lettura](letture/2026-12-29_22.json)).
+Dalle schede lette dopo il Pre-dawn ([lettura](letture/2026-12-30_02.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Zone B, Room 3 (Human and Allied Quarters) | Volcanic Mouth | Healthy |
 | Nyx | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
-| Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
-| Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Baldrik | Ironhaven, Zone D, Central Promenade | Volcanic Mouth | Healthy |
-| Durin | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
+| Iris | Ironhaven, Zone B, Room 1 (Elven Rangers' Suite) | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Zone B, Room 3 (Human and Allied Quarters) | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, Zone B, Room 2 (Dwarven Engineers' Suite) | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, Zone B, Room 1 (Elven Rangers' Suite) | Volcanic Mouth | Healthy |
+| Drogath | Ironhaven, Zone C (Guardians' Alcove and Forward Barracks) | Volcanic Mouth | Healthy |
+| Nymeris | Ironhaven, Zone B, Room 1 (Elven Rangers' Suite) | Volcanic Mouth | Healthy |
+| Gromm | Ironhaven, Zone C (Guardians' Alcove and Forward Barracks) | Volcanic Mouth | Healthy |
+| Baldrik | Ironhaven, Zone B, Room 2 (Dwarven Engineers' Suite) | Volcanic Mouth | Healthy |
+| Durin | Ironhaven, Zone A, Royal Chamber (Ironcrown Sanctum) | Volcanic Mouth | Healthy |
 
 ## In attesa di Davide
 
@@ -54,12 +55,12 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Hides in the tannin** · entro il Pre-dawn del 30 dicembre · Kacia tells Nymeris how many thin hides are finished
-- **L.U.N.A. console** · entro il Pre-dawn del 30 dicembre · Julia sets the ring ammeter on it, so the narrator remembers it
-- **Alien power plant** · entro il Morning del 30 dicembre · Thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by Julia
-- **Aluminum-lithium alloy** · entro il Morning del 30 dicembre · Nyx bakes the lithium with the acid
+- **Alien power plant** · entro il Morning del 30 dicembre · The three motor regulators back in place, thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by…
+- **Aluminum-lithium alloy** · entro il Morning del 30 dicembre · Lithium salt, second charge opened, cell walls finished, thermocouple, more fluorite
 - **Hibiscus fiber** · entro il Morning del 30 dicembre · Kacia tests whether the fiber slips off the stems
 - **Recharging station** · entro l'Afternoon del 30 dicembre · In the Morning the big arc furnace melts copper, and the Noon may have the measurement
+- **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn
+- **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
 
@@ -81,8 +82,8 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 29: Raw copper, Lithium ore, Strong sulfuric acid, Cryolite, Strong caustic soda, Alumina, Finished hides, Firebricks, Jars with lids, Matching steel crates, Graphite parts for the cell, Copper ingots, Hydrofluoric acid.
-- Shortages, Pre-dawn of Dec 29: tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Pre-dawn del 30: Tool steel, Raw copper, Lithium ore, Strong sulfuric acid, Cryolite, Strong caustic soda, Food supplies, Finished hides, Bast cloth, Clean bandages, Copper ingots.
+- Shortages, Pre-dawn of Dec 30: copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth and sinew.
 
 ## Macchine
 

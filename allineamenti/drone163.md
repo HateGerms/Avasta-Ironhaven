@@ -18,7 +18,7 @@
 
 ## A che punto siamo
 
-Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.** Al Pre-dawn del 29 ha guardato Vera, non l'offerta. Alla visita dopo si guarda per prima cosa se sale e acqua sono stati toccati.
+Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.** Al Pre-dawn del 29 ha guardato Vera, non l'offerta. Al Pre-dawn del 30 ha seguito ogni gesto di Vera, ma non ha toccato niente né risposto al Cubo.
 
 ## Se qualcosa funziona
 
@@ -48,3 +48,4 @@ Una per visita, nell'ordine; l'esito può cambiare l'ordine.
 | Morning del 26 | Saluto attraverso la porta chiusa, due colpetti, invito a rispondere con un suono | nessuna | Fermo e in silenzio |
 | Pre-dawn del 27 | Ascolto alla porta chiusa, con Aeryth | nessuna | Respiro lento e regolare, nessuna parola |
 | Pre-dawn del 29 | **Tattica 1**, prima visita dentro la stanza: Vera dice il suo nome nella lingua aliena e resta seduta accanto a lui quasi un'ora; Drogath sulla soglia, in allerta, col Ray Gun di Vera in mano | salgemma e una tazza d'acqua salata, lasciati accanto a lui | Slegato e guarito, seduto sulle pelli, stanza calda e illuminata. Fermo e zitto, gli occhi neri fissi su Vera per tutto il tempo; non tocca sale né acqua. Nessun gradino |
+| Pre-dawn del 30 | **Tattica 2**, il Cubo: Vera glielo mostra faccia per faccia nella lingua aliena, con una pausa a ognuna; Gromm sulla soglia col Ray Gun di Vera | una tazza nuova d'acqua salata, accanto a quella vecchia mai toccata | Slegato e guarito, fermo e zitto. Gli occhi neri seguono ogni gesto di Vera e il narratore dice che la osserva col suo senso delle vibrazioni. Non tocca l'acqua. Nessun gradino |

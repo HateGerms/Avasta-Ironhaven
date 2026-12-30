@@ -2,25 +2,20 @@
  "forma": 3,
  "pagina": "d4f39cf42a80",
  "turno": {
-  "id": "2026-12-29_22",
-  "nome": "Midnight"
+  "id": "2026-12-30_02",
+  "nome": "Pre-dawn"
  },
  "prossimo": {
-  "id": "2026-12-30_02",
-  "nome": "Pre-dawn",
-  "quando": "2026-12-30T02:00:00+00:00",
-  "giro": "2026-12-30T02:35:00+00:00"
+  "id": "2026-12-30_06",
+  "nome": "Morning",
+  "quando": "2026-12-30T06:00:00+00:00",
+  "giro": "2026-12-30T06:35:00+00:00"
  },
  "persone": [
   {
    "nome": "Vera",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2026-12-30_02",
-     "breve": "Second visit to Drone163, with Gromm as escort: shows him the Cube face by face, then sleeps.",
-     "testo": "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed. Speaking the alien tongue fluently, show him the Thirty Six Sided Cube, which holds the aliens' knowledge, face by face, wait for his answer at each and give him fresh salted water, telling Gromm aloud all he does. Then put the Thirty Six Sided Cube back in your pack, take back your Ray Gun, go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2026-12-30_06",
      "breve": "Kacia tests the hibiscus fiber; Vera turns Nyx's lithium crust into white lithium salt.",
@@ -33,11 +28,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_02",
-     "breve": "Bakes the roasted lithium with the strong sulfuric acid into dry crust, all shift.",
-     "testo": "In the chemistry laboratory, your custom respirator mask on, stir the white roasted lithium powder from the lidded steel tubs into the strong sulfuric acid of your three kaolin jars in the shallow lead lined pan, and bake it slowly on the wired hotplate under Durin's running steel hood, load after load all shift, until every load is one dry grey crust and your directional sense of smell finds no more acid in it. Heap the crust in a clean lidded clay jar beside the stone acid rack."
-    },
-    {
      "turno": "2026-12-30_06",
      "breve": "Says how many jars of lithium crust are ready, then sleeps until noon.",
      "testo": "With your directional sense of smell check that no crust still smells of acid, and tell Vera Corvino aloud how many jars of grey lithium crust you baked. Then walk to your own sleeping place and sleep until noon."
@@ -48,11 +38,6 @@
    "nome": "Iris",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2026-12-30_02",
-     "breve": "Covers the anodes and the open cell against dust, then sleeps.",
-     "testo": "Before you sleep, cover your nine graphite anodes and the open aluminium cell on the upper forge terrace with clean bast cloth so no dust settles on the bricks and the bus bars. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2026-12-30_06",
      "breve": "Lollino and Arzazi finish the cell walls; Iris builds the thermocouple.",
@@ -65,11 +50,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_02",
-     "breve": "Leaves the ring ammeter on the L.U.N.A. console for Aeryth, then sleeps.",
-     "testo": "Before you sleep, wrap your great ring ammeter in soft cloth and set it on the L.U.N.A. console with its twenty seven relays, beside the main switchboard on the upper forge terrace, for Aeryth to mark its scales. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2026-12-30_06",
      "breve": "Builds a second, far bigger test load: twenty-four steel strips with their switches.",
      "testo": "At your workbench on the upper forge terrace build a second, far bigger bank for your water cooled test load, twenty four broad steel strips cut from the sheet steel, each on its own ceramic insulator with its own heavy copper blade switch, in a long steel trough with room for a deep flow of water. Prove every strip and switch one by one with a lamp on the branch circuit, then leave every switch open. At the end tell Aeryth aloud how many strips stand ready."
@@ -81,14 +61,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_02",
-     "breve": "Stacks the best malachite and native copper ready to melt, then sleeps.",
-     "testo": "Before you sleep, pick the richest green malachite and native copper heaped beside the big arc furnace on the upper forge terrace and stack it at its mouth, ready to melt. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2026-12-30_06",
-     "breve": "Casts new main output busbars, three times as thick, and bolts them on with Baldrik.",
-     "testo": "At the big arc furnace on the upper forge terrace melt the malachite and native copper stacked there and cast it into new main output bus bars, three times as thick as those on the Brak II. Forge them true, clad them in muscovite mica and fired clay insulators and carry them down to the Central Promenade. There, the primary power source switched off, bolt them with Baldrik from the power routing component through the fuse block to the output terminals, until a lamp burns through each bar."
+     "breve": "Casts new main output busbars, as thick as the copper allows, and bolts them on with Baldrik.",
+     "testo": "At the big arc furnace on the upper forge terrace melt the malachite and native copper stacked there and cast it into new main output bus bars, as thick as the copper allows. Forge them true, clad them in muscovite mica and fired clay insulators and carry them down to the Central Promenade. There, the primary power source switched off, bolt them with Baldrik from the power routing component through the fuse block to the output terminals, until a lamp burns through each bar."
     }
    ]
   },
@@ -96,11 +71,6 @@
    "nome": "Aeryth",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2026-12-30_02",
-     "breve": "Feeds Doghdba and Zippy, then sleeps.",
-     "testo": "Before you sleep, with your elven night vision go to the gatehouse and give Doghdba and Zippy fresh water, food and clean litter. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2026-12-30_06",
      "breve": "Marks the three scales of the ring ammeter, with the source off.",
@@ -113,11 +83,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_02",
-     "breve": "A big hot meal and rest by the hearth, then sleeps.",
-     "testo": "Before you sleep, go down to Zone D, eat a great hot meal of the salted giant boar meat by the hearth and rest your tired arms and shoulders in its warmth. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2026-12-30_06",
      "breve": "Fabbro starts the wheels of the second cart; Drogath opens the pressure vessel and grinds bauxite.",
      "testo": "On the upper forge terrace tell Fabbro to forge four flanged steel wheels and two axles for the second crate cart, his first job. Then with your great troll strength unbolt the cold lid of Durin's steel pressure digester and lift and pour for Nymeris as she shows you. Then load the ball mill with broken bauxite and its steel grinding balls and grind charge after charge, as many as you can, heaping the fine powder dry beside the digester."
@@ -128,11 +93,6 @@
    "nome": "Nymeris",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2026-12-30_02",
-     "breve": "Hears Kacia's stock report, sends her to bed and sleeps.",
-     "testo": "In Zone D ask Kacia Binva to tell you aloud how many thin hides are finished into supple leather, how many jars of strong lye and strong acid, how many copper ingots, tool steel bars, clean bandages and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2026-12-30_06",
      "breve": "Filters the second charge and dries the new alumina.",
@@ -145,11 +105,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_02",
-     "breve": "Escorts Vera to Drone163, then sleeps.",
-     "testo": "Go with Vera Corvino to the strong room by Gate 2, unbolt its door for her and with your great troll strength stand alert in the doorway while she sits inside with Drone163, holding her Ray Gun for her, your eyes on him, ready to say Home and lead her out. When she comes out give her back her Ray Gun and bolt the door from outside. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2026-12-30_06",
      "breve": "Sends Aron to three machines, then brings home the last malachite and the graphite.",
      "testo": "In Zone D tell Aron to go up to the upper forge terrace and service the cooling beds, the geared capstan winch and the lathe bed boring machine, his first job, and to tell Kacia Binva aloud at the end which he serviced. Then with the Brak, your hovering cart, go through the secondary tubes to the old ore workings and bring home the last load of green malachite and the three loads of black baked graphite, heaped dry beside the big arc furnace, as many loads as you can."
@@ -161,14 +116,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_02",
-     "breve": "Studies two groups of alien components, then sleeps.",
-     "testo": "Before you sleep, in Zone D polish and study your three small cylindrical motor regulator units and your dense cylindrical motor component, naming aloud with your structural intuition what each part does, and record what you learn in your Alien Machine Handbook, then put them back in your own pack. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2026-12-30_06",
-     "breve": "Takes off the thin main busbars, strengthens the inner joints and fits the thick ones with Varrik.",
-     "testo": "On the Central Promenade, the primary power source switched off and closed all shift, unbolt the thin main output bus bars of your alien power plant on the Brak II and clean and widen every seat for thicker ones, then double the inner joints with your micro YBCO mesh. When Varrik brings the thick bars down, bolt them home with him, one active and one auxiliary cell in place. At the end tell Varrik aloud with your structural intuition how great a load the plant can now carry."
+     "breve": "Puts the three motor regulators back on the power plant, strengthens the inner joints and fits the thick busbars with Varrik.",
+     "testo": "On the Central Promenade, the primary power source switched off and closed all shift, couple your three small cylindrical motor regulator units back into their slots on your alien power plant on the Brak II. Then unbolt its thin main output bus bars, widen every seat, double the inner joints with your micro YBCO mesh, and bolt home the thick bars with Varrik when he brings them down, one active and one auxiliary cell in place. Then tell Varrik aloud how great a load the plant can carry."
     }
    ]
   },
@@ -176,11 +126,6 @@
    "nome": "Durin",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2026-12-30_02",
-     "breve": "Spreads the cryolite to dry by the warm hood, then sleeps.",
-     "testo": "Before you sleep, in the chemistry laboratory rake the white cryolite thin across the sheet lead beside your warm steel hood so it dries through, and lay clean cloth over it. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2026-12-30_06",
      "breve": "Digs fluorite and grinds it for the next cryolite.",
@@ -617,8 +562,108 @@
   {
    "id": "2026-12-30_02",
    "nome": "Pre-dawn",
-   "arriva": true,
-   "esiti": []
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "chiesto": "Second visit to Drone163, the Cube",
+     "richiesta": "Second visit to Drone163, with Gromm as escort: shows him the Cube face by face, then sleeps.",
+     "numeri": "",
+     "racconto": "Shows him every face of the Cube, speaking the alien tongue. He stays still and silent, his black eyes follow every move; he touches neither the old cup nor the fresh one",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "chiesto": "Lithium baked with strong acid",
+     "richiesta": "Bakes the roasted lithium with the strong sulfuric acid into dry crust, all shift.",
+     "numeri": "1 full jar",
+     "racconto": "Batch after batch until the powder is dry grey crust with no smell of acid, packed next to the acid rack",
+     "nota": ""
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "chiesto": "Anodes and cell covered, then sleep",
+     "richiesta": "Covers the anodes and the open cell against dust, then sleeps.",
+     "numeri": "",
+     "racconto": "Clean bast cloth over anodes, busbars and bricks",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "chiesto": "Ring ammeter for Aeryth, then sleep",
+     "richiesta": "Leaves the ring ammeter on the L.U.N.A. console for Aeryth, then sleeps.",
+     "numeri": "",
+     "racconto": "Wrapped in soft cloth, on the console next to the main switchboard, beside the twenty-seven relays",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "chiesto": "Copper ready to melt, then sleep",
+     "richiesta": "Stacks the best malachite and native copper ready to melt, then sleeps.",
+     "numeri": "",
+     "racconto": "The best malachite and native copper stacked at the mouth of the big arc furnace; he finds the pile depleted. Very tired",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "chiesto": "Doghdba and Zippy, then sleep",
+     "richiesta": "Feeds Doghdba and Zippy, then sleeps.",
+     "numeri": "",
+     "racconto": "Water, meat and clean bedding for both",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "chiesto": "Hot meal and rest, then sleep",
+     "richiesta": "A big hot meal and rest by the hearth, then sleeps.",
+     "numeri": "",
+     "racconto": "Eats boar by the hearth, the warmth eases his arms and shoulders",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "chiesto": "Kacia's report, then sleep",
+     "richiesta": "Hears Kacia's stock report, sends her to bed and sleeps.",
+     "numeri": "4 finished hides",
+     "racconto": "Full report. The sleep is not told",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "chiesto": "Escort for Vera, then sleep",
+     "richiesta": "Escorts Vera to Drone163, then sleeps.",
+     "numeri": "",
+     "racconto": "In the doorway with the Ray Gun, eyes on Drone163; bolts the door at the end",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "parte",
+     "chiesto": "Two groups of alien components, then sleep",
+     "richiesta": "Studies two groups of alien components, then sleeps.",
+     "numeri": "3 slots left empty",
+     "racconto": "Polishes and names them, writes them in the Handbook. But the three motor regulators were fitted on the power plant: he takes them off and keeps them in his pack",
+     "nota": "Polishes and names them, writes them in the Handbook"
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "chiesto": "Cryolite spread to dry, then sleep",
+     "richiesta": "Spreads the cryolite to dry by the warm hood, then sleeps.",
+     "numeri": "",
+     "racconto": "Raked thin next to the warm hood and covered with cloth",
+     "nota": ""
+    }
+   ]
   },
   {
    "id": "2026-12-30_06",
@@ -629,33 +674,13 @@
  ],
  "attese": [
   {
-   "titolo": "Hides in the tannin",
-   "chi": "Kacia, leather workshop",
-   "origine": "Nyx to Kacia, Midnight of Dec 28",
-   "turno": "2026-12-30_02",
-   "prossimo": true,
-   "corto": "Kacia tells Nymeris how many thin hides are finished",
-   "ora": "Kacia tells Nymeris how many thin hides are finished; at Midnight she had just started. At the 02:35 round: the number goes in the stock, the others stay in the bath",
-   "finora": ""
-  },
-  {
-   "titolo": "L.U.N.A. console",
-   "chi": "On no sheet",
-   "origine": "Pre-dawn of Dec 23: twenty-seven relays, all free",
-   "turno": "2026-12-30_02",
-   "prossimo": true,
-   "corto": "Julia sets the ring ammeter on it, so the narrator remembers it",
-   "ora": "Julia sets the ring ammeter on it, so the narrator remembers it. At the 02:35 round: if it is named, the reminder comes back in five days. Project on hold until Davide decides; discretion with strangers",
-   "finora": ""
-  },
-  {
    "titolo": "Alien power plant",
    "chi": "Baldrik, Varrik and Aeryth, Central Promenade",
    "origine": "Davide, Dec 29, 13:05, 13:12, 21:04 and 21:14",
    "turno": "2026-12-30_06",
-   "prossimo": false,
-   "corto": "Thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by Julia",
-   "ora": "Thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by Julia. At the 06:35 round: if all three are ready, the Noon gets the stepped measurement, from behind the shield, with two cells and the Brak II still a cart (Davide's yes, 21:14). If one is missing, that one comes first",
+   "prossimo": true,
+   "corto": "The three motor regulators back in place, thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by…",
+   "ora": "The three motor regulators back in place, thick output busbars by Varrik and Baldrik, scales of the ring ammeter marked by Aeryth, bigger load by Julia. At the 06:35 round: if everything is ready, the Noon gets the stepped measurement, from behind the shield, with two cells and the Brak II still a cart (Davide's yes, 21:14). If one is missing, that one comes first",
    "finora": ""
   },
   {
@@ -664,8 +689,8 @@
    "origine": "Davide, Dec 28, 03:29: make it from scratch",
    "turno": "2026-12-30_06",
    "prossimo": true,
-   "corto": "Nyx bakes the lithium with the acid",
-   "ora": "Nyx bakes the lithium with the acid. Morning of Dec 30: lithium salt, second charge opened, cell walls finished, thermocouple, more fluorite. At the 02:35 round: if the crust is not ready, Vera's Morning changes. At the 06:35 round: if the walls are done, the cell gets the cryolite, and its current gets decided",
+   "corto": "Lithium salt, second charge opened, cell walls finished, thermocouple, more fluorite",
+   "ora": "Lithium salt, second charge opened, cell walls finished, thermocouple, more fluorite. At the 06:35 round: if the walls are done, the cell gets the cryolite, and its current gets decided",
    "finora": ""
   },
   {
@@ -673,7 +698,7 @@
    "chi": "Kacia, Zone D",
    "origine": "Davide, Dec 28, 00:22",
    "turno": "2026-12-30_06",
-   "prossimo": false,
+   "prossimo": true,
    "corto": "Kacia tests whether the fiber slips off the stems",
    "ora": "Kacia tests whether the fiber slips off the stems. If it comes off it gets cleaned and hung, then the motorized spinning wheel; otherwise the bundles stay in the water and get checked two days later",
    "finora": ""
@@ -686,6 +711,26 @@
    "prossimo": false,
    "corto": "In the Morning the big arc furnace melts copper, and the Noon may have the measurement",
    "ora": "In the Morning the big arc furnace melts copper, and the Noon may have the measurement. One line inside the job of whoever is at the bench, with the big arc furnace cold, in the words of the fixed jobs. After each charge the deadline moves by two days",
+   "finora": ""
+  },
+  {
+   "titolo": "Hides in the tannin",
+   "chi": "Kacia, leather workshop",
+   "origine": "Nyx to Kacia, Midnight of Dec 28",
+   "turno": "2026-12-30_22",
+   "prossimo": false,
+   "corto": "Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn",
+   "ora": "Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn. At the 22:35 round: the number goes in the stock; the 4 finished ones are free for whoever needs leather",
+   "finora": ""
+  },
+  {
+   "titolo": "L.U.N.A. console",
+   "chi": "On no sheet",
+   "origine": "Pre-dawn of Dec 23: twenty-seven relays, all free",
+   "turno": "2027-01-04_02",
+   "prossimo": false,
+   "corto": "Another mention inside a real job, so the narrator remembers it",
+   "ora": "Another mention inside a real job, so the narrator remembers it. In the Pre-dawn of Dec 30 Julia set the ring ammeter next to its twenty-seven relays. Project on hold until Davide decides; discretion with strangers",
    "finora": ""
   }
  ],
@@ -820,8 +865,8 @@
      "nome": "Alien parts on the source",
      "segno": "adesso",
      "turno": "2026-12-30_06",
-     "corto": "Varrik casts them three times as thick and bolts them on with Baldrik, who doubles the inner joints with micro-YBCO mesh",
-     "testo": "Midnight of Dec 29 ✓: every bolt tightened. Baldrik says the main output busbars must be thicker before a great load. **Morning of Dec 30**: Varrik casts them three times as thick and bolts them on with Baldrik, who doubles the inner joints with micro-YBCO mesh"
+     "corto": "He puts them back first, then strengthens the inner joints with micro-YBCO mesh and bolts on the thicker output busbars that…",
+     "testo": "Pre-dawn of Dec 30: Baldrik took the three motor regulators off to polish them, they are in his pack. **Morning of Dec 30**: he puts them back first, then strengthens the inner joints with micro-YBCO mesh and bolts on the thicker output busbars that Varrik casts"
     },
     {
      "nome": "Logic and regulation cores",
@@ -918,9 +963,9 @@
     {
      "nome": "Lithium ore",
      "segno": "adesso",
-     "turno": "2026-12-30_02",
-     "corto": "Nyx bakes them together",
-     "testo": "Midnight of Dec 29 ✓: strong acid ready, roasted lithium at the laboratory. **Pre-dawn of Dec 30**: Nyx bakes them together. **Morning of Dec 30**: Vera turns the crust into white lithium salt. Then the salt for the small cell"
+     "turno": "2026-12-30_06",
+     "corto": "Vera turns the crust into white lithium salt",
+     "testo": "Pre-dawn of Dec 30 ✓: Nyx baked the roasted lithium with the strong acid into dry grey crust. **Morning of Dec 30**: Vera turns the crust into white lithium salt. Then the salt for the small cell"
     },
     {
      "nome": "Small lithium cell",
@@ -1270,9 +1315,9 @@
       "voce": "Tool steel",
       "quanto": "23 bars",
       "dettagli": "Bars and lathe blanks, sorted",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 29",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
       "per": "Tools, selectors",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Native iron",
@@ -1284,9 +1329,9 @@
      },
      {
       "voce": "Raw copper",
-      "quanto": "about 2 loads",
-      "dettagli": "Unsmelted malachite and native copper on the terrace, next to the big arc furnace, minus a small charge melted by Varrik; 1 more was still at the old workings in the Afternoon of Dec 28",
-      "fonte": "Varrik, Midnight of Dec 29",
+      "quanto": "running low",
+      "dettagli": "The best malachite and native copper are stacked at the mouth of the big arc furnace, ready to melt; the pile next to it is almost used up. 1 more load was still at the old workings in the Afternoon of Dec 28",
+      "fonte": "Varrik, Pre-dawn of Dec 30",
       "per": "Thick busbars, brass",
       "nuova": true
      },
@@ -1316,9 +1361,9 @@
      },
      {
       "voce": "Lithium ore",
-      "quanto": "2 batches roasted",
-      "dettagli": "White powder in lidded steel tubs at the laboratory, next to the acid rack; more ore ground into powder next to the mill, still to roast; the rest at the vein",
-      "fonte": "Gromm and Drogath, Midnight of Dec 29",
+      "quanto": "1 jar of crust",
+      "dettagli": "Baked with strong acid, a full lidded jar next to the acid rack at the laboratory; more ore ground into powder next to the mill, still to roast; the rest at the vein",
+      "fonte": "Nyx, Pre-dawn of Dec 30",
       "per": "Lithium cell",
       "nuova": true
      },
@@ -1337,9 +1382,9 @@
     "voci": [
      {
       "voce": "Strong sulfuric acid",
-      "quanto": "5.5 jars",
-      "dettagli": "3 new kaolin jars on the stone rack, plus the 2 full ones and the half-full one from before",
-      "fonte": "Nyx to Durin, Midnight of Dec 29",
+      "quanto": "about 2.5 jars",
+      "dettagli": "Kacia counted 5.5 jars; in the same turn Nyx used most of his 3 for the lithium",
+      "fonte": "Kacia to Nymeris and Nyx, Pre-dawn of Dec 30",
       "per": "Lithium, cryolite",
       "nuova": true
      },
@@ -1354,8 +1399,8 @@
      {
       "voce": "Cryolite",
       "quanto": "1 pan in process",
-      "dettagli": "Washed, drying on sheet lead at the laboratory",
-      "fonte": "Durin to Nyx, Midnight of Dec 29",
+      "dettagli": "Spread thin next to the warm hood at the laboratory, covered with cloth, drying",
+      "fonte": "Durin, Pre-dawn of Dec 30",
       "per": "Aluminum cell",
       "nuova": true
      },
@@ -1363,7 +1408,7 @@
       "voce": "Strong caustic soda",
       "quanto": "2 jars, 5 in process",
       "dettagli": "2 full jars at the laboratory; the other 5 are in the second charge of the pressure vessel",
-      "fonte": "Vera to Kacia, Midnight of Dec 29",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
       "per": "Alumina from bauxite",
       "nuova": true
      },
@@ -1373,7 +1418,7 @@
       "dettagli": "Fired white, in a lidded steel tub on the terrace; a second charge is still inside the pressure vessel",
       "fonte": "Nymeris to Fabbro, Midnight of Dec 29",
       "per": "Aluminum cell",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Refined saltpeter",
@@ -1493,9 +1538,9 @@
       "voce": "Food supplies",
       "quanto": "12-14 days",
       "dettagli": "Rations, the same number as the night before; the salted boar meat is under its own item",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 29",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
       "per": "Everyone",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Giant boar",
@@ -1515,9 +1560,9 @@
      },
      {
       "voce": "Finished hides",
-      "quanto": "8 in process",
-      "dettagli": "8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is oiling and stretching the thinnest ones, how many is not told yet",
-      "fonte": "Kacia to Vera, Midnight of Dec 29",
+      "quanto": "4, 2 in process",
+      "dettagli": "4 newly finished at the leather workshop, 2 more in the tannin; there were 8 in the bath, Kacia does not name the other 2",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
       "per": "Leather, protective gear",
       "nuova": true
      },
@@ -1555,19 +1600,19 @@
      },
      {
       "voce": "Bast cloth",
-      "quanto": "up to 14 arm lengths",
-      "dettagli": "On the dry shelf at the Noon of Dec 28, 7 from Nyx and 7 from Vera; in the Pre-dawn of Dec 29 Kacia lists it among what is running out, without a number",
-      "fonte": "Vera, Noon of Dec 28; Kacia to Nymeris, Pre-dawn of Dec 29",
+      "quanto": "running low",
+      "dettagli": "Kacia lists it among what is running out, without a number; Iris took some to cover the cell",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
       "per": "Clothes and cloths, never bandages",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Clean bandages",
       "quanto": "66",
       "dettagli": "Rolled",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 29",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
       "per": "Infirmary",
-      "nuova": false
+      "nuova": true
      }
     ]
    },
@@ -1580,7 +1625,7 @@
       "dettagli": "98 more are already laid in the cell; the 80 good ones of the second firing are on the terrace",
       "fonte": "Iris and Gromm, Midnight of Dec 29",
       "per": "Aluminum cell, which needs 152 (Durin)",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Jars with lids",
@@ -1588,7 +1633,7 @@
       "dettagli": "Fired and good, empty again after the alumina, plus 1 with a thin crack set aside; 11 raw ones on the rack",
       "fonte": "Nymeris, Midnight of Dec 29",
       "per": "Soda, acid, roasting the alumina",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Matching steel crates",
@@ -1596,7 +1641,7 @@
       "dettagli": "Empty, in Kacia's stores in Zone D",
       "fonte": "Gromm, Midnight of Dec 29",
       "per": "Swapping full for empty with Kacia",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Dry firewood",
@@ -1649,7 +1694,7 @@
       "dettagli": "The anodes hang from the frame, the 3 cathode slabs are bolted to the cell floor",
       "fonte": "Iris, Midnight of Dec 29",
       "per": "Aluminum cell",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Steel balls for the mill",
@@ -1720,12 +1765,12 @@
        {
         "nome": "Three small cylindrical motor-regulator units",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Dec 30"
        },
        {
         "nome": "Dense cylindrical motor component",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Dec 30"
        },
        {
         "nome": "Intact cylindrical motor unit",
@@ -1967,7 +2012,7 @@
     "voce": "Copper ingots",
     "quanto": "0",
     "dettagli": "The last ones went into the busbars of the aluminum cell",
-    "fonte": "Varrik, Midnight of Dec 29",
+    "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
     "per": "Cell busbars, wire, brass",
     "nuova": true
    },
@@ -1985,7 +2030,7 @@
     "dettagli": "All used in the first cryolite",
     "fonte": "Durin, Midnight of Dec 29",
     "per": "Cryolite",
-    "nuova": true
+    "nuova": false
    },
    {
     "voce": "Raw saltpeter crust",
@@ -2005,8 +2050,8 @@
    }
   ],
   "carenze": {
-   "titolo": "Shortages, Pre-dawn of Dec 29",
-   "testo": "tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth."
+   "titolo": "Shortages, Pre-dawn of Dec 30",
+   "testo": "copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth and sinew."
   },
   "rese": [
    {
@@ -2401,8 +2446,8 @@
     "nome": "Big arc furnace",
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Noon of Dec 29",
+    "dettaglio": "5 days left",
+    "vista": "Pre-dawn of Dec 30",
     "ratiba": ""
    },
    {

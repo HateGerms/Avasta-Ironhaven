@@ -10,38 +10,38 @@ Due elenchi per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 - **0 è solo per una voce finita davvero.** La riga resta al suo posto: sulla pagina passa da sola nel gruppo «Used up», e torna nella categoria quando il numero cambia.
 - **La «Fonte»** dice chi l'ha detto e a che turno, col mese («Vera to Kacia, Midnight of Dec 28»): da lì la pagina segna le voci aggiornate all'ultimo turno. Una voce presa dalle schede porta «Gear» nella fonte e si rilegge quando quel Gear cambia.
 - **«Alien Tech»** qui tiene solo ciò che è montato: i pezzi alieni uno per uno stanno nel [catalogo dei componenti](componenti.csv), e la pagina li aggiunge da lì.
-- **La riga «Shortages»**, sotto i titoli, porta la notte del rapporto di Kacia («**Shortages, Pre-dawn of Dec 29** · …») e si riscrive a ogni Pre-dawn.
+- **La riga «Shortages»**, sotto i titoli, porta la notte del rapporto di Kacia («**Shortages, Pre-dawn of Dec 30** · …») e si riscrive a ogni Pre-dawn.
 
 Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi finisce un materiale pronto e dice quanti pezzi sono. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Negli ordini il lavoro si chiede con «as many as you can» e il conteggio a voce in coda, mai con un numero che farebbe da tetto. Quanto c'era prima, turno per turno, è nei [registri](../registri/).
 
 ## Scorte
 
-**Shortages, Pre-dawn of Dec 29** · tanned strap leather, finished hides, fired jars with lids, seasoned firewood, copper ingots and bast cloth.
+**Shortages, Pre-dawn of Dec 30** · copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth and sinew.
 
 ### Metals & Ores
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 29 | Tools, selectors |
+| Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 30 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
-| Raw copper | about 2 loads | Unsmelted malachite and native copper on the terrace, next to the big arc furnace, minus a small charge melted by Varrik; 1 more was still at the old workings in the Afternoon of Dec 28 | Varrik, Midnight of Dec 29 | Thick busbars, brass |
-| Copper ingots | 0 | The last ones went into the busbars of the aluminum cell | Varrik, Midnight of Dec 29 | Cell busbars, wire, brass |
+| Raw copper | running low | The best malachite and native copper are stacked at the mouth of the big arc furnace, ready to melt; the pile next to it is almost used up. 1 more load was still at the old workings in the Afternoon of Dec 28 | Varrik, Pre-dawn of Dec 30 | Thick busbars, brass |
+| Copper ingots | 0 | The last ones went into the busbars of the aluminum cell | Kacia to Nymeris, Pre-dawn of Dec 30 | Cell busbars, wire, brass |
 | Graphite | 3 loads | Still at the old workings; the heap on the terrace is finished | Iris, Noon of Dec 29 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | In process | The heap is in the second charge of the pressure vessel | Drogath, Evening of Dec 29 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
-| Lithium ore | 2 batches roasted | White powder in lidded steel tubs at the laboratory, next to the acid rack; more ore ground into powder next to the mill, still to roast; the rest at the vein | Gromm and Drogath, Midnight of Dec 29 | Lithium cell |
+| Lithium ore | 1 jar of crust | Baked with strong acid, a full lidded jar next to the acid rack at the laboratory; more ore ground into powder next to the mill, still to roast; the rest at the vein | Nyx, Pre-dawn of Dec 30 | Lithium cell |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
 
 ### Chemicals
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Strong sulfuric acid | 5.5 jars | 3 new kaolin jars on the stone rack, plus the 2 full ones and the half-full one from before | Nyx to Durin, Midnight of Dec 29 | Lithium, cryolite |
+| Strong sulfuric acid | about 2.5 jars | Kacia counted 5.5 jars; in the same turn Nyx used most of his 3 for the lithium | Kacia to Nymeris and Nyx, Pre-dawn of Dec 30 | Lithium, cryolite |
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the first cryolite | Durin, Midnight of Dec 29 | Cryolite |
-| Cryolite | 1 pan in process | Washed, drying on sheet lead at the laboratory | Durin to Nyx, Midnight of Dec 29 | Aluminum cell |
-| Strong caustic soda | 2 jars, 5 in process | 2 full jars at the laboratory; the other 5 are in the second charge of the pressure vessel | Vera to Kacia, Midnight of Dec 29 | Alumina from bauxite |
+| Cryolite | 1 pan in process | Spread thin next to the warm hood at the laboratory, covered with cloth, drying | Durin, Pre-dawn of Dec 30 | Aluminum cell |
+| Strong caustic soda | 2 jars, 5 in process | 2 full jars at the laboratory; the other 5 are in the second charge of the pressure vessel | Kacia to Nymeris, Pre-dawn of Dec 30 | Alumina from bauxite |
 | Alumina | 30 jars | Fired white, in a lidded steel tub on the terrace; a second charge is still inside the pressure vessel | Nymeris to Fabbro, Midnight of Dec 29 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
@@ -68,16 +68,16 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Food supplies | 12-14 days | Rations, the same number as the night before; the salted boar meat is under its own item | Kacia to Nymeris, Pre-dawn of Dec 29 | Everyone |
+| Food supplies | 12-14 days | Rations, the same number as the night before; the salted boar meat is under its own item | Kacia to Nymeris, Pre-dawn of Dec 30 | Everyone |
 | Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
 | Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
-| Finished hides | 8 in process | 8 hides in the tannin bath, 2 of giant boar and 6 of goat and fox; Kacia is oiling and stretching the thinnest ones, how many is not told yet | Kacia to Vera, Midnight of Dec 29 | Leather, protective gear |
+| Finished hides | 4, 2 in process | 4 newly finished at the leather workshop, 2 more in the tannin; there were 8 in the bath, Kacia does not name the other 2 | Kacia to Nymeris, Pre-dawn of Dec 30 | Leather, protective gear |
 | Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
 | Hibiscus bundles | 14 | Soaking, weighted down, in the non-drinking water tubs | Kacia to Vera, Midnight of Dec 28 | Bast fiber, thread, cloth |
 | Bast thread | 1 skein | On the shelf: Vera wove 8 of them at the Noon of Dec 28 | Vera, Noon of Dec 28 | Cloth for clothes |
-| Bast cloth | up to 14 arm lengths | On the dry shelf at the Noon of Dec 28, 7 from Nyx and 7 from Vera; in the Pre-dawn of Dec 29 Kacia lists it among what is running out, without a number | Vera, Noon of Dec 28; Kacia to Nymeris, Pre-dawn of Dec 29 | Clothes and cloths, never bandages |
-| Clean bandages | 66 | Rolled | Kacia to Nymeris, Pre-dawn of Dec 29 | Infirmary |
+| Bast cloth | running low | Kacia lists it among what is running out, without a number; Iris took some to cover the cell | Kacia to Nymeris, Pre-dawn of Dec 30 | Clothes and cloths, never bandages |
+| Clean bandages | 66 | Rolled | Kacia to Nymeris, Pre-dawn of Dec 30 | Infirmary |
 
 ### Building & Fuel
 

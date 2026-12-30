@@ -10,7 +10,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Un progetto finito porta «Project finished», uno fermo la riga che comincia con `>`.
 
-**Ultimo aggiornamento** · Midnight del 29 dicembre (`2026-12-29_22`), con gli ordini di Pre-dawn e Morning del 30 riletti dal server.
+**Ultimo aggiornamento** · Pre-dawn del 30 dicembre (`2026-12-30_02`), con gli ordini del Morning del 30 riletti dal server.
 
 **In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails
 
@@ -60,7 +60,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Needle voltmeter | Aeryth; proposal | Nickel-chromium wire in series, 12 volt batteries for the scale | ✅ Afternoon of Dec 29: scale widened to 600 volts, on Aeryth's sheet |
 | Fan and big tank | Aeryth | Eleventh motor, sheet metal, fresh water | ✅ Midnight of Dec 29: tank riveted, soldered, filled and connected; the water runs cool through the radiator and every joint stays dry |
 | Measured power | Aeryth, with Julia at the load | [Gauge for heavy currents](#9-instruments-and-welding), real loads | ⬜ Baldrik's estimate stands, 📜 "multiple 500-kW Great Dynamos once properly regulated". The stepped measurement comes with thicker busbars, the [ring ammeter](misuratore-centrale.md) marked and Julia's bigger load, if possible in the Noon of Dec 30 (Davide, Dec 29, 21:14) |
-| Alien parts on the source | Varrik | Valve assembly, niobium conduits, environmental unit housing, niobium-YBCO mesh, routing component ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | 🔄 Midnight of Dec 29 ✅: every bolt tightened. Baldrik says the main output busbars must be thicker before a great load. **Morning of Dec 30**: Varrik casts them three times as thick and bolts them on with Baldrik, who doubles the inner joints with micro-YBCO mesh |
+| Alien parts on the source | Varrik | Valve assembly, niobium conduits, environmental unit housing, niobium-YBCO mesh, routing component ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | 🔄 Pre-dawn of Dec 30: Baldrik took the three motor regulators off to polish them, they are in his pack. **Morning of Dec 30**: he puts them back first, then strengthens the inner joints with micro-YBCO mesh and bolts on the thicker output busbars that Varrik casts |
 | Logic and regulation cores | Baldrik | The names of the parts, told by Baldrik; the VOLT taken apart ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ **Evening of Dec 29**: VOLT taken apart; stabilizer control unit in the stabilizer gimbal housing, rectangular control-unit module in the control unit housing, every contact flush. The pump runs through the two housings |
 | Use of the source | To decide with Davide | What Baldrik says is missing | ⬜ Decided after the test: first what it is and how much energy it gives ([Davide, Dec 29, 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)). The source stays shut: opening it only with his yes |
 
@@ -123,7 +123,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Closed lead vessel, for the cryolite | Durin at the laboratory | Lead, fluorite, acid | 🔄 Midnight of Dec 29 ✅: first cryolite made by Durin, drying on sheet lead. **Morning of Dec 30**: Durin digs and grinds more fluorite for the next one |
 | Filter and tubs for the alumina | Nymeris | Bast cloth, tubs | ✅ Midnight of Dec 28: cooling tub closed and caulked, second double-cloth filter above the washing tub, sheet metal drying trays; filter and settling tub since the Evening. The alumina is roasted in the jar kiln, in jars with lids: nothing to build |
 | Big aluminum cell | Iris the carbon; Durin with Fabbro the shell; Nymeris the copper | Fired bricks, graphite, cryolite, copper busbars, current to measure | 🔄 Midnight of Dec 29 ✅: graphite cathode bolted down, first bricks up the walls, insulated busbars with a great knife switch. **Morning of Dec 30**: Lollino and Arzazi finish the walls. Then the cryolite, and where it gets the current from |
-| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Midnight of Dec 29 ✅: strong acid ready, roasted lithium at the laboratory. **Pre-dawn of Dec 30**: Nyx bakes them together. **Morning of Dec 30**: Vera turns the crust into white lithium salt. Then the salt for the small cell |
+| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Pre-dawn of Dec 30 ✅: Nyx baked the roasted lithium with the strong acid into dry grey crust. **Morning of Dec 30**: Vera turns the crust into white lithium salt. Then the salt for the small cell |
 | Small lithium cell | Iris | Graphite, iron | ✅ Noon of Dec 29: finished by Iris, graphite jar and anode, steel cathode and bell in the frame. It waits for the lithium salt |
 
 ## 8. Crates and second cart
