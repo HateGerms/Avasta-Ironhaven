@@ -17,7 +17,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Iris | Lays the first cryolite with alumina in the aluminum cell and lowers the anodes |
 | Julia | Closes 36 strips one at a time on the alien power plant |
 | Varrik | Bolts on the last 12 switches, then watches bars and cables during the measurement |
-| Aeryth | Wakes the plant with chilled busbars and reads volts and amperes at every step |
+| Aeryth | Wakes the plant with one single Frozen Ember on the busbars, reads volts and amperes at every step |
 | Drogath | Starts the third bauxite charge in the pressure vessel |
 | Nymeris | Stores the second alumina and fires new clay jars; Fabbro finishes the second cart |
 | Gromm | Hauls home 2 loads of copper ore and the last load of graphite |
@@ -54,7 +54,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro l'Afternoon del 30 dicembre · First full measurement, 36 strips one at a time, busbars chilled, with two cells
+- **Alien power plant** · entro l'Afternoon del 30 dicembre · First full measurement, 36 strips one at a time, one single Frozen Ember on the busbars, with two cells
 - **Aluminum-lithium alloy** · entro l'Afternoon del 30 dicembre · First cryolite and alumina in the cell, second cryolite, third charge of bauxite, strong acid
 - **Hibiscus fiber** · entro l'Afternoon del 30 dicembre · Kacia combs the fiber as it dries and says how much there is
 - **Recharging station** · entro l'Evening del 30 dicembre · In the Afternoon he leads the measurement

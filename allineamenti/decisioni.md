@@ -757,3 +757,13 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Negli ordini non si accenna a ciò che manca** (Davide, 09:48: «se tu gli dici al narratore che manca ancora qualcosa, il narratore ci dirà che manca ancora qualcosa»). Si chiede in positivo: «adesso che ci sono i nuclei è a posto?» **La risposta non si pilota** (Davide, 09:49-09:50: «lascia che sia lui a rispondere, non pilotare la risposta tu» · «deve essere più o meno il narratore a dirgliela»): nell'ordine di chi risponde non si scrive che cosa dice.
 - La centrale si dimensiona per l'intera nave e per un'intera città, non per prove piccole.
 - Prima Baldrik risponde, poi si misura.
+
+## Artefatti e pezzi alieni: si parte da uno
+
+**Davide, 30 dicembre 2026, 11:10 di Dublino**: «il narratore ha un vizio […] ha il viziaccio di utilizzare quello che abbiamo negli inventari […] se noi avessimo fatto il frost e gli avessimo detto di usare 7 ember […] ne avrebbe usate 7 […] Avendone usata una, guarda un po', ha trovato una soluzione […]. Quindi bisogna stare attenti a come si usano gli artefatti, bisogna capire singolarmente quanto riescono a produrre ed eventualmente metterli in serie».
+
+- **Il numero si scrive sempre, e si comincia da uno**: «one single Frozen Ember». Mai il plurale senza numero («your Frozen Embers») né «all your». `check.py` lo rifiuta.
+- Prima si guarda quanto rende **uno solo**, e chi lo usa lo dice a voce. Se serve di più se ne aggiungono altri, in serie, sapendo già quanto dà ciascuno.
+- Se il narratore elenca lui i pezzi che servono, probabilmente sta leggendo lo zaino: ogni pezzo si prova da solo, prima di darlo per necessario.
+- **I pezzi già montati sulla centrale restano**: «ma va bene, sono pezzi investiti nella centrale».
+- Al Noon del 30 «your Frozen Embers» ne ha fatte usare sette. All'Afternoon è una sola.

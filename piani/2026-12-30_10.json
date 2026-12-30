@@ -20,7 +20,7 @@
    "Carry the twelve heavy copper blade switches you forged down to the Central Promenade and first of all bolt them on the last twelve steel strips of Julia's test load. Then behind the blast shield stand at your great knife switch on the output of the Brak II, shut it when Aeryth wakes the alien power plant and, while Julia closes her strips, watch with your dwarven eye the copper bars and cables, telling Baldrik aloud at every step how they bear it, until the last strip is closed."
   ],
   "Aeryth": [
-   "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, close Julia's great ring ammeter around one bar and wire your voltmeter of 600 volts across the output. From behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud at each strip Julia closes, until all are closed, then stop it. Then put the Frozen Embers back in your pack."
+   "On the Central Promenade lay with steel tongs one single Frozen Ember against the output bus bars of the Brak II, close Julia's great ring ammeter around one bar and wire your voltmeter of 600 volts across the output. From behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud at each strip Julia closes to the last, then stop it. Put that Frozen Ember back in your pack and tell Baldrik how cold it alone kept them."
   ],
   "Drogath": [
    "Walk home to the upper forge terrace. With your great troll strength rinse the red mud out of Durin's steel pressure digester, fill it with the ground bauxite heaped beside it, the tub of clear liquor and the four full jars of strong caustic soda lye you fetch from the chemistry laboratory, wearing the leather lye apron and mitten gauntlets, and bolt the heavy lid down on its twelve nuts. Then switch on its heater and stay by the pressure gauge until it climbs and holds steady."
@@ -112,9 +112,9 @@
   },
   "Aeryth": {
    "1": [
-    2986008152,
-    469,
-    2592524913
+    1173356453,
+    491,
+    1492772186
    ]
   },
   "Drogath": {
@@ -170,7 +170,7 @@
    "Bolts on the last 12 switches, then watches bars and cables during the measurement"
   ],
   "Aeryth": [
-   "Wakes the plant with chilled busbars and reads volts and amperes at every step"
+   "Wakes the plant with one single Frozen Ember on the busbars, reads volts and amperes at every step"
   ],
   "Drogath": [
    "Starts the third bauxite charge in the pressure vessel"
@@ -226,9 +226,9 @@
   ],
   "Aeryth": [
    [
-    2986008152,
-    469,
-    2592524913
+    1173356453,
+    491,
+    1492772186
    ]
   ],
   "Drogath": [
@@ -303,5 +303,17 @@
    "1": "2026-12-30_10"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-30T11:11+00:00",
+   "chi": [
+    "Aeryth"
+   ],
+   "perche": "Davide, 30 dicembre 11:10: artefatti col numero, cominciando da uno; una sola Frozen Ember al posto di sette",
+   "prima": {
+    "Aeryth": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, close Julia's great ring ammeter around one bar and wire your voltmeter of 600 volts across the output. From behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud at each strip Julia closes, until all are closed, then stop it. Then put the Frozen Embers back in your pack."
+   }
+  }
+ ]
 }

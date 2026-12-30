@@ -78,6 +78,9 @@ LABEL_OK = ["eastern slope", "eastern slopes", "southern rim", "eastern steam ve
             "West radial corridor", "North radial corridor", "East radial corridor", "South radial corridor"]
 NPC = rf"\b(Kacia|Aron|Krystil|Arzazi|Lollino|King|Midfinger|Reptile|Fabbro)\b|{GUNDREN}"
 ALIENO = r"\b(Ray Guns?|alien weapons?|artifacts?|floating plates?|Untrue Mirror|Light Glass|Talking Stone|power cells?|alien devices?|whole devices?)\b"
+NUMERI = "one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve"
+PLURALI_ARTEFATTI = (r"\b((?:Repel|Boiling|Mist|Talking|Place Memory|Jumping|Perturbing|Observed|Shrieking|Light|Repeated Motion) Stones|"
+                     r"Frozen Embers|Repelling Twins|Soft Metal Sheets|Delayed Metal Sheets|Heavy Pebbles|Wind Spheres|Bent Space Lenses)\b")
 # artefatti che si usano fuori dallo zaino e ci devono tornare nello stesso blocco (02d 22 e 24); Light Glass e Ray Gun si portano addosso
 RITORNO = (r"\b(Mist Stones?|Repel Stones?|Repeated Motion Stones?|Soft Metal Sheets?|Boiling Stones?|Bent Space Lens|Wind Spheres?|Untrue Mirror|"
            r"Talking Stones?|Place Memory Stones?|Jumping Stones?|Perturbing Stones?|Observed Stones?|Shrieking Stones?|Light Stones|Frozen Embers|"
@@ -293,6 +296,12 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
                 probs.append("REGOLA: Light Glass nerfato: non mostra piu' il calore, solo vista al buio; usare doti di razza e abilita' (Davide, 27 dic, 02:46)")
             if any(n in ELFI for n in nomi_k) and re.search(r"\b(making|make|makes|turning|turns) (the )?dark\w* (\w+ )?(bright|glow)|dark (areas|spaces|rooms?) (appear|look|glow)", t, re.I):
                 probs.append("REGOLA: Light Glass che rende chiaro il buio a un'elfa: doppia la vista notturna; dopo il nerf del 27 dic alle elfe la lente non da' niente (Davide, 11 dic, 14:57)")
+        # 30 dic, 11:10 (Davide): il narratore usa tutto cio' che c'e' nello zaino; il numero si scrive sempre e si comincia da uno
+        for _pl in sorted(set(re.findall(PLURALI_ARTEFATTI, t))):
+            if _pl == "Repel Stones" and re.search(r"\bBrak\b", t):
+                continue
+            if not re.search(rf"\b({NUMERI})\b( single| pairs?)?( of (your|the|his|her))?( alien| artifact){{0,2}} {_pl}\b", t, re.I):
+                probs.append(f"REGOLA: {_pl} senza il numero: il narratore usa tutto cio' che c'e' nello zaino. Scrivere quanti, cominciando da 'one' (Davide, 30 dic, 11:10)")
         m = re.search(RITORNO, t)
         if m and re.search(r"\bthe Brak\b", t) and m.group(0).startswith("Repel"):
             m = None          # 02a F: le quattro pietre restano nelle tasche degli angoli del Brak
@@ -617,6 +626,7 @@ def autotest():
         ({"Julia": "Using none of your alien pieces finish the carriage, then rest."}, dict(turno="Evening"), "BLOCCO SONNO"),
         ({"Iris": "x" * 496}, dict(turno="Noon"), "lungo 496"),
         ({"Iris": "Fit the cross-slide screw."}, dict(turno="Noon"), "caratteri"),
+        ({"Aeryth": "On the Central Promenade lay your Frozen Embers along the bars, then put the Frozen Embers back in your pack."}, dict(turno="Noon"), "senza il numero"),
         ({"Iris": "Walk to the leather workshop carrying nothing and ask Kacia for furs."}, dict(turno="Noon"), "negazione sui pesi"),
         ({"Varrik": "Staying in Inside Crashed UFO, pack the alien stones you find."}, dict(turno="Noon"), "alien artifact, not stone"),
         ({"Nymeris": "Staying in Inside Crashed UFO, fire your Ray Gun at every alien you see."}, dict(turno="Noon"), "bare hand"),

@@ -73,8 +73,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_14",
-     "breve": "Wakes the plant with chilled busbars and reads volts and amperes at every step",
-     "testo": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, close Julia's great ring ammeter around one bar and wire your voltmeter of 600 volts across the output. From behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud at each strip Julia closes, until all are closed, then stop it. Then put the Frozen Embers back in your pack."
+     "breve": "Wakes the plant with one single Frozen Ember on the busbars, reads volts and amperes at every step",
+     "testo": "On the Central Promenade lay with steel tongs one single Frozen Ember against the output bus bars of the Brak II, close Julia's great ring ammeter around one bar and wire your voltmeter of 600 volts across the output. From behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud at each strip Julia closes to the last, then stop it. Put that Frozen Ember back in your pack and tell Baldrik how cold it alone kept them."
     }
    ]
   },
@@ -679,8 +679,8 @@
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_14",
    "prossimo": true,
-   "corto": "First full measurement, 36 strips one at a time, busbars chilled, with two cells",
-   "ora": "First full measurement, 36 strips one at a time, busbars chilled, with two cells. At the 14:35 round: volts, amperes and power go to Davide. If the plant carries every strip with ease, the number is a minimum and the next step is a real machine; if the ring stops at 3,000 amperes, the alien panel gives the number, or the solid copper bar gauge",
+   "corto": "First full measurement, 36 strips one at a time, one single Frozen Ember on the busbars, with two cells",
+   "ora": "First full measurement, 36 strips one at a time, one single Frozen Ember on the busbars, with two cells. At the 14:35 round: volts, amperes and power go to Davide. If the plant carries every strip with ease, the number is a minimum and the next step is a real machine; if the ring stops at 3,000 amperes, the alien panel gives the number, or the solid copper bar gauge",
    "finora": ""
   },
   {
