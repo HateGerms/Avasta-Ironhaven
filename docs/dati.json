@@ -690,7 +690,7 @@
    "turno": "2026-12-30_18",
    "prossimo": true,
    "corto": "Lithium baked with acid, more soda, third charge cooling",
-   "ora": "Lithium baked with acid, more soda, third charge cooling. At the 18:35 round: Vera turns the crust into lithium salt, Nymeris opens the vessel if it is cold; the cell waits for Davide's choice on its current",
+   "ora": "Lithium baked with acid, more soda, third charge cooling. At the 18:35 round: Vera turns the crust into lithium salt, Nymeris opens the vessel if it is cold; the cell stays off until the alien plant reaches its maximum power (Davide, Dec 30, 14:43)",
    "finora": ""
   },
   {
@@ -965,7 +965,7 @@
      "segno": "adesso",
      "turno": "",
      "corto": "Afternoon of Dec 30 ✓",
-     "testo": "Afternoon of Dec 30 ✓: loaded with the first cryolite and alumina, anodes just above it, current path proved with a lamp. Then the current: a cell this small should run on the Great Dynamo, but its volts were never read. It gets connected to nothing until Davide chooses"
+     "testo": "Afternoon of Dec 30 ✓: loaded with the first cryolite and alumina, anodes just above it, current path proved with a lamp. It stays loaded and switched off until the alien plant reaches its maximum power"
     },
     {
      "nome": "Lithium ore",

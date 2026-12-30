@@ -768,3 +768,10 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **I pezzi già montati sulla centrale restano**: «ma va bene, sono pezzi investiti nella centrale».
 - Al Noon del 30 «your Frozen Embers» ne ha fatte usare sette. All'Afternoon è una sola.
 - **Quanto rende una Frozen Ember**: all'Afternoon del 30 una sola tiene gelato soltanto il punto che tocca. Per raffreddare le sbarre si usa acqua che scorre.
+
+## La cella dell'alluminio aspetta
+
+**Davide, 30 dicembre 2026, 14:43 di Dublino**: alla scheda «Scegli quale centrale alimenta la cella dell'alluminio» sceglie «Aspettiamo»: la cella resta carica e spenta finché la centrale aliena non è alla massima potenza.
+
+- Non si collega la cella a nessuna centrale. La domanda si rifà solo quando la centrale è al massimo.
+- Il resto della lega (allumina, criolite, litio) va avanti e si tiene in scorta.
