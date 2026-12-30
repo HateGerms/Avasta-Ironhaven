@@ -62,3 +62,9 @@ Davide, 29 dicembre 21:14: «Fai il più potente possibile. Poi fai la misurazio
 - Midnight del 29: Julia costruisce l'anello, con tre aghi.
 - Morning del 30: Aeryth lo tara fino a circa **3.000 ampere** sul secondo ago. Oltre, la bobina scotta e il nucleo di ferro dolce si satura: il terzo ago resta senza scala.
 - Per andare oltre 💡: nucleo più grosso e fessura più larga, e per tararlo meno spire di filo più spesso, che non scaldi. Se serve lo dice Baldrik al Noon del 30, prima di misurare (Davide, 30 dicembre 09:40).
+
+## Proposta nuova: misuratore a sbarra
+
+Dal thread della tecnologia, 30 dicembre 09:42. Senza ferro, quindi niente saturazione: una sbarra di rame piena in serie all'uscita, e l'ago legge i volt che si perdono lungo la sbarra. Si tara a 600 ampere veri, poi una bobina in serie moltiplica per cento, come per il voltmetro da 600 volt. La sbarra è una di quelle sottili tolte dal Brak II al Morning del 30. Si ordina all'Afternoon se Baldrik chiede un misuratore più forte. Bozza per Aeryth (493 caratteri):
+
+> Take one of the thin copper bus bars Baldrik unbolted from the Brak II to your workbench on the upper forge terrace and build from it a great bar ammeter, the solid copper bar its shunt, with a fine wire copper sensing coil and a magnetized steel needle under mica. Mark its scale beside your ammeter of 600 amperes at the main switchboard. Then wind it a nickel chromium multiplier coil of a hundred times, as you did for your voltmeter, until its dial reads up to 60000 amperes, and pack it.

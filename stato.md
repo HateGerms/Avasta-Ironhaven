@@ -17,11 +17,11 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Iris | Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars |
 | Julia | Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later |
 | Varrik | Copper ingots at the big arc furnace, then the 12 switches still missing |
-| Aeryth | Starts the source on four lamps only, no measurement, and asks Baldrik, stunned, how mighty it must be |
+| Aeryth | Wakes the source on four lamps, no measurement, and asks Baldrik if it can feed a great ship and a whole city |
 | Drogath | Digs more malachite at the old ore workings |
 | Nymeris | Roasts the second lithium load and fires the second alumina charge; Fabbro starts the second cart frame |
 | Gromm | Brings the new load bank to the promenade, then hauls home graphite and copper ore |
-| Baldrik | Checks every piece, watches the source run, then says if it gives its utmost and if a stronger gauge is needed |
+| Baldrik | Says if the plant gives its utmost and what gauge, fuses, busbars and cooling a ship and a city need |
 | Durin | More hydrofluoric acid from the ground fluorite, for the second cryolite batch |
 
 ## Com'è andato l'ultimo turno

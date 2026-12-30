@@ -73,8 +73,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Starts the source on four lamps only, no measurement, and asks Baldrik, stunned, how mighty it must be",
-     "testo": "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged electric lamps alone, pump and fan running, let it run steady, then stop it. Ask Baldrik, stunned, how mighty this thing in your hands must be if it now gives its utmost."
+     "breve": "Wakes the source on four lamps, no measurement, and asks Baldrik if it can feed a great ship and a whole city",
+     "testo": "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged lamps, pump and fan running, only to wake it, then stop it. Ask Baldrik, stunned, if this mighty thing in your hands can feed a whole great ship and a whole city."
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Checks every piece, watches the source run, then says if it gives its utmost and if a stronger gauge is needed",
-     "testo": "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth start it from behind the blast shield on four electric lamps alone. Feel with your structural intuition how both cores hold it steady. Then, awestruck, tell Aeryth aloud if it can now give its utmost, how many Great Dynamos it must equal, and if her ring ammeter is enough or you need a stronger gauge."
+     "breve": "Says if the plant gives its utmost and what gauge, fuses, busbars and cooling a ship and a city need",
+     "testo": "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth wake it from behind the blast shield on four lamps. Feel with your structural intuition how both cores hold it. Then, awestruck, tell Aeryth aloud if it now gives its utmost and what gauge, fuses, bus bars and cooling it needs to feed a whole great ship and a whole city, naming each one and its size."
     }
    ]
   },
@@ -680,7 +680,7 @@
    "turno": "2026-12-30_10",
    "prossimo": true,
    "corto": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart",
-   "ora": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart. At the 10:35 round: Baldrik's answer goes to Davide. If the gauge is enough for him, the stepped measurement comes next; if he wants a stronger one, a ring with a thicker core gets built first",
+   "ora": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart. At the 10:35 round: Baldrik's answer goes to Davide. The gauge, fuses, busbars and cooling he names for a whole ship and a whole city get built first, in the Afternoon; then the stepped measurement. Gauge: the technology thread proposes a solid copper bar in place of the ring, up to 60,000 amperes",
    "finora": ""
   },
   {
@@ -858,8 +858,8 @@
      "nome": "Measured power",
      "segno": "manca",
      "turno": "2026-12-30_10",
-     "corto": "The source runs on four lamps only, and Baldrik says if it gives its utmost and if a gauge stronger than 3,000 amperes is needed",
-     "testo": "First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik says if it gives its utmost and if a gauge stronger than 3,000 amperes is needed. His estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
+     "corto": "The source runs on four lamps only, and Baldrik says if it gives its utmost and what gauge, fuses, busbars and cooling it takes",
+     "testo": "First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik says if it gives its utmost and what gauge, fuses, busbars and cooling it takes. His estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
     },
     {
      "nome": "Alien parts on the source",
@@ -878,9 +878,9 @@
     {
      "nome": "Use of the source",
      "segno": "manca",
-     "turno": "",
-     "corto": "Decided after the test",
-     "testo": "Decided after the test: first what it is and how much energy it gives. The source stays shut: opening it only with his yes"
+     "turno": "2026-12-30_10",
+     "corto": "In the Noon of Dec 30 Baldrik names what is missing to get there",
+     "testo": "It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). In the Noon of Dec 30 Baldrik names what is missing to get there. The source stays shut: opening it only with his yes"
     }
    ]
   },

@@ -747,3 +747,10 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **La pagina si aggiorna da sola.** Alle 20:24 l'app rimasta aperta mostrava ancora il disegno di prima: ora, quando il disegno cambia, si ricarica da sé.
 - **Doppie scritture tolte.** I conteggi turno per turno in fondo alle scorte ripetevano i registri: sono in [archivio](../storico/scorte-turno-per-turno-27-29-dicembre.md). Dove sono i motori si dice solo nelle scorte. I pezzi alieni stanno solo nel [catalogo](componenti.csv). Il mese di un turno si scrive subito, non lo aggiunge più un programma dopo.
 - **Service delle macchine**: nessuna data è cambiata. Nel [diario di Aron](aron.jsonl) sono passati in inglese solo i nomi di tre macchine aggiunte dopo il catalogo: Motorized spinning wheel, Telephone selector switchboard e Ball mill.
+
+## La centrale deve reggere una nave e una città
+
+**Davide, 30 dicembre 2026, 09:40-09:41 di Dublino**: «No, ascoltami, prima si chiede a Baldric, ok, e poi misuriamo» · «E la accendiamo, no? Se è pronta.» · «non me ne frega niente delle quattro lampade, cioè deve tenere un'intera nave che costruiremo, deve tenere un'intera città, cioè stiamo parlando di una cosa grossa.»
+
+- La centrale si dimensiona per l'intera nave e per un'intera città, non per prove piccole.
+- Prima Baldrik dice se rende al massimo e che cosa serve (misuratore, fusibili, sbarre, raffreddamento); poi si costruisce e si misura.
