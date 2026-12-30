@@ -16,12 +16,12 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Nyx | Bakes the roasted lithium with strong acid, Arzazi grinds it first |
 | Iris | Cuts broad graphite plates for the salt water load tank; Lollino makes jars |
 | Julia | Builds a great salt water load for the alien plant, far beyond the 36 strips; Fabbro forges its lifting screw |
-| Varrik | Copper water pipes along the busbars and cables, so they stay cool under load |
+| Varrik | A copper water pipe on each busbar, cable and switch jaw, each on its own rubber hoses |
 | Aeryth | Builds the solid bar ammeter, up to 60,000 amperes |
 | Drogath | Lets the pressure vessel cool, then rolls steel sheet with Durin |
 | Nymeris | Smelts the three loads of malachite into copper ingots |
 | Gromm | Hews the basalt basin for the salt water load, away from the plant |
-| Baldrik | Fresh cistern water through the plant's cooling, on quick couplings |
+| Baldrik | Fresh cistern water through the plant's cooling, and a copper pocket in the tank for one Frozen Ember |
 | Durin | Steel sheets for a much larger radiator |
 
 ## Com'è andato l'ultimo turno
@@ -54,7 +54,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro l'Evening del 30 dicembre · Water pipes along the busbars, cistern water, steel for the radiator, salt water load, solid bar gauge
+- **Alien power plant** · entro l'Evening del 30 dicembre · Water pipes on the busbars, cistern water, pocket for one Frozen Ember, steel, salt water load, solid bar gauge
 - **Aluminum-lithium alloy** · entro l'Evening del 30 dicembre · Lithium baked with acid, more soda, third charge cooling
 - **Hibiscus fiber** · entro l'Evening del 30 dicembre · Kacia spins the fiber into thread
 - **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn

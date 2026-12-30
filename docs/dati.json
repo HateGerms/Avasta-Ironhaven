@@ -62,8 +62,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Copper water pipes along the busbars and cables, so they stay cool under load",
-     "testo": "At the electric arc forges on the upper forge terrace forge ten of your copper ingots into long copper water pipes, flattened on one side, and carry them down to the Central Promenade. With the primary power source shut and off, clamp and solder them along the whole length of the output bus bars and cables of the Brak II, so that cool water runs along all the copper. Prove with Baldrik that every joint stays dry, and tell him aloud how many ingots are left."
+     "breve": "A copper water pipe on each busbar, cable and switch jaw, each on its own rubber hoses",
+     "testo": "At the electric arc forges on the upper forge terrace forge ten of your copper ingots into copper pipes, flattened on one side, and carry them down to the Central Promenade. With the primary power source shut and off, clamp and solder one along each output bus bar and cable of the Brak II and on the jaws of your great knife switch, each fed by its own rubber hoses, so cool water runs along all the copper. Prove with Baldrik that every joint stays dry and tell him how many ingots are left."
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Fresh cistern water through the plant's cooling, on quick couplings",
-     "testo": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling. Join the great covered water tank by wide copper and steel pipe to the Zone D cistern, so that fresh cold water always flows in and the warm water flows off into the drain, through the radiator and along Varrik's cooled bus bars, all riding with the cart on quick couplings. Run pump and fan until your structural intuition finds every joint tight and dry."
+     "breve": "Fresh cistern water through the plant's cooling, and a copper pocket in the tank for one Frozen Ember",
+     "testo": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank and join the tank by wide pipe and rubber hoses to the Zone D cistern, so fresh cold water always flows in, through the radiator and along Varrik's bus bars, then off into the drain, all on quick couplings. Run pump and fan until every joint is tight and dry."
     }
    ]
   },
@@ -679,8 +679,8 @@
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_18",
    "prossimo": true,
-   "corto": "Water pipes along the busbars, cistern water, steel for the radiator, salt water load, solid bar gauge",
-   "ora": "Water pipes along the busbars, cistern water, steel for the radiator, salt water load, solid bar gauge. At the 18:35 round: with gauge, load and cooling ready the Midnight measures above 1 megawatt, no limits in the orders, Vera reading core phase and panel number aloud; still two cells; whatever is late gets finished first",
+   "corto": "Water pipes on the busbars, cistern water, pocket for one Frozen Ember, steel, salt water load, solid bar gauge",
+   "ora": "Water pipes on the busbars, cistern water, pocket for one Frozen Ember, steel, salt water load, solid bar gauge. At the 18:35 round: with gauge, load and cooling ready the Midnight measures above 1 megawatt, no limits in the orders, Vera reading core phase and panel number aloud; still two cells; whatever is late gets finished first",
    "finora": ""
   },
   {
@@ -865,8 +865,8 @@
      "nome": "Cooling for more than one megawatt",
      "segno": "adesso",
      "turno": "2026-12-30_18",
-     "corto": "Water pipes along busbars and cables, fresh water from the cistern, steel sheets for the radiator",
-     "testo": "Afternoon of Dec 30: Baldrik asks for heavier busbar cooling and a larger radiator. **Evening of Dec 30**: water pipes along busbars and cables, fresh water from the cistern, steel sheets for the radiator. One Frozen Ember alone chills only the spot it touches"
+     "corto": "A water pipe on each busbar, cable and switch jaw, on rubber hoses",
+     "testo": "Afternoon of Dec 30: Baldrik asks for heavier busbar cooling and a larger radiator. **Evening of Dec 30**: a water pipe on each busbar, cable and switch jaw, on rubber hoses; fresh water from the cistern; a copper pocket in the tank; steel sheets for the radiator. Against the busbar one Frozen Ember chills only the spot it touches: at the Midnight one single Ember goes into the pocket, in moving water"
     },
     {
      "nome": "Alien parts on the source",
