@@ -28,6 +28,16 @@
 | Wind Sphere con la Slow-Falling Dust | 1 | Aeryth, nel sacco legato |
 | Thirty-Six-Sided Cube, Three-Sided Plate, Untrue Mirror | 1 ciascuno | Vera, elfe, Julia |
 
+**Studio davanti alla centrale, [Evening del 30 dicembre](../registri/2026-12-30_18.md)** · Una prova per tipo, con Baldrik che giudica (richiesta di Davide, 15:48-16:08).
+
+| Artefatto | Provato da | Che cosa ha fatto | A che cosa serve, a parole del narratore |
+|---|---|---|---|
+| Frozen Ember, una | Nyx | Gela subito aria e acqua, e non si scalda | 📜 "chilling overloaded copper bus bars, preserving rations, cooling hot chambers, or condensing chemical vapors" |
+| Boiling Stone, una | Varrik | Fredda e ferma sul rame caldo asciutto; ogni goccia diventa vapore | 📜 "rapid fuel-free steam generation, distillation, or thermal traps" |
+| Perturbing Stone, una | Julia | Ogni pochi minuti un colpo invisibile, carica statica, odore di ozono; lampada spenta, l'ago fa solo uno scatto | 📜 "disruption, random agitation, or perimeter triggers rather than steady power" |
+| Repelling Twins, una coppia | Durin | Si respingono con forza, l'ago della bobina resta fermo | 📜 "recoil buffers, shock absorbers, or frictionless spacers" |
+| Boiling Stone e Frozen Ember ai due capi di un tubo aperto pieno d'acqua | Varrik e Nyx, dietro lo scudo di Durin | Tappo di ghiaccio da una parte, getto di vapore dall'altra, finché l'acqua è uscita tutta | Baldrik: 📜 "a self-driving pressure and condensation gradient capable of acting as a thermal pump or engine if regulated, but dangerous if confined without pressure relief" |
+
 Dove le schede ingannano chi conta:
 
 - Lo zaino condiviso delle elfe sta su due schede, e si conta una volta sola. Dalla Midnight del 28 dicembre le due schede portano gli stessi numeri, corretti da Ratiba dopo la [segnalazione](segnalazioni.md): quelli di Aeryth, con 4 Light Glass plates. Sulla scheda di Nymeris una Boiling Stone, una Jumping Stone e la Delayed Metal sheet crepata hanno una voce a parte, quindi il suo elenco ne conta una in meno.
