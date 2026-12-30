@@ -513,6 +513,10 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
                     break
         if re.search(r"that melts rock\b|melts craters in iron|punches through metal|craters rock", t, re.I):
             probs.append("REGOLA: frase vecchia del Ray Gun. Dal 15 dicembre e' 'that melts clean through anything', o 'that melts anything a valley away' per uno sparo lungo (Davide, 15 dic 13:55) (13b)")
+        # 30 dic, 21:59 (Davide, sulla vasca di Gromm scavata col piccone: «Perché non ha usato il raggio laser?»)
+        if (not re.search(r"\bRay Guns?\b", t) and re.search(r"\b(pick|dig|digs|hew|hews|quarry|mine|carve|tunnel)\b", t, re.I)
+                and re.search(r"\b(basalt|bedrock|rock|stone|vein|seam|floor)\b", t, re.I)):
+            nota += " | NOTA: SCAVO: roccia da scavare senza Ray Gun: prima uno solo, 'your one alien Ray Gun, that melts clean through anything', poi il piccone (04, 16 dic; Davide, 30 dic)"
         if re.search(r"\bRay Guns?\b", t) and not re.search(r"that melts|crater|punches", t, re.I) and len(t) <= 465:
             nota += " | NOTA: c'e' spazio per l'effetto del Ray Gun: 'that melts clean through anything', o 'that melts anything a valley away' se lo sparo e' lungo (13b, 15 dic)"
         if re.search(r"Light Glass", t) and not re.search(r"\buse (your|the) Light Glass plate( in your goggles)? to (see|find|look)", t, re.I):
@@ -648,6 +652,7 @@ def autotest():
     ]
     # note: non bloccano il batch, ma devono comparire
     note = [
+        ({"Gromm": "On the Central Promenade hew with your steel troll pick a deep square basin into the basalt floor."}, {}, "NOTA: SCAVO"),
         ({"Vera": "Teach Gundren Ironskin to read your map until he traces the exit. Fold the map. Give it to Gundren."}, dict(turno="Midnight"), "Gundren Ironskin, alleato autonomo"),
         ({"Nyx": "Go east to Bright Jungle, taking first your two pelts."}, dict(turno="Evening", dove={"Nyx": "Wild Shore"}), "viaggio da solo"),
         ({"Nyx": "Go east to Dire Jungle."}, dict(turno="Evening", dove={"Nyx": "Bright Jungle"}), "forma piena"),

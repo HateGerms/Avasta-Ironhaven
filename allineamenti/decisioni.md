@@ -832,3 +832,10 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Durin prova una coppia di Repelling Twins** (Davide, 16:05: sono in coppia, e «non sto parlando di quelle che sono nel BRAC»).
 - Il bacino del carico resta sulla Central Promenade, dietro lo scudo: lì ci sono l'acqua e lo spazio, e il vapore sta lontano da macchine e cartucce. Per la misura la centrale scende.
 - Il turno vale anche come studio degli artefatti: che cosa ha fatto ognuno si annota in [artefatti](artefatti.md).
+
+## Si scava col Ray Gun
+
+**Davide, 30 dicembre 2026, 21:59 di Dublino**, sulla vasca di Gromm: «Perché non ha usato il raggio laser?» L'ordine gli dava solo il piccone: errore del gestore, perché la regola c'era già dal 16 dicembre ([04](../fonti/04.md), «Ray Gun anche attrezzo»).
+
+- Per scavare o tagliare la roccia in casa si usa prima **un solo Ray Gun**, di uno dei nostri, poi il piccone per rifinire. Si scrive che cosa tagliare, dove e fin dove. `check.py` lo ricorda.
+- Se dopo la Midnight del 30 la vasca non è finita, si finisce così.
