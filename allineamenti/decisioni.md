@@ -815,3 +815,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Che cosa si sa**: il pannello è montato dal Noon del 30 e acceso mostra 📜 "active output numbers". All'Afternoon Vera ne traduce una frase sola, il nucleo passa alla fase di alta potenza. I segni sulle parti della centrale li ha già letti all'Afternoon del 29: 📜 "coolant return flows, tuning limits". Se dal pannello si comanda qualcosa, nessuno l'ha mai raccontato.
 - **Alla prossima misura** Vera, col Lexicon e il Thirty Six Sided Cube, legge segni, fase e numeri e dice con parole sue a che cosa serve il pannello. Domanda aperta, senza suggerire comandi né limiti.
 - **Solo leggere**: nessuno tocca il pannello durante la misura. Se la misura slitta, lo studio si fa lo stesso, a centrale spenta.
+
+## Tutti sulla centrale per un turno, Baldrik giudica gli artefatti
+
+**Davide, 30 dicembre 2026, 15:55 di Dublino**: «Invece di farglieli studiare individualmente, dovrebbero studiarli insieme, soprattutto con Baldric che guarda, perché è lui che deve fare il montaggio. […] possiamo dare priorità a questa centrale un attimo, poi al turno dopo invece riprenderai con quello che è rimasto in sospeso […] bisogna metterlo in maniera tale che sia Baldric a giudicare, gli altri possono aiutare e dare la loro opinione, ok? Però il verdetto deve arrivare comunque dal narratore e da Baldric».
+
+- **All'Evening del 30 lavorano tutti per la centrale**: Vera lascia la soda, Nyx il litio. La lega riprende dal turno dopo.
+- Gli artefatti si studiano insieme attorno a Baldrik: gli altri provano e dicono la loro, il verdetto è di Baldrik, a parole del narratore. Nell'ordine non si scrive che cosa decide.
+- Una sola pietra per tipo, sempre col numero.
