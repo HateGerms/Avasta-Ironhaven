@@ -1,6 +1,6 @@
 # Studio degli artefatti alieni per la centrale
 
-Proposta di Claude, 30 dicembre 2026, rivista alle 16:20. 📜 narratore · 💡 ragionamento di Claude, nel gioco decide il narratore.
+Proposta di Claude, 30 dicembre 2026, rivista alle 18:40. 📜 narratore · 💡 ragionamento di Claude, nel gioco decide il narratore.
 
 **Davide**
 - 15:48: «Che si provino a valutare anche gli effetti degli artefatti alieni.» 15:49: «facciamo prima questa parte, lasciamo perdere il YBCO.»
@@ -9,6 +9,28 @@ Proposta di Claude, 30 dicembre 2026, rivista alle 16:20. 📜 narratore · 💡
 - 15:57: «Poi c'è la pietra dell'ozono […] ovviamente non fermare tutti, compresi i troll […] ma non andare avanti neanche con lavori che poi magari non servono.»
 - 16:05-16:07: «le rappel stone sono in coppia, quindi bisogna dire una coppia»; «non sto parlando di quelle che sono nel BRAC»; «prendiamolo anche come uno studio degli artefatti»; «tutti insieme con la centrale davanti, quindi tutti aware of delle problematiche e possibili soluzioni usando gli artefatti».
 - 16:08: la centrale lascia la promenade: «portiamola in un […] laboratorio».
+
+## Com'è andata: il verdetto di Baldrik
+
+Evening del 30 dicembre, tutto riuscito. La centrale è nell'officina di Baldrik, con vasca e motore della ventola a bordo.
+
+> 📜 «Pairing the opposing thermal artifacts creates a self-driving pressure and condensation gradient capable of acting as a thermal pump or engine if regulated, but dangerous if confined without pressure relief»
+
+| Artefatto | Che cosa ha fatto 📜 | Serve per |
+|---|---|---|
+| **Frozen Ember**, una | Gela aria e acqua 📜 "without warming the ember at all" | 📜 "chilling overloaded copper bus bars" |
+| **Boiling Stone**, una | A secco sul rame caldo resta fredda; ogni goccia diventa vapore | 📜 "rapid fuel-free steam generation" |
+| **Frozen Ember e Boiling Stone insieme** | Tappo di ghiaccio da una parte, getto di vapore e acqua dall'altra | Una pompa o un motore termico, con uno sfogo per la pressione |
+| **Repelling Twins**, una coppia | L'ago resta fermo, solo 📜 "a tiny twitch from the motion" | 📜 "recoil buffers, shock absorbers, or frictionless spacers" |
+| **Perturbing Stone**, una | Colpi invisibili ogni pochi minuti, statica, ozono; la lampada resta spenta, l'ago ha un guizzo | Disturbo o allarmi, 📜 "rather than steady power" |
+
+**Che cosa ne viene** 💡
+- La Frozen Ember resta fredda da sola: messa nell'acqua che gira, può portare il freddo a tutte le sbarre. È la strada principale.
+- La coppia Frozen Ember e Boiling Stone può far girare l'acqua senza corrente. Durin costruisce la pompa, con la valvola di sicurezza.
+- Repelling Twins e Perturbing Stone non fanno corrente nelle nostre prove: per la centrale si lasciano da parte.
+- Radiatore grande e ventola nuova aspettano: servono solo se la Frozen Ember nell'acqua non basta.
+
+**Midnight**: i sei ordini sono in [testi-midnight-30-dicembre.md](testi-midnight-30-dicembre.md).
 
 ## Evening: la centrale va in laboratorio, e in sei la studiano
 
@@ -80,12 +102,12 @@ Queste idee restano qui: **negli ordini non si scrivono**.
 | Piastre di grafite, telaio, bacino e sbarre del carico di prova | Iris, Julia, Gromm, Drogath | **Serve comunque**: senza carico non si misura |
 | Misuratore da 60.000 ampere | Aeryth | **Serve comunque** |
 | Lingotti di rame | Nymeris | **Serve comunque** |
-| Tubi lungo le sbarre | Varrik | **Aspetta**: può cambiare |
-| Vasca con la tasca di rame, giro d'acqua a bordo | Baldrik | **Aspetta**: può cambiare |
-| Lamiere, radiatore, ventola | Durin, Drogath, Iris | **Aspetta**: può non servire |
+| Tubi lungo le sbarre | Varrik | **Si fa alla Midnight** |
+| Vasca con la tasca di rame, giro d'acqua a bordo | Baldrik | **Si fa alla Midnight** |
+| Lamiere, radiatore, ventola | Durin, Drogath, Iris | **Aspetta** la prova della Frozen Ember nell'acqua |
 
 - **Evening**: vanno avanti Aeryth, Iris, Gromm, Nymeris e Drogath. Il telaio di Julia passa alla Midnight. Soda e litio si fermano per un turno.
-- **Midnight**: si monta quello che dice il verdetto. Se il verdetto non cambia niente, restano validi i testi del [raffreddamento](raffreddamento-centrale.md).
+- **Midnight**: si monta il giro d'acqua a bordo, si prova una sola Frozen Ember nella vasca e si costruisce la pompa termica.
 - **Morning del 31**: seconda misura, sopra il megawatt.
 
 ## I testi dell'Evening

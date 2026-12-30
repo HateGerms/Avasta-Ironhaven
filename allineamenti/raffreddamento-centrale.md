@@ -1,8 +1,10 @@
 # Il raffreddamento nuovo della centrale
 
-Proposta di Claude, 30 dicembre 2026, rivista alle 16:00. 📜 narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore. La fonte resta chiusa.
+Proposta di Claude, 30 dicembre 2026, rivista alle 18:40. 📜 narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore. La fonte resta chiusa.
 
 **Davide, 15:42**: «questa fonte deve essere portata in giro, quindi deve essere maneggiabile, non deve essere collegata a risorse d'acqua della caverna». Quindi tutto sta a bordo del Brak II, e l'acqua è sempre la stessa.
+
+**Dopo il verdetto di Baldrik (Evening del 30)**: la strada resta questa, con tre cambi. La centrale è nell'officina di Baldrik, non più sulla promenade. Una sola Frozen Ember si prova nella tasca già alla Midnight, a centrale spenta. Radiatore grande e ventola nuova aspettano il risultato. I testi validi per la Midnight sono in [testi-midnight-30-dicembre.md](testi-midnight-30-dicembre.md); quelli in fondo a questa pagina sono bozze da adattare.
 
 ## In breve
 

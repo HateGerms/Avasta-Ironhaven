@@ -24,13 +24,13 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 30 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
-| Raw copper | 3 loads | Rich malachite, all of it next to the big arc furnace; none left at the old workings | Gromm to Fabbro, Afternoon of Dec 30 | Thick busbars, brass |
-| Copper ingots | 22 | 32 cast, 10 went into the last switches of the test load | Varrik to Nymeris, Noon of Dec 30 | Cell busbars, wire, brass |
-| Graphite | 3 loads | All on the terrace, next to the big arc furnace | Gromm to Fabbro, Afternoon of Dec 30 | Aluminum and lithium cells |
+| Raw copper | under 3 loads | Rich malachite next to the big arc furnace; one turn of smelting taken from it, how much is left is not told | Nymeris, Evening of Dec 30 | Thick busbars, brass |
+| Copper ingots | 30 | 12 left after the bars of the load, plus 18 just cast; the Midnight uses 10 in water pipes and 8 in the new switch | Drogath; Nymeris to Varrik, Evening of Dec 30 | Cell busbars, wire, brass |
+| Graphite | under 3 loads | All on the terrace, next to the big arc furnace; six broad plates cut from it for the test load | Iris, Evening of Dec 30 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | In process | The heap is in the third charge of the pressure vessel | Drogath, Afternoon of Dec 30 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
-| Lithium ore | 15 jars roasted | In a lidded steel tub on the terrace, plus half a jar of pure white lithium salt at the laboratory; the rest at the vein | Nymeris to Fabbro, Noon of Dec 30 | Lithium cell |
+| Lithium ore | All ground | The roasted ore ground flour-fine and sealed in dry clay jars at the laboratory, plus half a jar of pure white lithium salt; the rest at the vein | Arzazi to Nyx, Evening of Dec 30 | Lithium cell |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
 
 ### Chemicals
@@ -41,7 +41,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |
-| Strong caustic soda | 4 jars in process | All in the third charge of the pressure vessel | Drogath, Afternoon of Dec 30 | Alumina from bauxite |
+| Strong caustic soda | 4 jars in process | All in the third charge of the pressure vessel, cooling | Drogath, Evening of Dec 30 | Alumina from bauxite |
 | Alumina | under 45 jars | In lidded steel tubs on the terrace; one part is in the aluminum cell and one tray went into the cryolite. A third charge is in the pressure vessel | Iris, Nymeris and Durin, Afternoon of Dec 30 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
@@ -74,7 +74,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Finished hides | 4, 2 in process | 4 newly finished at the leather workshop, 2 more in the tannin; there were 8 in the bath, Kacia does not name the other 2 | Kacia to Nymeris, Pre-dawn of Dec 30 | Leather, protective gear |
 | Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
-| Hibiscus bundles | 9.5 lb of fiber | All 14 bundles stripped: clean combed fiber, ready to spin | Kacia to Vera, Afternoon of Dec 30 | Bast fiber, thread, cloth |
+| Hibiscus bundles | 9.5 lb of fiber | All 14 bundles stripped: clean combed fiber, Kacia is spinning it into thread | Kacia to Vera, Evening of Dec 30 | Bast fiber, thread, cloth |
 | Bast thread | 1 skein | On the shelf: Vera wove 8 of them at the Noon of Dec 28 | Vera, Noon of Dec 28 | Cloth for clothes |
 | Bast cloth | running low | Kacia lists it among what is running out, without a number; Iris took some to cover the cell | Kacia to Nymeris, Pre-dawn of Dec 30 | Clothes and cloths, never bandages |
 | Clean bandages | 66 | Rolled | Kacia to Nymeris, Pre-dawn of Dec 30 | Infirmary |
@@ -103,7 +103,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Alien power plant | 1, on the Brak II | 1 active cell and 1 auxiliary cell, 2 cores, thick busbars with micro-YBCO mesh, relay assembly and power distribution control unit in place of the tin fuses, alien sensor panel as gauge, pump, tank and fan. Next to it behind the shield Julia's two test loads, 36 strips | Baldrik and Aeryth, Afternoon of Dec 30 | About 1 megawatt measured, 400 volts; more to come |
+| Alien power plant | 1, on the Brak II | 1 active cell and 1 auxiliary cell, 2 cores, thick busbars with micro-YBCO mesh, relay assembly and power distribution control unit in place of the tin fuses, alien sensor panel as gauge, pump, tank and fan. It stands in Baldrik's workshop on the terrace, shut and off, tank and fan motor aboard, output cables and thin busbars unbolted for the haul. On the Central Promenade Julia's two test loads, 36 strips | Baldrik and Aeryth, Afternoon of Dec 30 | About 1 megawatt measured, 400 volts; more to come |
 
 ## Rese per turno
 
@@ -129,6 +129,8 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Lead from galena, Fabbro in the crucibles | 10 ingots in one turn | Morning of Dec 29 |
 | Copper from malachite, Nymeris at the big arc furnace | 28 ingots in one turn | Noon of Dec 29 |
 | Copper from malachite, Varrik at the big arc furnace | 32 ingots and 12 switches forged in one turn, from 1 load | Noon of Dec 30 |
+| Copper from malachite, Nymeris at the electric arc forges | 18 ingots in one turn | Evening of Dec 30 |
+| Copper bars, Drogath at the rolling mill | 2 bars of 3 meters from 10 ingots in one turn | Evening of Dec 30 |
 | Lithium in the electric kiln, Julia | one batch of 15 jars roasted and a second one started in one turn | Evening of Dec 29 |
 | Lithium ore at the ball mill, Drogath | a heap 📜 "massive" of powder in one turn, together with opening the pressure vessel; weight not told | Afternoon of Dec 29 |
 | Ball mill, Durin | one charge of bauxite ground fine in the same turn as the assembly | Midnight of Dec 28 |
