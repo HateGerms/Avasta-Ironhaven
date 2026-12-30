@@ -13,16 +13,16 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Chi | Evening del 30 dicembre |
 |---|---|
 | Vera | Reads Baldrik the alien signs about each artifact; Aron reports and services two machines, Kacia spins the fiber |
-| Nyx | Tries one Frozen Ember for Baldrik, alone and together with a Boiling Stone; Arzazi grinds the lithium |
+| Nyx | Studies one Frozen Ember for Baldrik, alone and together with a Boiling Stone; Arzazi grinds the lithium |
 | Iris | Cuts broad graphite plates for the salt water load tank; Lollino makes jars |
-| Julia | Tries one Perturbing Stone, the ozone stone, beside a live wire; Fabbro forges the load's lifting screw |
-| Varrik | Tries one Boiling Stone, alone and together with a Frozen Ember |
+| Julia | Sets up needle, lamp and warm copper for the trials, and studies one Perturbing Stone, the ozone stone |
+| Varrik | Studies one Boiling Stone, alone and together with a Frozen Ember |
 | Aeryth | Builds the solid bar ammeter, up to 60,000 amperes |
 | Drogath | Lets the pressure vessel cool, then casts and rolls two thick copper bars for the load tank |
 | Nymeris | Smelts the three loads of malachite into copper ingots |
-| Gromm | Hews and fills the basalt basin for the salt water load, away from the plant |
-| Baldrik | Leads the study of four alien artifacts for the plant and gives his verdict on each |
-| Durin | Tries one Repel Stone, then shields everyone during the joint trial |
+| Gromm | Hauls the alien plant up to Baldrik's workshop, then hews the basin of the salt water load on the promenade |
+| Baldrik | The plant moves to his workshop, now its laboratory; there he leads the artifact study and gives his verdict |
+| Durin | Studies one pair of Repelling Twins, then shields everyone during the joint trial |
 
 ## Com'è andato l'ultimo turno
 
@@ -54,7 +54,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro l'Evening del 30 dicembre · Artifact study with Baldrik as judge, load tank, gauge
+- **Alien power plant** · entro l'Evening del 30 dicembre · Artifact study with Baldrik as judge, the plant in his workshop, load tank, gauge
 - **Aluminum-lithium alloy** · entro l'Evening del 30 dicembre · Paused for one turn, for the alien plant (Davide, Dec 30, 15:55)
 - **Hibiscus fiber** · entro l'Evening del 30 dicembre · Kacia spins the fiber into thread
 - **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn

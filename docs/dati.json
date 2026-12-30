@@ -19,7 +19,7 @@
     {
      "turno": "2026-12-30_18",
      "breve": "Reads Baldrik the alien signs about each artifact; Aron reports and services two machines, Kacia spins the fiber",
-     "testo": "In Zone D ask Aron which machines he serviced, then send him to the upper forge terrace to service the ball mill and the motorized trip hammer, and tell Kacia Binva to spin the combed hibiscus fiber into bast thread on the motorized spinning wheel, their first jobs. Then at Baldrik's workbench on the upper forge terrace read him aloud from your Thirty Six Sided Cube, which holds the aliens' knowledge, the signs that speak of each artifact he tries, and your opinion, then pack the Cube."
+     "testo": "In Zone D ask Aron which machines he serviced, then send him to the upper forge terrace to service the ball mill and the motorized trip hammer, and tell Kacia Binva to spin the combed fiber into bast thread on the motorized spinning wheel, their first jobs. Then before Baldrik's alien power plant on the terrace read aloud from your Thirty Six Sided Cube, which holds the aliens' knowledge, the signs that speak of each artifact they try, and your opinion, then pack the Cube."
     }
    ]
   },
@@ -29,8 +29,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Tries one Frozen Ember for Baldrik, alone and together with a Boiling Stone; Arzazi grinds the lithium",
-     "testo": "In the chemistry laboratory tell Arzazi to fetch the roasted lithium from the upper forge terrace and grind it fine as flour, his first job. Then at Baldrik's workbench, the third after Varrik, try for his power plant one single Frozen Ember, that freezes the very air around it, with tongs beside warm copper, in the wind of a bellows and in water, and last in the open copper pipe with Varrik's artifact. Tell Baldrik what you see, smell and think and put the Frozen Ember back in your pack."
+     "breve": "Studies one Frozen Ember for Baldrik, alone and together with a Boiling Stone; Arzazi grinds the lithium",
+     "testo": "In the chemistry laboratory tell Arzazi to fetch the roasted lithium from the upper forge terrace and grind it fine as flour, his first job. Then at Baldrik's workbench, before his alien power plant, study, the third after Varrik, one single Frozen Ember, that freezes the very air around it, with tongs beside Julia's warm copper bar, in water, and last in the open pipe with Varrik's artifact. Tell Baldrik all it does and how it could serve and put the Frozen Ember back in your pack."
     }
    ]
   },
@@ -51,8 +51,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Tries one Perturbing Stone, the ozone stone, beside a live wire; Fabbro forges the load's lifting screw",
-     "testo": "On the upper forge terrace tell Fabbro to forge a steel lifting screw with a hand wheel, his first job. Then at Baldrik's workbench wire a lamp for all the trials and, the fourth after Nyx, try for his alien power plant one single Perturbing Stone, that lifts your hair and smells of ozone, beside the live wire, beside a copper coil joined to a magnetized needle and in water. Tell Baldrik all you see and your engineer's opinion, then put the Perturbing Stone back in your pack."
+     "breve": "Sets up needle, lamp and warm copper for the trials, and studies one Perturbing Stone, the ozone stone",
+     "testo": "On the upper forge terrace tell Fabbro to forge a steel lifting screw with a hand wheel, his first job. Then before Baldrik's alien power plant set out for all a copper coil joined to a magnetized needle and, wired to the main switchboard, a lamp and a copper bar the current warms. The fourth, study beside each and in water one single Perturbing Stone, that lifts your hair and smells of ozone, tell Baldrik all it does and how it could serve and put the Perturbing Stone back in your pack."
     }
    ]
   },
@@ -62,8 +62,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Tries one Boiling Stone, alone and together with a Frozen Ember",
-     "testo": "At Baldrik's workbench on the upper forge terrace, the second after Durin, try for his alien power plant one single Boiling Stone, that bursts water into steam, with long tongs, dry on warm copper, then with water falling on it drop by drop. Last, behind Durin's shield, set it at one end of an open copper pipe full of water, Nyx's one Frozen Ember at the other, and watch what the two do together. Tell Baldrik your opinion and put the Boiling Stone, wrapped dry, back in your pack."
+     "breve": "Studies one Boiling Stone, alone and together with a Frozen Ember",
+     "testo": "Before Baldrik's alien power plant on the upper forge terrace study, the second after Durin, one single Boiling Stone, that bursts water into steam, with long tongs, dry on Julia's warm copper bar, then under water falling drop by drop. Last, behind Durin's shield, set it at one end of an open copper pipe full of water, Nyx's one Frozen Ember at the other, and watch what they do. Tell Baldrik all it does and how it could serve and put the Boiling Stone, wrapped dry, back in your pack."
     }
    ]
   },
@@ -106,8 +106,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Hews and fills the basalt basin for the salt water load, away from the plant",
-     "testo": "On the Central Promenade behind the blast shield, well clear of the Brak II, hew with your steel troll pick and your great troll strength a deep square basin into the solid basalt floor, longer than a troll and as deep as your waist, its walls smooth and tight, for the great salt water load tank that will test it. Haul the broken stone away on the Brak, your hovering cart, then fill the basin with water from the cistern until it stands brimful and holds, and call out how deep it is."
+     "breve": "Hauls the alien plant up to Baldrik's workshop, then hews the basin of the salt water load on the promenade",
+     "testo": "On the Central Promenade set the water tank and fan motor of Baldrik's alien power plant, shut and off, aboard the Brak II with your great troll strength and haul it up the skid way with the capstan winch to Baldrik's workbench on the upper forge terrace. Then back on the promenade behind the blast shield hew with your steel troll pick a deep square basin into the basalt floor, longer than a troll and as deep as your waist, its walls tight, for the salt water load tank."
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Leads the study of four alien artifacts for the plant and gives his verdict on each",
-     "testo": "At your workbench on the upper forge terrace, your helpers around you, lead the study of four alien artifacts for your alien power plant, one single piece at a time, first Durin's, then Varrik's, Nyx's and Julia's, on warm copper, in water and beside a live wire, and last Varrik's and Nyx's two together. Hear everyone's opinion and feel with your structural intuition what each one does. Then you alone are the judge, so give them aloud, in your own words, your verdict on every trial."
+     "breve": "The plant moves to his workshop, now its laboratory; there he leads the artifact study and gives his verdict",
+     "testo": "On the Central Promenade, the primary power source shut and off, unhook your alien power plant for Gromm to haul to your workbench on the upper forge terrace, now its laboratory. There tell all the great power it gave and how its copper bars warmed, then lead the study of the alien artifacts, first Durin's pair, then one single piece each from Varrik, Nyx and Julia, last Varrik's and Nyx's together. Hear everyone, feel with your structural intuition and give aloud your own verdict on each."
     }
    ]
   },
@@ -128,8 +128,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Tries one Repel Stone, then shields everyone during the joint trial",
-     "testo": "At Baldrik's workbench on the upper forge terrace be the first to try for his alien power plant one single Repel Stone, that held massive blast doors hovering, on a copper bar warmed at the electric arc forges, then under a heavy steel wheel you set turning on it, then in a trough of water. Tell Baldrik all you see and your opinion and put the Repel Stone back in your pack. Last, hold your shield Ironcrown's Aegis before everyone as Varrik and Nyx try their two artifacts together."
+     "breve": "Studies one pair of Repelling Twins, then shields everyone during the joint trial",
+     "testo": "Before Baldrik's alien power plant on the upper forge terrace be the first to study only one pair of your Repelling Twins, that violently refuse to come near each other. On either side of Julia's copper coil press the two together and let them part, slow then fast, again and again, watching its needle. Tell Baldrik all they do and how they could serve, put the Repelling Twins back in your pack and hold your shield Ironcrown's Aegis before everyone as Varrik and Nyx join their artifacts."
     }
    ]
   }
@@ -675,12 +675,12 @@
  "attese": [
   {
    "titolo": "Alien power plant",
-   "chi": "Baldrik's team, Central Promenade and terrace",
+   "chi": "Baldrik's team, his workshop on the upper forge terrace; load basin on the promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_18",
    "prossimo": true,
-   "corto": "Artifact study with Baldrik as judge, load tank, gauge",
-   "ora": "Artifact study with Baldrik as judge, load tank, gauge. At the 18:35 round: his verdict decides what gets mounted at the Midnight; if it changes nothing, the cooling texts stand. Julia builds the load frame. Morning of Dec 31: second measurement, no limits in the orders, Vera studies the panel; still two cells",
+   "corto": "Artifact study with Baldrik as judge, the plant in his workshop, load tank, gauge",
+   "ora": "Artifact study with Baldrik as judge, the plant in his workshop, load tank, gauge. At the 18:35 round: his verdict decides what gets mounted at the Midnight; if it changes nothing, the cooling texts stand. Julia builds the load frame. Morning of Dec 31: second measurement, no limits in the orders, Vera studies the panel; still two cells",
    "finora": ""
   },
   {

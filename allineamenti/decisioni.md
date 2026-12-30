@@ -823,3 +823,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **All'Evening del 30 lavorano tutti per la centrale**: Vera lascia la soda, Nyx il litio. La lega riprende dal turno dopo.
 - Gli artefatti si studiano insieme attorno a Baldrik: gli altri provano e dicono la loro, il verdetto è di Baldrik, a parole del narratore. Nell'ordine non si scrive che cosa decide.
 - Una sola pietra per tipo, sempre col numero.
+
+## La centrale sta in laboratorio
+
+**Davide, 30 dicembre 2026, 16:07-16:08 di Dublino**: «tutti insieme con la centrale davanti, quindi tutti aware of delle problematiche e possibili soluzioni usando gli artefatti.» · «si può spostare la centrale sul BRAC.» · «portiamola in un cazzo di laboratorio».
+
+- Dall'Evening del 30 la centrale, sul Brak II e a fonte spenta, sta nell'**officina di Baldrik sulla upper forge terrace**, che è il suo laboratorio. Studio e montaggi si fanno lì.
+- **Durin prova una coppia di Repelling Twins** (Davide, 16:05: sono in coppia, e «non sto parlando di quelle che sono nel BRAC»).
+- Il bacino del carico resta sulla Central Promenade, dietro lo scudo: lì ci sono l'acqua e lo spazio, e il vapore sta lontano da macchine e cartucce. Per la misura la centrale scende.
+- Il turno vale anche come studio degli artefatti: che cosa ha fatto ognuno si annota in [artefatti](artefatti.md).
