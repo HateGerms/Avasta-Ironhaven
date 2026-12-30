@@ -23,7 +23,7 @@ RIGHE = [
     ("b", "Baldrik", "Controlli", "rectangular control-unit module"),
     ("c", "Baldrik", "Cavi", "short Niobium conduit lengths"),
     ("d", "Baldrik", "Sensori", "intact sensor sub-panel | prova"),
-    ("volt", "Varrik", "Volt", "VOLT portable alien power plant assembly"),
+    ("bussola", "Varrik", "Sensori", "small alien compass"),
 ]
 
 
@@ -34,7 +34,7 @@ class TestComponenti(unittest.TestCase):
             radice = prepara(d, RIGHE, eventi)
             cat, ev = c.catalogo(radice), c.diario(radice)
             self.assertEqual([r["id"] for r in c.prossimi(cat, ev, "Baldrik")], ["c", "d", "a"])
-            self.assertEqual([r["id"] for r in c.prossimi(cat, ev, "Varrik")], ["volt"])
+            self.assertEqual([r["id"] for r in c.prossimi(cat, ev, "Varrik")], ["bussola"])
 
     def test_componente_passato_a_gundren_esce_dalla_rotazione(self):
         with tempfile.TemporaryDirectory() as d:
@@ -103,6 +103,12 @@ class TestComponenti(unittest.TestCase):
         proposti = {r["id"] for r in c.prossimi(cat, [], "Baldrik", n=len(cat))}
         self.assertFalse(proposti & c.MONTATI)
         self.assertIn("motore_denso", proposti)
+
+    def test_il_volt_non_si_propone_piu(self):
+        # Davide, 30 dicembre 2026, 15:23: il Volt non esiste più, ci si ferma.
+        cat = c.catalogo()
+        for chi in c.PER_SERA:
+            self.assertNotIn("volt", {r["id"] for r in c.prossimi(cat, [], chi, n=len(cat))})
 
     def test_catalogo_e_pagina_del_repo(self):
         cat = c.catalogo()

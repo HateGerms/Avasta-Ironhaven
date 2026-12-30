@@ -775,3 +775,10 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - Non si collega la cella a nessuna centrale. La domanda si rifà solo quando la centrale è al massimo.
 - Il resto della lega (allumina, criolite, litio) va avanti e si tiene in scorta.
+
+## Il Volt non si lucida più
+
+**Davide, 30 dicembre 2026, 15:23 di Dublino**: «l'ordine di Baldric che lucidava il Vault, i pezzi del Vault, […] era un ordine di routine. Quindi sai che adesso il Vault non esiste più, quindi ci si ferma.» («Vault» è il Volt, dettato a voce.)
+
+- Al Pre-dawn nessuno lucida o esamina più i pezzi del Volt, né quelli montati sulla centrale né quelli nello zaino di Baldrik. Il programma non li propone (`FERMI` in `strumenti/componenti.py`).
+- Degli altri componenti alieni nello zaino Davide non ha parlato: la loro rotazione resta.

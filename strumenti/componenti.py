@@ -24,6 +24,8 @@ BLOCCO = {"volt": "the sealed alien power cell block and the power distribution 
 # per lucidarli ne ha smontati tre. Se un pezzo torna nello zaino si toglie da qui.
 MONTATI = {"instradamento", "regolatori_motore", "rele_regolatore", "gimbal", "control_unit_intatta",
            "modulo_controllo", "pompa", "valvola", "control_ambiente", "condotti_niobio", "celle_attive", "rele_denso", "sottopannello_monitor"}
+# Pezzi fuori dalla lucidatura per decisione di Davide, 30 dicembre 2026, 15:23: il Volt non esiste più.
+FERMI = {"volt"}
 ID = re.compile(r"^[a-z0-9_]+$")
 
 
@@ -110,7 +112,7 @@ def prossimi(cat, eventi, chi, n=None):
     """Prima i componenti mai esaminati, nell'ordine del catalogo, poi quelli esaminati da più tempo."""
     n = PER_SERA[chi] if n is None else n
     st = stato(cat, eventi)
-    suoi = [(i, r) for i, r in enumerate(cat) if r["chi"] == chi and r["id"] not in MONTATI]
+    suoi = [(i, r) for i, r in enumerate(cat) if r["chi"] == chi and r["id"] not in MONTATI | FERMI]
     suoi.sort(key=lambda x: (st[x[1]["id"]][0] is not None, st[x[1]["id"]][0] or "", x[0]))
     return [r for _, r in suoi[:n]]
 
@@ -122,19 +124,20 @@ def _cella(s):
 def vista(cat, eventi):
     st = stato(cat, eventi)
     con_pezzi = [chi for chi in PER_SERA if prossimi(cat, eventi, chi)]  # chi non ha componenti non compare
-    del_volt = next((r["chi"] for r in cat if r["id"] == "volt"), None)
     righe = [
         "# Componenti alieni da lucidare ed esaminare",
         "",
         "[Attese](../attese.md) · [Procedura](../strumenti/componenti.md) · [Catalogo](componenti.csv) · [Diario](componenti.jsonl)",
         "",
         "**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, "
-        "Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik "
+        "Varrik faceva lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik "
         "capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da "
         "`python3 strumenti/componenti.py`: non modificarla a mano."
-        + (f" Il Volt è smontato dall'Evening del 29 dicembre: i pezzi rimasti sono di {del_volt}, fra i suoi componenti." if del_volt else ""),
+        " **Davide, 30 dicembre 2026, 15:23:** il Volt non esiste più, i suoi pezzi non si lucidano più.",
         "",
         "**Montati sulla centrale, mai proposti** · " + "; ".join(r["nome"] for r in cat if r["id"] in MONTATI) + ".",
+        "",
+        "**Fermi, mai proposti** · " + "; ".join(r["nome"] for r in cat if r["id"] in FERMI) + ".",
         "",
         "**Prossimo Pre-dawn** · " + " · ".join(
             f"{chi}: " + "; ".join(f"«{r['nome']}»" for r in prossimi(cat, eventi, chi)) for chi in con_pezzi),

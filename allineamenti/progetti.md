@@ -167,7 +167,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 - **Aron** · manutenzione, rapporto alla Midnight.
 - **Kacia** · totali delle scorte e carenze al Pre-dawn, a Nymeris.
-- **Baldrik** · prima di dormire, i componenti alieni proposti dal programma; il Volt è smontato dall'Evening del 29 e i suoi pezzi sono nello zaino di Baldrik ([componenti](componenti.md)).
+- **Baldrik** · prima di dormire, i componenti alieni proposti dal programma; quelli del Volt non si lucidano più ([Davide, 30 dicembre](decisioni.md#il-volt-non-si-lucida-più)) ([componenti](componenti.md)).
 - **Stazione di ricarica** · una carica ogni due giorni, con una delle celle di Baldrik staccate dalla centrale: una riga dentro il lavoro di chi è al banco, che con la scusa di ammirarla nomina i pezzi alieni che la compongono (Davide, 26 dicembre 18:49). Nell'ordine 📝 "the alien stabilizer and regulator box", senza «salvaged». Niente Ray Gun in carica; mai col big arc furnace acceso né con un'altra carica grossa. La prossima data è nelle [attese](../attese.md).
 - **Drone163** · una visita al giorno, al Pre-dawn, secondo il [piano](drone163.md).
 - **Abitanti** · coi loro [mestieri](decisioni.md#mestieri-degli-abitanti): Aron manutenzione; Kacia magazzino, viveri, conti e cuoio; Arzazi ai mattoni refrattari con Lollino; Lollino ceramica e muratura; Fabbro fucina. Si nominano negli ordini a ogni turno fino al 29 dicembre circa.

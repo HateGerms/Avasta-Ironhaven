@@ -2,9 +2,11 @@
 
 [Attese](../attese.md) · [Procedura](../strumenti/componenti.md) · [Catalogo](componenti.csv) · [Diario](componenti.jsonl)
 
-**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik fa lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano. Il Volt è smontato dall'Evening del 29 dicembre: i pezzi rimasti sono di Baldrik, fra i suoi componenti.
+**Davide, 26 dicembre 2026, 18:51.** Prima di dormire Baldrik lucida ed esamina i componenti alieni del suo Gear, Varrik faceva lo stesso col Volt. Due o tre per sera, a rotazione, col nome della scheda e senza elenchi; ciò che Baldrik capisce va nell'Alien Machine Handbook. Lo scopo è che il narratore non dimentichi i pezzi alieni. Pagina generata da `python3 strumenti/componenti.py`: non modificarla a mano. **Davide, 30 dicembre 2026, 15:23:** il Volt non esiste più, i suoi pezzi non si lucidano più.
 
 **Montati sulla centrale, mai proposti** · two active rectangular alien power-cell blocks; heavy cylindrical power-routing component packed with layered circuitry; three small cylindrical motor-regulator units; heavy stabilizer-gimbal actuator housing; unpowered cylindrical coolant pump unit; cylindrical valve-actuator assembly; intact alien control unit housing; rectangular control-unit module; layered environmental-control unit housing; dense cylindrical relay assembly; cylindrical relay-regulator unit; layered sensor-and-monitor sub-panel; short Niobium conduit lengths.
+
+**Fermi, mai proposti** · disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, toggle switch, fuse holder, terminals, and filament lamp packed in pack).
 
 **Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «intact cylindrical motor unit»; «small cylindrical actuator motor»
 
