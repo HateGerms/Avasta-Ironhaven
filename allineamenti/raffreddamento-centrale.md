@@ -1,5 +1,7 @@
 # Il raffreddamento nuovo della centrale
 
+**Superato in parte, 30 dicembre 15:42**: la centrale non si collega all'acqua della caverna ([decisione](decisioni.md#la-centrale-si-porta-in-giro-tutta-lacqua-a-bordo)). Dove qui sotto si parla di cisterna o di scarico, vale il circuito chiuso a bordo del Brak II; i testi con l'acqua di cisterna non si usano.
+
 Proposta di Claude, 30 dicembre 2026, 15:40. Davide, 15:33: «elaborare a un sistema di raffreddamento migliore». 📜 narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore. La centrale resta mobile sul Brak II e la fonte chiusa.
 
 ## In breve

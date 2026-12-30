@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Lets the pressure vessel cool, then rolls steel sheet with Durin |
 | Nymeris | Smelts the three loads of malachite into copper ingots |
 | Gromm | Hews the basalt basin for the salt water load, away from the plant |
-| Baldrik | Fresh cistern water through the plant's cooling, and a copper pocket in the tank for one Frozen Ember |
+| Baldrik | Closed cooling loop, all aboard the cart, with a copper pocket in the tank for one Frozen Ember |
 | Durin | Steel sheets for a much larger radiator |
 
 ## Com'è andato l'ultimo turno
@@ -54,7 +54,7 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro l'Evening del 30 dicembre · Water pipes on the busbars, cistern water, pocket for one Frozen Ember, steel, salt water load, solid bar gauge
+- **Alien power plant** · entro l'Evening del 30 dicembre · Water pipes on the busbars, closed loop aboard the cart, pocket for one Frozen Ember, steel, salt water load, solid bar gauge
 - **Aluminum-lithium alloy** · entro l'Evening del 30 dicembre · Lithium baked with acid, more soda, third charge cooling
 - **Hibiscus fiber** · entro l'Evening del 30 dicembre · Kacia spins the fiber into thread
 - **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn

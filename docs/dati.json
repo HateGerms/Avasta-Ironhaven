@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_18",
-     "breve": "Fresh cistern water through the plant's cooling, and a copper pocket in the tank for one Frozen Ember",
-     "testo": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank and join the tank by wide pipe and rubber hoses to the Zone D cistern, so fresh cold water always flows in, through the radiator and along Varrik's bus bars, then off into the drain, all on quick couplings. Run pump and fan until every joint is tight and dry."
+     "breve": "Closed cooling loop, all aboard the cart, with a copper pocket in the tank for one Frozen Ember",
+     "testo": "On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Solder a deep copper pocket, shut below and open above, into the middle of the great water tank, then lead its water by pump, rubber hoses and quick couplings through the radiator, along Varrik's bus bars and back into the tank, one closed loop going round and round. Run pump and fan until every joint is tight and dry."
     }
    ]
   },
@@ -679,8 +679,8 @@
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_18",
    "prossimo": true,
-   "corto": "Water pipes on the busbars, cistern water, pocket for one Frozen Ember, steel, salt water load, solid bar gauge",
-   "ora": "Water pipes on the busbars, cistern water, pocket for one Frozen Ember, steel, salt water load, solid bar gauge. At the 18:35 round: with gauge, load and cooling ready the Midnight measures above 1 megawatt, no limits in the orders, Vera reading core phase and panel number aloud; still two cells; whatever is late gets finished first",
+   "corto": "Water pipes on the busbars, closed loop aboard the cart, pocket for one Frozen Ember, steel, salt water load, solid bar gauge",
+   "ora": "Water pipes on the busbars, closed loop aboard the cart, pocket for one Frozen Ember, steel, salt water load, solid bar gauge. At the 18:35 round: with gauge, load and cooling ready the Midnight measures above 1 megawatt, no limits in the orders, Vera reading core phase and panel number aloud; still two cells; whatever is late gets finished first",
    "finora": ""
   },
   {
@@ -866,7 +866,7 @@
      "segno": "adesso",
      "turno": "2026-12-30_18",
      "corto": "A water pipe on each busbar, cable and switch jaw, on rubber hoses",
-     "testo": "Afternoon of Dec 30: Baldrik asks for heavier busbar cooling and a larger radiator. **Evening of Dec 30**: a water pipe on each busbar, cable and switch jaw, on rubber hoses; fresh water from the cistern; a copper pocket in the tank; steel sheets for the radiator. Against the busbar one Frozen Ember chills only the spot it touches: at the Midnight one single Ember goes into the pocket, in moving water"
+     "testo": "Afternoon of Dec 30: Baldrik asks for heavier busbar cooling and a larger radiator. **Evening of Dec 30**: a water pipe on each busbar, cable and switch jaw, on rubber hoses; one closed water loop, all aboard the cart; a copper pocket in the tank; steel sheets for the radiator. Against the busbar one Frozen Ember chills only the spot it touches: at the Midnight one single Ember goes into the pocket, in moving water"
     },
     {
      "nome": "Alien parts on the source",

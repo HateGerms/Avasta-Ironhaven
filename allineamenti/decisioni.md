@@ -791,3 +791,11 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Raffreddamento e carico più grandi si scrivono come cose fatte, non come rimedi a un difetto. Il fondo scala di uno strumento si nomina solo a chi lo costruisce, mai nell'ordine della misura.
 - Le precauzioni restano: scudo, comando a distanza, grande forno ad arco spento.
 - **Alla prossima misura Vera legge ad alta voce dal pannello alieno in che fase è il nucleo e che numero segna**, senza suggerirle la risposta. All'Afternoon ha detto solo «The core glyphs are shifting to high output phase»: il megawatt letto è un minimo.
+
+## La centrale si porta in giro: tutta l'acqua a bordo
+
+**Davide, 30 dicembre 2026, 15:42 di Dublino**: «questa fonte deve essere portata in giro, quindi deve essere maneggiabile, non deve essere collegata a risorse d'acqua della caverna.»
+
+- Il raffreddamento è un **circuito chiuso**, tutto a bordo del Brak II: niente cisterna, scarico o tubi fissi verso la caverna, né negli ordini né nelle proposte.
+- Ogni pezzo nuovo della centrale deve viaggiare col carro e lasciarlo maneggiabile.
+- Il carico di prova ad acqua salata può restare fermo a terra: serve a misurare e non fa parte della centrale.
