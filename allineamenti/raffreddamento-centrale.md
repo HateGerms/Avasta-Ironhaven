@@ -1,13 +1,13 @@
 # Il raffreddamento nuovo della centrale
 
-Proposta di Claude, 30 dicembre 2026, rivista alle 15:55. 📜 narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore. La fonte resta chiusa.
+Proposta di Claude, 30 dicembre 2026, rivista alle 16:00. 📜 narratore · 💡 fisica reale o ragionamento di Claude, nel gioco decide il narratore. La fonte resta chiusa.
 
 **Davide, 15:42**: «questa fonte deve essere portata in giro, quindi deve essere maneggiabile, non deve essere collegata a risorse d'acqua della caverna». Quindi tutto sta a bordo del Brak II, e l'acqua è sempre la stessa.
 
 ## In breve
 
-1. **Un giro chiuso a bordo**: vasca, pompa, radiatore, tubi lungo le sbarre e ritorno alla vasca (Evening).
-2. **Una sola Frozen Ember nella vasca**, in una tasca di rame: l'acqua porta il freddo a tutte le sbarre (Midnight).
+1. **Un giro chiuso a bordo**: vasca, pompa, radiatore, tubi lungo le sbarre e ritorno alla vasca (Midnight).
+2. **Una sola Frozen Ember nella vasca**, in una tasca di rame: l'acqua porta il freddo a tutte le sbarre (Morning, nella seconda misura).
 3. **Un radiatore grande da carro**, asciutto, con ventola: non consuma acqua (Morning e Noon, dopo lo studio).
 4. **Prima lo studio degli artefatti**: Davide, 15:49, «facciamo prima questa parte, lasciamo perdere il YBCO». Sta in [studio-artefatti-centrale.md](studio-artefatti-centrale.md).
 
@@ -48,19 +48,19 @@ La torre bagnata è tolta: evaporava acqua, circa 145 litri l'ora ogni 100 kilow
 
 ## I testi
 
-**Evening · Varrik** (493 caratteri, già sul sito). I tubi di gomma separano le due sbarre: la centrale dà 400 volt, e unirle col metallo sarebbe un corto 💡.
+**Midnight · Varrik** (493 caratteri). I tubi di gomma separano le due sbarre: la centrale dà 400 volt, e unirle col metallo sarebbe un corto 💡.
 > At the electric arc forges on the upper forge terrace forge ten of your copper ingots into copper pipes, flattened on one side, and carry them down to the Central Promenade. With the primary power source shut and off, clamp and solder one along each output bus bar and cable of the Brak II and on the jaws of your great knife switch, each fed by its own rubber hoses, so cool water runs along all the copper. Prove with Baldrik that every joint stays dry and tell him how many ingots are left.
 
-**Evening · Baldrik** (489 caratteri): il testo già sul sito, più vasca e motore della ventola a bordo.
+**Midnight · Baldrik** (489 caratteri), se il verdetto sugli artefatti non lo cambia.
 > On the Central Promenade, the primary power source shut and off, give your alien power plant on the Brak II far greater cooling, all of it riding aboard the cart. Bolt aboard the great water tank and the fan's motor, wired to the plant's own output, solder a deep copper pocket, shut below and open above, into the tank and lead its water by pump and rubber hoses through the radiator, along Varrik's bus bars and back into the tank, one closed loop. Run the pump until every joint is dry.
 
-**Midnight · Aeryth**, nella misura (482 caratteri), se la tasca è fatta
+**Morning · Aeryth**, nella misura (482 caratteri), se la tasca è fatta
 > On the Central Promenade, pump and fan running, lower one single Frozen Ember, that freezes the very air around it, with steel tongs into the copper pocket in the great water tank and feel the cold water run along every bus bar of the Brak II. Then from behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud as Julia lowers her plates, until all are down. Stop it and put the Frozen Ember back in your pack.
 
-**Morning · Durin** (489 caratteri), con le lamiere dell'Evening e il rame di Nymeris
+**Morning · Durin** (489 caratteri), con le lamiere della Midnight e il rame di Nymeris
 > On the upper forge terrace build from your thin steel sheets and Nymeris's copper ingots the great new radiator of the alien power plant, as tall as a dwarf, to ride upright on the Brak II. Stand the sheets side by side, a finger apart, solder long rows of copper pipe through them all between two copper headers and brace it in a light steel frame, open behind for a great fan. Fill it with water, prove with Drogath that every joint stays dry and tell him aloud how many sheets it holds.
 
-**Morning · Iris** (428 caratteri)
+**Midnight · Iris** (428 caratteri)
 > At your lathe on the upper forge terrace make from Durin's thin steel sheets a great fan of eight blades, as wide as a dwarf is tall, for the new radiator of the alien power plant. Twist every blade alike with your elven precision, rivet them to a turned steel hub with a bored seat for a motor shaft and balance the fan true on two level rails. Then build the round steel shroud it turns in and tell Durin aloud how wide it is.
 
 **Noon · Baldrik** (475 caratteri). Un solo pezzo alieno, il **cylindrical air-circulation motor unit** del suo zaino. Se non si accorda, la ventola la gira un motore di Julia.

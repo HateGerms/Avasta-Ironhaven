@@ -395,7 +395,7 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
                 if _g is None:
                     nota += f" | NOTA: GEAR: manca la scheda di {_n} in gear={{}}"
                     continue
-                _gl, _gia = _g.lower(), set()
+                _gl, _gia = _g.lower().replace("-", " "), set()  # la scheda scrive Thirty-Six-Sided Cube, il prompt senza trattini
                 for _f in fr:
                     if re.search(r"\bgives? you\b|\b(take|taking)( first)? from\b", _f, re.I):
                         continue          # lo riceve in questo turno: non e' ancora sulla scheda
@@ -679,6 +679,14 @@ def autotest():
     if "PASSAGGIO" in buf.getvalue() or "GEAR:" in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: il passaggio scritto bene viene segnalato\n" + buf.getvalue())
+    # 30 dic: la scheda scrive «Thirty-Six-Sided Cube» coi trattini, il prompt senza: è lo stesso oggetto
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        _controlla_testi({"Vera": "Read Baldrik the signs on your Thirty Six Sided Cube, which holds the aliens' knowledge, then pack the Cube."},
+              turno="Evening", gear={"Vera": "Thirty-Six-Sided Cube"})
+    if "GEAR:" in buf.getvalue():
+        falliti += 1
+        print("AUTOTEST FALLITO: un nome col trattino sulla scheda non viene riconosciuto\n" + buf.getvalue())
     # 16 dic, 20:33: un artefatto lasciato fisso in un impianto non deve tornare nello zaino, e la nota IMPIANTO compare
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
