@@ -753,5 +753,6 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 30 dicembre 2026, 09:40-09:41 di Dublino**: «No, ascoltami, prima si chiede a Baldric, ok, e poi misuriamo» · «E la accendiamo, no? Se è pronta.» · «non me ne frega niente delle quattro lampade, cioè deve tenere un'intera nave che costruiremo, deve tenere un'intera città, cioè stiamo parlando di una cosa grossa.»
 
 - **Obiettivo finale** (Davide, 09:45): «io voglio questa centrale, ok, aliena, che sia utilizzata alla massima potenza, cioè questo è l'obiettivo finale, poi vedi tu.» I passi li sceglie il gestore; aprire la fonte resta solo col suo sì.
+- **Pezzi alieni e artefatti si usano** dove servono (Davide, 09:45: «Se devono essere usati pezzi alieni, usiamo i pezzi alieni.» · «E anche gli artefatti.»). La massima potenza è «in potenziale» (09:45): la capacità della centrale. Restano una cella attiva e una ausiliaria.
 - La centrale si dimensiona per l'intera nave e per un'intera città, non per prove piccole.
 - Prima Baldrik dice se rende al massimo e che cosa serve (misuratore, fusibili, sbarre, raffreddamento); poi si costruisce e si misura.

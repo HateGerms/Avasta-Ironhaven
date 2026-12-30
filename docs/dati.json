@@ -73,8 +73,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Wakes the source on four lamps, no measurement, and asks Baldrik if it can feed a great ship and a whole city",
-     "testo": "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged lamps, pump and fan running, only to wake it, then stop it. Ask Baldrik, stunned, if this mighty thing in your hands can feed a whole great ship and a whole city."
+     "breve": "Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it can feed a great ship and a whole city",
+     "testo": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, so the YBCO mesh Baldrik lays runs freezing cold and carries every ampere. When Baldrik calls it ready, wake the primary power source from behind the blast shield with your masterwork remote control assembly on Varrik's four lamps, then stop it. Put the Frozen Embers back in your pack and ask him, stunned, if this mighty thing can feed a great ship and a whole city."
     }
    ]
   },
@@ -117,8 +117,8 @@
    "ordini": [
     {
      "turno": "2026-12-30_10",
-     "breve": "Says if the plant gives its utmost and what gauge, fuses, busbars and cooling a ship and a city need",
-     "testo": "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth wake it from behind the blast shield on four lamps. Feel with your structural intuition how both cores hold it. Then, awestruck, tell Aeryth aloud if it now gives its utmost and what gauge, fuses, bus bars and cooling it needs to feed a whole great ship and a whole city, naming each one and its size."
+     "breve": "Swaps the tin fuses for alien parts, lays micro-YBCO mesh on the busbars, then says if the plant gives its utmost and what is missing",
+     "testo": "On the Central Promenade, source off, raise the alien power plant on the Brak II to its utmost with your alien parts. Fit your dense cylindrical relay assembly and your power distribution control unit in place of the tin fuses, and lay micro YBCO mesh along the output bus bars, keeping one active and one auxiliary cell. Have Aeryth wake it, then tell her, awestruck, if it now gives its utmost and what gauge, cooling and parts it still needs to feed a great ship and a whole city."
     }
    ]
   },
@@ -679,8 +679,8 @@
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2026-12-30_10",
    "prossimo": true,
-   "corto": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart",
-   "ora": "Source started on four lamps only, no measurement, with two cells and the Brak II still a cart. At the 10:35 round: Baldrik's answer goes to Davide. The gauge, fuses, busbars and cooling he names for a whole ship and a whole city get built first, in the Afternoon; then the stepped measurement. Gauge: the technology thread proposes a solid copper bar in place of the ring, up to 60,000 amperes",
+   "corto": "Alien parts in place of the tin fuses, busbars with micro-YBCO mesh chilled by the Frozen Embers (back in Aeryth's pack afterwards), then source…",
+   "ora": "Alien parts in place of the tin fuses, busbars with micro-YBCO mesh chilled by the Frozen Embers (back in Aeryth's pack afterwards), then source started on four lamps only, no measurement, with two cells and the Brak II still a cart. At the 10:35 round: Baldrik's answer goes to Davide. The gauge, fuses, busbars and cooling he names for a whole ship and a whole city get built first, in the Afternoon; then the stepped measurement. Gauge: the technology thread proposes a solid copper bar in place of the ring, up to 60,000 amperes",
    "finora": ""
   },
   {
@@ -863,10 +863,10 @@
     },
     {
      "nome": "Alien parts on the source",
-     "segno": "fatto",
-     "turno": "2026-12-30_06",
-     "corto": "The three motor regulators are back in place, inner joints doubled with micro-YBCO mesh, thick output busbars bolted on",
-     "testo": "Morning of Dec 30: the three motor regulators are back in place, inner joints doubled with micro-YBCO mesh, thick output busbars bolted on. Baldrik: the limit is now the tin fuses"
+     "segno": "adesso",
+     "turno": "2026-12-30_10",
+     "corto": "Baldrik puts the relay assembly and the power distribution control unit in their place and lays micro-YBCO mesh along the output…",
+     "testo": "Morning of Dec 30 ✓: motor regulators back in place, inner joints doubled with micro-YBCO mesh, thick output busbars bolted on; the limit is now the tin fuses. **Noon of Dec 30**: Baldrik puts the relay assembly and the power distribution control unit in their place and lays micro-YBCO mesh along the output busbars, chilled by Aeryth's Frozen Embers"
     },
     {
      "nome": "Logic and regulation cores",

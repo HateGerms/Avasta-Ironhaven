@@ -20,7 +20,7 @@
    "At the big arc furnace on the upper forge terrace melt the fresh load of green malachite Gromm heaped there and pour it into copper ingots, load after load. From the first of them forge twelve heavy copper blade switches like those Julia made, for the twelve steel strips that still wait for theirs, and prove each one with a lamp. At the end tell Nymeris aloud how many switches and how many copper ingots stand ready."
   ],
   "Aeryth": [
-   "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged lamps, pump and fan running, only to wake it, then stop it. Ask Baldrik, stunned, if this mighty thing in your hands can feed a whole great ship and a whole city."
+   "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, so the YBCO mesh Baldrik lays runs freezing cold and carries every ampere. When Baldrik calls it ready, wake the primary power source from behind the blast shield with your masterwork remote control assembly on Varrik's four lamps, then stop it. Put the Frozen Embers back in your pack and ask him, stunned, if this mighty thing can feed a great ship and a whole city."
   ],
   "Drogath": [
    "With your massive high carbon steel troll pick go through the secondary tubes to the old ore workings and with your great troll strength dig all shift at the copper vein Durin marked, rich in malachite, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of copper ore you dug."
@@ -32,7 +32,7 @@
    "On the upper forge terrace load Julia's new steel trough with its twenty four strips on the Brak, your hovering cart, and bring it down to her at the blast shield on the Central Promenade. Then go through the secondary tubes to the old ore workings and haul home the two loads of black baked graphite and the copper ore Drogath digs, as many loads as you can, heaped dry beside the big arc furnace."
   ],
   "Baldrik": [
-   "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth wake it from behind the blast shield on four lamps. Feel with your structural intuition how both cores hold it. Then, awestruck, tell Aeryth aloud if it now gives its utmost and what gauge, fuses, bus bars and cooling it needs to feed a whole great ship and a whole city, naming each one and its size."
+   "On the Central Promenade, source off, raise the alien power plant on the Brak II to its utmost with your alien parts. Fit your dense cylindrical relay assembly and your power distribution control unit in place of the tin fuses, and lay micro YBCO mesh along the output bus bars, keeping one active and one auxiliary cell. Have Aeryth wake it, then tell her, awestruck, if it now gives its utmost and what gauge, cooling and parts it still needs to feed a great ship and a whole city."
   ],
   "Durin": [
    "In the chemistry laboratory, the fan of your steel hood pulling and your respirator mask on, pour the strong sulfuric acid left in the kaolin jars over your purple fluorite powder in Varrik's lead retort and warm it gently on the wired hotplate. Lead its vapor through the lead pipe into cold water in the covered lead receiver, all shift. Then close the receiver tight, full of strong hydrofluoric acid, mark it with your white chalk as deadly acid, and keep it under the hood."
@@ -112,9 +112,9 @@
   },
   "Aeryth": {
    "1": [
-    3798543973,
-    482,
-    4036367080
+    2940531128,
+    490,
+    1975118465
    ]
   },
   "Drogath": {
@@ -140,9 +140,9 @@
   },
   "Baldrik": {
    "1": [
-    4014429822,
+    853350581,
     483,
-    1069507781
+    2690035896
    ]
   },
   "Durin": {
@@ -170,7 +170,7 @@
    "Copper ingots at the big arc furnace, then the 12 switches still missing"
   ],
   "Aeryth": [
-   "Wakes the source on four lamps, no measurement, and asks Baldrik if it can feed a great ship and a whole city"
+   "Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it can feed a great ship and a whole city"
   ],
   "Drogath": [
    "Digs more malachite at the old ore workings"
@@ -182,7 +182,7 @@
    "Brings the new load bank to the promenade, then hauls home graphite and copper ore"
   ],
   "Baldrik": [
-   "Says if the plant gives its utmost and what gauge, fuses, busbars and cooling a ship and a city need"
+   "Swaps the tin fuses for alien parts, lays micro-YBCO mesh on the busbars, then says if the plant gives its utmost and what is missing"
   ],
   "Durin": [
    "More hydrofluoric acid from the ground fluorite, for the second cryolite batch"
@@ -226,9 +226,9 @@
   ],
   "Aeryth": [
    [
-    3798543973,
-    482,
-    4036367080
+    2940531128,
+    490,
+    1975118465
    ]
   ],
   "Drogath": [
@@ -254,9 +254,9 @@
   ],
   "Baldrik": [
    [
-    4014429822,
+    853350581,
     483,
-    1069507781
+    2690035896
    ]
   ],
   "Durin": [
@@ -353,6 +353,26 @@
    "perche": "Davide, 30 dicembre 09:41: la centrale deve reggere un'intera nave e un'intera città",
    "prima": {
     "Baldrik": "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth start it from behind the blast shield on four electric lamps alone. Feel with your structural intuition how both cores hold it steady. Then, awestruck, tell Aeryth aloud if it can now give its utmost, how many Great Dynamos it must equal, and if her ring ammeter is enough or you need a stronger gauge."
+   }
+  },
+  {
+   "ora": "2026-12-30T09:47+00:00",
+   "chi": [
+    "Aeryth"
+   ],
+   "perche": "Davide, 30 dicembre 09:45: centrale alla massima potenza, coi pezzi alieni e gli artefatti",
+   "prima": {
+    "Aeryth": "On the Central Promenade close Julia's great ring ammeter around one output bus bar of the Brak II and show Baldrik its marks, up to three thousand amperes. Then from behind the blast shield, once Baldrik calls it ready, start the primary power source with your masterwork remote control assembly on Varrik's four caged lamps, pump and fan running, only to wake it, then stop it. Ask Baldrik, stunned, if this mighty thing in your hands can feed a whole great ship and a whole city."
+   }
+  },
+  {
+   "ora": "2026-12-30T09:47+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 30 dicembre 09:45: centrale alla massima potenza, coi pezzi alieni e gli artefatti",
+   "prima": {
+    "Baldrik": "On the Central Promenade check that every piece of the alien power plant on the Brak II sits in its right place, one active and one auxiliary cell in, and if it is ready have Aeryth wake it from behind the blast shield on four lamps. Feel with your structural intuition how both cores hold it. Then, awestruck, tell Aeryth aloud if it now gives its utmost and what gauge, fuses, bus bars and cooling it needs to feed a whole great ship and a whole city, naming each one and its size."
    }
   }
  ]
