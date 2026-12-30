@@ -1,0 +1,182 @@
+{
+ "turno": "2026-12-30_06",
+ "destinazioni": [
+  "2026-12-30_10"
+ ],
+ "testi": {
+  "Vera": [
+   "In Zone D ask Aron to tell you aloud which machines he serviced this morning, then send him up to the upper forge terrace to service the bench shear and the horizontal boring machine, and tell Kacia Binva to clean every strand of the hibiscus fiber and hang it to dry, their first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift, boiling their lye down to strong caustic soda lye, as many jars as you can, and tell Kacia aloud how many stand full."
+  ],
+  "Nyx": [
+   "In the chemistry laboratory, wearing your custom respirator mask, tell Arzazi to grind yellow sulfur as fine as flour all shift, his first job. Then burn the ground sulfur with refined saltpeter in the lead chamber, charge after charge all shift, its smoke led out into the fumarole, and fill the empty kaolin jars of the stone acid rack with the sulfuric acid that gathers below. Trust your directional sense of smell to keep every joint tight, and tell Arzazi aloud how many jars you filled."
+  ],
+  "Iris": [
+   "On the upper forge terrace tell Lollino to coil lidded clay jars all shift and set them to dry, his first job. Then dry the new brick walls of the aluminium cell by electricity, a coil of nickel chromium wire from the wire drawing bench laid inside on fired clay supports and wired through a tin fuse to the main switchboard, the anode beam raised high above it. Feed it gently, then more, your thermocouple in the bricks, until the needle holds steady and the mortar rings hard and dry."
+  ],
+  "Julia": [
+   "Behind the blast shield on the Central Promenade join your test load to the thick output bus bars of the Brak II through Varrik's knife switch, water flowing over the strips, and when Gromm brings your new trough join its twelve proved strips beside it. Once Aeryth starts the source, close your steel strips one at a time, calling each aloud, as long as Baldrik calls the bars cool, until the source carries every strip you closed bright and steady. Open every switch when she stops it."
+  ],
+  "Varrik": [
+   "At the big arc furnace on the upper forge terrace melt the fresh load of green malachite Gromm heaped there and pour it into copper ingots, load after load. From the first of them forge twelve heavy copper blade switches like those Julia made, for the twelve steel strips that still wait for theirs, and prove each one with a lamp. At the end tell Nymeris aloud how many switches and how many copper ingots stand ready."
+  ],
+  "Aeryth": [
+   "On the Central Promenade close Julia's great ring ammeter around one thick output bus bar of the Brak II and wire your voltmeter of 600 volts across the output, pump and fan running. Then behind the blast shield start the primary power source with your masterwork remote control assembly as Baldrik leads. Read volts and amperes aloud, first with the output open, then at each strip Julia closes, until every strip is closed or the ring reads three thousand amperes, then stop it."
+  ],
+  "Drogath": [
+   "With your massive high carbon steel troll pick go through the secondary tubes to the old ore workings and with your great troll strength dig all shift at the copper vein Durin marked, rich in malachite, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of copper ore you dug."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace tell Fabbro to forge the steel frame of the second crate cart for the wheels and axles he made, his first job. Then in the electric ceramic kiln roast the lithium ore powder heaped by the ball mill in the fifteen clay jars at fierce heat until it swells white, pour it into a lidded steel tub, fill the jars with your dry white alumina and fire that load too. At the end tell Fabbro aloud how many jars of roasted lithium and of alumina you fired."
+  ],
+  "Gromm": [
+   "On the upper forge terrace load Julia's new steel trough with its twenty four strips on the Brak, your hovering cart, and bring it down to her at the blast shield on the Central Promenade. Then go through the secondary tubes to the old ore workings and haul home the two loads of black baked graphite and the copper ore Drogath digs, as many loads as you can, heaped dry beside the big arc furnace."
+  ],
+  "Baldrik": [
+   "On the Central Promenade, behind the blast shield, lead your team in the first full run of your alien power plant on the Brak II, your two cores set, one active and one auxiliary cell in place. As Aeryth starts the primary power source and Julia closes her strips one at a time, feel with your structural intuition how both cores hold it steady and call aloud that the bus bars stay cool. At the end tell Aeryth how much power it gave and how many Great Dynamos it can reach."
+  ],
+  "Durin": [
+   "In the chemistry laboratory, the fan of your steel hood pulling and your respirator mask on, pour the strong sulfuric acid left in the kaolin jars over your purple fluorite powder in Varrik's lead retort and warm it gently on the wired hotplate. Lead its vapor through the lead pipe into cold water in the covered lead receiver, all shift. Then close the receiver tight, full of strong hydrofluoric acid, mark it with your white chalk as deadly acid, and keep it under the hood."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Kacia cleans and hangs the hibiscus fiber, Aron services two machines, Vera makes more caustic soda lye"
+  ],
+  "Nyx": [
+   "More sulfuric acid from the lead chamber, with Arzazi grinding sulfur"
+  ],
+  "Iris": [
+   "Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars"
+  ],
+  "Julia": [
+   "Joins the test load to the alien power plant and closes the strips one at a time"
+  ],
+  "Varrik": [
+   "Copper ingots at the big arc furnace, then the 12 switches still missing"
+  ],
+  "Aeryth": [
+   "Starts the source from behind the shield and reads volts and amperes, stopping at 3,000 amperes"
+  ],
+  "Drogath": [
+   "Digs more malachite at the old ore workings"
+  ],
+  "Nymeris": [
+   "Roasts the second lithium load and fires the second alumina charge; Fabbro starts the second cart frame"
+  ],
+  "Gromm": [
+   "Brings the new load bank to the promenade, then hauls home graphite and copper ore"
+  ],
+  "Baldrik": [
+   "Leads the first full measurement of the power plant and tells its power"
+  ],
+  "Durin": [
+   "More hydrofluoric acid from the ground fluorite, for the second cryolite batch"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    20071621,
+    488,
+    493457360
+   ]
+  ],
+  "Nyx": [
+   [
+    1939579982,
+    493,
+    2237743143
+   ]
+  ],
+  "Iris": [
+   [
+    3167608260,
+    487,
+    2979289901
+   ]
+  ],
+  "Julia": [
+   [
+    1326663888,
+    487,
+    812500163
+   ]
+  ],
+  "Varrik": [
+   [
+    1581986767,
+    419,
+    241619422
+   ]
+  ],
+  "Aeryth": [
+   [
+    2111663695,
+    480,
+    1133524260
+   ]
+  ],
+  "Drogath": [
+   [
+    2037406471,
+    393,
+    155361008
+   ]
+  ],
+  "Nymeris": [
+   [
+    3301869716,
+    474,
+    4283353243
+   ]
+  ],
+  "Gromm": [
+   [
+    546683447,
+    398,
+    1718077514
+   ]
+  ],
+  "Baldrik": [
+   [
+    1090396909,
+    475,
+    946691384
+   ]
+  ],
+  "Durin": [
+   [
+    532726655,
+    478,
+    614989996
+   ]
+  ]
+ }
+}
