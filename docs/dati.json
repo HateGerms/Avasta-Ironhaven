@@ -2,14 +2,14 @@
  "forma": 3,
  "pagina": "d4f39cf42a80",
  "turno": {
-  "id": "2026-12-30_06",
-  "nome": "Morning"
+  "id": "2026-12-30_10",
+  "nome": "Noon"
  },
  "prossimo": {
-  "id": "2026-12-30_10",
-  "nome": "Noon",
-  "quando": "2026-12-30T10:00:00+00:00",
-  "giro": "2026-12-30T10:35:00+00:00"
+  "id": "2026-12-30_14",
+  "nome": "Afternoon",
+  "quando": "2026-12-30T14:00:00+00:00",
+  "giro": "2026-12-30T14:35:00+00:00"
  },
  "persone": [
   {
@@ -17,9 +17,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Kacia cleans and hangs the hibiscus fiber, Aron services two machines, Vera makes more caustic soda lye",
-     "testo": "In Zone D ask Aron to tell you aloud which machines he serviced this morning, then send him up to the upper forge terrace to service the bench shear and the horizontal boring machine, and tell Kacia Binva to clean every strand of the hibiscus fiber and hang it to dry, their first jobs. Then in the chemistry laboratory run the two diaphragm brine cells alone all shift, boiling their lye down to strong caustic soda lye, as many jars as you can, and tell Kacia aloud how many stand full."
+     "turno": "2026-12-30_14",
+     "breve": "Reads aloud the alien numbers on the plant's own panel during the measurement; Kacia combs the hibiscus fiber, Aron services two machines",
+     "testo": "In Zone D tell Aron to go up to the upper forge terrace and service the cooling beds and the bench shear, and tell Kacia Binva to comb the clean hibiscus fiber as it dries and to say aloud how much there is, their first jobs. Then on the Central Promenade stand by Baldrik behind the blast shield and, with the Lexicon, your complete grammar and dictionary of the alien tongue, read aloud to all every alien number his sensor and monitor panel shows as the power plant runs, step after step."
     }
    ]
   },
@@ -28,9 +28,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "More sulfuric acid from the lead chamber, with Arzazi grinding sulfur",
-     "testo": "In the chemistry laboratory, wearing your custom respirator mask, tell Arzazi to grind yellow sulfur as fine as flour all shift, his first job. Then burn the ground sulfur with refined saltpeter in the lead chamber, charge after charge all shift, its smoke led out into the fumarole, and fill the empty kaolin jars of the stone acid rack with the sulfuric acid that gathers below. Trust your directional sense of smell to keep every joint tight, and tell Arzazi aloud how many jars you filled."
+     "turno": "2026-12-30_14",
+     "breve": "Boils three jars of acid down to strong acid; Arzazi crushes rock salt, Lollino makes jars",
+     "testo": "In the chemistry laboratory tell Arzazi to crush rock salt as fine as flour, and Lollino to coil more lidded clay jars, their first jobs. Then, your custom respirator mask on, boil the sulfuric acid of your three full kaolin jars on the wired hotplate, jar after jar, down to strong heavy acid, its fumes pulled out by Durin's steel hood. Your directional sense of smell tells you when each is ready, then stopper it on the stone acid rack and tell Arzazi aloud how many jars stand full."
     }
    ]
   },
@@ -39,9 +39,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars",
-     "testo": "On the upper forge terrace tell Lollino to coil lidded clay jars all shift and set them to dry, his first job. Then dry the new brick walls of the aluminium cell by electricity, a coil of nickel chromium wire from the wire drawing bench laid inside on fired clay supports and wired through a tin fuse to the main switchboard, the anode beam raised high above it. Feed it gently, then more, your thermocouple in the bricks, until the needle holds steady and the mortar rings hard and dry."
+     "turno": "2026-12-30_14",
+     "breve": "Lays the first cryolite with alumina in the aluminum cell and lowers the anodes",
+     "testo": "Bring the pan of dry white cryolite from the chemistry laboratory up to the upper forge terrace. With your elven precision spread it mixed with fired alumina from the lidded steel tub over the graphite floor of the dry aluminium cell, thick and even, and lower the nine carbon anodes on their two screws until they hang right over it. Then prove with a lamp that the current path is whole from the great knife switch through anodes and graphite floor, and cover the cell with clean bast cloth."
     }
    ]
   },
@@ -50,9 +50,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later",
-     "testo": "On the Central Promenade set your test load behind the blast shield, joined to nothing yet, and when Gromm brings your new trough stand it beside the first. Join the copper leads and water hoses of the two troughs together, every switch open, let water flow through both until every joint stays dry, and prove each strip that has a switch with a small lamp and battery. At the end tell Baldrik aloud how many strips stand ready for the day he wants them."
+     "turno": "2026-12-30_14",
+     "breve": "Closes 36 strips one at a time on the alien power plant",
+     "testo": "On the Central Promenade, behind the blast shield, join both your test load troughs to the output bus bars of the Brak II through Varrik's knife switch, water flowing over the strips. When Varrik has bolted your last twelve copper switches on and Aeryth has woken the alien power plant, close your thirty six steel strips one at a time, calling each number aloud, until every strip is closed and the plant carries them all steady. Then open every switch and tell Baldrik how many it carried."
     }
    ]
   },
@@ -61,9 +61,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Copper ingots at the big arc furnace, then the 12 switches still missing",
-     "testo": "At the big arc furnace on the upper forge terrace melt the fresh load of green malachite Gromm heaped there and pour it into copper ingots, load after load. From the first of them forge twelve heavy copper blade switches like those Julia made, for the twelve steel strips that still wait for theirs, and prove each one with a lamp. At the end tell Nymeris aloud how many switches and how many copper ingots stand ready."
+     "turno": "2026-12-30_14",
+     "breve": "Bolts on the last 12 switches, then watches bars and cables during the measurement",
+     "testo": "Carry the twelve heavy copper blade switches you forged down to the Central Promenade and first of all bolt them on the last twelve steel strips of Julia's test load. Then behind the blast shield stand at your great knife switch on the output of the Brak II, shut it when Aeryth wakes the alien power plant and, while Julia closes her strips, watch with your dwarven eye the copper bars and cables, telling Baldrik aloud at every step how they bear it, until the last strip is closed."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it is ready now and how much power it holds",
-     "testo": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, wake the primary power source from behind the blast shield with your masterwork remote control assembly on Varrik's four lamps, then stop it and put the Frozen Embers back in your pack. Then ask Baldrik, stunned, you said it equalled several of our Great Dynamos even before, so now that the cores and pieces are in, is it ready, and how much power must it hold now?"
+     "turno": "2026-12-30_14",
+     "breve": "Wakes the plant with chilled busbars and reads volts and amperes at every step",
+     "testo": "On the Central Promenade lay your Frozen Embers of bitter cold with steel tongs along the output bus bars of the Brak II, close Julia's great ring ammeter around one bar and wire your voltmeter of 600 volts across the output. From behind the blast shield wake the alien power plant with your masterwork remote control assembly and read volts and amperes aloud at each strip Julia closes, until all are closed, then stop it. Then put the Frozen Embers back in your pack."
     }
    ]
   },
@@ -83,9 +83,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Digs more malachite at the old ore workings",
-     "testo": "With your massive high carbon steel troll pick go through the secondary tubes to the old ore workings and with your great troll strength dig all shift at the copper vein Durin marked, rich in malachite, loading Gromm's hovering cart full each time he brings it and staying clear of the weak roof Durin marked. At the end of the shift tell Gromm aloud how many full loads of copper ore you dug."
+     "turno": "2026-12-30_14",
+     "breve": "Starts the third bauxite charge in the pressure vessel",
+     "testo": "Walk home to the upper forge terrace. With your great troll strength rinse the red mud out of Durin's steel pressure digester, fill it with the ground bauxite heaped beside it, the tub of clear liquor and the four full jars of strong caustic soda lye you fetch from the chemistry laboratory, wearing the leather lye apron and mitten gauntlets, and bolt the heavy lid down on its twelve nuts. Then switch on its heater and stay by the pressure gauge until it climbs and holds steady."
     }
    ]
   },
@@ -94,9 +94,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Roasts the second lithium load and fires the second alumina charge; Fabbro starts the second cart frame",
-     "testo": "On the upper forge terrace tell Fabbro to forge the steel frame of the second crate cart for the wheels and axles he made, his first job. Then in the electric ceramic kiln roast the lithium ore powder heaped by the ball mill in the fifteen clay jars at fierce heat until it swells white, pour it into a lidded steel tub, fill the jars with your dry white alumina and fire that load too. At the end tell Fabbro aloud how many jars of roasted lithium and of alumina you fired."
+     "turno": "2026-12-30_14",
+     "breve": "Stores the second alumina and fires new clay jars; Fabbro finishes the second cart",
+     "testo": "On the upper forge terrace tell Fabbro to finish the steel frame of the second crate cart and set it on its axles and wheels, his first job. Then pour the fired white alumina from the fifteen clay jars into the lidded steel tub, and fire in the electric ceramic kiln the dry raw clay jars that wait on Lollino's rack, load after load, warming them slowly first so that none cracks. At the end tell Fabbro aloud how many new sound jars you have."
     }
    ]
   },
@@ -105,9 +105,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Brings the new load bank to the promenade, then hauls home graphite and copper ore",
-     "testo": "On the upper forge terrace load Julia's new steel trough with its twenty four strips on the Brak, your hovering cart, and bring it down to her at the blast shield on the Central Promenade. Then go through the secondary tubes to the old ore workings and haul home the two loads of black baked graphite and the copper ore Drogath digs, as many loads as you can, heaped dry beside the big arc furnace."
+     "turno": "2026-12-30_14",
+     "breve": "Hauls home 2 loads of copper ore and the last load of graphite",
+     "testo": "Go with the Brak, your hovering cart, through the secondary tubes to the old ore workings and with your great troll strength haul home the two loads of rich green copper ore Drogath heaped there and the last load of black baked graphite, load after load. Heap each dry on the upper forge terrace beside the big arc furnace, and at the end tell Fabbro aloud how many loads you brought."
     }
    ]
   },
@@ -116,9 +116,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "Swaps the tin fuses for alien parts, adds micro-YBCO mesh and an alien panel as gauge, then gives his own new estimate",
-     "testo": "On the Central Promenade, source off, fit your dense relay assembly and power distribution control unit in place of the tin fuses, lay micro YBCO mesh along the output bus bars and wire in your sensor and monitor sub panel as gauge. Then, both cores set, one active and one auxiliary cell in, have Aeryth wake your alien power plant on the Brak II. When she asks you if it is ready and how much power it holds now, give her your own honest new estimate aloud, in your own words."
+     "turno": "2026-12-30_14",
+     "breve": "Leads the first full measurement and says how much power the plant really gave",
+     "testo": "On the Central Promenade lead the great load test of your alien power plant on the Brak II from behind the blast shield, one active and one auxiliary cell in. As Aeryth wakes it and Julia closes her thirty six steel strips one at a time, watch your alien sensor and monitor panel and feel with your structural intuition how the cores answer, step after step, until every strip burns on it. Then, in your own words, tell everyone aloud how much power it really gave."
     }
    ]
   },
@@ -127,120 +127,14 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2026-12-30_10",
-     "breve": "More hydrofluoric acid from the ground fluorite, for the second cryolite batch",
-     "testo": "In the chemistry laboratory, the fan of your steel hood pulling and your respirator mask on, pour the strong sulfuric acid left in the kaolin jars over your purple fluorite powder in Varrik's lead retort and warm it gently on the wired hotplate. Lead its vapor through the lead pipe into cold water in the covered lead receiver, all shift. Then close the receiver tight, full of strong hydrofluoric acid, mark it with your white chalk as deadly acid, and keep it under the hood."
+     "turno": "2026-12-30_14",
+     "breve": "Makes the second cryolite with the new hydrofluoric acid",
+     "testo": "Carry one tray of fired white alumina and a jug of clear sodium aluminate liquor from the upper forge terrace down to the chemistry laboratory. Under your running steel hood, respirator mask and royal gauntlets on, stir them slowly in the lead lined pan into your strong hydrofluoric acid, until thick white cryolite settles out and the last bite of the acid is gone. Wash it with clean water, spread it on sheet lead to dry and tell Nyx aloud how many pans of cryolite you made."
     }
    ]
   }
  ],
  "turni": [
-  {
-   "id": "2026-12-29_14",
-   "nome": "Afternoon",
-   "arriva": false,
-   "esiti": [
-    {
-     "chi": "Vera",
-     "segno": "ok",
-     "chiesto": "Kacia at the gate and on the hibiscus, marks on the source",
-     "richiesta": "Kacia lets Calla in and helps Nyx; Vera, with the Cube and the Lexicon, reads Baldrik the marks on the source and its parts before the start.",
-     "numeri": "",
-     "racconto": "With the Cube and the Lexicon she reads aloud to Baldrik the marks on the source, the regulators and the housings: coolant return, regulation limits, missing cores. Cube and Lexicon back in the pack",
-     "nota": ""
-    },
-    {
-     "chi": "Nyx",
-     "segno": "ok",
-     "chiesto": "Hibiscus, otherwise the hides",
-     "richiesta": "Checks if the hibiscus fiber comes off and cleans it all; otherwise works the tannin into the hides.",
-     "numeri": "14 bundles, 8 hides",
-     "racconto": "The fiber would still tear: the bundles go back to soak under the stones. Then works the fresh tannin into the hides by hand for the rest of the turn",
-     "nota": ""
-    },
-    {
-     "chi": "Iris",
-     "segno": "ok",
-     "chiesto": "Lollino and Arzazi, anode frame",
-     "richiesta": "Lollino and Arzazi on jars and bricks; Iris builds the frame that holds the anodes above the aluminum cell.",
-     "numeri": "16 jars",
-     "racconto": "Lollino finishes firing the jars and leaves the kiln shut to cool, then presses bricks with Arzazi. Frame with two lifting screws finished, first copper clamps cut",
-     "nota": ""
-    },
-    {
-     "chi": "Julia",
-     "segno": "ok",
-     "chiesto": "Load ready but disconnected, four lamps",
-     "richiesta": "Prepares the step load without connecting it to the source and fits only four lamps; then asks Baldrik which parts, in his pack or in the VOLT, act as cores.",
-     "numeri": "4 lamps",
-     "racconto": "Switches behind the shield, cables up to the knife switch, everything open. Takes the four lamps from Varrik and connects them alone to the source. Asks Baldrik for the parts for the cores",
-     "nota": ""
-    },
-    {
-     "chi": "Varrik",
-     "segno": "ok",
-     "chiesto": "Fabbro on the crates, insulated busbars",
-     "richiesta": "Fabbro on the steel crates for Kacia; Varrik forges the insulated copper busbars and the fuse block for the power plant.",
-     "numeri": "10 ingots used",
-     "racconto": "Helps Durin bring the retort down. Forges the copper busbars, wraps them in mica and insulators, makes clamps and fuse block; everything tested on the main panel",
-     "nota": ""
-    },
-    {
-     "chi": "Aeryth",
-     "segno": "ok",
-     "chiesto": "600 volt voltmeter, interlocks, start",
-     "richiesta": "Widens the voltmeter to 600 volts and tests the safety interlocks again; asks Baldrik how the power plant works and how powerful it is, then starts the source on four lamps only.",
-     "numeri": "up to 600 volts",
-     "racconto": "Voltmeter widened. Every safety interlock opens the circuit. Asks Baldrik how the power plant is doing, then starts the source on four lamps and turns it off",
-     "nota": ""
-    },
-    {
-     "chi": "Drogath",
-     "segno": "ok",
-     "chiesto": "Lid, lithium to the mill",
-     "richiesta": "Back on the terrace, opens the pressure vessel with Nymeris, then grinds the lithium ore.",
-     "numeri": "a \"massive\" heap of powder",
-     "racconto": "Opens the pressure vessel, cleans the mill and grinds the lithium for hours. Helps Gromm load and unload, then goes back down for more",
-     "nota": ""
-    },
-    {
-     "chi": "Nymeris",
-     "segno": "ok",
-     "chiesto": "Filter, let the alumina settle",
-     "richiesta": "If the pressure vessel is cold she opens it, filters and lets the alumina settle; otherwise smelts more malachite.",
-     "numeri": "1 charge",
-     "racconto": "Vessel cold, pressure at zero. Filters, washes the red mud, stirs the clear liquid while it cools: the white alumina powder settles",
-     "nota": ""
-    },
-    {
-     "chi": "Gromm",
-     "segno": "ok",
-     "chiesto": "Aron on the bricks, lithium to the terrace",
-     "richiesta": "Leaves Aron on the bricks at the furnace, then brings the lithium dug by Drogath to the terrace.",
-     "numeri": "1 load",
-     "racconto": "Leaves Aron at the Great Magma Furnace. From the secondary tubes brings up the Brak full of lithium. Tired from the hauling, he is going back down",
-     "nota": ""
-    },
-    {
-     "chi": "Baldrik",
-     "segno": "ok",
-     "chiesto": "Joints, two cells, palm, estimate, start",
-     "richiesta": "Insulates the joints, leaves one active cell and one auxiliary, lays his bare palm, which already woke an alien engine; explains to Aeryth how the power plant works and how much it can give, then leads the start on four lamps.",
-     "numeri": "2 cells mounted",
-     "racconto": "Joints wrapped in mica. Leaves one active cell and one auxiliary, the others in the pack. Palm on the source and on the routing: nothing. Gives the estimate, leads the start, names the parts",
-     "nota": ""
-    },
-    {
-     "chi": "Durin",
-     "segno": "ok",
-     "chiesto": "Hood for the cryolite",
-     "richiesta": "Takes the lead vessel and the fluorite to the laboratory and builds the hood with the fan for the cryolite.",
-     "numeri": "",
-     "racconto": "Lead retort above the plate. Steel hood lined with lead, fan driven by the thirteenth motor, exhaust into the fumarole: it draws strongly",
-     "nota": ""
-    }
-   ]
-  },
   {
    "id": "2026-12-29_18",
    "nome": "Evening",
@@ -668,6 +562,112 @@
   {
    "id": "2026-12-30_10",
    "nome": "Noon",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "chiesto": "Aron's report, caustic soda",
+     "richiesta": "Kacia cleans and hangs the hibiscus fiber, Aron services two machines, Vera makes more caustic soda lye",
+     "numeri": "4 jars in all",
+     "racconto": "Aron names the machines he serviced. Two new jars of strong soda; Kacia cleans the hibiscus fiber",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "chiesto": "Sulfuric acid",
+     "richiesta": "More sulfuric acid from the lead chamber, with Arzazi grinding sulfur",
+     "numeri": "3 jars",
+     "racconto": "Seals the hairline cracks of the lead chamber, then fills three jars of thin acid while Arzazi grinds the sulfur",
+     "nota": ""
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "chiesto": "Dry the aluminum cell",
+     "richiesta": "Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars",
+     "numeri": "",
+     "racconto": "Heated from inside with an electric coil: the needle holds steady and the mortar rings hard and dry all around",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "chiesto": "Two test loads side by side",
+     "richiesta": "Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later",
+     "numeri": "24 of 36 ready",
+     "racconto": "Joined in parallel behind the shield, no leaks, every strip with a switch proved. The other 12 strips wait for their switches",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "chiesto": "Copper and switches",
+     "richiesta": "Copper ingots at the big arc furnace, then the 12 switches still missing",
+     "numeri": "32 ingots cast, 22 left",
+     "racconto": "Melts the malachite, forges the 12 missing switches and proves each with a lamp",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "chiesto": "Wake the plant, the question",
+     "richiesta": "Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it is ready now and how much power it holds",
+     "numeri": "7 embers",
+     "racconto": "Frozen Embers on the busbars, white frost; the plant starts clean, lamps steady, no leaks. Embers back in the pack",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "chiesto": "Copper vein",
+     "richiesta": "Digs more malachite at the old ore workings",
+     "numeri": "3 loads",
+     "racconto": "Breaks out three loads of rich ore, two stay heaped at the workings",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "chiesto": "Lithium and alumina in the kiln",
+     "richiesta": "Roasts the second lithium load and fires the second alumina charge; Fabbro starts the second cart frame",
+     "numeri": "15 jars and 15 jars",
+     "racconto": "Both loads fired. Fabbro works on the frame of the second cart",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "chiesto": "Trough, graphite, copper ore",
+     "richiesta": "Brings the new load bank to the promenade, then hauls home graphite and copper ore",
+     "numeri": "2 loads",
+     "racconto": "Brings the trough to Julia, then one load of graphite and one of copper ore up to the terrace",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "chiesto": "Alien parts, new estimate",
+     "richiesta": "Swaps the tin fuses for alien parts, adds micro-YBCO mesh and an alien panel as gauge, then gives his own new estimate",
+     "numeri": "two or more megawatts",
+     "racconto": "Takes out the tin fuses, fits the relay assembly and the power distribution control unit, micro-YBCO mesh on the busbars, alien panel as gauge: it lights up with numbers",
+     "nota": ""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "chiesto": "Hydrofluoric acid",
+     "richiesta": "More hydrofluoric acid from the ground fluorite, for the second cryolite batch",
+     "numeri": "1 receiver",
+     "racconto": "Distilled under the hood, sealed and marked as deadly acid",
+     "nota": ""
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30_14",
+   "nome": "Afternoon",
    "arriva": true,
    "esiti": []
   }
@@ -675,42 +675,42 @@
  "attese": [
   {
    "titolo": "Alien power plant",
-   "chi": "Baldrik, Aeryth and Julia, Central Promenade",
+   "chi": "Baldrik, Aeryth, Julia, Varrik and Vera, Central Promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
-   "turno": "2026-12-30_10",
+   "turno": "2026-12-30_14",
    "prossimo": true,
-   "corto": "Alien parts in place of the tin fuses, busbars chilled by the Frozen Embers, source woken on four lamps, no measurement, two cells",
-   "ora": "Alien parts in place of the tin fuses, busbars chilled by the Frozen Embers, source woken on four lamps, no measurement, two cells. At the 10:35 round: Baldrik's new estimate goes to Davide. If he calls it ready, the stepped measurement comes next, with the alien panel as gauge or a solid copper bar gauge up to 60,000 amperes; if he names a limit himself, that one gets solved first",
+   "corto": "First full measurement, 36 strips one at a time, busbars chilled, with two cells",
+   "ora": "First full measurement, 36 strips one at a time, busbars chilled, with two cells. At the 14:35 round: volts, amperes and power go to Davide. If the plant carries every strip with ease, the number is a minimum and the next step is a real machine; if the ring stops at 3,000 amperes, the alien panel gives the number, or the solid copper bar gauge",
    "finora": ""
   },
   {
    "titolo": "Aluminum-lithium alloy",
    "chi": "Nymeris, Drogath, Durin, Julia, Iris, Nyx",
    "origine": "Davide, Dec 28, 03:29: make it from scratch",
-   "turno": "2026-12-30_10",
+   "turno": "2026-12-30_14",
    "prossimo": true,
-   "corto": "Walls dried, second alumina and lithium fired, acid for the second cryolite, more soda",
-   "ora": "Walls dried, second alumina and lithium fired, acid for the second cryolite, more soda. At the 10:35 round: if the walls are dry, the cell gets the cryolite, and its current gets decided with the measured power in hand",
+   "corto": "First cryolite and alumina in the cell, second cryolite, third charge of bauxite, strong acid",
+   "ora": "First cryolite and alumina in the cell, second cryolite, third charge of bauxite, strong acid. At the 14:35 round: if the cell is loaded, its current gets decided with the measured power in hand; the strong acid and Arzazi's salt make the hydrochloric acid for the lithium",
    "finora": ""
   },
   {
    "titolo": "Hibiscus fiber",
    "chi": "Kacia, Zone D",
    "origine": "Davide, Dec 28, 00:22",
-   "turno": "2026-12-30_10",
+   "turno": "2026-12-30_14",
    "prossimo": true,
-   "corto": "Kacia cleans the fiber and hangs it",
-   "ora": "Kacia cleans the fiber and hangs it. At the 10:35 round: if it is clean, once dry it goes to the motorized spinning wheel; if it still clings, the bundles go back in the water for two days",
+   "corto": "Kacia combs the fiber as it dries and says how much there is",
+   "ora": "Kacia combs the fiber as it dries and says how much there is. At the 14:35 round: the number goes in the stock and the dry fiber goes to the motorized spinning wheel",
    "finora": ""
   },
   {
    "titolo": "Recharging station",
    "chi": "Whoever is at the bench, with one of Baldrik's cells",
    "origine": "Davide, Dec 26, 18:49",
-   "turno": "2026-12-30_14",
+   "turno": "2026-12-30_18",
    "prossimo": false,
-   "corto": "In the Morning the big arc furnace melts copper, and the Noon may have the measurement",
-   "ora": "In the Morning the big arc furnace melts copper, and the Noon may have the measurement. One line inside the job of whoever is at the bench, with the big arc furnace cold, in the words of the fixed jobs. After each charge the deadline moves by two days",
+   "corto": "In the Afternoon he leads the measurement",
+   "ora": "In the Afternoon he leads the measurement. One line inside the job of whoever is at the bench, with the big arc furnace cold, in the words of the fixed jobs. After each charge the deadline moves by two days",
    "finora": ""
   },
   {
@@ -856,17 +856,17 @@
     },
     {
      "nome": "Measured power",
-     "segno": "manca",
-     "turno": "2026-12-30_10",
-     "corto": "The source runs on four lamps only, and Baldrik gives his own new estimate",
-     "testo": "First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik gives his own new estimate; an alien sensor panel goes in as its gauge. His estimate so far, \"multiple 500-kW Great Dynamos once properly regulated\""
+     "segno": "adesso",
+     "turno": "2026-12-30_14",
+     "corto": "First full measurement",
+     "testo": "Noon of Dec 30 ✓: Baldrik's new estimate, \"likely on the order of two or more megawatts\", and the plant is \"seated and ready for real load testing\". **Afternoon of Dec 30**: first full measurement. Julia closes all the strips one at a time, Aeryth reads volts and amperes, Vera reads the numbers on the alien panel, Baldrik says how much power it gave"
     },
     {
      "nome": "Alien parts on the source",
-     "segno": "adesso",
+     "segno": "fatto",
      "turno": "2026-12-30_10",
-     "corto": "Baldrik puts the relay assembly and the power distribution control unit in their place and lays micro-YBCO mesh along the output…",
-     "testo": "Morning of Dec 30 ✓: motor regulators back in place, inner joints doubled with micro-YBCO mesh, thick output busbars bolted on; the limit is now the tin fuses. **Noon of Dec 30**: Baldrik puts the relay assembly and the power distribution control unit in their place and lays micro-YBCO mesh along the output busbars, chilled by Aeryth's Frozen Embers"
+     "corto": "Relay assembly and power distribution control unit in place of the tin fuses, micro-YBCO mesh along the output busbars, alien…",
+     "testo": "Noon of Dec 30: relay assembly and power distribution control unit in place of the tin fuses, micro-YBCO mesh along the output busbars, alien sensor panel as gauge, lit with numbers. Chilled by the Frozen Embers the plant ran clean, with no leaks"
     },
     {
      "nome": "Logic and regulation cores",
@@ -878,9 +878,9 @@
     {
      "nome": "Use of the source",
      "segno": "manca",
-     "turno": "2026-12-30_10",
-     "corto": "In the Noon of Dec 30 Aeryth asks Baldrik if the plant, with its cores in, is all set for it",
-     "testo": "It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). In the Noon of Dec 30 Aeryth asks Baldrik if the plant, with its cores in, is all set for it. The source stays shut: opening it only with his yes"
+     "turno": "",
+     "corto": "It must be big enough for the whole ship we will build and a whole city (Davide, Dec 30, 09:41)",
+     "testo": "It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). After the measurement comes the first real machine. Proposal: the aluminum cell, which needs a huge current and has no source yet. The source stays shut: opening it only with his yes"
     }
    ]
   },
@@ -893,16 +893,16 @@
     {
      "nome": "Caustic soda cell",
      "segno": "adesso",
-     "turno": "2026-12-30_10",
-     "corto": "Vera runs both cells, for a third charge of bauxite",
-     "testo": "**Noon of Dec 30**: Vera runs both cells, for a third charge of bauxite"
+     "turno": "2026-12-30_14",
+     "corto": "Idle in the Afternoon of Dec 30, because Vera reads the alien panel",
+     "testo": "Noon of Dec 30 ✓: Vera made more strong soda, enough for a third charge together with the liquor left over. Idle in the Afternoon of Dec 30, because Vera reads the alien panel"
     },
     {
      "nome": "Pressure vessel, from bauxite to alumina",
      "segno": "adesso",
-     "turno": "2026-12-30_10",
-     "corto": "Nymeris fires the dry alumina",
-     "testo": "Morning of Dec 30 ✓: second charge filtered, alumina drying on trays, bauxite ground for a third. **Noon of Dec 30**: Nymeris fires the dry alumina"
+     "turno": "2026-12-30_14",
+     "corto": "Drogath starts the third charge",
+     "testo": "Noon of Dec 30 ✓: second alumina fired white. **Afternoon of Dec 30**: Drogath starts the third charge"
     },
     {
      "nome": "Pressure gauge of the vessel",
@@ -942,9 +942,9 @@
     {
      "nome": "Closed lead vessel, for the cryolite",
      "segno": "adesso",
-     "turno": "2026-12-30_10",
-     "corto": "Durin turns it into hydrofluoric acid for the second cryolite",
-     "testo": "Morning of Dec 30 ✓: fluorite dug and ground. **Noon of Dec 30**: Durin turns it into hydrofluoric acid for the second cryolite"
+     "turno": "2026-12-30_14",
+     "corto": "Durin makes the second cryolite",
+     "testo": "Noon of Dec 30 ✓: hydrofluoric acid distilled and sealed. **Afternoon of Dec 30**: Durin makes the second cryolite"
     },
     {
      "nome": "Filter and tubs for the alumina",
@@ -956,16 +956,16 @@
     {
      "nome": "Big aluminum cell",
      "segno": "adesso",
-     "turno": "2026-12-30_10",
-     "corto": "Iris dries them with an electric coil",
-     "testo": "Morning of Dec 30 ✓: brick walls complete, all lined. **Noon of Dec 30**: Iris dries them with an electric coil. Then the cryolite, and where it gets the current from"
+     "turno": "2026-12-30_14",
+     "corto": "Iris lays the first cryolite with alumina and lowers the anodes",
+     "testo": "Noon of Dec 30 ✓: walls dried, the mortar rings hard. **Afternoon of Dec 30**: Iris lays the first cryolite with alumina and lowers the anodes. Then the current: the alien plant could give it, after the measurement"
     },
     {
      "nome": "Lithium ore",
      "segno": "adesso",
-     "turno": "2026-12-30_10",
-     "corto": "Nymeris roasts another load",
-     "testo": "Morning of Dec 30 ✓: first pure white lithium salt, a carbonate. **Noon of Dec 30**: Nymeris roasts another load. The small cell needs it as a chloride: that is the next step"
+     "turno": "2026-12-30_14",
+     "corto": "Nyx boils strong acid, for the baking and for the hydrochloric acid that turns the lithium salt into chloride",
+     "testo": "Noon of Dec 30 ✓: another load roasted white. **Afternoon of Dec 30**: Nyx boils strong acid, for the baking and for the hydrochloric acid that turns the lithium salt into chloride"
     },
     {
      "nome": "Small lithium cell",
@@ -1213,9 +1213,9 @@
     {
      "nome": "Second cart, made to fit the crates",
      "segno": "adesso",
-     "turno": "2026-12-30_10",
-     "corto": "He forges the frame",
-     "testo": "Morning of Dec 30 ✓: Fabbro started the wheels and axles. **Noon of Dec 30**: he forges the frame"
+     "turno": "2026-12-30_14",
+     "corto": "He finishes it",
+     "testo": "Noon of Dec 30 ✓: wheels and axles made, Fabbro works on the frame. **Afternoon of Dec 30**: he finishes it"
     }
    ]
   },
@@ -1329,17 +1329,25 @@
      },
      {
       "voce": "Raw copper",
-      "quanto": "1 load",
-      "dettagli": "Green malachite next to the big arc furnace, just hauled up: the last pile left at the old workings. The heap from before went into the thick busbars",
-      "fonte": "Gromm and Varrik, Morning of Dec 30",
+      "quanto": "3 loads",
+      "dettagli": "Rich malachite: 1 next to the big arc furnace, 2 heaped at the old workings",
+      "fonte": "Drogath to Gromm, Noon of Dec 30",
       "per": "Thick busbars, brass",
+      "nuova": true
+     },
+     {
+      "voce": "Copper ingots",
+      "quanto": "22",
+      "dettagli": "32 cast, 10 went into the last switches of the test load",
+      "fonte": "Varrik to Nymeris, Noon of Dec 30",
+      "per": "Cell busbars, wire, brass",
       "nuova": true
      },
      {
       "voce": "Graphite",
       "quanto": "3 loads",
-      "dettagli": "1 on the terrace, 2 still at the old workings",
-      "fonte": "Gromm, Morning of Dec 30",
+      "dettagli": "2 on the terrace, 1 still at the old workings",
+      "fonte": "Gromm, Noon of Dec 30",
       "per": "Aluminum and lithium cells",
       "nuova": true
      },
@@ -1357,13 +1365,13 @@
       "dettagli": "Fine powder next to the pressure vessel, ready for a third charge",
       "fonte": "Drogath, Morning of Dec 30",
       "per": "Alumina",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Lithium ore",
-      "quanto": "half a jar of salt",
-      "dettagli": "Pure white lithium carbonate, sealed and labeled at the laboratory; more ore ground into powder next to the mill, still to roast; the rest at the vein",
-      "fonte": "Vera to Kacia, Morning of Dec 30",
+      "quanto": "15 jars roasted",
+      "dettagli": "In a lidded steel tub on the terrace, plus half a jar of pure white lithium salt at the laboratory; the rest at the vein",
+      "fonte": "Nymeris to Fabbro, Noon of Dec 30",
       "per": "Lithium cell",
       "nuova": true
      },
@@ -1382,11 +1390,11 @@
     "voci": [
      {
       "voce": "Strong sulfuric acid",
-      "quanto": "about 2.5 jars",
-      "dettagli": "Kacia counted 5.5 jars; in the same turn Nyx used most of his 3 for the lithium",
-      "fonte": "Kacia to Nymeris and Nyx, Pre-dawn of Dec 30",
+      "quanto": "3 thin jars",
+      "dettagli": "Thin acid just drawn from the lead chamber, to boil down; the strong acid left went into Durin's retort",
+      "fonte": "Nyx to Arzazi, Noon of Dec 30",
       "per": "Lithium, cryolite",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Nitric acid",
@@ -1395,6 +1403,14 @@
       "fonte": "Kacia to Nymeris, Pre-dawn of Dec 29",
       "per": "Probably Gundren's; we can use it (Davide, Dec 29)",
       "nuova": false
+     },
+     {
+      "voce": "Hydrofluoric acid",
+      "quanto": "1 receiver",
+      "dettagli": "Sealed lead receiver marked as deadly acid, under the hood at the laboratory",
+      "fonte": "Durin, Noon of Dec 30",
+      "per": "Cryolite",
+      "nuova": true
      },
      {
       "voce": "Cryolite",
@@ -1406,17 +1422,17 @@
      },
      {
       "voce": "Strong caustic soda",
-      "quanto": "2 jars, 5 in process",
-      "dettagli": "2 full jars at the laboratory; the other 5 are in the second charge of the pressure vessel",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
+      "quanto": "4 jars",
+      "dettagli": "Full lidded jars at the laboratory, for the third charge of the pressure vessel",
+      "fonte": "Vera to Kacia, Noon of Dec 30",
       "per": "Alumina from bauxite",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Alumina",
-      "quanto": "30 jars",
-      "dettagli": "Fired white, in a lidded steel tub on the terrace; the second charge is washed and drying on trays, still to fire",
-      "fonte": "Nymeris, Morning of Dec 30",
+      "quanto": "45 jars",
+      "dettagli": "30 in a lidded steel tub on the terrace, 15 just fired",
+      "fonte": "Nymeris to Fabbro, Noon of Dec 30",
       "per": "Aluminum cell",
       "nuova": true
      },
@@ -1585,8 +1601,8 @@
      {
       "voce": "Hibiscus bundles",
       "quanto": "14 in process",
-      "dettagli": "Kacia is rinsing the wet fibers on the lines; how much fiber comes off is not told yet",
-      "fonte": "Vera, Morning of Dec 30",
+      "dettagli": "Kacia cleans every strand and hangs it to dry; how much fiber comes off is not told yet",
+      "fonte": "Vera, Noon of Dec 30",
       "per": "Bast fiber, thread, cloth",
       "nuova": true
      },
@@ -1704,10 +1720,10 @@
      {
       "voce": "Alien power plant",
       "quanto": "1, on the Brak II",
-      "dettagli": "Complete: 1 active cell and 1 auxiliary cell, 2 cores, insulated busbars, fuse block and fan. The cores are the stabilizer control unit, inside the stabilizer gimbal housing, and the rectangular control-unit module, inside the control unit housing. Julia's step load, 12 strips, is disconnected; the big tank is still to finish",
-      "fonte": "Baldrik, Varrik and Aeryth, Evening of Dec 29",
+      "dettagli": "1 active cell and 1 auxiliary cell, 2 cores, thick busbars with micro-YBCO mesh, relay assembly and power distribution control unit in place of the tin fuses, alien sensor panel as gauge, pump, tank and fan. Next to it behind the shield Julia's two test loads, 36 strips",
+      "fonte": "Baldrik, Aeryth and Julia, Noon of Dec 30",
       "per": "Measuring the power",
-      "nuova": false
+      "nuova": true
      }
     ],
     "catalogo": [
@@ -1990,7 +2006,7 @@
       "nome": "Old VOLT",
       "pezzi": [
        {
-        "nome": "Disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, power-distribution control unit, toggle switch, fuse holder, terminals, and filament lamp packed in pack)",
+        "nome": "Disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, toggle switch, fuse holder, terminals, and filament lamp packed in pack)",
         "chi": "",
         "visto": "Pre-dawn of Dec 28"
        }
@@ -2001,27 +2017,11 @@
   ],
   "finite": [
    {
-    "voce": "Copper ingots",
-    "quanto": "0",
-    "dettagli": "The last ones went into the busbars of the aluminum cell",
-    "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
-    "per": "Cell busbars, wire, brass",
-    "nuova": false
-   },
-   {
     "voce": "Lead ingots",
     "quanto": "0",
     "dettagli": "All 10 went into the cryolite vessel",
     "fonte": "Varrik, Noon of Dec 29",
     "per": "More vessels, if needed",
-    "nuova": false
-   },
-   {
-    "voce": "Hydrofluoric acid",
-    "quanto": "0",
-    "dettagli": "All used in the first cryolite",
-    "fonte": "Durin, Midnight of Dec 29",
-    "per": "Cryolite",
     "nuova": false
    },
    {
@@ -2046,7 +2046,7 @@
     "dettagli": "178 laid in the cell, walls complete",
     "fonte": "Iris, Morning of Dec 30",
     "per": "Aluminum cell, which needs 152 (Durin)",
-    "nuova": true
+    "nuova": false
    }
   ],
   "carenze": {
@@ -2121,6 +2121,11 @@
       "lavoro": "Copper from malachite, Nymeris at the big arc furnace",
       "resa": "28 ingots in one turn",
       "fonte": "Noon of Dec 29"
+     },
+     {
+      "lavoro": "Copper from malachite, Varrik at the big arc furnace",
+      "resa": "32 ingots and 12 switches forged in one turn, from 1 load",
+      "fonte": "Noon of Dec 30"
      },
      {
       "lavoro": "Lithium in the electric kiln, Julia",
@@ -2226,6 +2231,16 @@
       "lavoro": "Alumina, Nymeris in the electric kiln",
       "resa": "30 jars fired in one turn, in two loads",
       "fonte": "Midnight of Dec 29"
+     },
+     {
+      "lavoro": "Strong caustic soda, Vera alone with two cells",
+      "resa": "2 jars in one turn",
+      "fonte": "Noon of Dec 30"
+     },
+     {
+      "lavoro": "Thin sulfuric acid, Nyx with Arzazi at the lead chamber",
+      "resa": "3 jars in one turn",
+      "fonte": "Noon of Dec 30"
      }
     ]
    },
@@ -2447,7 +2462,7 @@
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Dec 30",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
@@ -2502,8 +2517,8 @@
     "nome": "Geared capstan winch 8 to 1",
     "gruppo": "Workshop",
     "stato": "viva",
-    "dettaglio": "2 days left",
-    "vista": "Midnight of Dec 27",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
@@ -2526,8 +2541,8 @@
     "nome": "Horizontal boring machine",
     "gruppo": "Workshop",
     "stato": "viva",
-    "dettaglio": "3 days left",
-    "vista": "Noon of Dec 28",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
@@ -2543,7 +2558,7 @@
     "gruppo": "Workshop",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Dec 30",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
@@ -2582,16 +2597,16 @@
     "nome": "Deep hole barrel boring rig",
     "gruppo": "Workshop",
     "stato": "viva",
-    "dettaglio": "3 days left",
-    "vista": "Evening of Dec 28",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
     "nome": "Lathe bed boring machine",
     "gruppo": "Workshop",
     "stato": "viva",
-    "dettaglio": "2 days left",
-    "vista": "Midnight of Dec 27",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
@@ -2615,7 +2630,7 @@
     "gruppo": "Mill & Kilns",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Dec 30",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {
@@ -2639,7 +2654,7 @@
     "gruppo": "Mill & Kilns",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Dec 30",
+    "vista": "Noon of Dec 30",
     "ratiba": ""
    },
    {

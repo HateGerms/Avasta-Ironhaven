@@ -23,7 +23,7 @@ BLOCCO = {"volt": "the sealed alien power cell block and the power distribution 
 # Pezzi montati sulla centrale aliena del Brak II: non si propongono, perché al Pre-dawn del 30 dicembre Baldrik
 # per lucidarli ne ha smontati tre. Se un pezzo torna nello zaino si toglie da qui.
 MONTATI = {"instradamento", "regolatori_motore", "rele_regolatore", "gimbal", "control_unit_intatta",
-           "modulo_controllo", "pompa", "valvola", "control_ambiente", "condotti_niobio", "celle_attive"}
+           "modulo_controllo", "pompa", "valvola", "control_ambiente", "condotti_niobio", "celle_attive", "rele_denso", "sottopannello_monitor"}
 ID = re.compile(r"^[a-z0-9_]+$")
 
 

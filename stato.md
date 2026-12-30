@@ -2,47 +2,45 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-30_06 · Morning del 30 dicembre 2026 · Atlas · 9 riusciti su 11, 2 in parte ([registro](registri/2026-12-30_06.md))
+**Ultimo turno verificato** · 2026-12-30_10 · Noon del 30 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-30_10.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Noon del 30 dicembre alle 10:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-30_06.json)).
+**Prossimi turni** · Afternoon del 30 dicembre alle 14:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-30_10.json)).
 
 ## Ordini che girano
 
-| Chi | Noon del 30 dicembre |
+| Chi | Afternoon del 30 dicembre |
 |---|---|
-| Vera | Kacia cleans and hangs the hibiscus fiber, Aron services two machines, Vera makes more caustic soda lye |
-| Nyx | More sulfuric acid from the lead chamber, with Arzazi grinding sulfur |
-| Iris | Dries the aluminum cell walls with an electric coil, reading the thermocouple; Lollino makes clay jars |
-| Julia | Sets up the two test loads behind the shield, joined to nothing, ready for the measurement later |
-| Varrik | Copper ingots at the big arc furnace, then the 12 switches still missing |
-| Aeryth | Chills the output busbars with the Frozen Embers, wakes the source and asks Baldrik if it is ready now and how much power it holds |
-| Drogath | Digs more malachite at the old ore workings |
-| Nymeris | Roasts the second lithium load and fires the second alumina charge; Fabbro starts the second cart frame |
-| Gromm | Brings the new load bank to the promenade, then hauls home graphite and copper ore |
-| Baldrik | Swaps the tin fuses for alien parts, adds micro-YBCO mesh and an alien panel as gauge, then gives his own new estimate |
-| Durin | More hydrofluoric acid from the ground fluorite, for the second cryolite batch |
+| Vera | Reads aloud the alien numbers on the plant's own panel during the measurement; Kacia combs the hibiscus fiber, Aron services two machines |
+| Nyx | Boils three jars of acid down to strong acid; Arzazi crushes rock salt, Lollino makes jars |
+| Iris | Lays the first cryolite with alumina in the aluminum cell and lowers the anodes |
+| Julia | Closes 36 strips one at a time on the alien power plant |
+| Varrik | Bolts on the last 12 switches, then watches bars and cables during the measurement |
+| Aeryth | Wakes the plant with chilled busbars and reads volts and amperes at every step |
+| Drogath | Starts the third bauxite charge in the pressure vessel |
+| Nymeris | Stores the second alumina and fires new clay jars; Fabbro finishes the second cart |
+| Gromm | Hauls home 2 loads of copper ore and the last load of graphite |
+| Baldrik | Leads the first full measurement and says how much power the plant really gave |
+| Durin | Makes the second cryolite with the new hydrofluoric acid |
 
 ## Com'è andato l'ultimo turno
 
-Morning del 30 dicembre: 9 riusciti su 11, 2 in parte. Ordini, racconto e numeri nel [registro](registri/2026-12-30_06.md).
-- **Julia** · in parte · No copper left for the others
-- **Aeryth** · in parte · The third needle has no scale
+Noon del 30 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-30_10.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo il Morning ([lettura](letture/2026-12-30_06.json)).
+Dalle schede lette dopo il Noon ([lettura](letture/2026-12-30_10.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Zone D | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, Zone B, Room 3 (Human and Allied Quarters) | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, Central Promenade, Zone D | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Central Promenade in Zone D | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, Central Promenade in Zone D | Volcanic Mouth | Healthy |
+| Drogath | deep secondary geological tubes, old ore workings | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Baldrik | Ironhaven, Central Promenade in Zone D | Volcanic Mouth | Healthy |
@@ -56,10 +54,10 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro il Noon del 30 dicembre · Alien parts in place of the tin fuses, busbars chilled by the Frozen Embers, source woken on four lamps, no measurement, two cells
-- **Aluminum-lithium alloy** · entro il Noon del 30 dicembre · Walls dried, second alumina and lithium fired, acid for the second cryolite, more soda
-- **Hibiscus fiber** · entro il Noon del 30 dicembre · Kacia cleans the fiber and hangs it
-- **Recharging station** · entro l'Afternoon del 30 dicembre · In the Morning the big arc furnace melts copper, and the Noon may have the measurement
+- **Alien power plant** · entro l'Afternoon del 30 dicembre · First full measurement, 36 strips one at a time, busbars chilled, with two cells
+- **Aluminum-lithium alloy** · entro l'Afternoon del 30 dicembre · First cryolite and alumina in the cell, second cryolite, third charge of bauxite, strong acid
+- **Hibiscus fiber** · entro l'Afternoon del 30 dicembre · Kacia combs the fiber as it dries and says how much there is
+- **Recharging station** · entro l'Evening del 30 dicembre · In the Afternoon he leads the measurement
 - **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
@@ -67,7 +65,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Alien parts on the source; da fare 2, fatti 16
+- **Brak II primary source** · si lavora a: Pump driven by the source, Measured power; da fare 1, fatti 17
 - **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Closed lead vessel, for the cryolite, Big aluminum cell, Lithium ore; da fare 0, fatti 7
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito
@@ -83,7 +81,7 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Morning del 30: Raw copper, Graphite, Ground bauxite, Lithium ore, Alumina, Hibiscus bundles, Firebricks.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Noon del 30: Raw copper, Copper ingots, Graphite, Lithium ore, Strong sulfuric acid, Hydrofluoric acid, Strong caustic soda, Alumina, Hibiscus bundles, Alien power plant.
 - Shortages, Pre-dawn of Dec 30: copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth and sinew.
 
 ## Macchine

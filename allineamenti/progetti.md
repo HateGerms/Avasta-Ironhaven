@@ -10,7 +10,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](pr
 
 Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Un progetto finito porta «Project finished», uno fermo la riga che comincia con `>`.
 
-**Ultimo aggiornamento** · Morning del 30 dicembre (`2026-12-30_06`), con gli ordini del Noon del 30 riletti dal server.
+**Ultimo aggiornamento** · Noon del 30 dicembre (`2026-12-30_10`), con gli ordini dell'Afternoon del 30 riletti dal server.
 
 **In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails
 
@@ -59,10 +59,10 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Pump driven by the source | Baldrik, Varrik and Aeryth | Starting cell, regulator relay, volts read, what Baldrik says in the Morning | 🔄 Evening of Dec 29 ✅: with the cores fitted the pump runs through the complete power plant, no leaks. Still missing: the proof that the source keeps the cell charged, at the next start |
 | Needle voltmeter | Aeryth; proposal | Nickel-chromium wire in series, 12 volt batteries for the scale | ✅ Afternoon of Dec 29: scale widened to 600 volts, on Aeryth's sheet |
 | Fan and big tank | Aeryth | Eleventh motor, sheet metal, fresh water | ✅ Midnight of Dec 29: tank riveted, soldered, filled and connected; the water runs cool through the radiator and every joint stays dry |
-| Measured power | Aeryth, with Julia at the load | [Gauge for heavy currents](#9-instruments-and-welding), real loads | ⬜ First Baldrik answers, then it gets measured (Davide, Dec 30, 09:40). **Noon of Dec 30**: the source runs on four lamps only, and Baldrik gives his own new estimate; an alien sensor panel goes in as its gauge. His estimate so far, 📜 "multiple 500-kW Great Dynamos once properly regulated" |
-| Alien parts on the source | Varrik | Valve assembly, niobium conduits, environmental unit housing, niobium-YBCO mesh, routing component ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | 🔄 Morning of Dec 30 ✅: motor regulators back in place, inner joints doubled with micro-YBCO mesh, thick output busbars bolted on; the limit is now the tin fuses. **Noon of Dec 30**: Baldrik puts the relay assembly and the power distribution control unit in their place and lays micro-YBCO mesh along the output busbars, chilled by Aeryth's Frozen Embers |
+| Measured power | Aeryth, with Julia at the load | [Gauge for heavy currents](#9-instruments-and-welding), real loads | 🔄 Noon of Dec 30 ✅: Baldrik's new estimate, 📜 "likely on the order of two or more megawatts", and the plant is 📜 "seated and ready for real load testing". **Afternoon of Dec 30**: first full measurement. Julia closes all the strips one at a time, Aeryth reads volts and amperes, Vera reads the numbers on the alien panel, Baldrik says how much power it gave |
+| Alien parts on the source | Varrik | Valve assembly, niobium conduits, environmental unit housing, niobium-YBCO mesh, routing component ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ Noon of Dec 30: relay assembly and power distribution control unit in place of the tin fuses, micro-YBCO mesh along the output busbars, alien sensor panel as gauge, lit with numbers. Chilled by the Frozen Embers the plant ran clean, with no leaks |
 | Logic and regulation cores | Baldrik | The names of the parts, told by Baldrik; the VOLT taken apart ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ **Evening of Dec 29**: VOLT taken apart; stabilizer control unit in the stabilizer gimbal housing, rectangular control-unit module in the control unit housing, every contact flush. The pump runs through the two housings |
-| Use of the source | To decide with Davide | What Baldrik says is missing | ⬜ It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). In the Noon of Dec 30 Aeryth asks Baldrik if the plant, with its cores in, is all set for it. The source stays shut: opening it only with his yes |
+| Use of the source | To decide with Davide | What Baldrik says is missing | ⬜ It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). After the measurement comes the first real machine. Proposal: the aluminum cell, which needs a huge current and has no source yet. The source stays shut: opening it only with his yes |
 
 ## 3. Mine rails
 
@@ -113,17 +113,17 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Caustic soda cell | Vera | Porous jar, carbon rods, rock salt | 🔄 **Noon of Dec 30**: Vera runs both cells, for a third charge of bauxite |
-| Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the first charge Nymeris with Drogath | Ground bauxite, strong soda, work suits | 🔄 Morning of Dec 30 ✅: second charge filtered, alumina drying on trays, bauxite ground for a third. **Noon of Dec 30**: Nymeris fires the dry alumina |
+| Caustic soda cell | Vera | Porous jar, carbon rods, rock salt | 🔄 Noon of Dec 30 ✅: Vera made more strong soda, enough for a third charge together with the liquor left over. Idle in the Afternoon of Dec 30, because Vera reads the alien panel |
+| Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the first charge Nymeris with Drogath | Ground bauxite, strong soda, work suits | 🔄 Noon of Dec 30 ✅: second alumina fired white. **Afternoon of Dec 30**: Drogath starts the third charge |
 | Pressure gauge of the vessel | Iris | Lathe | ✅ Midnight of Dec 28: brass and steel body with piston, spring, needle and dial, screwed into the lid. The mark against the lever valve is not told: it is read at the first charge |
 | Aprons and gloves for the hot soda | Nyx | 4 finished hides | ✅ Midnight of Dec 28: the suits are made, long apron with straps and elbow-length gauntlets, greased with tallow. Pre-dawn of Dec 29 ✅: hung next to the pressure vessel |
 | Firebricks | Lollino; Gromm and Aron at the Great Magma Furnace | Kaolin, bauxite | ✅ Midnight of Dec 29: both firings successful, there are enough for the cell. The Great Magma Furnace stops and Aron goes back to the machines |
 | Ball mill for the bauxite | Durin with Fabbro; motor from Julia; belt from Aron; Drogath on the bauxite | Bauxite on the terrace, next to the big arc furnace; seam marked by Durin in the deep tubes | ✅ **Finished at the Midnight of Dec 28**. Morning of Dec 29: Drogath grinds more charges, in a heap next to the pressure vessel: the second charge is ready |
 | Graphite for the cells | Drogath; Gromm with the Brak; Iris cuts it | Vein marked by Durin at the old workings (📜 "the black baked graphite layer") | ✅ The heap on the terrace ran out at the Noon of Dec 29. The other loads are at the old workings: Gromm brings them when more anodes are needed |
-| Closed lead vessel, for the cryolite | Durin at the laboratory | Lead, fluorite, acid | 🔄 Morning of Dec 30 ✅: fluorite dug and ground. **Noon of Dec 30**: Durin turns it into hydrofluoric acid for the second cryolite |
+| Closed lead vessel, for the cryolite | Durin at the laboratory | Lead, fluorite, acid | 🔄 Noon of Dec 30 ✅: hydrofluoric acid distilled and sealed. **Afternoon of Dec 30**: Durin makes the second cryolite |
 | Filter and tubs for the alumina | Nymeris | Bast cloth, tubs | ✅ Midnight of Dec 28: cooling tub closed and caulked, second double-cloth filter above the washing tub, sheet metal drying trays; filter and settling tub since the Evening. The alumina is roasted in the jar kiln, in jars with lids: nothing to build |
-| Big aluminum cell | Iris the carbon; Durin with Fabbro the shell; Nymeris the copper | Fired bricks, graphite, cryolite, copper busbars, current to measure | 🔄 Morning of Dec 30 ✅: brick walls complete, all lined. **Noon of Dec 30**: Iris dries them with an electric coil. Then the cryolite, and where it gets the current from |
-| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Morning of Dec 30 ✅: first pure white lithium salt, a carbonate. **Noon of Dec 30**: Nymeris roasts another load. The small cell needs it as a chloride: that is the next step |
+| Big aluminum cell | Iris the carbon; Durin with Fabbro the shell; Nymeris the copper | Fired bricks, graphite, cryolite, copper busbars, current to measure | 🔄 Noon of Dec 30 ✅: walls dried, the mortar rings hard. **Afternoon of Dec 30**: Iris lays the first cryolite with alumina and lowers the anodes. Then the current: the alien plant could give it, after the measurement |
+| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Noon of Dec 30 ✅: another load roasted white. **Afternoon of Dec 30**: Nyx boils strong acid, for the baking and for the hydrochloric acid that turns the lithium salt into chloride |
 | Small lithium cell | Iris | Graphite, iron | ✅ Noon of Dec 29: finished by Iris, graphite jar and anode, steel cathode and bell in the frame. It waits for the lithium salt |
 
 ## 8. Crates and second cart
@@ -133,7 +133,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
 | Crates all alike, with the contents written on them | Fabbro | Steel sheet, from the native iron | ✅ Midnight of Dec 29: the first group is in Kacia's stores. The contents are written when they get filled |
-| Second cart, made to fit the crates | Fabbro, then a dwarf to choose | Steel for frame, flanged wheels, axles and pins | 🔄 Morning of Dec 30 ✅: Fabbro started the wheels and axles. **Noon of Dec 30**: he forges the frame |
+| Second cart, made to fit the crates | Fabbro, then a dwarf to choose | Steel for frame, flanged wheels, axles and pins | 🔄 Noon of Dec 30 ✅: wheels and axles made, Fabbro works on the frame. **Afternoon of Dec 30**: he finishes it |
 
 ## 9. Instruments and welding
 
