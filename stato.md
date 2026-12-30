@@ -2,46 +2,47 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-30_18 · Evening del 30 dicembre 2026 · Atlas · 10 riusciti su 11, 1 in parte ([registro](registri/2026-12-30_18.md))
+**Ultimo turno verificato** · 2026-12-30_22 · Midnight del 30 dicembre 2026 · Atlas · 9 riusciti su 11, 2 in parte ([registro](registri/2026-12-30_22.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Midnight del 30 dicembre alle 22:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-30_18.json)).
+**Prossimi turni** · Pre-dawn del 31 dicembre alle 02:00 e Morning del 31 dicembre alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-30_22.json)).
 
 ## Ordini che girano
 
-| Chi | Midnight del 30 dicembre |
-|---|---|
-| Vera | More caustic soda; Aron reports and services two machines, Kacia counts the skeins and checks the hides |
-| Nyx | Bakes the ground lithium with strong acid; Arzazi crushes rock salt for the soda |
-| Iris | A great knife switch for the plant, with blades bored for cool water |
-| Julia | Builds the salt water load over Gromm's basin: graphite plates, copper bars, lifting screw |
-| Varrik | Bolts the plant's cables back on and solders a water pipe along every busbar and cable |
-| Aeryth | Mounts the 60,000 ampere gauge on the plant, then tries one Frozen Ember in the cooling water |
-| Drogath | Opens the pressure vessel for Nymeris, then lifts the load frame with Julia |
-| Nymeris | Filters the third alumina charge; Fabbro finishes the lifting screw, Lollino fires jars |
-| Gromm | Finishes the basin of the salt water load and fills it |
-| Baldrik | Closed cooling loop aboard the cart, with a copper pocket for one Frozen Ember |
-| Durin | Builds the thermal pump of Baldrik's verdict, with a spring safety valve |
+| Chi | Pre-dawn del 31 dicembre | Morning del 31 dicembre |
+|---|---|---|
+| Vera | Visits Drone163 with Drogath on guard: we are all stranded here | Studies the alien panel while the plant runs; Aron services two machines, Kacia weaves |
+| Nyx | Turns the grey crust into white lithium salt | Checks the lithium salt, then sleeps until noon |
+| Iris | Wraps the new knife switch, then sleeps | One way valves and safety valve for the thermal pump |
+| Julia | Greases the lifting screw, then sleeps | Soda in the basin, then lowers the graphite plates step by step |
+| Varrik | Stacks copper ore at the furnace, then sleeps | Mounts the new knife switch and watches the copper |
+| Aeryth | Feeds Doghdba and Zippy, then sleeps | One Frozen Ember in the tank, starts the plant and reads volts and amperes |
+| Drogath | Guards Vera at the visit, then sleeps | Sets the load frame over the basin, then smelts copper |
+| Nymeris | Hears Kacia's count of the stores, then sleeps | Fires the third alumina; Lollino and Arzazi on new jars |
+| Gromm | Finishes the basin with one Ray Gun and fills it, then sleeps | Takes the plant down to the promenade and back up after the test |
+| Baldrik | Reads out the plant's numbers and charges one spare cell, then sleeps | Leads the second measurement |
+| Durin | Oils and covers the thermal pump, then sleeps | Finishes the thermal pump and presses it by hand; Fabbro rivets crates |
 
 ## Com'è andato l'ultimo turno
 
-Evening del 30 dicembre: 10 riusciti su 11, 1 in parte. Ordini, racconto e numeri nel [registro](registri/2026-12-30_18.md).
-- **Gromm** · in parte · On the promenade the pit is rough, the rubble still beside it
+Midnight del 30 dicembre: 9 riusciti su 11, 2 in parte. Ordini, racconto e numeri nel [registro](registri/2026-12-30_22.md).
+- **Gromm** · in parte · The pick only got the pit knee deep
+- **Durin** · in parte · Pocket and valves only roughed out, nothing piped or filled
 
 ## Posizioni e salute
 
-Dalle schede lette dopo l'Evening ([lettura](letture/2026-12-30_18.json)).
+Dalle schede lette dopo la Midnight ([lettura](letture/2026-12-30_22.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, Zone D, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Central Promenade in Zone D | Volcanic Mouth | Healthy |
 | Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Aeryth | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Drogath | Ironhaven, Central Promenade in Zone D | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Gromm | Ironhaven, Central Promenade in Zone D | Volcanic Mouth | Healthy |
 | Baldrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
@@ -55,11 +56,11 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro la Midnight del 30 dicembre · Closed cooling loop aboard, new switch, gauge mounted, load over the basin, thermal pump
-- **Aluminum-lithium alloy** · entro la Midnight del 30 dicembre · Soda, lithium baked with acid, third alumina charge filtered
-- **Hides in the tannin** · entro la Midnight del 30 dicembre · Kacia looks at the hides still in the tannin and at the 2 she did not name in the Pre-dawn
-- **Hibiscus fiber** · entro la Midnight del 30 dicembre · Kacia tells Vera how many skeins she spun
-- **Recharging station** · entro il Pre-dawn del 31 dicembre · In the Midnight the big arc furnace casts copper
+- **Alien power plant** · entro il Pre-dawn del 31 dicembre · Gromm finishes the basin with one Ray Gun and fills it
+- **Aluminum-lithium alloy** · entro il Pre-dawn del 31 dicembre · Nyx turns the crust into white lithium salt
+- **Hides in the tannin** · entro il Pre-dawn del 31 dicembre · Kacia tells Nymeris how many hides are finished and how many still in the tannin
+- **Recharging station** · entro il Pre-dawn del 31 dicembre · Baldrik charges one spare auxiliary cell, big arc furnace cold, in the words of the fixed jobs
+- **Bast cloth** · entro il Morning del 31 dicembre · Kacia weaves the thread on the loom
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
@@ -82,12 +83,13 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 30: Raw copper, Copper ingots, Graphite, Lithium ore, Strong caustic soda, Hibiscus bundles.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 52 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 30: Copper ingots, Lithium ore, Strong sulfuric acid, Strong caustic soda, Alumina, Bast thread, Alien power plant, Ground bauxite, Hibiscus bundles.
 - Shortages, Pre-dawn of Dec 30: copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth and sinew.
 
 ## Macchine
 
 Il narratore ne ricorda 32 su 32 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
+- Scadono domani: Charging and motor testing station.
 
 ## Ratiba
 

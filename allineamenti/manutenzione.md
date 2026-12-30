@@ -1,8 +1,8 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [30/12/26 · 18](../registri/2026-12-30_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [30/12/26 · 22](../registri/2026-12-30_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **23**.
+**15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **25**.
 
 **Lo scopo è far ammettere al narratore che le macchine esistono** (Davide, 28 dicembre 2026). Una macchina che il narratore nomina, in qualunque cronaca, vale come controllata. Dopo 5 giorni senza una menzione torna fra quelle da far nominare.
 
@@ -19,11 +19,11 @@ Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narrat
 
 ## Scadenze
 
-Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 30/12/26. La data è il giorno della scadenza.
+Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 31/12/26. La data è il giorno della scadenza.
 
 - **Scadute, da far nominare** · nessuna
-- **Scadono domani, 31/12** · nessuna
-- **Poi** · Charging and motor testing station · 01/01; Telephone selector switchboard · 02/01; Motorized spinning wheel · 02/01; Milling machine · 02/01; Gantry crane · 02/01; Motorized trip hammer · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Big arc furnace · 04/01; Geared capstan winch 8 to 1 · 04/01; Lathe bed boring machine · 04/01; Electric ceramic kiln · 04/01; Bench shear · 04/01; Older DC motor driven automated rolling mill · 04/01; Cooling beds · 04/01; Ball mill · 04/01; Deep hole barrel boring rig · 04/01; Lead screw lathe · 04/01; Wire drawing bench · 04/01; Pillar drill press · 04/01
+- **Scadono domani, 01/01** · Charging and motor testing station
+- **Poi** · Telephone selector switchboard · 02/01; Gantry crane · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Big arc furnace · 04/01; Geared capstan winch 8 to 1 · 04/01; Lathe bed boring machine · 04/01; Electric ceramic kiln · 04/01; Bench shear · 04/01; Motorized spinning wheel · 04/01; Milling machine · 04/01; Older DC motor driven automated rolling mill · 04/01; Cooling beds · 04/01; Motorized trip hammer · 04/01; Ball mill · 04/01; Deep hole barrel boring rig · 04/01; Lead screw lathe · 04/01; Wire drawing bench · 04/01; Pillar drill press · 04/01
 
 ## Dimenticate fuori casa
 
@@ -44,6 +44,7 @@ Nessuna assenza esplicita da verificare.
 
 ## Riscontri agli incarichi di Aron
 
+- [30/12/26 · 22](../registri/2026-12-30_22.md) · Riscontri **8/8**.
 - [29/12/26 · 22](../registri/2026-12-29_22.md) · Riscontri **2/2**.
   - Controlli aggiuntivi · Eastern brick kiln, Great power plant, Stamp mill, Great Magma Furnace, Second turbine
 - [28/12/26 · 22](../registri/2026-12-28_22.md) · Riscontri **6/12**.
@@ -59,6 +60,7 @@ Nessuna assenza esplicita da verificare.
 
 ## Ultimi rapporti di fine giornata
 
+- [30/12/26 · 22](../registri/2026-12-30_22.md) · **ricevuto** · Aron riferisce a Vera sul ball mill e sul trip hammer; poi sale a charging station e milling machine, che non ha ancora raccontato.
 - [29/12/26 · 22](../registri/2026-12-29_22.md) · **assente** · Aron rientra dalla Great Magma Furnace coi mattoni e scende da Kacia; nessuna macchina affidata in questo turno.
 - [28/12/26 · 22](../registri/2026-12-28_22.md) · **assente** · Midnight: Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace. Aron dà a Drogath la cinghia del mulino e parte; nel turno non torna a dire quali ha fatto. Maglio a motore e Mark II Cavern Dynamo chiuse come rimesse da Ratiba.
 - [27/12/26 · 22](../registri/2026-12-27_22.md) · **ricevuto** · Julia chiama Aron al tubo da Zone D. Centrale grande in ordine, lathe bed boring machine e horizontal boring machine spazzolate e oliate, perforatrice per canne ancora da completare.
@@ -104,7 +106,7 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [30/12/26 · 18](../registri/2026-12-30_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Evening del 30: due sbarre di rame da tre metri |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [30/12/26 · 22](../registri/2026-12-30_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Midnight del 30: Iris ci cola le lame dell'interruttore |
 | [Cooling beds](../fonti/05.md#L62) · letti | [30/12/26 · 18](../registri/2026-12-30_18.md) | [30/12/26 · 18](../registri/2026-12-30_18.md) | 04/01/27 | Affiancato | liberati e spazzolati |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [28/12/26 · 14](../registri/2026-12-28_14.md) | [28/12/26 · 14](../registri/2026-12-28_14.md) | 02/01/27 | Affiancato | Aron all'Afternoon del 28: service fatto; aggiunge «noting the cracked seals» senza dire di quale delle tre macchine, da verificare |
 | [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [30/12/26 · 18](../registri/2026-12-30_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 04/01/27 | Affiancato | Afternoon del 30: 16 vasi cotti, nessuno rotto |
@@ -124,7 +126,7 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Affiancato | Rimessa da Ratiba il 28 dicembre (Davide, 20:42) |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | [30/12/26 · 22](../registri/2026-12-30_22.md) | [30/12/26 · 22](../registri/2026-12-30_22.md) | 04/01/27 | Affiancato | service fatto, lo riferisce a Vera |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [30/12/26 · 18](../registri/2026-12-30_18.md) | [30/12/26 · 18](../registri/2026-12-30_18.md) | 04/01/27 | Affiancato | perno, biella, cinghia e cuscinetti del motore puliti e oliati |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [30/12/26 · 10](../registri/2026-12-30_10.md) | [27/12/26 · 10](../registri/2026-12-27_10.md) | 04/01/27 | Affiancato | Oliata da Aron col suo motore al Noon del 27, oliatore lasciato al banco |
 | [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [30/12/26 · 18](../registri/2026-12-30_18.md) | — | 04/01/27 | Affiancato | In uso per la lamiera di piombo |
@@ -166,8 +168,8 @@ Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Lead screw lathe](../fonti/05.md#L65) ★ · tornio | [30/12/26 · 18](../registri/2026-12-30_18.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 04/01/27 | Affiancato | Pulito, oliato e in ordine secondo il rapporto di Aron |
-| [Milling machine](../fonti/05.md#L66) ★ · fresa | [28/12/26 · 10](../registri/2026-12-28_10.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 02/01/27 | Affiancato | Ispezionata e oliata, in ordine |
-| [Horizontal boring machine](../fonti/05.md#L67) · alesa | [30/12/26 · 10](../registri/2026-12-30_10.md) | [30/12/26 · 10](../registri/2026-12-30_10.md) | 04/01/27 | Affiancato | pulita e oliata |
+| [Milling machine](../fonti/05.md#L66) ★ · fresa | [30/12/26 · 22](../registri/2026-12-30_22.md) | [24/12/26 · 10](../registri/2026-12-24_10.md) | 04/01/27 | Affiancato | Midnight del 30: Iris la trova appena oliata |
+| [Horizontal boring machine](../fonti/05.md#L67) · alesa | [30/12/26 · 22](../registri/2026-12-30_22.md) | [30/12/26 · 10](../registri/2026-12-30_10.md) | 04/01/27 | Affiancato | Midnight del 30: Iris fora le lame dell'interruttore per l'acqua |
 | [Pillar drill press](../fonti/05.md#L69) ★ · trapano | [30/12/26 · 18](../registri/2026-12-30_18.md) | [28/12/26 · 06](../registri/2026-12-28_06.md) | 04/01/27 | Affiancato | Service fatto, lo dice a Varrik |
 | [Motorized grinding stand](../fonti/05.md#L74) · mola | [28/12/26 · 06](../registri/2026-12-28_06.md) | — | 02/01/27 | Affiancato | Motore 7 |
 
@@ -193,7 +195,7 @@ Zone D
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized spinning wheel](../registri/2026-12-27_06.md) · filatoio | [28/12/26 · 06](../registri/2026-12-28_06.md) | — | 02/01/27 | Aron | Angolo tessile di Zone D, col decimo motore. Il narratore lo chiama motorized spinning wheel |
+| [Motorized spinning wheel](../registri/2026-12-27_06.md) · filatoio | [30/12/26 · 22](../registri/2026-12-30_22.md) | — | 04/01/27 | Aron | Midnight del 30: Kacia ci fila tutta la fibra d'ibisco |
 
 ### Telefono
 
@@ -209,12 +211,14 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [30/12/26 · 10](../registri/2026-12-30_10.md) | — | 04/01/27 | Aron | Morning del 30: macina bauxite |
+| [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [30/12/26 · 22](../registri/2026-12-30_22.md) | [30/12/26 · 22](../registri/2026-12-30_22.md) | 04/01/27 | Aron | service fatto, lo riferisce a Vera |
 
 ★ Macchinario prioritario.
 
 ## Storico recente delle ispezioni
 
+- [30/12/26 · 22](../registri/2026-12-30_22.md) · Ball mill · service fatto, lo riferisce a Vera
+- [30/12/26 · 22](../registri/2026-12-30_22.md) · Motorized trip hammer · service fatto, lo riferisce a Vera
 - [30/12/26 · 18](../registri/2026-12-30_18.md) · Cooling beds · liberati e spazzolati
 - [30/12/26 · 18](../registri/2026-12-30_18.md) · Bench shear · perno, biella, cinghia e cuscinetti del motore puliti e oliati
 - [30/12/26 · 10](../registri/2026-12-30_10.md) · Geared capstan winch 8 to 1 · spazzolato e oliato, cinghia e sartiame guardati
@@ -243,5 +247,3 @@ Upper forge terrace
 - [27/12/26 · 18](../registri/2026-12-27_18.md) · Lathe bed boring machine · Guardato e oliato, ripulito dalla polvere di basalto
 - [27/12/26 · 10](../registri/2026-12-27_10.md) · Wire drawing bench · Oliata col suo motore, oliatore lasciato al banco
 - [25/12/26 · 10](../registri/2026-12-25_10.md) · Big arc furnace · Rappezzo refrattario duro e integro. Cenere e fini da rimuovere, elettrodi da sistemare e polvere da togliere da shunt e conduttori. Forno freddo e spento.
-- [25/12/26 · 10](../registri/2026-12-25_10.md) · Electric ceramic kiln · Serpentina e striscia di fusibile integre. Mattoni del fondo da spazzare e perni del coperchio da oliare. Forno freddo e spento.
-- [24/12/26 · 10](../registri/2026-12-24_10.md) · Lead screw lathe · Tornio a vite madre in ordine e pronto secondo Iris.
