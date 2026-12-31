@@ -47,7 +47,7 @@
   ],
   "Durin": [
    "Before you sleep, on the upper forge terrace oil the steel vessels and the valve housings of your thermal pump and lay a clean cloth over them. Then go to your own sleeping place and sleep until dawn.",
-   "On the upper forge terrace tell Fabbro to rivet more equal steel crates for Kacia Binva's stores, his first job. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a flanged seat for each valve, true. Plug the seats, fill the ring with water and press it until every joint stays dry, tell Iris aloud the bore of every seat and put the alien Ray Gun Iris gives you in your pack."
+   "On the upper forge terrace tell Fabbro to finish the steel ladle, crust breaker and ten ingot molds for your aluminum cell. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a true flanged seat for each valve. Plug the seats, fill the ring with water and press it until every joint stays dry, tell Iris aloud the bore of every seat and put the alien Ray Gun Iris gives you in your pack."
   ]
  },
  "note": "",
@@ -225,9 +225,9 @@
     2334564591
    ],
    "2": [
-    3103456414,
-    484,
-    2776336605
+    948633695,
+    494,
+    3149011054
    ]
   }
  },
@@ -274,7 +274,7 @@
   ],
   "Durin": [
    "Oils and covers the thermal pump, then sleeps",
-   "Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro rivets crates"
+   "Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro finishes ladle, crust breaker and ingot molds"
   ]
  },
  "breve_di": {
@@ -405,9 +405,9 @@
     2334564591
    ],
    [
-    3103456414,
-    484,
-    2776336605
+    948633695,
+    494,
+    3149011054
    ]
   ]
  },
@@ -688,6 +688,16 @@
    "perche": "Arzazi ha già la sua maschera (cronaca di Nyx, 30 dicembre)",
    "prima": {
     "Nymeris": "On the upper forge terrace give Vera one of your chemical respirator masks for Arzazi, and tell Lollino to empty the electric ceramic kiln of his new jars and shape more, his first job. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
+   }
+  },
+  {
+   "ora": "2026-12-31T03:44+00:00",
+   "chi": [
+    "Durin"
+   ],
+   "perche": "Fabbro finisce gli attrezzi della cella dell'alluminio, cominciati alla Midnight del 29, invece di altre casse (scelta del gestore, 31 dic)",
+   "prima": {
+    "Durin": "On the upper forge terrace tell Fabbro to rivet more equal steel crates for Kacia Binva's stores, his first job. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a flanged seat for each valve, true. Plug the seats, fill the ring with water and press it until every joint stays dry, tell Iris aloud the bore of every seat and put the alien Ray Gun Iris gives you in your pack."
    }
   }
  ]
