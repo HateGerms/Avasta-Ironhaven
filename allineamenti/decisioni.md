@@ -774,3 +774,10 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Due condizioni insieme**: l'equipaggiamento addosso, nominato nell'ordine, e almeno una volta accanto a chi lo sa fare. La regola è nel [nucleo](../fonti/04.md#abitanti-principio-10).
 - **Ai troll niente lavori di fino e niente lavori pericolosi.** Alla domanda se per i troll valesse la stessa regola degli abitanti, 03:08: «No, mai ai troll». Al recipiente a pressione, con la soda bollente, al posto di Drogath va un altro dei nostri.
 - **Che cosa è pericoloso per un troll**, 03:09, alla domanda se lo fosse anche la fusione del rame: «No, pericolosa è laddove se non hai un'intelligenza decente, cioè se non hai un'intelligenza normale, può esserci un risultato disastroso». La fusione del rame resta a Drogath.
+
+## Un'occhiata agli animali prima di dormire
+
+**Davide, 31 dicembre 2026, 03:37 di Dublino**: «mi piace che si dia un'occhiata agli animali prima di andare a dormire [...] è una bellissima cosa, anche perché questi animali potrebbero essere istruiti per cacciare».
+
+- Ogni Pre-dawn, dal 1 gennaio, uno dei liberi passa da Doghdba e Zippy: è fra i [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).
+- L'addestramento alla caccia è un'idea di Davide, non ancora un ordine: si aspetta il suo sì. Le cacce fuori casa restano sue.
