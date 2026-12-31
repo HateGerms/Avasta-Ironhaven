@@ -818,6 +818,13 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 - In «Expected», sotto il turno che arriva, una riga ciascuno per Kacia, Lollino, Fabbro, Arzazi e Aron, con ciò che gli si è delegato; chi non ha incarichi lo dice. [Come si scrive](../operativa/pagina.md).
 
+## Sbarre nuove della centrale, prima solo rame
+
+**Davide, 31 dicembre 2026, 14:47 di Dublino**, su una scheda, dopo il consiglio di Baldrik di rivestirle di YBCO: «Prima solo rame, YBCO se non basta».
+
+- Le due sbarre nuove sono di rame spesso, con l'acqua fredda per tutta la lunghezza. La rete YBCO resta intatta negli zaini e non entra negli ordini.
+- Se ne riparla solo se una misura mostra che il rame non basta: sbarre calde anche con l'acqua, o volt che calano per colpa loro.
+
 ## Termosifoni elettrici
 
 **Davide, 31 dicembre 2026, 04:24-04:25 di Dublino**: «noi non abbiamo elettricità quasi infinita, no? Non possiamo fare dei termosifoni, vero? Come abbiamo già fatto per l'alieno». Alla proposta di Claude (rifare la stufa della strong room, corrente della centrale grande, prima Zone D e poi le camere, dopo la misura del Noon): «Sì, ok».
