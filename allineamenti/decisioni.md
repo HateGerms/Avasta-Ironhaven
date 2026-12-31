@@ -826,4 +826,4 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 ## I vestiti di Calla vanno a Varrik
 
-**Davide, 31 dicembre 2026, 04:25-04:26 di Dublino**: «andiamo a recuperare i vestiti che ci ha dato Calla», poi «non diamoli a Durin, diamoli a Varrik». Sono sulla scheda di Durin dalla Midnight del 29 (📜 "green tunic and black pants sewn by Miravelle"): Durin li dà a Varrik, scritto nei due ordini, al primo turno in cui stanno insieme, e Varrik li indossa lontano da forge e acidi. Poi si guardano le due schede.
+**Davide, 31 dicembre 2026, 04:25-04:26 di Dublino**: «andiamo a recuperare i vestiti che ci ha dato Calla», poi «non diamoli a Durin, diamoli a Varrik». Sono sulla scheda di Durin dalla Midnight del 29 (📜 "green tunic and black pants sewn by Miravelle"): Durin li dà a Varrik, scritto nei due ordini, al primo turno in cui stanno insieme, e Varrik li indossa lontano da forge e acidi. **L'ordine dice che si toglie il suo vecchio vestito** (04:27: «fagli rimuovere il suo basic clothing [...] diglielo al narratore»): 📝 "take off your basic clothing and put on the green tunic and black pants". Poi si guardano le due schede.
