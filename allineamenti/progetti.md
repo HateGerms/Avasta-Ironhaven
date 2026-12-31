@@ -152,7 +152,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Dangerous jars made safe | To decide at the 06:35 round of Dec 31 | Low stone shelves with a raised edge, cord, a catch basin under each shelf | ⬜ Noon of Dec 31. Acids on one side of the laboratory, soda on the other, each over its own basin |
+| Dangerous jars made safe | One character alone, chosen at the 06:35 round of Dec 31 | Low stone shelves with a raised edge, cord, a catch basin under each shelf | ⬜ Noon of Dec 31. Acids on one side of the laboratory, soda on the other, each over its own basin |
 | A first aid kit in every pack | Nymeris shares hers, the others are made | Clean bandages, splints, antiseptic, pouches | ⬜ Noon of Dec 31. Nymeris, Iris and Durin have one, Nyx carries antiseptic. Missing for Vera, Julia, Varrik, Aeryth, Drogath, Gromm and Baldrik |
 | Fire buckets | Gromm or Drogath with the Brak | Dry volcanic ash from the ash slope just outside the gate, buckets | ⬜ When Gromm is free from the alien plant: one load of ash, then buckets in the laboratory, on the terrace and in the kitchen |
 | One drill with everyone | Everyone | The three pieces above | ⬜ Last: where to go, who shuts what, where buckets and kits are |

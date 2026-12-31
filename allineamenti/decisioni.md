@@ -689,3 +689,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - Contro un nemico: "fire on sight, beam after beam, at every attacker until each lies dead". Senza numero, perché il narratore lo prenderebbe come un tetto. La frase è di Claude ed è ❓ da provare. Il precedente: il 20 dicembre Nymeris ha abbattuto uno Utahraptor con due colpi.
 - La regola è nel [nucleo](../fonti/04.md), principio 14; riscritte le veglie per uccidere `V6` e `V12` delle [situazioni](../fonti/04-situazioni.md).
 - Non vale per il Ray Gun usato come attrezzo, per [scavare](#si-scava-col-ray-gun) o tagliare.
+
+## Sfida fra due artigiani, da provare
+
+**Davide, 31 dicembre 2026, 01:52-01:53 di Dublino**, sulla proposta di Claude di far gareggiare due personaggi, come Durin e Baldrik a ottobre: «la scaffalatura è una cosa che può essere fatta in un turno da un personaggio, quindi tu ne stai usando due per fare la stessa cosa, dico bene?» e «oppure con una task molto complicata».
+
+- **Mai su un lavoro che uno solo finisce in un turno.** Gli scaffali per i vasi pericolosi li fa un personaggio solo.
+- Può servire con un lavoro molto complicato. Lettura di Claude: due provano lo stesso pezzo difficile con due metodi diversi, un terzo giudica, si tiene il migliore.
+- È un'idea, non una regola: quando capita un lavoro adatto si propone a Davide prima di scriverla negli ordini.
