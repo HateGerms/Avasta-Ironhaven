@@ -795,4 +795,5 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 **Davide, 31 dicembre 2026, 03:58 di Dublino**: «a me manca il ricevere una bella notifica con un riassunto di quello che è successo nel turno. Un riassunto dove si capisce se ci sono state delle cose positive o molto positive, se abbiamo fatto un passo grande, se ci sono stati dei fallimenti importanti».
 
 - **Di notte silenzio** (Davide, 03:58): «mi va bene il silenzio notturno e il riassunto unico al mattino». Il riassunto unico è quello delle 10:35.
+- **Arriva su Discord**, in un canale privato di Davide (04:02).
 - Dal giro delle 06:35 del 31 dicembre, a ogni turno. Come si scrive sta nel [giro](../operativa/giro.md), passo 9. L'[avviso d'emergenza](#avviso-demergenza) resta com'è e viene prima.
