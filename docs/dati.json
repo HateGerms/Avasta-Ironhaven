@@ -1,6 +1,6 @@
 {
  "forma": 3,
- "pagina": "d4f39cf42a80",
+ "pagina": "b4bd1f3dad6d",
  "turno": {
   "id": "2026-12-31_02",
   "nome": "Pre-dawn"
@@ -130,6 +130,53 @@
      "turno": "2026-12-31_06",
      "breve": "Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro finishes ladle, crust breaker and ingot molds",
      "testo": "On the upper forge terrace tell Fabbro to finish the steel ladle, crust breaker and ten ingot molds for your aluminum cell. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a true flanged seat for each valve. Plug the seats, fill the ring with water and press it until every joint stays dry, tell Iris aloud the bore of every seat and put the alien Ray Gun Iris gives you in your pack."
+    }
+   ]
+  }
+ ],
+ "abitanti": [
+  {
+   "nome": "Kacia",
+   "ordini": [
+    {
+     "turno": "2026-12-31_06",
+     "breve": "Weaves her thread into cloth on the loom"
+    }
+   ]
+  },
+  {
+   "nome": "Lollino",
+   "ordini": [
+    {
+     "turno": "2026-12-31_06",
+     "breve": "Empties the kiln of his new jars and shapes more"
+    }
+   ]
+  },
+  {
+   "nome": "Fabbro",
+   "ordini": [
+    {
+     "turno": "2026-12-31_06",
+     "breve": "Finishes the ladle, crust breaker and ingot molds for the aluminum cell"
+    }
+   ]
+  },
+  {
+   "nome": "Arzazi",
+   "ordini": [
+    {
+     "turno": "2026-12-31_06",
+     "breve": "Learns the two soda cells from Vera, until he fills a jar himself"
+    }
+   ]
+  },
+  {
+   "nome": "Aron",
+   "ordini": [
+    {
+     "turno": "2026-12-31_06",
+     "breve": "Services the gantry crane and the motorized crank press"
     }
    ]
   }

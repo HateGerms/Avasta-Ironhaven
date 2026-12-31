@@ -275,6 +275,26 @@
   "Durin": [
    "Oils and covers the thermal pump, then sleeps",
    "Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro finishes ladle, crust breaker and ingot molds"
+  ],
+  "Kacia": [
+   "",
+   "Weaves her thread into cloth on the loom"
+  ],
+  "Lollino": [
+   "",
+   "Empties the kiln of his new jars and shapes more"
+  ],
+  "Fabbro": [
+   "",
+   "Finishes the ladle, crust breaker and ingot molds for the aluminum cell"
+  ],
+  "Arzazi": [
+   "",
+   "Learns the two soda cells from Vera, until he fills a jar himself"
+  ],
+  "Aron": [
+   "",
+   "Services the gantry crane and the motorized crank press"
   ]
  },
  "breve_di": {
@@ -408,6 +428,46 @@
     948633695,
     494,
     3149011054
+   ]
+  ],
+  "Kacia": [
+   null,
+   [
+    1619361273,
+    133,
+    1424192168
+   ]
+  ],
+  "Lollino": [
+   null,
+   [
+    1096328280,
+    121,
+    638409479
+   ]
+  ],
+  "Fabbro": [
+   null,
+   [
+    1011090023,
+    123,
+    3622978044
+   ]
+  ],
+  "Arzazi": [
+   null,
+   [
+    4105503462,
+    294,
+    3710362123
+   ]
+  ],
+  "Aron": [
+   null,
+   [
+    1619361273,
+    133,
+    1424192168
    ]
   ]
  },

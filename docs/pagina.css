@@ -97,6 +97,7 @@ details[open]>summary .arrow{transform:rotate(-45deg);margin-bottom:-4px}
 .forecast li{color:var(--text);padding:6px 0 0 15px;font-size:.915rem;position:relative}
 .forecast li::before{content:"";position:absolute;top:15px;left:0;width:5px;height:5px;background:var(--dot);border-radius:50%}
 .forecast li b,.step b{color:var(--ink);font-weight:650}
+.residents{margin-top:15px;padding-top:12px;border-top:1px solid var(--faint)}.residents h4{font-size:.855rem;color:var(--sea)}.residents ul{padding-top:0}
 .acts{display:flex;flex-wrap:wrap;gap:0 22px;margin:4px 0 -11px}
 .inline-act{width:auto;font-size:.87rem;font-weight:650;display:flex;align-items:center;gap:6px;color:var(--sea);min-height:44px}
 .inline-act .arrow{color:inherit;width:7px;height:7px}

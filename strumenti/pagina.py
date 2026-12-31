@@ -357,6 +357,12 @@ def ordine(d, n, i):
     return (brevi[i] if i < len(brevi) else "") or "", testi[i] if i < len(testi) else None
 
 
+def abitante(d, n, i, x):
+    """Che cosa fa un abitante nel turno x, casella i: la riga breve di chi ha scritto gli ordini. Senza un incarico lo dice."""
+    righe = d["piano"].get("in_breve", {}).get(n) or []
+    return dict(turno=x, breve=(righe[i] if i < len(righe) else "") or ("Asleep" if x.endswith("_02") else "No job this turn"))
+
+
 def esito(r, richiesta=""):
     """Una riga d'esito: che cosa si era chiesto, com'è andata, il numero, e per ciò che non è riuscito la frase da sapere."""
     c = ESITI.get(r["Segno"].strip(), ("parte",))[0]
@@ -465,7 +471,8 @@ def foglio(d):
         forma=FORMA, pagina=impronta(), turno=dict(id=t, nome=fase(t)),
         prossimo=dict(id=prossimo, nome=fase(prossimo), quando=quando(prossimo).isoformat(),
                       giro=(quando(t) + timedelta(hours=4, minutes=35)).isoformat()),
-        persone=persone, turni=turni, attese=aspettative,
+        persone=persone, abitanti=[dict(nome=n, ordini=[abitante(d, n, i, x) for i, x in d["prossimi"]]) for n in spunte.RESIDENTI],
+        turni=turni, attese=aspettative,
         # una domanda su Ratiba senza un messaggio pronto resta fra le cose che aspettano Davide, in cima
         tocca=[pulito(x) for x in d["aspettano"][1]] + ([] if messaggi else [pulito(x) for x in d["aspettano"][0]]),
         scala=scala, coda=[dict(titolo=pulito(x["titolo"]), testo=pulito(x["testo"]), tipo=x["tipo"]) for x in d["coda"]],
@@ -523,7 +530,7 @@ def controlla(f, del_piano=None):
 
 
 # Da dove viene ogni parte della pagina: per dire a chi fa il giro dove correggere.
-FONTI = {"persone": "piani, righe brevi", "turni": "registri, tabella degli esiti (o righe brevi del piano)", "attese": "attese.md", "tocca": "attese.md, «In attesa di Davide»",
+FONTI = {"persone": "piani, righe brevi", "abitanti": "piani, righe brevi degli abitanti", "turni": "registri, tabella degli esiti (o righe brevi del piano)", "attese": "attese.md", "tocca": "attese.md, «In attesa di Davide»",
          "scala": "allineamenti/progetti.md", "coda": "allineamenti/progetti.md", "scorte": "allineamenti/scorte.md", "macchine": "allineamenti/beni.csv e nomi.csv",
          "ratiba": "allineamenti/segnalazioni.md"}
 SEGNI_DEI_DATI = ("id", "segno", "tipo", "stato", "turno")  # parole che legge il programma, non Davide
