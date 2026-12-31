@@ -21,7 +21,7 @@
 
 | Caso | Che cosa si fa | Prova |
 |---|---|---|
-| **Attacco** | **Sotto attacco si uccide** 🗣 (31 dic): niente avvertimento e niente "fired only if attacked". **La tattica si decide sul momento**, con le quattro domande qui sotto. Di base: Aeryth, Iris, Nymeris e Nyx di vedetta con le veglie per uccidere (`V6`, `V12`); i troll, Durin e Varrik con gli scudi dietro Inner Siege Gate 2 (`E60`); Kacia e gli abitanti al riparo in Zone D (`E61`). Il bersaglio è "every attacker" (`V7`); un alleato che è in casa si nomina, perché non sia un bersaglio. La corrente resta accesa: allarmi, luci e telefoni. Drone163 resta chiuso. Chi ci sta vicino senza attaccare segue la sua regola, in «Fuori casa e riserbo» | ❓ in casa non è mai successo |
+| **Attacco** | **Sotto attacco si uccide** 🗣 (31 dic): niente avvertimento e niente "fired only if attacked". **La tattica si decide sul momento**, con le quattro domande qui sotto e con ciò che avremo quel giorno. **La Mist Stone va bene come tattica; gli altri artefatti alieni non sono la prima scelta**, si usano se servono 🗣. Abitanti al riparo (`E61`). Il bersaglio è "every attacker" (`V7`); un alleato che è in casa si nomina, perché non sia un bersaglio. Allarmi, luci e telefoni restano accesi; un prigioniero resta chiuso. Per chi tiene un punto valgono le veglie per uccidere (`V6`, `V12`). Chi ci sta vicino senza attaccare segue la sua regola, in «Fuori casa e riserbo» | ❓ in casa non è mai successo |
 | **Terremoto o guasto grave** | Prima si mette in sicurezza: main switch aperto, vapore chiuso, centrale aliena con "the primary power source shut and off". Baldrik guida la riparazione (`E56`), un'elfa cerca le perdite a orecchio (`E57`), Nyx fa il giro fuori (`E59`), Kacia guarda gli abitanti e Arzazi i cancelli (`E58`) | ✅ 13 dic, tutto riparato in un turno; la centrale aliena non c'era ancora ❓ |
 | **Incendio o fuga di acidi** | Via tutti dal posto, macchina spenta, vasi chiusi. Il fuoco si soffoca con cenere asciutta o sabbia, mai acqua su metallo fuso o macchine sotto corrente. Nyx dice a fiuto quando l'aria è pulita (`D8`) | ❓ nessun precedente |
 | **Ferito** | **Lo cura chi gli è più vicino e ha un kit nel Gear** (`E62`), non per forza Nymeris 🗣 (31 dic): il kit si guarda sulla scheda, non si dà per fatto. Se lì nessuno ce l'ha, il ferito va da chi ce l'ha. Kacia controlla gli altri (`E58`). Niente pesi e niente uscite finché la scheda segna ore da guarire | ✅ 23-25 dic, l'ustione di Varrik |
@@ -29,10 +29,10 @@
 **Sotto attacco, quattro domande prima di scrivere gli ordini** 🗣 (31 dic):
 1. **Chi attacca?** Quanti sono, da dove arrivano, che armi hanno.
 2. **Dove li fermiamo?** Quale punto del terreno ci dà un vantaggio.
-3. **Che cosa abbiamo addosso adesso?** Armi e artefatti, letti dalle schede di quel momento.
+3. **Che cosa abbiamo quel giorno?** Armi, trappole, fumogeni e mezzi, letti dalle schede e dall'inventario di quel momento.
 4. **Come li sorprendiamo?** Chi si nasconde, chi li blocca, chi chiude la via di fuga e con quale segnale.
 
-**Una regola sola**: ogni ordine di battaglia usa il terreno e almeno un vantaggio nostro, mai solo «difendi». `E63` è uno spunto, non un piano.
+**Una regola sola**: ogni ordine di battaglia usa il terreno e almeno un vantaggio nostro, mai solo «difendi».
 
 | Frase | Testo | Esito |
 |---|---|---|
@@ -40,10 +40,8 @@
 | Perdite trovate a orecchio `E57` | "use your elven hearing and precision to find every steam leak, then tighten every loose valve flange on fresh gaskets… Then stand by Baldrik when he raises steam slowly, listening at every joint for a hiss." | ✅ Evening del 13 (📜 "not a whisper of steam escaping") |
 | Controllo dei feriti e prova dei cancelli dopo un evento `E58` | "ask Kacia Binva to check every inhabitant for hurts from the earthquake…, and at the inner gate ask Arzazi to test every bar and alarm contact of both gates" | ✅ Evening del 13 (tutti controllati, nessun ferito) |
 | Giro dei danni intorno alla base `E59` | "with your directional sense of smell alert walk the slopes around Ironhaven, sniffing every fresh rock fissure for sulfur or bad volcanic air and every wall for new cracks, marking each one you find with a cairn of stones" | ✅ Evening del 13 |
-| Scudi al cancello `E60` | "Behind Inner Siege Gate 2 hold the gatehouse from cover to cover within call of Durin until dawn, your ceramic push shield raised and your Ray Gun that melts clean through anything in your bare hand. With your great troll strength keep both gates barred, fire on sight at every attacker that comes through, and call each one down aloud to Durin." | ❓ da provare. La guardia dei troll con lo scudo ha retto nella nave, ✅ 21-23 dic |
 | Abitanti al riparo `E61` | "ask Kacia Binva to keep every inhabitant inside Zone D until the gates are safe, and at the inner gate ask Arzazi to bar both gates, set every tripwire alarm and come inside Zone D" | ❓ da provare, dalle parole di `E58` |
 | Cura di un ferito `E62` | "clean the burns of [nome] and dress them with penicillin pads and clean bandages from your [kit, col nome della scheda]" | ✅ 23 dic (Nymeris su Varrik); ❓ con gli altri |
-| Spunto per un agguato all'ingresso `E63` | Aeryth: "On the lookout ledge above Exterior Gate 1, hidden in the green cloud of the Mist Stone in your open chest locket, wait until the bell rings and the attackers crowd the narrow chicane. Then with elven precision fire on sight at every attacker, the last one first, from cover to cover within call of Durin, your Ray Gun that melts clean through anything in your bare hand, and call each one down aloud to Durin. When the chicane is clear snap your chest locket shut." | ❓ da provare. Il terreno è la strettoia a V davanti al primo cancello, il segnale è la campana |
 
 ## 8. Zone
 - Chi è fuori casa comincia con "Staying in [zona]" oppure col viaggio; a casa la riga non serve. Niente parole di direzione, niente mete che stanno in un'altra zona; un riparo "dietro" sul bordo porta fuori: si scrive il posto dentro la zona. Rientrare costa un turno intero. **Le zone non ricordano ciò che succede nelle altre**: si osserva, si conta e si agisce da dentro, più volte. ⚙ `B2.1`
