@@ -781,3 +781,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - Ogni Pre-dawn, dal 1 gennaio, Aeryth passa da Doghdba e Zippy (scelta di Claude: lo fa già da tre notti): è fra i [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).
 - **L'addestramento si farà, ma non adesso** (Davide, 03:39): «è bellissimo e va [...] fatto [...] Mettiamolo nelle cose in sospeso [...] tra un giorno o due di tirarlo fuori di nuovo, perché è una cosa importante, non li stiamo usando quegli animali». Se ne riparla la sera del 1 gennaio; fino ad allora nessun ordine. Le cacce fuori casa restano sue.
+
+## Scorte, un custode per posto
+
+**Davide, 31 dicembre 2026, 03:44 di Dublino**, chiedendo chi tiene il conto di lingotti e materiali, sulla proposta di Claude di un custode per posto con Fabbro sulla terrazza: «E se invece di Fabbro mettessimo Lollino?».
+
+- **Kacia** giù in Zone D (cibo, pelli, filo, tela), **Lollino** sulla upper forge terrace (lingotti, barre, grafite, allumina), **Arzazi** in laboratorio quando è alla soda (acidi, soda, sali).
+- **Il rapporto è al Pre-dawn** (Davide, 03:45): «Sono d'accordo di avere queste 3 persone che tengono l'inventario [...] E si può fare al Pre-dawn comunque». Dal Pre-dawn del 1 gennaio Nymeris sente Kacia, uno dei nostri liberi Lollino e un altro Arzazi: le scorte del loro posto che servono ai lavori del giorno, prima quelle incerte, e che cosa sta finendo. Poi li mandano a dormire. Per quei due è la cosa breve prima del sonno.
+- Valgono le regole su [che cosa si conta](#che-cosa-si-conta-i-materiali-pronti) e [contare meno](#contare-meno-e-sapere-di-più). Di giorno non cambia niente.

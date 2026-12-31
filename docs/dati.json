@@ -128,8 +128,8 @@
    "ordini": [
     {
      "turno": "2026-12-31_06",
-     "breve": "Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro rivets crates",
-     "testo": "On the upper forge terrace tell Fabbro to rivet more equal steel crates for Kacia Binva's stores, his first job. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a flanged seat for each valve, true. Plug the seats, fill the ring with water and press it until every joint stays dry, tell Iris aloud the bore of every seat and put the alien Ray Gun Iris gives you in your pack."
+     "breve": "Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro finishes ladle, crust breaker and ingot molds",
+     "testo": "On the upper forge terrace tell Fabbro to finish the steel ladle, crust breaker and ten ingot molds for your aluminum cell. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a true flanged seat for each valve. Plug the seats, fill the ring with water and press it until every joint stays dry, tell Iris aloud the bore of every seat and put the alien Ray Gun Iris gives you in your pack."
     }
    ]
   }
@@ -996,6 +996,13 @@
      "turno": "",
      "corto": "Afternoon of Dec 30 ✓",
      "testo": "Afternoon of Dec 30 ✓: loaded with the first cryolite and alumina, anodes just above it, current path proved with a lamp. It stays loaded and switched off until the alien plant reaches its maximum power"
+    },
+    {
+     "nome": "Tools for the aluminum cell",
+     "segno": "adesso",
+     "turno": "2026-12-31_06",
+     "corto": "Fabbro finishes them",
+     "testo": "Midnight of Dec 29: ladle, crust breaker and molds for the ingots started, result not told. **Morning of Dec 31**: Fabbro finishes them"
     },
     {
      "nome": "Lithium ore",

@@ -22,7 +22,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Nymeris | Fires the third alumina; Lollino on new jars |
 | Gromm | Charges his Ray Gun at the station, meanwhile brings ash and sets fire bins in three rooms |
 | Baldrik | First arc weld: two steel sheets, then a small box that must hold water; gets a second Ray Gun |
-| Durin | Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro rivets crates |
+| Durin | Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro finishes ladle, crust breaker and ingot molds |
 
 ## Com'è andato l'ultimo turno
 
@@ -70,7 +70,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
 - **Brak II primary source** · si lavora a: Pump driven by the source, Measured power, Cooling for more than one megawatt; da fare 1, fatti 17
-- **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Big aluminum cell, Lithium ore; da fare 0, fatti 8
+- **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Pressure vessel, from bauxite to alumina, Big aluminum cell, Tools for the aluminum cell, Lithium ore; da fare 0, fatti 8
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito
 - **Selector telephone** · finito
