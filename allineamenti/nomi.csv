@@ -29,7 +29,9 @@ ceramica,Mill & Kilns,ceramic kiln|electric kiln
 frantoio,Mill & Kilns,stamp mill
 brick,Mill & Kilns,brick kiln
 mulino,Mill & Kilns,ball mill
+digestore,Mill & Kilns,digester
 stazione,Other,charging station|charging and motor testing station
 automa,Other,automaton
 filatoio,Other,motorized spinning wheel|spinning wheel
+celle_soda,Other,brine cells?\b|diaphragm (?:brine )?cells?\b
 centralino,Other,rotary selector switchboard|selector switchboard
