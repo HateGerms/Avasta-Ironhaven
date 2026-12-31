@@ -63,6 +63,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro, if free, begin the closed crucible
 - **How Prometheus makes its energy** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, after the fourth measurement, plant shut and off
 - **Home safety** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, because the Noon goes to the fourth measurement
+- **Useful artifacts, from the Cube** · entro l'Evening del 1 gennaio · Evening of Jan 1, after the answer on the energy
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
