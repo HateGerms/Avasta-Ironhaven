@@ -1,0 +1,232 @@
+{
+ "turno": "2026-12-31_18",
+ "destinazioni": [
+  "2026-12-31_22"
+ ],
+ "testi": {
+  "Vera": [
+   "At Baldrik's workbench on the upper forge terrace ask Baldrik aloud how his alien power plant could one day feed the aluminum cell, that wants only a few volts but thousands of amperes. Then take over Iris's small lithium cell from Nyx, melt its bath again at the electric arc forges and, your respirator mask on, feed it a gentle current from the rheostat. Skim every silver drop under the bell and seal it under melted tallow in a dry lidded jar, until no more drops rise."
+  ],
+  "Nyx": [
+   "In the chemistry laboratory tell Arzazi to run both brine cells in his lye protective set, mask and goggles on, his first job. Then, your respirator mask on, burn ground yellow sulfur with refined saltpeter in the lead chamber, charge after charge all shift, its smoke led out into the fumarole, and fill the empty kaolin jars of the stone acid rack with the sulfuric acid that gathers below. Let your directional sense of smell keep every joint tight."
+  ],
+  "Iris": [
+   "At your workbench on the upper forge terrace make two hand valves of copper and brass with snug leather packing, to fit the water pipes of Baldrik's alien power plant. Mount both on the Brak II, the plant shut and off, where its small electric pump and Durin's thermal pump join one loop, so that water can go through either pump alone. Turn each open and shut with water in the pipes until neither drips, then tell Baldrik aloud which way each one turns."
+  ],
+  "Julia": [
+   "In Zone D tell Lollino to dry his switch bases and fuse holders gently beside the warm hearth and then fire them hard in the electric ceramic kiln, and Kacia Binva to weave on, their first jobs. On the Central Promenade lift your twelve graphite plates clear and cover the steel tank of hot lye with a lid of sheet steel bolted down tight, so that nobody can fall in and nothing spills. Then at your workbench in Zone D wind the coils of a new electric motor, as far as the shift allows."
+  ],
+  "Varrik": [
+   "At Baldrik's workbench on the upper forge terrace, as soon as Baldrik has clad them in mesh, bolt Durin's two heavy new copper bars beside the main output bars of the alien power plant on the Brak II, shut and off, one to each pole, every contact bright and tight. Join the water pipe along each new bar to the plant's own loop with flexible water hoses and leather and copper couplings. With water in the pipes go over every bolt and joint until all is tight and dry, then tell Baldrik aloud."
+  ],
+  "Aeryth": [
+   "Unhook your 600 volt voltmeter from the instrument board of Baldrik's alien power plant, shut and off, and carry it to the main switchboard on the upper forge terrace. Read aloud the volts between its main copper bars, first with the electric arc forges off, then with one of them burning, and chalk both numbers on the wall beside it. Then hook the voltmeter back on the instrument board and tell Baldrik both numbers."
+  ],
+  "Drogath": [
+   "Walk with Gromm down the deep secondary tubes to the vein of pale green nickel ore and dark chromite that Durin marked with chalk. With your massive high carbon steel troll pick and your great troll strength dig all shift at the richest of it, or at the green malachite of the old ore workings if that vein is bare, staying clear of any weak roof, and load Gromm's carts full each time. At the end of the shift walk home beside Gromm to the loading bay in Zone D."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace ask Aron which machines he serviced and send him on to the milling machine, the trip hammer, the ball mill and the two boring machines, and tell Fabbro to finish his four new heater cages, their first jobs. Then press new seals of fine clay and ground graphite for the lid of the zinc retort and set them, and a new lead seal for its cooling trough. Then cut four more basalt heater cores, notched for the wire and wrapped tight in sheets of mica."
+  ],
+  "Gromm": [
+   "Hook Fabbro's second cart by its tow lug behind the Brak, your hovering cart, and go with Drogath down the deep secondary tubes to the vein of nickel ore and chromite that Durin marked with chalk. Bring home every full load he digs to the loading bay in Zone D, as many loads as you can, and Drogath with the last one. Then with the motorized capstan winch haul the ore up the skid way and heap it dry beside the big arc furnace on the upper forge terrace."
+  ],
+  "Baldrik": [
+   "First of all, at your workbench on the upper forge terrace lay long strips from your opened spool of micro YBCO conductive mesh along both of Durin's new copper bars, from end to end, clamp them down hard and tuck sheets of mica over any bare spot. Then, your alien power plant on the Brak II shut and off, drain its water loop, let Varrik bolt the bars on and Durin bring his thermal pump aboard, fill the loop again and run your small electric pump until water comes home from every pipe."
+  ],
+  "Durin": [
+   "Carry your thermal pump from the electric arc forges to Baldrik's workbench on the upper forge terrace and bolt its steel stand to the frame of the Brak II, beside the electric pump of the alien power plant, shut and off. Pipe its ring into the plant's own water loop, so that water runs from the cold vessel to the bus bars, home to the tank and on to the hot vessel. Turn the mouth of the safety valve away from all copper, work every joint until it stays dry and tell Baldrik aloud."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Asks Baldrik how the plant could feed the aluminum cell, then makes more lithium in the small cell"
+  ],
+  "Nyx": [
+   "Makes new sulfuric acid in the lead chamber"
+  ],
+  "Iris": [
+   "Makes two hand valves, to choose which pump cools the alien plant"
+  ],
+  "Julia": [
+   "Covers the tank of hot lye with a bolted lid, then starts a new electric motor"
+  ],
+  "Varrik": [
+   "Bolts Durin's two new copper bars on the alien plant, source off"
+  ],
+  "Aeryth": [
+   "Reads the volts of the house switchboard, with the forges off and on"
+  ],
+  "Drogath": [
+   "Digs nickel ore and chromite in the deep tubes, or copper ore"
+  ],
+  "Nymeris": [
+   "New seals for the zinc retort and four more heater cores; Aron goes on to five more machines"
+  ],
+  "Gromm": [
+   "Hauls the ore home with the Brak and, for the first time, the second cart"
+  ],
+  "Baldrik": [
+   "Wraps the new copper bars in alien mesh and fills the water loop again, source off"
+  ],
+  "Durin": [
+   "Mounts the thermal pump aboard the Brak II and joins it to the plant's water"
+  ],
+  "Kacia": [
+   "Weaves on at the loom"
+  ],
+  "Lollino": [
+   "Dries and fires the switch bases and fuse holders for the heaters"
+  ],
+  "Arzazi": [
+   "Runs both soda cells"
+  ],
+  "Aron": [
+   "Milling machine, trip hammer, ball mill and the two boring machines"
+  ],
+  "Fabbro": [
+   "Finishes four more cages for heaters"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    1126872098,
+    474,
+    2753546779
+   ]
+  ],
+  "Nyx": [
+   [
+    1221440285,
+    452,
+    3134839278
+   ]
+  ],
+  "Iris": [
+   [
+    1078919808,
+    455,
+    2705394279
+   ]
+  ],
+  "Julia": [
+   [
+    2814683910,
+    487,
+    3805394137
+   ]
+  ],
+  "Varrik": [
+   [
+    1866344055,
+    493,
+    2246117774
+   ]
+  ],
+  "Aeryth": [
+   [
+    1061502857,
+    419,
+    68999248
+   ]
+  ],
+  "Drogath": [
+   [
+    2022471785,
+    463,
+    4136050244
+   ]
+  ],
+  "Nymeris": [
+   [
+    791771783,
+    474,
+    3866909250
+   ]
+  ],
+  "Gromm": [
+   [
+    710262561,
+    456,
+    3197292460
+   ]
+  ],
+  "Baldrik": [
+   [
+    2997168064,
+    490,
+    708799855
+   ]
+  ],
+  "Durin": [
+   [
+    1970287959,
+    485,
+    4205260642
+   ]
+  ],
+  "Kacia": [
+   [
+    770117625,
+    194,
+    3235476190
+   ]
+  ],
+  "Lollino": [
+   [
+    770117625,
+    194,
+    3235476190
+   ]
+  ],
+  "Arzazi": [
+   [
+    2996991314,
+    126,
+    1664798461
+   ]
+  ],
+  "Aron": [
+   [
+    16163117,
+    233,
+    1294632878
+   ]
+  ],
+  "Fabbro": [
+   [
+    16163117,
+    233,
+    1294632878
+   ]
+  ]
+ }
+}
