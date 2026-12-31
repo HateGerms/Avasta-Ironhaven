@@ -845,7 +845,8 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Morning del 1 gennaio**: Gromm misura la strada della vena mentre porta un carico (punto più stretto, curva più secca, gradini), Drogath comincia a spianarla con un Ray Gun e il piccone.
 - **Prima le misure, poi il Brak III**: la strada decide quanto può essere grande, quindi nessun ordine per telaio o trattore prima dei numeri di Gromm.
 - Fino ad allora il Brak di oggi viaggia com'è, e il secondo carro resta fermo: è il telaio proposto per il trattore. Alle 19:55: «Che abbiano tutti gli strumenti adatti per il lavoro»: al Pre-dawn del 1 gennaio si fanno due mazzapicchi, due paia d'occhiali e l'asta per misurare; al Morning i guanti per Drogath. Il progetto lo tiene il thread della tecnologia.
-- **Motore del trattore** (Davide, 22:57): «Ok. Ma facciamolo bello. Cosa suggerisci?», alla proposta di un motore alieno con una cella, e un secondo motore solo se non basta. È un'eccezione per il trattore: per le altre macchine i motori alieni [restano a Baldrik](tecnologia.md). L'aspetto lo sta scegliendo.
+- **Motore del trattore** (Davide, 22:57): «Ok. Ma facciamolo bello. Cosa suggerisci?», alla proposta di un motore alieno con una cella, e un secondo motore solo se non basta. È un'eccezione per il trattore: per le altre macchine i motori alieni [restano a Baldrik](tecnologia.md). Muso a teschio (Davide, 22:58): «Teschio. Alla mad max». Il nome non è ancora scelto.
+- **Il Brak III si chiama Ribcage** (Davide, 23:00): «Ribcage. Ribaltabile». Capiente, e col cassone che si ribalta per scaricare.
 - **Alluminio-litio già in casa**: nel Brak III vanno le barre, il pezzo col gancio di Iris, i supporti da fucile di Varrik, i sabot fuori misura e l'elmo di Nymeris, che si smonta solo dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
 
 ## La centrale si chiama Prometheus
