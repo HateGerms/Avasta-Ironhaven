@@ -766,3 +766,10 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **In cima le tre domande prima di ogni ordine**: c'è già? Il materiale basta? Se manca, qual è il ripiego? Erano in tre punti diversi.
 - **Dal [giro](../operativa/giro.md) sono passate nel nucleo** le regole su come si scrive un ordine: il numero degli artefatti, il pezzo forse già finito, gli strumenti importanti. Il Ray Gun per scavare e i conti a voce erano scritti due volte.
 - **Kacia, ogni notte**: i totali delle scorte che servono ai lavori del giorno, prima quelle incerte, e sempre i giorni di cibo e che cosa sta finendo. Il nucleo diceva ancora «totali» senza dire di che cosa.
+
+## Lavori pericolosi agli abitanti
+
+**Davide, 31 dicembre 2026, 03:06 di Dublino**, alla domanda se togliere i due divieti che contraddicevano «[tutti sanno fare tutto](#tutti-sanno-fare-tutto-arzazi-alla-soda)»: «Gli abitanti possono fare anche lavori pericolosi se hanno l'equipaggiamento giusto e se gli è stato mostrato almeno una volta come si fa [...]. È inutile mandare qualcuno a fare dei lavori pericolosi se non hanno un respiratore o se non hanno, non lo so, occhiali di protezione [...]. E i troll non fanno lavori di fino, te lo confermo.»
+
+- **Due condizioni insieme**: l'equipaggiamento addosso, nominato nell'ordine, e almeno una volta accanto a chi lo sa fare. La regola è nel [nucleo](../fonti/04.md#abitanti-principio-10).
+- **Ai troll niente lavori di fino**: confermato. Dei lavori pericolosi ai troll Davide non ha parlato: resta la regola di prima.
