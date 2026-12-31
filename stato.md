@@ -99,6 +99,6 @@ Da [segnalazioni](allineamenti/segnalazioni.md): da mandare 0; mandati, in attes
 
 ---
 
-[Attese](attese.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Manutenzione](allineamenti/manutenzione.md) · [Drone163](allineamenti/drone163.md) · [Decisioni](allineamenti/decisioni.md) · [Giro](operativa/giro.md) · [Atlas oggi](https://hategerms.github.io/Avasta-Ironhaven/)
+[Attese](attese.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Manutenzione](allineamenti/manutenzione.md) · [Drone163](allineamenti/drone163.md) · [Decisioni](allineamenti/decisioni.md) · [Giro](operativa/giro.md) · [Atlas Today](https://hategerms.github.io/Avasta-Ironhaven/)
 
 L'ultima versione scritta a mano, della Midnight del 28 dicembre 2026, resta nella [cronologia](https://github.com/HateGerms/Avasta-Ironhaven/blob/00d34c1/stato.md).

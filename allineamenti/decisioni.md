@@ -2,7 +2,7 @@
 
 Qui stanno le decisioni in vigore, in ordine di tempo. Un titolo che è un rimando porta al suo testo in [archivio](../storico/decisioni-archiviate.md): quella decisione è conclusa o superata.
 
-[Stato vivo](../stato.md) · [Attese e scadenze](../attese.md) · [Lezioni approvate](strategie.md) · [Preparazione del piano](../storico/strumenti-2026-12-27/README.md#verifica-degli-obiettivi-prima-del-piano)
+[Stato vivo](../stato.md) · [Attese e scadenze](../attese.md) · [Lezioni approvate](strategie.md) · [Giro](../operativa/giro.md)
 
 ## Regola permanente approvata il 24 dicembre 2026
 
@@ -29,7 +29,7 @@ Davide ha chiesto di salvare subito su GitHub e verificare ogni decisione, prefe
 
 ## Autonomia in assenza di Davide
 
-**25 dicembre 2026 · Davide, Dublino, dopo il Noon.** Vale per tutti i giri e le riprese. Se Davide non è disponibile o non risponde a una domanda sul turno, ChatGPT decide e procede autonomamente entro il mandato. Una domanda di consiglio non sospende il giro. Valutare cronache, schede, priorità e rischi, scegliere l’azione utile meglio sostenuta dai fatti e riferire qui la scelta, il motivo e l’esito. Se arriva una risposta, applicarla alle azioni ancora possibili senza duplicare il turno.
+**25 dicembre 2026 · Davide, Dublino, dopo il Noon.** Vale per tutti i giri e le riprese. Se Davide non è disponibile o non risponde a una domanda sul turno, il gestore decide e procede autonomamente entro il mandato. Una domanda di consiglio non sospende il giro. Valutare cronache, schede, priorità e rischi, scegliere l’azione utile meglio sostenuta dai fatti e riferire qui la scelta, il motivo e l’esito. Se arriva una risposta, applicarla alle azioni ancora possibili senza duplicare il turno.
 
 Questa delega sostituisce l’attesa di una risposta per le decisioni operative. Resta a Davide ciò che ha riservato espressamente. Rispettare pause, progetti sospesi, limiti di accesso e interventi manuali. Se mancano dati o verifiche obbligatorie, resta un conflitto concreto o serve un permesso riservato, avvisarlo subito, fermare solo le azioni coinvolte e proseguire le altre. In pericolo immediato difendere la squadra e la casa come già previsto.
 
@@ -37,7 +37,7 @@ Questa delega sostituisce l’attesa di una risposta per le decisioni operative.
 
 ## Progetti tecnologici e ritmo di Avasta
 
-**25 dicembre 2026 · Davide, conferma in chat, ora di Dublino.** L’autonomia sul progresso tecnologico accordata il 22 dicembre alle 17:39 spetta al gestore incaricato da Davide, ChatGPT o Claude, in tutti i rami. Il gestore e la squadra di Ironhaven riprendono gli [obiettivi 2 e 6](../storico/riordino-2026-12-31/obiettivi.md#percorso-di-sviluppo) senza dipendere da Roger. Il catalogo dei pezzi della nave e degli artefatti e lo sviluppo del laboratorio seguono la [scala tecnologica](../storico/riordino-2026-12-31/scala.md). Restano sospesi gli obiettivi 8–10 (riproduzione dei pezzi alieni, macchina di punta e L.U.N.A.) e l’androide. Restano a Davide le scelte riservate. La conferma non cambia il gestore, le pause o i permessi di accesso.
+**25 dicembre 2026 · Davide, conferma in chat, ora di Dublino.** L’autonomia sul progresso tecnologico accordata il 22 dicembre alle 17:39 spetta al gestore incaricato da Davide, ChatGPT o Claude, in tutti i rami. Il gestore e la squadra di Ironhaven riprendono gli [obiettivi 2 e 6](../storico/riordino-2026-12-31/obiettivi.md#percorso-di-sviluppo) senza dipendere da Roger. Il catalogo dei pezzi della nave e degli artefatti e lo sviluppo del laboratorio seguono la [scala tecnologica](tecnologia.md). Restano sospesi gli obiettivi 8–10 (riproduzione dei pezzi alieni, macchina di punta e L.U.N.A.) e l’androide. Restano a Davide le scelte riservate. La conferma non cambia il gestore, le pause o i permessi di accesso.
 
 [Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#progetti-tecnologici-e-ritmo-di-avasta).
 
@@ -71,7 +71,7 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 **25 dicembre 2026 · Davide, Dublino, dopo il Noon.** Lo scopo è preservare nel tempo l’identità e la disponibilità di ciò che abbiamo costruito. Durante la lavorazione i singoli componenti possono restare al banco. Quando il prodotto è finito e trasportabile, farlo prendere al personaggio incaricato e verificarne la presenza nel Gear. Conservare i dettagli che lo distinguono, compresi quantità e contenuto quando contano. Valutare caso per caso i lotti in attesa di impiego, tenendo conto di capienza, salute e prossima lavorazione. Restano valide le assegnazioni specifiche di bottino e artefatti. [Corredi](../fonti/04.md#ogni-ordine-dice-da-dove-dove-e-verso-dove-principio-2) · [Gear](../fonti/11.md#L8-L10).
 
-**Ordini.** Applicare il [principio 5](../fonti/04.md#il-narratore-fa-accadere-ciò-che-legge-principio-5) anche alle ispezioni. Formulare in positivo il compito e il risultato osservabile. Evitare di suggerire guasti ipotetici o di ripetere fallimenti al narratore. Per la fonte primaria sul Brak II partire dai segni visibili e dalle funzioni documentate. La fonte è spenta e il funzionamento resta da dimostrare. Mantenere i controlli previsti, le condizioni di arresto e la registrazione fedele di tutti gli esiti.
+**Ordini.** Applicare il [principio 5](../fonti/04.md#il-narratore-fa-accadere-ciò-che-legge-principio-5) anche alle ispezioni. Formulare in positivo il compito e il risultato osservabile. Evitare di suggerire guasti ipotetici o di ripetere fallimenti al narratore. Per la fonte primaria sul Brak II partire dai segni visibili e dalle funzioni documentate. Mantenere i controlli previsti, le condizioni di arresto e la registrazione fedele di tutti gli esiti.
 
 ## Contatto con Drone163
 
@@ -133,7 +133,7 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 In `strumenti/check.py` cade il blocco «rapporto a voce di routine»: un conteggio detto a voce in coda a un lavoro («tell Kacia Binva aloud how many…») passa di nuovo. Tolti quattro avvisi che non bloccavano: i due sulle doti di razza, che si contraddicevano, quello sui caratteri liberi con tre frasi e i promemoria finali sui vecchi documenti 02a, 10 e 12. Restano tutti gli altri blocchi, compresi «try to», sonno, turno pieno, Gear, viaggi, artefatti e munizioni. Le doti di razza e gli strumenti importanti, come la Light Glass, si scrivono negli ordini quando servono: lo ricorda chi scrive, non più un avviso. Autotest 46 casi, 174 test.
 
-Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a mano sulle caselle non serve («Non lo farò mai. O quasi mai. Quindi inutile»): si toglie da `strumenti/giro.py` quando si riscrive quella parte.
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#controllo-dei-prompt-alleggerito).
 
 ## Mestieri degli abitanti
 
@@ -156,9 +156,9 @@ Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a
 4. **Motivazioni scritte** · tolte mandato, strategie, riesame e critica con i loro programmi. Restano la lista di ciò che scade, quattro domande sull'insieme degli ordini (qualità degli ordini), un piano semplice coi soli testi salvato prima di scrivere, e il «chi fa cosa» per Davide.
 5. **Progetti** · una tabella dei progetti con obiettivo, pezzi grossi, chi li fa in parallelo, scorte e stato. Aspetta solo ciò che dipende davvero da un altro pezzo. Tre o quattro progetti aperti insieme. La riga vale come scheda del progetto.
 6. **Misure** · tabella delle scorte e tabella delle rese per turno, come le tarature di novembre. Davide: «Proviamo». Che cosa si dice a voce sta solo nella [regola dei custodi](#scorte-un-custode-per-posto).
-7. **Peso** · procedura di una pagina e meno della metà dei programmi: restano `check.py`, `gear.py`, `giro.py` ridotto, `manutenzione.py` e `componenti.py`; gli altri vanno in archivio in `storico/`. Una regola nuova solo se lo stesso errore capita due volte; se entra una riga nella procedura, ne esce un'altra. Tolta anche la protezione delle modifiche manuali di Davide (23:51).
+7. **Peso** · procedura di una pagina e meno della metà dei programmi: quelli rimasti sono negli [strumenti](../strumenti/README.md), gli altri in `storico/strumenti-2026-12-27/`. Una regola nuova solo se lo stesso errore capita due volte; se entra una riga nella procedura, ne esce un'altra.
 
-Riscrittura fatta il 27 dicembre alle 01:33: `giro.py` ridotto è diventato `piano.py`, la procedura è [operativa/giro.md](../operativa/giro.md) e gli altri programmi sono in `storico/strumenti-2026-12-27/`. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#sistema-degli-ordini-semplificato).
 
 ## Telefono a selettore e posta pneumatica in pausa
 
@@ -176,12 +176,12 @@ Riscrittura fatta il 27 dicembre alle 01:33: `giro.py` ridotto è diventato `pia
 
 **27 dicembre 2026 · Davide, Dublino, 01:56-02:02.** Davide chiede conto della scelta di Claude di non rileggere più 04 e 11 per intero («analizza se ha senso non leggere 4 e 11», «rileggerli sei volte al giorno serve a produrre risultati migliori?»). Analisi di Claude: i due file sono circa 87.000 caratteri; in 04 solo 16 regole su 191 sono segnate come verificate dal programma, in 11 nessuna su 43; il Pre-dawn del 27, scritto senza rilettura, ha avuto undici errori corretti prima del turno, tre dei quali trovati solo al ricontrollo chiesto da Davide. Rileggere tutto non migliora la scelta del lavoro, ma evita errori di formulazione, e serve solo la parte che vale per ogni ordine. Davide: «Se pensi che valga la pena ristrutturare, fallo.»
 
-Il file 04 è diviso in due, senza cambiare il testo delle regole:
+Il file 04 è diviso in due:
 
-- **[Nucleo](../fonti/04.md)**, circa 33.000 caratteri · principi da 1 a 7, forme dell'ordine, abitanti, razze, sonno, oggetti alieni, armi, lingua. Si rilegge per intero a ogni giro, insieme alle regole in breve e alle sezioni D, E e G del file [11](../fonti/11.md).
-- **[Regole per situazione](../fonti/04-situazioni.md)**, circa 38.000 caratteri · zone, fuori casa e riserbo, modelli di frase, veglie, missioni, doti di razza, effetti degli artefatti e Light Glass. Si aprono solo quando il turno le richiede.
+- **[Nucleo](../fonti/04.md)**: si rilegge per intero a ogni giro, insieme alle regole in breve e alle sezioni D, E e G del file [11](../fonti/11.md).
+- **[Regole per situazione](../fonti/04-situazioni.md)**: si aprono solo quando il turno le richiede.
 
-Da verificare in due o tre giorni sul segno per ordine: se gli errori di formulazione salgono, il nucleo si allarga.
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#lettura-delle-regole-a-ogni-giro).
 
 ## Nerf del Light Glass
 
@@ -211,9 +211,9 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - **19:13.** «Una cosa, non serve nominare gli effetti degli oggetti per questo caso. Solo i nomi.»
 
-- **19:26.** «Ok di batterie voglio dargli qualcosa che non sia unico. Quindi doppioni.» La cella rettangolare del sacco è una sola: tolta dall'ordine di Baldrik alle 19:28, riletto dal server. Resta 1 delle 3 ausiliarie. I doppioni fra le celle sono le 3 ausiliarie del sacco e le 2 attive: chiesto a Davide se la seconda batteria è un'altra ausiliaria o una delle due attive. Finché non risponde ne passa una sola.
+- **19:26.** «Ok di batterie voglio dargli qualcosa che non sia unico. Quindi doppioni.»
 
-**Esito, Midnight del 27** ([registro](../registri/2026-12-27_22.md)): consegna riuscita per intero. Gundren era al suo banco sulla upper forge terrace; le tre schede sono scese esattamente come in tabella. [Tabella degli artefatti](artefatti.md) aggiornata.
+Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22.md)).
 
 [Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#oggetti-a-gundren).
 
@@ -272,19 +272,20 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - La **vasca dello zinco** è **sospesa**. Il suo strumento ad ago per correnti forti (ordine a Iris della notte del 23) non è mai stato costruito. Lo zinco per l'ottone viene dalla storta dello zinco, che funziona; la vasca è costruita e a tenuta, mai usata, e non accorcia la linea delle munizioni. Si riprende solo se serve zinco più puro o la zincatura del ferro.
 - Strumenti ad ago che ci sono già: tre sul quadro principale (16 dicembre), il galvanometro con la scala, quello della stazione di Roger (Morning del 18).
-- **Strumento per la fonte.** Claude aveva scritto che per le letture alle prove della fonte bastava uno di questi. Davide, 02:14: «No costruiamone uno.» Si costruisce uno strumento ad ago nuovo per le prove della fonte del Brak II: Aeryth, al Noon del 28, finito prima della prima accensione.
+
 - Il **maglio con la Repeated Motion Stone** e il **primo drone** sono proposte di Claude del 26 dicembre non scelte: restano idee, non aspettano una risposta. La missione nella Dire Jungle resta una scelta di Davide, senza domande aperte.
-- La sezione «In attesa di Davide» di `stato.md` tiene solo le domande davvero aperte: da oggi è vuota.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#vasca-dello-zinco-sospesa).
 
 ## Trecento colpi coi materiali ideali
 
 **Davide, 28 dicembre 2026, 02:24-02:32 di Dublino.** Sugli inneschi: «meglio ottone o rame per i sabot?», poi «*ottone». Alla proposta di cambiare subito il Morning di Julia: «No. Aspetta.» Poi: «Dobbiamo arrivare a 300 sabot completi con i penetratori e tutto. Dei materiali ideali.»
 
 - **Obiettivo nuovo della linea delle munizioni: 300 colpi completi**, ognuno col materiale migliore per il suo pezzo. Claude lo legge come 300 cartucce finite (sabot, penetratore, bossolo, innesco, polvere).
-- **Davide, 03:05-03:06.** «Ok allora vediamo i materiali migliori per ogni pezzo»; «No questo va benissimo. Allora 300 con questi materiali.» **Obiettivo: 300 colpi completi** con sabot di lega alluminio-litio della nave, bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera. Mancano al 28 dicembre: 231 sabot, 236 bossoli, 236 coppette d'ottone, 264 penetratori. Da verificare quante lamiere di lega restano sul Brak II e quanto zinco c'è per l'ottone.
-- **Davide, 03:29.** «Creare la lega alluminio litio dei pezzi della nave»; alla domanda di Claude: «Produrla da zero», e per gli ordini «Scrivi qui». Quando finiscono le lamiere della nave, i sabot si fanno di **lega alluminio-litio prodotta in casa**, non d'alluminio semplice: sostituisce la scelta delle 03:09. Il litio in casa non è ancora trovato: Durin lo cerca nella muscovite pegmatite intrusion. Le bozze degli ordini le scrive Claude in chat; nel piano solo col sì di Davide.
-- **Davide, 03:37.** «Smettiamo di produrre i sabot per il momento. Recuperiamo i materiali.» **Produzione dei sabot sospesa** finché Davide non la riapre: nessun ordine a Iris, Lollino o Fabbro per farne, nemmeno con le lamiere della nave. Claude legge «i materiali» come quelli della lega alluminio-litio: gli ordini approvati per il Noon restano. I 69 sabot già fatti restano al banco e si usano per le cartucce; penetratori, bossoli, inneschi, polvere e montaggio vanno avanti, perché Davide ha fermato solo i sabot.
-- **Davide, 03:46.** «libera quelli che stanno producendo i sabot e gli altri componenti (tranne la polvere)». **Sospesi per ora sabot, penetratori, inneschi, bossoli e montaggio delle cartucce**; la polvere continua, col salnitro. Chi si libera fa le attrezzature della lega. Corretti sul sito i Morning di Julia, Varrik, Durin e Nymeris ([piano](../piani/2026-12-27_22.json)).
+- **Davide, 03:05-03:06.** «Ok allora vediamo i materiali migliori per ogni pezzo»; «No questo va benissimo. Allora 300 con questi materiali.» **Obiettivo: 300 colpi completi** con sabot di lega alluminio-litio della nave, bossoli e coppette d'innesco d'ottone, penetratori d'acciaio al tungsteno, polvere nera. Quanti ce ne sono di ogni pezzo è nelle [scorte](scorte.md).
+- **Davide, 03:29.** «Creare la lega alluminio litio dei pezzi della nave»; alla domanda di Claude: «Produrla da zero», e per gli ordini «Scrivi qui». Quando finiscono le lamiere della nave, i sabot si fanno di **lega alluminio-litio prodotta in casa**, non d'alluminio semplice: sostituisce la scelta delle 03:09.
+- **Davide, 03:37.** «Smettiamo di produrre i sabot per il momento. Recuperiamo i materiali.» **Produzione dei sabot sospesa** finché Davide non la riapre: nessun ordine a Iris, Lollino o Fabbro per farne, nemmeno con le lamiere della nave. Claude legge «i materiali» come quelli della lega alluminio-litio. I sabot già fatti restano al banco.
+- **Davide, 03:46.** «libera quelli che stanno producendo i sabot e gli altri componenti (tranne la polvere)». **Sospesi per ora sabot, penetratori, inneschi, bossoli e montaggio delle cartucce**. Dalle 13:19 è chiusa anche la [polvere](#polvere-nera-basta-produrla-tutta-a-gundren).
 
 [Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#trecento-colpi-coi-materiali-ideali).
 
@@ -294,15 +295,16 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - Dall'Evening del 28 **le deleghe e i conti a distanza passano per il telefono a selettore**, non più per il tubo acustico. Chi è sulla upper forge terrace chiama dal centralino (📜 "the six-station rotary selector switchboard") la stazione dove sta l'abitante: Kacia's hall, the chemistry laboratory, the gate by the strong room, Aron's post, the mouth of the secondary tubes.
 - Chi è nello stesso posto dell'abitante gli parla a voce, come prima.
-- Provato finora solo dal centralino verso le stazioni (📜 "a call turned on the switchboard rings it"). Una chiamata da un'altra stazione è da provare. Se la cronaca mostra che una chiamata non passa, per quel caso si torna al tubo e lo si annota.
+- Funziona anche fra una stazione e l'altra: all'Evening del 28 Nymeris chiama il cancello dal laboratorio e Arzazi risponde. Se una chiamata non passa, per quel caso si torna al tubo e lo si annota.
 - [Frase modello](../fonti/04-situazioni.md) `E16b`, passata da check.py.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#telefono-al-posto-del-tubo-acustico).
 
 ## Polvere nera: basta produrla, tutta a Gundren
 
 **Davide, 28 dicembre 2026, 13:19 di Dublino.** «Ok basta produrre polvere da sparo. Finiamo tutti i batch e diamo tutto a Gundren quando possibile.»
 
-- **Niente più lotti di polvere nera.** Si finiscono quelli già cominciati: all'Afternoon del 28 Arzazi sigilla i lotti asciutti della nicchia calda e li porta nel magazine vault; un lotto ancora umido si sigilla quando è asciutto. Niente più crosta di salnitro raccolta per la polvere. Lo zolfo serve ancora per l'acido.
-- **Davide, 13:26.** «Ok» alla proposta di Claude: **dall'Evening del 28 Arzazi lavora con Lollino ai mattoni refrattari** per la cella dell'alluminio, coi mestieri degli abitanti ([lega](progetti.md)). Delega da chi è sulla upper forge terrace accanto a Lollino, o per telefono.
+- **Niente più lotti di polvere nera.** Niente più crosta di salnitro raccolta per la polvere. Lo zolfo serve ancora per l'acido.
 
 [Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#polvere-nera-basta-produrla-tutta-a-gundren).
 
@@ -413,9 +415,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 **Davide, 29 dicembre 2026, 04:06 di Dublino**: «No niente legna. Abbiamo la great magma furnace.» Poco prima, alle 04:05: «Si facevamo centinaia di mattoni alla volta. Sull altra fornace.» I mattoni si cuociono alla Great Magma Furnace, sul pendio est, e non si brucia legna. Lo aveva già detto il [17 dicembre](../storico/registri/07zzza-stato-17-dicembre-giorno.md).
 
 - Nell'ordine si scrive il calore del vulcano, 📝 "in the volcano heat of the Great Magma Furnace": il 19 dicembre, lì, Aron ha buttato legna nel focolare ([registro](../storico/registri/07zzzk-stato-19-dicembre-giorno.md)).
-- Quando cominciare e chi porta giù i mattoni asciutti lo sceglie il gestore. Il pendio est è fuori casa: Aron ci va da solo.
-- I 500 mattoni cotti del [13-14 novembre](../storico/registri/07a-registri-novembre-condensati.md) sono di prima della Great Magma Furnace, quindi con ogni probabilità dell'eastern brick kiln: quanti ne tenga la Great Magma Furnace è da verificare.
-- **Si contano a ogni cottura** (Davide, 04:13: «dobbiamo monitorare quanti ne fa. Perché se ne fa più di 16, allora stiamo sprecando un'infinità di tempo anche con Arzazi»). Chi scarica dice a voce il numero. Servono anche quanti ne pressano Lollino e Arzazi insieme in un turno, finora non detto, e quanti ne vuole la cella dell'alluminio, mai scritto. I numeri vanno nelle [scorte e rese](scorte.md); se la fornace ne cuoce più del forno elettrico, il gestore rivede il ritmo e il posto di Arzazi. Il confronto si segue nelle [attese](../attese.md).
+- Il pendio est è fuori casa: Aron ci va da solo.
+
+- **Quanti ne cuoce** (Davide, 04:13: «dobbiamo monitorare quanti ne fa»): 80 buoni su 84, due volte di fila, contro i 18 del forno elettrico ([rese](scorte.md#rese-per-turno)). I mattoni della cella dell'alluminio sono fatti e la fornace è ferma.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#mattoni-alla-great-magma-furnace).
 
 ## [Recipiente di piombo a Varrik](../storico/decisioni-archiviate.md#recipiente-di-piombo-a-varrik)
 
@@ -427,8 +431,10 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Poi un solo carro in più**, gemello del carro a ruote flangiate con culla, su misura per le casse. Altri per ora no: a tirare i carichi pesanti sono soprattutto Drogath e Gromm, e resterebbero fermi.
 - Fonte e lega vengono prima: questo va nei buchi, un paio di turni di un nano con Fabbro. Turno e persone li sceglie il gestore. Prima si guarda se il ferro basta. [Progetto](progetti.md#8-crates-and-second-cart).
 - **Materiali: tutto in acciaio** (Davide, 04:22). Alla proposta di usare legno duro, o lamiera se il legno è poco, Davide risponde «Ok.» e poi «Il legno è poco..»: le casse si fanno tutte di lamiera d'acciaio, dal ferro nativo. D'acciaio anche il telaio del carro («Ok.»), come ruote a flangia, assi e perni. Non si usano rame, cuoio e acciaio da utensili.
-- **La cassa della cella dell'alluminio ha la precedenza sull'acciaio**: casse e carro si fanno con quello che avanza.
+
 - I [binari](#fonte-binari-e-gundren) restano in pausa.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#casse-per-kacia-e-secondo-carro).
 
 ## Scala tecnologica e primi tre passi
 
@@ -463,11 +469,13 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 **Davide, 29 dicembre 2026, 04:48 di Dublino**: «La fonte deve essere autonoma. Senza far affidamento sull uso esterno del volt. E bisogna capire quanto sia potente. È una centrale elettrica aliena. Perdio.»
 
-- **Autonoma**: la fonte fa girare da sola la pompa del raffreddamento. Oggi la pompa va sul Volt. Riuscito vuol dire: la fonte parte e resta accesa col Volt staccato.
-- **Quanto è potente**: volt e ampere detti a voce con un carico vero, e quanto regge accesa. Lo strumento di Aeryth arriva a 60 ampere, quindi quello per correnti grandi passa avanti.
-- **Carico a gradini.** Davide, 04:50: «Guarda che molto probabilmente sarà potentissima.» È una sua attesa, non una misura. Claude gestore ne ricava: mai la terrazza intera al primo colpo; a ogni gradino si guarda se cavi, interruttore a coltello e fusibile di Varrik bastano, perché erano fatti per la prova.
-- Primo passo, scelto da Claude gestore: al Morning del 29 cambia l'ultima frase di Baldrik, che dice a Varrik che cosa serve alla fonte per far girare la pompa. La prova col motore resta uguale.
+- **Autonoma**: la fonte fa girare da sola la pompa del raffreddamento. Riuscito vuol dire: la fonte parte e resta accesa da sola.
+- **Quanto è potente**: volt e ampere detti a voce con un carico vero, e quanto regge accesa. Prima misura, all'Afternoon del 30: circa un megawatt, ed è un minimo ([progetto](progetti.md#2-brak-ii-primary-source)).
+- Davide, 04:50: «Guarda che molto probabilmente sarà potentissima.»
+
 - L'apertura della fonte resta [col sì di Davide](#apertura-della-fonte-per-prudenza).
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#fonte-autonoma-e-potenza-misurata).
 
 ## La centrale più potente mai vista
 
@@ -493,9 +501,9 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 **Davide, 29 dicembre 2026, 08:50 di Dublino**: «Ok, allora testiamo la fonte e poi decideremo […]. Dobbiamo capire intanto che cos'è questa fonte e quanta energia può dare, capisci?»
 
-- La scelta fra rete della terrazza e cella dell'alluminio aspetta la prova. Il coordinatore aveva proposto la cella con la Great Dynamo e la fonte libera per qualcosa di più grande: **non è approvato**.
-- Nell'ordine dell'accensione, oltre a volt e ampere, il narratore deve dire che cos'è la fonte e quanta energia può dare. Lo dice Baldrik a voce, con la macchina accesa davanti.
-- Gli ordini del Noon del 29 restano com'erano: montano la centrale, a fonte spenta.
+- **Che cosa alimenta per prima lo decide Davide.** La cella dell'alluminio [aspetta](#la-cella-dellalluminio-aspetta) la massima potenza.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve).
 
 ## [Il palmo nudo sulla fonte](../storico/decisioni-archiviate.md#il-palmo-nudo-sulla-fonte)
 
@@ -504,15 +512,18 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 **Davide, 29 dicembre 2026, 12:44 di Dublino**: «Il [Brak II], che sia chiaro, […] deve rimanere un floating cart, cioè l'idea era di tenere questa fonte mobile per il momento, utilizzandola, mettendola sopra al [Brak II], quindi il [Brak II] non deve perdere la sua funzionalità».
 
 - La fonte e i pezzi della centrale viaggiano sul Brak II, montati sul carro e mai a terra. Vale anche per le sbarre di rame di Varrik.
-- Al Noon del 29 il narratore l'ha fermato con cunei e telaio di basalto e legno: all'Evening Baldrik li toglie e prova che il carro si sollevi e si muova con tutto sopra.
+
 - Negli ordini, per il Brak II e la centrale, niente "fixed in place", "foundation" o "stationary": si scrive che i pezzi sono imbullonati sul carro e viaggiano con lui.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#il-brak-ii-resta-un-carro-sospeso).
 
 ## Due batterie aliene nella centrale, non di più
 
 **Davide, 29 dicembre 2026, 13:07-13:08 di Dublino**: «quando sarà il momento di usare le batterie aliene, una e una, non di più, ok? Non farti fregare dal narratore che te le fa mettere tutte.» Poi, alla domanda di Claude: «una attiva e una ausiliare.»
 
-- Nella centrale sul Brak II restano **una cella attiva e una ausiliaria**. Tutte le altre stanno nello zaino di Baldrik, compresa quella del Volt quando si smonta. Se il narratore ne chiede altre, no.
-- Al Noon del 29 Baldrik le aveva collegate tutte, perché il nostro ordine diceva "active and auxiliary alien power cells". Dall'Afternoon stacca quelle in più.
+- Nella centrale sul Brak II restano **una cella attiva e una ausiliaria**. Tutte le altre stanno nello zaino di Baldrik. Se il narratore ne chiede altre, no.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#due-batterie-aliene-nella-centrale-non-di-più).
 
 ## [Prima la stima di Baldrik, poi la misura](../storico/decisioni-archiviate.md#prima-la-stima-di-baldrik-poi-la-misura)
 
@@ -524,7 +535,9 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - Calla e Gundren vanno dove vogliono, upper forge terrace compresa. Sostituisce il divieto del 22 dicembre per Calla («mai sulla upper forge terrace»).
 - Davide ha nominato solo loro due: per gli altri ospiti il riserbo resta com'era. Degli scambi non ha parlato: la regola non cambia.
-- Calla dorme in una stanza comune. Il turno d'arrivo non si sa; al cancello non c'è nessuno fisso, perché Arzazi è ai mattoni. Dal Noon del 29 Kacia le apre se suona, con una riga nell'ordine di Vera.
+- Calla dorme in una stanza comune.
+
+[Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#calla-e-gundren-liberi-anche-in-terrazza).
 
 ## Pagina in inglese e a categorie
 

@@ -212,7 +212,7 @@ def registra(turno, citati, richieste, chiudi=False):
         testo, quante = re.subn(modello, r"\g<1>" + turno + r"\g<2>", pagina_a_mano.read_text(encoding="utf-8"))
         assert quante == 1, pagina_a_mano
         pagina_a_mano.write_text(re.sub(r"\[scade (\d{4}-\d\d-\d\d_\d\d)\]", nuova_scadenza, testo), encoding="utf-8")
-    if turno.endswith("_02"):  # al Pre-dawn arriva il rapporto di Kacia: la riga delle carenze prende la notte nuova
+    if turno.endswith("_02"):  # al Pre-dawn arriva il rapporto delle scorte: la riga delle carenze prende la notte nuova
         scorte = COPIA / "allineamenti" / "scorte.md"
         testo, quante = re.subn(r"(?m)^(\*\*Shortages, )[^*]*(\*\*)", r"\g<1>" + piano.nome_turno(turno) + r"\g<2>", scorte.read_text(encoding="utf-8"))
         assert quante == 1, scorte
@@ -395,7 +395,7 @@ def un_turno(turno, piena, con_prove, primo=False):
         buone = scorte.read_text(encoding="utf-8")
         scorte.write_text(re.sub(r"(?m)^(\*\*Shortages, )[^*]*", r"\g<1>" + piano.nome_turno(piu(turno, -24)), buone, count=1), encoding="utf-8")
         rc, o = giro("strumenti/pagina.py")
-        dico("dopo un Pre-dawn le carenze della notte prima fermano la chiusura", rc != 0 and "il rapporto di Kacia è arrivato adesso" in o and "stato.md non toccati" in o, o[-300:])
+        dico("dopo un Pre-dawn le carenze della notte prima fermano la chiusura", rc != 0 and "il rapporto delle scorte è arrivato adesso" in o and "stato.md non toccati" in o, o[-300:])
         scorte.write_text(buone, encoding="utf-8")
     # la fonte di una scorta nomina il turno appena girato: sulla pagina la voce risulta aggiornata, le altre no
     scorte, fonte = COPIA / "allineamenti" / "scorte.md", f"Rehearsal, {piano.nome_turno(turno)}"

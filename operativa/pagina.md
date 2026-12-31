@@ -1,4 +1,4 @@
-# Pagina «Atlas oggi»
+# Pagina «Atlas Today»
 
 [Giro](giro.md) · [Stato](../stato.md) · [Decisioni](../allineamenti/decisioni.md#pagina-per-il-telefono)
 
@@ -14,7 +14,7 @@
   - **Results**: gli ultimi turni, dal più recente, ognuno col conto dei riusciti e la frase su ciò che è andato storto. Toccando un turno: per ciascuno la richiesta, l'esito e il numero.
   - **Expected**: che cosa ci aspettiamo dal turno che arriva, con gli ordini numerati (Davide può dire «togli la 4»); i turni successivi già in calendario; che cosa ci aspettavamo dai turni passati.
   - **Technology**: quattro categorie, In progress, Next, Paused e Done. Per ogni progetto in corso i passi in corso, da fare e fatti, col turno.
-  - **Stock** (Davide, 29 dicembre): in cima, sempre in vista, le carenze dette da Kacia; poi le voci aggiornate all'ultimo turno, una categoria per ogni titolo di [scorte](../allineamenti/scorte.md), «Alien Tech» coi pezzi del [catalogo](../allineamenti/componenti.csv), «Used up» con ciò che è finito, e a parte quanto rende un turno. Aperta una categoria, di ogni voce si vede tutto: il numero, dove sta, a che serve, chi l'ha detto e quando. I totali si leggono solo qui; quanto ha prodotto un turno resta negli esiti, accanto a ogni incarico.
+  - **Stock** (Davide, 29 dicembre): in cima, sempre in vista, le carenze dette dai custodi; poi le voci aggiornate all'ultimo turno, una categoria per ogni titolo di [scorte](../allineamenti/scorte.md), «Alien Tech» coi pezzi del [catalogo](../allineamenti/componenti.csv), «Used up» con ciò che è finito, e a parte quanto rende un turno. Aperta una categoria, di ogni voce si vede tutto: il numero, dove sta, a che serve, chi l'ha detto e quando. I totali si leggono solo qui; quanto ha prodotto un turno resta negli esiti, accanto a ogni incarico.
   - **Machines**: in cima quelle non trovate, con la segnalazione per Ratiba, quelle scadute e quelle che scadono domani; poi tutte, per categoria, coi giorni che restano e l'ultima volta che il narratore le ha nominate.
   - **Ratiba**: il messaggio da copiare e i casi mandati, aperti e risolti.
 - **L'email dell'account non sta nei file** (28 dicembre, sera: il repo è pubblico). Nei messaggi per Ratiba c'è il segnaposto `[account email]`; Davide scrive l'indirizzo una volta nella parte «Ratiba» della pagina, resta nel suo telefono e la pagina lo mette nel messaggio quando lo copia. `pagina.py` non scrive dati che contengono un indirizzo, e `test_pagina.py` lo cerca in tutti i file del repo.

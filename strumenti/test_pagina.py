@@ -608,7 +608,7 @@ class UnFattoUnPosto(unittest.TestCase):
             guai = self.guai()
             self.assertEqual(len(guai), 0 if passa else 1, (titolo, guai))
             if not passa:
-                self.assertIn(f"le carenze sono «Shortages, {titolo}», ma il rapporto di Kacia è arrivato adesso", guai[0])
+                self.assertIn(f"le carenze sono «Shortages, {titolo}», ma il rapporto delle scorte è arrivato adesso", guai[0])
                 self.assertIn("«**Shortages, Pre-dawn of Dec 29** · …»", guai[0])
         self.progetti("2026-12-29_06")
         (self.finta / "registri" / "2026-12-29_06.md").write_text("# Morning del 29\n", encoding="utf-8")

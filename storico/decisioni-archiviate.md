@@ -50,6 +50,10 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 Per ora il Volt portatile resta assegnato a Varrik. Per l'equipaggiamento fa fede il suo Gear. La presenza descritta sul Brak II per illuminare il lavoro è compatibile con questa assegnazione. Si supera il precedente blocco legato a tale lettura. La fonte primaria destinata a Baldrik è distinta. [Dotazioni e passaggi](../allineamenti/artefatti.md) · [Frost e inventario](../allineamenti/inventario.md) · [Attese](../attese.md).
 
+**Passato qui il 31 dicembre 2026, al ricontrollo delle voci vecchie:**
+
+La fonte è spenta e il funzionamento resta da dimostrare.
+
 ## Contatto con Drone163
 
 **Davide, 25 dicembre 2026, Dublino, dopo l’Afternoon.** «Vera prova di nuovo a instaurare una connessione.» Vera resta dedicata a questa missione. Riprendere il dialogo nella lingua aliena e i segni utili al contatto, adattando i [precedenti di Roger](22-roger-piano.md#3-lealtà) alle risposte effettive di Drone163. Una scorta accompagna Vera e resta in allerta per tutta la visita, andata e ritorno compresi, finché ci si potrà fidare. Coordinare entrambi gli ordini. Se manca la scorta, rinviare la visita.
@@ -154,6 +158,10 @@ Rimangono un solo gestore e un solo giro, senza consultazione esterna. Le casell
 
 Il montacarichi a contrappeso con le Heavy Pebbles, scelto anche lui, cade: fra la promenade e la terrazza c’è già lo skid way con l’argano a ingranaggi a motore. Davide, 18:44: «Se non serve apposto.» I binari finiscono ai piedi dello skid way e da lì solleva l’argano che c’è già. Lo strumento ad ago, il maglio con una Repeated Motion Stone e il primo drone sono proposte di Claude ancora da decidere.
 
+## Controllo dei prompt alleggerito
+
+Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a mano sulle caselle non serve («Non lo farò mai. O quasi mai. Quindi inutile»): si toglie da `strumenti/giro.py` quando si riscrive quella parte.
+
 ## Mestieri degli abitanti
 
 **27 dicembre 2026 · Davide, Dublino, 00:31-00:47.** Sulle deleghe: «Se gli diamo lavori corti, tanto valeva che li facessimo noi. Il caso di Fabbro è buono. Ci ha fatto risparmiare un turno.» Una delega vale quando l'abitante fa un lavoro che costerebbe un turno a uno dei nostri. Su Aron, alla domanda di Claude se venga prima la manutenzione o vasi, cinghia e tubi: «Manutenzione.» Poi: «Se tu dovessi redistribuire tutto. Tranne Aron che ci [sta] bene a manutenzione, cosa faresti.» Davide approva uno per uno i mestieri proposti da Claude, ognuno con un prodotto che si conta e in coppia con uno dei nostri:
@@ -166,6 +174,14 @@ Il montacarichi a contrappeso con le Heavy Pebbles, scelto anche lui, cade: fra 
 
 Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ricevono il lavoro.
 
+## Sistema degli ordini semplificato
+
+Riscrittura fatta il 27 dicembre alle 01:33: `giro.py` ridotto è diventato `piano.py`, la procedura è [operativa/giro.md](../operativa/giro.md) e gli altri programmi sono in `storico/strumenti-2026-12-27/`. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.
+
+restano `check.py`, `gear.py`, `giro.py` ridotto, `manutenzione.py` e `componenti.py`; gli altri vanno in archivio in `storico/`.
+
+Tolta anche la protezione delle modifiche manuali di Davide (23:51).
+
 ## Telefono a selettore e posta pneumatica in pausa
 
 **27 dicembre 2026 · Davide, Dublino, 01:17-01:21.** «Ci farebbe comodo un sistema per parlare a distanza.» Fra linea comune, telefono a selettore e radio a voce, Davide sceglie il telefono («più punti», «qualcosa di più effettivo») e scarta la radio «anche perché ci sono cose in ballo, centrale etc.». Alla proposta di Claude di mettere in pausa la posta pneumatica per tenere pochi progetti aperti, visto che il telefono ne copre gran parte dei messaggi: «Ok».
@@ -177,6 +193,16 @@ Nuovo [progetto 25](riordino-2026-12-31/scala.md), telefono a selettore fra sei 
 **27 dicembre 2026 · Davide, Dublino, 01:46-01:48.** Alla domanda «niente di obsoleto rimasto?» Claude elenca i documenti che descrivono ancora il sistema vecchio e chiede se pulirli; Davide: «Y». Aggiornati i file 00, 01, 04 e 11, la pagina del gestore, l'indice per attività, le lezioni e la copia dell'automazione. Il [piano fisso del 26-27 dicembre](Ironhaven_26-27_dicembre_2026.md) va in archivio, a Pre-dawn scritto. Nel file 04 i tredici passi del giro lasciano il posto alla procedura di una pagina e restano in [archivio](strumenti-2026-12-27/giro-del-batch-04.md); le regole provate restano tutte. Claude aveva anche tolto la rilettura integrale a ogni giro: scelta corretta poco dopo, vedi [sotto](../allineamenti/decisioni.md#lettura-delle-regole-a-ogni-giro).
 
 **26 dicembre 2026 · Davide, Dublino, 23:32.** Decade la regola «mai mostrare ad altri giocatori testi che dicono dov'è la base, e mai "Ironhaven" nei testi per loro»: «Ormai è obsoleto». **27 dicembre 2026 · Davide, Dublino, 01:55.** Claude aveva lasciato la regola di gioco «a uno sconosciuto non si dice niente della casa»; Davide: «Nah. Obsoleta.» Tolta dalla frase per l'estraneo incontrato (file 04, `E42`), dalle direttive e dall'elenco dei segreti (file 08). Non toccati, perché Davide non li ha nominati: niente scambi con estranei, il riserbo con gli ospiti su terrazza, ambienti privati e tecnologia aliena, e i segreti tecnici (L.U.N.A., fucili, filo di sparo, oggetti alieni).
+
+## Lettura delle regole a ogni giro
+
+Il file 04 è diviso in due, senza cambiare il testo delle regole:
+
+- **[Nucleo](../fonti/04.md)**, circa 33.000 caratteri · principi da 1 a 7, forme dell'ordine, abitanti, razze, sonno, oggetti alieni, armi, lingua. Si rilegge per intero a ogni giro, insieme alle regole in breve e alle sezioni D, E e G del file [11](../fonti/11.md).
+
+- **[Regole per situazione](../fonti/04-situazioni.md)**, circa 38.000 caratteri · zone, fuori casa e riserbo, modelli di frase, veglie, missioni, doti di razza, effetti degli artefatti e Light Glass. Si aprono solo quando il turno le richiede.
+
+Da verificare in due o tre giorni sul segno per ordine: se gli errori di formulazione salgono, il nucleo si allarga.
 
 ## Il Volt torna a Baldrik
 
@@ -314,6 +340,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - **19:26, come app.** «mi puoi fare un'app Android che visualizza il sito?» «Atlas oggi» si installa dal telefono come app: icona sua, schermo intero, e senza rete l'ultimo resoconto letto ([come](../operativa/pagina.md)). Non è un file da installare a parte: è la pagina stessa.
 - **20:40-20:42, il messaggio di fine giro.** «Adesso che abbiamo il sito e l'app servono ancora?», dei task che si ripetono. Servono: sono loro che fanno il giro, la pagina mostra soltanto. Doppione è il messaggio lungo in chat; alla proposta di ridurlo a una riga, più le domande quando serve una sua decisione: «Ok». Vale dal giro delle 22:35 ([giro](../operativa/giro.md#a-davide)).
 
+## Vasca dello zinco sospesa
+
+- **Strumento per la fonte.** Claude aveva scritto che per le letture alle prove della fonte bastava uno di questi. Davide, 02:14: «No costruiamone uno.» Si costruisce uno strumento ad ago nuovo per le prove della fonte del Brak II: Aeryth, al Noon del 28, finito prima della prima accensione.
+
+- La sezione «In attesa di Davide» di `stato.md` tiene solo le domande davvero aperte: da oggi è vuota.
+
 ## Trecento colpi coi materiali ideali
 
 **Davide, 28 dicembre 2026, 02:24-02:32 di Dublino.** Sugli inneschi: «meglio ottone o rame per i sabot?», poi «*ottone». Alla proposta di cambiare subito il Morning di Julia: «No. Aspetta.» Poi: «Dobbiamo arrivare a 300 sabot completi con i penetratori e tutto. Dei materiali ideali.»
@@ -328,6 +360,10 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - **Davide, 03:37.** «Smettiamo di produrre i sabot per il momento. Recuperiamo i materiali.» **Produzione dei sabot sospesa** finché Davide non la riapre: nessun ordine a Iris, Lollino o Fabbro per farne, nemmeno con le lamiere della nave. Claude legge «i materiali» come quelli della lega alluminio-litio: gli ordini approvati per il Noon restano. I 69 sabot già fatti restano al banco e si usano per le cartucce; penetratori, bossoli, inneschi, polvere e montaggio vanno avanti, perché Davide ha fermato solo i sabot.
 - **Davide, 03:43-03:44.** Prima toglie alcuni lavori di oggi, poi: «Ritiro tutto. Avevi gia un piano buono. Tuttavia vanno implementate le cose che mancano per la lega. Quindi gli ordini che mi hai dato non vanno bene». **Il programma del 28 resta com'era**, con la fonte di energia prioritaria (03:43: «Si procede con la fonte di energia. È prioritaria.»). **Ritirati i tre ordini della lega** approvati alle 03:36: davano per pronti pezzi che mancano. Prima si costruiscono le attrezzature della lega.
 - **Davide, 03:46.** «libera quelli che stanno producendo i sabot e gli altri componenti (tranne la polvere)». **Sospesi per ora sabot, penetratori, inneschi, bossoli e montaggio delle cartucce**; la polvere continua, col salnitro. Chi si libera fa le attrezzature della lega. Corretti sul sito i Morning di Julia, Varrik, Durin e Nymeris ([piano](../piani/2026-12-27_22.json)).
+
+## Telefono al posto del tubo acustico
+
+- Provato finora solo dal centralino verso le stazioni (📜 "a call turned on the switchboard rings it"). Una chiamata da un'altra stazione è da provare. Se la cronaca mostra che una chiamata non passa, per quel caso si torna al tubo e lo si annota.
 
 ## Polvere nera: basta produrla, tutta a Gundren
 
@@ -461,6 +497,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - **Il turno dato per ultimo dev'esserci.** Un resoconto a cui manca del tutto il turno che dichiara come ultimo, con gli altri turni a posto, ora è monco anche per il telefono, e non prende il posto di quello buono. Era fra i due da lasciare in elenco: costava una riga.
 - **Lasciato in elenco**: `__server` cerca la scritta della prima casella vuota in tutto il pannello. Se la prima casella non arrivasse affatto e nel pannello ci fosse una nota con le parole «new instructions», la darebbe per vuota al posto di «non riletta». Stringere la ricerca vuol dire cambiare il programma nel browser senza aver visto dal vero una casella vuota: si fa alla prima rilettura con una casella vuota, insieme alla verifica segnata qui sopra.
 
+## Mattoni alla Great Magma Furnace
+
+- Quando cominciare e chi porta giù i mattoni asciutti lo sceglie il gestore. Il pendio est è fuori casa: Aron ci va da solo.
+
+- I 500 mattoni cotti del [13-14 novembre](registri/07a-registri-novembre-condensati.md) sono di prima della Great Magma Furnace, quindi con ogni probabilità dell'eastern brick kiln: quanti ne tenga la Great Magma Furnace è da verificare.
+
+- **Si contano a ogni cottura** (Davide, 04:13: «dobbiamo monitorare quanti ne fa. Perché se ne fa più di 16, allora stiamo sprecando un'infinità di tempo anche con Arzazi»). Chi scarica dice a voce il numero. Servono anche quanti ne pressano Lollino e Arzazi insieme in un turno, finora non detto, e quanti ne vuole la cella dell'alluminio, mai scritto. I numeri vanno nelle [scorte e rese](../allineamenti/scorte.md); se la fornace ne cuoce più del forno elettrico, il gestore rivede il ritmo e il posto di Arzazi. Il confronto si segue nelle [attese](../attese.md).
+
 ## Recipiente di piombo a Varrik
 
 **Davide, 29 dicembre 2026, 04:08 di Dublino**: «1. ok», al primo punto della proposta di Claude: Varrik fa il recipiente di piombo per la criolite al Noon del 29, se Fabbro ha colato i lingotti al Morning.
@@ -468,6 +512,20 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - Al giro delle 06:35 si guarda se Fabbro ha colato il piombo e quanto. Se ciò che Baldrik dice mancare alla fonte primaria occupa Varrik, la fonte viene prima e il recipiente lo fa un altro nano, scelto dal gestore.
 - Resta in cima allo skid way: la criolite si fa al laboratorio, e portarlo giù è un lavoro del turno dopo.
 - Bozza dell'ordine, da rivedere sulle cronache del Morning: 📝 "On the upper forge terrace roll Fabbro's lead ingots into thick even sheet at the older motorized rolling mill, pouring more lead at the electric arc forges from the galena heaped there if they run short. With your structural intuition build a lidded lead retort, every seam fused tight, and a lead pipe from its lid down into a covered lead receiver, for making cryolite. Then fill both with water until every seam holds tight, empty them and set them at the head of the inclined skid way."
+
+## Casse per Kacia e secondo carro
+
+- **La cassa della cella dell'alluminio ha la precedenza sull'acciaio**: casse e carro si fanno con quello che avanza.
+
+## Fonte autonoma e potenza misurata
+
+Oggi la pompa va sul Volt. Riuscito vuol dire: la fonte parte e resta accesa col Volt staccato.
+
+Lo strumento di Aeryth arriva a 60 ampere, quindi quello per correnti grandi passa avanti.
+
+- **Carico a gradini.** Davide, 04:50: «Guarda che molto probabilmente sarà potentissima.» È una sua attesa, non una misura. Claude gestore ne ricava: mai la terrazza intera al primo colpo; a ogni gradino si guarda se cavi, interruttore a coltello e fusibile di Varrik bastano, perché erano fatti per la prova.
+
+- Primo passo, scelto da Claude gestore: al Morning del 29 cambia l'ultima frase di Baldrik, che dice a Varrik che cosa serve alla fonte per far girare la pompa. La prova col motore resta uguale.
 
 ## La centrale più potente mai vista
 
@@ -482,6 +540,14 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - Non ha parlato di aprire la fonte: l'apertura resta [col suo sì](../allineamenti/decisioni.md#apertura-della-fonte-per-prudenza). Riprodurre i pezzi alieni, L.U.N.A. e l'androide restano sospesi.
 - **La lega scende dal Brak II.** «Pannelli» sono i montanti contati da Baldrik al [Noon del 28](../registri/2026-12-28_10.md). Il posto lo sceglie Claude gestore: upper forge terrace, accanto alle canne. Dal Noon del 29, in una riga dentro l'ordine di chi è già sulla promenade.
 
+## Prima si prova la fonte, poi si decide a che serve
+
+- La scelta fra rete della terrazza e cella dell'alluminio aspetta la prova. Il coordinatore aveva proposto la cella con la Great Dynamo e la fonte libera per qualcosa di più grande: **non è approvato**.
+
+- Nell'ordine dell'accensione, oltre a volt e ampere, il narratore deve dire che cos'è la fonte e quanta energia può dare. Lo dice Baldrik a voce, con la macchina accesa davanti.
+
+- Gli ordini del Noon del 29 restano com'erano: montano la centrale, a fonte spenta.
+
 ## Il palmo nudo sulla fonte
 
 **Davide, 29 dicembre 2026, 11:48 di Dublino**: «Tieni presente anche che i motori alieni si aprivano toccandoli letteralmente, quindi può essere che anche la fonte col contatto del palmo possa accendersi o possa avere delle regolazioni.» Alle 11:50, alla proposta di provarlo all'Afternoon: «Sì».
@@ -489,6 +555,16 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - Baldrik, con la pompa in moto e la fonte spenta, posa la mano nuda sulla fonte e poi sul power routing component e dice che cosa si apre o si regola. L'accensione viene dopo, da dietro lo scudo.
 - Precedente: il 6 dicembre l'instradamento si aprì solo con la mano viva di Baldrik. Sulla fonte il tocco non è mai stato provato, che funzioni è un'ipotesi. **Esito, Afternoon del 29**: nessun effetto, a fonte spenta.
 - Al giro delle 14:35 a Davide: le parole esatte sul tocco, i numeri, e se la control unit risulta ancora un guscio vuoto. Serve a decidere se segnalarlo a Ratiba.
+
+## Il Brak II resta un carro sospeso
+
+- Al Noon del 29 il narratore l'ha fermato con cunei e telaio di basalto e legno: all'Evening Baldrik li toglie e prova che il carro si sollevi e si muova con tutto sopra.
+
+## Due batterie aliene nella centrale, non di più
+
+Tutte le altre stanno nello zaino di Baldrik, compresa quella del Volt quando si smonta.
+
+- Al Noon del 29 Baldrik le aveva collegate tutte, perché il nostro ordine diceva "active and auxiliary alien power cells". Dall'Afternoon stacca quelle in più.
 
 ## Prima la stima di Baldrik, poi la misura
 
@@ -505,6 +581,10 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](../a
 - Scelta del gestore, per prudenza: alla Midnight la fonte resta spenta del tutto, perché Davide non ha detto se l'avvio senza misura va bene.
 - Il [misuratore ad anello](../allineamenti/misuratore-centrale.md) è una proposta di Claude: Julia lo costruisce alla Midnight del 29, Aeryth lo tara al Morning del 30. 
 - **Davide, 21:14**: «Fai il più potente possibile. Poi fai la misurazione.» L'ordine di Julia chiede il più potente che sa fare, con tre aghi. La misura ha già il suo sì: si fa appena l'anello è finito e tarato, a gradini, con una cella attiva e una ausiliaria.
+
+## Calla e Gundren liberi anche in terrazza
+
+Il turno d'arrivo non si sa; al cancello non c'è nessuno fisso, perché Arzazi è ai mattoni. Dal Noon del 29 Kacia le apre se suona, con una riga nell'ordine di Vera.
 
 ## Tutti sulla centrale per un turno, Baldrik giudica gli artefatti
 

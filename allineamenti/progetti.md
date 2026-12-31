@@ -35,7 +35,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Cartridge assembly | Julia with Lollino at the loading bench | All the pieces above | ⏸️ Bench ready since the Pre-dawn of Dec 28; **assembly stopped**, first lot with all the finished penetrators when Davide reopens |
 | Test firing one round | To decide | One finished cartridge | ⏸️ At the proofing bunker, after the first lot |
 
-**Scorte da tenere** · vasi col coperchio (crudi di Vera e Lollino sulla rastrelliera, cottura dal Pre-dawn del 28), zolfo per l'acido. Carbone e potassa solo quando Davide riapre.
+**Scorte da tenere** · zolfo per l'acido. Carbone e potassa solo quando Davide riapre.
 
 ## 2. Brak II primary source
 

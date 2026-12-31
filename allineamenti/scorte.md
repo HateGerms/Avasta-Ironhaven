@@ -2,7 +2,7 @@
 
 [Progetti](progetti.md) · [Stato](../stato.md) · [Inventario completo](inventario.md)
 
-Due elenchi per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. **Le righe sono in inglese**, perché vanno così come sono su [«Atlas oggi»](../operativa/pagina.md) (Davide, 29 dicembre 2026); le intestazioni delle colonne restano queste.
+Due elenchi per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quantità stanno solo qui** (Davide, 29 dicembre 2026): nei [progetti](progetti.md) non si ripetono, e `pagina.py` non chiude il giro se ne trova una lì. **Le righe sono in inglese**, perché vanno così come sono su [«Atlas Today»](../operativa/pagina.md) (Davide, 29 dicembre 2026); le intestazioni delle colonne restano queste.
 
 - **Una riga per voce, sotto la sua categoria.** Il titolo con `###` è la categoria che si apre sulla pagina: una voce si sposta spostando la riga, una categoria nuova nasce con un titolo nuovo e la sua tabella.
 - **«Quanto» è corto**, al massimo 24 caratteri: il numero e che cosa si conta («18 bars», «under 18»). Dove sta e come sta va in «Dettagli», che sulla pagina si legge sotto il nome. Un numero si scrive solo se l'ha detto il racconto o la scheda; altrimenti «unknown».
@@ -10,7 +10,7 @@ Due elenchi per pianificare con i numeri (Davide, 27 dicembre 2026). **Le quanti
 - **0 è solo per una voce finita davvero.** La riga resta al suo posto: sulla pagina passa da sola nel gruppo «Used up», e torna nella categoria quando il numero cambia.
 - **La «Fonte»** dice chi l'ha detto e a che turno, col mese («Vera to Kacia, Midnight of Dec 28»): da lì la pagina segna le voci aggiornate all'ultimo turno. Una voce presa dalle schede porta «Gear» nella fonte e si rilegge quando quel Gear cambia.
 - **«Alien Tech»** qui tiene solo ciò che è montato: i pezzi alieni uno per uno stanno nel [catalogo dei componenti](componenti.csv), e la pagina li aggiunge da lì.
-- **La riga «Shortages»**, sotto i titoli, porta la notte del rapporto di Kacia («**Shortages, Pre-dawn of Dec 30** · …») e si riscrive a ogni Pre-dawn.
+- **La riga «Shortages»**, sotto i titoli, porta la notte del rapporto dei custodi («**Shortages, Pre-dawn of Dec 30** · …») e si riscrive a ogni Pre-dawn.
 
 Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#scorte-un-custode-per-posto) al Pre-dawn (Kacia, Lollino, Arzazi), e di giorno dai numeri che una cronaca dà da sola. Si conta solo ciò che è pronto da usare ([regola generale](decisioni.md#che-cosa-si-conta-i-materiali-pronti), Davide, 28 dicembre): di ciò che va ancora lavorato si scrive solo se ce n'è o se sta finendo. Le rese dicono quanto rende un turno di un lavoro e si aggiornano ogni volta che una cronaca dà un numero. Negli ordini il lavoro si chiede con «as many as you can», senza conteggio a voce, salvo un numero che decide un turno prima della notte, e mai con un numero che farebbe da tetto. Quanto c'era prima, turno per turno, è nei [registri](../registri/).
 

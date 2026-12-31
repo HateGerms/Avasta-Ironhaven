@@ -14,6 +14,9 @@
 | [scala](scala.md) e [progetti.json](progetti.json) | — | Diario dei passi da 1 a 25, fino al 27 dicembre | [progetti](../../allineamenti/progetti.md) |
 | [obiettivi](obiettivi.md) | — | Obiettivi e priorità, fermi al 26 dicembre | [direzione](../../allineamenti/tecnologia.md#direzione) |
 | [personaggi](personaggi.md) | — | Deleghe turno per turno, fino al 26 dicembre | [persone](../../allineamenti/personaggi.md) |
+| [inventario, novità dal 23 al 28](inventario-fino-al-28-dicembre.md) | `12` | Dov'erano le cose turno per turno, coi conti e i preparativi della missione | [inventario](../../allineamenti/inventario.md) e [scorte](../../allineamenti/scorte.md) |
+| [artefatti, passaggi dal 23 al 26](artefatti-fino-al-26-dicembre.md) | — | Il rientro del bottino della nave | [artefatti](../../allineamenti/artefatti.md) |
+| [centrale, 29 e 30 dicembre](centrale-29-30-dicembre.md) | — | Proposte, montaggi e ordini già usati per la centrale aliena | [centrale aliena](../../allineamenti/centrale-aliena.md) |
 | [testi della Midnight del 30](testi-midnight-30-dicembre.md) | — | Sei ordini già usati | [piani](../../piani/) |
 
 ## Che cosa valeva ancora, e dove è andato

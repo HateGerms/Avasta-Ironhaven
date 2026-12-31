@@ -11,7 +11,7 @@ Chi c'è a Ironhaven oltre agli undici, e che cosa gli si può chiedere. Posto, 
 - **Fabbro** ha nel suo account solo l'ordine fisso di fedeltà. Riceve una delega dei nostri a ogni turno.
 - **[Gundren Ironskin](../fonti/08.md#L346)** è alleato e membro di Ironhaven. Nessuna casella sua e nessuna delega da abitante: lavora a [progetti suoi](decisioni.md#gundren-lavora-a-progetti-suoi) e va dove vuole. Negli ordini si nomina solo quando lavora con noi. Ciò che gli si dà lo decide Davide ([oggetti](decisioni.md#oggetti-a-gundren)).
 - **Calla**, halfling, è un'ospite col suo Ray Gun, le sue bestie e i suoi vasi di piante. Dorme in una stanza comune e [va dove vuole, terrazza compresa](decisioni.md#calla-e-gundren-liberi-anche-in-terrazza). Conosce la regola degli scambi. Se serve un prompt per lei lo prepara chi gestisce, e lo inserisce Davide.
-- **Doghdba e Zippy**, il lupo e lo pterodattilo, sono affidati a Nymeris.
+- **Doghdba e Zippy**, il lupo e lo pterodattilo, sono affidati ad Aeryth, che dà loro [un'occhiata prima di dormire](decisioni.md#unocchiata-agli-animali-prima-di-dormire).
 - **Non ci sono più**: Reptile è partito in buoni rapporti il 23 dicembre, King e Krystil sono morti, Midfinger non gioca più.
 
 Per i rapporti con altri giocatori valgono le [condizioni di incontro](../specialistica/missioni.md#condizioni-di-incontro). Nessuno opera sui loro account.
