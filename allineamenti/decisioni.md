@@ -672,3 +672,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Artefatti alieni**: «non userei gli artefatti alieni se fosse possibile, solo come ultima risorsa», e subito dopo: «Questo non vuol dire che non si possa utilizzare come tattica, soprattutto la mistone, anzi.» Quindi la Mist Stone va bene come tattica; gli altri si usano se servono, ma non sono la prima scelta.
 - La regola del pericolo e le frasi `E56`-`E59` si sono spostate lì, senza doppioni. Nuove `E61` ed `E62`.
 - ❓ In casa non ci sono precedenti per attacco, incendio e acidi. La prevenzione è un piano a parte.
+
+## Il Ray Gun si spara per uccidere
+
+**Davide, 31 dicembre 2026, 01:42 di Dublino**: «Certo che i [Ray Gun] contano come armi, che discorsi è la nostra cosa primaria. Ricordati solo che il [Ray Gun] deve essere utilizzato con l'intenzione di uccidere, ok? Quindi non un raggio solo […] un singolo raggio può essere evitato, 2, 3 o 4 invece sono letali».
+
+- Contro un nemico: "fire on sight, beam after beam, at every attacker until each lies dead". Senza numero, perché il narratore lo prenderebbe come un tetto. La frase è di Claude ed è ❓ da provare. Il precedente: il 20 dicembre Nymeris ha abbattuto uno Utahraptor con due colpi.
+- La regola è nel [nucleo](../fonti/04.md), principio 14; riscritte le veglie per uccidere `V6` e `V12` delle [situazioni](../fonti/04-situazioni.md).
+- Non vale per il Ray Gun usato come attrezzo, per [scavare](#si-scava-col-ray-gun) o tagliare.
