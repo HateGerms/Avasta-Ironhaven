@@ -845,6 +845,6 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 **Davide, 31 dicembre 2026, 00:07 di Dublino**: «se noi mandiamo Aaron semplicemente a fare il service, ok, di tutte le macchine che può fare, e poi torna e gli chiediamo [...] subito dovremo avere una grande lista nominata». Alla proposta di dividere per zone: «Esatto, e se c'è qualcuna che non nomina, lo andiamo a fare. Però sì, va bene dividere per zone.»
 
 - Un ordine solo per una zona intera, non «tutte le macchine»: il 27 dicembre, col giro intero, Aron ne ha fatta una ed è uscito a cercare cibo.
-- Al turno dopo chi lo ha mandato gli chiede **quali ha fatto, una per una**, mai quali mancano. Quelle che non nomina si trovano col confronto col [registro](manutenzione.md) e gli si danno per nome al turno seguente.
+- Al turno dopo chi lo ha mandato gli chiede **quali ha fatto, una per una**, mai quali mancano, e nello stesso ordine lo manda a fare **le altre** della zona, senza nomi. Quelle ancora non nominate dopo quella cronaca si trovano col confronto col [registro](manutenzione.md) e si danno per nome. Per Davide (00:08) sono validi tutti e due i modi, il rapporto con ciò che manca e «le altre»; questa sequenza è la proposta di Claude che li unisce.
 - **Ordine delle zone**: upper forge terrace, dal Noon del 31 dicembre; poi le altre in casa (dinamo, seconda turbina, centralino); poi il pendio est.
 - Finito il giro, Aron lavora ai progetti fino alla scadenza dopo.
