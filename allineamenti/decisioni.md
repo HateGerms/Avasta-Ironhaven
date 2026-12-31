@@ -779,5 +779,5 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 **Davide, 31 dicembre 2026, 03:37 di Dublino**: «mi piace che si dia un'occhiata agli animali prima di andare a dormire [...] è una bellissima cosa, anche perché questi animali potrebbero essere istruiti per cacciare».
 
-- Ogni Pre-dawn, dal 1 gennaio, uno dei liberi passa da Doghdba e Zippy: è fra i [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).
+- Ogni Pre-dawn, dal 1 gennaio, Aeryth passa da Doghdba e Zippy (scelta di Claude: lo fa già da tre notti): è fra i [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).
 - **L'addestramento si farà, ma non adesso** (Davide, 03:39): «è bellissimo e va [...] fatto [...] Mettiamolo nelle cose in sospeso [...] tra un giorno o due di tirarlo fuori di nuovo, perché è una cosa importante, non li stiamo usando quegli animali». Se ne riparla la sera del 1 gennaio; fino ad allora nessun ordine. Le cacce fuori casa restano sue.
