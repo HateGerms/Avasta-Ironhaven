@@ -670,3 +670,12 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **La tattica si decide sul momento** (Davide, 01:39: «quella è una cosa che dovrai decidere tu sul momento»; alla proposta: «Sì, sì, va bene così»). Nel capitolo non c'è un piano fisso ma quattro domande: chi attacca, dove li fermiamo, che cosa abbiamo addosso, come li sorprendiamo. Una regola sola: ogni ordine di battaglia usa il terreno e almeno un vantaggio nostro. L'agguato `E63` è uno spunto da provare.
 - La regola del pericolo e le frasi `E56`-`E59` si sono spostate lì, senza doppioni. Nuove `E60`, `E61`, `E62`.
 - ❓ In casa non ci sono precedenti per attacco, incendio e acidi. La prevenzione è un piano a parte.
+
+## Prevenzione per terremoto e incendio
+
+**Davide, 31 dicembre 2026, 01:32-01:41 di Dublino.** «Il terremoto ci ha insegnato qualcosa, che eventi come questi possono succedere. Quindi la domanda è: siamo preparati? Sto pensando per esempio a tutte quelle giare che abbiamo piene di composti chimici». Alla proposta di Claude, vasi al sicuro, kit, cenere e una prova: «mi arrangio che faccia tu, ok?», che Claude legge come «fai tu». Lo stato dei pezzi sta nei [progetti](progetti.md#10-home-safety-earthquake-and-fire).
+
+- **Un kit di pronto soccorso a ognuno**: «una volta che tutti hanno nell'inventario un kit di pronto soccorso, tutti possono curare».
+- **Sabbia e cenere** in casa non ci sono (01:39). La cenere si prende sul pendio appena fuori dal cancello, con un troll e il Brak.
+- **La polvere di Gundren resta fuori** (01:35): «gliel'abbiamo data lui, si arrangia lui».
+- Si parte dal Noon del 31, senza toccare la seconda misura della centrale.

@@ -12,7 +12,7 @@ Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da f
 
 **Ultimo aggiornamento** · Midnight del 30 dicembre (`2026-12-30_22`), con gli ordini di Pre-dawn e Morning del 31 riletti dal server.
 
-**In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails
+**In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails · Home safety, earthquake and fire
 
 Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta nelle [scorte](scorte.md). Che cosa guardare al prossimo giro, e che cosa cambia se un pezzo non riesce, sta nelle [attese](../attese.md) ([dove sta che cosa](../operativa/dove.md)).
 
@@ -145,6 +145,17 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Needle gauge for heavy currents | Julia the ring, Aeryth the scale | Soft iron sheets, magnetized needles, mica, spring steel; Varrik's insulated wire only for marking the scale | ✅ Morning of Dec 30: the [ring ammeter](misuratore-centrale.md) is marked up to about 3,000 amperes, five times the old gauge. Beyond that its iron core saturates; a stronger one needs a thicker core |
 | Thermocouple for kilns and cell | Iris; proposal, the manager chooses | Nickel-chromium wire, iron wire, small ceramic tube, galvanometer | ✅ Morning of Dec 30: the needle goes up and down with the heat of the kiln. The marks are relative, not degrees |
 | Arc welding | Varrik or Baldrik; proposal, the manager chooses | Current and rheostats of the electric forges, graphite electrodes, insulated clamp, steel rod, dark mask | ⬜ To do; if it is ready earlier, it helps the cell shell, the crates and the cart. Test: two joined sheets that hold water |
+
+## 10. Home safety, earthquake and fire
+
+**Obiettivo** · An earthquake or a fire breaks nothing dangerous, and everyone can put out a fire and treat a wound ([Davide, Dec 31](decisioni.md#prevenzione-per-terremoto-e-incendio)). It goes in the gaps, from the Noon of Dec 31: the measurement of the alien plant comes first.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Dangerous jars made safe | To decide at the 06:35 round of Dec 31 | Low stone shelves with a raised edge, cord, a catch basin under each shelf | ⬜ Noon of Dec 31. Acids on one side of the laboratory, soda on the other, each over its own basin |
+| A first aid kit in every pack | Nymeris shares hers, the others are made | Clean bandages, splints, antiseptic, pouches | ⬜ Noon of Dec 31. Nymeris, Iris and Durin have one, Nyx carries antiseptic. Missing for Vera, Julia, Varrik, Aeryth, Drogath, Gromm and Baldrik |
+| Fire buckets | Gromm or Drogath with the Brak | Dry volcanic ash from the ash slope just outside the gate, buckets | ⬜ When Gromm is free from the alien plant: one load of ash, then buckets in the laboratory, on the terrace and in the kitchen |
+| One drill with everyone | Everyone | The three pieces above | ⬜ Last: where to go, who shuts what, where buckets and kits are |
 
 ## In coda
 

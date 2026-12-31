@@ -679,6 +679,16 @@
    "finora": ""
   },
   {
+   "titolo": "Home safety",
+   "chi": "Everyone, laboratory first",
+   "origine": "Davide, Dec 31, 01:32 and 01:41: earthquake and fire",
+   "turno": "2026-12-31_06",
+   "prossimo": false,
+   "corto": "Noon of Dec 31: dangerous jars on low shelves over a catch basin, acids away from the soda, and a first aid kit for everyone who has none",
+   "ora": "Noon of Dec 31: dangerous jars on low shelves over a catch basin, acids away from the soda, and a first aid kit for everyone who has none. At the 06:35 round: the orders get written, after checking on the sheets who still has no kit; the ash waits until Gromm is free from the alien plant",
+   "finora": ""
+  },
+  {
    "titolo": "L.U.N.A. console",
    "chi": "On no sheet",
    "origine": "Pre-dawn of Dec 23: twenty-seven relays, all free",
@@ -1156,6 +1166,42 @@
      "turno": "",
      "corto": "After rails, winch and hopper",
      "testo": "After rails, winch and hopper"
+    }
+   ]
+  },
+  {
+   "titolo": "Home safety, earthquake and fire",
+   "tipo": "attivo",
+   "obiettivo": "An earthquake or a fire breaks nothing dangerous, and everyone can put out a fire and treat a wound. It goes in the gaps, from the Noon of Dec 31: the measurement of the alien plant comes first.",
+   "nota": "",
+   "pezzi": [
+    {
+     "nome": "Dangerous jars made safe",
+     "segno": "manca",
+     "turno": "2026-12-31_10",
+     "corto": ". Acids on one side of the laboratory, soda on the other, each over its own basin",
+     "testo": "Noon of Dec 31. Acids on one side of the laboratory, soda on the other, each over its own basin"
+    },
+    {
+     "nome": "A first aid kit in every pack",
+     "segno": "manca",
+     "turno": "2026-12-31_10",
+     "corto": ". Nymeris, Iris and Durin have one, Nyx carries antiseptic",
+     "testo": "Noon of Dec 31. Nymeris, Iris and Durin have one, Nyx carries antiseptic. Missing for Vera, Julia, Varrik, Aeryth, Drogath, Gromm and Baldrik"
+    },
+    {
+     "nome": "Fire buckets",
+     "segno": "manca",
+     "turno": "",
+     "corto": "When Gromm is free from the alien plant",
+     "testo": "When Gromm is free from the alien plant: one load of ash, then buckets in the laboratory, on the terrace and in the kitchen"
+    },
+    {
+     "nome": "One drill with everyone",
+     "segno": "manca",
+     "turno": "",
+     "corto": "Last",
+     "testo": "Last: where to go, who shuts what, where buckets and kits are"
     }
    ]
   },

@@ -61,6 +61,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Hides in the tannin** · entro il Pre-dawn del 31 dicembre · Kacia tells Nymeris how many hides are finished and how many still in the tannin
 - **Recharging station** · entro il Pre-dawn del 31 dicembre · Baldrik charges one spare auxiliary cell, big arc furnace cold, in the words of the fixed jobs
 - **Bast cloth** · entro il Morning del 31 dicembre · Kacia weaves the thread on the loom
+- **Home safety** · entro il Morning del 31 dicembre · Noon of Dec 31: dangerous jars on low shelves over a catch basin, acids away from the soda, and a first aid kit for everyone who has none
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
@@ -74,6 +75,7 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 - **Selector telephone** · finito
 - **Motorized spinning wheel** · finito
 - **Mine rails** · fermo: Paused by Davide's decision (Dec 27, 18:35)
+- **Home safety, earthquake and fire** · niente in lavorazione; da fare 4, fatti 0
 - **Crates and second cart** · niente in lavorazione; da fare 0, fatti 2
 - **Instruments and welding** · niente in lavorazione; da fare 1, fatti 2
 
