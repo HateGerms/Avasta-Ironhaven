@@ -25,6 +25,8 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 - **Scadono domani, 01/01** · Charging and motor testing station
 - **Poi** · Telephone selector switchboard · 02/01; Gantry crane · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Big arc furnace · 04/01; Geared capstan winch 8 to 1 · 04/01; Lathe bed boring machine · 04/01; Electric ceramic kiln · 04/01; Bench shear · 04/01; Motorized spinning wheel · 04/01; Milling machine · 04/01; Older DC motor driven automated rolling mill · 04/01; Cooling beds · 04/01; Motorized trip hammer · 04/01; Ball mill · 04/01; Deep hole barrel boring rig · 04/01; Lead screw lathe · 04/01; Wire drawing bench · 04/01; Pillar drill press · 04/01
 
+**Proposta per Aron** · Upper forge terrace, tutta la zona, 23 macchine. Scadute o in scadenza domani · Charging and motor testing station. Service della zona intera, con la parola «service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti.
+
 ## Dimenticate fuori casa
 
 Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 dicembre 2026). Prima le meno citate.

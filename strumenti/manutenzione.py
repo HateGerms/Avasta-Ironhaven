@@ -18,6 +18,9 @@ CARICO_INIZIALE = len(PROVA)
 FRESCA = 5  # giorni: una macchina citata di recente è già viva e non ha bisogno della visita
 ROTAZIONE = ("Aron", "Affiancato", "Specialista", "Verifica")  # Specialista e Verifica: guardare e oliare, senza riparazioni
 FUORI = ("Scorta",)  # fuori casa, elencate a parte: Aron ci va da solo, senza scorta (Davide, 28 dicembre 2026)
+# Davide, 31 dicembre 2026: il service si fa una zona intera per volta, in quest'ordine.
+TERRAZZA = ("Upper forge terrace", "Fonderia", "Banchi della terrazza")
+GIRI = {"terrazza": "Upper forge terrace", "casa": "Resto della casa", "fuori": "Fuori casa"}
 DATI = ("id", "settore", "bene", "fonte", "menzione", "accesso", "critico", "condizione", "postazione")
 NOMI = "allineamenti/nomi.csv"  # id, gruppo, modello: la categoria sulla pagina e come il narratore chiama ogni macchina
 STORICO = {
@@ -339,11 +342,39 @@ def scadute(beni, t):
     return sorted(v, key=lambda k: (scadenza(beni[k]) or date.min, k))
 
 
-def proposta(beni, t, n=3):
-    """Prima in casa, poi fuori casa: la zona della macchina scaduta da più tempo, fino a n nomi per frase."""
-    s = scadute(beni, t)
-    v = [k for k in s if assegnabile(beni[k])] or [k for k in s if visitabile(beni[k])]
-    return [k for k in v if beni[k]["settore"] == beni[v[0]]["settore"]][:n] if v else []
+def giro(b):
+    """La zona del service di Aron a cui appartiene la macchina."""
+    return "fuori" if b["accesso"] in FUORI else "terrazza" if b["settore"] in TERRAZZA else "casa"
+
+
+def della_zona(beni, z):
+    """Le macchine che Aron può fare in una zona, dalla scadenza più vicina."""
+    return sorted((k for k in seguite(beni) if visitabile(beni[k]) and giro(beni[k]) == z),
+                  key=lambda k: (scadenza(beni[k]) or date.min, k))
+
+
+def proposta(beni, t):
+    """(zona, tutte le sue macchine, quelle scadute o che scadono domani): prima la terrazza, poi il resto della
+    casa, poi fuori. None se da qui a domani non scade niente."""
+    limite = oggi(t) + timedelta(days=1)
+    for z in GIRI:
+        tutte = della_zona(beni, z)
+        dovute = [k for k in tutte if (scadenza(beni[k]) or date.min) <= limite]
+        if dovute:
+            return z, tutte, dovute
+    return None
+
+
+def testo_proposta(beni, v):
+    z, tutte, dovute = v
+    quante = "1 macchina" if len(tutte) == 1 else f"{len(tutte)} macchine"
+    return (f"{GIRI[z]}, tutta la zona, {quante}. Scadute o in scadenza domani · " + ", ".join(beni[k]["bene"] for k in dovute[:4])
+            + (f" e altre {len(dovute) - 4}" if len(dovute) > 4 else "") + ".")
+
+
+def restanti(beni, z, da):
+    """Le macchine della zona non nominate dal turno `da` in poi, cioè dall'ordine che ha mandato Aron."""
+    return [k for k in della_zona(beni, z) if beni[k]["menzione"] == "?" or beni[k]["menzione"] < da]
 
 
 def sezione_scadenze(beni, t):
@@ -367,9 +398,9 @@ def sezione_scadenze(beni, t):
              "- **Poi** · " + ("; ".join(voce(k) for k in poi) or "nessuna")]
     v = proposta(beni, t)
     if v:
-        linee.extend(["", f"**Proposta per Aron** · {zona(beni, v)} · " + ", ".join(beni[k]["bene"] for k in v)
-                      + ". Fino a tre nomi per frase, con la parola «service»; il rapporto è l'elenco di quelle fatte."
-                      + (" Sono fuori casa: Aron ci va da solo, senza scorta." if beni[v[0]]["accesso"] in FUORI else "")])
+        linee.extend(["", f"**Proposta per Aron** · {testo_proposta(beni, v)} Service della zona intera, con la parola "
+                      "«service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti."
+                      + (" Sono fuori casa: Aron ci va da solo, senza scorta." if v[0] == "fuori" else "")])
     return linee
 
 
@@ -568,13 +599,9 @@ def richiami(testo_attese, beni, eventi):
     riepilogo += f" Confermate dal narratore {fatte} su {fatte + sum(len(v[1]) for v in zone.values())}."
     v = proposta(beni, t)
     if v:
-        lontane = beni[v[0]]["accesso"] in FUORI
-        altre = len([k for k in scadute(beni, t) if (visitabile if lontane else assegnabile)(beni[k])]) - len(v)
-        riepilogo += f" Da far nominare · {zona(beni, v)} · " + ", ".join(beni[k]["bene"] for k in v) + "."
-        if lontane:
+        riepilogo += " Service da fare · " + testo_proposta(beni, v)
+        if v[0] == "fuori":
             riepilogo += " Sono fuori casa: Aron ci va da solo, senza scorta."
-        if altre:
-            riepilogo += f" Altre {altre} scadute " + ("fuori casa." if lontane else "in casa.")
     else:
         riepilogo += " Nessuna macchina scaduta, né in casa né fuori: Aron fa un lavoro di progetto."
         prossime = sorted((scadenza(b), b["bene"]) for b in seguite(beni).values()
@@ -677,7 +704,21 @@ if __name__ == "__main__":
     gruppo.add_argument("--evento", type=Path, help="Nuova riga del diario in un file JSON temporaneo")
     gruppo.add_argument("--controlla", action="store_true", help="Controlla senza scrivere")
     gruppo.add_argument("--nomi", metavar="TURNO", help="Macchine nominate dal narratore nelle cronache salvate del turno")
+    gruppo.add_argument("--restanti", nargs=2, metavar=("ZONA", "TURNO"), help="Macchine della zona (" + ", ".join(GIRI)
+                        + ") non ancora nominate dal turno in cui Aron è stato mandato")
     a = ap.parse_args()
+    if a.restanti:
+        z, da = a.restanti
+        esigi(z in GIRI, "Zone: " + ", ".join(GIRI))
+        giorno(da)
+        with (RADICE / "allineamenti" / "beni.csv").open(encoding="utf-8", newline="") as stream:
+            elenco = list(csv.DictReader(stream))
+        diario = (RADICE / "allineamenti" / "aron.jsonl").read_text(encoding="utf-8")
+        beni = ricostruisci(elenco, [json.loads(r) for r in diario.splitlines()])
+        v = restanti(beni, z, da)
+        print(f"{GIRI[z]}: {len(della_zona(beni, z)) - len(v)} nominate su {len(della_zona(beni, z))} dal turno {da}.")
+        print("Restano: " + ("; ".join(beni[k]["bene"] for k in v) or "nessuna"))
+        raise SystemExit
     if a.nomi:
         trovate = nominate(RADICE, a.nomi, modelli(RADICE))
         esigi(trovate is not None, "Manca letture/" + a.nomi + ".json")

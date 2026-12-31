@@ -8,7 +8,8 @@ from tempfile import TemporaryDirectory
 import unittest
 
 import manutenzione
-from manutenzione import (AVVIO, DATI, PRIMO, aggiorna, andamento, calendario, dopo, ricostruisci, unici)
+from manutenzione import (AVVIO, DATI, PRIMO, aggiorna, andamento, calendario, dopo, proposta, restanti, ricostruisci,
+                          unici)
 
 
 class Manutenzione(unittest.TestCase):
@@ -207,8 +208,8 @@ class Manutenzione(unittest.TestCase):
 
     def test_richiamo_unico_e_localizzato(self):
         p = self.root / "attese.md"
-        self.assertIn("Confermate dal narratore 0 su 36. Da far nominare · Officina · argano, bene_63, bene_64. "
-                      "Altre 32 scadute in casa.", p.read_text())
+        self.assertIn("Confermate dal narratore 0 su 36. Service da fare · Resto della casa, tutta la zona, 35 macchine. "
+                      "Scadute o in scadenza domani · argano, bene_63, bene_64, bene_65 e altre 31.", p.read_text())
         self.giro("06")
         self.giro("10", citati=["tornio"], ispezioni={"tornio": "Il tornio è stabile"})
         self.assertIn("Ultima verifica 24/12/26 · 10 in Lavorazioni.", p.read_text())
@@ -329,12 +330,12 @@ class Manutenzione(unittest.TestCase):
         self.assertIn("## Dimenticate fuori casa", vista)
         self.assertIn("- bene_81 · Stato iniziale · ultima menzione 03/11/26", vista)
         self.assertIn("- **Scadute, da far nominare** · bene_79 · 06/11; bene_80 · 07/11; bene_81 (fuori casa) · 08/11", vista)
-        self.assertIn("**Proposta per Aron** · Officina · bene_79, bene_80.", vista)
+        self.assertIn("**Proposta per Aron** · Resto della casa, tutta la zona, 34 macchine. Scadute o in scadenza domani · bene_79, bene_80, argano, bene_63 e altre 30.", vista)
         self.assertIn("| 01/11/26 | — | 06/11/26 | Specialista |", vista)
 
     def test_fuori_casa_aron_va_da_solo_quando_in_casa_non_scade_niente(self):
         for c in self.catalogo:
-            c["menzione"] = "2026-12-20"
+            c["menzione"] = "2026-12-23"
         self.catalogo[22].update(accesso="Scorta", menzione="2026-11-03")        # bene_81
         f = io.StringIO()
         out = csv.DictWriter(f, fieldnames=DATI)
@@ -342,9 +343,24 @@ class Manutenzione(unittest.TestCase):
         out.writerows(self.catalogo)
         (self.root / "allineamenti" / "beni.csv").write_text(f.getvalue(), encoding="utf-8")
         vista = aggiorna(self.root)
-        self.assertIn("bene_81. Fino a tre nomi per frase", vista)
+        self.assertIn("**Proposta per Aron** · Fuori casa, tutta la zona, 1 macchina. Scadute o in scadenza domani · bene_81.", vista)
         self.assertIn("Sono fuori casa: Aron ci va da solo, senza scorta.", vista)
         self.assertIn("Aron ci va da solo, senza scorta e senza aspettare un sì di Davide", vista)
+
+    def test_service_per_zona_prima_la_terrazza_e_poi_le_restanti(self):
+        for c in self.catalogo:
+            c["menzione"] = "2026-12-23"
+        self.catalogo[20].update(settore="Fonderia", menzione="2026-12-20")                    # bene_79, scade domani
+        self.catalogo[21].update(settore="Upper forge terrace", menzione="2026-12-22")         # bene_80
+        self.catalogo[22].update(menzione="2026-11-03")                                        # bene_81, resto della casa
+        t = self.eventi[-1]["turno"]
+        self.assertEqual(proposta(self.stato(), t), ("terrazza", ["bene_79", "bene_80"], ["bene_79"]))
+        self.evento("06", citati=["bene_79"])
+        b = self.stato()
+        self.assertEqual(restanti(b, "terrazza", "2026-12-24_06"), ["bene_80"])
+        self.assertEqual(proposta(b, "2026-12-24_06")[::2], ("casa", ["bene_81"]))
+        self.evento("10", citati=["bene_81"])
+        self.assertIsNone(proposta(self.stato(), "2026-12-24_10"))
 
     def test_senza_riscontri_la_rotazione_passa_alle_successive(self):
         vecchie = {"bene_70": "2026-11-18", "bene_71": "2026-11-19", "bene_72": "2026-12-01", "bene_73": "2026-12-02"}
