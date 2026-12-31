@@ -826,12 +826,12 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **In casa per il recupero c'è tutto**: filtri di tela, vasca di raffreddamento e vasca col coperchio, pentola di ferro, piastre elettriche, tute e guanti. Niente troll alla soda bollente.
 - **Terza e quarta cella, solo quando la cella dell'alluminio lavora.** In casa ci sono grafite per le barre, acciaio per i cestelli, vasi col coperchio e corrente. Mancano due vasi porosi, che fa Lollino, e va contato il salgemma.
 
-## Sbarre nuove della centrale, prima solo rame
+## Sbarre nuove della centrale, rame e poi rete YBCO
 
-**Davide, 31 dicembre 2026, 14:47 di Dublino**, su una scheda, dopo il consiglio di Baldrik di rivestirle di YBCO: «Prima solo rame, YBCO se non basta».
+**Davide, 31 dicembre 2026, 16:19 di Dublino**, sul consiglio di Baldrik: «Guarda, se lui ha consigliato la rete YBCO, che ci convenga farla». Supera la scelta delle 14:47 («Prima solo rame, YBCO se non basta»).
 
-- Le due sbarre nuove sono di rame spesso, con l'acqua fredda per tutta la lunghezza. La rete YBCO resta intatta negli zaini e non entra negli ordini.
-- Se ne riparla solo se una misura mostra che il rame non basta: sbarre calde anche con l'acqua, o volt che calano per colpa loro.
+- **Evening del 31**: Durin fa le due sbarre di rame spesso, forate, col tubo dell'acqua saldato. La saldatura viene prima della rete, così non la tocca.
+- **Morning del 1 gennaio**: Baldrik le riveste con la rete del suo rocchetto già aperto, poi Varrik le imbullona alla centrale. La rete di Durin non si usa: ne ha poca e lega le piastrelle del suo scudo.
 
 ## Termosifoni elettrici
 
