@@ -12,17 +12,17 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Morning del 31 dicembre |
 |---|---|
-| Vera | Teaches Arzazi the soda cells; Aron services two machines, Kacia weaves |
+| Vera | Teaches Arzazi the soda cells; gets a second Ray Gun; Aron services two machines, Kacia weaves |
 | Nyx | Checks the lithium salt, then sleeps until noon |
-| Iris | One way valves and safety valve for the thermal pump |
+| Iris | One way valves and safety valve for the thermal pump; a Ray Gun to Durin, two to Drogath |
 | Julia | Finds or builds a watertight tank for the graphite load and brings it down |
-| Varrik | Builds quake proof shelves in the laboratory, acids on one, soda on the other |
-| Aeryth | Makes seven first aid kits and hands them out |
-| Drogath | Stacks the ingots already cast and smelts more copper |
+| Varrik | Builds quake proof shelves in the laboratory, acids on one, soda on the other; gets a second Ray Gun |
+| Aeryth | Makes seven first aid kits and hands them out, with a second Ray Gun for Vera, Varrik and Baldrik |
+| Drogath | Stacks the ingots already cast and smelts more copper at the electric arc forges; gets two Ray Guns |
 | Nymeris | Fires the third alumina; Lollino on new jars |
-| Gromm | Brings a load of dry ash from the slope and sets fire bins in three rooms |
-| Baldrik | First arc weld: two steel sheets, then a small box that must hold water |
-| Durin | Closes the ring of the thermal pump and tests it with plugs; Fabbro rivets crates |
+| Gromm | Charges his Ray Gun at the station, meanwhile brings ash and sets fire bins in three rooms |
+| Baldrik | First arc weld: two steel sheets, then a small box that must hold water; gets a second Ray Gun |
+| Durin | Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro rivets crates |
 
 ## Com'è andato l'ultimo turno
 
@@ -57,11 +57,11 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 - **Alien power plant** · entro il Morning del 31 dicembre · Julia brings a watertight tank for the load, Durin closes the ring of the thermal pump, Iris makes its valves
 - **Aluminum-lithium alloy** · entro il Morning del 31 dicembre · Nymeris fires the third alumina
+- **Recharging station** · entro il Morning del 31 dicembre · Gromm charges the Ray Gun he used at the basin
 - **Bast cloth** · entro il Morning del 31 dicembre · Kacia weaves the thread on the loom
 - **Home safety** · entro il Morning del 31 dicembre · Varrik's shelves for acids and soda, Aeryth's kits, Gromm's ash
 - **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, gloves on and eyes covered
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
-- **Recharging station** · entro il Pre-dawn del 1 gennaio · Gromm's second Ray Gun, drained at the basin
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti

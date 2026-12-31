@@ -741,3 +741,12 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Fuori la centrale aliena**: la segue Baldrik, che a ogni Pre-dawn ne legge i numeri.
 - **La cella dell'alluminio** entra quando comincia a lavorare.
 - **Per le prossime** vale il primo giorno di lavoro, non la spunta del progetto: le righe di queste due erano ancora 🔄 perché la produzione continua. Un avviso automatico sui nomi è stato provato e scartato: su un turno solo dava sedici segnalazioni, in gran parte a vuoto.
+
+## Due Ray Gun a testa, lo scarico si ricarica subito
+
+**Davide, 31 dicembre 2026, 02:47 di Dublino**: «da ora in poi ne portiamo 2 alla volta, però chi ha una [Ray Gun] scarica la porterà nel primo turno possibile a ricaricare alla stazione».
+
+- Ognuno dei nostri undici ne porta due, tenuti nello zaino o nella fondina; se ne usa uno per volta. Quello «designated for Gundren» sulla scheda di Drogath non conta come suo.
+- Il secondo passa da chi ne ha in più (Aeryth, Iris, Julia) a chi gli è già vicino, dentro un lavoro che si fa comunque, scritto nei due ordini. Si controlla sulla scheda.
+- La stazione vuole il big arc furnace freddo: se quel turno serviva per fondere, la fusione passa agli electric arc forges.
+- Primo caso: Gromm, Morning del 31 dicembre.
