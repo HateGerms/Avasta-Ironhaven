@@ -311,6 +311,16 @@ class Pagina(unittest.TestCase):
         self.assertIn(f"const SEGNAPOSTO = '{P.SEGNAPOSTO}'", js)                   # la pagina lo sostituisce dal telefono
         self.assertIn("localStorage.setItem('atlas-email'", js)
 
+    def test_gli_abitanti_dicono_l_incarico_o_che_non_ne_hanno(self):
+        d = P.dati()
+        d["piano"]["in_breve"].update({n: [] for n in P.spunte.RESIDENTI})
+        d["piano"]["in_breve"]["Lollino"] = ["", "Shapes new jars"]
+        d["prossimi"] = [(0, "2027-01-01_02"), (1, "2027-01-01_06")]
+        abitanti = {a["nome"]: [o["breve"] for o in a["ordini"]] for a in P.foglio(d)["abitanti"]}
+        self.assertEqual(list(abitanti), ["Kacia", "Lollino", "Fabbro", "Arzazi", "Aron"])
+        self.assertEqual((abitanti["Lollino"], abitanti["Aron"]), (["Asleep", "Shapes new jars"], ["Asleep", "No job this turn"]))
+        self.assertIn("D.abitanti ?? []", (P.PAGINA / "pagina.js").read_text(encoding="utf-8"))  # l'ultimo resoconto messo da parte può non averli
+
     def test_in_breve_piu_corto_non_rompe_la_pagina(self):
         d = self.fino_a("2026-12-27_22", "2026-12-27_22")
         d["piano"]["in_breve"] = {n: v[:1] for n, v in d["piano"]["in_breve"].items()}

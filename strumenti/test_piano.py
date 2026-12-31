@@ -679,6 +679,27 @@ class TestTurniGirati(unittest.TestCase):
             self.assertIsNone(piano.in_italiano(inglese), inglese)
         self.assertEqual(piano.in_italiano("Iris prova la terza canna."), "la")
 
+    def test_un_abitante_con_un_incarico_vuole_la_sua_riga(self):
+        testi = {n: ["Sleep until dawn."] for n in ORDINE}
+        testi["Nymeris"] = ["Tell Lollino to shape more jars, his first job. Then fire the jars on Lollino's rack. At the end tell Fabbro aloud how many you fired."]
+        testi["Vera"] = ["In Zone D send Aron to service the crane and Kacia Binva to weave. Then tell Kacia Binva how many jars stand full."]
+        brevi = {n: [f"{n} works."] for n in ORDINE}
+        p = piano.nuovo("2026-12-31_06", testi, brevi=brevi)
+        # Fabbro sente solo un numero e Arzazi non è nominato: non c'è niente da scrivere
+        self.assertEqual([x.split(" casella")[0] for x in piano.brevi_mancanti(p)], ["Kacia", "Lollino", "Aron"])
+        self.assertIn("Lollino casella 1: ha un incarico e manca la sua riga breve: «Tell Lollino to shape more jars, his first job.»", piano.brevi_mancanti(p))
+        piano.metti_brevi(p, {"Kacia": ["Weaves"], "Lollino": ["Shapes more jars"], "Aron": ["Services the crane"], "Arzazi": [None]})
+        self.assertEqual(piano.brevi_mancanti(p), [])
+        # cambia il resto dell'ordine: la riga vale ancora; cambia l'incarico: non vale più
+        piano.correggi(p, "Nymeris", 1, testi["Nymeris"][0].replace("how many you fired", "how many are sound"), "prova", "ora", "Nymeris fires.")
+        self.assertEqual(piano.brevi_mancanti(p), [])
+        piano.correggi(p, "Nymeris", 1, testi["Nymeris"][0].replace("shape more jars", "mix mortar"), "prova", "ora", "Nymeris fires.")
+        self.assertEqual(piano.brevi_mancanti(p), ["Lollino casella 1: la riga breve parla dell'incarico di prima"])
+        with self.assertRaisesRegex(ValueError, "in inglese"):
+            piano.metti_brevi(p, {"Lollino": ["Prepara i vasi."]})
+        with self.assertRaisesRegex(ValueError, "coi nomi degli undici e degli abitanti"):
+            piano.metti_brevi(p, {"Reptile": ["Sleeps."]})
+
     def test_le_righe_brevi_dei_turni_girati_si_possono_ripetere_ma_non_cambiare(self):
         piano.terminale(["segna-tutti", str(self.f), self.file("lette.json", self.scorse), "--dopo", "2026-12-29_02"])
         legame = json.loads(self.f.read_text(encoding="utf-8"))["breve_di"]["Iris"][0]

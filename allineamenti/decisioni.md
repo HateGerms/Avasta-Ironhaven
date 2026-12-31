@@ -810,3 +810,9 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Di notte silenzio** (Davide, 03:58): «mi va bene il silenzio notturno e il riassunto unico al mattino». Il riassunto unico è quello delle 10:35.
 - **Arriva su Discord**, in un canale privato di Davide (04:02).
 - Dal giro delle 06:35 del 31 dicembre, a ogni turno. Come si scrive sta nel [giro](../operativa/giro.md), passo 9. L'[avviso d'emergenza](#avviso-demergenza) resta com'è e viene prima.
+
+## Gli abitanti su Atlas Today
+
+**Davide, 31 dicembre 2026, 03:55 di Dublino**, alla proposta di mostrare anche gli abitanti nel turno che arriva: «Sì.»
+
+- In «Expected», sotto il turno che arriva, una riga ciascuno per Kacia, Lollino, Fabbro, Arzazi e Aron, con ciò che gli si è delegato; chi non ha incarichi lo dice. [Come si scrive](../operativa/pagina.md).

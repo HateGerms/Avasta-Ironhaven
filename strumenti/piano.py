@@ -9,7 +9,8 @@ e spunta delle caselle rilette dal sito. Nessun accesso al gioco.
     python3 strumenti/piano.py segna piani/X.json Nyx 1 IMPRONTA LUNGHEZZA [SECONDA IMPRONTA]
     python3 strumenti/piano.py manca piani/X.json [--dopo TURNO]   # che cosa manca per chiudere il piano
 
-testi.json è {nome: [prima, seconda]} oppure {"testi": {...}, "in_breve": {nome: [riga, riga]}}.
+testi.json è {nome: [prima, seconda]} oppure {"testi": {...}, "in_breve": {nome: [riga, riga]}}. Fra le righe brevi ci
+sono anche quelle degli abitanti a cui un ordine dà un incarico: {"Lollino": ["Shapes and fires new jars", null]}.
 Una casella si spunta solo con ciò che il sito restituisce: il testo riletto o la sua impronta, mai col testo
 del piano confrontato con sé stesso. La spunta vale per quel testo: se il testo cambia, la casella torna da rileggere.
 Ciò che l'ultima rilettura del server ha trovato fuori posto resta scritto nel piano, in `aperti`, finché una
@@ -44,6 +45,9 @@ STORTO = re.compile(r"\b(?:" + "|".join(TURNI) + r")(?: del(?:l')? ?\d{1,2}[°º
 ITALIANO = re.compile(r"[àèéìòù]|\b(?:il|lo|la|le|gli|un|che|di|del|dello|della|dei|degli|delle|nel|nello|nella|nei|nelle|sul|sulla|sui|sulle|al|allo|alla|ai|alle|"
                       r"dal|dalla|dai|dalle|una|uno|con|sono|dopo|anche|ancora|poi|ogni|senza|questo|questa|quello|quella|altri|altre|tre|quattro|"
                       r"cinque|vasi|mattoni|lingotti|libbre|carichi|turno|fatto|fatti|finito|finiti|manca|resta|porta|prende|dorme)\b")
+# Gli abitanti che si leggono su Atlas Today, ognuno con ciò che gli si è delegato (Davide, 31 dicembre 2026).
+RESIDENTI = ("Kacia", "Lollino", "Fabbro", "Arzazi", "Aron")
+RESIDENTI_DA = "2026-12-30_22"  # da questo piano in poi la riga di un abitante con un incarico è obbligatoria
 NUOVI_DA = "2026-12-28_22"  # da questo piano in poi ogni spunta porta l'impronta del testo riletto dal server
 
 
@@ -223,9 +227,18 @@ def nuovo(risolto, testi, note="", brevi=None):
     return metti_brevi(p, brevi) if brevi is not None else p
 
 
+def incarico(p, nome, casella):
+    """Le frasi degli ordini di quella casella che danno un incarico a un abitante, in fila; vuoto se non ne ha. Non
+    contano quelle che gli dicono solo un numero («tell Fabbro aloud how many…») o nominano una cosa sua («Lollino's rack»)."""
+    solo = rf"\btell {nome}(?: Binva)? (?:aloud|how many)\b|\b{nome}(?: Binva)?'s\b"
+    frasi = [f for n in ORDINE for f in re.split(r"(?<=[.!?])\s+", p["testi"][n][casella - 1] or "")]
+    return " ".join(f for f in frasi if re.search(rf"\b{nome}\b", re.sub(solo, "", f)))
+
+
 def _breve(p, nome, casella, riga):
-    """La riga breve di una casella, legata al testo di cui parla: se il testo cambia, la riga non vale più."""
-    _casella(p, nome, casella)
+    """La riga breve di una casella, legata al testo di cui parla: se il testo cambia, la riga non vale più. Quella di un
+    abitante è legata alle frasi che gli danno l'incarico, di chiunque sia l'ordine."""
+    _casella(p, ORDINE[0] if nome in RESIDENTI else nome, casella)
     righe = p.setdefault("in_breve", {}).setdefault(nome, [])
     di = p.setdefault("breve_di", {}).setdefault(nome, [])
     for lista, vuoto in ((righe, ""), (di, None)):
@@ -233,18 +246,22 @@ def _breve(p, nome, casella, riga):
     riga = " ".join((riga or "").split())
     if in_italiano(riga):  # la riga va sulla pagina, che è in inglese (Davide, 29 dicembre 2026)
         raise ValueError(f"{nome} casella {casella}: la riga breve va scritta in inglese, e qui c'è «{in_italiano(riga)}»: «{riga[:80]}»")
-    righe[casella - 1], di[casella - 1] = riga, impronta(p["testi"][nome][casella - 1]) if riga else None
+    righe[casella - 1], di[casella - 1] = riga, impronta(incarico(p, nome, casella) if nome in RESIDENTI else p["testi"][nome][casella - 1]) if riga else None
 
 
 def metti_brevi(p, brevi):
-    """Mette le righe brevi: brevi = {nome: [riga, riga]}. Ogni casella che ha un ordine vuole la sua."""
+    """Mette le righe brevi: brevi = {nome: [riga, riga]}. Ogni casella che ha un ordine vuole la sua, e così ogni
+    abitante che in quella casella ha un incarico."""
     controlla_piano(p)
-    if not isinstance(brevi, dict) or set(brevi) - set(ORDINE):
-        raise ValueError("Le righe brevi sono {nome: [riga, riga]}, coi nomi degli undici")
+    if not isinstance(brevi, dict) or set(brevi) - set(ORDINE) - set(RESIDENTI):
+        raise ValueError("Le righe brevi sono {nome: [riga, riga]}, coi nomi degli undici e degli abitanti (" + ", ".join(RESIDENTI) + ")")
     for n, righe in brevi.items():
         if not isinstance(righe, list) or len(righe) > len(p["destinazioni"]):
             raise ValueError(f"{n}: le righe brevi sono una per casella, al massimo {len(p['destinazioni'])}")
         for i, riga in enumerate(righe, 1):
+            if n in RESIDENTI:
+                _breve(p, n, i, riga)
+                continue
             if (riga or "").strip() and not p["testi"][n][i - 1]:
                 raise ValueError(f"{n} casella {i}: c'è la riga breve ma non l'ordine")
             if p["testi"][n][i - 1]:
@@ -268,6 +285,16 @@ def brevi_mancanti(p, dopo=None):
                 fuori.append(f"{n} casella {i}: la riga breve non è legata al suo testo, rimetterla con piano.py breve")
             elif legata is not None and not stessa(legata, impronta(t)):
                 fuori.append(f"{n} casella {i}: la riga breve parla del testo di prima")
+    if p["turno"] < RESIDENTI_DA:
+        return fuori
+    for n in RESIDENTI:
+        righe, di = (p.get("in_breve") or {}).get(n) or [], (p.get("breve_di") or {}).get(n) or []
+        for i in _future(p, dopo):
+            frasi, riga = incarico(p, n, i), (righe[i - 1] if i <= len(righe) else "").strip()
+            if frasi and not riga:
+                fuori.append(f"{n} casella {i}: ha un incarico e manca la sua riga breve: «{frasi[:120]}»")
+            elif riga and not stessa(di[i - 1], impronta(frasi)):
+                fuori.append(f"{n} casella {i}: la riga breve parla dell'incarico di prima")
     return fuori
 
 

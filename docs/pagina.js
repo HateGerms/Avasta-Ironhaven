@@ -95,6 +95,12 @@ function esiti() {
 
 // --- aspettative: che cosa arriva, che cosa viene dopo, che cosa ci aspettavamo ---
 
+// Gli abitanti, ognuno con ciò che gli si è delegato per quel turno (Davide, 31 dicembre 2026).
+const residenti = t => {
+  const righe = (D.abitanti ?? []).map(a => [a.nome, a.ordini.find(o => o.turno === t.id)]).filter(x => x[1]);
+  return righe.length ? `<div class="residents"><h4>Residents</h4><ul>${righe.map(([nome, o]) => `<li><b>${sicuro(nome)}</b> · ${sicuro(o.breve)}</li>`).join('')}</ul></div>` : '';
+};
+
 function aspettative() {
   const risolti = D.turni.filter(t => !t.arriva).reverse(), prossime = D.attese.filter(a => a.prossimo);
   const riga = (nome, testo) => testo ? `<dt>${nome}</dt><dd>${ricco(testo)}</dd>` : '';
@@ -108,7 +114,7 @@ function aspettative() {
     return `<article class="forecast" id="f${t.id}"><div class="rowtop"><span class="clock">${ora(t.id)}</span><h3 class="phase">${sicuro(t.nome)}</h3>${pillola(tanti(con.length, 'order', 'orders'))}</div>` +
       (punti.length ? `<ul>${punti.slice(0, 4).map(a => `<li><b>${ricco(a.titolo)}</b> · ${sicuro(a.corto)}</li>`).join('')}</ul>` : '') +
       `<div class="acts">${punti.length ? apre('attese', 'inline-act', `${punti.length > 4 ? `All ${punti.length} of them` : 'Details'}${freccia}`) : ''}` +
-      `${con.length ? apre(`o${t.id}`, 'inline-act', `Read the orders${freccia}`) : ''}</div></article>`;
+      `${con.length ? apre(`o${t.id}`, 'inline-act', `Read the orders${freccia}`) : ''}</div>${residenti(t)}</article>`;
   };
   const dopo = {};  // ciò che è già in calendario per i turni seguenti: attese con una scadenza e passi della scala con un turno
   for (const a of D.attese) if (!a.prossimo) (dopo[a.turno] ??= []).push([a.titolo, a.corto]);
