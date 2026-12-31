@@ -326,7 +326,7 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
                 probs.append("REGOLA: niente misure degli artefatti: farne descrivere natura e funzionamento (02d 26)")
             if re.search(NPC, x) and re.search(ALIENO, x, re.I):
                 probs.append(f"REGOLA: abitante e oggetto alieno nella stessa frase: gli oggetti alieni solo ai nostri (02c 20) ('{re.search(NPC, x).group(0)}')")
-            if re.search(ALIENO, x, re.I) and re.search(r"\b(chest(?! locket)|crate|shelf|sack|box)\b", x, re.I) and not re.search(r"\bpacks?\b", x, re.I):
+            if re.search(ALIENO, x, re.I) and re.search(r"\b(chest(?! locket)|crate|(?<!basalt )shelf|sack|box)\b", x, re.I) and not re.search(r"\bpacks?\b", x, re.I):
                 probs.append("REGOLA: oggetto alieno e contenitore senza 'pack': il bottino va nello zaino (02c 19-20)")
         # 15 dic, 18:50 (Davide: "smettiamo di dire 'senza utilizzare gli artefatti alieni' di continuo"): PEZZI_ALIENI e' vuota
         _sostituibile = re.search(r"\b(motors?|cells?|control units?|sensors?|relays?|pumps?|batter\w+|circuit\w*|dynamos?)\b", t, re.I)
@@ -719,7 +719,14 @@ def autotest():
     if "FRASE DI RIPIEGO" in buf.getvalue():
         falliti += 1
         print("AUTOTEST FALLITO: una sola frase di ripiego viene bloccata\n" + buf.getvalue())
-    print("AUTOTEST OK: " + str(len(casi) + len(note) + 6) + " casi" if not falliti else f"AUTOTEST: {falliti} casi falliti, lo script non e' affidabile")
+    # 31 dic: la strada di Cliffs Foot, "high basalt shelf", e' una cengia e non uno scaffale
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        esito = _controlla_testi({"Aeryth": "Go south to Volcanic Mouth with Durin and Gromm along the high basalt shelf, leading from well ahead by elven hearing, hidden from every eye in the green cloud of the Mist Stone in your open chest locket, Ray Gun at your hip ready to aim, naming aloud to Durin every beast and stranger, how many and how far, keeping the group wide of every danger and snapping your chest locket shut when you arrive."}, turno="Noon", dove={"Aeryth": "Cliffs Foot"})
+    if not esito or "contenitore senza" in buf.getvalue():
+        falliti += 1
+        print("AUTOTEST FALLITO: la cengia di basalto viene presa per uno scaffale\n" + buf.getvalue())
+    print("AUTOTEST OK: " + str(len(casi) + len(note) + 7) + " casi" if not falliti else f"AUTOTEST: {falliti} casi falliti, lo script non e' affidabile")
     return not falliti
 
 
