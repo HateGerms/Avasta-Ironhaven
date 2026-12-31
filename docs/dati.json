@@ -737,10 +737,10 @@
    "titolo": "Recharging station",
    "chi": "Whoever is at the bench, with one of Baldrik's cells",
    "origine": "Davide, Dec 26, 18:49",
-   "turno": "2027-01-02_02",
+   "turno": "2027-01-01_02",
    "prossimo": false,
-   "corto": "The next charge, in the words of the fixed jobs",
-   "ora": "The next charge, in the words of the fixed jobs. First comes the empty cell of Gromm's second Ray Gun, really drained at the basin; his other one still works",
+   "corto": "Gromm's second Ray Gun, drained at the basin",
+   "ora": "Gromm's second Ray Gun, drained at the basin; his other one works. It worked on Dec 22 and 25, with Baldrik. At the 22:35 round: Gromm brings it and Baldrik charges it, in the words of the fixed jobs, never saying it is empty. Then one cell every two days",
    "finora": ""
   },
   {
