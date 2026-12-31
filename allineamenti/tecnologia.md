@@ -63,7 +63,7 @@ Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o 
 | 5. Vuoto e prima valvola | Il controllo veloce che manca ad automa e mech suit; la radio | Vetro, pompa e camera a vuoto da provare, filo sottile di tungsteno da fare | Una lampada a vuoto che resta accesa, poi una valvola che amplifica |
 | 6. Calce | Malta e cemento, concia, vetro comune | Calcare al margine della Dire Jungle: è una missione fuori casa, la decide Davide | Un primo sacco di calce viva |
 
-**Leghe**: finita quella della nave, bronzo e poi acciaio inossidabile ([Davide, 29 dicembre](decisioni.md#leghe-dopo-quella-della-nave)). Acciaio al cobalto e lega pesante di tungsteno sono proposte per dopo.
+**Leghe**: finita quella della nave, bronzo e poi acciaio inossidabile ([Davide, 29 dicembre](decisioni.md#leghe-dopo-quella-della-nave)). La lega pesante di tungsteno è [tra le cose da fare](decisioni.md#leghe-dopo-quella-della-nave), in un futuro prossimo, quando Davide dà il via; l'acciaio al cobalto è una proposta per dopo.
 
 Il vetro lo aveva fermato Davide il [16 dicembre](../storico/registri/07zzu-stato-16-dicembre-mattina.md), perché mancavano soda e calce. La soda adesso c'è; il passo 4 aspetta comunque il suo sì.
 

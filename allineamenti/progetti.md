@@ -173,6 +173,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 ## In coda
 
 - **Bronze, then stainless steel** · once the aluminum-lithium alloy is finished, no order before that ([Davide, Dec 29](decisioni.md#leghe-dopo-quella-della-nave)). Before the bronze, check how much tin is left.
+- **Tungsten heavy alloy** · on the to-do list for the near future, no order until Davide says go ([Davide, Dec 31](decisioni.md#leghe-dopo-quella-della-nave)). First step: pure tungsten powder.
 - **New motors** · the next jobs need a new motor. How many there are and where they are is in the [stock](scorte.md).
 - **Aron's tools** · awl and steel needles are missing, to make when there is leather to sew.
 - **Loot of the first cart** · Davide, Dec 24: Baldrik keeps all the [loot](artefatti.md) in his Gear. Four ceramic tiles are there; the other two, set down on the promenade on Dec 26, count as not found, and no order goes looking for them. Brak and four stones stay with Gromm.

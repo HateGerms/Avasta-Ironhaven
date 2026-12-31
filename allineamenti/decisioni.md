@@ -496,7 +496,8 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 - **Bronzo**, da rame e stagno, per cuscinetti e ingranaggi; poi **acciaio inossidabile**, da ferro, cromo e nichel, per i recipienti della chimica. Si comincia a [lega alluminio-litio](progetti.md#7-aluminum-lithium-alloy) finita: nessun ordine prima.
 - Prima del bronzo si verifica quanto stagno resta: l'inventario ne dà notizia fino al 16 dicembre, e parte può essere finita in fusibili e stagnature.
-- Acciaio al cobalto, per i magneti, e lega pesante di tungsteno, che vuole prima la polvere pura, sono solo l'ordine proposto per dopo. Calcare e gomma vogliono una missione fuori casa: la decide Davide.
+- **Lega pesante di tungsteno, tra le cose da fare** (Davide, 31 dicembre 2026, 20:26): «Ok mettiamola tra le cose da fare. In futuro prossimo.» Quando si parte e a che cosa serve non l'ha detto: nessun ordine finché non dà il via. Il primo passo sarebbe la polvere pura di tungsteno, mai fatta.
+- Acciaio al cobalto, per i magneti, è solo l'ordine proposto per dopo. Calcare e gomma vogliono una missione fuori casa: la decide Davide.
 
 ## Prima si prova la fonte, poi si decide a che serve
 

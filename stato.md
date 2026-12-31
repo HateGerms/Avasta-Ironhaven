@@ -83,7 +83,7 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 - **Instruments and welding** · niente in lavorazione; da fare 0, fatti 3
 - **Electric heaters** · si lavora a: Heaters, Mounting and wiring; da fare 0, fatti 1
 
-In coda: Bronze, then stainless steel, New motors, Aron's tools, Loot of the first cart, Nyx's silencer and sniper rifle.
+In coda: Bronze, then stainless steel, Tungsten heavy alloy, New motors, Aron's tools, Loot of the first cart, Nyx's silencer and sniper rifle.
 
 In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the Ray Gun, four-cell station, Glazed ridges between Cliffs Foot and the wreck, Ideas not chosen.
 
