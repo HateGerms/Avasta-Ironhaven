@@ -79,7 +79,7 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 - **Motorized spinning wheel** · finito
 - **Mine rails** · fermo: Paused by Davide's decision (Dec 27, 18:35)
 - **Home safety, earthquake and fire** · niente in lavorazione; da fare 1, fatti 3
-- **Crates and second cart** · niente in lavorazione; da fare 0, fatti 2
+- **Crates and second cart** · niente in lavorazione; da fare 1, fatti 2
 - **Instruments and welding** · niente in lavorazione; da fare 0, fatti 3
 - **Electric heaters** · si lavora a: Heaters, Mounting and wiring; da fare 0, fatti 1
 

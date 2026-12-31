@@ -839,11 +839,12 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 ## Strada spianata, Brak III e trattore
 
-**Davide, 31 dicembre 2026, 19:42 di Dublino**, sul trasporto del minerale: «Entrambi. Spianiamo la strada, facciamo un BRAK III molto più grande. E facciamo in trattore.»
+**Davide, 31 dicembre 2026, 19:42 di Dublino**, sul trasporto del minerale: «Entrambi. Spianiamo la strada, facciamo un BRAK III molto più grande. E facciamo in trattore.» Alle 19:54, visto il piano: «Eccoci qui. Mark I del.sistema.di trasporto.» È il nome dell'insieme: strada, Brak III e trattore.
 
 - **Morning del 1 gennaio**: Gromm misura la strada della vena mentre porta un carico (punto più stretto, curva più secca, gradini), Drogath comincia a spianarla con un Ray Gun e il piccone.
 - **Prima le misure, poi il Brak III**: la strada decide quanto può essere grande, quindi nessun ordine per telaio o trattore prima dei numeri di Gromm.
-- Fino ad allora il Brak di oggi viaggia com'è, e il secondo carro resta fermo: è il telaio proposto per il trattore. Il progetto lo tiene il thread della tecnologia.
+- Fino ad allora il Brak di oggi viaggia com'è, e il secondo carro resta fermo: è il telaio proposto per il trattore. Il motore del trattore lo sceglie ancora Davide. Il progetto lo tiene il thread della tecnologia.
+- **Alluminio-litio già in casa**: nel Brak III vanno le barre, il pezzo col gancio di Iris, i supporti da fucile di Varrik, i sabot fuori misura e l'elmo di Nymeris, che si smonta solo dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
 
 ## Sbarre nuove della centrale, rame e poi rete YBCO
 
