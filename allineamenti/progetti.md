@@ -137,7 +137,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 |---|---|---|---|
 | Crates all alike, with the contents written on them | Fabbro | Steel sheet, from the native iron | ✅ Midnight of Dec 29: the first group is in Kacia's stores. The contents are written when they get filled |
 | Second cart, made to fit the crates | Fabbro, then a dwarf to choose | Steel for frame, flanged wheels, axles and pins | ✅ Afternoon of Dec 30: finished by Fabbro, it rolls square and has a tow lug. It stays still: proposed as the frame of the tractor ([Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) |
-| Hauling system Mark I | Gromm, Drogath, then Fabbro with a dwarf | Leveled road, the larger Brak III, a tractor ([Davide, Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) | ⬜ Morning of Jan 1: Gromm measures the road, Drogath starts to level it. The numbers decide the size of the Brak III; Davide still chooses the motor of the tractor |
+| Hauling system Mark I | Gromm, Drogath, then Fabbro with a dwarf | Leveled road, the larger Brak III, a tractor ([Davide, Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) | ⬜ Morning of Jan 1: Gromm measures the road, Drogath starts to level it. The numbers decide the size of the Brak III. Tractor: one alien motor with one cell, a second one only if needed; Davide is choosing its looks |
 
 ## 9. Instruments and welding
 

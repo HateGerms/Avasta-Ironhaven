@@ -13,7 +13,7 @@ Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o 
 - **Lo scopo**: «evolversi da un punto di vista tecnologico e essere i più potenti del server» (Davide, 16 dicembre). Raccolta, scavo, fusione ed esplorazione devono andare da soli: prima gli impianti che fanno risparmiare turni.
 - **I campi avanzano in parallelo**, e si alza prima il più basso (Davide, 11 dicembre).
 - **Una macchina nuova nasce col suo motore**, la cinghia e l'interruttore. Non si toglie un motore a una macchina per darlo a un'altra (Davide, 12 dicembre).
-- **I motori alieni non vanno sulle nostre macchine**: restano a Baldrik per una macchina all'altezza (Davide, 18 dicembre).
+- **I motori alieni non vanno sulle nostre macchine**: restano a Baldrik per una macchina all'altezza (Davide, 18 dicembre). Unica eccezione, il [trattore](decisioni.md#strada-spianata-brak-iii-e-trattore) (Davide, 31 dicembre).
 - **Fermi finché non lo dice Davide**: rifare i pezzi alieni, macchina di punta, L.U.N.A., androide ([25 dicembre](decisioni.md#progetti-tecnologici-e-ritmo-di-avasta)).
 - Per un personaggio che parte da zero, la dotazione di ogni gradino è nella [scala di prima](../storico/riordino-2026-12-24/fonti/07.md#4-la-scala-generale-vale-anche-per-un-personaggio-da-zero).
 
