@@ -61,7 +61,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Prometheus, the alien power plant** · entro il Morning del 1 gennaio · Durin, Aeryth and Baldrik try the pump
 - **Hauling system Mark I** · entro il Morning del 1 gennaio · Rammers, goggles, rod and chalk
 - **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro, if free, begin the closed crucible
-- **The heart of Prometheus** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, after the fourth measurement, plant shut and off
+- **How Prometheus makes its energy** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, after the fourth measurement, plant shut and off
 - **Home safety** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, because the Noon goes to the fourth measurement
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold

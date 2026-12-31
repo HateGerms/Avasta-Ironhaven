@@ -855,10 +855,11 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 - È la centrale aliena sul Brak II. Al Morning del 1 gennaio Baldrik lo annuncia a tutti. Dopo, negli ordini 📝 "Prometheus, your alien power plant on the Brak II": il nome da solo solo quando il narratore lo usa.
 
-## Che cosa tiene acceso il cuore di Prometheus
+## Come Prometheus genera energia
 
-**Davide, 31 dicembre 2026, 23:25-23:26 di Dublino**: «E se glielo chiediamo a Vera?» e «Beh il cubo racchiude la conoscenza aliena.»
+**Davide, 31 dicembre 2026, 23:25-23:26 di Dublino**: «E se glielo chiediamo a Vera?» e «Beh il cubo racchiude la conoscenza aliena.» Alle 23:27 fissa la domanda: «Vera deve capire come genera energia. Punto. Se non ce la dovesse fare. Tocca indagare.»
 
+- **È un obiettivo**: se il Cubo non risponde, si indaga nei turni dopo, per altre strade. Aprire la fonte resta da chiedere a Davide.
 - **All'Afternoon del 1 gennaio**, dopo la quarta misura, a centrale spenta e chiusa: Vera lo cerca nel Cubo e lo dice a Baldrik. La risposta la dà il Cubo: «Il lexicon è solo un oggetto che contiene la lingua aliena» (Davide, 23:26), quindi al massimo traduce i segni sulla fonte. Il turno l'ha proposto Claude.
 - **Domanda aperta e in positivo.** Negli ordini mai durata, consumo, quanto ne resta o quando finisce: il narratore inventerebbe un limite, e resterebbe.
 
