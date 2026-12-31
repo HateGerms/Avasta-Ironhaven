@@ -1,0 +1,232 @@
+{
+ "turno": "2026-12-31_14",
+ "destinazioni": [
+  "2026-12-31_18"
+ ],
+ "testi": {
+  "Vera": [
+   "On the Central Promenade stand by Baldrik behind the blast shield in the third great load test of his alien power plant. With the Lexicon, your complete grammar and dictionary of the alien tongue, and your Thirty Six Sided Cube, which holds the aliens' knowledge, read aloud at every step of Julia's plates what his monitor panel shows, first the core output, then the pressure of the fluid loop, and tell him what every other alien sign that wakes up means. Then put the Cube back in your pack."
+  ],
+  "Nyx": [
+   "In the chemistry laboratory tell Arzazi to run both brine cells in his lye protective set, mask and goggles on, his first job. Then carry your two jars of white lithium and potassium salt up to Iris's small lithium cell on the upper forge terrace, melt them together in its graphite pot at the electric arc forges and, your respirator mask on, feed it a gentle current from the rheostat. Skim every silver drop that floats up under the bell and seal it under melted tallow in a dry lidded jar."
+  ],
+  "Iris": [
+   "Carry your four finished electric heaters and Baldrik's four steel stands down to the residential hall in Zone D and there tell Kacia Binva to weave on and Lollino to bring you his ceramic switch bases and fuse holders, their first jobs. Set one heater at each of the four ends of Aeryth's new line, well away from cloth and wood, wire each through its own switch and tin fuse, then wake them one by one until every core glows dull red and the hall grows warm."
+  ],
+  "Julia": [
+   "On the Central Promenade, in a lye protective set, stir one more jar of strong caustic soda lye from the chemistry laboratory into your full tank. Then from behind the blast shield turn the hand wheel and lower your twelve graphite plates half a hand's breadth at a time, calling every step aloud, until all twelve stand deep in it. If the plant still carries them steady, lift them, let Varrik open his switch, stir in another jar and lower them again, then tell Baldrik how deep they went."
+  ],
+  "Varrik": [
+   "On the Central Promenade bolt Iris's knife switch between Baldrik's alien power plant, shut and off, and Julia's two thick copper bars, and join its hollow blades and the pipes along both bars by flexible water hoses to the plant's own cold water. Then from behind the blast shield swing it shut when Aeryth wakes the plant and, as Julia lowers her plates, watch with your dwarven eye bars, cables and blades, telling Baldrik aloud how they bear it, until all twelve are down."
+  ],
+  "Aeryth": [
+   "On the Central Promenade lower one single Frozen Ember, that freezes the very air around it, with steel tongs into the copper pocket in the water tank of Baldrik's alien power plant, pump and fan running. Then from behind the blast shield wake the plant with your masterwork remote control assembly and read volts and amperes aloud as Julia lowers her plates, until all are down. Stop it, tell Baldrik how every bus bar feels and put the Frozen Ember back in your pack."
+  ],
+  "Drogath": [
+   "First of all, with your great troll strength carry the six new graphite plates stacked on bast cloth by the skid way, one at a time and gently, from the upper forge terrace down to the Central Promenade, and hang them on the six new hangers of Julia's steel frame, every bolt tight. Then with Gromm fill Julia's long steel tank from the cistern to the brim and both keep pouring in cold water from behind the blast shield as it steams away, all through the great load test."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace ask Aron which machines he serviced and send him on to the gantry crane, the zinc retort, the motorized crank press and the screw press, and tell Fabbro to make four more steel cages for electric heaters, their first jobs. Then in the big arc furnace smelt the great pile of rich green malachite with retort carbon, charge after charge all shift, skim the slag and cast clean copper ingots, as many as you can."
+  ],
+  "Gromm": [
+   "First of all, with your great troll strength and the capstan winch, lower Baldrik's alien power plant on the Brak II, shut and off, down the skid way from the upper forge terrace to the blast shield on the Central Promenade. Then with Drogath fill Julia's steel tank from the cistern to the brim and both keep pouring in cold water as it steams away. When the load test is over, haul the plant back up to Baldrik's workbench on the upper forge terrace and tell him aloud how it rode."
+  ],
+  "Baldrik": [
+   "On the Central Promenade lead from behind the blast shield the third and greatest load test of your alien power plant, one active and one auxiliary cell in. As Aeryth wakes it and Julia lowers her plates step by step, watch your alien sensor and monitor panel and feel with your structural intuition how the cores answer, until every plate is down. Then, in your own words, tell everyone aloud how much power it gave and what it can feed."
+  ],
+  "Durin": [
+   "At the electric arc forges on the upper forge terrace forge copper ingots into two heavy new copper trunks for the alien power plant, each as thick as your wrist, to run beside its main output bars and share their load. Wrap each tight from end to end in your salvaged YBCO conductive mesh, solder a copper water pipe along its whole length and press water through until every joint stays dry. Then lay both by Baldrik's workbench, ready to bolt on, and tell Nymeris aloud that they stand ready."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Reads core output and loop pressure from the alien panel at every step of the test"
+  ],
+  "Nyx": [
+   "First run of the small lithium cell: silver lithium from the two salts"
+  ],
+  "Iris": [
+   "Puts the four electric heaters in the residential hall of Zone D and wakes them"
+  ],
+  "Julia": [
+   "Lowers twelve graphite plates, half a hand at a time, with more soda in the tank"
+  ],
+  "Varrik": [
+   "Knife switch and cold water on the long bars, then watches everything under load"
+  ],
+  "Aeryth": [
+   "Cools the plant with one Frozen Ember, wakes it and reads volts and amperes"
+  ],
+  "Drogath": [
+   "Hangs the six new plates on the frame, then pours cold water with Gromm"
+  ],
+  "Nymeris": [
+   "Smelts the new copper ore; Aron goes on to the last machines of the terrace"
+  ],
+  "Gromm": [
+   "Brings the alien plant down, fills the tank with Drogath, hauls the plant back up"
+  ],
+  "Baldrik": [
+   "Leads the third and greatest load test of the alien plant"
+  ],
+  "Durin": [
+   "Forges two thick copper trunks wrapped in alien mesh, so the plant can give more"
+  ],
+  "Kacia": [
+   "Weaves on at the loom"
+  ],
+  "Lollino": [
+   "Brings Iris the switch bases and fuse holders for the heaters"
+  ],
+  "Arzazi": [
+   "Runs both soda cells"
+  ],
+  "Aron": [
+   "Gantry crane, zinc retort, crank press and screw press"
+  ],
+  "Fabbro": [
+   "Makes four more steel cages for heaters"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    1695776261,
+    495,
+    3192398446
+   ]
+  ],
+  "Nyx": [
+   [
+    18502551,
+    493,
+    1019637770
+   ]
+  ],
+  "Iris": [
+   [
+    3704831720,
+    460,
+    4116638365
+   ]
+  ],
+  "Julia": [
+   [
+    3906178173,
+    491,
+    2296715120
+   ]
+  ],
+  "Varrik": [
+   [
+    118589168,
+    476,
+    663819995
+   ]
+  ],
+  "Aeryth": [
+   [
+    3256213169,
+    469,
+    2614349822
+   ]
+  ],
+  "Drogath": [
+   [
+    2975597003,
+    473,
+    576093418
+   ]
+  ],
+  "Nymeris": [
+   [
+    3541476523,
+    437,
+    829011092
+   ]
+  ],
+  "Gromm": [
+   [
+    3827682280,
+    483,
+    2297539139
+   ]
+  ],
+  "Baldrik": [
+   [
+    3756738230,
+    438,
+    2470674321
+   ]
+  ],
+  "Durin": [
+   [
+    1378906800,
+    495,
+    549476009
+   ]
+  ],
+  "Kacia": [
+   [
+    3689941649,
+    237,
+    3451386592
+   ]
+  ],
+  "Lollino": [
+   [
+    3689941649,
+    237,
+    3451386592
+   ]
+  ],
+  "Arzazi": [
+   [
+    2996991314,
+    126,
+    1664798461
+   ]
+  ],
+  "Aron": [
+   [
+    1791858797,
+    249,
+    2259281544
+   ]
+  ],
+  "Fabbro": [
+   [
+    1791858797,
+    249,
+    2259281544
+   ]
+  ]
+ }
+}
