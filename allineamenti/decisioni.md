@@ -855,6 +855,13 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 - È la centrale aliena sul Brak II. Al Morning del 1 gennaio Baldrik lo annuncia a tutti. Dopo, negli ordini 📝 "Prometheus, your alien power plant on the Brak II": il nome da solo solo quando il narratore lo usa.
 
+## Che cosa tiene acceso il cuore di Prometheus
+
+**Davide, 31 dicembre 2026, 23:25-23:26 di Dublino**: «E se glielo chiediamo a Vera?» e «Beh il cubo racchiude la conoscenza aliena.»
+
+- **All'Afternoon del 1 gennaio**, dopo la quarta misura, a centrale spenta e chiusa: Vera lo cerca nel Cubo, col Lexicon e coi segni sulla fonte, e lo dice a Baldrik. Il turno l'ha proposto Claude.
+- **Domanda aperta e in positivo.** Negli ordini mai durata, consumo, quanto ne resta o quando finisce: il narratore inventerebbe un limite, e resterebbe.
+
 ## Sbarre nuove della centrale, rame e poi rete YBCO
 
 **Davide, 31 dicembre 2026, 16:19 di Dublino**, sul consiglio di Baldrik: «Guarda, se lui ha consigliato la rete YBCO, che ci convenga farla». Supera la scelta delle 14:47 («Prima solo rame, YBCO se non basta»).
