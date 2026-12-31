@@ -10,7 +10,7 @@ Claude non vede le istruzioni di ChatGPT. Questo elenco viene dal testo del suo 
 2. **«repository privato».** È pubblico dal 28 dicembre.
 3. **I rimandi a ciò che dal 27 dicembre è in archivio** (`storico/strumenti-2026-12-27/`): `strumenti/accesso.md`, `strumenti/scala.md`, `strumenti/scala.py --chiusura`, `strumenti/strategie.md`, `strumenti/giro.py`, `gear.confronta`, `giro.concluso`, i sedici principi, il piano immutabile, il punteggio, il bilancio con le attese al Morning.
 4. **«il solo DM a Ratiba».** Dal 27 dicembre i messaggi per Ratiba li manda Davide: nessun assistente apre Discord.
-5. **Direttive di gioco superate il 28 dicembre**, se ci sono ancora: il Volt a Varrik (è di Baldrik), Arzazi alla polvere (è ai mattoni, la polvere è chiusa), Aron scortato fuori casa (va da solo), Drone163 senza parole (una visita al giorno), le deleghe a distanza per il tubo (si usa il telefono).
+5. **Direttive di gioco superate il 28 dicembre**, se ci sono ancora: il Volt a Varrik (è di Baldrik), Arzazi alla polvere (dal 31 dicembre è alla soda caustica, la polvere è chiusa), Aron scortato fuori casa (va da solo), Drone163 senza parole (una visita al giorno), le deleghe a distanza per il tubo (si usa il telefono).
 
 ## Da mettere
 

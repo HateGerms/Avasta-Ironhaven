@@ -141,7 +141,7 @@ Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a
 
 - **Aron** · manutenzione delle macchine, prima di tutto. Quando non c'è niente di scaduto, né in casa né fuori, fa un lavoro vero per un progetto in corso, con una delega, come gli altri abitanti (Davide, 28 dicembre 2026, 18:12: «Ok» alla riga nelle [regole del giro](../operativa/giro.md)).
 - **Kacia** · magazzino, viveri, conti e cuoio. Chi consegna un lotto o un carico dice quanti pezzi porta, in coda al proprio ordine. (Dal 28 dicembre [solo i materiali pronti](#che-cosa-si-conta-i-materiali-pronti).) Una volta al giorno il rapporto: al Pre-dawn Nymeris le chiede i totali delle scorte che contano e cosa sta finendo, poi la manda a dormire e dorme (Davide: «qualcuno può usare le azioni brevi del Pre-dawn per sentire il report di Kacia, compreso quello che manca, e poi mandarla a nanna e dormire lui/lei stesso»). Nel controllo dei prompt Kacia va indicata sveglia per quel turno. Se il narratore la dà già addormentata, il rapporto passa in coda alla Midnight.
-- **Arzazi** · polvere. (Dal 28 dicembre [mattoni refrattari con Lollino](#polvere-nera-basta-produrla-tutta-a-gundren).) Lascia la porta, impara da Julia in un turno, poi un lotto al giorno che Kacia conta. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
+- **Arzazi** · polvere. (Dal 28 dicembre [mattoni refrattari con Lollino](#polvere-nera-basta-produrla-tutta-a-gundren); dal Noon del 31 dicembre [soda caustica](#tutti-sanno-fare-tutto-arzazi-alla-soda).) Lascia la porta, impara da Julia in un turno, poi un lotto al giorno che Kacia conta. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
 - **Lollino** · ceramica e muratura: vasi col coperchio, tubi della posta pneumatica, tramoggia dei binari, al forno da ceramica in terrazza, in coppia con Varrik. I grezzi dei sabot per Iris passano a Fabbro.
 - **Fabbro** · unico fabbro d'officina, un pezzo grosso a turno: parti dei binari con Durin oppure grezzi dei sabot per Iris. Una sola delega a turno; se lo vogliono entrambi, prima i sabot.
 
@@ -707,3 +707,12 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Anche in più di due e con gare diverse per gruppo** (01:53): «i nani potrebbero fare una sfida per una cosa, le elfe per un'altra, eccetera».
 - **Chi produce di più** (01:54): «se c'è una cosa che stanno facendo in 2 o in 3». Non costa personaggi in più: si prova alla prima occasione adatta, senza spostare nessuno apposta, e ognuno dice a voce quanti pezzi ha finito. Mai con acidi, centrale e pezzi di precisione. Non sui kit di pronto soccorso, che uno solo fa in un turno: si aspetta un lavoro grosso che due o tre stanno già facendo.
 - Le altre forme sono un'idea, non una regola: quando capita un lavoro adatto si propongono a Davide prima di scriverle negli ordini.
+
+## Tutti sanno fare tutto, Arzazi alla soda
+
+**Davide, 31 dicembre 2026, 02:03 di Dublino**, sulla proposta di Claude di dare ad Arzazi la soda caustica dopo un turno di lezione da Vera: «Sì, certo, cioè vedi tu, però tu devi anche tenere presente che i personaggi sanno fare tutto [...] L'affiancamento è utile dal punto di vista narrativo perché hai probabilità migliori [...] ma non è proprio necessario. Cioè voglio dire, i nani sì, hanno costruito tante cose, ma nessuno gliel'ha insegnato, l'hanno fatto loro».
+
+- **Principio generale**: nessuno si scarta perché «non lo sa fare». L'affiancamento si usa dove il risultato conta di più. Vale anche per gli abitanti.
+- **Arzazi fa la soda caustica** alle due celle del laboratorio dal Noon del 31 dicembre, con una delega e da solo, guanti e occhi coperti. Vera resta libera.
+- Al turno dopo si guarda se la soda è uscita. Se no, torna a Vera o a uno dei nostri.
+- Lollino continua coi vasi; Arzazi lo aiuta quando le celle non girano.
