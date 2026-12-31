@@ -712,7 +712,8 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 **Davide, 31 dicembre 2026, 02:03 di Dublino**, sulla proposta di Claude di dare ad Arzazi la soda caustica dopo un turno di lezione da Vera: «Sì, certo, cioè vedi tu, però tu devi anche tenere presente che i personaggi sanno fare tutto [...] L'affiancamento è utile dal punto di vista narrativo perché hai probabilità migliori [...] ma non è proprio necessario. Cioè voglio dire, i nani sì, hanno costruito tante cose, ma nessuno gliel'ha insegnato, l'hanno fatto loro».
 
-- **Principio generale**: nessuno si scarta perché «non lo sa fare». L'affiancamento si usa dove il risultato conta di più. Vale anche per gli abitanti.
-- **Arzazi fa la soda caustica** alle due celle del laboratorio dal Noon del 31 dicembre, con una delega e da solo, guanti e occhi coperti. Vera resta libera.
-- Al turno dopo si guarda se la soda è uscita. Se no, torna a Vera o a uno dei nostri.
+- **Principio generale**: nessuno si scarta perché «non lo sa fare». I nostri undici non hanno bisogno di affiancamento.
+- **Per gli abitanti l'affiancamento ci sta** (Davide, 02:03, precisazione): «dato che sono NPC e non hanno mai fatto tanto [...] magari producono qualcosa di migliore. Tanto se è una roba da poco che ti occupa solo un turno e poi non ti servirà mai più, va bene, puoi tenerlo». Un turno solo, quando imparano un mestiere che poi continuano.
+- **Arzazi fa la soda caustica** alle due celle del laboratorio: al Noon del 31 dicembre con Vera accanto, guanti e occhi coperti, dall'Afternoon da solo. Vera resta libera.
+- Al giro dell'Afternoon si guarda se la soda è uscita. Se no, torna a Vera o a uno dei nostri.
 - Lollino continua coi vasi; Arzazi lo aiuta quando le celle non girano.

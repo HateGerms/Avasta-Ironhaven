@@ -114,7 +114,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Caustic soda cell | Vera | Porous jar, carbon rods, rock salt | 🔄 Midnight of Dec 30 ✅: Vera ran both cells, the stock is growing again. **Morning of Dec 31**: Julia uses part of it as salt water for the test load. **Noon of Dec 31**: Arzazi takes over both cells, alone |
+| Caustic soda cell | Vera | Porous jar, carbon rods, rock salt | 🔄 Midnight of Dec 30 ✅: Vera ran both cells, the stock is growing again. **Morning of Dec 31**: Julia uses part of it as salt water for the test load. **Noon of Dec 31**: Arzazi learns both cells next to Vera, then he runs them alone |
 | Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the first charge Nymeris with Drogath | Ground bauxite, strong soda, work suits | 🔄 Midnight of Dec 30 ✅: third charge filtered and washed, drying on trays. **Morning of Dec 31**: Nymeris fires it white in the electric ceramic kiln |
 | Pressure gauge of the vessel | Iris | Lathe | ✅ Midnight of Dec 28: brass and steel body with piston, spring, needle and dial, screwed into the lid. The mark against the lever valve is not told: it is read at the first charge |
 | Aprons and gloves for the hot soda | Nyx | 4 finished hides | ✅ Midnight of Dec 28: the suits are made, long apron with straps and elbow-length gauntlets, greased with tallow. Pre-dawn of Dec 29 ✅: hung next to the pressure vessel |

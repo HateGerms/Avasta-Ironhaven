@@ -62,7 +62,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Recharging station** · entro il Pre-dawn del 31 dicembre · Baldrik charges one spare auxiliary cell, big arc furnace cold, in the words of the fixed jobs
 - **Bast cloth** · entro il Morning del 31 dicembre · Kacia weaves the thread on the loom
 - **Home safety** · entro il Morning del 31 dicembre · Noon of Dec 31: dangerous jars on low shelves over a catch basin, acids away from the soda, and a first aid kit for everyone who has none
-- **Arzazi at the soda cells** · entro il Noon del 31 dicembre · Arzazi runs both cells alone, gloves on and eyes covered
+- **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, gloves on and eyes covered
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti

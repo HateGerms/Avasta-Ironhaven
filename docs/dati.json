@@ -690,12 +690,12 @@
   },
   {
    "titolo": "Arzazi at the soda cells",
-   "chi": "Arzazi, chemistry laboratory",
+   "chi": "Arzazi with Vera, chemistry laboratory",
    "origine": "Davide, Dec 31, 02:03",
    "turno": "2026-12-31_10",
    "prossimo": false,
-   "corto": "Arzazi runs both cells alone, gloves on and eyes covered",
-   "ora": "Arzazi runs both cells alone, gloves on and eyes covered. At the 06:35 round: the handover goes in the order of whoever is near the laboratory. At the 10:35 round: if no soda came out, the job goes back to Vera or to one of ours",
+   "corto": "One turn next to Vera at both cells, gloves on and eyes covered",
+   "ora": "One turn next to Vera at both cells, gloves on and eyes covered. At the 06:35 round: it goes in Vera's order. At the 10:35 round: from the Afternoon he works alone. At the 14:35 round: if no soda came out, the job goes back to one of ours",
    "finora": ""
   },
   {
@@ -877,7 +877,7 @@
      "segno": "adesso",
      "turno": "2026-12-31_06",
      "corto": "Julia uses part of it as salt water for the test load",
-     "testo": "Midnight of Dec 30 ✓: Vera ran both cells, the stock is growing again. **Morning of Dec 31**: Julia uses part of it as salt water for the test load. **Noon of Dec 31**: Arzazi takes over both cells, alone"
+     "testo": "Midnight of Dec 30 ✓: Vera ran both cells, the stock is growing again. **Morning of Dec 31**: Julia uses part of it as salt water for the test load. **Noon of Dec 31**: Arzazi learns both cells next to Vera, then he runs them alone"
     },
     {
      "nome": "Pressure vessel, from bauxite to alumina",
