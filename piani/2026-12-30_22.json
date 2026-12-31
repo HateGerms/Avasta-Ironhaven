@@ -10,7 +10,7 @@
    "In Zone D ask Aron which machines he serviced, then send him to service the gantry crane and the motorized crank press, and tell Kacia Binva to weave her bast thread into cloth on the loom, their first jobs. Then on the Central Promenade behind the blast shield, with the Lexicon, your complete grammar and dictionary of the alien tongue, read aloud to Baldrik every sign and number his alien monitor panel shows as the plant runs, and say in your own words what that panel is for."
   ],
   "Nyx": [
-   "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in potash leached from the white wood ash of the hearth until white lithium salt settles. Wash it with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack.",
+   "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in strong potash lye from the wall stores until white lithium salt settles, or if no potash is left there, seal the clear liquor in clean lidded jars. Wash the salt with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack.",
    "With your directional sense of smell check that your white lithium salt is dry and clean, and tell Arzazi aloud how many jars it fills. Then walk to your own sleeping place and sleep until noon."
   ],
   "Iris": [
@@ -57,8 +57,8 @@
    2
   ],
   "Nyx": [
-   1,
-   2
+   2,
+   1
   ],
   "Iris": [
    1,
@@ -111,15 +111,15 @@
    ]
   },
   "Nyx": {
-   "1": [
-    103114560,
-    427,
-    370706989
-   ],
    "2": [
     2713995139,
     194,
     3124612410
+   ],
+   "1": [
+    2897017325,
+    494,
+    2606059018
    ]
   },
   "Iris": {
@@ -237,7 +237,7 @@
    "Studies the alien panel while the plant runs; Aron services two machines, Kacia weaves"
   ],
   "Nyx": [
-   "Turns the grey crust into white lithium salt",
+   "Turns the grey crust into white lithium salt, or seals the clear liquor if there is no potash",
    "Checks the lithium salt, then sleeps until noon"
   ],
   "Iris": [
@@ -292,9 +292,9 @@
   ],
   "Nyx": [
    [
-    103114560,
-    427,
-    370706989
+    2897017325,
+    494,
+    2606059018
    ],
    [
     2713995139,
@@ -418,8 +418,8 @@
    "2": "2026-12-30_22"
   },
   "Nyx": {
-   "1": "2026-12-30_22",
-   "2": "2026-12-30_22"
+   "2": "2026-12-30_22",
+   "1": "2026-12-30_22"
   },
   "Iris": {
    "1": "2026-12-30_22",
@@ -458,5 +458,17 @@
    "2": "2026-12-30_22"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-31T01:47+00:00",
+   "chi": [
+    "Nyx"
+   ],
+   "perche": "la cenere non risulta nelle scorte: potassa dalle scorte del laboratorio, con un ripiego",
+   "prima": {
+    "Nyx": "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in potash leached from the white wood ash of the hearth until white lithium salt settles. Wash it with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack."
+   }
+  }
+ ]
 }

@@ -34,8 +34,8 @@
    "ordini": [
     {
      "turno": "2026-12-31_02",
-     "breve": "Turns the grey crust into white lithium salt",
-     "testo": "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in potash leached from the white wood ash of the hearth until white lithium salt settles. Wash it with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack."
+     "breve": "Turns the grey crust into white lithium salt, or seals the clear liquor if there is no potash",
+     "testo": "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in strong potash lye from the wall stores until white lithium salt settles, or if no potash is left there, seal the clear liquor in clean lidded jars. Wash the salt with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack."
     },
     {
      "turno": "2026-12-31_06",

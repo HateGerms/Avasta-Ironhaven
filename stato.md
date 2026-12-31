@@ -13,7 +13,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Chi | Pre-dawn del 31 dicembre | Morning del 31 dicembre |
 |---|---|---|
 | Vera | Visits Drone163 with Drogath on guard: we are all stranded here | Studies the alien panel while the plant runs; Aron services two machines, Kacia weaves |
-| Nyx | Turns the grey crust into white lithium salt | Checks the lithium salt, then sleeps until noon |
+| Nyx | Turns the grey crust into white lithium salt, or seals the clear liquor if there is no potash | Checks the lithium salt, then sleeps until noon |
 | Iris | Wraps the new knife switch, then sleeps | One way valves and safety valve for the thermal pump |
 | Julia | Greases the lifting screw, then sleeps | Soda in the basin, then lowers the graphite plates step by step |
 | Varrik | Stacks copper ore at the furnace, then sleeps | Mounts the new knife switch and watches the copper |
