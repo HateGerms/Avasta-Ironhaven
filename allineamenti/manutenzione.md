@@ -2,20 +2,21 @@
 
 **Aggiornato al [31/12/26 · 02](../registri/2026-12-31_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
-**15 postazioni** · 34 macchinari registrati. 26 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **25**.
+**16 postazioni** · 36 macchinari registrati. 28 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **25**.
 
 **Lo scopo è far ammettere al narratore che le macchine esistono** (Davide, 28 dicembre 2026). Una macchina che il narratore nomina, in qualunque cronaca, vale come controllata. Dopo 5 giorni senza una menzione torna fra quelle da far nominare.
 
 ## Confermate dal narratore
 
-Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi 5 giorni, da chiunque venga. **32 su 32 confermate.** Fuori conto i progetti sospesi.
+Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi 5 giorni, da chiunque venga. **34 su 34 confermate.** Fuori conto i progetti sospesi.
 
 - **Energia** · 4 su 4
 - **Fonderia** · 6 su 6
 - **Pendio est** · 4 su 4
-- **Upper forge terrace** · 16 su 16
+- **Upper forge terrace** · 17 su 17
 - **Banchi della terrazza** · 1 su 1
 - **Zone D** · 1 su 1
+- **Laboratorio** · 1 su 1
 
 ## Scadenze
 
@@ -23,7 +24,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · nessuna
 - **Scadono domani, 01/01** · nessuna
-- **Poi** · Telephone selector switchboard · 02/01; Gantry crane · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Geared capstan winch 8 to 1 · 04/01; Lathe bed boring machine · 04/01; Electric ceramic kiln · 04/01; Bench shear · 04/01; Motorized spinning wheel · 04/01; Milling machine · 04/01; Older DC motor driven automated rolling mill · 04/01; Cooling beds · 04/01; Motorized trip hammer · 04/01; Ball mill · 04/01; Deep hole barrel boring rig · 04/01; Lead screw lathe · 04/01; Wire drawing bench · 04/01; Pillar drill press · 04/01; Big arc furnace · 05/01; Charging and motor testing station · 05/01
+- **Poi** · Telephone selector switchboard · 02/01; Gantry crane · 02/01; Mark II Cavern Dynamo · 02/01; Motorized grinding stand · 02/01; Motorized crank press · 02/01; Zinc retort · 02/01; Screw press · 02/01; Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Mechanical rifling bench · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Geared capstan winch 8 to 1 · 04/01; Lathe bed boring machine · 04/01; Two diaphragm brine cells · 04/01; Electric ceramic kiln · 04/01; Bench shear · 04/01; Steel pressure digester · 04/01; Motorized spinning wheel · 04/01; Milling machine · 04/01; Older DC motor driven automated rolling mill · 04/01; Cooling beds · 04/01; Motorized trip hammer · 04/01; Ball mill · 04/01; Deep hole barrel boring rig · 04/01; Lead screw lathe · 04/01; Wire drawing bench · 04/01; Pillar drill press · 04/01; Big arc furnace · 05/01; Charging and motor testing station · 05/01
 
 ## Dimenticate fuori casa
 
@@ -60,7 +61,7 @@ Nessuna assenza esplicita da verificare.
 
 ## Ultimi rapporti di fine giornata
 
-- [30/12/26 · 22](../registri/2026-12-30_22.md) · **ricevuto** · Aron riferisce a Vera sul ball mill e sul trip hammer; poi sale a charging station e milling machine, che non ha ancora raccontato.
+- [30/12/26 · 22](../registri/2026-12-30_22.md) · **ricevuto** · Aron riferisce a Vera sul ball mill e sul trip hammer; poi sale a charging station e milling machine, che non ha ancora raccontato. Digestore e celle della soda, in uso dal 28 dicembre, erano rimasti fuori dall'elenco: aggiunti il 31, con la menzione di questo turno.
 - [29/12/26 · 22](../registri/2026-12-29_22.md) · **assente** · Aron rientra dalla Great Magma Furnace coi mattoni e scende da Kacia; nessuna macchina affidata in questo turno.
 - [28/12/26 · 22](../registri/2026-12-28_22.md) · **assente** · Midnight: Julia manda Aron da solo sul pendio est, service a stamp mill, eastern brick kiln e Great Magma Furnace. Aron dà a Drogath la cinghia del mulino e parte; nel turno non torna a dire quali ha fatto. Maglio a motore e Mark II Cavern Dynamo chiuse come rimesse da Ratiba.
 - [27/12/26 · 22](../registri/2026-12-27_22.md) · **ricevuto** · Julia chiama Aron al tubo da Zone D. Centrale grande in ordine, lathe bed boring machine e horizontal boring machine spazzolate e oliate, perforatrice per canne ancora da completare.
@@ -212,6 +213,15 @@ Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Ball mill](../registri/2026-12-28_22.md) ★ · mulino | [30/12/26 · 22](../registri/2026-12-30_22.md) | [30/12/26 · 22](../registri/2026-12-30_22.md) | 04/01/27 | Aron | service fatto, lo riferisce a Vera |
+| [Steel pressure digester](../registri/2026-12-30_22.md) ★ · digestore | [30/12/26 · 22](../registri/2026-12-30_22.md) | — | 04/01/27 | Aron | Vicino agli electric arc forge hearths, col coperchio a dodici bulloni, la valvola a leva, il manometro e il riscaldatore elettrico sotto; in uso dal 28 dicembre. Il narratore lo chiama King Durin's big steel pressure digester |
+
+### Celle della soda
+
+Laboratorio
+
+| Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
+|---|---|---|---|---|---|
+| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [30/12/26 · 22](../registri/2026-12-30_22.md) | — | 04/01/27 | Aron | Chemistry Laboratory Zone 3, in parallelo sulla linea elettrica; in uso dal 28 dicembre. Il narratore le chiama two clay jar diaphragm brine cells |
 
 ★ Macchinario prioritario.
 

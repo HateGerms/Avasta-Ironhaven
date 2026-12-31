@@ -2515,8 +2515,8 @@
   ]
  },
  "macchine": {
-  "vive": 32,
-  "tutte": 32,
+  "vive": 34,
+  "tutte": 34,
   "voci": [
    {
     "nome": "Great power plant",
@@ -2751,6 +2751,14 @@
     "ratiba": ""
    },
    {
+    "nome": "Steel pressure digester",
+    "gruppo": "Mill & Kilns",
+    "stato": "viva",
+    "dettaglio": "4 days left",
+    "vista": "Midnight of Dec 30",
+    "ratiba": ""
+   },
+   {
     "nome": "Charging and motor testing station",
     "gruppo": "Other",
     "stato": "viva",
@@ -2772,6 +2780,14 @@
     "stato": "viva",
     "dettaglio": "2 days left",
     "vista": "Evening of Dec 28",
+    "ratiba": ""
+   },
+   {
+    "nome": "Two diaphragm brine cells",
+    "gruppo": "Other",
+    "stato": "viva",
+    "dettaglio": "4 days left",
+    "vista": "Midnight of Dec 30",
     "ratiba": ""
    }
   ]

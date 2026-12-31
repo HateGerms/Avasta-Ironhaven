@@ -635,7 +635,7 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Metodo in uso, il primo dei due di Davide.** L'ordine manda Aron a fare il service della zona e gli dice di tornare a riferire quali ha fatto. Al turno dopo chi lo ha mandato glielo chiede comunque, una per una, e lo manda a fare le restanti, senza nomi. Se ne restano tante si ripete, «anche una seconda volta» (Davide, 02:39); ai nomi si passa quando ne restano poche o un turno non ne aggiunge.
 - **Di riserva, il secondo.** Service della zona, poi gli si chiede quali ha fatto e quali gli restano da fare. Non «quali mancano»: il narratore può leggerlo come macchine sparite.
 - Per Davide funzionano tutti e due (00:11): «se lui in questo secondo metodo non nomina tutte quelle che mancano, allora gli si manda a fare quelle che non ha nominato e vediamo se salta fuori un problema». Partire dal primo l'ha proposto Claude; Davide, 00:12: «Ok [...] Quel metodo va updatato». In tutti e due i casi le macchine mai nominate si trovano col confronto col [registro](manutenzione.md) e si danno per nome.
-- **Ordine delle zone**: upper forge terrace con la fonderia e il banco di ricarica, 23 macchine, dal Noon del 31 dicembre; poi il resto della casa, 3 (Mark II Cavern Dynamo, seconda turbina, filatoio); poi fuori, 6 (pendio est e magma power plant). La proposta e il confronto li fa `manutenzione.py`, col [metodo](../strumenti/manutenzione.md#regola-permanente-per-aron).
+- **Ordine delle zone**: upper forge terrace con la fonderia e il banco di ricarica, 24 macchine, dal Noon del 31 dicembre; poi il resto della casa, 4 (Mark II Cavern Dynamo, seconda turbina, filatoio, celle della soda); poi fuori, 6 (pendio est e magma power plant). La proposta e il confronto li fa `manutenzione.py`, col [metodo](../strumenti/manutenzione.md#regola-permanente-per-aron).
 - Finito il giro, Aron lavora ai progetti fino alla scadenza dopo.
 
 ## Regole del giro scremate
@@ -732,3 +732,12 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - Alle 02:35 Davide ha detto «Sì» a tre casi in più: un'esplosione o una perdita di acido o gas; uno dei nostri disperso o catturato; Drone163 che scappa o diventa aggressivo.
 - La difesa o la cura parte subito, senza aspettare Davide; l'avviso serve a farglielo sapere e a chiedergli il resto. La riga è nel [giro](../operativa/giro.md#fasi-particolari).
 - Il messaggio del giro comincia con «EMERGENZA:»; la notifica sul telefono la manda la chat principale del progetto.
+
+## Macchine nuove in elenco dal primo giorno di lavoro
+
+**Davide, 31 dicembre 2026, 02:43 di Dublino**, sulla proposta di Claude di aggiungere le macchine rimaste fuori: «Ma la centrale aliena avevamo detto che qualcuno, mi sembra Baldric, andasse a controllare comunque la potenza sul display [...]. Quindi non serve che la controlli Aaron.» Sul resto non ha obiettato.
+
+- **Aggiunti** il recipiente a pressione di Durin (steel pressure digester) e le due celle della soda (diaphragm brine cells). Lavoravano dal 28 dicembre ed erano stati dimenticati, non esclusi. L'ultima menzione vera è la [Midnight del 30](../registri/2026-12-30_22.md): nel [diario](aron.jsonl) sono entrati in quel turno. Le scadenze delle altre macchine non sono cambiate.
+- **Fuori la centrale aliena**: la segue Baldrik, che a ogni Pre-dawn ne legge i numeri.
+- **La cella dell'alluminio** entra quando comincia a lavorare.
+- **Per le prossime** vale il primo giorno di lavoro, non la spunta del progetto: le righe di queste due erano ancora 🔄 perché la produzione continua. Un avviso automatico sui nomi è stato provato e scartato: su un turno solo dava sedici segnalazioni, in gran parte a vuoto.

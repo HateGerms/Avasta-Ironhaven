@@ -90,7 +90,7 @@ Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scor
 
 ## Macchine
 
-Il narratore ne ricorda 32 su 32 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
+Il narratore ne ricorda 34 su 34 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
 
 ## Ratiba
 
