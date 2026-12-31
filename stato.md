@@ -62,6 +62,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Home safety** · entro il Morning del 31 dicembre · Varrik's shelves for acids and soda, Aeryth's kits, Gromm's ash
 - **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, in a lye protective set, his own mask on, eyes covered
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
+- **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
