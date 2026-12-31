@@ -16,7 +16,7 @@ Per i fatti prevalgono la scheda, poi la cronaca, poi il registro più recente e
 
 L'[indice per attività](specialistica/README.md) indica quali sezioni leggere per ciascun lavoro e dove aggiornare i dati. Controllare le modifiche in [allineamenti](allineamenti/). Le informazioni recenti prevalgono sugli esempi.
 
-[Inventario](allineamenti/inventario.md) · [Persone](allineamenti/personaggi.md) · [Artefatti](allineamenti/artefatti.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Scala tecnologica](allineamenti/tecnologia.md) e la sua [storia](allineamenti/scala.md) · [Aron](allineamenti/manutenzione.md) · [Segnalazioni](allineamenti/segnalazioni.md)
+[Inventario](allineamenti/inventario.md) · [Persone](allineamenti/personaggi.md) · [Artefatti](allineamenti/artefatti.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Scala tecnologica](allineamenti/tecnologia.md) e la sua [storia](storico/riordino-2026-12-31/scala.md) · [Aron](allineamenti/manutenzione.md) · [Segnalazioni](allineamenti/segnalazioni.md)
 
 ## 3. Storico
 

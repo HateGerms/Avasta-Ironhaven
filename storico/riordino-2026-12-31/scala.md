@@ -1,15 +1,17 @@
 # Avanzamento tecnologico
 
-**Dal 27 dicembre 2026 è storia.** I progetti si seguono nella [tabella dei progetti](progetti.md), i gradini di ogni campo nella [scala tecnologica](tecnologia.md); questa pagina e [progetti.json](progetti.json) non si aggiornano più a ogni turno ([decisione](decisioni.md#sistema-degli-ordini-semplificato)).
+> **Archiviato il 31 dicembre 2026** ([che cosa vale oggi](README.md)): è storia, non assegna compiti.
 
-[Indice per attività](../specialistica/README.md) · [Stato vivo](../stato.md) · [Attese](../attese.md)
+**Dal 27 dicembre 2026 è storia.** I progetti si seguono nella [tabella dei progetti](../../allineamenti/progetti.md), i gradini di ogni campo nella [scala tecnologica](../../allineamenti/tecnologia.md); questa pagina e [progetti.json](progetti.json) non si aggiornano più a ogni turno ([decisione](../../allineamenti/decisioni.md#sistema-degli-ordini-semplificato)).
 
-[Schede dei progetti](progetti.json) · [Metodo e controlli](../storico/strumenti-2026-12-27/scala.md) · [Scala di riferimento](../fonti/07.md)
+[Indice per attività](../../specialistica/README.md) · [Stato vivo](../../stato.md) · [Attese](../../attese.md)
+
+[Schede dei progetti](progetti.json) · [Metodo e controlli](../strumenti-2026-12-27/scala.md) · [Scala di riferimento](../riordino-2026-12-24/fonti/07.md)
 
 ## Stato per turno
 
 <!-- Inizio scala aggiornata -->
-**Ultimo turno verificato** · [2026-12-26_18](../registri/2026-12-26_18.md)
+**Ultimo turno verificato** · [2026-12-26_18](../../registri/2026-12-26_18.md)
 
 Aggiornamenti del turno · 6, 19, 20, 21.4
 
@@ -17,12 +19,12 @@ Aggiornamenti del turno · 6, 19, 20, 21.4
 
 Prevalgono sulla situazione di partenza riportata sotto.
 
-- **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../registri/2026-12-24_06.md)
-- **6** · 🔄 in corso · Kacia conferma a Julia carne secca e grasso pronti e inizia a pressare altro pemmican. Resa in dispensa non narrata. [2026-12-26_18](../registri/2026-12-26_18.md)
-- **10** · 🔄 in corso · Nymeris ha preparato corredi medici comuni sul banco e li ha sistemati separati dalla riserva di Varrik, rimasta intatta. Numero non indicato. [2026-12-26_10](../registri/2026-12-26_10.md)
-- **16** · 🔄 in corso · Julia ha modellato un nuovo lotto di giare con i rispettivi coperchi, ora in asciugatura sulla rastrelliera di Zone D. Cottura ancora da fare. [2026-12-26_14](../registri/2026-12-26_14.md)
-- **19** · 🔄 in corso · Iris ripone un nuovo lotto approvato nel Gear, numero non indicato. Julia sigilla un nuovo vaso della riserva di gioco e Nymeris ripone il secondo vaso etichettato. Durin e Drogath completano i grezzi degli utensili al tornio. [2026-12-26_18](../registri/2026-12-26_18.md)
-- **20** · 🔄 in corso · Vera e Baldrik annotano designazione del fluido, mandata, ritorno, sequenza di avvio e avvertenze. Il racconto omette nome del fluido e natura della fonte. Ritorno richiesto prima dell’avvio. Il Gear di Aeryth conferma il comando montato e provato a mano e quello di Varrik la protezione. Fonte sempre sigillata e spenta. [2026-12-26_18](../registri/2026-12-26_18.md)
+- **4** · ✅ pronto · Iris ha azzerato il micrometro sul campione temprato e rettificato sui piani e costruito l’astuccio foderato. Accuratezza assoluta non misurata. [2026-12-24_06](../../registri/2026-12-24_06.md)
+- **6** · 🔄 in corso · Kacia conferma a Julia carne secca e grasso pronti e inizia a pressare altro pemmican. Resa in dispensa non narrata. [2026-12-26_18](../../registri/2026-12-26_18.md)
+- **10** · 🔄 in corso · Nymeris ha preparato corredi medici comuni sul banco e li ha sistemati separati dalla riserva di Varrik, rimasta intatta. Numero non indicato. [2026-12-26_10](../../registri/2026-12-26_10.md)
+- **16** · 🔄 in corso · Julia ha modellato un nuovo lotto di giare con i rispettivi coperchi, ora in asciugatura sulla rastrelliera di Zone D. Cottura ancora da fare. [2026-12-26_14](../../registri/2026-12-26_14.md)
+- **19** · 🔄 in corso · Iris ripone un nuovo lotto approvato nel Gear, numero non indicato. Julia sigilla un nuovo vaso della riserva di gioco e Nymeris ripone il secondo vaso etichettato. Durin e Drogath completano i grezzi degli utensili al tornio. [2026-12-26_18](../../registri/2026-12-26_18.md)
+- **20** · 🔄 in corso · Vera e Baldrik annotano designazione del fluido, mandata, ritorno, sequenza di avvio e avvertenze. Il racconto omette nome del fluido e natura della fonte. Ritorno richiesto prima dell’avvio. Il Gear di Aeryth conferma il comando montato e provato a mano e quello di Varrik la protezione. Fonte sempre sigillata e spenta. [2026-12-26_18](../../registri/2026-12-26_18.md)
 
 ### 21. Aron's maintenance toolbox
 
@@ -38,11 +40,11 @@ Dotare Aron di un corredo personale provato per manutenzione e cuoio
 
 | Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
 |---|---|---|---|---|---|
-| 21.1 Chiavi su misura, martello e lima con manici | Serraggi e finitura | ✅ pronto · Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare. [2026-12-24_22](../registri/2026-12-24_22.md) | Esaminati da Aron in Afternoon, idoneità incerta | Baldrik · Da subito sugli esemplari liberi | Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi |
-| 21.6 Consegna del lotto di chiavi, martello e lima | Rendere disponibili ad Aron i tre tipi già provati senza attendere la cassetta | ✅ pronto · Durin ha consegnato ad Aron chiavi, martello e lima da tenere accanto alle pinze. Julia conferma la consegna. [2026-12-25_06](../registri/2026-12-25_06.md) | Banco della terrazza, Durin alla Midnight del 24. Pinze già con Aron secondo Baldrik · 21.1 | Durin · Preparare al Pre-dawn e consegnare al primo risveglio utile di Aron | Aron riceve il lotto provato e lo ripone con le pinze |
-| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | ✅ pronto · Iris ha consegnato ad Aron la riga masterwork di acciaio verificata, ora assente dal suo Gear. Pinze e cacciaviti già verificati e consegnati. [2026-12-25_22](../registri/2026-12-25_22.md) | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
+| 21.1 Chiavi su misura, martello e lima con manici | Serraggi e finitura | ✅ pronto · Durin ha provato con Fabbro e Lollino chiavi sui dadi senza slittamento e martello e lima su sfrido freddo con manici fermi. Sul banco, da consegnare. [2026-12-24_22](../../registri/2026-12-24_22.md) | Esaminati da Aron in Afternoon, idoneità incerta | Baldrik · Da subito sugli esemplari liberi | Presa precisa sui dadi in uso, battuta e limatura su sfrido senza manici laschi |
+| 21.6 Consegna del lotto di chiavi, martello e lima | Rendere disponibili ad Aron i tre tipi già provati senza attendere la cassetta | ✅ pronto · Durin ha consegnato ad Aron chiavi, martello e lima da tenere accanto alle pinze. Julia conferma la consegna. [2026-12-25_06](../../registri/2026-12-25_06.md) | Banco della terrazza, Durin alla Midnight del 24. Pinze già con Aron secondo Baldrik · 21.1 | Durin · Preparare al Pre-dawn e consegnare al primo risveglio utile di Aron | Aron riceve il lotto provato e lo ripone con le pinze |
+| 21.2 Pinze, cacciaviti con manico e riga | Presa, regolazione e misura | ✅ pronto · Iris ha consegnato ad Aron la riga masterwork di acciaio verificata, ora assente dal suo Gear. Pinze e cacciaviti già verificati e consegnati. [2026-12-25_22](../../registri/2026-12-25_22.md) | Mancanti in officina secondo Aron, acciaio riservato | Baldrik · Dal primo lotto con Lollino | Presa sul filo senza slittamento, punte sulle viti e tacche uguali alla riga campione |
 | 21.3 Lesina con manico e aghi di acciaio | Cuciture del cuoio | ⏳ da fare | Mancanti secondo Aron, cuoio finito | Baldrik · Quando disponibili ritaglio di cuoio e filo | Foro pulito e punti regolari su ritaglio |
-| 21.4 Spazzola, oliatore e cassetta leggera con manico | Pulizia, lubrificazione e custodia | ✅ pronto · Durin solleva chiusa dal manico la cassetta leggera fatta da Fabbro e la lascia al banco di Aron. Spazzola e oliatore già collaudati al turno precedente. [2026-12-26_18](../registri/2026-12-26_18.md) | Spazzola e oliatore mancanti, verificare contenitore e materiali | Baldrik · Con dotazioni confermate prima di assemblare | Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico |
+| 21.4 Spazzola, oliatore e cassetta leggera con manico | Pulizia, lubrificazione e custodia | ✅ pronto · Durin solleva chiusa dal manico la cassetta leggera fatta da Fabbro e la lascia al banco di Aron. Spazzola e oliatore già collaudati al turno precedente. [2026-12-26_18](../../registri/2026-12-26_18.md) | Spazzola e oliatore mancanti, verificare contenitore e materiali | Baldrik · Con dotazioni confermate prima di assemblare | Trucioli rimossi, goccia controllata e cassetta chiusa sollevata dal manico |
 | 21.5 Corredo completo | Uso personale e custodia | ⏳ da fare | Nessun pezzo consegnato al 24 Afternoon · 21.1 · 21.2 · 21.3 · 21.4 · 21.6 | Baldrik · Al turno dopo l’ultima prova, verificando le consegne precedenti | Aron riceve la cassetta completa, usa ogni pezzo sul lavoro e la ripone nel luogo dichiarato |
 
 ### 22. Filatoio a motore
@@ -127,23 +129,23 @@ Parlare a voce fra sei punti della base: terrazza della forgia, sala di Kacia in
 
 ## Passo 20 sul Brak II
 
-**Piano del 24 dicembre, aggiornato il 26 dicembre 2026, Dublino** · [Direttive di Davide](decisioni.md) · [Consegne](../attese.md) · [Lista tecnica e vincoli del passo 20](../fonti/07.md#L261) · [Midnight](../registri/2026-12-24_22.md)
+**Piano del 24 dicembre, aggiornato il 26 dicembre 2026, Dublino** · [Direttive di Davide](../../allineamenti/decisioni.md) · [Consegne](../../attese.md) · [Lista tecnica e vincoli del passo 20](../riordino-2026-12-24/fonti/07.md#L261) · [Midnight](../../registri/2026-12-24_22.md)
 
 **Responsabile Baldrik Runeforg.** Far funzionare la fonte sul Brak II e dimostrare che alimenta un carico separato. Conservare il complesso trasportabile. La fonte è stata recuperata intera e spenta. Non è accertato se accumuli energia, la produca o richieda altri sistemi della nave. Il metodo di Roger è dimostrato sulle celle. Il Volt è un apparecchio diverso.
 
 ### Ripresa approvata il 26 dicembre
 
-[Davide](decisioni.md#passo-20-dopo-i-sabot-di-baldrik) · Dal Noon confrontare le cronache di Baldrik e Iris con la [rettifica](../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Cercare conferma che l'attrezzatura sia stata provata con esito conforme al campione e lasciata a disposizione di Iris. Se manca un riscontro, chiarire solo quel punto. Se resta lavoro di Baldrik, completarlo e rivalutare al giro successivo. Appena conclusa la sua parte, riprendere il passo 20 nel primo turno utile. Iris continua il lotto in parallelo.
+[Davide](../../allineamenti/decisioni.md#passo-20-dopo-i-sabot-di-baldrik) · Dal Noon confrontare le cronache di Baldrik e Iris con la [rettifica](../../registri/2026-12-26_06.md#rettifica-dopo-la-chiusura). Cercare conferma che l'attrezzatura sia stata provata con esito conforme al campione e lasciata a disposizione di Iris. Se manca un riscontro, chiarire solo quel punto. Se resta lavoro di Baldrik, completarlo e rivalutare al giro successivo. Appena conclusa la sua parte, riprendere il passo 20 nel primo turno utile. Iris continua il lotto in parallelo.
 
-La valvola ausiliaria è riconosciuta. Lo schema è già nel Gear, ma le due letture della [Midnight](../registri/2026-12-25_22.md) e del [Morning](../registri/2026-12-26_06.md) hanno lasciato fuori dal racconto fluido e sigle. Cercare una dimostrazione osservabile. Vera e Aeryth danno precedenza a [Drone163 e alla scorta](decisioni.md#contatto-con-drone163). Se impegnate, Baldrik prosegue con il manuale e le prove indipendenti possibili a fonte spenta. Riunire nello stesso turno i lavori compatibili.
+La valvola ausiliaria è riconosciuta. Lo schema è già nel Gear, ma le due letture della [Midnight](../../registri/2026-12-25_22.md) e del [Morning](../../registri/2026-12-26_06.md) hanno lasciato fuori dal racconto fluido e sigle. Cercare una dimostrazione osservabile. Vera e Aeryth danno precedenza a [Drone163 e alla scorta](../../allineamenti/decisioni.md#contatto-con-drone163). Se impegnate, Baldrik prosegue con il manuale e le prove indipendenti possibili a fonte spenta. Riunire nello stesso turno i lavori compatibili.
 
-Usare i [componenti nel Gear di Baldrik](artefatti.md) solo dopo averne verificato la compatibilità. Le [lezioni di Roger](../fonti/06.md#L58-L62) documentano le funzioni dei pezzi e la ricarica delle celle. L'applicazione alla fonte primaria resta da dimostrare. Collegamenti solo dall'esterno. Per [prudenza](decisioni.md#apertura-della-fonte-per-prudenza), prima di aprire la fonte serve il sì esplicito di Davide.
+Usare i [componenti nel Gear di Baldrik](../../allineamenti/artefatti.md) solo dopo averne verificato la compatibilità. Le [lezioni di Roger](../../fonti/06.md#L58-L62) documentano le funzioni dei pezzi e la ricarica delle celle. L'applicazione alla fonte primaria resta da dimostrare. Collegamenti solo dall'esterno. Per [prudenza](../../allineamenti/decisioni.md#apertura-della-fonte-per-prudenza), prima di aprire la fonte serve il sì esplicito di Davide.
 
 ### Primo lavoro del 25 dicembre
 
 **Davide, 25 dicembre 2026, Dublino, dopo il Noon.** Per ora il Volt portatile resta a Varrik. Il suo Gear conferma la dotazione. La posizione sul carro per illuminare il lavoro non blocca la consegna della fonte e delle lamiere. Proseguire lo studio esterno della fonte già avviato. Conservare i lavori compatibili, la linea di Iris e l'affiancamento di Aron senza assegnare la stessa persona a due postazioni insieme.
 
-- **Primo carro.** Gromm e Baldrik si incontrano in Zone D. Usare lo [stesso elenco](artefatti.md) da entrambi i lati, per lotti se occorre. Baldrik conserva tutto il bottino nel proprio Gear. Verificare anche la cella condivisa con Drogath, le voci accorpate e le quantità che Baldrik aveva già. Lasciare carro e quattro pietre a Gromm. Se il passaggio è parziale riprendere dal residuo. Accertare che il pianale sia libero.
+- **Primo carro.** Gromm e Baldrik si incontrano in Zone D. Usare lo [stesso elenco](../../allineamenti/artefatti.md) da entrambi i lati, per lotti se occorre. Baldrik conserva tutto il bottino nel proprio Gear. Verificare anche la cella condivisa con Drogath, le voci accorpate e le quantità che Baldrik aveva già. Lasciare carro e quattro pietre a Gromm. Se il passaggio è parziale riprendere dal residuo. Accertare che il pianale sia libero.
 - **Secondo carro.** Lasciare a Varrik il Volt e le quattro lampade, evitando di coinvolgerli nei trasferimenti. Drogath coordina con Iris la consegna delle sole lamiere per i sabot, tenendo distinti i profilati. Verificare che le legature della fonte restino sicure. Drogath e Baldrik indicano entrambi il passaggio del Brak II con la fonte fissata. Controllare il Gear di Baldrik e le due cronache. Se il carro resta fuori scheda, lasciare aperta la custodia. Nessun sollevamento per il passaggio.
 
 ### Scheda di lavoro e prove
@@ -151,10 +153,10 @@ Usare i [componenti nel Gear di Baldrik](artefatti.md) solo dopo averne verifica
 | Pezzo | A che cosa serve | Stato e fonte | Poggia su | Chi e quando | Prova di riuscita |
 |---|---|---|---|---|---|
 | Segni e attacchi esterni | Distinguere funzione, ingresso, uscita, comandi e raffreddamento | Schema già tracciato, termini da confermare | Lexicon e Thirty-Six-Sided Cube di Vera, Alien Machine Handbook di Baldrik, Alien Cube Handbook di Aeryth | Vera traduce ad alta voce sullo schema. Baldrik associa ogni segno alla parte esterna e lo spiega a Vera | Baldrik nomina il refrigerante e l'uscita, indica mandata, ritorno, avvio e arresto e mostra da quali segni deduce accumulo, generazione o dipendenza dalla nave. Annotare ogni dubbio |
-| Telaio, sede di prova e involucro | Proteggere persone e tenere il complesso mobile | Parcheggio in Zone D confermato. Carico indicato come multi-ton. Gru provata a 2400 libbre. [Inventario](inventario.md) | Esame a vista possibile subito. Per spostare serve custodia chiarita | Durin valuta appoggio, ingombri, stabilità e spazio interno lontano da stanze e viveri. Nymeris rileva il calore iniziale con Light Glass | [Controllo in positivo](decisioni.md#custodia-personale-e-formulazione-positiva) · Superfici integre, distribuzione del calore regolare e appoggio stabile anche con gli accessori, pietre nelle tasche. Verificare ogni requisito prima di procedere |
+| Telaio, sede di prova e involucro | Proteggere persone e tenere il complesso mobile | Parcheggio in Zone D confermato. Carico indicato come multi-ton. Gru provata a 2400 libbre. [Inventario](../../allineamenti/inventario.md) | Esame a vista possibile subito. Per spostare serve custodia chiarita | Durin valuta appoggio, ingombri, stabilità e spazio interno lontano da stanze e viveri. Nymeris rileva il calore iniziale con Light Glass | [Controllo in positivo](../../allineamenti/decisioni.md#custodia-personale-e-formulazione-positiva) · Superfici integre, distribuzione del calore regolare e appoggio stabile anche con gli accessori, pietre nelle tasche. Verificare ogni requisito prima di procedere |
 | Circuito di raffreddamento rimovibile | Mantenere la temperatura ammessa | Unità pompa del refrigerante spenta, mai provata. Compatibilità dei condotti di niobio col fluido da dimostrare | Identificare fluido, attacchi, vasca e ritorno. Provare la pompa separatamente con fluido compatibile | Baldrik con Nymeris quando disponibile. Collegare il ramo esterno solo dopo la prova separata e la conferma dei materiali | A fonte spenta osservare circolazione e ritorno senza perdite. Se la pompa o il circuito risultano inadatti tenere ferma la fonte |
 | Interfaccia, linea staccabile e quadro mobile | Separare servizi, eventuale ingresso e uscita di prova | Percorso a gesso fino alla culla. Portata del relè-regolatore ignota. Strumento ad ago nuovo da costruire per le prove (Davide, 28 dicembre 02:14), Aeryth al Noon del 28 | Verificare limiti, componente di instradamento elettrico distinto dal gruppo ottico, rete micro-YBCO e capacità diagnostica dei sensori ottici | Baldrik verifica i pezzi prima di collegarli all'uscita esterna. Aeryth, libera dalla scorta, segue linea, protezioni e comando remoto in parallelo al raffreddamento. Iris alla precisione se libera | Letture attendibili, comandi e arresto provati a fonte isolata. Lasciare intatti Volt e stazione |
-| Primo avvio controllato | Verificare la risposta ad avvio e arresto | Nessuna accensione documentata. [Criteri precedenti](../fonti/07.md#L261) | Funzione, limiti, integrità, custodia, raffreddamento e arresto confermati. Riparo verificato sul posto | [Davide, 25 dicembre](decisioni.md#autonomia-in-assenza-di-davide) · Avvisare in chat prima della prova. A condizioni confermate procedere anche in sua assenza, senza attendere risposta. Big arc furnace e stazione fermi. Baldrik alla regolazione, Aeryth al comando a distanza, Nymeris al controllo termico. Altri lontani | Al minimo regime documentato, risposta prevista dal manuale o dai segni decifrati, valori stabili e arresto riuscito. Spegnere al primo punto caldo, perdita, instabilità o risposta inattesa |
+| Primo avvio controllato | Verificare la risposta ad avvio e arresto | Nessuna accensione documentata. [Criteri precedenti](../riordino-2026-12-24/fonti/07.md#L261) | Funzione, limiti, integrità, custodia, raffreddamento e arresto confermati. Riparo verificato sul posto | [Davide, 25 dicembre](../../allineamenti/decisioni.md#autonomia-in-assenza-di-davide) · Avvisare in chat prima della prova. A condizioni confermate procedere anche in sua assenza, senza attendere risposta. Big arc furnace e stazione fermi. Baldrik alla regolazione, Aeryth al comando a distanza, Nymeris al controllo termico. Altri lontani | Al minimo regime documentato, risposta prevista dal manuale o dai segni decifrati, valori stabili e arresto riuscito. Spegnere al primo punto caldo, perdita, instabilità o risposta inattesa |
 | Lampada e motore di prova | Dimostrare che l'energia utile viene dalla fonte | Sul Volt riuscirono lampada e motore 8. Disponibilità e compatibilità da riconfermare | Avvio e arresto riusciti, uscita separata dalla rete e dal Volt, servizi necessari mantenuti distinti | Baldrik e Aeryth. Prima lampada indipendente, poi motore di banco di Ironhaven a vuoto se la prova regge. Nymeris sorveglia il calore | Lampada stabile, motore che gira, arresto e riavvio ripetibili. Registrare durata, indicazioni, temperatura e carico effettivo senza estrapolare la potenza |
 | Ricarica di prova di una cella aliena | Verificare un secondo uso dell'uscita separata | Cella inattiva con carica residua ignota. La cella condivisa si conta una volta | Solo dopo lampada e motore riusciti, con cella idonea, margine di carica e interfaccia compatibile confermati | Baldrik e Aeryth con Nymeris al controllo termico | Aumento della carica dimostrato dal confronto prima e dopo. Sospendere la prova se mancano letture affidabili o compaiono anomalie |
 
@@ -168,7 +170,7 @@ La fonte resta sul Brak II. Culla come appoggio di riserva, due pietre di Durin 
 
 ## Base del Pre-dawn del 24 dicembre 2026
 
-Il [registro iniziale](../registri/2026-12-24_02.md) e le note seguenti conservano il punto di partenza. Per ogni passo prevale il risultato più recente sopra. Verificare sempre scorte e disponibilità. Un incarico rimane da verificare finché la cronaca non ne documenta il risultato.
+Il [registro iniziale](../../registri/2026-12-24_02.md) e le note seguenti conservano il punto di partenza. Per ogni passo prevale il risultato più recente sopra. Verificare sempre scorte e disponibilità. Un incarico rimane da verificare finché la cronaca non ne documenta il risultato.
 
 | Passo | Stato alla fine del Pre-dawn del 24 |
 |---|---|
@@ -188,21 +190,21 @@ Il [registro iniziale](../registri/2026-12-24_02.md) e le note seguenti conserva
 | 18 Mech suit di Gundren | ⚠️ manca il controllo dell'equilibrio |
 | 19 **Linea delle munizioni** | 🔄 in corso (`07zzzzzf` §2 e §4) |
 | 20 **Fonte di energia primaria** | 🔄 lista completa in `15c` (23 dic): culla ✅; prima si legge se fa energia o la conserva; mancano cavo grosso, tubi, morsetti stagnati, interruttore a distanza |
-- La vasca è assegnata al Morning del 24 a Baldrik con Lollino. Lo strumento ad ago è rinviato. Dal 28 dicembre la vasca è [sospesa](decisioni.md#vasca-dello-zinco-sospesa); lo strumento ad ago si costruisce per le prove della fonte.
+- La vasca è assegnata al Morning del 24 a Baldrik con Lollino. Lo strumento ad ago è rinviato. Dal 28 dicembre la vasca è [sospesa](../../allineamenti/decisioni.md#vasca-dello-zinco-sospesa); lo strumento ad ago si costruisce per le prove della fonte.
 - Rientro in corso. Fonte primaria sul Brak II. Verificare il prigioniero nel prossimo resoconto e sul Gear. Culla pronta, prova della gru prevista al Morning. Peso e misure della fonte da verificare. Androide e L.U.N.A. fermi.
 
 ## Lavori e capacità
 
 - **Linea delle munizioni** (passo 19 di `15`, voluta da Davide il 20 dic): aperta. Lista completa in `15`; stato all'Afternoon del 23 in `07zzzzzf` §2 e §4.
 - **Ordine dei lavori** 🗣 (20 dic, 09:52): prima le cose già avviate, poi il forno da ceramica appena c'è da cuocere, e gli avanzi piccoli delle liste chiuse come terzo ordine di chi è a casa, uno per turno.
-- **Mech suit di Gundren** 🗣 (19 dic): la rendiamo operativa noi; prova fallita al Noon del 20 (batterie che cedono, **nessun controllo dell'equilibrio**); ferma sulla terrazza. Niente pezzi alieni nella tuta. Il divieto del 19 sui disegni è superato dalla [decisione del 23](decisioni.md) sulla condivisione con Gundren. Prima di cedergli pezzi alieni serve la decisione di Davide.
+- **Mech suit di Gundren** 🗣 (19 dic): la rendiamo operativa noi; prova fallita al Noon del 20 (batterie che cedono, **nessun controllo dell'equilibrio**); ferma sulla terrazza. Niente pezzi alieni nella tuta. Il divieto del 19 sui disegni è superato dalla [decisione del 23](../../allineamenti/decisioni.md) sulla condivisione con Gundren. Prima di cedergli pezzi alieni serve la decisione di Davide.
 - **the Frost** fatto; **stazione a quattro celle** rimandata 🗣; **L.U.N.A.** ferma 🗣; **androide** niente consiglio adesso 🗣; **motori alieni** mai sulle nostre macchine 🗣.
 
 - **Forno da ceramica** · Per i pezzi resta il riferimento alla Great Magma Furnace. Verificare sempre impianto e disponibilità prima di procedere.
 
 ## Riscontri di officina
 
-La [mappa delle attrezzature](inventario.md) distingue ubicazione e disponibilità. Le seguenti note documentano la progressione precedente al prossimo turno. Per gli esiti successivi usare il registro più recente.
+La [mappa delle attrezzature](../../allineamenti/inventario.md) distingue ubicazione e disponibilità. Le seguenti note documentano la progressione precedente al prossimo turno. Per gli esiti successivi usare il registro più recente.
 
 **Stazione di ricarica di Roger**; **cella fredda** e **the Frost**; **il Volt**.
 **Per la missione**: razioni di minerali e acqua salata; il richiamo di Roger nel Lexicon col corno di rame; la mappa della nave (zaino di Vera); coperte; **scudi pesanti** di aerogel e piastrelle (Varrik, Drogath, Gromm); bozzelli; barelle e imbracature; ganci e chiodi; lampade; presa multipla e prolunghe; sedici fusibili; kit da campo; bedroll per tutti; medicine; **il Brak II**; due gomene di cavo d'acciaio; due lanterne con otturatore e Light Stone; due pertiche imbottite; **rete zavorrata** (Aeryth) e **quattro legacci** (Nymeris).

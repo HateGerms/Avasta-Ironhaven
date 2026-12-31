@@ -30,7 +30,7 @@ Evening del 30 dicembre, tutto riuscito. La centrale è nell'officina di Baldrik
 - Repelling Twins e Perturbing Stone non fanno corrente nelle nostre prove: per la centrale si lasciano da parte.
 - Radiatore grande e ventola nuova aspettano: servono solo se la Frozen Ember nell'acqua non basta.
 
-**Midnight**: i sei ordini sono in [testi-midnight-30-dicembre.md](testi-midnight-30-dicembre.md).
+**Midnight**: i sei ordini sono in [testi-midnight-30-dicembre.md](../storico/riordino-2026-12-31/testi-midnight-30-dicembre.md).
 
 ## Evening: la centrale va in laboratorio, e in sei la studiano
 

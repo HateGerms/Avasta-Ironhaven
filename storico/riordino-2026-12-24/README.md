@@ -6,7 +6,7 @@
 
 - [Stato precedente](stato.md) con avviso e percorsi relativi adattati. I dettagli allora in linea sono ora accessibili anche dall'[indice specialistico](../../specialistica/README.md).
 - Testi integrali del passaggio e delle regole in [00](fonti/00.md), [01](fonti/01.md), [04](fonti/04.md) e [11](fonti/11.md). [Configurazione del giro prima del riordino](automazione/backup.json).
-- Documenti di partenza rimasti nei loro percorsi. [02 · Stato precedente](../../fonti/02.md), [03 · Cronaca e rientro](../../fonti/03.md), [05 · Primo inventario](../../fonti/05.md), [12 · Controlli precedenti](../../fonti/12.md). Le copie 02 e 03 non sono lo stato corrente.
+- Documenti di partenza. 02, 03, 07, 09 e 12 sono qui dal [31 dicembre](../riordino-2026-12-31/README.md), 05 è rimasto al suo posto. [02 · Stato precedente](fonti/02.md), [03 · Cronaca e rientro](fonti/03.md), [05 · Primo inventario](../../fonti/05.md), [12 · Controlli precedenti](fonti/12.md). Le copie 02 e 03 non sono lo stato corrente.
 - [Indice storico](../README.md), [vecchi registri](../registri/), [passaggio di gestione](../passaggio/), [prove con dati fittizi](../../prove/). I dati delle prove non descrivono la partita.
 
 ## Originali dei documenti aggiornati

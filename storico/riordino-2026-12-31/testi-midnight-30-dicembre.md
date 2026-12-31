@@ -1,5 +1,7 @@
 # Midnight del 30 dicembre: il raffreddamento a bordo, dal verdetto di Baldrik
 
+> **Archiviato il 31 dicembre 2026** ([che cosa vale oggi](README.md)): è storia, non assegna compiti.
+
 Testi di Claude, 30 dicembre 2026, 18:40 di Dublino. La centrale resta spenta nell'officina di Baldrik.
 
 **Iris** (483)

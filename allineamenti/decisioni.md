@@ -37,7 +37,7 @@ Questa delega sostituisce l’attesa di una risposta per le decisioni operative.
 
 ## Progetti tecnologici e ritmo di Avasta
 
-**25 dicembre 2026 · Davide, conferma in chat, ora di Dublino.** L’autonomia sul progresso tecnologico accordata il 22 dicembre alle 17:39 spetta al gestore incaricato da Davide, ChatGPT o Claude, in tutti i rami. Il gestore e la squadra di Ironhaven riprendono gli [obiettivi 2 e 6](obiettivi.md#percorso-di-sviluppo) senza dipendere da Roger. Il catalogo dei pezzi della nave e degli artefatti e lo sviluppo del laboratorio seguono la [scala tecnologica](scala.md). Restano sospesi gli obiettivi 8–10 (riproduzione dei pezzi alieni, macchina di punta e L.U.N.A.) e l’androide. Restano a Davide le scelte riservate. La conferma non cambia il gestore, le pause o i permessi di accesso.
+**25 dicembre 2026 · Davide, conferma in chat, ora di Dublino.** L’autonomia sul progresso tecnologico accordata il 22 dicembre alle 17:39 spetta al gestore incaricato da Davide, ChatGPT o Claude, in tutti i rami. Il gestore e la squadra di Ironhaven riprendono gli [obiettivi 2 e 6](../storico/riordino-2026-12-31/obiettivi.md#percorso-di-sviluppo) senza dipendere da Roger. Il catalogo dei pezzi della nave e degli artefatti e lo sviluppo del laboratorio seguono la [scala tecnologica](../storico/riordino-2026-12-31/scala.md). Restano sospesi gli obiettivi 8–10 (riproduzione dei pezzi alieni, macchina di punta e L.U.N.A.) e l’androide. Restano a Davide le scelte riservate. La conferma non cambia il gestore, le pause o i permessi di accesso.
 
 [Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#progetti-tecnologici-e-ritmo-di-avasta).
 
@@ -115,7 +115,7 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 ## Apertura della fonte per prudenza
 
-**26 dicembre 2026 · Davide, Dublino, 16:14.** «No beh puoi scrivere che è una prudenza.» Il sì di Davide prima di aprire la fonte primaria non viene da un suo ordine. È una cautela scritta da Claude la sera del 23 dicembre nel documento della fonte ([fonti/07.md](../fonti/07.md), sezione 6, riga segnata 💡: «niente si apre senza il sì di Davide»), poi ripresa nelle voci del 24 e del 25 come se fosse sua. Resta valida come prudenza: prima di aprire la fonte chiedere a Davide. Non cambia l’[accensione](#autonomia-in-assenza-di-davide) dopo i controlli con avviso in chat. I rischi grossi restano comunque decisioni di Davide.
+**26 dicembre 2026 · Davide, Dublino, 16:14.** «No beh puoi scrivere che è una prudenza.» Il sì di Davide prima di aprire la fonte primaria non viene da un suo ordine. È una cautela scritta da Claude la sera del 23 dicembre nel documento della fonte ([fonti/07.md](../storico/riordino-2026-12-24/fonti/07.md), sezione 6, riga segnata 💡: «niente si apre senza il sì di Davide»), poi ripresa nelle voci del 24 e del 25 come se fosse sua. Resta valida come prudenza: prima di aprire la fonte chiedere a Davide. Non cambia l’[accensione](#autonomia-in-assenza-di-davide) dopo i controlli con avviso in chat. I rischi grossi restano comunque decisioni di Davide.
 
 ## [Priorità ed efficienza nella revisione critica](../storico/decisioni-archiviate.md#priorità-ed-efficienza-nella-revisione-critica)
 
@@ -137,15 +137,14 @@ Alle 23:51 del 26 Davide ha anche deciso che la protezione delle sue modifiche a
 
 ## Mestieri degli abitanti
 
-**27 dicembre 2026 · Davide, Dublino, 00:31-00:47.** Sulle deleghe: «Se gli diamo lavori corti, tanto valeva che li facessimo noi. Il caso di Fabbro è buono. Ci ha fatto risparmiare un turno.» Una delega vale quando l'abitante fa un lavoro che costerebbe un turno a uno dei nostri. Su Aron, alla domanda di Claude se venga prima la manutenzione o vasi, cinghia e tubi: «Manutenzione.» Poi: «Se tu dovessi redistribuire tutto. Tranne Aron che ci [sta] bene a manutenzione, cosa faresti.» Davide approva uno per uno i mestieri proposti da Claude, ognuno con un prodotto che si conta e in coppia con uno dei nostri:
+**27 dicembre 2026 · Davide, Dublino, 00:31-00:47.** Sulle deleghe: «Se gli diamo lavori corti, tanto valeva che li facessimo noi. Il caso di Fabbro è buono. Ci ha fatto risparmiare un turno.» Una delega vale quando l'abitante fa un lavoro che costerebbe un turno a uno dei nostri. Davide approva uno per uno i mestieri proposti da Claude, ognuno con un prodotto che si conta e in coppia con uno dei nostri. **Chi fa che cosa oggi è nei [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno), e solo lì.** Qui ciò che Davide ha deciso su come lavorano:
 
-- **Aron** · manutenzione delle macchine, prima di tutto. Quando non c'è niente di scaduto, né in casa né fuori, fa un lavoro vero per un progetto in corso, con una delega, come gli altri abitanti (Davide, 28 dicembre 2026, 18:12: «Ok» alla riga nelle [regole del giro](../operativa/giro.md)).
-- **Kacia** · magazzino, viveri, conti e cuoio. Chi consegna un lotto o un carico dice quanti pezzi porta, in coda al proprio ordine. (Dal 28 dicembre [solo i materiali pronti](#che-cosa-si-conta-i-materiali-pronti).) Una volta al giorno il rapporto: al Pre-dawn Nymeris le chiede i totali delle scorte che contano e cosa sta finendo, poi la manda a dormire e dorme (Davide: «qualcuno può usare le azioni brevi del Pre-dawn per sentire il report di Kacia, compreso quello che manca, e poi mandarla a nanna e dormire lui/lei stesso»). Nel controllo dei prompt Kacia va indicata sveglia per quel turno. Se il narratore la dà già addormentata, il rapporto passa in coda alla Midnight.
-- **Arzazi** · polvere. (Dal 28 dicembre [mattoni refrattari con Lollino](#polvere-nera-basta-produrla-tutta-a-gundren); dal Noon del 31 dicembre [soda caustica](#tutti-sanno-fare-tutto-arzazi-alla-soda).) Lascia la porta, impara da Julia in un turno, poi un lotto al giorno che Kacia conta. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
-- **Lollino** · ceramica e muratura: vasi col coperchio, tubi della posta pneumatica, tramoggia dei binari, al forno da ceramica in terrazza, in coppia con Varrik. I grezzi dei sabot per Iris passano a Fabbro.
-- **Fabbro** · unico fabbro d'officina, un pezzo grosso a turno: parti dei binari con Durin oppure grezzi dei sabot per Iris. Una sola delega a turno; se lo vogliono entrambi, prima i sabot.
+- **Aron** · alla domanda se venga prima la manutenzione o vasi, cinghia e tubi: «Manutenzione.» Quando non c'è niente di scaduto, né in casa né fuori, fa un lavoro vero per un progetto in corso, con una delega, come gli altri abitanti (Davide, 28 dicembre 2026, 18:12: «Ok» alla riga nelle [regole del giro](../operativa/giro.md)).
+- **Kacia** · chi consegna un lotto o un carico dice quanti pezzi porta, in coda al proprio ordine ([solo i materiali pronti](#che-cosa-si-conta-i-materiali-pronti)). Una volta al giorno il rapporto: al Pre-dawn Nymeris le chiede i totali delle scorte che contano e cosa sta finendo, poi la manda a dormire e dorme (Davide: «qualcuno può usare le azioni brevi del Pre-dawn per sentire il report di Kacia, compreso quello che manca, e poi mandarla a nanna e dormire lui/lei stesso»). Nel controllo dei prompt Kacia va indicata sveglia per quel turno. Se il narratore la dà già addormentata, il rapporto passa in coda alla Midnight.
+- **Arzazi** · lascia la porta: al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce. Il narratore lo tiene fisso al cancello: lo spostamento va scritto in modo esplicito e ripetuto per qualche turno.
+- **Fabbro** · unico fabbro d'officina, un pezzo grosso a turno, una sola delega.
 
-Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ricevono il lavoro.
+[Il testo intero, coi lavori di allora su polvere, sabot e posta pneumatica, è in archivio](../storico/decisioni-archiviate.md#mestieri-degli-abitanti).
 
 ## Sistema degli ordini semplificato
 
@@ -717,3 +716,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Arzazi fa la soda caustica** alle due celle del laboratorio: al Noon del 31 dicembre con Vera accanto, guanti e occhi coperti, dall'Afternoon da solo. Vera resta libera.
 - Al giro dell'Afternoon si guarda se la soda è uscita. Se no, torna a Vera o a uno dei nostri.
 - Lollino continua coi vasi; Arzazi lo aiuta quando le celle non girano.
+
+## File vecchi in archivio
+
+**Davide, 31 dicembre 2026, 02:09 di Dublino**: «Ok, c'è ancora qualcos'altro che dobbiamo eliminare? Qualcosa di obsoleto o non so, vedi tu.»
+
+- In [archivio](../storico/riordino-2026-12-31/README.md) lo stato vivo, i registri, la scala, le attese e il programma di controllo del 23 dicembre, il diario dei passi, gli obiettivi fermi al 26 e sei ordini già usati. Niente è cancellato.
+- Ciò che valeva ancora è passato nella [scala tecnologica](tecnologia.md#direzione) e nelle [missioni](../specialistica/missioni.md#esplorazione-e-reclutamento).
+- I mestieri degli abitanti erano scritti in quattro pagine e non dicevano più la stessa cosa: adesso stanno solo nei [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).

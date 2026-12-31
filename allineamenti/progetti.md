@@ -6,7 +6,7 @@ Tabella di lavoro per scrivere gli ordini (Davide, 27 dicembre 2026). Ogni proge
 
 **Titoli, obiettivi e righe dei progetti sono in inglese**, perché vanno così come sono sulla [pagina per il telefono](../operativa/pagina.md) (Davide, 29 dicembre 2026); un turno si nomina sempre col mese, «Midnight of Dec 29», ed è il «quando» del pezzo. Restano in italiano i nomi delle colonne e delle parti, questa introduzione e i «Lavori fissi», che sulla pagina non vanno.
 
-La storia dei passi da 1 a 25 resta in [scala.md](scala.md) e [progetti.json](progetti.json), che non si aggiornano più a ogni turno.
+La storia dei passi da 1 a 25 resta in [scala.md](../storico/riordino-2026-12-31/scala.md) e [progetti.json](../storico/riordino-2026-12-31/progetti.json), che non si aggiornano più a ogni turno.
 
 Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Un progetto finito porta «Project finished», uno fermo la riga che comincia con `>`.
 
@@ -182,4 +182,4 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 - **I numeri della centrale** · al Pre-dawn, prima di dormire, Baldrik guarda la centrale e ne legge i numeri a Durin ([Davide, 30 dicembre](decisioni.md#i-numeri-della-centrale-letti-prima-di-dormire)): 📝 "Before you sleep, look over your alien power plant on the Brak II, its source left shut and off, and read aloud to Durin from its monitor panel what it gave at its last run, a steady 1 megawatt, 400 volts and 2600 amperes."
 - **Stazione di ricarica** · una carica ogni due giorni, con una delle celle di Baldrik staccate dalla centrale: una riga dentro il lavoro di chi è al banco, che con la scusa di ammirarla nomina i pezzi alieni che la compongono (Davide, 26 dicembre 18:49). Nell'ordine 📝 "the alien stabilizer and regulator box", senza «salvaged». Niente Ray Gun in carica; mai col big arc furnace acceso né con un'altra carica grossa. La prossima data è nelle [attese](../attese.md).
 - **Drone163** · una visita al giorno, al Pre-dawn, secondo il [piano](drone163.md).
-- **Abitanti** · coi loro [mestieri](decisioni.md#mestieri-degli-abitanti): Aron manutenzione; Kacia magazzino, viveri, conti e cuoio; Arzazi alla soda caustica dal Noon del 31 dicembre, e ad aiutare Lollino quando le celle non girano; Lollino ceramica e muratura; Fabbro fucina. Si nominano negli ordini a ogni turno fino al 29 dicembre circa.
+- **Abitanti**, i mestieri di oggi, scritti solo qui ([da dove vengono](decisioni.md#mestieri-degli-abitanti)) · **Aron** manutenzione, e quando niente scade un lavoro vero per un progetto; **Kacia** magazzino, viveri, conti e cuoio; **Arzazi** soda caustica dal Noon del 31 dicembre, e aiuta Lollino quando le celle non girano; **Lollino** ceramica e muratura, con Varrik; **Fabbro** fucina, un pezzo grosso a turno, una sola delega. Al cancello restano sbarre, allarmi a filo, Doghdba e Zippy; apre chi esce.

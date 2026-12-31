@@ -1,12 +1,21 @@
 # Ironhaven · Scala tecnologica
 
-[Progetti](progetti.md) · [Scorte e rese](scorte.md) · [Inventario](inventario.md) · [Obiettivi](obiettivi.md) · [Decisioni](decisioni.md)
+[Progetti](progetti.md) · [Scorte e rese](scorte.md) · [Inventario](inventario.md) · [Decisioni](decisioni.md)
 
-**Rivista il 29 dicembre 2026**, dopo il Pre-dawn, su richiesta di Davide (04:31 di Dublino: «Ok vuoi rivedere la scala tecnologica?»). Dice a che punto è ogni campo, che cosa manca e che cosa conviene fare dopo. Prende il posto della tabella dei reparti del 12 dicembre e dei passi da 1 a 20 della [scala di prima](../fonti/07.md), che resta come storia insieme al [diario dei passi](scala.md).
+**Rivista il 29 dicembre 2026**, dopo il Pre-dawn, su richiesta di Davide (04:31 di Dublino: «Ok vuoi rivedere la scala tecnologica?»). Dice a che punto è ogni campo, che cosa manca e che cosa conviene fare dopo. Prende il posto della tabella dei reparti del 12 dicembre e dei passi da 1 a 20 della [scala di prima](../storico/riordino-2026-12-24/fonti/07.md), che resta come storia insieme al [diario dei passi](../storico/riordino-2026-12-31/scala.md).
 
 Non si aggiorna a ogni turno: si corregge quando un campo sale di gradino o quando Davide cambia le priorità. Lo stato dei lavori in corso sta nei [progetti](progetti.md), i numeri nelle [scorte](scorte.md).
 
 Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o una scheda. 💡 è conoscenza del mondo reale: nel gioco decide il narratore, e vale dopo la prima prova.
+
+## Direzione
+
+- **Lo scopo**: «evolversi da un punto di vista tecnologico e essere i più potenti del server» (Davide, 16 dicembre). Raccolta, scavo, fusione ed esplorazione devono andare da soli: prima gli impianti che fanno risparmiare turni.
+- **I campi avanzano in parallelo**, e si alza prima il più basso (Davide, 11 dicembre).
+- **Una macchina nuova nasce col suo motore**, la cinghia e l'interruttore. Non si toglie un motore a una macchina per darlo a un'altra (Davide, 12 dicembre).
+- **I motori alieni non vanno sulle nostre macchine**: restano a Baldrik per una macchina all'altezza (Davide, 18 dicembre).
+- **Fermi finché non lo dice Davide**: rifare i pezzi alieni, macchina di punta, L.U.N.A., androide ([25 dicembre](decisioni.md#progetti-tecnologici-e-ritmo-di-avasta)).
+- Per un personaggio che parte da zero, la dotazione di ogni gradino è nella [scala di prima](../storico/riordino-2026-12-24/fonti/07.md#4-la-scala-generale-vale-anche-per-un-personaggio-da-zero).
 
 ## I gradini
 
@@ -57,3 +66,10 @@ Il gradino è una stima di Claude. «C'è» vuol dire che lo dice una cronaca o 
 **Leghe**: finita quella della nave, bronzo e poi acciaio inossidabile ([Davide, 29 dicembre](decisioni.md#leghe-dopo-quella-della-nave)). Acciaio al cobalto e lega pesante di tungsteno sono proposte per dopo.
 
 Il vetro lo aveva fermato Davide il [16 dicembre](../storico/registri/07zzu-stato-16-dicembre-mattina.md), perché mancavano soda e calce. La soda adesso c'è; il passo 4 aspetta comunque il suo sì.
+
+## Idee ferme
+
+I lavori in pausa sono nei [progetti](progetti.md#in-pausa). Qui le idee che nessun progetto ha preso.
+
+- **Chieste da Davide l'11 dicembre, mai fatte**: una maschera bianca e lucida per gli scout, come il volto veneziano; per Nyx «qualcosa con le pietre che sostengono il peso», le Repel Stones.
+- **Proposte di Claude, mai decise**: una caldaia piccola con una Boiling Stone, i Ray Gun comandati a distanza, l'azoto preso dall'aria, una mola di carburo di silicio. I dettagli sono in [archivio](../storico/riordino-2026-12-24/fonti/09.md#3-decisioni-di-davide).
