@@ -34,7 +34,7 @@
    "First of all, on the Central Promenade with Gromm and your great troll strength lift Julia's steel frame with its graphite plates over his finished basin and set it down level as she guides you. Then climb to the upper forge terrace and in the big arc furnace smelt the rich green malachite stacked at its mouth with retort carbon, charge after charge all shift, skim the slag and pour the bright copper into the ingot molds. Tell Fabbro aloud how many copper ingots stand ready."
   ],
   "Nymeris": [
-   "In Zone D ask Kacia Binva to tell you aloud how many hides are finished into leather and how many still lie in the tannin, how many skeins of bast thread, jars of strong lye, copper ingots, tool steel bars and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn.",
+   "In Zone D ask Kacia Binva to tell you aloud how many hides are finished into leather and how many still lie in the tannin, how many skeins of bast thread, jars of strong lye and of white alumina, copper ingots, tool steel bars and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn.",
    "On the upper forge terrace tell Lollino to empty the electric ceramic kiln of his new jars and Arzazi to knead clay with him for more, their first jobs. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
   ],
   "Gromm": [
@@ -81,8 +81,8 @@
    2
   ],
   "Nymeris": [
-   1,
-   2
+   2,
+   1
   ],
   "Gromm": [
    1,
@@ -183,15 +183,15 @@
    ]
   },
   "Nymeris": {
-   "1": [
-    4253341565,
-    337,
-    2257955882
-   ],
    "2": [
     2823027663,
     414,
     3179608740
+   ],
+   "1": [
+    96842137,
+    358,
+    2933584226
    ]
   },
   "Gromm": {
@@ -261,7 +261,7 @@
    "Sets the load frame over the basin, then smelts copper"
   ],
   "Nymeris": [
-   "Hears Kacia's count of the stores, then sleeps",
+   "Hears Kacia's count of the stores, alumina too, then sleeps",
    "Fires the third alumina; Lollino and Arzazi on new jars"
   ],
   "Gromm": [
@@ -364,9 +364,9 @@
   ],
   "Nymeris": [
    [
-    4253341565,
-    337,
-    2257955882
+    96842137,
+    358,
+    2933584226
    ],
    [
     2823027663,
@@ -442,8 +442,8 @@
    "2": "2026-12-30_22"
   },
   "Nymeris": {
-   "1": "2026-12-30_22",
-   "2": "2026-12-30_22"
+   "2": "2026-12-30_22",
+   "1": "2026-12-30_22"
   },
   "Gromm": {
    "1": "2026-12-30_22",
@@ -468,6 +468,16 @@
    "perche": "la cenere non risulta nelle scorte: potassa dalle scorte del laboratorio, con un ripiego",
    "prima": {
     "Nyx": "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in potash leached from the white wood ash of the hearth until white lithium salt settles. Wash it with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack."
+   }
+  },
+  {
+   "ora": "2026-12-31T01:59+00:00",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "a Kacia si chiede anche l'allumina, che non si sa quanta sia",
+   "prima": {
+    "Nymeris": "In Zone D ask Kacia Binva to tell you aloud how many hides are finished into leather and how many still lie in the tannin, how many skeins of bast thread, jars of strong lye, copper ingots, tool steel bars and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn."
    }
   }
  ]

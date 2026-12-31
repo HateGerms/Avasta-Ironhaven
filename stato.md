@@ -19,7 +19,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Varrik | Stacks copper ore at the furnace, then sleeps | Mounts the new knife switch and watches the copper |
 | Aeryth | Feeds Doghdba and Zippy, then sleeps | One Frozen Ember in the tank, starts the plant and reads volts and amperes |
 | Drogath | Guards Vera at the visit, then sleeps | Sets the load frame over the basin, then smelts copper |
-| Nymeris | Hears Kacia's count of the stores, then sleeps | Fires the third alumina; Lollino and Arzazi on new jars |
+| Nymeris | Hears Kacia's count of the stores, alumina too, then sleeps | Fires the third alumina; Lollino and Arzazi on new jars |
 | Gromm | Finishes the basin with one Ray Gun and fills it, then sleeps | Takes the plant down to the promenade and back up after the test |
 | Baldrik | Reads out the plant's numbers and charges one spare cell, then sleeps | Leads the second measurement |
 | Durin | Oils and covers the thermal pump, then sleeps | Finishes the thermal pump and presses it by hand; Fabbro rivets crates |

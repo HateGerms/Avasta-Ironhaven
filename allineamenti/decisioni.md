@@ -320,6 +320,14 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - Restano le eccezioni di sempre: un numero che decide il turno dopo, e una consegna a qualcuno.
 - Corretti sul sito gli Evening di Gromm, Drogath e Nymeris ([piano](../piani/2026-12-28_14.json)). I mattoni si contano cotti, quando escono dal forno. Sostituisce, nei [mestieri](#mestieri-degli-abitanti) e nelle misure del 27 dicembre, «chi consegna un lotto o un carico dice quanti pezzi porta».
 
+## Contare meno e sapere di più
+
+**Davide, 31 dicembre 2026, 01:56-01:58 di Dublino.** «ragiona bene se c'è una maniera per risparmiare turni e che ci ottimizzi la cosa». Ai tre punti proposti da Claude: «Guarda, mi fido di te», che Claude legge come un sì. Completa la [regola sui materiali pronti](#che-cosa-si-conta-i-materiali-pronti), che resta.
+
+1. **Si scrive quanto si usa.** Quando un ordine consuma una scorta pronta e il numero è noto, l'ordine lo dice. Se il racconto lo conferma, le [scorte](scorte.md) si aggiornano per differenza e nessuno conta. Quando si produce invece niente numero, perché fa da tetto.
+2. **Il numero a voce solo se decide il turno dopo**, e solo per ciò che è pronto. Il 30 dicembre si erano fatti contare minerale e litio grezzo: non serviva.
+3. **A Kacia si chiedono le scorte dei lavori del giorno**, non sempre lo stesso elenco, prima quelle incerte. Al Pre-dawn del 31: lingotti di rame e allumina.
+
 ## Frase di ripiego e ritocchi dopo l'audit
 
 **Davide, 28 dicembre 2026, 18:30-18:59 di Dublino.** Sul rischio di rifare per errore cose già fatte, ora che ogni giro è una chat nuova: «Senza modificare. Stiamo solo facendo brainstorming»; «Escludi le cose troppo pesanti in termini di consumo crediti».
