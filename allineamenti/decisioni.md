@@ -772,4 +772,4 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 **Davide, 31 dicembre 2026, 03:06 di Dublino**, alla domanda se togliere i due divieti che contraddicevano «[tutti sanno fare tutto](#tutti-sanno-fare-tutto-arzazi-alla-soda)»: «Gli abitanti possono fare anche lavori pericolosi se hanno l'equipaggiamento giusto e se gli è stato mostrato almeno una volta come si fa [...]. È inutile mandare qualcuno a fare dei lavori pericolosi se non hanno un respiratore o se non hanno, non lo so, occhiali di protezione [...]. E i troll non fanno lavori di fino, te lo confermo.»
 
 - **Due condizioni insieme**: l'equipaggiamento addosso, nominato nell'ordine, e almeno una volta accanto a chi lo sa fare. La regola è nel [nucleo](../fonti/04.md#abitanti-principio-10).
-- **Ai troll niente lavori di fino**: confermato. Dei lavori pericolosi ai troll Davide non ha parlato: resta la regola di prima.
+- **Ai troll niente lavori di fino e niente lavori pericolosi.** Alla domanda se per i troll valesse la stessa regola degli abitanti, 03:08: «No, mai ai troll». Al recipiente a pressione, con la soda bollente, al posto di Drogath va un altro dei nostri.
