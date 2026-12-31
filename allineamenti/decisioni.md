@@ -314,7 +314,7 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - **La domanda da farsi**: si può prendere dal magazzino e usare così com'è? Se sì si conta, se no no.
 - **Esempi, non un elenco chiuso.** Sì: mattoni cotti, lingotti, lamiere, filo, cuoio finito, vasi cotti, soda e acido forti, canne, motori. No: carichi di minerale, crosta, soda diluita, fasci di steli, pezzi ancora ad asciugare.
-- Il numero si dice una volta, quando la cosa è pronta. I totali li dà Kacia al Pre-dawn, che dice anche cosa sta finendo, grezzo compreso, senza numeri.
+- Dal 31 dicembre il numero non si dice quando la cosa è pronta ([custodi](#scorte-un-custode-per-posto)). I totali arrivano al Pre-dawn, con che cosa sta finendo, grezzo compreso, senza numeri.
 - Lo spazio liberato nell'ordine va al lavoro.
 - Restano le eccezioni di sempre: un numero che decide il turno dopo, e una consegna a qualcuno.
 - Corretti sul sito gli Evening di Gromm, Drogath e Nymeris ([piano](../piani/2026-12-28_14.json)). I mattoni si contano cotti, quando escono dal forno. Sostituisce, nei [mestieri](#mestieri-degli-abitanti) e nelle misure del 27 dicembre, «chi consegna un lotto o un carico dice quanti pezzi porta».
@@ -324,7 +324,7 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 **Davide, 31 dicembre 2026, 01:56-01:58 di Dublino.** «ragiona bene se c'è una maniera per risparmiare turni e che ci ottimizzi la cosa». Ai tre punti proposti da Claude: «Guarda, mi fido di te», che Claude legge come un sì. Completa la [regola sui materiali pronti](#che-cosa-si-conta-i-materiali-pronti), che resta.
 
 1. **Si scrive quanto si usa.** Quando un ordine consuma una scorta pronta e il numero è noto, l'ordine lo dice. Se il racconto lo conferma, le [scorte](scorte.md) si aggiornano per differenza e nessuno conta. Quando si produce invece niente numero, perché fa da tetto.
-2. **Il numero a voce solo se decide il turno dopo**, e solo per ciò che è pronto. Il 30 dicembre si erano fatti contare minerale e litio grezzo: non serviva.
+2. **Il numero a voce solo se decide un turno prima della notte, o se è una misura** ([regola di adesso](#scorte-un-custode-per-posto)), e solo per ciò che è pronto. Il 30 dicembre si erano fatti contare minerale e litio grezzo: non serviva.
 3. **A Kacia si chiedono le scorte dei lavori del giorno**, non sempre lo stesso elenco, prima quelle incerte. Al Pre-dawn del 31: lingotti di rame e allumina.
 
 ## Frase di ripiego e ritocchi dopo l'audit
@@ -788,4 +788,5 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - **Kacia** giù in Zone D (cibo, pelli, filo, tela), **Lollino** sulla upper forge terrace (lingotti, barre, grafite, allumina), **Arzazi** in laboratorio quando è alla soda (acidi, soda, sali).
 - **Il rapporto è al Pre-dawn** (Davide, 03:45): «Sono d'accordo di avere queste 3 persone che tengono l'inventario [...] E si può fare al Pre-dawn comunque». Dal Pre-dawn del 1 gennaio Nymeris sente Kacia, uno dei nostri liberi Lollino e un altro Arzazi: le scorte del loro posto che servono ai lavori del giorno, prima quelle incerte, e che cosa sta finendo. Poi li mandano a dormire. Per quei due è la cosa breve prima del sonno.
-- Valgono le regole su [che cosa si conta](#che-cosa-si-conta-i-materiali-pronti) e [contare meno](#contare-meno-e-sapere-di-più). Di giorno non cambia niente.
+- Valgono le regole su [che cosa si conta](#che-cosa-si-conta-i-materiali-pronti) e [contare meno](#contare-meno-e-sapere-di-più).
+- **Durante le produzioni il totale non si dice più** (Davide, 03:46-03:47): «ha senso dichiarare tutti i numeri durante le produzioni?»; alla proposta di Claude, «Ok, vai». Il numero a voce resta in due casi: decide un turno prima della notte, oppure è una misura e non una scorta. Vale dal Noon del 31 dicembre; gli ordini del Morning restano come sono.
