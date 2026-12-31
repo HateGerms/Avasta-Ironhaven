@@ -850,3 +850,13 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - Per Davide funzionano tutti e due (00:11): «se lui in questo secondo metodo non nomina tutte quelle che mancano, allora gli si manda a fare quelle che non ha nominato e vediamo se salta fuori un problema». Partire dal primo l'ha proposto Claude; Davide, 00:12: «Ok [...] Quel metodo va updatato». In tutti e due i casi le macchine mai nominate si trovano col confronto col [registro](manutenzione.md) e si danno per nome.
 - **Ordine delle zone**: upper forge terrace con la fonderia e il banco di ricarica, 23 macchine, dal Noon del 31 dicembre; poi il resto della casa, 3 (Mark II Cavern Dynamo, seconda turbina, filatoio); poi fuori, 6 (pendio est e magma power plant). La proposta e il confronto li fa `manutenzione.py`, col [metodo](../strumenti/manutenzione.md#regola-permanente-per-aron).
 - Finito il giro, Aron lavora ai progetti fino alla scadenza dopo.
+
+## Regole del giro scremate
+
+**Davide, 31 dicembre 2026, 00:20-00:34 di Dublino**: «Ci sono delle regole che non servono più? Mi sembra che le avessimo già scremate.» Visto l'elenco riga per riga, alla domanda «Tolgo e accorcio le regole del giro come nell'elenco?»: «Sì, tutto».
+
+- **Uscite dal [nucleo](../fonti/04.md) perché superate**: il Volt col nome fisso, Roger (resta «Roger è assente»), Reptile, le eccezioni per Calla e Gundren già consegnate (resta che non si dà altro senza il suo sì), il Light Glass nel corredo degli scout, Arzazi al cancello e alla polvere, la mappa della nave da ripassare, la lista delle attese ogni mattina e degli abitanti ogni sera.
+- **Il Ray Gun per scavare** sta fra gli attrezzi (principio 2), con la [regola del 30](#si-scava-col-ray-gun).
+- **Accorciate senza cambiarne il senso** tredici voci. Una cosa si aggiunge, dal [29 dicembre](#il-brak-ii-resta-un-carro-sospeso): per la centrale mai "fixed in place". Il testo di prima, con citazioni e orari, è in [archivio](../storico/04-nucleo-fino-al-31-dicembre.md).
+- **`check.py`**: ferma chi nomina il Volt e chi dà un oggetto alieno a Calla; non ricorda più la lista del mattino.
+- **Restano aperti**: sette frasi modello delle [regole per situazione](../fonti/04-situazioni.md) dove il Light Glass mostra ancora il calore, da riscrivere prima della prossima veglia o missione; e se gli artefatti debbano davvero stare a Vera, Julia e Baldrik, perché oggi i più li hanno Varrik, le elfe e Durin.

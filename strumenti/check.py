@@ -76,7 +76,7 @@ LABEL_OK = ["eastern slope", "eastern slopes", "southern rim", "eastern steam ve
             "eastern brick kiln",
             "Western Overhang Forward Camp", "western hull", "east wall",
             "West radial corridor", "North radial corridor", "East radial corridor", "South radial corridor"]
-NPC = rf"\b(Kacia|Aron|Krystil|Arzazi|Lollino|King|Midfinger|Reptile|Fabbro)\b|{GUNDREN}"
+NPC = rf"\b(Kacia|Aron|Krystil|Arzazi|Lollino|King|Midfinger|Reptile|Fabbro|Calla)\b|{GUNDREN}"  # Calla: ospite, il suo Ray Gun l'ha gia' avuto (31 dic)
 ALIENO = r"\b(Ray Guns?|alien weapons?|artifacts?|floating plates?|Untrue Mirror|Light Glass|Talking Stone|power cells?|alien devices?|whole devices?)\b"
 NUMERI = "one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve"
 PLURALI_ARTEFATTI = (r"\b((?:Repel|Boiling|Mist|Talking|Place Memory|Jumping|Perturbing|Observed|Shrieking|Light|Repeated Motion) Stones|"
@@ -480,9 +480,9 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
         _tb = re.sub(r"\bBrak II\b", "", t)   # il Brak II e' il secondo carretto, di Drogath: nome suo (20 dic)
         if re.search(r"\bBrak\b", _tb) and not re.search(r"\bBrak, your hovering cart\b", _tb):
             probs.append("REGOLA: the Brak senza la sua proprieta': 'the Brak, your hovering cart' (02a F; 15 dic 10:12)")
-        # 16 dic, 14:25 (Davide: la centrale aliena portatile ha un nome unico e corto, il Volt)
-        if re.search(r"\bVolt\b", t) and not re.search(r"\bthe Volt, your portable alien power plant\b", t):
-            probs.append("REGOLA: the Volt senza il suo nome intero: 'the Volt, your portable alien power plant' (02a, 16 dic 14:25)")
+        # 30 dic, 15:23 (Davide): il Volt e' smontato e non esiste piu'. «volt» minuscolo e' l'unita' di misura e passa
+        if re.search(r"\b(?:Volt|VOLT)\b", t):
+            probs.append("REGOLA: il Volt non esiste piu': si nomina il pezzo, col nome della scheda (Davide, 30 dic 15:23)")
         # 16 dic, 19:12 (Davide: sapere quale forma dell'ordine usare e quando, come per le doti di razza): 02a, 'forme dell'ordine'
         if not tn.startswith("pre"):
             _ORA = r"\buntil (dawn|noon|dusk|nightfall|four|the shift ends|the end of the shift)\b"
@@ -543,8 +543,6 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
     if tn.startswith("mid"):
         print("CONSIGLIO: c'e' un progetto grande, nuovo o irreversibile da discutere stanotte? (02c 15)")
         print("NOTTE: dopo questi resoconti si consegnano insieme Pre-dawn e Morning")
-    if tn.startswith("noon") or tn.startswith("morn"):
-        print("MATTINA: la lista delle cose in attesa e' andata a Davide oggi, in poche righe?")
     return ok
 
 
@@ -630,6 +628,8 @@ def autotest():
         ({"Julia": "Using none of your alien pieces finish the carriage, then rest."}, dict(turno="Evening"), "BLOCCO SONNO"),
         ({"Iris": "x" * 496}, dict(turno="Noon"), "lungo 496"),
         ({"Iris": "Fit the cross-slide screw."}, dict(turno="Noon"), "caratteri"),
+        ({"Baldrik": "At your workbench wire the Volt to the pump, then file the bearing blocks, as many as you can."}, dict(turno="Noon"), "il Volt non esiste piu'"),
+        ({"Nyx": "Give Calla one of your Ray Guns to keep in her own pack, then set snares on the goat runs, as many as you can."}, dict(turno="Noon"), "gli oggetti alieni solo ai nostri"),
         ({"Aeryth": "On the Central Promenade lay your Frozen Embers along the bars, then put the Frozen Embers back in your pack."}, dict(turno="Noon"), "senza il numero"),
         ({"Iris": "Walk to the leather workshop carrying nothing and ask Kacia for furs."}, dict(turno="Noon"), "negazione sui pesi"),
         ({"Varrik": "Staying in Inside Crashed UFO, pack the alien stones you find."}, dict(turno="Noon"), "alien artifact, not stone"),
