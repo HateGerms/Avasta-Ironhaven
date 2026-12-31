@@ -666,9 +666,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - Il capitolo è in [regole per situazione](../fonti/04-situazioni.md#emergenza-in-casa) e **si apre per primo**: lo richiama il [nucleo](../fonti/04.md), che si rilegge a ogni giro.
 - **Sotto attacco si uccide**: niente avvertimento e niente «si spara solo se attaccano». Chi ci sta vicino senza attaccare resta sotto la sua regola.
-- **Cura chi è più vicino al ferito e ha un kit nel Gear**, non per forza Nymeris, che sta di vedetta con Aeryth, Iris e Nyx. Alla Midnight del 30 dicembre hanno un kit Nymeris, Iris e Durin.
-- **La tattica si decide sul momento** (Davide, 01:39: «quella è una cosa che dovrai decidere tu sul momento»; alla proposta: «Sì, sì, va bene così»). Nel capitolo non c'è un piano fisso ma quattro domande: chi attacca, dove li fermiamo, che cosa abbiamo addosso, come li sorprendiamo. Una regola sola: ogni ordine di battaglia usa il terreno e almeno un vantaggio nostro. L'agguato `E63` è uno spunto da provare.
-- La regola del pericolo e le frasi `E56`-`E59` si sono spostate lì, senza doppioni. Nuove `E60`, `E61`, `E62`.
+- **Cura chi è più vicino al ferito e ha un kit nel Gear**, non per forza Nymeris. Alla Midnight del 30 dicembre hanno un kit Nymeris, Iris e Durin.
+- **La tattica si decide sul momento** (Davide, 01:39: «quella è una cosa che dovrai decidere tu sul momento»; alla proposta: «Sì, sì, va bene così»). Niente piano fisso ma quattro domande: chi attacca, dove li fermiamo, che cosa abbiamo quel giorno, come li sorprendiamo. Una regola sola: ogni ordine di battaglia usa il terreno e almeno un vantaggio nostro.
+- **Regole generiche, non legate a ciò che abbiamo oggi** (Davide, 01:41): «non ci stiamo aspettando un attacco […] rendile molto generiche […] per la volta che ci sarà l'attacco noi avremo un inventario più completo e probabilmente avremo più armi e avremo delle tattiche, delle trappole in place». Escono i posti fissi e le due frasi legate alla casa di oggi, gli scudi al cancello e l'agguato all'ingresso.
+- **Artefatti alieni**: «non userei gli artefatti alieni se fosse possibile, solo come ultima risorsa», e subito dopo: «Questo non vuol dire che non si possa utilizzare come tattica, soprattutto la mistone, anzi.» Quindi la Mist Stone va bene come tattica; gli altri si usano se servono, ma non sono la prima scelta.
+- La regola del pericolo e le frasi `E56`-`E59` si sono spostate lì, senza doppioni. Nuove `E61` ed `E62`.
 - ❓ In casa non ci sono precedenti per attacco, incendio e acidi. La prevenzione è un piano a parte.
 
 ## Prevenzione per terremoto e incendio
@@ -679,3 +681,11 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Sabbia e cenere** in casa non ci sono (01:39). La cenere si prende sul pendio appena fuori dal cancello, con un troll e il Brak.
 - **La polvere di Gundren resta fuori** (01:35): «gliel'abbiamo data lui, si arrangia lui».
 - Si parte dal Noon del 31, senza toccare la seconda misura della centrale.
+
+## Il Ray Gun si spara per uccidere
+
+**Davide, 31 dicembre 2026, 01:42 di Dublino**: «Certo che i [Ray Gun] contano come armi, che discorsi è la nostra cosa primaria. Ricordati solo che il [Ray Gun] deve essere utilizzato con l'intenzione di uccidere, ok? Quindi non un raggio solo […] un singolo raggio può essere evitato, 2, 3 o 4 invece sono letali».
+
+- Contro un nemico: "fire on sight, beam after beam, at every attacker until each lies dead". Senza numero, perché il narratore lo prenderebbe come un tetto. La frase è di Claude ed è ❓ da provare. Il precedente: il 20 dicembre Nymeris ha abbattuto uno Utahraptor con due colpi.
+- La regola è nel [nucleo](../fonti/04.md), principio 14; riscritte le veglie per uccidere `V6` e `V12` delle [situazioni](../fonti/04-situazioni.md).
+- Non vale per il Ray Gun usato come attrezzo, per [scavare](#si-scava-col-ray-gun) o tagliare.
