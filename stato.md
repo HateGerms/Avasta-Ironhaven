@@ -61,7 +61,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Home safety** · entro il Morning del 31 dicembre · Varrik's shelves for acids and soda, Aeryth's kits, Gromm's ash
 - **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, gloves on and eyes covered
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
-- **Recharging station** · entro il Pre-dawn del 2 gennaio · The next charge, in the words of the fixed jobs
+- **Recharging station** · entro il Pre-dawn del 1 gennaio · Gromm's second Ray Gun, drained at the basin
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
