@@ -8,13 +8,12 @@
 
 **Fermi, mai proposti** · disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, toggle switch, fuse holder, terminals, and filament lamp packed in pack).
 
-**Prossimo Pre-dawn** · Baldrik: «heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks»; «intact cylindrical motor unit»; «small cylindrical actuator motor»
+**Prossimo Pre-dawn** · Baldrik: «intact cylindrical motor unit»; «small cylindrical actuator motor»; «cylindrical air-circulation motor unit»
 
-**Nei blocchi** · Baldrik: heavy woven bast canvas hauling sack containing one rectangular alien power cell block and three rectangular auxiliary power cell blocks; intact cylindrical motor unit; small cylindrical actuator motor
+**Nei blocchi** · Baldrik: intact cylindrical motor unit; small cylindrical actuator motor; cylindrical air circulation motor unit
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
-| heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks | Baldrik | Energy | mai | — |
 | intact cylindrical motor unit | Baldrik | Motors | mai | — |
 | small cylindrical actuator motor | Baldrik | Motors | mai | — |
 | cylindrical air-circulation motor unit | Baldrik | Motors | mai | — |
@@ -60,5 +59,6 @@
 | four small, heavy cylindrical motors | Baldrik | Motors | 2026-12-29_02 | lucidati; nominati a voce involucri sigillati, cuscinetti alle testate, alberi scanalati, collari di montaggio e codini a più capi di rame e maglia superconduttrice, per azionamenti compatti con alimentazione regolata a più capi; disegnati nell'Alien Machine Handbook e riposti nello zaino |
 | three small cylindrical motor-regulator units | Baldrik | Motors | 2026-12-30_02 | staccati dalla centrale, lucidati e controllati ai terminali; nominati a voce regolatori di corrente e di fase per singoli motori o carichi; annotati nell'Alien Machine Handbook e messi nello zaino |
 | dense cylindrical motor component | Baldrik | Motors | 2026-12-30_02 | lucidato; nominato a voce gruppo di azionamento rotante compatto ad alta densità; annotato nell'Alien Machine Handbook e messo nello zaino |
+| heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks | Baldrik | Energy | 2026-12-31_02 | presa dal sacco una cella ausiliaria scarica, caricata alla stazione con la scatola stabilizzatrice e rimessa nello zaino |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Gundren | Energy | mai | — |
 | one recharged rectangular, sealed power-cell block | Gundren | Energy | 2026-12-27_02 | lucidata coi terminali, fredda al tatto da scollegata, riposta nello zaino |
