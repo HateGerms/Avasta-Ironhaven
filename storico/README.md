@@ -50,6 +50,7 @@ Documenti conservati per riferimento. Le procedure valide sono nell'[indice corr
 - [11c · lista di controllo fino al 15 dicembre parte 2](11c-lista-di-controllo-fino-al-15-dicembre-parte-2.md)
 - [11d · lista di controllo fino al 15 dicembre parte 3](11d-lista-di-controllo-fino-al-15-dicembre-parte-3.md)
 - [11e · lista di controllo 02a com era il 16 dicembre sera](11e-lista-di-controllo-02a-com-era-il-16-dicembre-sera.md)
+- [04 · nucleo delle regole fino al 31 dicembre](04-nucleo-fino-al-31-dicembre.md)
 - [12b · inventario archivio](12b-inventario-archivio.md)
 - [12c · inventario com era il 16 dicembre](12c-inventario-com-era-il-16-dicembre.md)
 - [13 · artefatti usi](13-artefatti-usi.md)
