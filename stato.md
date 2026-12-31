@@ -19,7 +19,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Varrik | Builds quake proof shelves in the laboratory, acids on one, soda on the other; gets a second Ray Gun |
 | Aeryth | Makes seven first aid kits and hands them out, with a second Ray Gun for Vera, Varrik and Baldrik |
 | Drogath | Stacks the ingots already cast and smelts more copper at the electric arc forges; gets two Ray Guns |
-| Nymeris | Fires the third alumina; a mask for Arzazi; Lollino on new jars |
+| Nymeris | Fires the third alumina; Lollino on new jars |
 | Gromm | Charges his Ray Gun at the station, meanwhile brings ash and sets fire bins in three rooms |
 | Baldrik | First arc weld: two steel sheets, then a small box that must hold water; gets a second Ray Gun |
 | Durin | Closes the ring of the thermal pump and tests it with plugs; gets a second Ray Gun; Fabbro rivets crates |
@@ -60,7 +60,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Recharging station** · entro il Morning del 31 dicembre · Gromm charges the Ray Gun he used at the basin
 - **Bast cloth** · entro il Morning del 31 dicembre · Kacia weaves the thread on the loom
 - **Home safety** · entro il Morning del 31 dicembre · Varrik's shelves for acids and soda, Aeryth's kits, Gromm's ash
-- **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, in a lye protective set, mask from Nymeris, eyes covered
+- **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, in a lye protective set, his own mask on, eyes covered
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 

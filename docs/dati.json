@@ -19,7 +19,7 @@
     {
      "turno": "2026-12-31_06",
      "breve": "Teaches Arzazi the soda cells, both in lye suits and masks; gets a second Ray Gun; Aron services two machines, Kacia weaves",
-     "testo": "Put the alien Ray Gun Aeryth gives you in your pack. In Zone D send Aron to service the gantry crane and motorized crank press and Kacia Binva to weave her thread into cloth on the loom. Then take the two lye protective sets hung beside Durin's pressure vessel and the mask Nymeris gives you, and in the chemistry laboratory, you and Arzazi in sets and masks, eyes covered, show him to run both brine cells and boil caustic soda lye, load after load all shift, until he fills a jar himself."
+     "testo": "Put the alien Ray Gun Aeryth gives you in your pack. In Zone D send Aron to service the gantry crane and motorized crank press and Kacia Binva to weave her thread into cloth on the loom. Then take the two lye protective sets hung beside Durin's pressure vessel and in the chemistry laboratory, you and Arzazi in the sets, your respirator masks on and eyes covered, show him to run both brine cells and boil caustic soda lye, load after load all shift, until he fills a jar himself."
     }
    ]
   },
@@ -95,8 +95,8 @@
    "ordini": [
     {
      "turno": "2026-12-31_06",
-     "breve": "Fires the third alumina; a mask for Arzazi; Lollino on new jars",
-     "testo": "On the upper forge terrace give Vera one of your chemical respirator masks for Arzazi, and tell Lollino to empty the electric ceramic kiln of his new jars and shape more, his first job. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
+     "breve": "Fires the third alumina; Lollino on new jars",
+     "testo": "On the upper forge terrace tell Lollino to empty the electric ceramic kiln of his new jars and shape more, his first job. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
     }
    ]
   },
@@ -729,8 +729,8 @@
    "origine": "Davide, Dec 31, 02:03",
    "turno": "2026-12-31_10",
    "prossimo": true,
-   "corto": "One turn next to Vera at both cells, in a lye protective set, mask from Nymeris, eyes covered",
-   "ora": "One turn next to Vera at both cells, in a lye protective set, mask from Nymeris, eyes covered. At the 06:35 round: he keeps set and mask, and gets goggles of his own from Iris; from the Noon he works alone if he was shown how, in the order of whoever is near the laboratory. At the 10:35 round: if no soda came out, the job goes back to one of ours",
+   "corto": "One turn next to Vera at both cells, in a lye protective set, his own mask on, eyes covered",
+   "ora": "One turn next to Vera at both cells, in a lye protective set, his own mask on, eyes covered. At the 06:35 round: he keeps the set, and gets goggles of his own from Iris; from the Noon he works alone if he was shown how, in the order of whoever is near the laboratory. At the 10:35 round: if no soda came out, the job goes back to one of ours",
    "finora": ""
   },
   {
