@@ -625,14 +625,14 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 **Davide, 30 dicembre 2026, 21:59 di Dublino**, sulla vasca di Gromm: «Perché non ha usato il raggio laser?» L'ordine gli dava solo il piccone: errore del gestore, perché la regola c'era già dal 16 dicembre ([04](../fonti/04.md), «Ray Gun anche attrezzo»).
 
 - Per scavare o tagliare la roccia in casa si usa prima **un solo Ray Gun**, di uno dei nostri, poi il piccone per rifinire. Si scrive che cosa tagliare, dove e fin dove. `check.py` lo ricorda.
-- Se dopo la Midnight del 30 la vasca non è finita, si finisce così.
+- Fatto al Pre-dawn del 31 e la vasca **perde**: il raggio fonde il basalto e lo spacca tutto intorno, col fumo, e ha scaricato la cella del Ray Gun. Per scavare va bene; ciò che deve tenere l'acqua si fa di lamiera, piombo o ceramica, non di roccia scaldata dal raggio ([registro](../registri/2026-12-31_02.md)).
 
 ## Aron fa il service una zona intera per volta
 
 **Davide, 31 dicembre 2026, 00:07 di Dublino**: «se noi mandiamo Aaron semplicemente a fare il service, ok, di tutte le macchine che può fare, e poi torna e gli chiediamo [...] subito dovremo avere una grande lista nominata». Alla proposta di dividere per zone: «Esatto, e se c'è qualcuna che non nomina, lo andiamo a fare. Però sì, va bene dividere per zone.»
 
 - Un ordine solo per una zona intera, non «tutte le macchine»: il 27 dicembre, col giro intero, Aron ne ha fatta una ed è uscito a cercare cibo.
-- **Metodo in uso, il primo dei due di Davide.** L'ordine manda Aron a fare il service della zona e gli dice di tornare a riferire quali ha fatto. Al turno dopo chi lo ha mandato glielo chiede comunque, una per una, e lo manda a fare le restanti, senza nomi.
+- **Metodo in uso, il primo dei due di Davide.** L'ordine manda Aron a fare il service della zona e gli dice di tornare a riferire quali ha fatto. Al turno dopo chi lo ha mandato glielo chiede comunque, una per una, e lo manda a fare le restanti, senza nomi. Se ne restano tante si ripete, «anche una seconda volta» (Davide, 02:39); ai nomi si passa quando ne restano poche o un turno non ne aggiunge.
 - **Di riserva, il secondo.** Service della zona, poi gli si chiede quali ha fatto e quali gli restano da fare. Non «quali mancano»: il narratore può leggerlo come macchine sparite.
 - Per Davide funzionano tutti e due (00:11): «se lui in questo secondo metodo non nomina tutte quelle che mancano, allora gli si manda a fare quelle che non ha nominato e vediamo se salta fuori un problema». Partire dal primo l'ha proposto Claude; Davide, 00:12: «Ok [...] Quel metodo va updatato». In tutti e due i casi le macchine mai nominate si trovano col confronto col [registro](manutenzione.md) e si danno per nome.
 - **Ordine delle zone**: upper forge terrace con la fonderia e il banco di ricarica, 23 macchine, dal Noon del 31 dicembre; poi il resto della casa, 3 (Mark II Cavern Dynamo, seconda turbina, filatoio); poi fuori, 6 (pendio est e magma power plant). La proposta e il confronto li fa `manutenzione.py`, col [metodo](../strumenti/manutenzione.md#regola-permanente-per-aron).
@@ -687,7 +687,7 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Un kit di pronto soccorso a ognuno**: «una volta che tutti hanno nell'inventario un kit di pronto soccorso, tutti possono curare».
 - **Sabbia e cenere** in casa non ci sono (01:39). La cenere si prende sul pendio appena fuori dal cancello, con un troll e il Brak.
 - **La polvere di Gundren resta fuori** (01:35): «gliel'abbiamo data lui, si arrangia lui».
-- Si parte dal Noon del 31, senza toccare la seconda misura della centrale.
+- Si parte dal Morning del 31: anticipato di un turno, perché la seconda misura della centrale è passata al Noon.
 
 ## Il Ray Gun si spara per uccidere
 
@@ -713,8 +713,8 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - **Regola, uguale per abitanti e nostri** (Davide, 02:04): «Qualcuno che sa già fare un lavoro, se è disponibile a fare da maestro, va sempre bene, però questo non vuol dire che l'altra persona non possa prendere l'iniziativa». Il maestro serve soprattutto nei lavori difficili, «perché quell'altro potrebbe sbagliare se lo fa da solo». Se nessuno è disponibile si parte lo stesso: nessuno si scarta perché «non lo sa fare».
 - **Per gli abitanti** (02:03): «dato che sono NPC e non hanno mai fatto tanto [...] magari producono qualcosa di migliore».
-- **Arzazi fa la soda caustica** alle due celle del laboratorio: al Noon del 31 dicembre con Vera accanto, guanti e occhi coperti, dall'Afternoon da solo. Vera resta libera.
-- Al giro dell'Afternoon si guarda se la soda è uscita. Se no, torna a Vera o a uno dei nostri.
+- **Arzazi fa la soda caustica** alle due celle del laboratorio: al Morning del 31 dicembre con Vera accanto, guanti e occhi coperti, dal Noon da solo. Vera resta libera. (Era previsto al Noon: anticipato di un turno perché la misura della centrale è slittata.)
+- Al giro delle 10:35 si guarda se la soda è uscita. Se no, torna a Vera o a uno dei nostri.
 - Lollino continua coi vasi; Arzazi lo aiuta quando le celle non girano.
 
 ## File vecchi in archivio
@@ -729,5 +729,6 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 **Davide, 31 dicembre 2026, 02:31 di Dublino.** Alla proposta di Claude di un avviso solo per i fatti gravi (attacco, ferito grave, incendio, terremoto), a qualsiasi ora, e di un widget per il telefono: «Allora file.1 e 2», dettato, che Claude legge come «fai 1 e 2».
 
+- Alle 02:35 Davide ha detto «Sì» a tre casi in più: un'esplosione o una perdita di acido o gas; uno dei nostri disperso o catturato; Drone163 che scappa o diventa aggressivo.
 - La difesa o la cura parte subito, senza aspettare Davide; l'avviso serve a farglielo sapere e a chiedergli il resto. La riga è nel [giro](../operativa/giro.md#fasi-particolari).
 - Il messaggio del giro comincia con «EMERGENZA:»; la notifica sul telefono la manda la chat principale del progetto.

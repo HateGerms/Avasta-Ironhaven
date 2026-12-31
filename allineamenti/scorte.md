@@ -16,21 +16,21 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 
 ## Scorte
 
-**Shortages, Pre-dawn of Dec 30** · copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth and sinew.
+**Shortages, Pre-dawn of Dec 31** · copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth, sinew and raw combed fiber.
 
 ### Metals & Ores
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 30 | Tools, selectors |
+| Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 31 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
 | Raw copper | under 3 loads | Rich malachite next to the big arc furnace; one turn of smelting taken from it, how much is left is not told | Nymeris, Evening of Dec 30 | Thick busbars, brass |
-| Copper ingots | 4 | Varrik's count after pipes and switch; the same story also names 22 in the molds, so Kacia counts them in the Pre-dawn | Varrik, Midnight of Dec 30 | Cell busbars, wire, brass |
+| Copper ingots | 4 | Next to the big arc furnace, plus the ones still in the bar molds, not counted; Drogath stacks and counts them all at the Morning of Dec 31 | Kacia to Nymeris, Pre-dawn of Dec 31 | Cell busbars, wire, brass |
 | Graphite | under 3 loads | All on the terrace, next to the big arc furnace; six broad plates cut from it for the test load | Iris, Evening of Dec 30 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | 0 | The heap went into the third charge of the pressure vessel, now filtered | Nymeris, Midnight of Dec 30 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
-| Lithium ore | 3 jars of grey crust | Baked with strong acid at the laboratory, plus half a jar of pure white lithium salt; the rest of the ore at the vein | Nyx, Midnight of Dec 30 | Lithium cell |
+| Lithium ore | No crust left | The crust is now one jar of dry white lithium salt next to the acid rack, plus half a jar from the Morning of Dec 30; the rest of the ore at the vein | Nyx, Pre-dawn of Dec 31 | Lithium cell |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
 
 ### Chemicals
@@ -41,12 +41,12 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |
-| Strong caustic soda | 6 jars | Full at the laboratory; three go into the test load at the Morning of Dec 31 | Vera to Kacia, Midnight of Dec 30 | Alumina from bauxite |
-| Alumina | under 45 jars | In lidded steel tubs on the terrace; one part is in the aluminum cell and one tray went into the cryolite. The third charge is drying on trays, not counted here | Nymeris, Midnight of Dec 30 | Aluminum cell |
+| Strong caustic soda | 6 jars | Full at the laboratory; three go into the test load at the Noon of Dec 31 | Kacia to Nymeris, Pre-dawn of Dec 31 | Alumina from bauxite |
+| Alumina | under 45 jars | In a lidded steel tub on the terrace, emptied from the fired jars; one part is in the aluminum cell and one tray went into the cryolite. The third charge is drying on trays, not counted here | Kacia to Nymeris, Pre-dawn of Dec 31 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
 | Sulfur | not counted | The ground sulfur in the jars had run out by the Pre-dawn of Dec 28, then Arzazi ground more at Noon, how much is not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24) | Kacia to Nymeris, Pre-dawn of Dec 28; Nymeris, Noon of Dec 28; inventory | Powder, primers |
-| Potash | unknown | Used for the chlorate in the Evening of Dec 27; what is left is unknown | Nymeris | Primers |
+| Potash | unknown | Concentrated lye and pearlash in the laboratory wall stores; Nyx used some for the lithium, what is left is unknown | Nyx, Pre-dawn of Dec 31 | Lithium salt, primers |
 | Hypochlorite | 1 flask, 3 small jars | Nymeris carries them full; the rest is in a covered vessel | Nymeris, Midnight of Dec 26 | Antiseptic, primers |
 
 ### Ammunition
@@ -71,11 +71,11 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Food supplies | 12-14 days | Rations, the same number as the night before; the salted boar meat is under its own item | Kacia to Nymeris, Pre-dawn of Dec 30 | Everyone |
 | Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
 | Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
-| Finished hides | 4, 2 in process | 4 newly finished at the leather workshop, 2 more in the tannin; there were 8 in the bath, Kacia does not name the other 2 | Kacia to Nymeris, Pre-dawn of Dec 30 | Leather, protective gear |
+| Finished hides | 4, 4 in process | 4 supple goat and fox hides at the leather workshop, 2 goat hides drying on frames, 2 thick giant boar hides still in the tannin | Kacia to Nymeris, Pre-dawn of Dec 31 | Leather, protective gear |
 | Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
 | Hibiscus bundles | 0 | All the fiber is spun into thread | Kacia to Vera, Midnight of Dec 30 | Bast fiber, thread, cloth |
-| Bast thread | 9.5 lb | On hardwood bobbins and one skein, Zone D; Kacia weaves it from the Morning of Dec 31 | Kacia to Vera, Midnight of Dec 30 | Cloth for clothes |
+| Bast thread | 9.5 lb | On hardwood bobbins and one skein, Zone D; Kacia weaves it from the Morning of Dec 31 | Kacia to Nymeris, Pre-dawn of Dec 31 | Cloth for clothes |
 | Bast cloth | running low | Kacia lists it among what is running out, without a number; Iris took some to cover the cell | Kacia to Nymeris, Pre-dawn of Dec 30 | Clothes and cloths, never bandages |
 | Clean bandages | 66 | Rolled | Kacia to Nymeris, Pre-dawn of Dec 30 | Infirmary |
 
@@ -159,6 +159,7 @@ Le scorte si aggiornano ogni giorno dal rapporto di Kacia al Pre-dawn e da chi f
 | Strong caustic soda, Vera alone with two cells | 2 jars in one turn | Noon of Dec 30 |
 | Strong caustic soda, Vera alone with two cells | 2 jars in one turn | Midnight of Dec 30 |
 | Lithium crust, Nyx on the hotplate with strong acid | 3 jars from four bakes in one turn | Midnight of Dec 30 |
+| Lithium salt, Nyx from the grey crust | 1 jar from 3 jars of crust in one turn | Pre-dawn of Dec 31 |
 | Thin sulfuric acid, Nyx with Arzazi at the lead chamber | 3 jars in one turn | Noon of Dec 30 |
 
 ### Ammunition
