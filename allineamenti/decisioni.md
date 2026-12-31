@@ -659,3 +659,13 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Da vedere alla prima veglia**: quanto si veda di notte fuori dalla nebbia della Mist Stone, senza il calore.
 - **Uscite o accorciate** nove voci superate: Reptile, la storia di Oziggies, King e il suo carro, il tubo acustico (resta di riserva), le parole vecchie del fiuto, le doti segnalate dallo script. Il testo di prima, parola per parola, è in [archivio](../storico/04-situazioni-fino-al-31-dicembre.md).
 - **`check.py`** non scambia più la «high basalt shelf», la strada di Cliffs Foot, per uno scaffale.
+
+## Emergenza in casa, un capitolo solo
+
+**Davide, 31 dicembre 2026, 01:26-01:35 di Dublino.** Alla bozza di un capitolo che raccoglie le regole per attacco, terremoto, incendio, guasto grave e feriti: «No, beh, se siamo sotto attacco si uccide.» E sulle cure affidate a Nymeris: «tutti sanno fare tutto, per cui una volta che tutti hanno nell'inventario un kit di pronto soccorso, tutti possono curare». Visto il testo corretto, alla domanda «Metto nel repo il capitolo «Emergenza in casa» corretto?»: «Sì, mettilo».
+
+- Il capitolo è in [regole per situazione](../fonti/04-situazioni.md#emergenza-in-casa) e **si apre per primo**: lo richiama il [nucleo](../fonti/04.md), che si rilegge a ogni giro.
+- **Sotto attacco si uccide**: niente avvertimento e niente «si spara solo se attaccano». Chi ci sta vicino senza attaccare resta sotto la sua regola.
+- **Cura chi è più vicino al ferito e ha un kit nel Gear**, non per forza Nymeris, che sta di vedetta con Aeryth, Iris e Nyx. Alla Midnight del 30 dicembre hanno un kit Nymeris, Iris e Durin.
+- La regola del pericolo e le frasi `E56`-`E59` si sono spostate lì, senza doppioni. Nuove `E60`, `E61`, `E62`.
+- ❓ In casa non ci sono precedenti per attacco, incendio e acidi. La prevenzione è un piano a parte.
