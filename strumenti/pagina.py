@@ -757,7 +757,7 @@ def quantita_nei_progetti(testo=None, nomi=None):
 def forma_scorte(t):
     """Le scorte come arrivano sulla pagina: le due sezioni ci sono, ogni tabella sta sotto la sua categoria e ha le sue
     colonne, ogni voce c'è una volta sola, col suo «Quanto» corto. Dopo un Pre-dawn le carenze sono quelle del rapporto
-    di Kacia di quella notte. Le righe che il lettore non riesce a leggere le dice `righe_non_lette`."""
+    delle scorte di quella notte. Le righe che il lettore non riesce a leggere le dice `righe_non_lette`."""
     guai, viste, testo = [], set(), leggi("allineamenti/scorte.md")
     for titolo, teste in (("Scorte", TESTE_SCORTE), ("Rese per turno", TESTE_RESE)):
         categorie = per_categoria(titolo, teste)
@@ -780,11 +780,11 @@ def forma_scorte(t):
             guai.append(f"allineamenti/scorte.md, «{x['voce']}»: «Quanto» è vuoto. Si scrive la quantità detta dal racconto o dalla scheda, oppure «unknown»; 0 se è finita")
         elif len(x["quanto"]) > CORTO:
             guai.append(f"allineamenti/scorte.md, «{x['voce']}»: «Quanto» ha {len(x['quanto'])} caratteri, al massimo {CORTO}. Lì va solo il numero con ciò che si conta; il resto sta in «Dettagli»")
-    if t.endswith("_02") and viste:  # il rapporto di Kacia arriva al Pre-dawn: le carenze di ieri non restano sulla pagina come se fossero di oggi
+    if t.endswith("_02") and viste:  # il rapporto delle scorte arriva al Pre-dawn: le carenze di ieri non restano sulla pagina come se fossero di oggi
         carenze = scorte(t)["carenze"]
         if not carenze or not spunte.nomina(carenze["titolo"], t):
             guai.append("allineamenti/scorte.md: le carenze sono " + (f"«{carenze['titolo']}»" if carenze else "sparite")
-                        + f", ma il rapporto di Kacia è arrivato adesso. La riga si riscrive dal rapporto di stanotte: «**Shortages, {spunte.nome_turno(t)}** · …»; "
+                        + f", ma il rapporto delle scorte è arrivato adesso. La riga si riscrive dal rapporto di stanotte: «**Shortages, {spunte.nome_turno(t)}** · …»; "
                         "se il rapporto non c'è stato, lo dice quella riga")
     return guai
 
@@ -975,7 +975,7 @@ def stato_md(d, f):
           + "; ".join(f"{nome} {len(di(tipo))}" + (" (" + ", ".join(di(tipo)) + ")" if di(tipo) and tipo != "risolto" else "")
                       for tipo, nome in (("da mandare", "da mandare"), ("mandato", "mandati, in attesa di risposta"), ("aperto", "aperti senza testo"), ("risolto", "risolti"))) + "."]
     r += ["", "---", "", "[Attese](attese.md) · [Progetti](allineamenti/progetti.md) · [Scorte e rese](allineamenti/scorte.md) · [Manutenzione](allineamenti/manutenzione.md) · "
-          "[Drone163](allineamenti/drone163.md) · [Decisioni](allineamenti/decisioni.md) · [Giro](operativa/giro.md) · [Atlas oggi](https://hategerms.github.io/Avasta-Ironhaven/)", "",
+          "[Drone163](allineamenti/drone163.md) · [Decisioni](allineamenti/decisioni.md) · [Giro](operativa/giro.md) · [Atlas Today](https://hategerms.github.io/Avasta-Ironhaven/)", "",
           "L'ultima versione scritta a mano, della Midnight del 28 dicembre 2026, resta nella [cronologia](https://github.com/HateGerms/Avasta-Ironhaven/blob/00d34c1/stato.md)."]
     return "\n".join(r) + "\n"
 

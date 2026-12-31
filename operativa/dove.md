@@ -27,7 +27,7 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 ## Come si usa
 
 - **Prima di scrivere una cosa ci si chiede dov'è la sua casa.** Se c'è già, si corregge lì. In un'altra pagina si mette il rimando, non la copia.
-- **I numeri stanno nelle scorte** (Davide, 29 dicembre 2026). Nei progetti si dice a che punto è un pezzo, senza la quantità; quanto ne serve va nella colonna «Serve». Su «Atlas oggi» i numeri si leggono nella parte «Stock», e ciò che un turno ha prodotto negli esiti.
+- **I numeri stanno nelle scorte** (Davide, 29 dicembre 2026). Nei progetti si dice a che punto è un pezzo, senza la quantità; quanto ne serve va nella colonna «Serve». Su «Atlas Today» i numeri si leggono nella parte «Stock», e ciò che un turno ha prodotto negli esiti.
 - **Le attese guardano avanti.** Una riga dice che cosa guardare e che cosa fare; ciò che è successo va nel registro, a che punto è un pezzo va nei progetti. Una riga verificata si chiude, oppure prende la scadenza nuova.
 - **Le macchine non si scrivono a mano.** Quando è stata nominata una macchina e quando scade lo sa il diario di Aron. Nelle attese va solo ciò che si aspetta da un giro di Aron.
 - **Un piano per un tema ha la sua pagina.** Regole e criteri di [Drone163](../allineamenti/drone163.md) stanno lì: le attese dicono solo quando si guarda.

@@ -30,44 +30,19 @@ Evening del 30 dicembre, tutto riuscito. La centrale è nell'officina di Baldrik
 - Repelling Twins e Perturbing Stone non fanno corrente nelle nostre prove: per la centrale si lasciano da parte.
 - Radiatore grande e ventola nuova aspettano: servono solo se la Frozen Ember nell'acqua non basta.
 
-**Midnight**: i sei ordini sono in [testi-midnight-30-dicembre.md](../storico/riordino-2026-12-31/testi-midnight-30-dicembre.md).
-
-## Evening: la centrale va in laboratorio, e in sei la studiano
-
-**Il laboratorio** è l'officina di Baldrik sulla upper forge terrace: banco, attrezzi e quadro elettrico sono già lì. Il chemistry laboratory no, per gli acidi e la polvere. A fonte spenta Baldrik sgancia la centrale e Gromm la porta su per lo skid way con l'argano: il Brak II galleggia, sono tre metri e mezzo.
-
-- **Vanno su con lei** la vasca dell'acqua e il motore della ventola, che erano a terra.
-- **Restano sulla promenade** scudo grande, carico di prova e il bacino nuovo di Gromm. Lì c'è la cisterna, e il vapore di una prova oltre il megawatt sta lontano da quadro, macchine e banco delle cartucce 💡. Per la misura la centrale scende, e poi torna su.
-
-Baldrik apre dicendo a tutti la potenza che ha dato e come si sono scaldate le sbarre. Poi **un pezzo solo per volta**, o una coppia sola, e ognuno dice tutto quello che fa e come può servire.
-
-| Ordine | Chi | Che cosa porta |
-|---|---|---|
-| Giudica | **Baldrik** | Guarda ogni prova, sente i pareri, dà il verdetto a parole sue |
-| 1 | **Durin** | Una coppia di Repelling Twins, avvicinate e separate accanto a una bobina di rame con l'ago |
-| 2 | **Varrik** | Una Boiling Stone: il vapore l'ha visto lui |
-| 3 | **Nyx** | Una Frozen Ember, e il fiuto |
-| 4 | **Julia** | Una Perturbing Stone, la pietra dell'ozono. Prepara lei bobina, lampada e sbarra calda |
-| 5, insieme | **Varrik e Nyx** | Le stesse due pietre ai due capi di un tubo di rame aperto, pieno d'acqua. Durin tiene lo scudo davanti a tutti |
-| Aiuta | **Vera** | Legge dal cubo i segni che parlano di ogni artefatto |
-
-- **Le coppie sono i Repelling Twins**, non le Repel Stones del Brak. Nei registri nessuno li ha mai provati accanto a una bobina.
-- **La pietra dell'ozono la prova Julia**, non Varrik: l'ozono e i peli ritti li ha visti lei il 5 dicembre. Con Varrik la stessa pietra ha fatto solo tremori, 📜 "without escalating into heat or electrical discharge". Un artefatto funziona come lo ha visto chi lo usa.
-- **Frozen Ember e Boiling Stone insieme**: nei registri nessuno l'ha mai fatto.
-- **Il tubo è aperto** apposta: una goccia sulla Boiling Stone fa 📜 "a burst of high-pressure steam", e un tubo chiuso scoppierebbe 💡.
-- **Il verdetto non è suggerito**: in nessun ordine c'è scritto che cosa ci aspettiamo.
+**Alla Midnight del 30** una sola Frozen Ember nella vasca ha raffreddato tutte le sbarre, a fonte spenta, e la pompa termica è mezza costruita ([progetto](progetti.md#2-brak-ii-primary-source)). Come si è svolto lo studio e gli ordini usati sono in archivio: [Evening](../storico/riordino-2026-12-31/centrale-29-30-dicembre.md#studio-degli-artefatti), [Midnight](../storico/riordino-2026-12-31/testi-midnight-30-dicembre.md).
 
 ## Tutti gli artefatti che abbiamo, dal più promettente
 
-| Turno | Artefatto, chi lo ha | Che cosa ha fatto vedere | Per la centrale 💡 |
+| Quando | Artefatto, chi lo ha | Che cosa ha fatto vedere | Per la centrale 💡 |
 |---|---|---|---|
-| **Evening** | Frozen Ember (Aeryth 7, Iris 1, Nyx 1) | Ghiaccio nell'acqua, stanza gelata | Freddo |
-| **Evening** | Boiling Stone (Varrik 9, elfe 5, Durin 2, Nyx 1) | Acqua in vapore | Con la Frozen Ember, acqua che gira da sola |
-| **Evening** | Perturbing Stone (Julia 1, Varrik 8, elfe 9, Durin 2) | Carica, ozono; tremori | Qualcosa che riguarda la corrente |
+| **Provato** | Frozen Ember (Aeryth 7, Iris 1, Nyx 1) | Ghiaccio nell'acqua, stanza gelata | Freddo |
+| **Provato** | Boiling Stone (Varrik 9, elfe 5, Durin 2, Nyx 1) | Acqua in vapore | Con la Frozen Ember, acqua che gira da sola |
+| **Provato** | Perturbing Stone (Julia 1, Varrik 8, elfe 9, Durin 2) | Carica, ozono; tremori | Niente corrente; disturbo o allarmi |
 | **Dopo il verdetto** | Repel Stone (Durin 2) | Reggeva porte blindate senza toccarle | Pompa e ventola senza attrito, più peso sul carro |
 | **Dopo il verdetto** | Wind Sphere (Aeryth, 1) | 📜 "kept pulling at nearby dust" | Con una Frozen Ember, vento gelido sulle sbarre senza motore |
 | **Dopo il verdetto** | Repeated Motion Stone (elfe 12, Varrik 2, Durin 2) | Dopo una spinta riparte da sola sullo stesso percorso | Muovere una pompa o una ventola |
-| **Evening** | Repelling Twins (elfe 5 coppie; Varrik, Julia e Durin 1) | Si respingono sempre, e incastrate fanno da barriera ai proiettili | Una spinta che non finisce, accanto al rame; o difesa della centrale |
+| **Provato** | Repelling Twins (elfe 5 coppie; Varrik, Julia e Durin 1) | Si respingono sempre, e incastrate fanno da barriera ai proiettili | Niente corrente; ammortizzatori, o difesa della centrale |
 | **Come accessori** | Soft Metal Sheet (Varrik 10, elfe 6) | Si piega come piombo dolce | Guarnizioni |
 | **Come accessori** | Observed Stone, Jumping Stone (Julia, Varrik, elfe, Durin) | Vicino al caldo la prima diventa trasparente, la seconda salta | Avviso quando una sbarra scalda |
 | **Forse** | Three-Sided Plate (elfe, 1) | Una faccia 📜 "slick as ice", una tira di lato, una spegne i suoni | Attrito o spinta. È una sola: per ultima |
@@ -90,45 +65,5 @@ Baldrik apre dicendo a tutti la potenza che ha dato e come si sono scaldate le s
 
 Queste idee restano qui: **negli ordini non si scrivono**.
 
-- **Boiling Stone e Frozen Ember insieme**: se da una parte l'acqua bolle e dall'altra si raffredda, può girare da sola e portare via il calore senza pompa.
 - **Repel Stone**: se una ruota ci gira sopra senza toccare, pompa e ventola non si consumano.
 - **Frozen Ember**: se il vento che le passa sopra diventa gelido, raffredda le sbarre senza acqua.
-- **Perturbing Stone**: se muove un ago o cambia una lampada, ha a che fare con la corrente.
-
-## Che cosa va avanti e che cosa aspetta
-
-| Lavoro | Chi | Verdetto |
-|---|---|---|
-| Piastre di grafite, telaio, bacino e sbarre del carico di prova | Iris, Julia, Gromm, Drogath | **Serve comunque**: senza carico non si misura |
-| Misuratore da 60.000 ampere | Aeryth | **Serve comunque** |
-| Lingotti di rame | Nymeris | **Serve comunque** |
-| Tubi lungo le sbarre | Varrik | **Si fa alla Midnight** |
-| Vasca con la tasca di rame, giro d'acqua a bordo | Baldrik | **Si fa alla Midnight** |
-| Lamiere, radiatore, ventola | Durin, Drogath, Iris | **Aspetta** la prova della Frozen Ember nell'acqua |
-
-- **Evening**: vanno avanti Aeryth, Iris, Gromm, Nymeris e Drogath. Il telaio di Julia passa alla Midnight. Soda e litio si fermano per un turno.
-- **Midnight**: si monta il giro d'acqua a bordo, si prova una sola Frozen Ember nella vasca e si costruisce la pompa termica.
-- **Morning del 31**: seconda misura, sopra il megawatt.
-
-## I testi dell'Evening
-
-**Baldrik** (494 caratteri) · sgancia la centrale, apre, guida e giudica
-> On the Central Promenade, the primary power source shut and off, unhook your alien power plant for Gromm to haul to your workbench on the upper forge terrace, now its laboratory. There tell all the great power it gave and how its copper bars warmed, then lead the study of the alien artifacts, first Durin's pair, then one single piece each from Varrik, Nyx and Julia, last Varrik's and Nyx's together. Hear everyone, feel with your structural intuition and give aloud your own verdict on each.
-
-**Gromm** (474 caratteri) · porta su la centrale, poi scava il bacino
-> On the Central Promenade set the water tank and fan motor of Baldrik's alien power plant, shut and off, aboard the Brak II with your great troll strength and haul it up the skid way with the capstan winch to Baldrik's workbench on the upper forge terrace. Then back on the promenade behind the blast shield hew with your steel troll pick a deep square basin into the basalt floor, longer than a troll and as deep as your waist, its walls tight, for the salt water load tank.
-
-**Durin** (491 caratteri) · una coppia di Repelling Twins
-> Before Baldrik's alien power plant on the upper forge terrace be the first to study only one pair of your Repelling Twins, that violently refuse to come near each other. On either side of Julia's copper coil press the two together and let them part, slow then fast, again and again, watching its needle. Tell Baldrik all they do and how they could serve, put the Repelling Twins back in your pack and hold your shield Ironcrown's Aegis before everyone as Varrik and Nyx join their artifacts.
-
-**Varrik** (489 caratteri) · Boiling Stone
-> Before Baldrik's alien power plant on the upper forge terrace study, the second after Durin, one single Boiling Stone, that bursts water into steam, with long tongs, dry on Julia's warm copper bar, then under water falling drop by drop. Last, behind Durin's shield, set it at one end of an open copper pipe full of water, Nyx's one Frozen Ember at the other, and watch what they do. Tell Baldrik all it does and how it could serve and put the Boiling Stone, wrapped dry, back in your pack.
-
-**Nyx** (487 caratteri) · Frozen Ember; Arzazi macina come prima
-> In the chemistry laboratory tell Arzazi to fetch the roasted lithium from the upper forge terrace and grind it fine as flour, his first job. Then at Baldrik's workbench, before his alien power plant, study, the third after Varrik, one single Frozen Ember, that freezes the very air around it, with tongs beside Julia's warm copper bar, in water, and last in the open pipe with Varrik's artifact. Tell Baldrik all it does and how it could serve and put the Frozen Ember back in your pack.
-
-**Julia** (492 caratteri) · Perturbing Stone; Fabbro resta alla vite
-> On the upper forge terrace tell Fabbro to forge a steel lifting screw with a hand wheel, his first job. Then before Baldrik's alien power plant set out for all a copper coil joined to a magnetized needle and, wired to the main switchboard, a lamp and a copper bar the current warms. The fourth, study beside each and in water one single Perturbing Stone, that lifts your hair and smells of ozone, tell Baldrik all it does and how it could serve and put the Perturbing Stone back in your pack.
-
-**Vera** (477 caratteri) · i segni dal cubo; Aron e Kacia come prima
-> In Zone D ask Aron which machines he serviced, then send him to the upper forge terrace to service the ball mill and the motorized trip hammer, and tell Kacia Binva to spin the combed fiber into bast thread on the motorized spinning wheel, their first jobs. Then before Baldrik's alien power plant on the terrace read aloud from your Thirty Six Sided Cube, which holds the aliens' knowledge, the signs that speak of each artifact they try, and your opinion, then pack the Cube.

@@ -2,7 +2,7 @@
 
 [Giro](../operativa/giro.md) · [Archivio degli strumenti precedenti](../storico/strumenti-2026-12-27/)
 
-Dal 27 dicembre 2026 restano cinque programmi e le funzioni per il sito (Davide, [sistema degli ordini semplificato](../allineamenti/decisioni.md#sistema-degli-ordini-semplificato)). Gli altri, con le loro regole, sono in archivio e non si usano nel giro.
+Dal 27 dicembre 2026 restano sei programmi e le funzioni per il sito (Davide, [sistema degli ordini semplificato](../allineamenti/decisioni.md#sistema-degli-ordini-semplificato)). Gli altri, con le loro regole, sono in archivio e non si usano nel giro.
 
 | Programma | A che cosa serve |
 |---|---|
@@ -10,6 +10,7 @@ Dal 27 dicembre 2026 restano cinque programmi e le funzioni per il sito (Davide,
 | `gear.py` | Lettura delle schede: dalla lettura leggera della pagina alla lettura intera in `letture/` (`impronte`, `ricomponi`), controllo che sia il turno giusto e completa, differenze col turno prima. |
 | `piano.py` | Testi degli ordini e righe brevi in `piani/` (`nuovo`, `breve`, `correggi`), righe delle attese dovute divise fra da verificare, da ordinare, scadute e a condizione (`scadenze`), spunta delle caselle con ciò che il server restituisce (`segna-tutti`), che cosa manca per chiudere (`manca`). Un turno già girato non si tocca: lo sa da `--dopo` e, per un piano del repo, dalle letture salvate; ciò che resta sul sito va riletto dopo ogni turno girato. |
 | `manutenzione.py` | Macchine da tenere vive nel racconto: diario, macchine nominate nelle cronache (`--nomi`), scadenze a cinque giorni, zona proposta per Aron e macchine che vi restano da nominare (`--restanti`). Metodo in [manutenzione.md](manutenzione.md). |
+| `pagina.py` | Chiude il giro: controlla le pagine scritte dal giro e riscrive `stato.md` e `docs/dati.json` per [Atlas Today](../operativa/pagina.md). |
 | `sito.js` | Funzioni per la pagina del sito, riattivate dalla memoria del browser: leggere una scheda col Gear completo o tutte in background, darne la lettura leggera, scrivere o correggere le due caselle, rileggere le caselle dal server come testi o come impronte. |
 | `componenti.py` | Rotazione dei componenti alieni prima del sonno; i pezzi del Volt sono fuori (Davide, 30 dicembre). Metodo in [componenti.md](componenti.md). |
 
