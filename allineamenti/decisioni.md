@@ -818,6 +818,14 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 - In «Expected», sotto il turno che arriva, una riga ciascuno per Kacia, Lollino, Fabbro, Arzazi e Aron, con ciò che gli si è delegato; chi non ha incarichi lo dice. [Come si scrive](../operativa/pagina.md).
 
+## Soda, prima il recupero e poi altre celle
+
+**Davide, 31 dicembre 2026, 16:15 di Dublino**, alla proposta di Claude (recuperare la soda usata dopo una carica di bauxite; una terza e una quarta cella quando l'alluminio parte davvero): «Certo, perfette tutte e due le cose. Ovviamente che, non so, abbiamo già l'equipaggiamento, vero, per fare queste cose?»
+
+- **Recupero, prima.** In parte si fa già: dopo le prime due cariche Nymeris ha rimesso il liquido chiaro nella vasca col coperchio per la carica dopo (Evening del 29 e Morning del 30 dicembre), e la terza ha preso una vasca di quel liquido e quattro vasi nuovi, contro i sei della prima e i cinque della seconda. Il passo nuovo è bollire quel liquido dopo che l'allumina si è posata, finché torna forte, e contare quanti vasi nuovi bastano alla quarta carica.
+- **In casa per il recupero c'è tutto**: filtri di tela, vasca di raffreddamento e vasca col coperchio, pentola di ferro, piastre elettriche, tute e guanti. Niente troll alla soda bollente.
+- **Terza e quarta cella, solo quando la cella dell'alluminio lavora.** In casa ci sono grafite per le barre, acciaio per i cestelli, vasi col coperchio e corrente. Mancano due vasi porosi, che fa Lollino, e va contato il salgemma.
+
 ## Sbarre nuove della centrale, prima solo rame
 
 **Davide, 31 dicembre 2026, 14:47 di Dublino**, su una scheda, dopo il consiglio di Baldrik di rivestirle di YBCO: «Prima solo rame, YBCO se non basta».
