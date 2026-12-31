@@ -667,5 +667,6 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - Il capitolo è in [regole per situazione](../fonti/04-situazioni.md#emergenza-in-casa) e **si apre per primo**: lo richiama il [nucleo](../fonti/04.md), che si rilegge a ogni giro.
 - **Sotto attacco si uccide**: niente avvertimento e niente «si spara solo se attaccano». Chi ci sta vicino senza attaccare resta sotto la sua regola.
 - **Cura chi è più vicino al ferito e ha un kit nel Gear**, non per forza Nymeris, che sta di vedetta con Aeryth, Iris e Nyx. Alla Midnight del 30 dicembre hanno un kit Nymeris, Iris e Durin.
+- **La tattica si decide sul momento** (Davide, 01:39: «quella è una cosa che dovrai decidere tu sul momento»; alla proposta: «Sì, sì, va bene così»). Nel capitolo non c'è un piano fisso ma quattro domande: chi attacca, dove li fermiamo, che cosa abbiamo addosso, come li sorprendiamo. Una regola sola: ogni ordine di battaglia usa il terreno e almeno un vantaggio nostro. L'agguato `E63` è uno spunto da provare.
 - La regola del pericolo e le frasi `E56`-`E59` si sono spostate lì, senza doppioni. Nuove `E60`, `E61`, `E62`.
 - ❓ In casa non ci sono precedenti per attacco, incendio e acidi. La prevenzione è un piano a parte.
