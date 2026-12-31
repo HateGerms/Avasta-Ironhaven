@@ -7,7 +7,7 @@
  "testi": {
   "Vera": [
    "With Drogath alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed. Speaking the alien tongue fluently, tell him the truth you two share, that this land is dangerous for all and that he was stranded in it just as you were, lay a warm hide blanket beside him and wait in silence for his answer, telling Drogath aloud all he does. Then take back your Ray Gun, go to your own sleeping place and sleep until dawn.",
-   "Put the alien Ray Gun Aeryth gives you in your pack. In Zone D ask Aron which machines he serviced, then send him to service the gantry crane and the motorized crank press, and tell Kacia Binva to weave her bast thread into cloth on the loom. Then in the chemistry laboratory teach Arzazi, both of you with thick gloves on and eyes covered, to run the two brine cells and boil their liquid into strong caustic soda lye, load after load all shift, until he fills a jar himself."
+   "Put the alien Ray Gun Aeryth gives you in your pack. In Zone D send Aron to service the gantry crane and motorized crank press and Kacia Binva to weave her thread into cloth on the loom. Then take the two lye protective sets hung beside Durin's pressure vessel and the mask Nymeris gives you, and in the chemistry laboratory, you and Arzazi in sets and masks, eyes covered, show him to run both brine cells and boil caustic soda lye, load after load all shift, until he fills a jar himself."
   ],
   "Nyx": [
    "In the chemistry laboratory, your custom respirator mask on, stir the grey lithium crust from your three clay jars into hot clean water, strain it through double bast cloth, and stir in strong potash lye from the wall stores until white lithium salt settles, or if no potash is left there, seal the clear liquor in clean lidded jars. Wash the salt with clean water, spread it on sheet lead under Durin's running steel hood to dry and pack it in a dry lidded clay jar beside the stone acid rack.",
@@ -35,7 +35,7 @@
   ],
   "Nymeris": [
    "In Zone D ask Kacia Binva to tell you aloud how many hides are finished into leather and how many still lie in the tannin, how many skeins of bast thread, jars of strong lye and of white alumina, copper ingots, tool steel bars and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn.",
-   "On the upper forge terrace tell Lollino to empty the electric ceramic kiln of his new jars and shape more, his first job. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
+   "On the upper forge terrace give Vera one of your chemical respirator masks for Arzazi, and tell Lollino to empty the electric ceramic kiln of his new jars and shape more, his first job. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
   ],
   "Gromm": [
    "On the Central Promenade behind the blast shield finish the square basin you began in the basalt floor with one single alien Ray Gun, that melts clean through anything, in your bare hand, cutting it longer than a troll and as deep as your waist, its walls smooth and tight. Haul the cut stone to the loading bay on the Brak, your hovering cart, fill the basin from the cistern to the brim and put the Ray Gun away. Then go to your own sleeping place and sleep until dawn.",
@@ -105,9 +105,9 @@
     4281405522
    ],
    "2": [
-    3487719869,
-    476,
-    1601077624
+    503047365,
+    490,
+    1334572724
    ]
   },
   "Nyx": {
@@ -189,9 +189,9 @@
     2933584226
    ],
    "2": [
-    713973948,
-    383,
-    4125612663
+    1488234916,
+    447,
+    2019468163
    ]
   },
   "Gromm": {
@@ -234,7 +234,7 @@
  "in_breve": {
   "Vera": [
    "Visits Drone163 with Drogath on guard: we are all stranded here",
-   "Teaches Arzazi the soda cells; gets a second Ray Gun; Aron services two machines, Kacia weaves"
+   "Teaches Arzazi the soda cells, both in lye suits and masks; gets a second Ray Gun; Aron services two machines, Kacia weaves"
   ],
   "Nyx": [
    "Turns the grey crust into white lithium salt, or seals the clear liquor if there is no potash",
@@ -262,7 +262,7 @@
   ],
   "Nymeris": [
    "Hears Kacia's count of the stores, alumina too, then sleeps",
-   "Fires the third alumina; Lollino on new jars"
+   "Fires the third alumina; a mask for Arzazi; Lollino on new jars"
   ],
   "Gromm": [
    "Finishes the basin with one Ray Gun and fills it, then sleeps",
@@ -285,9 +285,9 @@
     4281405522
    ],
    [
-    3487719869,
-    476,
-    1601077624
+    503047365,
+    490,
+    1334572724
    ]
   ],
   "Nyx": [
@@ -369,9 +369,9 @@
     2933584226
    ],
    [
-    713973948,
-    383,
-    4125612663
+    1488234916,
+    447,
+    2019468163
    ]
   ],
   "Gromm": [
@@ -648,6 +648,26 @@
    "perche": "Davide, 31 dic 02:47: due Ray Gun a testa, quello scarico alla stazione nel primo turno possibile",
    "prima": {
     "Durin": "On the upper forge terrace tell Fabbro to rivet more equal steel crates for Kacia Binva's stores, his first job. Then for your thermal pump solder the deep copper pocket into its second vessel, forge the copper pipes that join both vessels into one closed ring and dress a flanged seat for each valve, true and polished. Plug the seats, fill the ring with water and press it by hand until every joint stays dry, then tell Iris aloud the bore of every seat."
+   }
+  },
+  {
+   "ora": "2026-12-31T03:07+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 31 dic 03:06: lavori pericolosi agli abitanti solo con le protezioni addosso",
+   "prima": {
+    "Vera": "Put the alien Ray Gun Aeryth gives you in your pack. In Zone D ask Aron which machines he serviced, then send him to service the gantry crane and the motorized crank press, and tell Kacia Binva to weave her bast thread into cloth on the loom. Then in the chemistry laboratory teach Arzazi, both of you with thick gloves on and eyes covered, to run the two brine cells and boil their liquid into strong caustic soda lye, load after load all shift, until he fills a jar himself."
+   }
+  },
+  {
+   "ora": "2026-12-31T03:07+00:00",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "Davide, 31 dic 03:06: lavori pericolosi agli abitanti solo con le protezioni addosso",
+   "prima": {
+    "Nymeris": "On the upper forge terrace tell Lollino to empty the electric ceramic kiln of his new jars and shape more, his first job. Then fill the sound jars with your dry white alumina from the trays and fire them in the kiln at its fiercest white heat, load after load all shift, and pour the fired alumina into a clean lidded steel tub. At the end tell Lollino aloud how many jars you fired."
    }
   }
  ]
