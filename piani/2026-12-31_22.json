@@ -22,7 +22,7 @@
    "On the Central Promenade take the lid off your steel tank and move the copper straps of your twelve old graphite plates, so that all twelve hang from the red bar. Then with the hangers and straps Varrik brings you bolt one new place midway between every two old plates and one at the end, all twelve strapped to the black bar, each clear of its neighbors and of the tank walls. Turn the hand wheel up and down until all slides smoothly, then tell Varrik aloud that it can carry twenty four."
   ],
   "Varrik": [
-   "Before you sleep, at the electric arc forges on the upper forge terrace forge two heavy rammers for the trolls' road work, each a broad flat iron foot on a long steel shaft, give Drogath one and give Gromm the other to keep in their own packs. Then, away from the forge, take off your basic clothing and put on the green tunic and black pants Durin gives you. Then go to your own sleeping place and sleep until dawn.",
+   "Before you sleep, at the electric arc forges on the upper forge terrace forge two heavy rammers for the trolls' road work, each a broad flat iron foot on a long steel shaft, give Drogath one and give Gromm the other to keep in their own packs. Then, away from the forge, take off your basic clothing, put on the green tunic and black pants Durin gives you and burn your old basic clothing to ash in the forge hearth, then go to your own sleeping place and sleep until dawn.",
    "First of all, on the upper forge terrace tell Fabbro to forge twelve steel hangers, twins of those on Julia's steel frame, his first job. At the electric arc forges forge from the new copper ingots twelve thick copper straps and carry straps and hangers down to Julia on the Central Promenade. Then lead the flexible water hoses of her old test troughs from the Zone D cistern to her long steel tank, open them until cold water runs in strong and steady, shut them and tell Julia aloud."
   ],
   "Aeryth": [
@@ -69,8 +69,8 @@
    2
   ],
   "Varrik": [
-   1,
-   2
+   2,
+   1
   ],
   "Aeryth": [
    1,
@@ -147,15 +147,15 @@
    ]
   },
   "Varrik": {
-   "1": [
-    3362884674,
-    416,
-    2384635711
-   ],
    "2": [
     2237406303,
     486,
     3377136394
+   ],
+   "1": [
+    1735213189,
+    473,
+    503647094
    ]
   },
   "Aeryth": {
@@ -249,7 +249,7 @@
    "Makes room in the load frame for twelve more plates, old ones on one pole and new ones on the other"
   ],
   "Varrik": [
-   "Forges two rammers for the trolls, puts on Calla's green tunic and black pants, then sleeps",
+   "Forges two rammers for the trolls, puts on Calla's green tunic and black pants, burns his old clothes, then sleeps",
    "Forges twelve copper straps and leads the cistern water to the test tank"
   ],
   "Aeryth": [
@@ -348,9 +348,9 @@
   ],
   "Varrik": [
    [
-    3362884674,
-    416,
-    2384635711
+    1735213189,
+    473,
+    503647094
    ],
    [
     2237406303,
@@ -502,8 +502,8 @@
    "2": "2026-12-31_22"
   },
   "Varrik": {
-   "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2026-12-31_22",
+   "1": "2026-12-31_22"
   },
   "Aeryth": {
    "1": "2026-12-31_22",
@@ -540,6 +540,16 @@
    "perche": "Davide, 23:02: la centrale si chiama Prometheus; Baldrik lo annuncia a tutti",
    "prima": {
     "Baldrik": "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud, in your own words, how the loop answers and what the plant is ready for."
+   }
+  },
+  {
+   "ora": "2026-12-31T23:49+00:00",
+   "chi": [
+    "Varrik"
+   ],
+   "perche": "Davide, 23:48: quando si toglie i basic clothes li distrugge",
+   "prima": {
+    "Varrik": "Before you sleep, at the electric arc forges on the upper forge terrace forge two heavy rammers for the trolls' road work, each a broad flat iron foot on a long steel shaft, give Drogath one and give Gromm the other to keep in their own packs. Then, away from the forge, take off your basic clothing and put on the green tunic and black pants Durin gives you. Then go to your own sleeping place and sleep until dawn."
    }
   }
  ]

@@ -16,7 +16,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Nyx | Hears Arzazi's count of soda, sulfur, rock salt and potash, then boils the new acid down to strong acid | Sets Arzazi at the soda cells, then sleeps until noon |
 | Iris | Hears Lollino's count of the terrace, makes two pairs of troll goggles, then sleeps | Saws six new graphite plates for the next measurement |
 | Julia | Varnishes the coils of the new motor, then sleeps | Makes room in the load frame for twelve more plates, old ones on one pole and new ones on the other |
-| Varrik | Forges two rammers for the trolls, puts on Calla's green tunic and black pants, then sleeps | Forges twelve copper straps and leads the cistern water to the test tank |
+| Varrik | Forges two rammers for the trolls, puts on Calla's green tunic and black pants, burns his old clothes, then sleeps | Forges twelve copper straps and leads the cistern water to the test tank |
 | Aeryth | Sits with Doghdba and Zippy after the fireworks, then sleeps | Cools the thermal pump with one Frozen Ember and feels every bar of the plant |
 | Drogath | Gets rammer and goggles, clears the mouth of the deep tubes, then sleeps | Begins the smooth road for the new hauling system |
 | Nymeris | Hears Kacia's count of the stores, then sleeps | Saws six new graphite plates beside Iris; Aron goes on to four more machines |
@@ -57,7 +57,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
 - **Bast cloth** · entro il Pre-dawn del 1 gennaio · Kacia tells the cloth in her stock report
 - **Arzazi at the soda cells** · entro il Pre-dawn del 1 gennaio · Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift
-- **Calla's clothes for Varrik** · entro il Pre-dawn del 1 gennaio · Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik takes off his basic clothing, by that name, and…
+- **Calla's clothes for Varrik** · entro il Pre-dawn del 1 gennaio · Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik takes off his basic clothing, by that name, puts…
 - **Prometheus, the alien power plant** · entro il Morning del 1 gennaio · Durin, Aeryth and Baldrik try the pump
 - **Hauling system Mark I** · entro il Morning del 1 gennaio · Rammers, goggles, rod and chalk
 - **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro, if free, begin the closed crucible
