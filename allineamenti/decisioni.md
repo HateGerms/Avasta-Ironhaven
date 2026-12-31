@@ -750,3 +750,10 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - Il secondo passa da chi ne ha in più (Aeryth, Iris, Julia) a chi gli è già vicino, dentro un lavoro che si fa comunque, scritto nei due ordini. Si controlla sulla scheda.
 - La stazione vuole il big arc furnace freddo: se quel turno serviva per fondere, la fusione passa agli electric arc forges.
 - Primo caso: Gromm, Morning del 31 dicembre.
+
+## La buca si copre, la vasca della misura giusta
+
+**Davide, 31 dicembre 2026, 02:50 di Dublino**: «Certo che dobbiamo far coprire il buco e non solo, assicurarci che la dimensione della vasca di piombo sia giusta, sia buona».
+
+- **La buca di Gromm** sulla Central Promenade si riempie con le macerie già alla loading bay, a filo del pavimento, dentro un lavoro che si fa comunque: al Noon del 31 dicembre, da Drogath, dopo aver tolto di lì il telaio di Julia. Gromm al Noon porta giù la centrale e riempie la vasca.
+- **La vasca** deve tenere le piastre immerse e staccate dalle pareti, in larghezza e profondità. Si guarda dal racconto del Morning prima di confermare la misura; se le misure non ci sono, l'ordine del Noon ha il ripiego. Le due barre di rame sono lunghe 3 metri.
