@@ -188,7 +188,7 @@ Da verificare in due o tre giorni sul segno per ordine: se gli errori di formula
 
 **27 dicembre 2026 · Davide, Dublino, 02:26-02:46.** Al Pre-dawn del 27 quattro ordini chiedevano al Light Glass di mostrare il calore (Baldrik sulle celle, Varrik sul Volt, Julia sui vasi, Nyx sulle pozze del salnitro). In tutti e quattro il narratore scrive che la lastra rende luminoso il buio senza mostrare differenze di temperatura; il lavoro è riuscito comunque, a mano. Tre ordini usavano parole mai provate, errore di Claude; quello di Nyx aveva le parole provate («the warm heat bloom of…») e nel racconto c'era vapore. Davide: «Allora è stato nerfato.» «No ti dico io. È un nerf.»
 
-Dal Pre-dawn del 27 il Light Glass vale come vista al buio e basta: nessun ordine conta sul calore visto con la lente, e la prova sul forno di Julia non si fa. Le regole e le frasi d'effetto di prima restano in [04-situazioni](../fonti/04-situazioni.md#light-glass) e nel [registro degli artefatti](../fonti/06.md) con l'avviso in testa. Per le elfe e per Nyx, che al buio vedono già, la lente non aggiunge niente.
+Dal Pre-dawn del 27 il Light Glass vale come vista al buio e basta: nessun ordine conta sul calore visto con la lente, e la prova sul forno di Julia non si fa. Le regole di prima sono in [archivio](../storico/04-situazioni-fino-al-31-dicembre.md#light-glass); quelle di oggi nelle [situazioni](../fonti/04-situazioni.md#light-glass). Per le elfe e per Nyx, che al buio vedono già, la lente non aggiunge niente.
 
 **02:48.** Sul controllo termico della fonte primaria, che era affidato a Nymeris con la lente: «Niente. Si useranno le razziali o le abilità di personaggio.» Dove serviva il Light Glass si usano le doti di razza e le abilità dei personaggi.
 
@@ -639,7 +639,7 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Il Ray Gun per scavare** sta fra gli attrezzi (principio 2), con la [regola del 30](#si-scava-col-ray-gun).
 - **Accorciate senza cambiarne il senso** tredici voci. Una cosa si aggiunge, dal [29 dicembre](#il-brak-ii-resta-un-carro-sospeso): per la centrale mai "fixed in place". Il testo di prima, con citazioni e orari, è in [archivio](../storico/04-nucleo-fino-al-31-dicembre.md).
 - **`check.py`**: ferma chi nomina il Volt e chi dà un oggetto alieno a Calla; non ricorda più la lista del mattino.
-- **Da riscrivere**: sette frasi modello delle [regole per situazione](../fonti/04-situazioni.md) dove il Light Glass mostra ancora il calore, prima della prossima veglia o missione.
+- Le sette frasi modello che contavano ancora sul calore del Light Glass sono state [riscritte](#regole-per-situazione-senza-il-calore) la notte stessa.
 - **Artefatti a chi resta a casa: regola tolta.** Davide, 00:39: «Togli», alla domanda se valesse ancora la regola del 16 dicembre (Vera, Julia e Baldrik), dato che oggi i più li hanno Varrik, le elfe e Durin. Nessuno deve spostarli. I componenti della nave restano a Baldrik.
 
 ## Decisioni chiuse in archivio
@@ -649,3 +649,13 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - Ventisei capitoli conclusi o superati sono in [archivio](../storico/decisioni-archiviate.md) e ventiquattro sono divisi: qui la parte che vale, là il testo intero. Niente è cancellato né riscritto.
 - **Il titolo resta sempre qui**, al suo posto: se il capitolo è in archivio il titolo è il rimando, e i link che puntavano a quel titolo valgono ancora.
 - Nel dubbio un capitolo resta. Che altro mandare in archivio si propone a Davide, come questa volta: il giro non ha un passo in più.
+
+## Regole per situazione senza il calore
+
+**Davide, 31 dicembre 2026, 01:12-01:21 di Dublino.** Alla proposta di riscrivere i modelli di viaggio in gruppo e di veglia che contavano ancora sul calore visto col [Light Glass](#nerf-del-light-glass): «Y». Visto l'elenco, alla domanda «Cambio le regole per viaggi e veglie come nella proposta?»: «Sì, tutto».
+
+- **Riscritte sette frasi modello** delle [regole per situazione](../fonti/04-situazioni.md): `E2`, `E3`, `E46`, `V4` (due versioni), `V11`, `V12`. Al posto del calore lavorano l'udito e l'ottica dell'elmo per Aeryth e Nymeris, il fiuto per Nyx. Passano da check.py e restano ❓ fino alla prima prova. La veglia per uccidere delle elfe, `V6`, non usava la lente e non cambia.
+- **Dove l'aria è cattiva davanti e di guardia va un'elfa**: con la maschera chiusa Nyx fiuta poco (24 dicembre).
+- **Da vedere alla prima veglia**: quanto si veda di notte fuori dalla nebbia della Mist Stone, senza il calore.
+- **Uscite o accorciate** nove voci superate: Reptile, la storia di Oziggies, King e il suo carro, il tubo acustico (resta di riserva), le parole vecchie del fiuto, le doti segnalate dallo script. Il testo di prima, parola per parola, è in [archivio](../storico/04-situazioni-fino-al-31-dicembre.md).
+- **`check.py`** non scambia più la «high basalt shelf», la strada di Cliffs Foot, per uno scaffale.
