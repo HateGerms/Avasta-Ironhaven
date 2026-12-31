@@ -839,3 +839,12 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 
 - Per scavare o tagliare la roccia in casa si usa prima **un solo Ray Gun**, di uno dei nostri, poi il piccone per rifinire. Si scrive che cosa tagliare, dove e fin dove. `check.py` lo ricorda.
 - Se dopo la Midnight del 30 la vasca non è finita, si finisce così.
+
+## Aron fa il service una zona intera per volta
+
+**Davide, 31 dicembre 2026, 00:07 di Dublino**: «se noi mandiamo Aaron semplicemente a fare il service, ok, di tutte le macchine che può fare, e poi torna e gli chiediamo [...] subito dovremo avere una grande lista nominata». Alla proposta di dividere per zone: «Esatto, e se c'è qualcuna che non nomina, lo andiamo a fare. Però sì, va bene dividere per zone.»
+
+- Un ordine solo per una zona intera, non «tutte le macchine»: il 27 dicembre, col giro intero, Aron ne ha fatta una ed è uscito a cercare cibo.
+- Al turno dopo chi lo ha mandato gli chiede **quali ha fatto, una per una**, mai quali mancano. Quelle che non nomina si trovano col confronto col [registro](manutenzione.md) e gli si danno per nome al turno seguente.
+- **Ordine delle zone**: upper forge terrace, dal Noon del 31 dicembre; poi le altre in casa (dinamo, seconda turbina, centralino); poi il pendio est.
+- Finito il giro, Aron lavora ai progetti fino alla scadenza dopo.
