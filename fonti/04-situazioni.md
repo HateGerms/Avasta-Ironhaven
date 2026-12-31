@@ -199,7 +199,7 @@ Legenda: ✅ confermato nei resoconti · 🗣 detto da Davide · ❓ da verifica
 ## Light Glass
 
 **Il Light Glass rende chiaro il buio e basta.** 🗣 (Davide, 27 dic: «È un nerf», [decisione](../allineamenti/decisioni.md#nerf-del-light-glass)) Nessun ordine conta più sul calore visto con la lente; lo script lo ferma. `L1`
-- **Per chi al buio non vede** (Vera, Julia e i nani): "Use your Light Glass plate to see into the dark [tubi, pozzo, alloggiamenti]", con verbo e scopo (✅ Julia nei tubi bui, 27 dic). Alle elfe e a Nyx non si scrive: al buio vedono già. Regola generale: l'effetto di un artefatto si scrive solo se dà qualcosa che la dote di razza non dà già, e un effetto solo per frase. `L2` `L10`
+- **Per chi al buio non vede** (Vera, Julia e i nani): "Use your Light Glass plate to see into the dark [tubi, pozzo, alloggiamenti]", con verbo e scopo (✅ Julia nei tubi bui, 27 dic). Alle elfe e a Nyx non si scrive: al buio vedono già ([regola generale](04.md#dote-ed-effetto-dove-decidono-lazione-principio-7-02a3)). `L2`
 - **Ciò che si cercava col calore si cerca con le doti** 🗣 (27 dic, 02:48: «Si useranno le razziali o le abilità di personaggio»): `L3` `L4` `L8`
 
 | Che cosa si cerca | Chi e come |

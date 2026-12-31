@@ -177,7 +177,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 ## Lavori fissi di ogni giorno
 
 - **Aron** · manutenzione, rapporto alla Midnight.
-- **Kacia** · al Pre-dawn, a Nymeris: le scorte che servono ai lavori del giorno, prima quelle incerte, e le carenze.
+- **Kacia** · al Pre-dawn, a Nymeris: i totali delle scorte che servono ai lavori del giorno, prima quelle incerte, i giorni di cibo e che cosa sta finendo.
 - **Baldrik** · prima di dormire, i componenti alieni proposti dal programma; quelli del Volt non si lucidano più ([Davide, 30 dicembre](decisioni.md#il-volt-non-si-lucida-più)) ([componenti](componenti.md)).
 - **I numeri della centrale** · al Pre-dawn, prima di dormire, Baldrik guarda la centrale e ne legge i numeri a Durin ([Davide, 30 dicembre](decisioni.md#i-numeri-della-centrale-letti-prima-di-dormire)): 📝 "Before you sleep, look over your alien power plant on the Brak II, its source left shut and off, and read aloud to Durin from its monitor panel what it gave at its last run, a steady 1 megawatt, 400 volts and 2600 amperes."
 - **Stazione di ricarica** · una carica ogni due giorni, con una delle celle di Baldrik staccate dalla centrale: una riga dentro il lavoro di chi è al banco, che con la scusa di ammirarla nomina i pezzi alieni che la compongono (Davide, 26 dicembre 18:49). Nell'ordine 📝 "the alien stabilizer and regulator box", senza «salvaged». Un Ray Gun che la scheda dà scarico passa davanti a tutto e ci va [nel primo turno possibile](decisioni.md#due-ray-gun-a-testa-lo-scarico-si-ricarica-subito): è già riuscito il 22 e il 25 dicembre, e nell'ordine non si dice che è scarico; mai col big arc furnace acceso né con un'altra carica grossa. La prossima data è nelle [attese](../attese.md).
