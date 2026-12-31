@@ -13,7 +13,7 @@ Mappa, da nord a sud: Overlook Plateau, UFO Crash Site (dentro la nave: Inside C
 La decisione del 23 dicembre di rientrare prevale sul vecchio piano di ricerca. Non tornare alla nave per completare una lista superata. Confermare le posizioni leggendo [stato e cronache](../stato.md). Consultare gli accordi di missione per applicare solo le condizioni ancora vigenti.
 
 - [Accordi, percorsi e condizioni della spedizione](../storico/riordino-2026-12-24/stato.md). Il blocco sulla cattura descrive anche la preparazione della strong room. Per la consegna fare riferimento alle [attese](../attese.md).
-- [Missione e mappa della nave](../fonti/10.md) e [riferimenti precedenti](../fonti/02.md). Le fasi passate, comprese le prove su Roger, non assegnano compiti.
+- [Missione e mappa della nave](../fonti/10.md) e [riferimenti precedenti](../storico/riordino-2026-12-24/fonti/02.md). Le fasi passate, comprese le prove su Roger, non assegnano compiti.
 - [Conoscenze ricevute da Roger](../storico/22-roger-piano.md). Resta possibile consultare gli insegnamenti documentati e gli oggetti effettivamente presenti, senza richiedere la collaborazione di chi è partito.
 
 ## Caccia grossa
@@ -24,6 +24,12 @@ Precedente del [28 dicembre](../allineamenti/decisioni.md#caccia-grossa-del-28),
 - Nyx guida col fiuto, Mist Stone accesa appena fuori e chiusa al rientro, lancia; la preda più grande che fiuta. Gromm di scorta con lo spadone: la finisce e la porta a Kacia col Brak. **Niente Ray Gun sulla preda**: rovina la pelliccia.
 - Al ritorno Gromm carica sul Brak anche legna secca caduta, quanta ce ne sta. Prima la caccia, poi la legna.
 - Serve a pelle intera, tendini, grasso e carne.
+
+## Esplorazione e reclutamento
+
+- Nelle altre regioni va di base **Nyx**, creato apposta; se serve più gente, Nymeris e Aeryth (Davide, 11 dicembre). In casa i materiali li raccolgono tutti.
+- **Vera** convince la gente a unirsi a noi, alieni compresi. Le reclute vanno nella città di NPC in una zona di mezzo, non a Ironhaven; gli alieni della nave a Ironhaven solo se lo decide Davide ([precedenti](../fonti/08.md)).
+- Un vagante a crediti finiti si porta dentro: i nostri vecchi abitanti a casa, gli estranei alla città di NPC (Davide, 15 dicembre).
 
 ## Condizioni di incontro
 

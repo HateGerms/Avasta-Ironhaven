@@ -8,7 +8,7 @@ Per gli ordini usare lo [stato vivo](../../stato.md). Le direttive superate rima
 
 **Ultimo turno verificato** · 2026-12-24_02 · Pre-dawn del 24 dicembre 2026 · Atlas
 
-[Registro del turno](../../registri/2026-12-24_02.md) · [Attese](../../attese.md) · [Inventario](../../allineamenti/inventario.md) · [Registro di Aron](../../allineamenti/manutenzione.md) · [Stato precedente](../../fonti/02.md) · [Decisioni della Midnight](../../fonti/03.md) · [Ultimo registro di Claude](../../storico/registri/07zzzzzi-stato-24-dicembre-notte.md)
+[Registro del turno](../../registri/2026-12-24_02.md) · [Attese](../../attese.md) · [Inventario](../../allineamenti/inventario.md) · [Registro di Aron](../../allineamenti/manutenzione.md) · [Stato precedente](fonti/02.md) · [Decisioni della Midnight](fonti/03.md) · [Ultimo registro di Claude](../../storico/registri/07zzzzzi-stato-24-dicembre-notte.md)
 
 **Priorità** · Rientrare con i due carri. Tutti gli otto sono al sito del relitto, fuori dalla nave. La fonte primaria è sul Brak II. Controllare sul Brak la posizione di Drone163, che i resoconti danno a bordo ma la voce Gear di Gromm colloca ancora dentro la nave. Nessun ritorno a cercare Drone137. Niente offerte di cibo o acqua, né tentativi di comunicare con Drone163. Ustione di Varrik medicata, 40 ore residue sul suo profilo. Nessun altro ferito fra gli undici.
 
@@ -76,7 +76,7 @@ Per gli ordini usare lo [stato vivo](../../stato.md). Le direttive superate rima
 
 ## 2b e 3. Memoria e attese
 
-[Attese, scadenze e richiami al narratore](../../attese.md) contiene le due tabelle aggiornate a ogni turno. Per gli obiettivi di lungo periodo vedi [09](../../fonti/09.md).
+[Attese, scadenze e richiami al narratore](../../attese.md) contiene le due tabelle aggiornate a ogni turno. Per gli obiettivi di lungo periodo vedi [09](fonti/09.md).
 
 ## 4. Scorte (📜 Kacia al Morning del 23, inventario dell'Afternoon del 20 e i resoconti dopo)
 - **Finite del tutto**: 📜 "Fresh pulverized charcoal", "cured hides, leather, usable bast cordage, bast cloth, and clean bast-cloth bandages" (Morning del 23; il carbone è di nuovo a casa dall'Afternoon, Fabbro); in più cappucci di pelliccia, fibra d'ibisco, tondini di ferro avanzati, bauxite fine, grafite, calcare e calcite, argento ❓, zinco in metallo; dal Noon del 23 ipoclorito e potassa.
@@ -127,7 +127,7 @@ Per gli ordini usare lo [stato vivo](../../stato.md). Le direttive superate rima
 - **Di che cosa ha bisogno il suo popolo** (per Drone163 e Drone137): salgemma, salnitro, acqua salata, caldo, vasi semplici (📜 Midnight del 16).
 
 ## 9. Posti alla fine del Pre-dawn del 24
-**UFO Crash Site** · Vera, Nyx, Varrik, Aeryth, Drogath, Nymeris, Gromm e Durin sono fuori presso il portello centrale. Anche Gundren è uscito secondo le cronache. Fonte primaria spenta sul Brak II. Verificare la posizione esatta di Drone163 con Gromm. **Volcanic Mouth** · Zone B, Iris nella stanza 1, Baldrik nella 2, Julia nella 3. Calla da verificare. [Mappa del percorso interno prima dell’uscita](../../fonti/02.md).
+**UFO Crash Site** · Vera, Nyx, Varrik, Aeryth, Drogath, Nymeris, Gromm e Durin sono fuori presso il portello centrale. Anche Gundren è uscito secondo le cronache. Fonte primaria spenta sul Brak II. Verificare la posizione esatta di Drone163 con Gromm. **Volcanic Mouth** · Zone B, Iris nella stanza 1, Baldrik nella 2, Julia nella 3. Calla da verificare. [Mappa del percorso interno prima dell’uscita](fonti/02.md).
 
 ## 10. Documenti: ultimo allineamento
 | Documento | Allineato a | Che cosa manca |

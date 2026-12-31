@@ -18,7 +18,7 @@ Davide, 28 dicembre 2026, 23:31: «dobbiamo risolvere in maniera definitiva». L
 | Gli ordini e le loro righe brevi | `piani/<turno>.json` | `piano.py` |
 | Posto, salute e Gear di ognuno | `letture/<turno>.json` | `gear.py` |
 | Il piano per un tema, come [Drone163](../allineamenti/drone163.md) o la [centrale aliena](../allineamenti/centrale-aliena.md), col suo diario se ce l'ha | La pagina del tema | Il giro |
-| I lavori fissi di ogni giorno e le loro parole | [progetti](../allineamenti/progetti.md#lavori-fissi-di-ogni-giorno) | Quando Davide li cambia |
+| I lavori fissi di ogni giorno e le loro parole, coi mestieri degli abitanti | [progetti](../allineamenti/progetti.md#lavori-fissi-di-ogni-giorno) | Quando Davide li cambia |
 | Le decisioni di Davide | [decisioni](../allineamenti/decisioni.md), in ordine di tempo; quelle concluse o superate in [archivio](../storico/decisioni-archiviate.md) | Si aggiunge, non si riscrive |
 | I casi per Ratiba | [segnalazioni](../allineamenti/segnalazioni.md) | Il giro, o quando Davide riferisce |
 | Chi gestisce | [gestore](gestore.md) | Solo per decisione di Davide |

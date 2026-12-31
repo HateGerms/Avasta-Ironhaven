@@ -4,7 +4,7 @@
 
 Copie in Markdown lette nella vista del codice il 24 dicembre 2026. Le righe vuote visualizzate come spazi sono state ripristinate. Le sigle qui sotto si riferiscono alla vecchia numerazione. I documenti e le proposte sono fonti storiche. Verificare sempre sullo stato corrente quali decisioni sono ancora in vigore.
 
-Le versioni di 10, 12 e 13b già trasferite sono state confrontate per intero ed erano presenti in [09](../fonti/09.md), [05](../fonti/05.md) e [06](../fonti/06.md). Il documento 23 e il registro 07zzzzzi descrivono il medesimo Pre-dawn del [primo registro corrente](../registri/2026-12-24_02.md). Contarlo una sola volta.
+Le versioni di 10, 12 e 13b già trasferite sono state confrontate per intero ed erano presenti in [09](riordino-2026-12-24/fonti/09.md), [05](../fonti/05.md) e [06](../fonti/06.md). Il documento 23 e il registro 07zzzzzi descrivono il medesimo Pre-dawn del [primo registro corrente](../registri/2026-12-24_02.md). Contarlo una sola volta.
 
 **26 dicembre 2026 · Claude, su richiesta di Davide.** Aggiunte le copie di 00b e della storia dello script di controllo (09, 09b, 09c, 09c2, 09d, 09e, 09f), che qui mancavano, trascritte dal progetto su Claude. Lo script ricostruito da 09c e 09c2 supera il suo autotest (38 casi). Poi i documenti di archivio del progetto su Claude sono stati eliminati: le copie di questa cartella, di [fonti](../fonti) e di [passaggio](passaggio) restano l'unico archivio.
 
@@ -16,6 +16,12 @@ Documenti conservati per riferimento. Le procedure valide sono nell'[indice corr
 - [13 · Accesso dal browser di Claude](passaggio/13-accesso-claude.md)
 - [14 · Vecchia programmazione di Claude](passaggio/14-programmazione-claude.md), distinta dal 14 sul punteggio
 - [Configurazione ChatGPT precedente alla doppia lettura](passaggio/automazione-chatgpt-precedente.json)
+
+## Archivi per data
+
+- [24 dicembre](riordino-2026-12-24/README.md): regole e stato prima del riordino, con i file 02, 03, 07, 09 e 12 di `fonti/`
+- [27 dicembre](strumenti-2026-12-27/README.md): programmi e procedure tolti
+- [31 dicembre](riordino-2026-12-31/README.md): scala, obiettivi, deleghe e testi già usati, con la tabella di che cosa vale oggi
 
 ## Documenti
 
