@@ -178,6 +178,8 @@ Resta da decidere se gli abitanti vadano nominati a ogni turno o solo quando ric
 
 Riscrittura fatta il 27 dicembre alle 01:33: `giro.py` ridotto è diventato `piano.py`, la procedura è [operativa/giro.md](../operativa/giro.md) e gli altri programmi sono in `storico/strumenti-2026-12-27/`. Primo giro così: Pre-dawn del 27 ([testi](../piani/2026-12-26_22.pd.json)), scritto e riletto alle 01:12. Il Morning del 27 si scrive al giro delle 02:35, dopo il rapporto di Kacia.
 
+Dal punto 1, superato il 31 dicembre 2026 ([ognuno ha un incarico a ogni turno](../allineamenti/decisioni.md#mestieri-degli-abitanti)): Gli abitanti si nominano ancora a ogni turno per due o tre giorni, perché il narratore impari i mestieri nuovi; poi si prova a nominarne uno solo una volta al giorno.
+
 restano `check.py`, `gear.py`, `giro.py` ridotto, `manutenzione.py` e `componenti.py`; gli altri vanno in archivio in `storico/`.
 
 Tolta anche la protezione delle modifiche manuali di Davide (23:51).
