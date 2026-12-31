@@ -62,7 +62,9 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Home safety** · entro il Morning del 31 dicembre · Varrik's shelves for acids and soda, Aeryth's kits, Gromm's ash
 - **Arzazi at the soda cells** · entro il Noon del 31 dicembre · One turn next to Vera at both cells, in a lye protective set, his own mask on, eyes covered
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
+- **Calla's clothes for Varrik** · entro il Pre-dawn del 1 gennaio · Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik puts them on away from forge and acids
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
+- **New seals for the zinc retort** · entro il Pre-dawn del 2 gennaio · Pre-dawn of Jan 2, with the service of the retort
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
@@ -79,6 +81,7 @@ Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 - **Home safety, earthquake and fire** · si lavora a: Dangerous jars made safe, A first aid kit in every pack, Fire buckets; da fare 1, fatti 0
 - **Crates and second cart** · niente in lavorazione; da fare 0, fatti 2
 - **Instruments and welding** · si lavora a: Arc welding; da fare 0, fatti 2
+- **Electric heaters** · niente in lavorazione; da fare 3, fatti 0
 
 In coda: Bronze, then stainless steel, New motors, Aron's tools, Loot of the first cart, Nyx's silencer and sniper rifle.
 

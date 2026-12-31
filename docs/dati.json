@@ -791,6 +791,16 @@
    "finora": ""
   },
   {
+   "titolo": "Calla's clothes for Varrik",
+   "chi": "Durin to Varrik",
+   "origine": "Davide, Dec 31, 04:25 and 04:26",
+   "turno": "2027-01-01_02",
+   "prossimo": false,
+   "corto": "Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik puts them on away from forge and acids",
+   "ora": "Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik puts them on away from forge and acids. At the 02:35 round: both sheets",
+   "finora": ""
+  },
+  {
    "titolo": "Training Doghdba and Zippy to hunt",
    "chi": "On hold, nobody for now",
    "origine": "Davide, Dec 31, 03:37 and 03:39: important, we are not using those animals",
@@ -798,6 +808,16 @@
    "prossimo": false,
    "corto": "Brought back to Davide, who decides when it starts",
    "ora": "Brought back to Davide, who decides when it starts; until then no order, only the look at them at every Pre-dawn",
+   "finora": ""
+  },
+  {
+   "titolo": "New seals for the zinc retort",
+   "chi": "Varrik or Lollino, upper forge terrace",
+   "origine": "Aron to Varrik, Afternoon of Dec 28: he noted cracked seals after the gantry crane, the cooling trough and the zinc retort",
+   "turno": "2027-01-02_02",
+   "prossimo": false,
+   "corto": "Pre-dawn of Jan 2, with the service of the retort",
+   "ora": "Pre-dawn of Jan 2, with the service of the retort: one of ours fits new seals on the retort lid and the cooling trough, as normal upkeep; nobody is asked how they are",
    "finora": ""
   },
   {
@@ -1372,6 +1392,35 @@
      "turno": "2026-12-31_06",
      "corto": "First weld, two joined sheets, then a small box that must hold water",
      "testo": "**Morning of Dec 31**: first weld, two joined sheets, then a small box that must hold water"
+    }
+   ]
+  },
+  {
+   "titolo": "Electric heaters",
+   "tipo": "attivo",
+   "obiettivo": "Warm rooms with electric heaters, no fire: Zone D first, then the bedrooms. It starts after the second measurement of the alien plant.",
+   "nota": "",
+   "pezzi": [
+    {
+     "nome": "Nickel-chromium wire",
+     "segno": "manca",
+     "turno": "2026-12-31_10",
+     "corto": "First step, after the measurement of the Noon of Dec 31",
+     "testo": "First step, after the measurement of the Noon of Dec 31"
+    },
+    {
+     "nome": "Heaters",
+     "segno": "manca",
+     "turno": "",
+     "corto": "After the wire",
+     "testo": "After the wire"
+    },
+    {
+     "nome": "Mounting and wiring",
+     "segno": "manca",
+     "turno": "",
+     "corto": "Zone D first, then the bedrooms",
+     "testo": "Zone D first, then the bedrooms"
     }
    ]
   }

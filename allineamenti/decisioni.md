@@ -817,3 +817,13 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 **Davide, 31 dicembre 2026, 03:55 di Dublino**, alla proposta di mostrare anche gli abitanti nel turno che arriva: «Sì.» Alle 04:19, vista la foto: «Ok».
 
 - In «Expected», sotto il turno che arriva, una riga ciascuno per Kacia, Lollino, Fabbro, Arzazi e Aron, con ciò che gli si è delegato; chi non ha incarichi lo dice. [Come si scrive](../operativa/pagina.md).
+
+## Termosifoni elettrici
+
+**Davide, 31 dicembre 2026, 04:24-04:25 di Dublino**: «noi non abbiamo elettricità quasi infinita, no? Non possiamo fare dei termosifoni, vero? Come abbiamo già fatto per l'alieno». Alla proposta di Claude (rifare la stufa della strong room, corrente della centrale grande, prima Zone D e poi le camere, dopo la misura del Noon): «Sì, ok».
+
+- Il modello è la stufa della [strong room](inventario.md): spirale di nichel-cromo su basalto e mica, gabbia d'acciaio, interruttore e fusibile. Niente fuoco nelle stanze. I pezzi e chi li fa stanno nei [progetti](progetti.md#11-electric-heaters).
+
+## I vestiti di Calla vanno a Varrik
+
+**Davide, 31 dicembre 2026, 04:25-04:26 di Dublino**: «andiamo a recuperare i vestiti che ci ha dato Calla», poi «non diamoli a Durin, diamoli a Varrik». Sono sulla scheda di Durin dalla Midnight del 29 (📜 "green tunic and black pants sewn by Miravelle"): Durin li dà a Varrik, scritto nei due ordini, al primo turno in cui stanno insieme, e Varrik li indossa lontano da forge e acidi. Poi si guardano le due schede.

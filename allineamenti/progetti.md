@@ -158,6 +158,16 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Fire buckets | Gromm with the Brak | Dry volcanic ash from the ash slope just outside the gate, clay lined bins | 🔄 **Morning of Dec 31**: one load of ash, then a full bin in the laboratory, on the terrace and in the kitchen |
 | One drill with everyone | Everyone | The three pieces above | ⬜ Last: where to go, who shuts what, where buckets and kits are |
 
+## 11. Electric heaters
+
+**Obiettivo** · Warm rooms with electric heaters, no fire: Zone D first, then the bedrooms ([Davide, Dec 31](decisioni.md#termosifoni-elettrici)). It starts after the second measurement of the alien plant.
+
+| Pezzo | Chi | Serve | Stato |
+|---|---|---|---|
+| Nickel-chromium wire | Iris at the wire-drawing bench | Nickel, chromium iron, the big arc furnace; none is in stock | ⬜ First step, after the measurement of the Noon of Dec 31 |
+| Heaters | Durin with Fabbro; he made the one of the pressure vessel | Basalt, mica, steel cages, switch and fuse, like the heater of the strong room | ⬜ After the wire |
+| Mounting and wiring | Varrik | Copper wire, a branch of the big power plant on the eastern slope | ⬜ Zone D first, then the bedrooms |
+
 ## In coda
 
 - **Bronze, then stainless steel** · once the aluminum-lithium alloy is finished, no order before that ([Davide, Dec 29](decisioni.md#leghe-dopo-quella-della-nave)). Before the bronze, check how much tin is left.
