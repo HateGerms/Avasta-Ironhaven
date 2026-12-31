@@ -24,7 +24,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 31 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
-| Raw copper | 0 | Both loads smelted at the big arc furnace; more green ore at the old workings | Nymeris, Evening of Dec 31 | Thick busbars, brass |
+| Raw copper | 2 loads | Rich green ore, heaped dry next to the big arc furnace | Drogath and Gromm, Midnight of Dec 31 | Thick busbars, brass |
 | Copper ingots | 2 loads, not counted | Stacked on the terrace: the clean ingots cast by Nymeris at the Evening of Dec 31 from two loads of green ore, number not told. The 4 from before and the cast bars went into Durin's two bars for the plant. Counted at the Pre-dawn of Jan 1 | Nymeris and Durin, Evening of Dec 31 | Cell busbars, wire, brass |
 | Nickel-chromium wire | not counted | What is left of the batch drawn on Dec 21, at the wire-drawing bench; four heaters wound from it. No nickel ore or chromite left on the terrace | Iris, Afternoon of Dec 31 | Electric heaters |
 | Graphite | under 3 loads | All on the terrace, next to the big arc furnace; twelve broad plates cut from it for the test load | Nymeris, Afternoon of Dec 31 | Aluminum and lithium cells |
@@ -32,14 +32,14 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Ground bauxite | 0 | The heap went into the third charge of the pressure vessel, now filtered | Nymeris, Midnight of Dec 30 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
 | Lithium ore | No crust, no salt left | The two jars of dry salt went into the small cell. The rest of the ore at the vein | Nyx, Evening of Dec 31 | Lithium cell |
-| Lithium metal | 1 jar, not weighed | The first made at home: silver drops sealed under tallow in a dry lidded clay jar, on the terrace. More to come at the Midnight of Dec 31 | Nyx, Evening of Dec 31 | Aluminum-lithium alloy |
+| Lithium metal | 1 jar, not weighed | Made at home at the Evening and the Midnight of Dec 31: silver drops sealed under tallow in dry lidded clay jars, on the terrace. The bath is finished | Vera, Midnight of Dec 31 | Aluminum-lithium alloy |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
 
 ### Chemicals
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Strong sulfuric acid | about 1 jar | On the acid shelf at the laboratory: 6 before the lithium, then 3, 1 and 1 used. The lead chamber makes more | Nyx, Afternoon of Dec 31 | Lithium, cryolite |
+| Strong sulfuric acid | about 1 jar | On the acid shelf at the laboratory; plus 6 full jars of thin acid from the lead chamber, which Nyx boils down to strong acid at the Pre-dawn of Jan 1 | Nyx, Midnight of Dec 31 | Lithium, cryolite |
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |

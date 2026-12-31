@@ -2,45 +2,44 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-31_18 · Evening del 31 dicembre 2026 · Atlas · 10 riusciti su 11, 1 in parte ([registro](registri/2026-12-31_18.md))
+**Ultimo turno verificato** · 2026-12-31_22 · Midnight del 31 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-31_22.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Midnight del 31 dicembre alle 22:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-31_18.json)).
+**Prossimi turni** · Pre-dawn del 1 gennaio alle 02:00 e Morning del 1 gennaio alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-31_22.json)).
 
 ## Ordini che girano
 
-| Chi | Midnight del 31 dicembre |
-|---|---|
-| Vera | Asks Baldrik how the plant could feed the aluminum cell, then makes more lithium in the small cell |
-| Nyx | Makes new sulfuric acid in the lead chamber |
-| Iris | Makes two hand valves, to choose which pump cools the alien plant |
-| Julia | Covers the tank of hot lye with a bolted lid, then starts a new electric motor |
-| Varrik | Bolts Durin's two new copper bars on the alien plant, source off |
-| Aeryth | Reads the volts of the house switchboard, with the forges off and on |
-| Drogath | Digs copper ore at the old workings |
-| Nymeris | New seals for the zinc retort and four more heater cores; Aron goes on to five more machines |
-| Gromm | Hauls the copper ore home with the Brak and up to the big arc furnace |
-| Baldrik | Wraps the new copper bars in alien mesh and fills the water loop again, source off |
-| Durin | Mounts the thermal pump aboard the Brak II and joins it to the plant's water |
+| Chi | Pre-dawn del 1 gennaio | Morning del 1 gennaio |
+|---|---|---|
+| Vera | Visits Drone163 with Gromm on guard: two bowls, he chooses one | Puts switches and fuses on the four heaters of Zone D and wakes them |
+| Nyx | Hears Arzazi's count of soda, sulfur, rock salt and potash, then boils the new acid down to strong acid | Sets Arzazi at the soda cells, then sleeps until noon |
+| Iris | Hears Lollino's count of the terrace, makes two pairs of troll goggles, then sleeps | Saws six new graphite plates for the next measurement |
+| Julia | Varnishes the coils of the new motor, then sleeps | Makes room in the load frame for twelve more plates, old ones on one pole and new ones on the other |
+| Varrik | Forges two rammers for the trolls, puts on Calla's green tunic and black pants, then sleeps | Forges twelve copper straps and leads the cistern water to the test tank |
+| Aeryth | Sits with Doghdba and Zippy after the fireworks, then sleeps | Cools the thermal pump with one Frozen Ember and feels every bar of the plant |
+| Drogath | Gets rammer and goggles, clears the mouth of the deep tubes, then sleeps | Begins the smooth road for the new hauling system |
+| Nymeris | Hears Kacia's count of the stores, then sleeps | Saws six new graphite plates beside Iris; Aron goes on to four more machines |
+| Gromm | Guards Vera at the visit, gets the tools for the road, then sleeps | Measures the whole road to the ore vein and brings home a load |
+| Baldrik | Reads out the plant's numbers and the volts of the switchboard, then sleeps | Leads the trial of the thermal pump aboard the plant, source off |
+| Durin | Makes a measuring rod for Gromm, gives Varrik Calla's clothes, then sleeps | Wakes the thermal pump aboard the plant with one Boiling Stone, source off |
 
 ## Com'è andato l'ultimo turno
 
-Evening del 31 dicembre: 10 riusciti su 11, 1 in parte. Ordini, racconto e numeri nel [registro](registri/2026-12-31_18.md).
-- **Iris** · in parte · They stand on their feet at the four ends of the line, not wired
+Midnight del 31 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-31_22.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo l'Evening ([lettura](letture/2026-12-31_18.json)).
+Dalle schede lette dopo la Midnight ([lettura](letture/2026-12-31_22.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Iris | Ironhaven, Zone D | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
+| Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
@@ -55,14 +54,14 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro la Midnight del 31 dicembre · Durin's two bars, clad in mesh, and his thermal pump go aboard, Iris makes two hand valves, Aeryth reads the volts of the house switchboard
-- **Aluminum-lithium alloy** · entro la Midnight del 31 dicembre · Vera makes more lithium and asks Baldrik how the plant could feed the aluminum cell
-- **New seals for the zinc retort** · entro la Midnight del 31 dicembre · Nymeris fits new seals on the retort lid and the cooling trough, as normal upkeep
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
 - **Bast cloth** · entro il Pre-dawn del 1 gennaio · Kacia tells the cloth in her stock report
 - **Arzazi at the soda cells** · entro il Pre-dawn del 1 gennaio · Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift
 - **Calla's clothes for Varrik** · entro il Pre-dawn del 1 gennaio · Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik takes off his basic clothing, by that name, and…
-- **Home safety** · entro il Noon del 1 gennaio · Noon of Jan 1
+- **Alien power plant** · entro il Morning del 1 gennaio · Durin, Aeryth and Baldrik try the pump
+- **Hauling system Mark I** · entro il Morning del 1 gennaio · Rammers, goggles, rod and chalk
+- **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro, if free, begin the closed crucible
+- **Home safety** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, because the Noon goes to the fourth measurement
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
@@ -89,12 +88,13 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 31: Copper ingots, Lithium ore, Lithium metal, Strong caustic soda, Raw copper.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 31: Raw copper, Lithium metal, Strong sulfuric acid.
 - Shortages, Pre-dawn of Dec 31: copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth, sinew and raw combed fiber.
 
 ## Macchine
 
 Il narratore ne ricorda 35 su 35 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
+- Scadono domani: Mark II Cavern Dynamo, Telephone selector switchboard.
 
 ## Ratiba
 
