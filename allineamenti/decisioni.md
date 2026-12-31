@@ -859,4 +859,5 @@ Chi consegna, scelto da Claude sulle schede rilette alle 19:00 ([conteggio](arte
 - **Il Ray Gun per scavare** sta fra gli attrezzi (principio 2), con la [regola del 30](#si-scava-col-ray-gun).
 - **Accorciate senza cambiarne il senso** tredici voci. Una cosa si aggiunge, dal [29 dicembre](#il-brak-ii-resta-un-carro-sospeso): per la centrale mai "fixed in place". Il testo di prima, con citazioni e orari, è in [archivio](../storico/04-nucleo-fino-al-31-dicembre.md).
 - **`check.py`**: ferma chi nomina il Volt e chi dà un oggetto alieno a Calla; non ricorda più la lista del mattino.
-- **Restano aperti**: sette frasi modello delle [regole per situazione](../fonti/04-situazioni.md) dove il Light Glass mostra ancora il calore, da riscrivere prima della prossima veglia o missione; e se gli artefatti debbano davvero stare a Vera, Julia e Baldrik, perché oggi i più li hanno Varrik, le elfe e Durin.
+- **Da riscrivere**: sette frasi modello delle [regole per situazione](../fonti/04-situazioni.md) dove il Light Glass mostra ancora il calore, prima della prossima veglia o missione.
+- **Artefatti a chi resta a casa: regola tolta.** Davide, 00:39: «Togli», alla domanda se valesse ancora la regola del 16 dicembre (Vera, Julia e Baldrik), dato che oggi i più li hanno Varrik, le elfe e Durin. Nessuno deve spostarli. I componenti della nave restano a Baldrik.
