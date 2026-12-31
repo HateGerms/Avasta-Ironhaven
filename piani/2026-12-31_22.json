@@ -43,7 +43,7 @@
   ],
   "Baldrik": [
    "Before you sleep, look over your alien power plant on the Brak II, its source left shut and off, and read aloud to Durin from its monitor panel what it gave at its last run, a steady 5.6 to 6 megawatts, and the two numbers of volts Aeryth chalked on the wall beside the main switchboard. Then polish and look over your intact cylindrical motor unit, small cylindrical actuator motor and cylindrical air circulation motor unit, go to your own sleeping place and sleep until dawn.",
-   "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud, in your own words, how the loop answers and what the plant is ready for."
+   "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud how the loop answers and that from today your alien power plant bears the name Prometheus."
   ],
   "Durin": [
    "Before you sleep, on the upper forge terrace straighten one light steel rod two meters long, file a notch into it at every hand's breadth and give Gromm the rod and your piece of white chalk to keep in his own pack. Give Varrik the green tunic and black pants to keep in his own pack. Then go to your own sleeping place and sleep until dawn.",
@@ -213,9 +213,9 @@
     3480053537
    ],
    "2": [
-    1690640054,
-    465,
-    476953807
+    1648169854,
+    482,
+    3782896243
    ]
   },
   "Durin": {
@@ -270,7 +270,7 @@
   ],
   "Baldrik": [
    "Reads out the plant's numbers and the volts of the switchboard, then sleeps",
-   "Leads the trial of the thermal pump aboard the plant, source off"
+   "Leads the trial of the thermal pump aboard the plant, source off, and gives it its name, Prometheus"
   ],
   "Durin": [
    "Makes a measuring rod for Gromm, gives Varrik Calla's clothes, then sleeps",
@@ -413,9 +413,9 @@
     3480053537
    ],
    [
-    1690640054,
-    465,
-    476953807
+    1648169854,
+    482,
+    3782896243
    ]
   ],
   "Durin": [
@@ -530,5 +530,17 @@
    "2": "2026-12-31_22"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-31T23:02+00:00",
+   "chi": [
+    "Baldrik"
+   ],
+   "perche": "Davide, 23:02: la centrale si chiama Prometheus; Baldrik lo annuncia a tutti",
+   "prima": {
+    "Baldrik": "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud, in your own words, how the loop answers and what the plant is ready for."
+   }
+  }
+ ]
 }

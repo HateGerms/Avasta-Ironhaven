@@ -39,7 +39,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 ## 2. Brak II primary source
 
-**Obiettivo** · First controlled start of the alien source, with working cooling and a proven stop: **reached at the Midnight of Dec 28**. Now a **self-sufficient** source, one that runs its own pump without the VOLT, and whose **power is known** ([Davide, Dec 29](decisioni.md#fonte-autonoma-e-potenza-misurata)). **Final goal: the plant running at its maximum power**, enough for a whole ship and a whole city ([Davide, Dec 30, 09:45](decisioni.md#la-centrale-deve-reggere-una-nave-e-una-città)). Opening the source still needs Davide's yes, for safety.
+**Obiettivo** · **Prometheus** is the name of the alien power plant ([Davide, Dec 31](decisioni.md#la-centrale-si-chiama-prometheus)). First controlled start of the alien source, with working cooling and a proven stop: **reached at the Midnight of Dec 28**. Now a **self-sufficient** source, one that runs its own pump without the VOLT, and whose **power is known** ([Davide, Dec 29](decisioni.md#fonte-autonoma-e-potenza-misurata)). **Final goal: the plant running at its maximum power**, enough for a whole ship and a whole city ([Davide, Dec 30, 09:45](decisioni.md#la-centrale-deve-reggere-una-nave-e-una-città)). Opening the source still needs Davide's yes, for safety.
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|

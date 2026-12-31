@@ -848,6 +848,12 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Motore del trattore** (Davide, 22:57): «Ok. Ma facciamolo bello. Cosa suggerisci?», alla proposta di un motore alieno con una cella, e un secondo motore solo se non basta. È un'eccezione per il trattore: per le altre macchine i motori alieni [restano a Baldrik](tecnologia.md). L'aspetto lo sta scegliendo.
 - **Alluminio-litio già in casa**: nel Brak III vanno le barre, il pezzo col gancio di Iris, i supporti da fucile di Varrik, i sabot fuori misura e l'elmo di Nymeris, che si smonta solo dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
 
+## La centrale si chiama Prometheus
+
+**Davide, 31 dicembre 2026, 23:02 di Dublino**: «La centrale si chiama Prometheus.»
+
+- È la centrale aliena sul Brak II. Al Morning del 1 gennaio Baldrik lo annuncia a tutti. Dopo, negli ordini 📝 "Prometheus, your alien power plant on the Brak II": il nome da solo solo quando il narratore lo usa.
+
 ## Sbarre nuove della centrale, rame e poi rete YBCO
 
 **Davide, 31 dicembre 2026, 16:19 di Dublino**, sul consiglio di Baldrik: «Guarda, se lui ha consigliato la rete YBCO, che ci convenga farla». Supera la scelta delle 14:47 («Prima solo rame, YBCO se non basta»).

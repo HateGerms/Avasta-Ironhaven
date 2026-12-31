@@ -167,8 +167,8 @@
     },
     {
      "turno": "2027-01-01_06",
-     "breve": "Leads the trial of the thermal pump aboard the plant, source off",
-     "testo": "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud, in your own words, how the loop answers and what the plant is ready for."
+     "breve": "Leads the trial of the thermal pump aboard the plant, source off, and gives it its name, Prometheus",
+     "testo": "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud how the loop answers and that from today your alien power plant bears the name Prometheus."
     }
    ]
   },
@@ -736,7 +736,7 @@
    "finora": "First turn the two are together, at the latest the"
   },
   {
-   "titolo": "Alien power plant",
+   "titolo": "Prometheus, the alien power plant",
    "chi": "Baldrik's team, his workshop on the upper forge terrace; load basin on the promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2027-01-01_06",
@@ -811,7 +811,7 @@
   {
    "titolo": "Brak II primary source",
    "tipo": "attivo",
-   "obiettivo": "First controlled start of the alien source, with working cooling and a proven stop: **reached at the Midnight of Dec 28**. Now a **self-sufficient** source, one that runs its own pump without the VOLT, and whose **power is known**. **Final goal: the plant running at its maximum power**, enough for a whole ship and a whole city. Opening the source still needs Davide's yes, for safety.",
+   "obiettivo": "**Prometheus** is the name of the alien power plant. First controlled start of the alien source, with working cooling and a proven stop: **reached at the Midnight of Dec 28**. Now a **self-sufficient** source, one that runs its own pump without the VOLT, and whose **power is known**. **Final goal: the plant running at its maximum power**, enough for a whole ship and a whole city. Opening the source still needs Davide's yes, for safety.",
    "nota": "",
    "pezzi": [
     {

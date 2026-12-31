@@ -21,7 +21,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Drogath | Gets rammer and goggles, clears the mouth of the deep tubes, then sleeps | Begins the smooth road for the new hauling system |
 | Nymeris | Hears Kacia's count of the stores, then sleeps | Saws six new graphite plates beside Iris; Aron goes on to four more machines |
 | Gromm | Guards Vera at the visit, gets the tools for the road, then sleeps | Measures the whole road to the ore vein and brings home a load |
-| Baldrik | Reads out the plant's numbers and the volts of the switchboard, then sleeps | Leads the trial of the thermal pump aboard the plant, source off |
+| Baldrik | Reads out the plant's numbers and the volts of the switchboard, then sleeps | Leads the trial of the thermal pump aboard the plant, source off, and gives it its name, Prometheus |
 | Durin | Makes a measuring rod for Gromm, gives Varrik Calla's clothes, then sleeps | Wakes the thermal pump aboard the plant with one Boiling Stone, source off |
 
 ## Com'è andato l'ultimo turno
@@ -58,7 +58,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Bast cloth** · entro il Pre-dawn del 1 gennaio · Kacia tells the cloth in her stock report
 - **Arzazi at the soda cells** · entro il Pre-dawn del 1 gennaio · Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift
 - **Calla's clothes for Varrik** · entro il Pre-dawn del 1 gennaio · Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik takes off his basic clothing, by that name, and…
-- **Alien power plant** · entro il Morning del 1 gennaio · Durin, Aeryth and Baldrik try the pump
+- **Prometheus, the alien power plant** · entro il Morning del 1 gennaio · Durin, Aeryth and Baldrik try the pump
 - **Hauling system Mark I** · entro il Morning del 1 gennaio · Rammers, goggles, rod and chalk
 - **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro, if free, begin the closed crucible
 - **Home safety** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, because the Noon goes to the fourth measurement
