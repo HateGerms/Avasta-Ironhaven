@@ -91,7 +91,7 @@ Aggiungere qui solo decisioni prive di un altro documento operativo adatto. Per 
 
 ## Il Morning scritto alla Midnight
 
-**26 dicembre 2026 · Davide, Dublino, 09:12-09:13.** «Al pre dawn generalmente si dorme, quindi il Morning può essere un qualcosa di completo. Tanto ci siete voi al timone. Se qualcosa necessita essere cambiato, lo fate alle 2.35.» «È un piccolo rischio.» Superata la regola della riserva che reggeva comunque andasse il Pre-dawn: alla Midnight la seconda casella prende un lavoro completo, anche delicato; restano fuori solo uscite, attacchi, apertura della fonte e ciò che chiede il sì di Davide. Alle 02:35 si cambia solo per chi ha avuto un imprevisto al Pre-dawn. Rischio accettato da Davide: se il giro delle 02:35 salta, il Morning parte com'è scritto.
+**26 dicembre 2026 · Davide, Dublino, 09:12-09:13.** «Al pre dawn generalmente si dorme, quindi il Morning può essere un qualcosa di completo. Tanto ci siete voi al timone. Se qualcosa necessita essere cambiato, lo fate alle 2.35.» «È un piccolo rischio.» Superata la regola della riserva che reggeva comunque andasse il Pre-dawn: alla Midnight la seconda casella prende un lavoro completo, anche delicato; restano fuori solo uscite, attacchi, apertura della fonte e ciò che chiede il sì di Davide. Alle 02:35 si cambia solo per chi ha avuto un imprevisto al Pre-dawn, o dove i numeri di Kacia cambiano qualcosa. Rischio accettato da Davide: se il giro delle 02:35 salta, il Morning parte com'è scritto.
 
 ## [Correzioni delle regole del 26 dicembre](../storico/decisioni-archiviate.md#correzioni-delle-regole-del-26-dicembre)
 
