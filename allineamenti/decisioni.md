@@ -724,3 +724,10 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - In [archivio](../storico/riordino-2026-12-31/README.md) lo stato vivo, i registri, la scala, le attese e il programma di controllo del 23 dicembre, il diario dei passi, gli obiettivi fermi al 26 e sei ordini già usati. Niente è cancellato.
 - Ciò che valeva ancora è passato nella [scala tecnologica](tecnologia.md#direzione) e nelle [missioni](../specialistica/missioni.md#esplorazione-e-reclutamento).
 - I mestieri degli abitanti erano scritti in quattro pagine e non dicevano più la stessa cosa: adesso stanno solo nei [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).
+
+## Avviso d'emergenza
+
+**Davide, 31 dicembre 2026, 02:31 di Dublino.** Alla proposta di Claude di un avviso solo per i fatti gravi (attacco, ferito grave, incendio, terremoto), a qualsiasi ora, e di un widget per il telefono: «Allora file.1 e 2», dettato, che Claude legge come «fai 1 e 2».
+
+- La difesa o la cura parte subito, senza aspettare Davide; l'avviso serve a farglielo sapere e a chiedergli il resto. La riga è nel [giro](../operativa/giro.md#fasi-particolari).
+- Il messaggio del giro comincia con «EMERGENZA:»; la notifica sul telefono la manda la chat principale del progetto.
