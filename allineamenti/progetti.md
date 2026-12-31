@@ -10,7 +10,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](../storico/riordino-2026-12-31
 
 Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Un progetto finito porta «Project finished», uno fermo la riga che comincia con `>`.
 
-**Ultimo aggiornamento** · Pre-dawn del 31 dicembre (`2026-12-31_02`), con gli ordini del Morning del 31 corretti e riletti dal server.
+**Ultimo aggiornamento** · Morning del 31 dicembre (`2026-12-31_06`), con gli ordini del Noon del 31 riletti dal server.
 
 **In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails · Home safety, earthquake and fire
 
@@ -59,8 +59,8 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Pump driven by the source | Baldrik, Varrik and Aeryth | Starting cell, regulator relay, volts read, what Baldrik says in the Morning | 🔄 Evening of Dec 29 ✅: with the cores fitted the pump runs through the complete power plant, no leaks. Still missing: the proof that the source keeps the cell charged, at the next start |
 | Needle voltmeter | Aeryth; proposal | Nickel-chromium wire in series, 12 volt batteries for the scale | ✅ Afternoon of Dec 29: scale widened to 600 volts, on Aeryth's sheet |
 | Fan and big tank | Aeryth | Eleventh motor, sheet metal, fresh water | ✅ Midnight of Dec 29: tank riveted, soldered, filled and connected; the water runs cool through the radiator and every joint stays dry |
-| Measured power | Aeryth, with Julia at the load | [Gauge for heavy currents](#9-instruments-and-welding), real loads | 🔄 Afternoon of Dec 30 ✅: **about 1 megawatt**, 400 volts and 2,600 amperes, steady on every strip: two Great Dynamos, and it is a minimum, because the load ended before the plant did. Evening of Dec 30 ✅: gauge up to 60,000 amperes, graphite plates and thick bars of the new load. Midnight of Dec 30 ✅: gauge mounted, load frame built next to the basin, Pre-dawn of Dec 31: the Ray Gun made the basin deep but cracked the rock, and the water leaks away. **Morning of Dec 31**: Julia gets a watertight tank for the load. **Noon of Dec 31**: second measurement, Vera studies the alien panel |
-| Cooling for more than one megawatt | Baldrik, Varrik, Iris, Aeryth and Durin | Copper pipes, one Frozen Ember, water carried aboard the cart | 🔄 Midnight of Dec 30 ✅: the whole water loop is [aboard the cart](decisioni.md#la-centrale-si-porta-in-giro-tutta-lacqua-a-bordo), pipes on every busbar and cable, knife switch cooled by water; one single Ember in the tank cooled every busbar evenly, source off. The thermal pump, from Baldrik's verdict in the [artifact study](studio-artefatti-centrale.md), is half built. **Morning of Dec 31**: Durin closes its ring and tests it with plugs, Iris makes the valves. **Noon of Dec 31**: the cooling is tried under load and the valves go on; the pump is tried at the Afternoon with one Boiling Stone and one Frozen Ember. Larger radiator and fan only if this is not enough |
+| Measured power | Aeryth, with Julia at the load | [Gauge for heavy currents](#9-instruments-and-welding), real loads | 🔄 Afternoon of Dec 30 ✅: **about 1 megawatt**, 400 volts and 2,600 amperes, steady on every strip: two Great Dynamos, and it is a minimum, because the load ended before the plant did. Evening of Dec 30 ✅: gauge up to 60,000 amperes, graphite plates and thick bars of the new load. Midnight of Dec 30 ✅: gauge mounted, load frame built next to the basin, Pre-dawn of Dec 31: the Ray Gun made the basin deep but cracked the rock, and the water leaks away. Morning of Dec 31 ✅: Julia and Fabbro built a watertight steel tank for the load, long enough for the bars. **Noon of Dec 31**: second measurement, Vera studies the alien panel |
+| Cooling for more than one megawatt | Baldrik, Varrik, Iris, Aeryth and Durin | Copper pipes, one Frozen Ember, water carried aboard the cart | 🔄 Midnight of Dec 30 ✅: the whole water loop is [aboard the cart](decisioni.md#la-centrale-si-porta-in-giro-tutta-lacqua-a-bordo), pipes on every busbar and cable, knife switch cooled by water; one single Ember in the tank cooled every busbar evenly, source off. The thermal pump, from Baldrik's verdict in the [artifact study](studio-artefatti-centrale.md), is half built. Morning of Dec 31 ✅: Durin closed its ring, dry under pressure, and Iris made the three valves. **Noon of Dec 31**: the cooling is tried under load and the valves go on; the pump is tried at the Afternoon with one Boiling Stone and one Frozen Ember. Larger radiator and fan only if this is not enough |
 | Alien parts on the source | Varrik | Valve assembly, niobium conduits, environmental unit housing, niobium-YBCO mesh, routing component ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ Noon of Dec 30: relay assembly and power distribution control unit in place of the tin fuses, micro-YBCO mesh along the output busbars, alien sensor panel as gauge, lit with numbers. Chilled by the Frozen Embers the plant ran clean, with no leaks |
 | Logic and regulation cores | Baldrik | The names of the parts, told by Baldrik; the VOLT taken apart ([Davide, Dec 29](decisioni.md#la-centrale-più-potente-mai-vista)) | ✅ **Evening of Dec 29**: VOLT taken apart; stabilizer control unit in the stabilizer gimbal housing, rectangular control-unit module in the control unit housing, every contact flush. The pump runs through the two housings |
 | Use of the source | To decide with Davide | What Baldrik says is missing | ⬜ It must be big enough for **the whole ship we will build and a whole city** (Davide, Dec 30, 09:41). It gives 400 volts, so the current can travel far on normal cables. What it feeds first, Davide decides ([Dec 29, 08:50](decisioni.md#prima-si-prova-la-fonte-poi-si-decide-a-che-serve)). The source stays shut: opening it only with his yes |
@@ -114,8 +114,8 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Caustic soda cell | Arzazi, taught by Vera | Porous jar, carbon rods, rock salt | 🔄 Midnight of Dec 30 ✅: Vera ran both cells, the stock is growing again. **Morning of Dec 31**: Vera teaches Arzazi both cells, then he runs them alone. **Noon of Dec 31**: Julia uses part of the soda as salt water for the test load |
-| Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the charges Nymeris, with another of ours in Drogath's place: no troll at the hot soda (Davide, Dec 31) | Ground bauxite, strong soda, work suits | 🔄 Midnight of Dec 30 ✅: third charge filtered and washed, drying on trays. **Morning of Dec 31**: Nymeris fires it white in the electric ceramic kiln |
+| Caustic soda cell | Arzazi, taught by Vera | Porous jar, carbon rods, rock salt | 🔄 Midnight of Dec 30 ✅: Vera ran both cells, the stock is growing again. Morning of Dec 31 ✅: Vera taught Arzazi, who filled a jar by himself. From the Noon of Dec 31 he runs both cells alone. **Noon of Dec 31**: Julia uses part of the soda as salt water for the test load |
+| Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the charges Nymeris, with another of ours in Drogath's place: no troll at the hot soda (Davide, Dec 31) | Ground bauxite, strong soda, work suits | ✅ Morning of Dec 31: third charge filtered, washed and fired white by Nymeris, now in the steel tub |
 | Pressure gauge of the vessel | Iris | Lathe | ✅ Midnight of Dec 28: brass and steel body with piston, spring, needle and dial, screwed into the lid. The mark against the lever valve is not told: it is read at the first charge |
 | Aprons and gloves for the hot soda | Nyx | 4 finished hides | ✅ Midnight of Dec 28: the suits are made, long apron with straps and elbow-length gauntlets, greased with tallow. Pre-dawn of Dec 29 ✅: hung next to the pressure vessel |
 | Firebricks | Lollino; Gromm and Aron at the Great Magma Furnace | Kaolin, bauxite | ✅ Midnight of Dec 29: both firings successful, there are enough for the cell. The Great Magma Furnace stops and Aron goes back to the machines |
@@ -124,8 +124,8 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Closed lead vessel, for the cryolite | Durin at the laboratory | Lead, fluorite, acid | ✅ Afternoon of Dec 30: second cryolite made by Durin, drying on sheet lead |
 | Filter and tubs for the alumina | Nymeris | Bast cloth, tubs | ✅ Midnight of Dec 28: cooling tub closed and caulked, second double-cloth filter above the washing tub, sheet metal drying trays; filter and settling tub since the Evening. The alumina is roasted in the jar kiln, in jars with lids: nothing to build |
 | Big aluminum cell | Iris the carbon; Durin with Fabbro the shell; Nymeris the copper | Fired bricks, graphite, cryolite, copper busbars, current to measure | 🔄 Afternoon of Dec 30 ✅: loaded with the first cryolite and alumina, anodes just above it, current path proved with a lamp. It stays loaded and switched off until the alien plant reaches its maximum power ([Davide, Dec 30, 14:43](decisioni.md#la-cella-dellalluminio-aspetta)) |
-| Tools for the aluminum cell | Fabbro | Steel | 🔄 Midnight of Dec 29: ladle, crust breaker and molds for the ingots started, result not told. **Morning of Dec 31**: Fabbro finishes them |
-| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Pre-dawn of Dec 31 ✅: Nyx turned the grey crust into dry white lithium salt. Next it becomes chloride for the cell |
+| Tools for the aluminum cell | Fabbro | Steel | ✅ Morning of Dec 31: ladle, crust breaker and all the molds are done and sit by the cell, says Fabbro |
+| Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | 🔄 Morning of Dec 31 ✅: the white lithium salt is dry and clean. **Noon of Dec 31**: Nyx turns it into chloride for the cell |
 | Small lithium cell | Iris | Graphite, iron | ✅ Noon of Dec 29: finished by Iris, graphite jar and anode, steel cathode and bell in the frame. It waits for the lithium salt |
 
 ## 8. Crates and second cart
@@ -145,7 +145,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 |---|---|---|---|
 | Needle gauge for heavy currents | Julia the ring, Aeryth the scale | Soft iron sheets, magnetized needles, mica, spring steel; Varrik's insulated wire only for marking the scale | ✅ Morning of Dec 30: the [ring ammeter](misuratore-centrale.md) is marked up to about 3,000 amperes, five times the old gauge. Beyond that its iron core saturates; a stronger one needs a thicker core |
 | Thermocouple for kilns and cell | Iris; proposal, the manager chooses | Nickel-chromium wire, iron wire, small ceramic tube, galvanometer | ✅ Morning of Dec 30: the needle goes up and down with the heat of the kiln. The marks are relative, not degrees |
-| Arc welding | Baldrik | Current and rheostats of the electric forges, graphite electrodes, insulated clamp, steel rod, dark mask | 🔄 **Morning of Dec 31**: first weld, two joined sheets, then a small box that must hold water |
+| Arc welding | Baldrik | Current and rheostats of the electric forges, graphite electrodes, insulated clamp, steel rod, dark mask | ✅ Morning of Dec 31: the first welding station works; two sheets joined and a welded box that holds water |
 
 ## 10. Home safety, earthquake and fire
 
@@ -153,9 +153,9 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Dangerous jars made safe | Varrik | Low stone shelves with a raised edge, cord, a catch basin under each shelf | 🔄 **Morning of Dec 31**: two low stone shelves with a raised edge, acids at one end of the laboratory and soda at the other, each over its own basin |
-| A first aid kit in every pack | Aeryth | Clean bandages, splints, antiseptic, pouches | 🔄 **Morning of Dec 31**: Aeryth makes them and hands them out. Nymeris, Iris and Durin have one, Nyx carries antiseptic. Missing for Vera, Julia, Varrik, Aeryth, Drogath, Gromm and Baldrik |
-| Fire buckets | Gromm with the Brak | Dry volcanic ash from the ash slope just outside the gate, clay lined bins | 🔄 **Morning of Dec 31**: one load of ash, then a full bin in the laboratory, on the terrace and in the kitchen |
+| Dangerous jars made safe | Varrik | Low stone shelves with a raised edge, cord, a catch basin under each shelf | ✅ Morning of Dec 31: two stone shelves with a lip, a basin under each and iron bars in front, acids on one and soda on the other |
+| A first aid kit in every pack | Aeryth | Clean bandages, splints, antiseptic, pouches | ✅ Morning of Dec 31: on everybody's sheet; Nyx carries antiseptic |
+| Fire buckets | Gromm with the Brak | Dry volcanic ash from the ash slope just outside the gate, clay lined bins | ✅ Morning of Dec 31: a full bin of ash in the laboratory, on the terrace and in the Zone D kitchen |
 | One drill with everyone | Everyone | The three pieces above | ⬜ Last: where to go, who shuts what, where buckets and kits are |
 
 ## 11. Electric heaters
@@ -164,8 +164,8 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Nickel-chromium wire | Iris at the wire-drawing bench | Nickel, chromium iron, the big arc furnace; none is in stock | ⬜ First step, after the measurement of the Noon of Dec 31 |
-| Heaters | Durin with Fabbro; he made the one of the pressure vessel | Basalt, mica, steel cages, switch and fuse, like the heater of the strong room | ⬜ After the wire |
+| Nickel-chromium wire | Iris at the wire-drawing bench | Nickel, chromium iron, the big arc furnace; none is in stock | 🔄 **Noon of Dec 31**: Nymeris smelts the alloy from the nickel ore and chromite of the terrace. Then Iris draws the wire |
+| Heaters | Durin with Fabbro; he made the one of the pressure vessel | Basalt, mica, steel cages, switch and fuse, like the heater of the strong room | 🔄 **Noon of Dec 31**: Iris cuts the basalt and mica cores, Fabbro makes the steel cages. Then Durin puts them together with the wire |
 | Mounting and wiring | Varrik | Copper wire, a branch of the big power plant on the eastern slope | ⬜ Zone D first, then the bedrooms |
 
 ## In coda

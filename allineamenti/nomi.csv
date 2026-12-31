@@ -35,3 +35,4 @@ automa,Other,automaton
 filatoio,Other,motorized spinning wheel|spinning wheel
 celle_soda,Other,brine cells?\b|diaphragm (?:brine )?cells?\b
 centralino,Other,rotary selector switchboard|selector switchboard
+saldatura,Furnaces & Foundry,carbon-arc welding|arc welding station|welding station
