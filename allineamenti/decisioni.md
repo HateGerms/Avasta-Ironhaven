@@ -789,3 +789,9 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 - **Il rapporto è al Pre-dawn** (Davide, 03:45): «Sono d'accordo di avere queste 3 persone che tengono l'inventario [...] E si può fare al Pre-dawn comunque». Dal Pre-dawn del 1 gennaio Nymeris sente Kacia, uno dei nostri liberi Lollino e un altro Arzazi: le scorte del loro posto che servono ai lavori del giorno, prima quelle incerte, e che cosa sta finendo. Poi li mandano a dormire. Per quei due è la cosa breve prima del sonno.
 - Valgono le regole su [che cosa si conta](#che-cosa-si-conta-i-materiali-pronti) e [contare meno](#contare-meno-e-sapere-di-più).
 - **Durante le produzioni il totale non si dice più** (Davide, 03:46-03:47): «ha senso dichiarare tutti i numeri durante le produzioni?»; alla proposta di Claude, «Ok, vai». Il numero a voce resta in due casi: decide un turno prima della notte, oppure è una misura e non una scorta. Vale dal Noon del 31 dicembre; gli ordini del Morning restano come sono.
+
+## Il riassunto del turno in una notifica
+
+**Davide, 31 dicembre 2026, 03:58 di Dublino**: «a me manca il ricevere una bella notifica con un riassunto di quello che è successo nel turno. Un riassunto dove si capisce se ci sono state delle cose positive o molto positive, se abbiamo fatto un passo grande, se ci sono stati dei fallimenti importanti».
+
+- Dal giro delle 06:35 del 31 dicembre, a ogni turno. Come si scrive sta nel [giro](../operativa/giro.md), passo 9. L'[avviso d'emergenza](#avviso-demergenza) resta com'è e viene prima.
