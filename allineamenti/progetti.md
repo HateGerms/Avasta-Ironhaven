@@ -136,7 +136,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
 | Crates all alike, with the contents written on them | Fabbro | Steel sheet, from the native iron | ✅ Midnight of Dec 29: the first group is in Kacia's stores. The contents are written when they get filled |
-| Second cart, made to fit the crates | Fabbro, then a dwarf to choose | Steel for frame, flanged wheels, axles and pins | ✅ Afternoon of Dec 30: finished by Fabbro, it rolls square and has a tow lug. Not used behind the Brak until Davide chooses a better way to haul ([Dec 31](decisioni.md#raccolta-e-produzione-prima-il-rame)) |
+| Second cart, made to fit the crates | Fabbro, then a dwarf to choose | Steel for frame, flanged wheels, axles and pins | ✅ Afternoon of Dec 30: finished by Fabbro, it rolls square and has a tow lug. It stays still: proposed as the frame of the tractor ([Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) |
 
 ## 9. Instruments and welding
 

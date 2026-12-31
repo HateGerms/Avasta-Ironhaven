@@ -833,9 +833,17 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 **Davide, 31 dicembre 2026, 18:43 di Dublino**, al piano del thread dei materiali su raccolta e lavorazione («Ti va bene quest'ordine, col rame per primo?»): «Si. Nin sino molto convinto del sistema dei due carretti. Credo che divremmo inventarci qualcosa.di migliore.prima. Comunque, bello. Buon piano.»
 
-- **Niente secondo carro dietro al Brak**: il trasporto resta col Brak da solo finché Davide non sceglie un sistema migliore. La proposta la prepara il thread dei materiali.
+- **Niente secondo carro dietro al Brak**: il trasporto resta col Brak da solo finché il Brak III non viaggia ([sotto](#strada-spianata-brak-iii-e-trattore)).
 - **Subito**: carichi su con l'argano a motore; rame solo nel big arc furnace; una sola fusione di prova con la grafite macinata al posto del carbone; soda col sale grosso, bollita sulla piastra elettrica.
 - **Dopo il primo lotto di alluminio-litio, in quest'ordine**: una vasca per lavare il minerale di rame, lastre d'acciaio al laminatoio, uno scavo di nichel e cromite, un bagno di soda leggera per la tela, poi telaio e concia.
+
+## Strada spianata, Brak III e trattore
+
+**Davide, 31 dicembre 2026, 19:42 di Dublino**, sul trasporto del minerale: «Entrambi. Spianiamo la strada, facciamo un BRAK III molto più grande. E facciamo in trattore.»
+
+- **Morning del 1 gennaio**: Gromm misura la strada della vena mentre porta un carico (punto più stretto, curva più secca, gradini), Drogath comincia a spianarla con un Ray Gun e il piccone.
+- **Prima le misure, poi il Brak III**: la strada decide quanto può essere grande, quindi nessun ordine per telaio o trattore prima dei numeri di Gromm.
+- Fino ad allora il Brak di oggi viaggia com'è, e il secondo carro resta fermo: è il telaio proposto per il trattore. Il progetto lo tiene il thread della tecnologia.
 
 ## Sbarre nuove della centrale, rame e poi rete YBCO
 
