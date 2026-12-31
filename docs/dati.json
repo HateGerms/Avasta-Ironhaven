@@ -767,7 +767,7 @@
    "turno": "2027-01-01_02",
    "prossimo": false,
    "corto": "Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift",
-   "ora": "Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift; how many jars is not told. At the 02:35 round, in his stock report: how many; if none came out, the job goes back to one of ours",
+   "ora": "Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift; how many jars is not told. At the 02:35 round, in his stock report: how many, and how much sulfur, rock salt and potash, never counted; if none came out, the job goes back to one of ours",
    "finora": ""
   },
   {
@@ -1084,6 +1084,13 @@
      "turno": "2026-12-31_18",
      "corto": "Nyx melts the two salts in it and collects the first lithium",
      "testo": "Noon of Dec 29 ✓: finished by Iris, graphite jar and anode, steel cathode and bell in the frame. **Evening of Dec 31**: Nyx melts the two salts in it and collects the first lithium"
+    },
+    {
+     "nome": "Closed crucible for the alloy",
+     "segno": "manca",
+     "turno": "2027-01-01_10",
+     "corto": "From the Noon of Jan 1, when Iris and Fabbro are free",
+     "testo": "Lithium burns in the open air, so the two metals melt together under a lid. From the Noon of Jan 1, when Iris and Fabbro are free"
     }
    ]
   },

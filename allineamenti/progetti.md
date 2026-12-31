@@ -127,6 +127,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Tools for the aluminum cell | Fabbro | Steel | ✅ Morning of Dec 31: ladle, crust breaker and all the molds are done and sit by the cell, says Fabbro |
 | Lithium ore | Drogath and Gromm the ore; Julia the roasting | Pegmatite in the secondary tubes, two kilometers down, inside home | ✅ Afternoon of Dec 31: lithium chloride and potassium salt, one jar each, dry and sealed, ready for the small cell |
 | Small lithium cell | Iris | Graphite, iron | 🔄 Noon of Dec 29 ✅: finished by Iris, graphite jar and anode, steel cathode and bell in the frame. **Evening of Dec 31**: Nyx melts the two salts in it and collects the first lithium |
+| Closed crucible for the alloy | Iris at the lathe, Fabbro the cradle and the mold | Graphite, steel | ⬜ Lithium burns in the open air, so the two metals melt together under a lid. From the Noon of Jan 1, when Iris and Fabbro are free |
 
 ## 8. Crates and second cart
 
