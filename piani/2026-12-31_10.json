@@ -1,0 +1,232 @@
+{
+ "turno": "2026-12-31_10",
+ "destinazioni": [
+  "2026-12-31_14"
+ ],
+ "testi": {
+  "Vera": [
+   "Walk up to Baldrik's workbench on the upper forge terrace, where his alien power plant sits on the Brak II, shut and off. With the Lexicon, your complete grammar and dictionary of the alien tongue, and your Thirty Six Sided Cube, which holds the aliens' knowledge, tell Baldrik aloud in plain words every alien sign and number you read on his monitor panel in the great load test and what each one means. Then write each new sign into your Lexicon and put the Cube back in your pack."
+  ],
+  "Nyx": [
+   "In the chemistry laboratory tell Arzazi to run both brine cells all shift in his lye protective set, mask and goggles on, his first job. Then, your respirator mask on, make fresh sharp acid as before in Durin's closed lead vessel on the electric hot plate, from rock salt and one jar of strong sulfuric acid, its fumes led into cold clean water. Stir wood pearlash into it until the fizzing stops, dry it to white potassium salt and seal it in a dry lidded jar beside your lithium chloride."
+  ],
+  "Iris": [
+   "At the electric arc forges on the upper forge terrace, behind Durin's shield, lower with tongs one single Frozen Ember, that freezes the very air around it, into the copper pocket of his thermal pump as he cages his one artifact. Tell him all your elven eyes and ears catch and put the Frozen Ember back in your pack. Then wind nickel chromium wire from the wire drawing bench round your four heater cores and slide each into one of Fabbro's steel cages."
+  ],
+  "Julia": [
+   "On the Central Promenade make your steel frame ready for twelve graphite plates instead of six, with steel cut and drilled at your workbench in Zone D. Bolt on six new hangers between the old ones, each with a thick copper strap to its long copper bar, red and black in turn, so that every plate will hang clear of its neighbors and of the tank walls. Turn the hand wheel up and down until all of it slides smoothly, then tell Varrik aloud the frame is ready."
+  ],
+  "Varrik": [
+   "On the Central Promenade bring to Julia's two long copper bars the same cold water that keeps the bus bars of Baldrik's alien power plant cool. Bend copper pipe to run along the whole length of each bar, solder it down tight from end to end and join both to the cold water hoses of her old test troughs. Pump water through until every joint stays dry and the bars feel cold in your hand from one end to the other, then tell Julia aloud that her bars are ready for the next great load."
+  ],
+  "Aeryth": [
+   "In Zone D tell Kacia Binva to weave on at the loom and Lollino to shape and fire ceramic switch bases and fuse holders for electric heaters, their first jobs. Then with Varrik's insulated copper wire lay a strong new branch line from the main electrical switchboard to the residential hall in Zone D, neat along the walls, with a tin fuse at the switchboard and four ends ready for four electric heaters, and test it with an electric lamp until it burns bright at every end."
+  ],
+  "Drogath": [
+   "Walk with Gromm through the secondary tubes to the old ore workings. With your massive high carbon steel troll pick and your great troll strength dig all shift at the copper vein Durin marked, rich in malachite, staying clear of the weak roof Durin marked, and load Gromm's hovering cart full each time he brings it. At the end of the shift walk home beside Gromm to the loading bay in Zone D."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace thank Aron, tell him to service all the other machines of the terrace and come back to tell you which he did, and tell Fabbro to finish his steel cages for electric heaters, their first jobs. Then with your elven precision saw from the graphite heaped by the big arc furnace six broad flat plates, twins of the six on Julia's steel frame, drill each for its hanger, smooth every face and stack them on soft cloth by the skid way."
+  ],
+  "Gromm": [
+   "With the Brak, your hovering cart, go with Drogath through the secondary tubes to the old ore workings. Bring every full load of rich green copper ore he digs home to the loading bay in Zone D, as many loads as you can. With the last one bring Drogath home too, then with the capstan winch haul the ore up the inclined skid way and heap it dry beside the big arc furnace on the upper forge terrace."
+  ],
+  "Baldrik": [
+   "At your workbench on the upper forge terrace hear Vera tell what the alien signs on your monitor panel mean. Then with your structural intuition go over your alien power plant, its source left shut and off, core, cells, bus bars and water loop, and tell Vera aloud in your own words how it bore 4400 amperes and what you would build next so that it gives all it has. Then at your arc welding station weld four sturdy steel stands for electric heaters."
+  ],
+  "Durin": [
+   "At the electric arc forges on the upper forge terrace, your shield Ironcrown's Aegis before you and Iris, wake your thermal pump for the alien power plant. Set with long tongs one single Boiling Stone, that bursts water into steam, into its steel cage as Iris lowers one Frozen Ember into its copper pocket, and watch how the water runs round the ring and how the safety valve answers. Tell Iris aloud all the two do together, then put the Boiling Stone, wrapped dry, back in your pack."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Tells Baldrik what every alien sign on the plant's panel means, and writes the new ones in the Lexicon"
+  ],
+  "Nyx": [
+   "Makes white potassium salt, which goes with the lithium chloride in the small lithium cell"
+  ],
+  "Iris": [
+   "Tries the thermal pump with Durin, then winds the wire on the four heater cores"
+  ],
+  "Julia": [
+   "Makes the load frame ready for twelve plates instead of six"
+  ],
+  "Varrik": [
+   "Brings cold water to the two long copper bars, the only ones that got hot"
+  ],
+  "Aeryth": [
+   "Lays the electric line for four heaters in the residential hall of Zone D"
+  ],
+  "Drogath": [
+   "Digs copper ore at the old workings"
+  ],
+  "Nymeris": [
+   "Cuts six more graphite plates for the load; Aron goes on with the other machines of the terrace"
+  ],
+  "Gromm": [
+   "Hauls the copper ore home and up to the big arc furnace"
+  ],
+  "Baldrik": [
+   "Goes over the plant after the great load, says what to build next, then welds the stands for the heaters"
+  ],
+  "Durin": [
+   "First run of the thermal pump, with one Boiling Stone and one Frozen Ember"
+  ],
+  "Kacia": [
+   "Weaves on at the loom"
+  ],
+  "Lollino": [
+   "Shapes and fires switch bases and fuse holders for the heaters"
+  ],
+  "Arzazi": [
+   "Runs both soda cells"
+  ],
+  "Aron": [
+   "Services the other machines of the upper forge terrace"
+  ],
+  "Fabbro": [
+   "Finishes the steel cages of the heaters"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    574308588,
+    483,
+    3910334223
+   ]
+  ],
+  "Nyx": [
+   [
+    1518032696,
+    490,
+    1388910667
+   ]
+  ],
+  "Iris": [
+   [
+    1226095304,
+    454,
+    3433015909
+   ]
+  ],
+  "Julia": [
+   [
+    3047183777,
+    459,
+    934319378
+   ]
+  ],
+  "Varrik": [
+   [
+    2200445713,
+    484,
+    1084117150
+   ]
+  ],
+  "Aeryth": [
+   [
+    815808191,
+    474,
+    2385331412
+   ]
+  ],
+  "Drogath": [
+   [
+    2080987361,
+    393,
+    4227804550
+   ]
+  ],
+  "Nymeris": [
+   [
+    236176572,
+    456,
+    3626429077
+   ]
+  ],
+  "Gromm": [
+   [
+    1289781775,
+    398,
+    1122472134
+   ]
+  ],
+  "Baldrik": [
+   [
+    278863266,
+    451,
+    778376147
+   ]
+  ],
+  "Durin": [
+   [
+    991492168,
+    486,
+    1367275243
+   ]
+  ],
+  "Kacia": [
+   [
+    3176704818,
+    158,
+    3474439701
+   ]
+  ],
+  "Lollino": [
+   [
+    3176704818,
+    158,
+    3474439701
+   ]
+  ],
+  "Arzazi": [
+   [
+    1184392591,
+    136,
+    2786865788
+   ]
+  ],
+  "Aron": [
+   [
+    3773669822,
+    218,
+    1227624203
+   ]
+  ],
+  "Fabbro": [
+   [
+    3773669822,
+    218,
+    1227624203
+   ]
+  ]
+ }
+}
