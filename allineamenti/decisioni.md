@@ -829,12 +829,20 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Ancora aperto**: come dare alla cella dell'alluminio circa 5 volt da una centrale che ne dà quasi 400. La scelta va a Davide.
 - **Terza e quarta cella, con le quattro celle dell'alluminio in fila.** In casa ci sono grafite per le barre, acciaio per i cestelli, vasi col coperchio e corrente. Mancano due vasi porosi, che fa Lollino, e va contato il salgemma.
 
+## Raccolta e produzione, prima il rame
+
+**Davide, 31 dicembre 2026, 18:43 di Dublino**, al piano del thread dei materiali su raccolta e lavorazione («Ti va bene quest'ordine, col rame per primo?»): «Si. Nin sino molto convinto del sistema dei due carretti. Credo che divremmo inventarci qualcosa.di migliore.prima. Comunque, bello. Buon piano.»
+
+- **Niente secondo carro dietro al Brak**: il trasporto resta col Brak da solo finché Davide non sceglie un sistema migliore. La proposta la prepara il thread dei materiali.
+- **Subito**: carichi su con l'argano a motore; rame solo nel big arc furnace; una sola fusione di prova con la grafite macinata al posto del carbone; soda col sale grosso, bollita sulla piastra elettrica.
+- **Dopo il primo lotto di alluminio-litio, in quest'ordine**: una vasca per lavare il minerale di rame, lastre d'acciaio al laminatoio, uno scavo di nichel e cromite, un bagno di soda leggera per la tela, poi telaio e concia.
+
 ## Sbarre nuove della centrale, rame e poi rete YBCO
 
 **Davide, 31 dicembre 2026, 16:19 di Dublino**, sul consiglio di Baldrik: «Guarda, se lui ha consigliato la rete YBCO, che ci convenga farla». Supera la scelta delle 14:47 («Prima solo rame, YBCO se non basta»).
 
 - **Evening del 31**: Durin fa le due sbarre di rame spesso, forate, col tubo dell'acqua saldato. La saldatura viene prima della rete, così non la tocca.
-- **Morning del 1 gennaio**: Baldrik le riveste con la rete del suo rocchetto già aperto, poi Varrik le imbullona alla centrale. La rete di Durin non si usa: ne ha poca e lega le piastrelle del suo scudo.
+- **Midnight del 31**, un turno prima del previsto perché le sbarre sono pronte: Baldrik le riveste con la rete del suo rocchetto già aperto, poi Varrik le imbullona alla centrale. La rete di Durin non si usa: ne ha poca e lega le piastrelle del suo scudo.
 
 ## Termosifoni elettrici
 

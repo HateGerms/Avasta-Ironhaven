@@ -24,14 +24,15 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Dec 31 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
-| Raw copper | 2 loads | Rich green ore next to the big arc furnace, just dug; Nymeris smelts it at the Evening of Dec 31 | Gromm and Drogath, Afternoon of Dec 31 | Thick busbars, brass |
-| Copper ingots | over 4, not counted | Stacked on the terrace, old and new together: 4 from before, the ones from the bar molds and a full turn of smelting by Drogath; plus the thin smooth bars cast by Nymeris at the Noon of Dec 31. Counted at the Pre-dawn of Jan 1 | Nymeris, Noon of Dec 31 | Cell busbars, wire, brass |
+| Raw copper | 0 | Both loads smelted at the big arc furnace; more green ore at the old workings | Nymeris, Evening of Dec 31 | Thick busbars, brass |
+| Copper ingots | 2 loads, not counted | Stacked on the terrace: the clean ingots cast by Nymeris at the Evening of Dec 31 from two loads of green ore, number not told. The 4 from before and the cast bars went into Durin's two bars for the plant. Counted at the Pre-dawn of Jan 1 | Nymeris and Durin, Evening of Dec 31 | Cell busbars, wire, brass |
 | Nickel-chromium wire | not counted | What is left of the batch drawn on Dec 21, at the wire-drawing bench; four heaters wound from it. No nickel ore or chromite left on the terrace | Iris, Afternoon of Dec 31 | Electric heaters |
 | Graphite | under 3 loads | All on the terrace, next to the big arc furnace; twelve broad plates cut from it for the test load | Nymeris, Afternoon of Dec 31 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | 0 | The heap went into the third charge of the pressure vessel, now filtered | Nymeris, Midnight of Dec 30 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |
-| Lithium ore | No crust, no salt left | All the white salt is now 1 jar of dry lithium chloride, and next to it 1 jar of dry potassium salt, both at the laboratory. The rest of the ore at the vein | Nyx, Afternoon of Dec 31 | Lithium cell |
+| Lithium ore | No crust, no salt left | The two jars of dry salt went into the small cell. The rest of the ore at the vein | Nyx, Evening of Dec 31 | Lithium cell |
+| Lithium metal | 1 jar, not weighed | The first made at home: silver drops sealed under tallow in a dry lidded clay jar, on the terrace. More to come at the Midnight of Dec 31 | Nyx, Evening of Dec 31 | Aluminum-lithium alloy |
 | Aluminum-lithium struts | 4 | On the terrace, on the rack next to the rifled barrels | Varrik, Noon of Dec 29 | Sabots, when Davide reopens them |
 
 ### Chemicals
@@ -42,7 +43,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |
-| Strong caustic soda | over 6 jars | On the soda shelf at the laboratory: 6 plus what Arzazi made at the Noon and the Afternoon of Dec 31, not told; one or two go into the test load at the Evening | Nyx, Afternoon of Dec 31 | Alumina from bauxite |
+| Strong caustic soda | over 4 jars | On the soda shelf at the laboratory: 4 plus what Arzazi made at the Noon, the Afternoon and the Evening of Dec 31, not told; two went into the test load at the Evening | Julia, Evening of Dec 31 | Alumina from bauxite |
 | Alumina | under 75 jars | In a lidded steel tub on the terrace: about 45 from before, minus one part in the aluminum cell and one tray in the cryolite, plus the 30 of the third charge | Nymeris to Lollino, Morning of Dec 31 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |

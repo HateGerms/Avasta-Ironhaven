@@ -2,49 +2,50 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2026-12-31_14 · Afternoon del 31 dicembre 2026 · Atlas · 11 riusciti su 11 ([registro](registri/2026-12-31_14.md))
+**Ultimo turno verificato** · 2026-12-31_18 · Evening del 31 dicembre 2026 · Atlas · 10 riusciti su 11, 1 in parte ([registro](registri/2026-12-31_18.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Evening del 31 dicembre alle 18:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-31_14.json)).
+**Prossimi turni** · Midnight del 31 dicembre alle 22:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-31_18.json)).
 
 ## Ordini che girano
 
-| Chi | Evening del 31 dicembre |
+| Chi | Midnight del 31 dicembre |
 |---|---|
-| Vera | Reads core output and loop pressure from the alien panel at every step of the test |
-| Nyx | First run of the small lithium cell: silver lithium from the two salts |
-| Iris | Puts the four electric heaters in the residential hall of Zone D and wakes them |
-| Julia | Lowers twelve graphite plates, half a hand at a time, with more soda in the tank |
-| Varrik | Knife switch and cold water on the long bars, then watches everything under load |
-| Aeryth | Cools the plant with one Frozen Ember, wakes it and reads volts and amperes |
-| Drogath | Hangs the six new plates on the frame, then pours cold water with Gromm |
-| Nymeris | Smelts the new copper ore; Aron goes on to the last machines of the terrace |
-| Gromm | Brings the alien plant down, fills the tank with Drogath, hauls the plant back up |
-| Baldrik | Leads the third and greatest load test of the alien plant |
-| Durin | Forges two thick copper trunks with cold water, so the plant can give more |
+| Vera | Asks Baldrik how the plant could feed the aluminum cell, then makes more lithium in the small cell |
+| Nyx | Makes new sulfuric acid in the lead chamber |
+| Iris | Makes two hand valves, to choose which pump cools the alien plant |
+| Julia | Covers the tank of hot lye with a bolted lid, then starts a new electric motor |
+| Varrik | Bolts Durin's two new copper bars on the alien plant, source off |
+| Aeryth | Reads the volts of the house switchboard, with the forges off and on |
+| Drogath | Digs copper ore at the old workings |
+| Nymeris | New seals for the zinc retort and four more heater cores; Aron goes on to five more machines |
+| Gromm | Hauls the copper ore home with the Brak and up to the big arc furnace |
+| Baldrik | Wraps the new copper bars in alien mesh and fills the water loop again, source off |
+| Durin | Mounts the thermal pump aboard the Brak II and joins it to the plant's water |
 
 ## Com'è andato l'ultimo turno
 
-Afternoon del 31 dicembre: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2026-12-31_14.md).
+Evening del 31 dicembre: 10 riusciti su 11, 1 in parte. Ordini, racconto e numeri nel [registro](registri/2026-12-31_18.md).
+- **Iris** · in parte · They stand on their feet at the four ends of the line, not wired
 
 ## Posizioni e salute
 
-Dalle schede lette dopo l'Afternoon ([lettura](letture/2026-12-31_14.json)).
+Dalle schede lette dopo l'Evening ([lettura](letture/2026-12-31_18.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
-| Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Iris | Ironhaven, Zone D | Volcanic Mouth | Healthy |
 | Julia | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
 | Varrik | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
 | Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Baldrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Durin | Ironhaven, upper forge terrace by the small electric arc forge hearths | Volcanic Mouth | Healthy |
+| Durin | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 
 ## In attesa di Davide
 
@@ -54,8 +55,9 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Alien power plant** · entro l'Evening del 31 dicembre · Third measurement, twelve plates and one more jar of soda, water on the long bars, no limits in the orders and two cells
-- **Aluminum-lithium alloy** · entro l'Evening del 31 dicembre · Nyx makes the first lithium in the small cell
+- **Alien power plant** · entro la Midnight del 31 dicembre · Durin's two bars, clad in mesh, and his thermal pump go aboard, Iris makes two hand valves, Aeryth reads the volts of the house switchboard
+- **Aluminum-lithium alloy** · entro la Midnight del 31 dicembre · Vera makes more lithium and asks Baldrik how the plant could feed the aluminum cell
+- **New seals for the zinc retort** · entro la Midnight del 31 dicembre · Nymeris fits new seals on the retort lid and the cooling trough, as normal upkeep
 - **Hides in the tannin** · entro il Pre-dawn del 1 gennaio · Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin
 - **Bast cloth** · entro il Pre-dawn del 1 gennaio · Kacia tells the cloth in her stock report
 - **Arzazi at the soda cells** · entro il Pre-dawn del 1 gennaio · Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift
@@ -63,7 +65,6 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Home safety** · entro il Noon del 1 gennaio · Noon of Jan 1
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
-- **New seals for the zinc retort** · entro il Pre-dawn del 2 gennaio · Pre-dawn of Jan 2, with the service of the retort
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
 ## Progetti
@@ -88,7 +89,7 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 53 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Afternoon del 31: Raw copper, Nickel-chromium wire, Graphite, Lithium ore, Strong sulfuric acid, Strong caustic soda.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 31: Copper ingots, Lithium ore, Lithium metal, Strong caustic soda, Raw copper.
 - Shortages, Pre-dawn of Dec 31: copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth, sinew and raw combed fiber.
 
 ## Macchine

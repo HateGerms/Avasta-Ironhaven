@@ -23,13 +23,13 @@
    "Unhook your 600 volt voltmeter from the instrument board of Baldrik's alien power plant, shut and off, and carry it to the main switchboard on the upper forge terrace. Read aloud the volts between its main copper bars, first with the electric arc forges off, then with one of them burning, and chalk both numbers on the wall beside it. Then hook the voltmeter back on the instrument board and tell Baldrik both numbers."
   ],
   "Drogath": [
-   "Walk with Gromm down the deep secondary tubes to the vein of pale green nickel ore and dark chromite that Durin marked with chalk. With your massive high carbon steel troll pick and your great troll strength dig all shift at the richest of it, or at the green malachite of the old ore workings if that vein is bare, staying clear of any weak roof, and load Gromm's carts full each time. At the end of the shift walk home beside Gromm to the loading bay in Zone D."
+   "Walk with Gromm to the old ore workings in the deep tubes and with your massive high carbon steel troll pick and your great troll strength break rich green malachite, copper ore, out of the vein all shift, staying clear of any weak roof. Load Gromm's hovering cart full each time he comes, the heaviest lumps first. At the end of the shift walk home beside Gromm to the loading bay in Zone D."
   ],
   "Nymeris": [
    "On the upper forge terrace ask Aron which machines he serviced and send him on to the milling machine, the trip hammer, the ball mill and the two boring machines, and tell Fabbro to finish his four new heater cages, their first jobs. Then press new seals of fine clay and ground graphite for the lid of the zinc retort and set them, and a new lead seal for its cooling trough. Then cut four more basalt heater cores, notched for the wire and wrapped tight in sheets of mica."
   ],
   "Gromm": [
-   "Hook Fabbro's second cart by its tow lug behind the Brak, your hovering cart, and go with Drogath down the deep secondary tubes to the vein of nickel ore and chromite that Durin marked with chalk. Bring home every full load he digs to the loading bay in Zone D, as many loads as you can, and Drogath with the last one. Then with the motorized capstan winch haul the ore up the skid way and heap it dry beside the big arc furnace on the upper forge terrace."
+   "With the Brak, your hovering cart, go with Drogath to the old ore workings in the deep tubes and bring home every full load of green malachite, copper ore, that he digs, as many loads as you can, to the loading bay in Zone D, and Drogath with the last one. Then with the motorized capstan winch haul the ore up the skid way and heap it dry beside the big arc furnace on the upper forge terrace."
   ],
   "Baldrik": [
    "First of all, at your workbench on the upper forge terrace lay long strips from your opened spool of micro YBCO conductive mesh along both of Durin's new copper bars, from end to end, clamp them down hard and tuck sheets of mica over any bare spot. Then, your alien power plant on the Brak II shut and off, drain its water loop, let Varrik bolt the bars on and Durin bring his thermal pump aboard, fill the loop again and run your small electric pump until water comes home from every pipe."
@@ -40,30 +40,118 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [],
-  "Nyx": [],
-  "Iris": [],
-  "Julia": [],
-  "Varrik": [],
-  "Aeryth": [],
-  "Drogath": [],
-  "Nymeris": [],
-  "Gromm": [],
-  "Baldrik": [],
-  "Durin": []
+  "Vera": [
+   1
+  ],
+  "Nyx": [
+   1
+  ],
+  "Iris": [
+   1
+  ],
+  "Julia": [
+   1
+  ],
+  "Varrik": [
+   1
+  ],
+  "Aeryth": [
+   1
+  ],
+  "Drogath": [
+   1
+  ],
+  "Nymeris": [
+   1
+  ],
+  "Gromm": [
+   1
+  ],
+  "Baldrik": [
+   1
+  ],
+  "Durin": [
+   1
+  ]
  },
  "verificati": {
-  "Vera": {},
-  "Nyx": {},
-  "Iris": {},
-  "Julia": {},
-  "Varrik": {},
-  "Aeryth": {},
-  "Drogath": {},
-  "Nymeris": {},
-  "Gromm": {},
-  "Baldrik": {},
-  "Durin": {}
+  "Vera": {
+   "1": [
+    1126872098,
+    474,
+    2753546779
+   ]
+  },
+  "Nyx": {
+   "1": [
+    1221440285,
+    452,
+    3134839278
+   ]
+  },
+  "Iris": {
+   "1": [
+    1078919808,
+    455,
+    2705394279
+   ]
+  },
+  "Julia": {
+   "1": [
+    2814683910,
+    487,
+    3805394137
+   ]
+  },
+  "Varrik": {
+   "1": [
+    1866344055,
+    493,
+    2246117774
+   ]
+  },
+  "Aeryth": {
+   "1": [
+    1061502857,
+    419,
+    68999248
+   ]
+  },
+  "Drogath": {
+   "1": [
+    2108396925,
+    392,
+    195997974
+   ]
+  },
+  "Nymeris": {
+   "1": [
+    791771783,
+    474,
+    3866909250
+   ]
+  },
+  "Gromm": {
+   "1": [
+    1551109268,
+    394,
+    3260127631
+   ]
+  },
+  "Baldrik": {
+   "1": [
+    2997168064,
+    490,
+    708799855
+   ]
+  },
+  "Durin": {
+   "1": [
+    1970287959,
+    485,
+    4205260642
+   ]
+  }
  },
  "in_breve": {
   "Vera": [
@@ -85,13 +173,13 @@
    "Reads the volts of the house switchboard, with the forges off and on"
   ],
   "Drogath": [
-   "Digs nickel ore and chromite in the deep tubes, or copper ore"
+   "Digs copper ore at the old workings"
   ],
   "Nymeris": [
    "New seals for the zinc retort and four more heater cores; Aron goes on to five more machines"
   ],
   "Gromm": [
-   "Hauls the ore home with the Brak and, for the first time, the second cart"
+   "Hauls the copper ore home with the Brak and up to the big arc furnace"
   ],
   "Baldrik": [
    "Wraps the new copper bars in alien mesh and fills the water loop again, source off"
@@ -160,9 +248,9 @@
   ],
   "Drogath": [
    [
-    2022471785,
-    463,
-    4136050244
+    2108396925,
+    392,
+    195997974
    ]
   ],
   "Nymeris": [
@@ -174,9 +262,9 @@
   ],
   "Gromm": [
    [
-    710262561,
-    456,
-    3197292460
+    1551109268,
+    394,
+    3260127631
    ]
   ],
   "Baldrik": [
@@ -228,5 +316,74 @@
     1294632878
    ]
   ]
- }
+ },
+ "in_piu": {},
+ "riletti_al": {
+  "Vera": {
+   "1": "2026-12-31_18"
+  },
+  "Nyx": {
+   "1": "2026-12-31_18"
+  },
+  "Iris": {
+   "1": "2026-12-31_18"
+  },
+  "Julia": {
+   "1": "2026-12-31_18"
+  },
+  "Varrik": {
+   "1": "2026-12-31_18"
+  },
+  "Aeryth": {
+   "1": "2026-12-31_18"
+  },
+  "Drogath": {
+   "1": "2026-12-31_18"
+  },
+  "Nymeris": {
+   "1": "2026-12-31_18"
+  },
+  "Gromm": {
+   "1": "2026-12-31_18"
+  },
+  "Baldrik": {
+   "1": "2026-12-31_18"
+  },
+  "Durin": {
+   "1": "2026-12-31_18"
+  }
+ },
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2026-12-31T18:44+00:00",
+   "chi": [
+    "Drogath"
+   ],
+   "perche": "Davide, 18:43: prima del secondo carro dietro al Brak vuole un'idea migliore; nel piano che ha approvato il rame viene per primo",
+   "prima": {
+    "Drogath": "Walk with Gromm down the deep secondary tubes to the vein of pale green nickel ore and dark chromite that Durin marked with chalk. With your massive high carbon steel troll pick and your great troll strength dig all shift at the richest of it, or at the green malachite of the old ore workings if that vein is bare, staying clear of any weak roof, and load Gromm's carts full each time. At the end of the shift walk home beside Gromm to the loading bay in Zone D."
+   }
+  },
+  {
+   "ora": "2026-12-31T18:44+00:00",
+   "chi": [
+    "Gromm"
+   ],
+   "perche": "Davide, 18:43: prima del secondo carro dietro al Brak vuole un'idea migliore; nel piano che ha approvato il rame viene per primo",
+   "prima": {
+    "Gromm": "Hook Fabbro's second cart by its tow lug behind the Brak, your hovering cart, and go with Drogath down the deep secondary tubes to the vein of nickel ore and chromite that Durin marked with chalk. Bring home every full load he digs to the loading bay in Zone D, as many loads as you can, and Drogath with the last one. Then with the motorized capstan winch haul the ore up the skid way and heap it dry beside the big arc furnace on the upper forge terrace."
+   }
+  },
+  {
+   "ora": "2026-12-31T18:45+00:00",
+   "chi": [
+    "Drogath"
+   ],
+   "perche": "il controllo vuole il Brak con la sua frase: basta il carro di Gromm",
+   "prima": {
+    "Drogath": "Walk with Gromm to the old ore workings in the deep tubes and with your massive high carbon steel troll pick and your great troll strength break rich green malachite, copper ore, out of the vein all shift, staying clear of any weak roof. Load it on the Brak, his hovering cart, full each time he comes, the heaviest lumps first. At the end of the shift walk home beside Gromm to the loading bay in Zone D."
+   }
+  }
+ ]
 }
