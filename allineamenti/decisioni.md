@@ -813,6 +813,6 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 ## Gli abitanti su Atlas Today
 
-**Davide, 31 dicembre 2026, 03:55 di Dublino**, alla proposta di mostrare anche gli abitanti nel turno che arriva: «Sì.»
+**Davide, 31 dicembre 2026, 03:55 di Dublino**, alla proposta di mostrare anche gli abitanti nel turno che arriva: «Sì.» Alle 04:19, vista la foto: «Ok».
 
 - In «Expected», sotto il turno che arriva, una riga ciascuno per Kacia, Lollino, Fabbro, Arzazi e Aron, con ciò che gli si è delegato; chi non ha incarichi lo dice. [Come si scrive](../operativa/pagina.md).
