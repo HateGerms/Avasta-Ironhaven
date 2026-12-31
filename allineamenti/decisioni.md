@@ -696,4 +696,5 @@ Vale per questa lista e basta: per questi oggetti supera il limite «niente pezz
 
 - **Mai su un lavoro che uno solo finisce in un turno.** Gli scaffali per i vasi pericolosi li fa un personaggio solo.
 - Può servire con un lavoro molto complicato. Lettura di Claude: due provano lo stesso pezzo difficile con due metodi diversi, un terzo giudica, si tiene il migliore.
+- **Anche in più di due e con gare diverse per gruppo** (01:53): «i nani potrebbero fare una sfida per una cosa, le elfe per un'altra, eccetera».
 - È un'idea, non una regola: quando capita un lavoro adatto si propone a Davide prima di scriverla negli ordini.
