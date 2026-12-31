@@ -39,6 +39,9 @@ Una per visita, nell'ordine; l'esito può cambiare l'ordine.
 6. **Disegni.** Vera disegna col carboncino la nave, lui e noi, e gli lascia carboncino e corteccia per rispondere.
 7. **Caldo.** Roger aveva freddo: Vera ravviva la stufa e gli porta un indumento caldo.
 8. **Che cosa ti serve.** Glielo chiede nella lingua aliena e aspetta in silenzio; ciò che nomina lo riceve subito.
+9. **Col pensiero.** Al Pre-dawn del 1 gennaio, prima della 4 che torna in coda. Vera gli siede davanti senza dire una parola, lo guarda e gli manda col pensiero, nella lingua aliena, il suo nome e la domanda su che cosa sente. Una ciotola di salgemma accanto.
+
+**Perché** (Davide, 31 dicembre 2026, 23:51-23:53): forse gli alieni ora parlano solo per telepatia, perché un altro Roger sarebbe troppo forte: «Quindi sembra che adesso parlino in via telepatica per evitare che ci diano informazioni». E poi: «Facciamo oggi. E ricordati che Vera parla.la.dua lingua quindi può comunicare telematicamente nel.suo linguaggio». È un'ipotesi: la rete telepatica il narratore la nominava già il 3 dicembre. Nell'ordine la domanda è aperta, senza suggerire la risposta né nominare il legame svanito il 24.
 
 ## Diario
 

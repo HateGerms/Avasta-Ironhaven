@@ -6,7 +6,7 @@
  ],
  "testi": {
   "Vera": [
-   "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed. Set before him two small bowls, one of rock salt and one of saltpeter and, speaking the alien tongue fluently, ask him to choose, by a look or a touch, and wait in silence, telling Gromm aloud all he does. Leave the bowl he chooses beside him, take back your Ray Gun, go to your own sleeping place and sleep until dawn.",
+   "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed, and set a bowl of rock salt beside him. Sit before him without one spoken word, look into his eyes and, by thought alone, in the alien tongue you speak fluently, send him your name and ask what he feels, then wait with open mind for his thought. Tell Gromm aloud what came to you, take back your Ray Gun, go to your own sleeping place and sleep until dawn.",
    "In Zone D tell Kacia Binva to sew thick leather gloves for Drogath's great hands, and Lollino to bring you his fired switch bases and fuse holders and then shape more for four new heaters, their first jobs. Mount one switch and one tin fuse at each of the four electric heaters that stand at the ends of Aeryth's new line, the line switched off, and wire them. Then wake them one by one, well clear of all cloth, until every one glows, and tell Kacia aloud how each one warms the hall."
   ],
   "Nyx": [
@@ -53,8 +53,8 @@
  "note": "",
  "riletti": {
   "Vera": [
-   1,
-   2
+   2,
+   1
   ],
   "Nyx": [
    1,
@@ -99,15 +99,15 @@
  },
  "verificati": {
   "Vera": {
-   "1": [
-    1069242394,
-    446,
-    4274134525
-   ],
    "2": [
     4245202154,
     485,
     25590609
+   ],
+   "1": [
+    2934011283,
+    483,
+    3282586754
    ]
   },
   "Nyx": {
@@ -233,7 +233,7 @@
  },
  "in_breve": {
   "Vera": [
-   "Visits Drone163 with Gromm on guard: two bowls, he chooses one",
+   "Visits Drone163 with Gromm on guard and speaks to him by thought alone, in his tongue",
    "Puts switches and fuses on the four heaters of Zone D and wakes them"
   ],
   "Nyx": [
@@ -300,9 +300,9 @@
  "breve_di": {
   "Vera": [
    [
-    1069242394,
-    446,
-    4274134525
+    2934011283,
+    483,
+    3282586754
    ],
    [
     4245202154,
@@ -486,8 +486,8 @@
  "in_piu": {},
  "riletti_al": {
   "Vera": {
-   "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2026-12-31_22",
+   "1": "2026-12-31_22"
   },
   "Nyx": {
    "1": "2026-12-31_22",
@@ -550,6 +550,16 @@
    "perche": "Davide, 23:48: quando si toglie i basic clothes li distrugge",
    "prima": {
     "Varrik": "Before you sleep, at the electric arc forges on the upper forge terrace forge two heavy rammers for the trolls' road work, each a broad flat iron foot on a long steel shaft, give Drogath one and give Gromm the other to keep in their own packs. Then, away from the forge, take off your basic clothing and put on the green tunic and black pants Durin gives you. Then go to your own sleeping place and sleep until dawn."
+   }
+  },
+  {
+   "ora": "2026-12-31T23:54+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 23:53: oggi Vera parla a Drone163 col pensiero, nella lingua aliena",
+   "prima": {
+    "Vera": "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed. Set before him two small bowls, one of rock salt and one of saltpeter and, speaking the alien tongue fluently, ask him to choose, by a look or a touch, and wait in silence, telling Gromm aloud all he does. Leave the bowl he chooses beside him, take back your Ray Gun, go to your own sleeping place and sleep until dawn."
    }
   }
  ]

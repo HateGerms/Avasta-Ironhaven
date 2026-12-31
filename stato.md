@@ -12,7 +12,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Pre-dawn del 1 gennaio | Morning del 1 gennaio |
 |---|---|---|
-| Vera | Visits Drone163 with Gromm on guard: two bowls, he chooses one | Puts switches and fuses on the four heaters of Zone D and wakes them |
+| Vera | Visits Drone163 with Gromm on guard and speaks to him by thought alone, in his tongue | Puts switches and fuses on the four heaters of Zone D and wakes them |
 | Nyx | Hears Arzazi's count of soda, sulfur, rock salt and potash, then boils the new acid down to strong acid | Sets Arzazi at the soda cells, then sleeps until noon |
 | Iris | Hears Lollino's count of the terrace, makes two pairs of troll goggles, then sleeps | Saws six new graphite plates for the next measurement |
 | Julia | Varnishes the coils of the new motor, then sleeps | Makes room in the load frame for twelve more plates, old ones on one pole and new ones on the other |
