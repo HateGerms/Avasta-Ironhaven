@@ -850,6 +850,7 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Il Ribcage va su ruote, senza Repel Stones** (Davide, 1 gennaio 2027, 15:17): «Certo. Ruote. Le Stones le teniamo per qualcosa altro.» Quattro ruote, l'asse davanti che sterza con la barra di traino, un freno dietro.
 - **A che serve tutto il sistema** (Davide, 1 gennaio 2027, 15:27): «L unica cosa è che questo sistema di trasporto deve amplificare esponenzialmente la raccolta di materiali.» È il metro con cui si giudicano carro, trattore e strada.
 - **Skullhauler va sui cingoli**: è il disegno che Davide ha visto, e alla domanda se restavano ha risposto che è tutto a posto (1 gennaio, 15:27, letto dal thread della tecnologia).
+- **Macchina da scavo, dopo Skullhauler** (Davide, 1 gennaio 2027, 15:32): «Si.», alla proposta di farla come passo dopo, con un motore alieno solo. È la seconda eccezione per i motori alieni, dopo il trattore. Prima Baldrik dice a voce quali pezzi vuole, dal Morning del 2 gennaio, in un turno in cui non serve alla quinta misura.
 - **Alluminio-litio già in casa**: nel Brak III vanno le barre, il pezzo col gancio di Iris, i supporti da fucile di Varrik, i sabot fuori misura e l'elmo di Nymeris, che si smonta solo dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
 
 ## La centrale si chiama Prometheus

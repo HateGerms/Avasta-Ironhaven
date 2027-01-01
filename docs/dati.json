@@ -107,7 +107,7 @@
     {
      "turno": "2027-01-01_18",
      "breve": "Brings up the native iron, then a load of copper ore",
-     "testo": "With the Brak, your hovering cart, and the capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
+     "testo": "With the Brak, your hovering cart, and the motorized capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
     }
    ]
   },
@@ -1374,6 +1374,13 @@
      "turno": "2027-01-01_18",
      "corto": "Tools for Fabbro, axles, wheels, the second screw, more steel",
      "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. Evening of Jan 1: tools for Fabbro, axles, wheels, the second screw, more steel. Tractor, named **Skullhauler**: on tracks, a skull for a nose, one alien motor with one cell, a second one only if needed. Baldrik named its parts; its first gears come in the Evening of Jan 1"
+    },
+    {
+     "nome": "Digging machine",
+     "segno": "manca",
+     "turno": "2027-01-02_06",
+     "corto": "From the Morning of Jan 2, when he is free from Prometheus, Baldrik says which parts it wants",
+     "testo": "After Skullhauler. From the Morning of Jan 2, when he is free from Prometheus, Baldrik says which parts it wants"
     }
    ]
   },

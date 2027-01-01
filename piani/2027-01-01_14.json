@@ -29,7 +29,7 @@
    "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our slow, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
   ],
   "Gromm": [
-   "With the Brak, your hovering cart, and the capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
+   "With the Brak, your hovering cart, and the motorized capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
   ],
   "Baldrik": [
    "At your workbench on the upper forge terrace, as soon as Varrik has bolted two new output bars to Prometheus, your alien power plant on the Brak II, shut and off, lay long strips of your micro YBCO conductive mesh along both, clamp them down and tuck sheets of mica over every bare spot. Fill the closed water loop again to the brim and turn both of Iris's hand valves open. Run your small electric pump until cold water comes home from every pipe and tell Varrik aloud how the loop answers."
@@ -133,9 +133,9 @@
   },
   "Gromm": {
    "1": [
-    330620511,
-    443,
-    3883366468
+    2715571610,
+    453,
+    1500134701
    ]
   },
   "Baldrik": {
@@ -262,9 +262,9 @@
   ],
   "Gromm": [
    [
-    330620511,
-    443,
-    3883366468
+    2715571610,
+    453,
+    1500134701
    ]
   ],
   "Baldrik": [
@@ -353,5 +353,17 @@
    "1": "2027-01-01_14"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2027-01-01T15:36+00:00",
+   "chi": [
+    "Gromm"
+   ],
+   "perche": "l'argano si chiama motorizzato, se no i troll lo girano a mano",
+   "prima": {
+    "Gromm": "With the Brak, your hovering cart, and the capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
+   }
+  }
+ ]
 }
