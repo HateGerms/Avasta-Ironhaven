@@ -742,7 +742,7 @@
    "turno": "2027-01-02_06",
    "prossimo": false,
    "corto": "Vera asks the Cube how the aliens carried the heat away",
-   "ora": "Vera asks the Cube how the aliens carried the heat away; the answer goes to the technology thread, for the new housing. No limits in the orders, two cells",
+   "ora": "Vera asks the Cube how the aliens carried the heat away. At the 06:35 round the answer goes to the technology thread; then Baldrik is asked which parts he needs, the output is rebuilt, and only then one measurement. No limits in the orders, two cells",
    "finora": ""
   },
   {
@@ -776,16 +776,6 @@
    "finora": ""
   },
   {
-   "titolo": "Aluminum-lithium alloy",
-   "chi": "Nymeris, Drogath, Durin, Julia, Iris, Nyx",
-   "origine": "Davide, Dec 28, 03:29: make it from scratch",
-   "turno": "2027-01-02_10",
-   "prossimo": false,
-   "corto": "Noon of Jan 2; if not, the cell waits",
-   "ora": "Noon of Jan 2; if not, the cell waits",
-   "finora": ""
-  },
-  {
    "titolo": "Hides in the tannin",
    "chi": "Kacia, leather workshop",
    "origine": "Nyx to Kacia, Midnight of Dec 28",
@@ -803,6 +793,16 @@
    "prossimo": false,
    "corto": "Another mention inside a real job, so the narrator remembers it",
    "ora": "Another mention inside a real job, so the narrator remembers it. In the Pre-dawn of Dec 30 Julia set the ring ammeter next to its twenty-seven relays. Project on hold until Davide decides; discretion with strangers",
+   "finora": ""
+  },
+  {
+   "titolo": "Aluminum-lithium alloy",
+   "chi": "Nymeris, Drogath, Durin, Julia, Iris, Nyx",
+   "origine": "Davide, Dec 28, 03:29: make it from scratch",
+   "turno": "2027-01-04_22",
+   "prossimo": false,
+   "corto": "Is the new output measured",
+   "ora": "Is the new output measured; if so, the three ways to give the cell its few volts go to Davide, first the plant's own 12 volt line made wider, as a plug that comes off",
    "finora": ""
   }
  ],
@@ -945,7 +945,7 @@
      "segno": "adesso",
      "turno": "",
      "corto": "Afternoon of Dec 30 ✓",
-     "testo": "Afternoon of Dec 30 ✓: **about 1 megawatt**, 400 volts and 2,600 amperes, steady on every strip: two Great Dynamos, and it is a minimum, because the load ended before the plant did. Evening of Dec 30 ✓: gauge up to 60,000 amperes, graphite plates and thick bars of the new load. Midnight of Dec 30 ✓: gauge mounted, load frame built next to the basin, Pre-dawn of Dec 31: the Ray Gun made the basin deep but cracked the rock, and the water leaks away. Morning of Dec 31 ✓: Julia and Fabbro built a watertight steel tank for the load, long enough for the bars. Noon of Dec 31 ✓: **1.67 megawatts**, 380 volts and 4,400 amperes, steady, cores calm. Still a minimum: the plates reached the bottom while the current was growing. Afternoon of Dec 31 ✓: frame ready for twelve plates, six more cut, the panel explained. Evening of Dec 31 ✓: **5.6 to 6.0 megawatts**, steady, cores calm, everything cool to mildly warm. Still a minimum: the plates reached the bottom before the plant gave way. Morning of Jan 1 ✓: the new plates are cut and the frame has a place for each. Noon of Jan 1 ✓: **nearly 15 megawatts**, 374 volts and 39,800 amperes, steady, the core never falters. Baldrik: there is much more in it, once cooling and outer conductors can carry the heat away. Evening of Jan 1 ✓: the ammeter reads up to 200,000 amperes. Midnight of Jan 1 ✓: **over 40 megawatts**, more than 120,000 amperes, the core stable to the end. Baldrik: the core has more in it, but copper bars, cooling and switchgear are at their limit. Davide decides if this counts as its maximum for now"
+     "testo": "Afternoon of Dec 30 ✓: **about 1 megawatt**, 400 volts and 2,600 amperes, steady on every strip: two Great Dynamos, and it is a minimum, because the load ended before the plant did. Evening of Dec 30 ✓: gauge up to 60,000 amperes, graphite plates and thick bars of the new load. Midnight of Dec 30 ✓: gauge mounted, load frame built next to the basin, Pre-dawn of Dec 31: the Ray Gun made the basin deep but cracked the rock, and the water leaks away. Morning of Dec 31 ✓: Julia and Fabbro built a watertight steel tank for the load, long enough for the bars. Noon of Dec 31 ✓: **1.67 megawatts**, 380 volts and 4,400 amperes, steady, cores calm. Still a minimum: the plates reached the bottom while the current was growing. Afternoon of Dec 31 ✓: frame ready for twelve plates, six more cut, the panel explained. Evening of Dec 31 ✓: **5.6 to 6.0 megawatts**, steady, cores calm, everything cool to mildly warm. Still a minimum: the plates reached the bottom before the plant gave way. Morning of Jan 1 ✓: the new plates are cut and the frame has a place for each. Noon of Jan 1 ✓: **nearly 15 megawatts**, 374 volts and 39,800 amperes, steady, the core never falters. Baldrik: there is much more in it, once cooling and outer conductors can carry the heat away. Evening of Jan 1 ✓: the ammeter reads up to 200,000 amperes. Midnight of Jan 1 ✓: **over 40 megawatts**, more than 120,000 amperes, the core stable to the end. Baldrik: the core has more in it, but copper bars, cooling and switchgear are at their limit. Next, beyond 40: the output is rebuilt first, then one measurement at full load"
     },
     {
      "nome": "Cooling for more than one megawatt",

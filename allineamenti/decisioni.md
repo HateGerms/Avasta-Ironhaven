@@ -600,6 +600,13 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - Le precauzioni restano: scudo, comando a distanza, grande forno ad arco spento.
 - **Alla prossima misura Vera legge ad alta voce dal pannello alieno in che fase è il nucleo e che numero segna**, senza suggerirle la risposta. All'Afternoon ha detto solo «The core glyphs are shifting to high output phase»: il megawatt letto è un minimo.
 
+## Prometheus oltre i 40 megawatt
+
+**Davide, 1 gennaio 2027, 23:23-23:25 di Dublino**: «Ma se volessimo andare oltre i 40? Cosa dovremmo fare?» Poi «Ok» alla proposta qui sotto.
+
+- Prima il Cubo dice a Vera come gli alieni portavano via il calore (Morning del 2 gennaio); poi Baldrik elenca i pezzi; poi si rifà l'uscita; poi **una sola misura a pieno carico**.
+- Nessuna misura nuova finché l'uscita non è rifatta. Intanto la cella dell'alluminio aspetta ancora.
+
 ## La centrale si porta in giro: tutta l'acqua a bordo
 
 **Davide, 30 dicembre 2026, 15:42 di Dublino**: «questa fonte deve essere portata in giro, quindi deve essere maneggiabile, non deve essere collegata a risorse d'acqua della caverna.»

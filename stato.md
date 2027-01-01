@@ -62,9 +62,9 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Recharging station** · entro il Morning del 2 gennaio · Baldrik charges the next spare cell, one every two days, with the big arc furnace cold
 - **Training Doghdba and Zippy to hunt** · entro il Morning del 2 gennaio · First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth
 - **Hauling system Mark I** · entro il Morning del 2 gennaio · Varrik mounts wheels and steering, Iris the brake, Durin screws, legs and tailgate
-- **Aluminum-lithium alloy** · entro il Noon del 2 gennaio · Noon of Jan 2; if not, the cell waits
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
+- **Aluminum-lithium alloy** · entro la Midnight del 4 gennaio · Is the new output measured
 
 ## Progetti
 
