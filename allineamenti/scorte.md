@@ -25,9 +25,9 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Jan 1 | Tools, selectors |
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
 | Raw copper | 2 loads | Rich green ore, heaped dry next to the big arc furnace | Drogath and Gromm, Midnight of Dec 31 | Thick busbars, brass |
-| Copper ingots | 2 loads, not counted | Stacked next to the big arc furnace on the terrace; Lollino names them without a number, Kacia lists copper among the shortages | Lollino to Iris, Pre-dawn of Jan 1 | Cell busbars, wire, brass |
+| Copper ingots | 2 loads, not counted | Stacked next to the big arc furnace on the terrace; Lollino names them without a number, Kacia lists copper among the shortages. Twelve thick straps made from them at the Morning of Jan 1 | Lollino to Iris, Pre-dawn of Jan 1 | Cell busbars, wire, brass |
 | Nickel-chromium wire | not counted | What is left of the batch drawn on Dec 21, at the wire-drawing bench; four heaters wound from it. No nickel ore or chromite left on the terrace | Iris, Afternoon of Dec 31 | Electric heaters |
-| Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twelve broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
+| Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | 0 | The heap went into the third charge of the pressure vessel, now filtered | Nymeris, Midnight of Dec 30 | Alumina |
 | Lead ingots | 0 | All 10 went into the cryolite vessel | Varrik, Noon of Dec 29 | More vessels, if needed |

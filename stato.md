@@ -2,49 +2,49 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2027-01-01_02 · Pre-dawn del 1 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-01_02.md))
+**Ultimo turno verificato** · 2027-01-01_06 · Morning del 1 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-01_06.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Morning del 1 gennaio alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2026-12-31_22.json)).
+**Prossimi turni** · Noon del 1 gennaio alle 10:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-01_06.json)).
 
 ## Ordini che girano
 
-| Chi | Morning del 1 gennaio |
+| Chi | Noon del 1 gennaio |
 |---|---|
-| Vera | Puts switches and fuses on the four heaters of Zone D and wakes them |
-| Nyx | Sets Arzazi to fill one more jar of strong soda, then sleeps until noon |
-| Iris | Saws six new graphite plates for the next measurement |
-| Julia | Makes room in the load frame for twelve more plates, old ones on one pole and new ones on the other |
-| Varrik | Forges twelve copper straps and leads the cistern water to the test tank |
-| Aeryth | Cools the thermal pump with one Frozen Ember and feels every bar of the plant |
-| Drogath | Begins the smooth road for the new hauling system |
-| Nymeris | Saws six new graphite plates beside Iris; Aron goes on to four more machines |
-| Gromm | Measures the whole road to the ore vein and brings home a load |
-| Baldrik | Leads the trial of the thermal pump aboard the plant, source off, and gives it its name, Prometheus |
-| Durin | Wakes the thermal pump aboard the plant with one Boiling Stone, source off |
+| Vera | Reads the alien panel of Prometheus aloud during the fourth measurement |
+| Nyx | Hears how many jars of soda are full, then boils the next one down |
+| Iris | Turns the closed graphite crucible for the aluminum-lithium alloy |
+| Julia | Lowers twenty four graphite plates for the fourth measurement |
+| Varrik | Joins the switch and watches bars, cables and blades under load |
+| Aeryth | Cools the pump with one Frozen Ember, wakes Prometheus and chalks volts and amperes at every step |
+| Drogath | Hangs the twelve new plates, then keeps the tank full of water |
+| Nymeris | Winds the wire on four more heater cores and sets them in their cages |
+| Gromm | Brings Prometheus down and up again, and keeps the tank full |
+| Baldrik | Leads the fourth measurement of Prometheus and says how much more is in it |
+| Durin | Runs the thermal pump with one Boiling Stone all through the test |
 
 ## Com'è andato l'ultimo turno
 
-Pre-dawn del 1 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-01_02.md).
+Morning del 1 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-01_06.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo il Pre-dawn ([lettura](letture/2027-01-01_02.json)).
+Dalle schede lette dopo il Morning ([lettura](letture/2027-01-01_06.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
-| Iris | Ironhaven, Zone B, Room 1 | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, Zone B, Room 2 | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, Zone B, Room 1 | Volcanic Mouth | Healthy |
-| Drogath | Ironhaven, Zone C | Volcanic Mouth | Healthy |
-| Nymeris | Ironhaven, Zone B, Room 1 | Volcanic Mouth | Healthy |
-| Gromm | Ironhaven, Zone C | Volcanic Mouth | Healthy |
-| Baldrik | Ironhaven, Zone B, Room 2 | Volcanic Mouth | Healthy |
-| Durin | Ironhaven, Zone A, Ironcrown Sanctum | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
+| Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Drogath | Ironhaven, Zone D loading bay | Volcanic Mouth | Healthy |
+| Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Gromm | Ironhaven, Zone D loading bay | Volcanic Mouth | Healthy |
+| Baldrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Durin | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 
 ## In attesa di Davide
 
@@ -54,12 +54,12 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Prometheus, the alien power plant** · entro il Morning del 1 gennaio · Durin, Aeryth and Baldrik try the pump
-- **Hauling system Mark I** · entro il Morning del 1 gennaio · Gromm measures the road, Drogath begins to level it
-- **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro, if free, begin the closed crucible
-- **Arzazi at the soda cells** · entro il Noon del 1 gennaio · He is asked for one more full jar
+- **Prometheus, the alien power plant** · entro il Noon del 1 gennaio · Fourth measurement, twenty four plates, pump and new bars under load
+- **Aluminum-lithium alloy** · entro il Noon del 1 gennaio · Iris and Fabbro begin the closed crucible
+- **Arzazi at the soda cells** · entro il Noon del 1 gennaio · He tells Nyx how many stand full, then she boils the lye with him
 - **How Prometheus makes its energy** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, after the fourth measurement, plant shut and off
 - **Home safety** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, because the Noon goes to the fourth measurement
+- **Hauling system Mark I** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1
 - **Useful artifacts, from the Cube** · entro l'Evening del 1 gennaio · Evening of Jan 1, after the answer on the energy
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
@@ -88,13 +88,13 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Pre-dawn del 1: Tool steel, Copper ingots, Graphite, Strong sulfuric acid, Strong caustic soda, Sulfur, Potash, Food supplies, Finished hides, Bast thread, Bast cloth, Jars with lids.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Morning del 1: nessuna.
 - Shortages, Pre-dawn of Jan 1: copper ingots, heavy cured hides, seasoned firewood, bast cloth, sinew and raw combed fiber.
 
 ## Macchine
 
 Il narratore ne ricorda 35 su 35 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
-- Scadono domani: Mark II Cavern Dynamo, Telephone selector switchboard.
+- Scadono domani: Mark II Cavern Dynamo.
 
 ## Ratiba
 

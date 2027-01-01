@@ -8,7 +8,7 @@
    "In Zone D tell Kacia Binva to weave on, and Lollino to set his new switch bases and fuse holders to dry beside the warm hearth, their first jobs. Then on the Central Promenade, behind the blast shield beside Baldrik, read the alien signs on the glowing monitor panel of Prometheus, his alien power plant, all through the great load test, and say aloud in plain words at every step of Julia's plates what its core output and its fluid loop pressure show."
   ],
   "Nyx": [
-   "In the chemistry laboratory ask Arzazi how many full jars of strong caustic soda stand on the soda shelf, and tell him to fill the next from both brine cells, his first job. Then, your respirator mask on, smelt the rich green malachite heaped by the big arc furnace on the upper forge terrace, charge after charge all shift, with retort carbon, and the last charge with ground graphite instead. Skim the slag, pour the copper into the ingot molds and tell Fabbro aloud how many ingots stand ready."
+   "In the chemistry laboratory ask Arzazi to tell you aloud how many full jars of strong caustic soda stand on the soda shelf, and tell him to keep both brine cells running, his first job. Then, in a lye protective set, your respirator mask on and your eyes covered, boil the lye he draws from the cells on the wired hotplate, pan after pan all shift, down to strong caustic soda, until a new lidded jar stands full, and then begin the next."
   ],
   "Iris": [
    "On the upper forge terrace tell Fabbro to forge, his first job, a steel cradle with two long handles to lift and tilt a heavy crucible, and one broad flat slab mold with a steel lid. Then turn from your graphite at the motorized lathe a deep melting crucible with a pouring lip, a tight graphite lid and a graphite plunger that slides through the lid down to the bottom. Set it in the cradle beside the aluminum cell, work the plunger until it slides true and cover all with clean bast cloth."
@@ -40,37 +40,125 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [],
-  "Nyx": [],
-  "Iris": [],
-  "Julia": [],
-  "Varrik": [],
-  "Aeryth": [],
-  "Drogath": [],
-  "Nymeris": [],
-  "Gromm": [],
-  "Baldrik": [],
-  "Durin": []
+  "Vera": [
+   1
+  ],
+  "Nyx": [
+   1
+  ],
+  "Iris": [
+   1
+  ],
+  "Julia": [
+   1
+  ],
+  "Varrik": [
+   1
+  ],
+  "Aeryth": [
+   1
+  ],
+  "Drogath": [
+   1
+  ],
+  "Nymeris": [
+   1
+  ],
+  "Gromm": [
+   1
+  ],
+  "Baldrik": [
+   1
+  ],
+  "Durin": [
+   1
+  ]
  },
  "verificati": {
-  "Vera": {},
-  "Nyx": {},
-  "Iris": {},
-  "Julia": {},
-  "Varrik": {},
-  "Aeryth": {},
-  "Drogath": {},
-  "Nymeris": {},
-  "Gromm": {},
-  "Baldrik": {},
-  "Durin": {}
+  "Vera": {
+   "1": [
+    2350867425,
+    453,
+    251313602
+   ]
+  },
+  "Nyx": {
+   "1": [
+    2780163412,
+    438,
+    2601252321
+   ]
+  },
+  "Iris": {
+   "1": [
+    1000671434,
+    492,
+    3407237785
+   ]
+  },
+  "Julia": {
+   "1": [
+    3283330521,
+    480,
+    1169562612
+   ]
+  },
+  "Varrik": {
+   "1": [
+    923796493,
+    480,
+    2907786328
+   ]
+  },
+  "Aeryth": {
+   "1": [
+    3072826206,
+    493,
+    947010321
+   ]
+  },
+  "Drogath": {
+   "1": [
+    3895790061,
+    484,
+    2865907372
+   ]
+  },
+  "Nymeris": {
+   "1": [
+    1607645313,
+    489,
+    2731975558
+   ]
+  },
+  "Gromm": {
+   "1": [
+    2504074092,
+    475,
+    2558666779
+   ]
+  },
+  "Baldrik": {
+   "1": [
+    2017561981,
+    495,
+    3733745286
+   ]
+  },
+  "Durin": {
+   "1": [
+    1580306083,
+    477,
+    258310314
+   ]
+  }
  },
  "in_breve": {
   "Vera": [
    "Reads the alien panel of Prometheus aloud during the fourth measurement"
   ],
   "Nyx": [
-   "Hears how many jars of soda are full, then smelts the copper ore, the last charge with graphite instead of charcoal"
+   "Hears how many jars of soda are full, then boils the next one down"
   ],
   "Iris": [
    "Turns the closed graphite crucible for the aluminum-lithium alloy"
@@ -106,7 +194,7 @@
    "Dries the new switch bases and fuse holders"
   ],
   "Arzazi": [
-   "Fills the next jar of soda from both cells"
+   "Keeps both brine cells running for the soda"
   ],
   "Aron": [
    "Lathe bed boring machine, then the machines of Zone D"
@@ -125,9 +213,9 @@
   ],
   "Nyx": [
    [
-    1569757878,
-    497,
-    4215027937
+    2780163412,
+    438,
+    2601252321
    ]
   ],
   "Iris": [
@@ -209,9 +297,9 @@
   ],
   "Arzazi": [
    [
-    2823791598,
-    173,
-    3641443707
+    3415969547,
+    185,
+    4024976932
    ]
   ],
   "Aron": [
@@ -228,5 +316,42 @@
     3509099448
    ]
   ]
- }
+ },
+ "in_piu": {},
+ "riletti_al": {
+  "Vera": {
+   "1": "2027-01-01_06"
+  },
+  "Nyx": {
+   "1": "2027-01-01_06"
+  },
+  "Iris": {
+   "1": "2027-01-01_06"
+  },
+  "Julia": {
+   "1": "2027-01-01_06"
+  },
+  "Varrik": {
+   "1": "2027-01-01_06"
+  },
+  "Aeryth": {
+   "1": "2027-01-01_06"
+  },
+  "Drogath": {
+   "1": "2027-01-01_06"
+  },
+  "Nymeris": {
+   "1": "2027-01-01_06"
+  },
+  "Gromm": {
+   "1": "2027-01-01_06"
+  },
+  "Baldrik": {
+   "1": "2027-01-01_06"
+  },
+  "Durin": {
+   "1": "2027-01-01_06"
+  }
+ },
+ "aperti": []
 }
