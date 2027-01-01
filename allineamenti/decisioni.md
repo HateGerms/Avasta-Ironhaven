@@ -860,6 +860,7 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - Prima di scrivere un ordine si guarda nell'[inventario](inventario.md) se per quel lavoro c'è una macchina o un attrezzo, e l'ordine lo nomina col suo motore. È successo con l'argano: senza 📝 "motorized" i troll l'hanno girato a mano. Ora lo controlla `check.py`.
 - **Gli altri casi trovati**, dal 30 dicembre: le piastre di grafite segate a mano, con la fresatrice e il trapano a motore accanto; la vasca di prova riempita coi secchi; il rame scavato col solo piccone.
 - **Niente Ray Gun per scavare il rame** (Davide, 15:46): «No non usare il Ray gun per il rame... cioè facciamo strumenti migliori.» L'attrezzo nuovo lo propone il thread della tecnologia. Sulla strada il Ray Gun resta.
+- **Trapano da roccia per il rame**, dal Morning del 2 gennaio, con un motore alieno. Delle due centraline libere di Baldrik una va al trapano e una a Skullhauler (Davide, 15:55-15:56): «Ok, se ne ha altri due simili, allora si riesce. A meno che non debba andare nel carro. cioè nel trattore.»
 
 ## La centrale si chiama Prometheus
 
