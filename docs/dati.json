@@ -2,25 +2,20 @@
  "forma": 3,
  "pagina": "b4bd1f3dad6d",
  "turno": {
-  "id": "2026-12-31_22",
-  "nome": "Midnight"
+  "id": "2027-01-01_02",
+  "nome": "Pre-dawn"
  },
  "prossimo": {
-  "id": "2027-01-01_02",
-  "nome": "Pre-dawn",
-  "quando": "2027-01-01T02:00:00+00:00",
-  "giro": "2027-01-01T02:35:00+00:00"
+  "id": "2027-01-01_06",
+  "nome": "Morning",
+  "quando": "2027-01-01T06:00:00+00:00",
+  "giro": "2027-01-01T06:35:00+00:00"
  },
  "persone": [
   {
    "nome": "Vera",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Visits Drone163 with Gromm on guard and speaks to him by thought alone, in his tongue",
-     "testo": "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed, and set a bowl of rock salt beside him. Sit before him without one spoken word, look into his eyes and, by thought alone, in the alien tongue you speak fluently, send him your name and ask what he feels, then wait with open mind for his thought. Tell Gromm aloud what came to you, take back your Ray Gun, go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Puts switches and fuses on the four heaters of Zone D and wakes them",
@@ -33,14 +28,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Hears Arzazi's count of soda, sulfur, rock salt and potash, then boils the new acid down to strong acid",
-     "testo": "In the chemistry laboratory ask Arzazi to tell you aloud how many jars of strong caustic soda stand on the soda shelf and how much sulfur, rock salt, potash and refined saltpeter he holds, his last job before the night. Then, your custom respirator mask on, boil the six kaolin jars of thin sulfuric acid on the wired hotplate, jar after jar, down to strong heavy acid, its fumes pulled out by Durin's steel hood, and stopper it in full jars on the acid shelf."
-    },
-    {
      "turno": "2027-01-01_06",
-     "breve": "Sets Arzazi at the soda cells, then sleeps until noon",
-     "testo": "In the chemistry laboratory tell Arzazi to run both brine cells all shift in his lye protective set, mask and goggles on, with coarse rock salt hung in a basket in the water, his first job. Then walk to your own sleeping place and sleep until noon."
+     "breve": "Sets Arzazi to fill one more jar of strong soda, then sleeps until noon",
+     "testo": "In the chemistry laboratory tell Arzazi, in his lye protective set, mask and goggles on, to run both brine cells with coarse rock salt hung in a basket in the water and boil the strong caustic soda lye down until one more lidded jar stands full on the soda shelf, his first job. Then walk to your own sleeping place and sleep until noon."
     }
    ]
   },
@@ -48,11 +38,6 @@
    "nome": "Iris",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Hears Lollino's count of the terrace, makes two pairs of troll goggles, then sleeps",
-     "testo": "Before you sleep, at your workbench on the upper forge terrace ask Lollino to tell you aloud how many copper ingots, lidded jars, fired switch bases and fuse holders the terrace holds, and send him to bed. Then make two pairs of safety goggles with clear mica lenses and snug leather rims, cut wide for the great heads of trolls, give Drogath one pair and give Gromm the other to keep in their own packs. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Saws six new graphite plates for the next measurement",
@@ -65,11 +50,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Varnishes the coils of the new motor, then sleeps",
-     "testo": "Before you sleep, at your workbench in Zone D brush the new coils of your electric motor with varnish and hang them up to dry. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-01_06",
      "breve": "Makes room in the load frame for twelve more plates, old ones on one pole and new ones on the other",
      "testo": "On the Central Promenade take the lid off your steel tank and move the copper straps of your twelve old graphite plates, so that all twelve hang from the red bar. Then with the hangers and straps Varrik brings you bolt one new place midway between every two old plates and one at the end, all twelve strapped to the black bar, each clear of its neighbors and of the tank walls. Turn the hand wheel up and down until all slides smoothly, then tell Varrik aloud that it can carry twenty four."
@@ -80,11 +60,6 @@
    "nome": "Varrik",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Forges two rammers for the trolls, puts on Calla's green tunic and black pants, burns his old clothes, then sleeps",
-     "testo": "Before you sleep, at the electric arc forges on the upper forge terrace forge two heavy rammers for the trolls' road work, each a broad flat iron foot on a long steel shaft, give Drogath one and give Gromm the other to keep in their own packs. Then, away from the forge, take off your basic clothing, put on the green tunic and black pants Durin gives you and burn your old basic clothing to ash in the forge hearth, then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Forges twelve copper straps and leads the cistern water to the test tank",
@@ -97,11 +72,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Sits with Doghdba and Zippy after the fireworks, then sleeps",
-     "testo": "Before you sleep, with your elven night vision go to the gatehouse and bring Doghdba and Zippy fresh water and food, and sit a while beside them, talking softly, after the far lights and booms of midnight. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-01_06",
      "breve": "Cools the thermal pump with one Frozen Ember and feels every bar of the plant",
      "testo": "At Baldrik's workbench on the upper forge terrace, behind Durin's shield, lower with steel tongs one single Frozen Ember, that freezes the very air around it, into the copper pocket of his thermal pump aboard the Brak II as he cages his one artifact. Then feel with your hand every bus bar, old and new, and every cable of the alien power plant, shut and off, and tell Baldrik aloud how each one feels. Then put the Frozen Ember back in your pack."
@@ -112,11 +82,6 @@
    "nome": "Drogath",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Gets rammer and goggles, clears the mouth of the deep tubes, then sleeps",
-     "testo": "Before you sleep, at the loading bay in Zone D put the heavy rammer Varrik gives you and the safety goggles Iris gives you in your pack, and with your great troll strength roll the loose stones away from the mouth of the deep secondary tubes. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Begins the smooth road for the new hauling system",
@@ -129,11 +94,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Hears Kacia's count of the stores, then sleeps",
-     "testo": "In Zone D ask Kacia Binva to tell you aloud how many hides are finished into leather and how many still lie in the tannin, how much bast cloth she wove, how many skeins of thread, tool steel bars, loads of retort carbon and days of food she holds, and what is running short. Then send her to bed and go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-01_06",
      "breve": "Saws six new graphite plates beside Iris; Aron goes on to four more machines",
      "testo": "On the upper forge terrace ask Aron which machines he serviced and send him on to the charging station, the cooling beds, the ceramic kiln and the telephone selector switchboard, his first job. Then saw from the graphite heaped by the big arc furnace six broad flat plates, twins of the twelve on Julia's steel frame, while Iris saws six more beside you. Drill each for its hanger where the old ones are drilled, smooth every face and stack them with hers on soft bast cloth by the skid way."
@@ -144,11 +104,6 @@
    "nome": "Gromm",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Guards Vera at the visit, gets the tools for the road, then sleeps",
-     "testo": "Put in your pack the rammer Varrik gives you, the safety goggles Iris gives you and the steel rod and chalk Durin gives you, then go with Vera Corvino to the strong room by Gate 2, unbolt its door for her and stand alert in the doorway, holding her Ray Gun for her, your eyes on Drone163, ready to say Home and lead her out. When she comes out give her back her Ray Gun, bolt the door from outside, go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Measures the whole road to the ore vein and brings home a load",
@@ -161,11 +116,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Reads out the plant's numbers and the volts of the switchboard, then sleeps",
-     "testo": "Before you sleep, look over your alien power plant on the Brak II, its source left shut and off, and read aloud to Durin from its monitor panel what it gave at its last run, a steady 5.6 to 6 megawatts, and the two numbers of volts Aeryth chalked on the wall beside the main switchboard. Then polish and look over your intact cylindrical motor unit, small cylindrical actuator motor and cylindrical air circulation motor unit, go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-01_06",
      "breve": "Leads the trial of the thermal pump aboard the plant, source off, and gives it its name, Prometheus",
      "testo": "At your workbench on the upper forge terrace turn Iris's two hand valves so that Durin's thermal pump alone drives the water of your alien power plant on the Brak II, shut and off, your small electric pump off. As he and Aeryth wake it, follow the water with your structural intuition through every pipe and watch the fluid loop pressure on your alien monitor panel. Then tell everyone aloud how the loop answers and that from today your alien power plant bears the name Prometheus."
@@ -176,11 +126,6 @@
    "nome": "Durin",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Makes a measuring rod for Gromm, gives Varrik Calla's clothes, then sleeps",
-     "testo": "Before you sleep, on the upper forge terrace straighten one light steel rod two meters long, file a notch into it at every hand's breadth and give Gromm the rod and your piece of white chalk to keep in his own pack. Give Varrik the green tunic and black pants to keep in his own pack. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Wakes the thermal pump aboard the plant with one Boiling Stone, source off",
@@ -194,10 +139,6 @@
    "nome": "Kacia",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Tells Nymeris what is in the stores, then sleeps"
-    },
-    {
      "turno": "2027-01-01_06",
      "breve": "Sews thick leather gloves for Drogath"
     }
@@ -206,10 +147,6 @@
   {
    "nome": "Lollino",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Tells Iris what the terrace holds, then sleeps"
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Brings the fired switches and fuse holders to Vera, then shapes more"
@@ -220,10 +157,6 @@
    "nome": "Fabbro",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Asleep"
-    },
-    {
      "turno": "2027-01-01_06",
      "breve": "Forges twelve steel hangers for the new plates"
     }
@@ -233,22 +166,14 @@
    "nome": "Arzazi",
    "ordini": [
     {
-     "turno": "2027-01-01_02",
-     "breve": "Tells Nyx what the laboratory holds, then sleeps"
-    },
-    {
      "turno": "2027-01-01_06",
-     "breve": "Runs both soda cells with coarse rock salt"
+     "breve": "Runs both soda cells until one more jar stands full"
     }
    ]
   },
   {
    "nome": "Aron",
    "ordini": [
-    {
-     "turno": "2027-01-01_02",
-     "breve": "Asleep"
-    },
     {
      "turno": "2027-01-01_06",
      "breve": "Charging station, cooling beds, ceramic kiln and telephone selector switchboard"
@@ -684,8 +609,108 @@
   {
    "id": "2027-01-01_02",
    "nome": "Pre-dawn",
-   "arriva": true,
-   "esiti": []
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "chiesto": "Drone163, by thought alone",
+     "richiesta": "Visits Drone163 with Gromm on guard and speaks to him by thought alone, in his tongue",
+     "numeri": "1 bowl of salt",
+     "racconto": "Sends him her name and her question without a word and waits; no thought comes back, the salt stays untouched",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "chiesto": "Arzazi's count, then strong acid",
+     "richiesta": "Hears Arzazi's count of soda, sulfur, rock salt and potash, then boils the new acid down to strong acid",
+     "numeri": "4 jars of strong acid",
+     "racconto": "The six jars of thin acid boil down under the hood",
+     "nota": ""
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "chiesto": "Lollino's count, then goggles for the trolls",
+     "richiesta": "Hears Lollino's count of the terrace, makes two pairs of troll goggles, then sleeps",
+     "numeri": "2 goggles",
+     "racconto": "Two wide pairs with mica lenses, one each, on their sheets",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "chiesto": "Coils of the new motor varnished, then sleep",
+     "richiesta": "Varnishes the coils of the new motor, then sleeps",
+     "numeri": "",
+     "racconto": "Every turn coated, hung to dry in the warm air",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "chiesto": "Two rammers, then new clothes, then sleep",
+     "richiesta": "Forges two rammers for the trolls, puts on Calla's green tunic and black pants, burns his old clothes, then sleeps",
+     "numeri": "2 rammers",
+     "racconto": "Rammers forged and handed over; green tunic and black pants on, the old clothing burned to ash",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "chiesto": "Doghdba and Zippy after the fireworks, then sleep",
+     "richiesta": "Sits with Doghdba and Zippy after the fireworks, then sleeps",
+     "numeri": "",
+     "racconto": "Food and water, then a long quiet talk beside them",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "chiesto": "Tools packed, mouth of the deep tubes cleared, then sleep",
+     "richiesta": "Gets rammer and goggles, clears the mouth of the deep tubes, then sleeps",
+     "numeri": "",
+     "racconto": "Every loose stone rolled away from the opening",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "chiesto": "Kacia's report, then sleep",
+     "richiesta": "Hears Kacia's count of the stores, then sleeps",
+     "numeri": "23 steel bars, 12-14 days of food",
+     "racconto": "Full report",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "chiesto": "Tools packed, guard for Vera, then sleep",
+     "richiesta": "Guards Vera at the visit, gets the tools for the road, then sleeps",
+     "numeri": "",
+     "racconto": "In the doorway with the Ray Gun, bolts the door at the end",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "chiesto": "Numbers of the plant, three alien motors, then sleep",
+     "richiesta": "Reads out the plant's numbers and the volts of the switchboard, then sleeps",
+     "numeri": "5.6 to 6.0 MW",
+     "racconto": "Reads 5.6 to 6 megawatts and the two voltages of the switchboard, the story does not say them",
+     "nota": ""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "chiesto": "Measuring rod, Calla's clothes to Varrik, then sleep",
+     "richiesta": "Makes a measuring rod for Gromm, gives Varrik Calla's clothes, then sleeps",
+     "numeri": "1 rod",
+     "racconto": "Rod straight and notched, given to Gromm with the chalk",
+     "nota": ""
+    }
+   ]
   },
   {
    "id": "2027-01-01_06",
@@ -696,54 +721,14 @@
  ],
  "attese": [
   {
-   "titolo": "Hides in the tannin",
-   "chi": "Kacia, leather workshop",
-   "origine": "Nyx to Kacia, Midnight of Dec 28",
-   "turno": "2027-01-01_02",
-   "prossimo": true,
-   "corto": "Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin",
-   "ora": "Kacia tells whether the 2 goat hides are dry and the 2 boar hides out of the tannin. At the 02:35 round: the number goes in the stock; the finished ones are free for whoever needs leather",
-   "finora": ""
-  },
-  {
-   "titolo": "Bast cloth",
-   "chi": "Kacia, Zone D",
-   "origine": "Davide, Dec 28, 00:22; Dec 29: for clothes and cloths",
-   "turno": "2027-01-01_02",
-   "prossimo": true,
-   "corto": "Kacia tells the cloth in her stock report",
-   "ora": "Kacia tells the cloth in her stock report; at the loom since the Morning of Dec 31, amount not told. At the 02:35 round: how much cloth goes in the stock and the line closes",
-   "finora": ""
-  },
-  {
-   "titolo": "Arzazi at the soda cells",
-   "chi": "Arzazi with Vera, chemistry laboratory",
-   "origine": "Davide, Dec 31, 02:03",
-   "turno": "2027-01-01_02",
-   "prossimo": false,
-   "corto": "Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift",
-   "ora": "Noon and Afternoon of Dec 31: he ran both cells alone for the whole shift; how many jars is not told. At the 02:35 round, in his stock report: how many, and how much sulfur, rock salt and potash, never counted; if none came out, the job goes back to one of ours",
-   "finora": ""
-  },
-  {
-   "titolo": "Calla's clothes for Varrik",
-   "chi": "Durin to Varrik",
-   "origine": "Davide, Dec 31, 04:25 and 04:26",
-   "turno": "2027-01-01_02",
-   "prossimo": true,
-   "corto": "Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik takes off his basic clothing, by that name, puts…",
-   "ora": "Durin gives Varrik the green tunic and black pants in his pack, written in both orders, and Varrik takes off his basic clothing, by that name, puts them on, away from forge and acids, and burns the old clothing in the forge hearth. At the 02:35 round: both sheets, and the basic clothing gone from Varrik's",
-   "finora": "First turn the two are together, at the latest the"
-  },
-  {
    "titolo": "Prometheus, the alien power plant",
    "chi": "Baldrik's team, his workshop on the upper forge terrace; load basin on the promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2027-01-01_06",
-   "prossimo": false,
+   "prossimo": true,
    "corto": "Durin, Aeryth and Baldrik try the pump",
    "ora": "Durin, Aeryth and Baldrik try the pump; twelve more graphite plates, straps and places in the frame. At the 06:35 round: did the pump drive the loop by itself, are the plates twelve; then the fourth measurement at the Noon of Jan 1, no limits in the orders and two cells",
-   "finora": ""
+   "finora": "Bars, mesh, thermal pump and hand valves are aboard, dry."
   },
   {
    "titolo": "Hauling system Mark I",
@@ -751,9 +736,9 @@
    "origine": "Davide, Dec 31, 19:42 and 19:54",
    "turno": "2027-01-01_06",
    "prossimo": true,
-   "corto": "Rammers, goggles, rod and chalk",
-   "ora": "Rammers, goggles, rod and chalk. Morning of Jan 1: Gromm measures the road, Drogath begins to level it. At the 06:35 round: narrowest place, sharpest bend, crosses and paces, to the technology thread",
-   "finora": ""
+   "corto": "Gromm measures the road, Drogath begins to level it",
+   "ora": "Gromm measures the road, Drogath begins to level it. At the 06:35 round: narrowest place, sharpest bend, crosses and paces, to the technology thread",
+   "finora": "The tools are on the trolls' sheets."
   },
   {
    "titolo": "Aluminum-lithium alloy",
@@ -764,6 +749,16 @@
    "corto": "Iris and Fabbro, if free, begin the closed crucible",
    "ora": "Iris and Fabbro, if free, begin the closed crucible; the aluminum cell stays off until the alien plant reaches its maximum power (Davide, Dec 30, 14:43)",
    "finora": ""
+  },
+  {
+   "titolo": "Arzazi at the soda cells",
+   "chi": "Arzazi with Vera, chemistry laboratory",
+   "origine": "Davide, Dec 31, 02:03",
+   "turno": "2027-01-01_10",
+   "prossimo": true,
+   "corto": "He is asked for one more full jar",
+   "ora": "He is asked for one more full jar. Noon of Jan 1, Nyx awake in the laboratory: how many stand full. If none came out, the job goes back to one of ours",
+   "finora": "Both cells run since the Noon of Dec 31, but the count at the Pre-dawn of Jan 1 is 4 jars, with no new full one."
   },
   {
    "titolo": "How Prometheus makes its energy",
@@ -813,6 +808,16 @@
    "prossimo": false,
    "corto": "Next spare cell, one every two days, with the big arc furnace cold",
    "ora": "Next spare cell, one every two days, with the big arc furnace cold. Everybody has two Ray Guns, Nyx too since the Noon of Dec 31. A drained one goes there in the first possible turn",
+   "finora": ""
+  },
+  {
+   "titolo": "Hides in the tannin",
+   "chi": "Kacia, leather workshop",
+   "origine": "Nyx to Kacia, Midnight of Dec 28",
+   "turno": "2027-01-03_02",
+   "prossimo": false,
+   "corto": "At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames",
+   "ora": "At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames. At the 02:35 round of Jan 3: which ones are finished; they go in the stock, free for whoever needs leather",
    "finora": ""
   },
   {
@@ -992,9 +997,9 @@
     {
      "nome": "Caustic soda cell",
      "segno": "adesso",
-     "turno": "",
-     "corto": "Midnight of Dec 30 ✓",
-     "testo": "Midnight of Dec 30 ✓: Vera ran both cells, the stock is growing again. Morning of Dec 31 ✓: Vera taught Arzazi, who filled a jar by himself. Noon of Dec 31 ✓: he runs both cells alone. He goes on every turn. A third and a fourth cell belong to the Mark II of the line, after the first batch; part of the soda goes into the load of the measurements"
+     "turno": "2027-01-01_06",
+     "corto": "From the Morning of Jan 1 he is asked for a full one",
+     "testo": "Midnight of Dec 30 ✓: Vera ran both cells, the stock is growing again. Morning of Dec 31 ✓: Vera taught Arzazi, who filled a jar by himself. Noon of Dec 31 ✓: he runs both cells alone. He goes on every turn, but the count at the Pre-dawn of Jan 1 shows no new full jar; from the Morning of Jan 1 he is asked for a full one. A third and a fourth cell belong to the Mark II of the line, after the first batch; part of the soda goes into the load of the measurements"
     },
     {
      "nome": "Pressure vessel, from bauxite to alumina",
@@ -1368,10 +1373,10 @@
     },
     {
      "nome": "Hauling system Mark I",
-     "segno": "manca",
+     "segno": "adesso",
      "turno": "2027-01-01_06",
      "corto": "Gromm measures the road, Drogath starts to level it",
-     "testo": "Morning of Jan 1: Gromm measures the road, Drogath starts to level it. The numbers decide the size of the Brak III, named **Ribcage**, with a tipping bed. Tractor: a skull for a nose, one alien motor with one cell, a second one only if needed"
+     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1: Gromm measures the road, Drogath starts to level it. The numbers decide the size of the Brak III, named **Ribcage**, with a tipping bed. Tractor: a skull for a nose, one alien motor with one cell, a second one only if needed"
     }
    ]
   },
@@ -1422,7 +1427,7 @@
      "segno": "adesso",
      "turno": "",
      "corto": "Afternoon of Dec 31 ✓",
-     "testo": "Afternoon of Dec 31 ✓: the first four are done, with cages and stands. Evening of Dec 31 ✓: Lollino's switch bases and fuse holders were still damp. Midnight of Dec 31 ✓: he dries and fires them; four more cages and four more cores are ready. Next: the wire on the new cores"
+     "testo": "Afternoon of Dec 31 ✓: the first four are done, with cages and stands. Evening of Dec 31 ✓: Lollino's switch bases and fuse holders were still damp. Midnight of Dec 31 ✓: he dries and fires them; four more cages and four more cores are ready. Pre-dawn of Jan 1 ✓: switches and fuse holders are fired. Next: the wire on the new cores"
     },
     {
      "nome": "Mounting and wiring",
@@ -1505,9 +1510,9 @@
       "voce": "Tool steel",
       "quanto": "23 bars",
       "dettagli": "Bars and lathe blanks, sorted",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 31",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
       "per": "Tools, selectors",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Native iron",
@@ -1523,15 +1528,15 @@
       "dettagli": "Rich green ore, heaped dry next to the big arc furnace",
       "fonte": "Drogath and Gromm, Midnight of Dec 31",
       "per": "Thick busbars, brass",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Copper ingots",
       "quanto": "2 loads, not counted",
-      "dettagli": "Stacked on the terrace: the clean ingots cast by Nymeris at the Evening of Dec 31 from two loads of green ore, number not told. The 4 from before and the cast bars went into Durin's two bars for the plant. Counted at the Pre-dawn of Jan 1",
-      "fonte": "Nymeris and Durin, Evening of Dec 31",
+      "dettagli": "Stacked next to the big arc furnace on the terrace; Lollino names them without a number, Kacia lists copper among the shortages",
+      "fonte": "Lollino to Iris, Pre-dawn of Jan 1",
       "per": "Cell busbars, wire, brass",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Nickel-chromium wire",
@@ -1543,11 +1548,11 @@
      },
      {
       "voce": "Graphite",
-      "quanto": "under 3 loads",
-      "dettagli": "All on the terrace, next to the big arc furnace; twelve broad plates cut from it for the test load",
-      "fonte": "Nymeris, Afternoon of Dec 31",
+      "quanto": "under 4 cartloads",
+      "dettagli": "Kacia counts 4 cartloads between the loading bay and the terrace; twelve broad plates were cut from it for the test load",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
       "per": "Aluminum and lithium cells",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Galena",
@@ -1571,7 +1576,7 @@
       "dettagli": "Made at home at the Evening and the Midnight of Dec 31: silver drops sealed under tallow in dry lidded clay jars, on the terrace. The bath is finished",
       "fonte": "Vera, Midnight of Dec 31",
       "per": "Aluminum-lithium alloy",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Aluminum-lithium struts",
@@ -1588,9 +1593,9 @@
     "voci": [
      {
       "voce": "Strong sulfuric acid",
-      "quanto": "about 1 jar",
-      "dettagli": "On the acid shelf at the laboratory; plus 6 full jars of thin acid from the lead chamber, which Nyx boils down to strong acid at the Pre-dawn of Jan 1",
-      "fonte": "Nyx, Midnight of Dec 31",
+      "quanto": "about 5 jars",
+      "dettagli": "On the acid shelf at the laboratory: 4 new ones, boiled down from 6 jars of thin acid, and the one from before",
+      "fonte": "Nyx, Pre-dawn of Jan 1",
       "per": "Lithium, cryolite",
       "nuova": true
      },
@@ -1612,11 +1617,11 @@
      },
      {
       "voce": "Strong caustic soda",
-      "quanto": "over 4 jars",
-      "dettagli": "On the soda shelf at the laboratory: 4 plus what Arzazi made at the Noon, the Afternoon and the Evening of Dec 31, not told; two went into the test load at the Evening",
-      "fonte": "Julia, Evening of Dec 31",
+      "quanto": "4 jars",
+      "dettagli": "Full on the soda shelf at the laboratory. No new full jar since the Noon of Dec 31, with both cells running",
+      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 1",
       "per": "Alumina from bauxite",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Alumina",
@@ -1637,18 +1642,18 @@
      {
       "voce": "Sulfur",
       "quanto": "not counted",
-      "dettagli": "The ground sulfur in the jars had run out by the Pre-dawn of Dec 28, then Arzazi ground more at Noon, how much is not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24)",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 28; Nymeris, Noon of Dec 28; inventory",
+      "dettagli": "Arzazi has some at the laboratory, amount not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24)",
+      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 1",
       "per": "Powder, primers",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Potash",
-      "quanto": "unknown",
-      "dettagli": "Concentrated lye and pearlash in the laboratory wall stores; Nyx used some for the lithium, what is left is unknown",
-      "fonte": "Nyx, Pre-dawn of Dec 31",
+      "quanto": "not counted",
+      "dettagli": "Potash and pearlash at the laboratory, amount not told",
+      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 1",
       "per": "Lithium salt, primers",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Hypochlorite",
@@ -1743,10 +1748,10 @@
      {
       "voce": "Food supplies",
       "quanto": "12-14 days",
-      "dettagli": "Rations, the same number as the night before; the salted boar meat is under its own item",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
+      "dettagli": "Twenty sealed packs of dried meat and three loose portions, pemmican, stew, tubers, fish, crabs, salted goat and boar in the cold cell",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
       "per": "Everyone",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Giant boar",
@@ -1768,9 +1773,9 @@
       "voce": "Finished hides",
       "quanto": "4, 4 in process",
       "dettagli": "4 supple goat and fox hides at the leather workshop, 2 goat hides drying on frames, 2 thick giant boar hides still in the tannin",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 31",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
       "per": "Leather, protective gear",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Sinew thread and cord",
@@ -1790,19 +1795,19 @@
      },
      {
       "voce": "Bast thread",
-      "quanto": "9.5 lb",
-      "dettagli": "On hardwood bobbins and one skein, Zone D; Kacia is weaving it since the Morning of Dec 31, how much is left is not told",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 31",
+      "quanto": "partly used",
+      "dettagli": "Bobbins and skeins left from the 9.5 lb spun, Zone D; Kacia is weaving it",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
       "per": "Cloth for clothes",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Bast cloth",
       "quanto": "running low",
-      "dettagli": "Kacia lists it among what is running out, without a number; Iris took some to cover the cell",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Dec 30",
+      "dettagli": "Some plain cloth is woven, more is on the loom; amount not told, still among the shortages",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
       "per": "Clothes and cloths, never bandages",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Clean bandages",
@@ -1819,11 +1824,11 @@
     "voci": [
      {
       "voce": "Jars with lids",
-      "quanto": "46",
-      "dettagli": "31 from before plus 15 just out of the kiln, all sound; more damp ones at the Zone D clay station",
-      "fonte": "Lollino to Nymeris, Morning of Dec 31",
+      "quanto": "30 just fired",
+      "dettagli": "All sound, cooling in the kiln on the terrace; the ones from before are not in this count",
+      "fonte": "Lollino to Iris, Pre-dawn of Jan 1",
       "per": "Soda, acid, roasting the alumina",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Matching steel crates",
@@ -1965,17 +1970,17 @@
        {
         "nome": "Intact cylindrical motor unit",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Jan 1"
        },
        {
         "nome": "Small cylindrical actuator motor",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Jan 1"
        },
        {
         "nome": "Cylindrical air-circulation motor unit",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Jan 1"
        },
        {
         "nome": "Heavy stabilizer-gimbal actuator housing",
@@ -2256,8 +2261,8 @@
    }
   ],
   "carenze": {
-   "titolo": "Shortages, Pre-dawn of Dec 31",
-   "testo": "copper ingots, heavy cured hides, fired clay jars, seasoned firewood, bast cloth, sinew and raw combed fiber."
+   "titolo": "Shortages, Pre-dawn of Jan 1",
+   "testo": "copper ingots, heavy cured hides, seasoned firewood, bast cloth, sinew and raw combed fiber."
   },
   "rese": [
    {
@@ -2497,6 +2502,16 @@
       "lavoro": "Thin sulfuric acid, Nyx with Arzazi at the lead chamber",
       "resa": "3 jars in one turn",
       "fonte": "Noon of Dec 30"
+     },
+     {
+      "lavoro": "Thin sulfuric acid, Nyx alone at the lead chamber",
+      "resa": "6 jars in one turn",
+      "fonte": "Midnight of Dec 31"
+     },
+     {
+      "lavoro": "Strong sulfuric acid, Nyx on the hot plate",
+      "resa": "4 jars from 6 of thin acid in one turn",
+      "fonte": "Pre-dawn of Jan 1"
      }
     ]
    },
@@ -2898,8 +2913,8 @@
     "nome": "Electric ceramic kiln",
     "gruppo": "Mill & Kilns",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Midnight of Dec 31",
+    "dettaglio": "5 days left",
+    "vista": "Pre-dawn of Jan 1",
     "ratiba": ""
    },
    {

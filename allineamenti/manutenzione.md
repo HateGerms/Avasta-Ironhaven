@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [31/12/26 · 22](../registri/2026-12-31_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [01/01/27 · 02](../registri/2027-01-01_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **17 postazioni** · 37 macchinari registrati. 29 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **28**.
 
@@ -24,7 +24,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · nessuna
 - **Scadono domani, 02/01** · Telephone selector switchboard; Mark II Cavern Dynamo
-- **Poi** · Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Lathe bed boring machine · 04/01; Motorized spinning wheel · 04/01; Cooling beds · 04/01; Big arc furnace · 05/01; Geared capstan winch 8 to 1 · 05/01; Two diaphragm brine cells · 05/01; Electric ceramic kiln · 05/01; Bench shear · 05/01; Steel pressure digester · 05/01; Milling machine · 05/01; Gantry crane · 05/01; Older DC motor driven automated rolling mill · 05/01; Motorized trip hammer · 05/01; Motorized grinding stand · 05/01; Ball mill · 05/01; Deep hole barrel boring rig · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Charging and motor testing station · 05/01; Lead screw lathe · 05/01; Wire drawing bench · 05/01; Pillar drill press · 05/01; Screw press · 05/01
+- **Poi** · Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Second turbine · 03/01; Horizontal boring machine · 04/01; Lathe bed boring machine · 04/01; Motorized spinning wheel · 04/01; Cooling beds · 04/01; Big arc furnace · 05/01; Geared capstan winch 8 to 1 · 05/01; Two diaphragm brine cells · 05/01; Bench shear · 05/01; Steel pressure digester · 05/01; Milling machine · 05/01; Gantry crane · 05/01; Older DC motor driven automated rolling mill · 05/01; Motorized trip hammer · 05/01; Motorized grinding stand · 05/01; Ball mill · 05/01; Deep hole barrel boring rig · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Charging and motor testing station · 05/01; Lead screw lathe · 05/01; Wire drawing bench · 05/01; Pillar drill press · 05/01; Screw press · 05/01; Electric ceramic kiln · 06/01
 
 **Proposta per Aron** · Upper forge terrace, tutta la zona, 25 macchine. Scadute o in scadenza domani · Telephone selector switchboard. Service della zona intera, con la parola «service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti.
 
@@ -119,7 +119,7 @@ Fonderia
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [31/12/26 · 22](../registri/2026-12-31_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 05/01/27 | Affiancato | Evening del 31: Nymeris ci fonde la malachite |
 | [Cooling beds](../fonti/05.md#L62) · letti | [30/12/26 · 18](../registri/2026-12-30_18.md) | [30/12/26 · 18](../registri/2026-12-30_18.md) | 04/01/27 | Affiancato | liberati e spazzolati |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | Midnight del 31: Nymeris mette le guarnizioni nuove al coperchio e alla vasca |
-| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [31/12/26 · 22](../registri/2026-12-31_22.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 05/01/27 | Affiancato | Morning del 31: due cotture di allumina a calore bianco |
+| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [01/01/27 · 02](../registri/2027-01-01_02.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Pre-dawn del 1 gennaio: Lollino la spegne dopo aver cotto i vasi e le basi degli interruttori |
 
 ### Sollevamento sulla terrazza
 

@@ -11,7 +11,7 @@
   ],
   "Nyx": [
    "In the chemistry laboratory ask Arzazi to tell you aloud how many jars of strong caustic soda stand on the soda shelf and how much sulfur, rock salt, potash and refined saltpeter he holds, his last job before the night. Then, your custom respirator mask on, boil the six kaolin jars of thin sulfuric acid on the wired hotplate, jar after jar, down to strong heavy acid, its fumes pulled out by Durin's steel hood, and stopper it in full jars on the acid shelf.",
-   "In the chemistry laboratory tell Arzazi to run both brine cells all shift in his lye protective set, mask and goggles on, with coarse rock salt hung in a basket in the water, his first job. Then walk to your own sleeping place and sleep until noon."
+   "In the chemistry laboratory tell Arzazi, in his lye protective set, mask and goggles on, to run both brine cells with coarse rock salt hung in a basket in the water and boil the strong caustic soda lye down until one more lidded jar stands full on the soda shelf, his first job. Then walk to your own sleeping place and sleep until noon."
   ],
   "Iris": [
    "Before you sleep, at your workbench on the upper forge terrace ask Lollino to tell you aloud how many copper ingots, lidded jars, fired switch bases and fuse holders the terrace holds, and send him to bed. Then make two pairs of safety goggles with clear mica lenses and snug leather rims, cut wide for the great heads of trolls, give Drogath one pair and give Gromm the other to keep in their own packs. Then go to your own sleeping place and sleep until dawn.",
@@ -117,9 +117,9 @@
     301913016
    ],
    "2": [
-    945500606,
-    248,
-    1709849731
+    3061185944,
+    337,
+    1848673341
    ]
   },
   "Iris": {
@@ -238,7 +238,7 @@
   ],
   "Nyx": [
    "Hears Arzazi's count of soda, sulfur, rock salt and potash, then boils the new acid down to strong acid",
-   "Sets Arzazi at the soda cells, then sleeps until noon"
+   "Sets Arzazi to fill one more jar of strong soda, then sleeps until noon"
   ],
   "Iris": [
    "Hears Lollino's count of the terrace, makes two pairs of troll goggles, then sleeps",
@@ -286,7 +286,7 @@
   ],
   "Arzazi": [
    "Tells Nyx what the laboratory holds, then sleeps",
-   "Runs both soda cells with coarse rock salt"
+   "Runs both soda cells until one more jar stands full"
   ],
   "Aron": [
    "",
@@ -317,9 +317,9 @@
     301913016
    ],
    [
-    945500606,
-    248,
-    1709849731
+    3061185944,
+    337,
+    1848673341
    ]
   ],
   "Iris": [
@@ -461,9 +461,9 @@
     1314386888
    ],
    [
-    4285561060,
-    189,
-    689027685
+    2532521290,
+    278,
+    1977638175
    ]
   ],
   "Aron": [
@@ -486,48 +486,48 @@
  "in_piu": {},
  "riletti_al": {
   "Vera": {
-   "2": "2026-12-31_22",
+   "2": "2027-01-01_02",
    "1": "2026-12-31_22"
   },
   "Nyx": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Iris": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Julia": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Varrik": {
-   "2": "2026-12-31_22",
+   "2": "2027-01-01_02",
    "1": "2026-12-31_22"
   },
   "Aeryth": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Drogath": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Nymeris": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Gromm": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Baldrik": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   },
   "Durin": {
    "1": "2026-12-31_22",
-   "2": "2026-12-31_22"
+   "2": "2027-01-01_02"
   }
  },
  "aperti": [],
@@ -560,6 +560,16 @@
    "perche": "Davide, 23:53: oggi Vera parla a Drone163 col pensiero, nella lingua aliena",
    "prima": {
     "Vera": "With Gromm alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed. Set before him two small bowls, one of rock salt and one of saltpeter and, speaking the alien tongue fluently, ask him to choose, by a look or a touch, and wait in silence, telling Gromm aloud all he does. Leave the bowl he chooses beside him, take back your Ray Gun, go to your own sleeping place and sleep until dawn."
+   }
+  },
+  {
+   "ora": "2027-01-01T02:37+00:00",
+   "chi": [
+    "Nyx"
+   ],
+   "perche": "Arzazi al Pre-dawn conta quattro vasi: dal Noon non ne è uscito nessuno in più, quindi l'ordine chiede un vaso pieno",
+   "prima": {
+    "Nyx": "In the chemistry laboratory tell Arzazi to run both brine cells all shift in his lye protective set, mask and goggles on, with coarse rock salt hung in a basket in the water, his first job. Then walk to your own sleeping place and sleep until noon."
    }
   }
  ]

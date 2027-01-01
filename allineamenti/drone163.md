@@ -18,7 +18,7 @@
 
 ## A che punto siamo
 
-Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.** Al Pre-dawn del 29 ha guardato Vera, non l'offerta. Al Pre-dawn del 30 ha seguito ogni gesto di Vera, ma non ha toccato niente né risposto al Cubo. Al Pre-dawn del 31 è rimasto fermo e ha ignorato tutto.
+Gradini, sul modello di Roger: (1) guarda o si muove verso ciò che gli si offre; (2) lo prende; (3) risponde con un suono, un segno o una parola; (4) dice lui che cosa gli serve; (5) fa qualcosa per noi. **Oggi: nessuno.** Al Pre-dawn del 29 ha guardato Vera, non l'offerta. Al Pre-dawn del 30 ha seguito ogni gesto di Vera, ma non ha toccato niente né risposto al Cubo. Al Pre-dawn del 31 è rimasto fermo e ha ignorato tutto. Al Pre-dawn del 1 gennaio, chiamato col pensiero, non ha risposto.
 
 ## Se qualcosa funziona
 
@@ -53,3 +53,4 @@ Una per visita, nell'ordine; l'esito può cambiare l'ordine.
 | Pre-dawn del 29 | **Tattica 1**, prima visita dentro la stanza: Vera dice il suo nome nella lingua aliena e resta seduta accanto a lui quasi un'ora; Drogath sulla soglia, in allerta, col Ray Gun di Vera in mano | salgemma e una tazza d'acqua salata, lasciati accanto a lui | Slegato e guarito, seduto sulle pelli, stanza calda e illuminata. Fermo e zitto, gli occhi neri fissi su Vera per tutto il tempo; non tocca sale né acqua. Nessun gradino |
 | Pre-dawn del 30 | **Tattica 2**, il Cubo: Vera glielo mostra faccia per faccia nella lingua aliena, con una pausa a ognuna; Gromm sulla soglia col Ray Gun di Vera | una tazza nuova d'acqua salata, accanto a quella vecchia mai toccata | Slegato e guarito, fermo e zitto. Gli occhi neri seguono ogni gesto di Vera e il narratore dice che la osserva col suo senso delle vibrazioni. Non tocca l'acqua. Nessun gradino |
 | Pre-dawn del 31 | **Tattica 3**, la stessa barca: Vera gli dice nella lingua aliena che questa terra è pericolosa per tutti e che lui è rimasto qui come noi, poi aspetta in silenzio; Drogath sulla soglia col Ray Gun di Vera | una coperta calda, accanto a lui | Slegato e guarito, del tutto fermo. Non tocca coperta, cibo né acqua e questa volta il narratore dice che ignora ogni cosa. Nessun gradino |
+| Pre-dawn del 1 gennaio | **Tattica 9**, col pensiero: Vera gli siede davanti senza una parola, lo guarda negli occhi e gli manda nella lingua aliena il suo nome e la domanda su che cosa sente; Gromm sulla soglia col Ray Gun di Vera | una ciotola di salgemma | Slegato e guarito, fermo e zitto. Nessun pensiero torna indietro: 📜 "Nothing has come to me". Non tocca il sale. Nessun gradino |

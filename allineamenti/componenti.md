@@ -8,15 +8,12 @@
 
 **Fermi, mai proposti** · disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, toggle switch, fuse holder, terminals, and filament lamp packed in pack).
 
-**Prossimo Pre-dawn** · Baldrik: «intact cylindrical motor unit»; «small cylindrical actuator motor»; «cylindrical air-circulation motor unit»
+**Prossimo Pre-dawn** · Baldrik: «unpowered cylindrical actuator-motor housing»; «sound layered control-unit housing»; «compact layered control-unit housing»
 
-**Nei blocchi** · Baldrik: intact cylindrical motor unit; small cylindrical actuator motor; cylindrical air circulation motor unit
+**Nei blocchi** · Baldrik: unpowered cylindrical actuator motor housing; sound layered control unit housing; compact layered control unit housing
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
-| intact cylindrical motor unit | Baldrik | Motors | mai | — |
-| small cylindrical actuator motor | Baldrik | Motors | mai | — |
-| cylindrical air-circulation motor unit | Baldrik | Motors | mai | — |
 | heavy stabilizer-gimbal actuator housing | Baldrik | Motors | mai | — |
 | unpowered cylindrical actuator-motor housing | Baldrik | Motors | mai | — |
 | unpowered cylindrical coolant pump unit | Baldrik | Cooling | mai | — |
@@ -60,5 +57,8 @@
 | three small cylindrical motor-regulator units | Baldrik | Motors | 2026-12-30_02 | staccati dalla centrale, lucidati e controllati ai terminali; nominati a voce regolatori di corrente e di fase per singoli motori o carichi; annotati nell'Alien Machine Handbook e messi nello zaino |
 | dense cylindrical motor component | Baldrik | Motors | 2026-12-30_02 | lucidato; nominato a voce gruppo di azionamento rotante compatto ad alta densità; annotato nell'Alien Machine Handbook e messo nello zaino |
 | heavy woven bast-canvas hauling sack containing one rectangular alien power-cell block and three rectangular auxiliary power-cell blocks | Baldrik | Energy | 2026-12-31_02 | presa dal sacco una cella ausiliaria scarica, caricata alla stazione con la scatola stabilizzatrice e rimessa nello zaino |
+| intact cylindrical motor unit | Baldrik | Motors | 2027-01-01_02 | lucidato e controllato, pulito e integro |
+| small cylindrical actuator motor | Baldrik | Motors | 2027-01-01_02 | lucidato e controllato, pulito e integro |
+| cylindrical air-circulation motor unit | Baldrik | Motors | 2027-01-01_02 | lucidato e controllato, pulito e integro |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Gundren | Energy | mai | — |
 | one recharged rectangular, sealed power-cell block | Gundren | Energy | 2026-12-27_02 | lucidata coi terminali, fredda al tatto da scollegata, riposta nello zaino |

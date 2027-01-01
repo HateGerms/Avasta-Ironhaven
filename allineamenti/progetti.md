@@ -10,7 +10,7 @@ La storia dei passi da 1 a 25 resta in [scala.md](../storico/riordino-2026-12-31
 
 Ogni «Stato» comincia con un segno: ✅ fatto, 🔄 si lavora adesso, ⬜ da fare, ⏸️ o ⏹️ fermo. Un progetto finito porta «Project finished», uno fermo la riga che comincia con `>`.
 
-**Ultimo aggiornamento** · Midnight del 31 dicembre (`2026-12-31_22`), con gli ordini di Pre-dawn e Morning del 1 gennaio riletti dal server.
+**Ultimo aggiornamento** · Pre-dawn del 1 gennaio (`2027-01-01_02`), con gli ordini del Morning del 1 gennaio riletti dal server.
 
 **In ordine d'importanza** · Brak II primary source · Aluminum-lithium alloy · Armor piercing ammunition · Barrel shop · Selector telephone · Motorized spinning wheel · Mine rails · Home safety, earthquake and fire
 
@@ -114,7 +114,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
-| Caustic soda cell | Arzazi, taught by Vera | Porous jar, carbon rods, rock salt | 🔄 Midnight of Dec 30 ✅: Vera ran both cells, the stock is growing again. Morning of Dec 31 ✅: Vera taught Arzazi, who filled a jar by himself. Noon of Dec 31 ✅: he runs both cells alone. He goes on every turn. A third and a fourth cell belong to the [Mark II of the line, after the first batch](decisioni.md#soda-prima-il-recupero-e-poi-altre-celle); part of the soda goes into the load of the measurements |
+| Caustic soda cell | Arzazi, taught by Vera | Porous jar, carbon rods, rock salt | 🔄 Midnight of Dec 30 ✅: Vera ran both cells, the stock is growing again. Morning of Dec 31 ✅: Vera taught Arzazi, who filled a jar by himself. Noon of Dec 31 ✅: he runs both cells alone. He goes on every turn, but the count at the Pre-dawn of Jan 1 shows no new full jar; from the Morning of Jan 1 he is asked for a full one. A third and a fourth cell belong to the [Mark II of the line, after the first batch](decisioni.md#soda-prima-il-recupero-e-poi-altre-celle); part of the soda goes into the load of the measurements |
 | Pressure vessel, from bauxite to alumina | Durin with Fabbro the body, Varrik the lid; the charges Nymeris, with another of ours in Drogath's place: no troll at the hot soda (Davide, Dec 31) | Ground bauxite, strong soda, work suits | ✅ Morning of Dec 31: third charge filtered, washed and fired white by Nymeris, now in the steel tub. In the Mark II of the line, after the first batch, the used soda is [boiled down and used again](decisioni.md#soda-prima-il-recupero-e-poi-altre-celle), to see how few fresh jars it needs |
 | Pressure gauge of the vessel | Iris | Lathe | ✅ Midnight of Dec 28: brass and steel body with piston, spring, needle and dial, screwed into the lid. The mark against the lever valve is not told: it is read at the first charge |
 | Aprons and gloves for the hot soda | Nyx | 4 finished hides | ✅ Midnight of Dec 28: the suits are made, long apron with straps and elbow-length gauntlets, greased with tallow. Pre-dawn of Dec 29 ✅: hung next to the pressure vessel |
@@ -137,7 +137,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 |---|---|---|---|
 | Crates all alike, with the contents written on them | Fabbro | Steel sheet, from the native iron | ✅ Midnight of Dec 29: the first group is in Kacia's stores. The contents are written when they get filled |
 | Second cart, made to fit the crates | Fabbro, then a dwarf to choose | Steel for frame, flanged wheels, axles and pins | ✅ Afternoon of Dec 30: finished by Fabbro, it rolls square and has a tow lug. It stays still: proposed as the frame of the tractor ([Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) |
-| Hauling system Mark I | Gromm, Drogath, then Fabbro with a dwarf | Leveled road, the larger Brak III, a tractor ([Davide, Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) | ⬜ Morning of Jan 1: Gromm measures the road, Drogath starts to level it. The numbers decide the size of the Brak III, named **Ribcage**, with a tipping bed. Tractor: a skull for a nose, one alien motor with one cell, a second one only if needed |
+| Hauling system Mark I | Gromm, Drogath, then Fabbro with a dwarf | Leveled road, the larger Brak III, a tractor ([Davide, Dec 31](decisioni.md#strada-spianata-brak-iii-e-trattore)) | 🔄 Pre-dawn of Jan 1 ✅: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1: Gromm measures the road, Drogath starts to level it. The numbers decide the size of the Brak III, named **Ribcage**, with a tipping bed. Tractor: a skull for a nose, one alien motor with one cell, a second one only if needed |
 
 ## 9. Instruments and welding
 
@@ -167,7 +167,7 @@ Qui sta lo stato di ogni pezzo e chi lo fa adesso. Quanto c'è di ogni cosa sta 
 | Pezzo | Chi | Serve | Stato |
 |---|---|---|---|
 | Nickel-chromium wire | Iris at the wire-drawing bench | The wire already drawn on Dec 21, at the bench | ✅ Afternoon of Dec 31: the wire of Dec 21, at the bench, is wound on the first four heaters. For more wire: the ore vein is in the deep secondary tubes |
-| Heaters | Iris the cores, Fabbro the cages, Baldrik the stands, Lollino switches and fuses | Basalt, mica, steel cages, switch and fuse, like the heater of the strong room | 🔄 Afternoon of Dec 31 ✅: the first four are done, with cages and stands. Evening of Dec 31 ✅: Lollino's switch bases and fuse holders were still damp. Midnight of Dec 31 ✅: he dries and fires them; four more cages and four more cores are ready. Next: the wire on the new cores |
+| Heaters | Iris the cores, Fabbro the cages, Baldrik the stands, Lollino switches and fuses | Basalt, mica, steel cages, switch and fuse, like the heater of the strong room | 🔄 Afternoon of Dec 31 ✅: the first four are done, with cages and stands. Evening of Dec 31 ✅: Lollino's switch bases and fuse holders were still damp. Midnight of Dec 31 ✅: he dries and fires them; four more cages and four more cores are ready. Pre-dawn of Jan 1 ✅: switches and fuse holders are fired. Next: the wire on the new cores |
 | Mounting and wiring | Aeryth, Iris | Copper wire, a branch of the big power plant on the eastern slope | 🔄 Afternoon of Dec 31 ✅: line for four heaters in the residential hall of Zone D, tried with a lamp. Evening of Dec 31 ✅: they stand in place, not wired. **Morning of Jan 1**: Vera mounts switches and fuses and wakes them. Then the bedrooms |
 
 ## In coda
