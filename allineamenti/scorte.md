@@ -26,7 +26,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
 | Raw copper | 2 loads | Rich green ore, heaped dry next to the big arc furnace | Drogath and Gromm, Midnight of Dec 31 | Thick busbars, brass |
 | Copper ingots | 2 loads, not counted | Stacked next to the big arc furnace on the terrace; Lollino names them without a number, Kacia lists copper among the shortages. Twelve thick straps made from them at the Morning of Jan 1 | Lollino to Iris, Pre-dawn of Jan 1 | Cell busbars, wire, brass |
-| Nickel-chromium wire | not counted | What is left of the batch drawn on Dec 21, at the wire-drawing bench; four heaters wound from it. No nickel ore or chromite left on the terrace | Iris, Afternoon of Dec 31 | Electric heaters |
+| Nickel-chromium wire | 0 | All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes | Nymeris to Fabbro, Noon of Jan 1 | Electric heaters |
 | Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
 | Ground bauxite | 0 | The heap went into the third charge of the pressure vessel, now filtered | Nymeris, Midnight of Dec 30 | Alumina |
@@ -43,7 +43,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |
-| Strong caustic soda | 4 jars | Full on the soda shelf at the laboratory. No new full jar since the Noon of Dec 31, with both cells running | Arzazi to Nyx, Pre-dawn of Jan 1 | Alumina from bauxite |
+| Strong caustic soda | about 5 jars | On the soda shelf at the laboratory: 5 full ones told by Arzazi, one more filled by Nyx, one used in the fourth measurement of Prometheus | Arzazi to Nyx, Noon of Jan 1 | Alumina from bauxite |
 | Alumina | under 75 jars | In a lidded steel tub on the terrace: about 45 from before, minus one part in the aluminum cell and one tray in the cryolite, plus the 30 of the third charge | Nymeris to Lollino, Morning of Dec 31 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
@@ -105,7 +105,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Alien power plant | 1, on the Brak II | 1 active cell and 1 auxiliary cell, 2 cores, thick busbars with micro-YBCO mesh, relay assembly and power distribution control unit in place of the tin fuses, alien sensor panel as gauge, pump, tank and fan. It stands in Baldrik's workshop on the terrace, shut and off, closed water loop aboard with pipes on every busbar, output cables back on, bar ammeter and voltmeter mounted. On the Central Promenade Julia's two test loads, 36 strips | Baldrik, Varrik and Aeryth, Midnight of Dec 30 | About 1 megawatt measured, 400 volts; more to come |
+| Alien power plant | 1, on the Brak II | 1 active cell and 1 auxiliary cell, 2 cores, thick busbars with micro-YBCO mesh, relay assembly and power distribution control unit in place of the tin fuses, alien sensor panel as gauge, pump, tank and fan. It stands in Baldrik's workshop on the terrace, shut and off, closed water loop aboard with pipes on every busbar, output cables back on, bar ammeter and voltmeter mounted. Thermal pump and two hand valves aboard. On the Central Promenade Julia's load, twenty four graphite plates in a steel tank | Baldrik, Noon of Jan 1 | Nearly 15 megawatts measured, 400 volts; more to come |
 
 ## Rese per turno
 
@@ -167,6 +167,8 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Lithium chloride, Nyx with fresh acid from rock salt | 1 jar from 1 jar and a half of salt in one turn | Noon of Dec 31 |
 | Potassium salt, Nyx from acid and pearlash | 1 jar in one turn | Afternoon of Dec 31 |
 | Strong caustic soda, Arzazi while Vera teaches him | 1 jar in one turn | Morning of Dec 31 |
+| Strong caustic soda, Arzazi alone with two cells | 1 jar in one turn | Morning of Jan 1 |
+| Strong caustic soda, Nyx boiling the lye of Arzazi's cells | 1 jar in one turn | Noon of Jan 1 |
 | Thin sulfuric acid, Nyx with Arzazi at the lead chamber | 3 jars in one turn | Noon of Dec 30 |
 | Thin sulfuric acid, Nyx alone at the lead chamber | 6 jars in one turn | Midnight of Dec 31 |
 | Strong sulfuric acid, Nyx on the hot plate | 4 jars from 6 of thin acid in one turn | Pre-dawn of Jan 1 |

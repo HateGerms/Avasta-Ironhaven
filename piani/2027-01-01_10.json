@@ -1,0 +1,357 @@
+{
+ "turno": "2027-01-01_10",
+ "destinazioni": [
+  "2027-01-01_14"
+ ],
+ "testi": {
+  "Vera": [
+   "At Baldrik's workbench on the upper forge terrace, Prometheus, his alien power plant, standing beside you shut and off, seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, how such a plant makes its energy. Follow it step by step, from what happens in its heart to the current in the copper bars, until you understand it, the Lexicon at hand for the alien signs. Then tell Baldrik aloud in plain words all that it has shown you and put Cube and Lexicon back in your pack."
+  ],
+  "Nyx": [
+   "In the chemistry laboratory tell Arzazi to keep both brine cells running and fill the next soda jar, his first job. Then on the upper forge terrace, your respirator mask on, smelt the rich green malachite heaped by the big arc furnace, charge after charge all shift, with retort carbon, and the last charge with ground graphite instead. Skim the slag, pour the copper into the ingot molds and tell Iris aloud how many ingots you poured and how the last charge came out."
+  ],
+  "Iris": [
+   "At the milling machine and the drill press on the upper forge terrace make from the copper ingots two pairs of hollow terminal lugs for the output cables of Prometheus, Baldrik's alien power plant, each with a wide water channel inside and two pipe ends, like the hollow blades of your great knife switch. Braze them shut, fill each with water under pressure until it holds dry, and lay them in bast cloth on Baldrik's workbench. Then tell Durin aloud how many lugs hold."
+  ],
+  "Julia": [
+   "In Zone D tell Kacia Binva to weave on, Lollino to fire his dry switch bases and fuse holders in the electric ceramic kiln, and ask Aron which machines he serviced and send him through all the others of Zone D, their first jobs. Then at your workbench put together your new electric motor from the varnished coils that hung to dry, with rotor, shaft, bearings and brushes, and run it on the house current until it hums evenly. Then tell Kacia aloud that the motor runs."
+  ],
+  "Varrik": [
+   "On the upper forge terrace ask Fabbro which tools he lacks and tell him to forge, his first job, four broad steel wheels on two stout axles. Then at the electric arc forges build from angle iron and steel bar the strong flat frame of a great ore cart named Ribcage, 2.6 meters long and 1.2 meters wide, with six deep empty pockets along its sides, a rigid tow bar in front and two thick hinge eyes behind. Rivet every joint, set the frame on trestles and tell Baldrik aloud what Fabbro lacks."
+  ],
+  "Aeryth": [
+   "Lead a calm safety drill through Ironhaven, first on the upper forge terrace, then in the chemistry laboratory, last in the residential hall of Zone D. In each place gather those at work there and walk them once to the ash bin, the first aid kits, the switch that cuts the current and the safest spot under strong rock, until each one can show you all four without help. Then send them back to their work and tell Kacia aloud who can do it all."
+  ],
+  "Drogath": [
+   "In the deep secondary tubes, goggles and mask on, carry your smooth road two meters wide on from your chalk line, from one white cross of Gromm's to the next. At each cut the step, hump or narrow wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick, pack the rubble hard with your rammer and strike the cross out. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses you struck out."
+  ],
+  "Nymeris": [
+   "At the motorized lathe on the upper forge terrace turn with your elven precision from thick steel bar two strong lifting screws, each 1.5 meters long with a broad square thread, that will raise the tipping bed of Ribcage, our new ore cart. Cut for each a deep steel nut, try it until it runs smoothly from end to end, grease all with tallow and wrap them in bast cloth beside Varrik's frame. Then tell Varrik aloud that both screws are ready."
+  ],
+  "Gromm": [
+   "With the Brak, your hovering cart, go down the deep secondary tubes to the square bend and there, goggles and mask on, cut its inner corner well back with your one alien Ray Gun, that melts clean through anything, far from any weak roof, so that a long cart can turn. Smooth the floor with pick and rammer, put the Ray Gun back in your pack, go on to the old ore workings and bring home to the loading bay one full load of copper ore. Then tell Drogath aloud how wide the bend is now."
+  ],
+  "Baldrik": [
+   "At your workbench on the upper forge terrace listen to what Vera tells you of Prometheus and its energy and say it back in a smith's words. Then lay beside the second cart, that stands still, one single alien motor of your four small heavy cylindrical ones and one single alien power cell, whose energy is far beyond any dynamo, and picture them as a slow, mighty tractor that pulls the great ore cart Ribcage home. Tell Varrik aloud every part it wants and put motor and cell back in your pack."
+  ],
+  "Durin": [
+   "On the upper forge terrace melt native iron with retort carbon at a free hearth of the electric arc forges into clean steel, charge after charge, skim the slag and pour it into thick billets. Roll them hot at the motorized rolling mill into broad plates and long flat bars, the ribs and walls of the great tipping bed of Ribcage, our new ore cart, and stack them beside Varrik's frame. Then tell Varrik aloud how many plates and bars lie ready and how much native iron is left."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [
+   1
+  ],
+  "Nyx": [
+   1
+  ],
+  "Iris": [
+   1
+  ],
+  "Julia": [
+   1
+  ],
+  "Varrik": [
+   1
+  ],
+  "Aeryth": [
+   1
+  ],
+  "Drogath": [
+   1
+  ],
+  "Nymeris": [
+   1
+  ],
+  "Gromm": [
+   1
+  ],
+  "Baldrik": [
+   1
+  ],
+  "Durin": [
+   1
+  ]
+ },
+ "verificati": {
+  "Vera": {
+   "1": [
+    2757394179,
+    490,
+    259882828
+   ]
+  },
+  "Nyx": {
+   "1": [
+    2844545897,
+    469,
+    1696423114
+   ]
+  },
+  "Iris": {
+   "1": [
+    2124142839,
+    471,
+    741592058
+   ]
+  },
+  "Julia": {
+   "1": [
+    1140308835,
+    469,
+    4195899686
+   ]
+  },
+  "Varrik": {
+   "1": [
+    1213516759,
+    492,
+    1571754020
+   ]
+  },
+  "Aeryth": {
+   "1": [
+    959592735,
+    444,
+    3731074090
+   ]
+  },
+  "Drogath": {
+   "1": [
+    1576984563,
+    481,
+    3250866154
+   ]
+  },
+  "Nymeris": {
+   "1": [
+    3447881786,
+    442,
+    3269558855
+   ]
+  },
+  "Gromm": {
+   "1": [
+    2373160070,
+    484,
+    2711595963
+   ]
+  },
+  "Baldrik": {
+   "1": [
+    2746845195,
+    495,
+    1044197682
+   ]
+  },
+  "Durin": {
+   "1": [
+    612384838,
+    477,
+    2154737551
+   ]
+  }
+ },
+ "in_breve": {
+  "Vera": [
+   "Asks the Cube how Prometheus makes its energy and tells Baldrik"
+  ],
+  "Nyx": [
+   "Smelts the copper ore, the last charge with graphite instead of charcoal"
+  ],
+  "Iris": [
+   "Makes hollow, water cooled lugs for the output cables of Prometheus"
+  ],
+  "Julia": [
+   "Puts together the new electric motor and hears which machines Aron serviced"
+  ],
+  "Varrik": [
+   "Builds the frame of the Ribcage, the great ore cart"
+  ],
+  "Aeryth": [
+   "Leads the safety drill through the whole house"
+  ],
+  "Drogath": [
+   "Carries the smooth road on from cross to cross"
+  ],
+  "Nymeris": [
+   "Turns the two lifting screws of the tipping bed"
+  ],
+  "Gromm": [
+   "Widens the square bend of the road, then brings a load of copper ore"
+  ],
+  "Baldrik": [
+   "Hears how Prometheus works, then names the parts of the tractor"
+  ],
+  "Durin": [
+   "Melts iron into steel and rolls the plates of the tipping bed"
+  ],
+  "Kacia": [
+   "Weaves on at the loom"
+  ],
+  "Lollino": [
+   "Fires four more sets of switches and fuse holders"
+  ],
+  "Arzazi": [
+   "Keeps both brine cells running and fills the next jar of soda"
+  ],
+  "Aron": [
+   "Service of the machines of Zone D"
+  ],
+  "Fabbro": [
+   "Forges four wheels and two axles for the Ribcage"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    2757394179,
+    490,
+    259882828
+   ]
+  ],
+  "Nyx": [
+   [
+    2844545897,
+    469,
+    1696423114
+   ]
+  ],
+  "Iris": [
+   [
+    2124142839,
+    471,
+    741592058
+   ]
+  ],
+  "Julia": [
+   [
+    1140308835,
+    469,
+    4195899686
+   ]
+  ],
+  "Varrik": [
+   [
+    1213516759,
+    492,
+    1571754020
+   ]
+  ],
+  "Aeryth": [
+   [
+    959592735,
+    444,
+    3731074090
+   ]
+  ],
+  "Drogath": [
+   [
+    1576984563,
+    481,
+    3250866154
+   ]
+  ],
+  "Nymeris": [
+   [
+    3447881786,
+    442,
+    3269558855
+   ]
+  ],
+  "Gromm": [
+   [
+    2373160070,
+    484,
+    2711595963
+   ]
+  ],
+  "Baldrik": [
+   [
+    2746845195,
+    495,
+    1044197682
+   ]
+  ],
+  "Durin": [
+   [
+    612384838,
+    477,
+    2154737551
+   ]
+  ],
+  "Kacia": [
+   [
+    2719785205,
+    228,
+    3674242504
+   ]
+  ],
+  "Lollino": [
+   [
+    2719785205,
+    228,
+    3674242504
+   ]
+  ],
+  "Arzazi": [
+   [
+    3275291609,
+    115,
+    1258349330
+   ]
+  ],
+  "Aron": [
+   [
+    2719785205,
+    228,
+    3674242504
+   ]
+  ],
+  "Fabbro": [
+   [
+    2704872650,
+    227,
+    1235822179
+   ]
+  ]
+ },
+ "in_piu": {},
+ "riletti_al": {
+  "Vera": {
+   "1": "2027-01-01_10"
+  },
+  "Nyx": {
+   "1": "2027-01-01_10"
+  },
+  "Iris": {
+   "1": "2027-01-01_10"
+  },
+  "Julia": {
+   "1": "2027-01-01_10"
+  },
+  "Varrik": {
+   "1": "2027-01-01_10"
+  },
+  "Aeryth": {
+   "1": "2027-01-01_10"
+  },
+  "Drogath": {
+   "1": "2027-01-01_10"
+  },
+  "Nymeris": {
+   "1": "2027-01-01_10"
+  },
+  "Gromm": {
+   "1": "2027-01-01_10"
+  },
+  "Baldrik": {
+   "1": "2027-01-01_10"
+  },
+  "Durin": {
+   "1": "2027-01-01_10"
+  }
+ },
+ "aperti": []
+}
