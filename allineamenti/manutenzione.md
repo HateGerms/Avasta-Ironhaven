@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [01/01/27 · 14](../registri/2027-01-01_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [01/01/27 · 18](../registri/2027-01-01_18.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **17 postazioni** · 37 macchinari registrati. 29 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **30**.
 
@@ -117,10 +117,10 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [01/01/27 · 14](../registri/2027-01-01_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nyx ci fonde quattro cariche di malachite |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [01/01/27 · 18](../registri/2027-01-01_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nyx ci fonde quattro cariche di malachite |
 | [Cooling beds](../fonti/05.md#L62) · letti | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | Midnight del 31: Nymeris mette le guarnizioni nuove al coperchio e alla vasca |
-| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
+| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [01/01/27 · 18](../registri/2027-01-01_18.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | Evening del 1 gennaio: accesa, accanto a Lollino |
 
 ### Sollevamento sulla terrazza
 
@@ -129,7 +129,7 @@ Fonderia, Upper forge terrace
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
 | [Gantry crane](../fonti/05.md#L62) ★ · gru | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 06/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
-| [Geared capstan winch 8 to 1](../fonti/05.md#L75) ★ · argano | [01/01/27 · 10](../registri/2027-01-01_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Noon del 1 gennaio: porta Prometheus giù e su |
+| [Geared capstan winch 8 to 1](../fonti/05.md#L75) ★ · argano | [01/01/27 · 18](../registri/2027-01-01_18.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Evening del 1 gennaio: Gromm e Nyx ci portano su due carichi di ferro nativo |
 
 ### Formatura dei metalli
 
@@ -137,10 +137,10 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | [01/01/27 · 14](../registri/2027-01-01_14.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | [01/01/27 · 18](../registri/2027-01-01_18.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | Evening del 1 gennaio: Iris ci fa gli attrezzi di Fabbro |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [31/12/26 · 10](../registri/2026-12-31_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 05/01/27 | Affiancato | service fatto al Noon |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [01/01/27 · 10](../registri/2027-01-01_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Noon del 1 gennaio: il filo al nichel-cromo è finito |
-| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Durin ci fa piastre e barre |
+| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [01/01/27 · 18](../registri/2027-01-01_18.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Evening del 1 gennaio: Nyx ci fa sei piastre |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
 | [Screw press](../fonti/05.md#L81) · vite | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
 
@@ -178,8 +178,8 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Lead screw lathe](../fonti/05.md#L65) ★ · tornio | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nymeris ci fa le viti del Ribcage |
-| [Milling machine](../fonti/05.md#L66) ★ · fresa | [01/01/27 · 14](../registri/2027-01-01_14.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
+| [Lead screw lathe](../fonti/05.md#L65) ★ · tornio | [01/01/27 · 18](../registri/2027-01-01_18.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Evening del 1 gennaio: Iris gli assi, Nymeris la seconda vite |
+| [Milling machine](../fonti/05.md#L66) ★ · fresa | [01/01/27 · 18](../registri/2027-01-01_18.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | Evening del 1 gennaio: Nymeris ci taglia i primi ingranaggi di Skullhauler |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | [01/01/27 · 06](../registri/2027-01-01_06.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
 | [Pillar drill press](../fonti/05.md#L69) ★ · trapano | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
 | [Motorized grinding stand](../fonti/05.md#L74) · mola | [31/12/26 · 10](../registri/2026-12-31_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 05/01/27 | Affiancato | service fatto al Noon |

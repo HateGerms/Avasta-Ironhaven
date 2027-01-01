@@ -1,0 +1,232 @@
+{
+ "turno": "2027-01-01_18",
+ "destinazioni": [
+  "2027-01-01_22"
+ ],
+ "testi": {
+  "Vera": [
+   "First of all by telephone tell Kacia Binva to weave on and Arzazi to fill the next jar of soda. Then on the Central Promenade, Prometheus, Baldrik's alien power plant, still shut and off, read with your Lexicon the tuning signs on its three motor regulators and guide his hands until each is set to its fullest. From behind the blast shield read the glowing monitor panel aloud at every step of the great load test, in plain words and numbers, and every sign you had never seen glow."
+  ],
+  "Nyx": [
+   "On the upper forge terrace tell Fabbro to finish his four wheels, his first job, and roll them to Varrik's frame, and Lollino to fire his lidded jars. Then build beside the frame the tipping bed of Ribcage, our great ore cart, an open steel box 2.5 meters long, 1.2 wide and 75 centimeters deep, the long flat bars bent hot into strong ribs, the broad plates riveted inside them with a rounded floor. Rivet two stout lugs to its rear for the hinge eyes and tell Nymeris aloud how it looks."
+  ],
+  "Iris": [
+   "On the Central Promenade, aboard the Brak II, its alien power plant shut and off, turn both your hand valves open, so that the electric pump and Durin's thermal pump drive the water together. Lower with steel tongs one single Frozen Ember, that freezes the very air around it, into the copper pocket in the plant's great water tank. Then from behind the blast shield watch the water all through the great load test, tell Baldrik aloud how cold it runs and put the Frozen Ember back in your pack."
+  ],
+  "Julia": [
+   "On the Central Promenade, in a lye protective set, stir one jar of strong caustic soda lye from the laboratory into your steel tank. Then from behind the blast shield lower your twenty four graphite plates by the hand wheel a whole hand's breadth at a time, calling every step aloud, down to five or six, as deep as your first plates went. If the plant still carries them, lift them, let Varrik open his switch, stir in two more jars, lower them again and tell Baldrik how deep they went."
+  ],
+  "Varrik": [
+   "On the Central Promenade bolt Iris's knife switch straight onto the two new output bars of Baldrik's alien power plant, shut and off, and onto Julia's long copper bars. Lead cold cistern water by hoses through its hollow blades and the pipes along her bars, apart from the plant's own closed loop. Then from behind the blast shield swing it shut when Aeryth wakes the plant and watch with your dwarven eye bars and blades, telling Baldrik aloud how they bear it, until all plates are down."
+  ],
+  "Aeryth": [
+   "On the Central Promenade lower with steel tongs one single Frozen Ember, that freezes the very air around it, into the copper pocket of Durin's thermal pump aboard the Brak II. Then from behind the blast shield wake Baldrik's alien power plant with your remote control, read volts and amperes aloud at every step of Julia's plates and chalk each pair on the shield, until all are down. Stop it, tell Baldrik every pair and how each bus bar feels and put the Frozen Ember back in your pack."
+  ],
+  "Drogath": [
+   "In the deep secondary tubes, goggles and mask on, carry your smooth road, three meters wide, on through the last fourteen chalk crosses to the old ore workings. At each narrow place cut the step, hump or wall away with your one charged alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick and pack the rubble hard with your rammer. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace ask Aron which machines of Zone D he serviced and send him, his first job, to the lathe bed boring machine. Then at the motorized lathe and milling machine turn from thick steel billet two broad flat rings that glide on each other as a turntable for the front axle of Ribcage, our great ore cart, and one stout king pin that holds them. Grease them with tallow, swing them until they glide smoothly and tell Nyx aloud how they turn and how many wheels stand ready."
+  ],
+  "Gromm": [
+   "First of all with the motorized capstan winch lower Baldrik's alien power plant on the Brak II, shut and off, down the skid way from the upper forge terrace to the blast shield on the Central Promenade. Then open wide every water hose from the Zone D cistern into Julia's long steel tank and from behind the shield keep it full to the brim all through the great load test. At the end haul the plant back up with the same motorized winch to Baldrik's workbench and tell him aloud how it rode."
+  ],
+  "Baldrik": [
+   "On the Central Promenade lead from behind the blast shield the fifth load test of Prometheus, your alien power plant on the Brak II, fan and both pumps running, one active and one auxiliary cell in. As Aeryth wakes it and Julia lowers her plates deep into stronger lye, watch your alien monitor panel and feel with your structural intuition how cores, bars and water answer, until all are down. Then say in your own words how much power Prometheus gave and how much more is in it."
+  ],
+  "Durin": [
+   "On the Central Promenade, your shield Ironcrown's Aegis before you, wake your thermal pump aboard the Brak II before the great load test. Set with long tongs one single Boiling Stone, that bursts water into steam, into its steel cage as Aeryth lowers one Frozen Ember into its copper pocket. All through the test watch its valves and the steam pipe that goes down into the plant's tank and tell Baldrik aloud what you see, then put the Boiling Stone, wrapped dry, back in your pack."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Reads the tuning signs of the regulators, then the alien panel aloud during the fifth measurement"
+  ],
+  "Nyx": [
+   "Builds the tipping bed of the Ribcage"
+  ],
+  "Iris": [
+   "Opens both pumps and cools the plant's tank with one Frozen Ember"
+  ],
+  "Julia": [
+   "Lowers the graphite plates twice as deep, into stronger soda, for the fifth measurement"
+  ],
+  "Varrik": [
+   "Joins the switch to the new output bars and watches them under load"
+  ],
+  "Aeryth": [
+   "Wakes Prometheus and chalks volts and amperes at every step"
+  ],
+  "Drogath": [
+   "Clears the last fourteen crosses of the road"
+  ],
+  "Nymeris": [
+   "Makes the turntable that lets the front axle of the Ribcage steer"
+  ],
+  "Gromm": [
+   "Brings Prometheus down and up again with the motor winch, and keeps the tank full"
+  ],
+  "Baldrik": [
+   "Leads the fifth measurement of Prometheus and says how much more is in it"
+  ],
+  "Durin": [
+   "Runs the thermal pump and watches its steam go back into the tank"
+  ],
+  "Kacia": [
+   "Weaves on at the loom"
+  ],
+  "Lollino": [
+   "Fires the lidded jars"
+  ],
+  "Arzazi": [
+   "Fills the next jar of soda"
+  ],
+  "Aron": [
+   "Lathe bed boring machine"
+  ],
+  "Fabbro": [
+   "Finishes the four wheels of the Ribcage"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    1782875322,
+    483,
+    2049048737
+   ]
+  ],
+  "Nyx": [
+   [
+    1072387783,
+    489,
+    3958096014
+   ]
+  ],
+  "Iris": [
+   [
+    430792348,
+    495,
+    3591742373
+   ]
+  ],
+  "Julia": [
+   [
+    2638427341,
+    488,
+    3661121896
+   ]
+  ],
+  "Varrik": [
+   [
+    3122997126,
+    489,
+    3082075763
+   ]
+  ],
+  "Aeryth": [
+   [
+    507542018,
+    489,
+    3941055665
+   ]
+  ],
+  "Drogath": [
+   [
+    873963722,
+    469,
+    3214941751
+   ]
+  ],
+  "Nymeris": [
+   [
+    1936046545,
+    491,
+    93062102
+   ]
+  ],
+  "Gromm": [
+   [
+    476320699,
+    491,
+    1182708584
+   ]
+  ],
+  "Baldrik": [
+   [
+    1683150180,
+    480,
+    1194495759
+   ]
+  ],
+  "Durin": [
+   [
+    1050207910,
+    482,
+    3379185291
+   ]
+  ],
+  "Kacia": [
+   [
+    3593588816,
+    95,
+    1667955287
+   ]
+  ],
+  "Lollino": [
+   [
+    4104400363,
+    150,
+    2087241792
+   ]
+  ],
+  "Arzazi": [
+   [
+    3593588816,
+    95,
+    1667955287
+   ]
+  ],
+  "Aron": [
+   [
+    1632874531,
+    134,
+    2821388192
+   ]
+  ],
+  "Fabbro": [
+   [
+    4104400363,
+    150,
+    2087241792
+   ]
+  ]
+ }
+}
