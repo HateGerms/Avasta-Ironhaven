@@ -23,9 +23,9 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Jan 1 | Tools, selectors |
-| Native iron | up to 6 loads | 4 loads at the big arc furnace, partly used by Durin; 2 at the loading bay | Gromm, Pre-dawn of Dec 28 | Steel |
-| Raw copper | 2 loads | Rich green ore, heaped dry next to the big arc furnace | Drogath and Gromm, Midnight of Dec 31 | Thick busbars, brass |
-| Copper ingots | 2 loads, not counted | Stacked next to the big arc furnace on the terrace; Lollino names them without a number, Kacia lists copper among the shortages. Twelve thick straps made from them at the Morning of Jan 1 | Lollino to Iris, Pre-dawn of Jan 1 | Cell busbars, wire, brass |
+| Native iron | 2 loads | At the loading bay of Zone D; on the terrace only a few scraps are left | Durin to Varrik, Afternoon of Jan 1 | Steel |
+| Raw copper | 2 loads | Rich green ore at the loading bay of Zone D, from the Morning and the Afternoon of Jan 1; what is left of the heap by the big arc furnace is not told | Gromm to Drogath, Afternoon of Jan 1 | Thick busbars, brass |
+| Copper ingots | 18 new, rest not counted | Next to the big arc furnace on the terrace: 18 poured by Nyx, besides what was left of the older ones after the twelve straps and the four hollow lugs | Nyx to Iris, Afternoon of Jan 1 | Cell busbars, wire, brass |
 | Nickel-chromium wire | 0 | All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes | Nymeris to Fabbro, Noon of Jan 1 | Electric heaters |
 | Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
@@ -95,7 +95,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Electric motors | 13 | All finished: the twelfth is on the ball mill; the thirteenth drives the hood fan; the eleventh drives the power plant fan on the Brak II | Aeryth, Evening of Dec 29 | Machines, testing the source |
+| Electric motors | 14 | All finished: the fourteenth is at Julia's workbench in Zone D, free; the twelfth is on the ball mill; the thirteenth drives the hood fan; the eleventh drives the fan of Prometheus | Julia, Afternoon of Jan 1 | Machines, testing the source |
 | Insulated copper wire | partly used | Varrik's spools | Varrik's Gear | Telephone, motors |
 | Insulated telephone line | 46 m | 65 new meters minus the 19 laid in the Morning of Dec 28 | Aeryth, Morning of Dec 28 | Telephone, finished |
 | Graphite parts for the cell | 9 anodes, 3 slabs | The anodes hang from the frame, the 3 cathode slabs are bolted to the cell floor | Iris, Midnight of Dec 29 | Aluminum cell |
@@ -133,6 +133,8 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Copper from malachite, Nymeris at the big arc furnace | 28 ingots in one turn | Noon of Dec 29 |
 | Copper from malachite, Varrik at the big arc furnace | 32 ingots and 12 switches forged in one turn, from 1 load | Noon of Dec 30 |
 | Copper from malachite, Nymeris at the electric arc forges | 18 ingots in one turn | Evening of Dec 30 |
+| Copper from malachite, Nyx at the big arc furnace | 18 ingots from 4 charges in one turn; the charge with ground graphite is cleaner but slower | Afternoon of Jan 1 |
+| Steel from native iron, Durin at the arc forges and the rolling mill | 4 broad plates and 6 long flat bars in one turn | Afternoon of Jan 1 |
 | Copper bars, Drogath at the rolling mill | 2 bars of 3 meters from 10 ingots in one turn | Evening of Dec 30 |
 | Lithium in the electric kiln, Julia | one batch of 15 jars roasted and a second one started in one turn | Evening of Dec 29 |
 | Lithium ore at the ball mill, Drogath | a heap 📜 "massive" of powder in one turn, together with opening the pressure vessel; weight not told | Afternoon of Dec 29 |

@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [01/01/27 · 10](../registri/2027-01-01_10.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [01/01/27 · 14](../registri/2027-01-01_14.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **17 postazioni** · 37 macchinari registrati. 29 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **30**.
 
@@ -24,7 +24,7 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 
 - **Scadute, da far nominare** · nessuna
 - **Scadono domani, 02/01** · Mark II Cavern Dynamo
-- **Poi** · Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Second turbine · 03/01; Lathe bed boring machine · 04/01; Motorized spinning wheel · 04/01; Bench shear · 05/01; Gantry crane · 05/01; Older DC motor driven automated rolling mill · 05/01; Motorized grinding stand · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Pillar drill press · 05/01; Screw press · 05/01; Horizontal boring machine · 06/01; Big arc furnace · 06/01; Geared capstan winch 8 to 1 · 06/01; Two diaphragm brine cells · 06/01; Telephone selector switchboard · 06/01; Electric ceramic kiln · 06/01; Steel pressure digester · 06/01; Milling machine · 06/01; Cooling beds · 06/01; Motorized trip hammer · 06/01; Ball mill · 06/01; Deep hole barrel boring rig · 06/01; Charging and motor testing station · 06/01; Lead screw lathe · 06/01; Wire drawing bench · 06/01
+- **Poi** · Eastern brick kiln (fuori casa) · 03/01; Great power plant (fuori casa) · 03/01; Stamp mill (fuori casa) · 03/01; Great Magma Furnace (fuori casa) · 03/01; Magma power plant (fuori casa) · 03/01; Iron charcoal retort (fuori casa) · 03/01; Second turbine · 03/01; Lathe bed boring machine · 04/01; Motorized spinning wheel · 04/01; Bench shear · 05/01; Motorized grinding stand · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Screw press · 05/01; Horizontal boring machine · 06/01; Big arc furnace · 06/01; Geared capstan winch 8 to 1 · 06/01; Two diaphragm brine cells · 06/01; Telephone selector switchboard · 06/01; Electric ceramic kiln · 06/01; Steel pressure digester · 06/01; Milling machine · 06/01; Gantry crane · 06/01; Older DC motor driven automated rolling mill · 06/01; Cooling beds · 06/01; Motorized trip hammer · 06/01; Ball mill · 06/01; Deep hole barrel boring rig · 06/01; Charging and motor testing station · 06/01; Lead screw lathe · 06/01; Wire drawing bench · 06/01; Pillar drill press · 06/01
 
 **Proposta per Aron** · Resto della casa, tutta la zona, 4 macchine. Scadute o in scadenza domani · Mark II Cavern Dynamo. Service della zona intera, con la parola «service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti.
 
@@ -117,7 +117,7 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [01/01/27 · 06](../registri/2027-01-01_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Morning del 1 gennaio: freddo, accanto si segano le piastre di grafite |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [01/01/27 · 14](../registri/2027-01-01_14.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nyx ci fonde quattro cariche di malachite |
 | [Cooling beds](../fonti/05.md#L62) · letti | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | Midnight del 31: Nymeris mette le guarnizioni nuove al coperchio e alla vasca |
 | [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
@@ -128,7 +128,7 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Gantry crane](../fonti/05.md#L62) ★ · gru | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
+| [Gantry crane](../fonti/05.md#L62) ★ · gru | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 06/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
 | [Geared capstan winch 8 to 1](../fonti/05.md#L75) ★ · argano | [01/01/27 · 10](../registri/2027-01-01_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Noon del 1 gennaio: porta Prometheus giù e su |
 
 ### Formatura dei metalli
@@ -137,10 +137,10 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Motorized trip hammer](../fonti/05.md#L64) · maglio | [01/01/27 · 06](../registri/2027-01-01_06.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
+| [Motorized trip hammer](../fonti/05.md#L64) · maglio | [01/01/27 · 14](../registri/2027-01-01_14.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
 | [Bench shear](../fonti/05.md#L67) · cesoia | [31/12/26 · 10](../registri/2026-12-31_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 05/01/27 | Affiancato | service fatto al Noon |
 | [Wire drawing bench](../fonti/05.md#L67) · trafila | [01/01/27 · 10](../registri/2027-01-01_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Noon del 1 gennaio: il filo al nichel-cromo è finito |
-| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [31/12/26 · 18](../registri/2026-12-31_18.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 05/01/27 | Affiancato | Evening del 31: Durin ci fa le due sbarre della centrale |
+| [Older DC motor driven automated rolling mill](../fonti/05.md#L68) ★ · laminatoio | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Durin ci fa piastre e barre |
 | [Motorized crank press](../fonti/05.md#L70) ★ · pressa | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
 | [Screw press](../fonti/05.md#L81) · vite | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
 
@@ -178,10 +178,10 @@ Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Lead screw lathe](../fonti/05.md#L65) ★ · tornio | [01/01/27 · 10](../registri/2027-01-01_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Noon del 1 gennaio: Iris ci tornisce il crogiolo di grafite |
-| [Milling machine](../fonti/05.md#L66) ★ · fresa | [01/01/27 · 06](../registri/2027-01-01_06.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
+| [Lead screw lathe](../fonti/05.md#L65) ★ · tornio | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nymeris ci fa le viti del Ribcage |
+| [Milling machine](../fonti/05.md#L66) ★ · fresa | [01/01/27 · 14](../registri/2027-01-01_14.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
 | [Horizontal boring machine](../fonti/05.md#L67) · alesa | [01/01/27 · 06](../registri/2027-01-01_06.md) | [01/01/27 · 06](../registri/2027-01-01_06.md) | 06/01/27 | Affiancato | service fatto al Morning |
-| [Pillar drill press](../fonti/05.md#L69) ★ · trapano | [31/12/26 · 10](../registri/2026-12-31_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 05/01/27 | Affiancato | service fatto al Noon |
+| [Pillar drill press](../fonti/05.md#L69) ★ · trapano | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
 | [Motorized grinding stand](../fonti/05.md#L74) · mola | [31/12/26 · 10](../registri/2026-12-31_10.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 05/01/27 | Affiancato | service fatto al Noon |
 
 ### Banco di ricarica
@@ -231,7 +231,7 @@ Laboratorio
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [01/01/27 · 10](../registri/2027-01-01_10.md) | — | 06/01/27 | Aron | Noon del 1 gennaio: le fa andare Arzazi |
+| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [01/01/27 · 14](../registri/2027-01-01_14.md) | — | 06/01/27 | Aron | Afternoon del 1 gennaio: le fa andare Arzazi |
 
 ### Fucina elettrica
 

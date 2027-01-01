@@ -2,50 +2,50 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2027-01-01_10 · Noon del 1 gennaio 2027 · Atlas · 10 riusciti su 11, 1 in parte ([registro](registri/2027-01-01_10.md))
+**Ultimo turno verificato** · 2027-01-01_14 · Afternoon del 1 gennaio 2027 · Atlas · 10 riusciti su 11, 1 in parte ([registro](registri/2027-01-01_14.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Afternoon del 1 gennaio alle 14:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-01_10.json)).
+**Prossimi turni** · Evening del 1 gennaio alle 18:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-01_14.json)).
 
 ## Ordini che girano
 
-| Chi | Afternoon del 1 gennaio |
+| Chi | Evening del 1 gennaio |
 |---|---|
-| Vera | Asks the Cube how Prometheus makes its energy and tells Baldrik |
-| Nyx | Smelts the copper ore, the last charge with graphite instead of charcoal |
-| Iris | Makes hollow, water cooled lugs for the output cables of Prometheus |
-| Julia | Puts together the new electric motor and hears which machines Aron serviced |
-| Varrik | Builds the frame of the Ribcage, the great ore cart |
-| Aeryth | Leads the safety drill through the whole house |
-| Drogath | Carries the smooth road on from cross to cross |
-| Nymeris | Turns the two lifting screws of the tipping bed |
-| Gromm | Widens the square bend of the road, then brings a load of copper ore |
-| Baldrik | Hears how Prometheus works, then names the parts of the tractor |
-| Durin | Melts iron into steel and rolls the plates of the tipping bed |
+| Vera | Asks the Cube which alien artifacts can make Prometheus greater, one at a time |
+| Nyx | Melts native iron into steel and rolls more plates for the Ribcage |
+| Iris | Makes the wheelwright's tools for Fabbro and two solid axles |
+| Julia | Wires the cooling fan to Prometheus itself and runs it with the pump |
+| Varrik | Puts two thick, water cooled copper bars in place of the cables that ran hot |
+| Aeryth | Rebuilds the great ammeter, to read up to 200,000 amperes |
+| Drogath | Carries the smooth road on, twenty six crosses left |
+| Nymeris | Finishes the second lifting screw, then cuts the first gears of Skullhauler |
+| Gromm | Brings up the native iron, then a load of copper ore |
+| Baldrik | Lays alien mesh on the new output bars and fills the water loop |
+| Durin | Leads the steam of the thermal pump back into the plant's tank |
 
 ## Com'è andato l'ultimo turno
 
-Noon del 1 gennaio: 10 riusciti su 11, 1 in parte. Ordini, racconto e numeri nel [registro](registri/2027-01-01_10.md).
-- **Nymeris** · in parte · No nickel chromium wire is left at the bench, so the cores stay bare beside their cages
+Afternoon del 1 gennaio: 10 riusciti su 11, 1 in parte. Ordini, racconto e numeri nel [registro](registri/2027-01-01_14.md).
+- **Nymeris** · in parte · The first runs smoothly in its nut, the second is on the lathe
 
 ## Posizioni e salute
 
-Dalle schede lette dopo il Noon ([lettura](letture/2027-01-01_10.json)).
+Dalle schede lette dopo l'Afternoon ([lettura](letture/2027-01-01_14.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, Chemistry Laboratory Zone 3 | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
-| Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Drogath | Ironhaven, Zone D loading bay | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Gromm | Ironhaven, Zone D loading bay | Volcanic Mouth | Healthy |
 | Baldrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Durin | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
+| Durin | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 
 ## In attesa di Davide
 
@@ -55,14 +55,13 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **How Prometheus makes its energy** · entro l'Afternoon del 1 gennaio · Afternoon of Jan 1, after the fourth measurement, plant shut and off
-- **Home safety** · entro l'Afternoon del 1 gennaio · Aeryth leads the drill, terrace, laboratory and Zone D
-- **Hauling system Mark I** · entro l'Afternoon del 1 gennaio · Frame and wheels of the Ribcage, lifting screws, steel for the bed, the road from cross to cross, the bend widened
-- **Prometheus, the alien power plant** · entro l'Evening del 1 gennaio · Iris makes hollow lugs with water inside
-- **Useful artifacts, from the Cube** · entro l'Evening del 1 gennaio · Evening of Jan 1, after the answer on the energy
+- **Prometheus, the alien power plant** · entro l'Evening del 1 gennaio · New output bars with mesh and water, ammeter up to 200,000 amperes, fan, steam pipe
+- **Useful artifacts, from the Cube** · entro l'Evening del 1 gennaio · Vera searches the Cube for which artifacts make Prometheus greater, one at a time, always with the number
 - **Training Doghdba and Zippy to hunt** · entro l'Evening del 1 gennaio · Brought back to Davide, who decides when it starts
+- **Hauling system Mark I** · entro l'Evening del 1 gennaio · Wheelwright's tools, axles, wheels, second screw, steel, first gears of Skullhauler
 - **Aluminum-lithium alloy** · entro la Midnight del 1 gennaio · Lithium sealed, crucible, cradle and mold ready since the Noon of Jan 1
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
+- **Home safety** · entro il Pre-dawn del 2 gennaio · One of ours walks the two trolls to the four places in Zone D
 - **Arzazi at the soda cells** · entro il Pre-dawn del 2 gennaio · Morning of Jan 1: he filled one jar by himself
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
@@ -71,7 +70,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Measured power, Cooling for more than one megawatt; da fare 1, fatti 17
+- **Brak II primary source** · si lavora a: Pump driven by the source, Measured power, Cooling for more than one megawatt; da fare 1, fatti 18
 - **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Big aluminum cell, Small lithium cell; da fare 0, fatti 11
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito
@@ -89,7 +88,7 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Noon del 1: Strong caustic soda, Alien power plant, Nickel-chromium wire.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Afternoon del 1: Native iron, Raw copper, Copper ingots, Electric motors.
 - Shortages, Pre-dawn of Jan 1: copper ingots, heavy cured hides, seasoned firewood, bast cloth, sinew and raw combed fiber.
 
 ## Macchine

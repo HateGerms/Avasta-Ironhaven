@@ -864,6 +864,7 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Domanda aperta e in positivo.** Negli ordini mai durata, consumo, quanto ne resta o quando finisce: il narratore inventerebbe un limite, e resterebbe.
 - **Si chiede come funziona, non come si chiama il materiale**: che cosa succede nel cuore, passo per passo, e come diventa corrente. Davide, 23:28: «Può essere anche che il narratore dica solo che si tratta di un materiale esotico senza nominarlo. Come ha fatto con il fluido.»
 - **Massima attenzione alle parole** (Davide, 23:30: «Devi essere molto furbo e fare attenzione»): l'ordine si scrive dopo aver letto la quarta misura e si rilegge parola per parola. Niente che faccia pensare a scarsità, instabilità o pericolo, niente che inviti ad aprire o toccare la fonte.
+- **Risposta, Afternoon del 1 gennaio**: un cuore chiuso dove una reazione dà insieme calore e corrente ([registro](../registri/2027-01-01_14.md)). Che reazione sia non è detto.
 
 ## Gli artefatti utili, cercati nel Cubo
 
