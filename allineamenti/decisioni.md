@@ -12,7 +12,7 @@ Davide ha chiesto di salvare subito su GitHub e verificare ogni decisione, prefe
 
 1. **Decisione chiara.** Salvare nella stessa risposta, senza chiedere un secondo assenso e senza aspettare la fine del turno. Vale anche per una conferma riferita a una proposta precisa. Se un messaggio contiene più decisioni, verificare ciascuna separatamente.
 2. **Dubbio sull'intenzione o sulla portata.** Fare una sola domanda mirata con il proprio consiglio. Trattare subito le parti chiare e indipendenti. Per la parte incerta applicare la [delega in assenza di Davide](#autonomia-in-assenza-di-davide).
-3. **Domanda, esempio, ipotesi o proposta ancora aperta.** Rispondere senza modifiche. Non interpretare il silenzio come approvazione. Le cronache e i messaggi di terzi non costituiscono direttive di Davide.
+3. **Domanda, esempio, ipotesi o proposta ancora aperta.** Rispondere senza modifiche. Nemmeno un commento o una precisazione su una cosa che già non si fa diventa una decisione: «Non devi mettere nelle decisioni tutto quello che dico» (Davide, 1 gennaio 2027). Non interpretare il silenzio come approvazione. Le cronache e i messaggi di terzi non costituiscono direttive di Davide.
 
 ### Dove salvare
 
@@ -840,29 +840,17 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 
 ## Strada spianata, Brak III e trattore
 
-**Davide, 31 dicembre 2026, 19:42 di Dublino**, sul trasporto del minerale: «Entrambi. Spianiamo la strada, facciamo un BRAK III molto più grande. E facciamo in trattore.» Alle 19:54, visto il piano: «Eccoci qui. Mark I del.sistema.di trasporto.» È il nome dell'insieme: strada, Brak III e trattore.
+**Davide, 31 dicembre 2026, 19:42 di Dublino**: «Entrambi. Spianiamo la strada, facciamo un BRAK III molto più grande. E facciamo in trattore.» Alle 19:54 il nome dell'insieme: Mark I del sistema di trasporto. Il 1 gennaio lo scopo: «deve amplificare esponenzialmente la raccolta di materiali.» Il disegno lo tiene il thread della tecnologia, lo stato i [progetti](progetti.md).
 
-- **Morning del 1 gennaio**: Gromm misura la strada della vena mentre porta un carico (punto più stretto, curva più secca, gradini), Drogath comincia a spianarla con un Ray Gun e il piccone.
-- **Prima le misure, poi il Brak III**: la strada decide quanto può essere grande, quindi nessun ordine per telaio o trattore prima dei numeri di Gromm.
-- Fino ad allora il Brak di oggi viaggia com'è, e il secondo carro resta fermo: è il telaio proposto per il trattore. Alle 19:55: «Che abbiano tutti gli strumenti adatti per il lavoro»: al Pre-dawn del 1 gennaio si fanno due mazzapicchi, due paia d'occhiali e l'asta per misurare; al Morning i guanti per Drogath. Il progetto lo tiene il thread della tecnologia.
-- **Motore del trattore** (Davide, 22:57): «Ok. Ma facciamolo bello. Cosa suggerisci?», alla proposta di un motore alieno con una cella, e un secondo motore solo se non basta. È un'eccezione per il trattore: per le altre macchine i motori alieni [restano a Baldrik](tecnologia.md). Muso a teschio (Davide, 22:58): «Teschio. Alla mad max». **Si chiama Skullhauler** (1 gennaio 2027, 👍 di Davide alla proposta delle 11:01, riferito dal coordinatore). Negli ordini, la prima volta: 📝 "Skullhauler, our swift, mighty tractor", mai «slow».
-- **Il Brak III si chiama Ribcage** (Davide, 23:00): «Ribcage. Ribaltabile». Capiente, e col cassone che si ribalta per scaricare.
-- **Il Ribcage va su ruote, senza Repel Stones** (Davide, 1 gennaio 2027, 15:17): «Certo. Ruote. Le Stones le teniamo per qualcosa altro.» Quattro ruote, l'asse davanti che sterza con la barra di traino, un freno dietro.
-- **A che serve tutto il sistema** (Davide, 1 gennaio 2027, 15:27): «L unica cosa è che questo sistema di trasporto deve amplificare esponenzialmente la raccolta di materiali.» È il metro con cui si giudicano carro, trattore e strada.
-- **Skullhauler va sui cingoli**: è il disegno che Davide ha visto, e alla domanda se restavano ha risposto che è tutto a posto (1 gennaio, 15:27, letto dal thread della tecnologia).
-- **Skullhauler è grande, veloce e a due posti** (Davide, 1 gennaio 2027, 16:00-16:02): «il trattore lo facciamo a due posti, vero?» e «non deve essere lentissimo», «lo voglio bello grande, spazioso, con i sedili magari ribaltabili, così di emergenza ci si può dormire», posto per un medikit. «Stavo anche pensando di attaccarci una delle Gatling gun sopra», e al posto del vetro qualcosa che faccia da scudo. Per questo la strada passa da due a tre metri: è una scelta di progetto di Claude. Uno o due motori alieni: lo decide Davide.
-- **La batteria che finisce** (Davide, 1 gennaio 2027, 16:19): «Una normale.una ausiliaria. Quando finisce la carica dalla prima abbiamo ancora la ausiliaria. E la portiamo a ricaricare.» Alle 16:22 chiede di tenerne conto negli ordini. Da quando Skullhauler cammina, l'ordine di chi guida contiene la leva che passa all'ausiliaria e chiede di dire a voce su quale lato sta; se è sull'ausiliaria si torna a casa, e al turno dopo Baldrik ricarica la cella vuota alla stazione e la rimette. Mai chiedere quanto dura una carica: il narratore ne farebbe un limite.
-- **Macchina da scavo, dopo Skullhauler** (Davide, 1 gennaio 2027, 15:32): «Si.», alla proposta di farla come passo dopo, con un motore alieno solo. È la seconda eccezione per i motori alieni, dopo il trattore. Prima Baldrik dice a voce quali pezzi vuole, dal Morning del 2 gennaio, in un turno in cui non serve alla quinta misura.
-- **Alluminio-litio già in casa**: nel Brak III vanno le barre, il pezzo col gancio di Iris, i supporti da fucile di Varrik, i sabot fuori misura e l'elmo di Nymeris, che si smonta solo dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
+- **Ribcage**, il Brak III: capiente, ribaltabile, su ruote. «Le Stones le teniamo per qualcosa altro» (1 gennaio).
+- **Skullhauler**, il trattore: muso a teschio alla Mad Max, cingoli, due posti, «bello grande, spazioso», sedili che diventano letti, posto per il medikit, uno scudo al posto del vetro, forse una Gatling sopra. «Non deve essere lentissimo»: negli ordini 📝 "our swift, mighty tractor". Uno o due motori alieni: decide Davide.
+- **Batterie**: una cella normale e una ausiliaria; finita la prima si torna con l'altra e si ricarica. Nell'ordine di chi guida c'è la leva, e mai la durata di una carica.
+- **Macchina da scavo** dopo Skullhauler, prima un trapano da roccia per il rame: un motore alieno a testa. Sono le eccezioni alla regola sui [motori alieni](tecnologia.md). Delle due centraline libere di Baldrik una va al trapano, una a Skullhauler.
+- **Alluminio-litio già in casa** per il Ribcage: barre, pezzo col gancio di Iris, supporti da fucile di Varrik, sabot fuori misura, elmo di Nymeris dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
 
 ## Se c'è uno strumento, va usato
 
-**Davide, 1 gennaio 2027, 15:43 di Dublino**, sui lavori dalla raccolta alla produzione: «Inoktre ci sono state delle inottimizzazioni come i teoll che facevano cose a mano. Se c é uno strumento, va usato.»
-
-- Prima di scrivere un ordine si guarda nell'[inventario](inventario.md) se per quel lavoro c'è una macchina o un attrezzo, e l'ordine lo nomina col suo motore. È successo con l'argano: senza 📝 "motorized" i troll l'hanno girato a mano. Ora lo controlla `check.py`.
-- **Gli altri casi trovati**, dal 30 dicembre: le piastre di grafite segate a mano, con la fresatrice e il trapano a motore accanto; la vasca di prova riempita coi secchi; il rame scavato col solo piccone.
-- **Niente Ray Gun per scavare il rame** (Davide, 15:46): «No non usare il Ray gun per il rame... cioè facciamo strumenti migliori.» L'attrezzo nuovo lo propone il thread della tecnologia. Sulla strada il Ray Gun resta.
-- **Trapano da roccia per il rame**, dal Morning del 2 gennaio, con un motore alieno. Delle due centraline libere di Baldrik una va al trapano e una a Skullhauler (Davide, 15:55-15:56): «Ok, se ne ha altri due simili, allora si riesce. A meno che non debba andare nel carro. cioè nel trattore.»
+**Davide, 1 gennaio 2027, 15:43 di Dublino**: «Se c é uno strumento, va usato.» I troll giravano a mano l'argano, che ha il motore. L'ordine nomina la macchina che c'è nell'[inventario](inventario.md), col suo motore.
 
 ## La centrale si chiama Prometheus
 
