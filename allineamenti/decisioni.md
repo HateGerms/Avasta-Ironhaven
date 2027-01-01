@@ -876,6 +876,7 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Utili a Prometheus**: è la lettura di Claude, dal discorso in cui l'ha detto. Il turno proposto è l'Evening del 1 gennaio, dopo la risposta su [come genera energia](#come-prometheus-genera-energia).
 - Lo [studio del 30](studio-artefatti-centrale.md) l'ha fatto Baldrik provando i pezzi; questo parte da ciò che sa il Cubo. Un indizio: nella nave una Perturbing Stone stava alla base della colonna dei cavi, nella camera che distribuiva la corrente.
 - Un artefatto alla volta, sempre col numero.
+- **Risposta, Evening del 1 gennaio**: servono solo Frozen Ember e Boiling Stone, già sulla centrale ([registro](../registri/2027-01-01_18.md)).
 
 ## Sbarre nuove della centrale, rame e poi rete YBCO
 

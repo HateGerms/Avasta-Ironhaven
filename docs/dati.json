@@ -2,14 +2,14 @@
  "forma": 3,
  "pagina": "b4bd1f3dad6d",
  "turno": {
-  "id": "2027-01-01_14",
-  "nome": "Afternoon"
+  "id": "2027-01-01_18",
+  "nome": "Evening"
  },
  "prossimo": {
-  "id": "2027-01-01_18",
-  "nome": "Evening",
-  "quando": "2027-01-01T18:00:00+00:00",
-  "giro": "2027-01-01T18:35:00+00:00"
+  "id": "2027-01-01_22",
+  "nome": "Midnight",
+  "quando": "2027-01-01T22:00:00+00:00",
+  "giro": "2027-01-01T22:35:00+00:00"
  },
  "persone": [
   {
@@ -17,9 +17,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Asks the Cube which alien artifacts can make Prometheus greater, one at a time",
-     "testo": "On the upper forge terrace call by telephone Kacia Binva to weave on, Arzazi to fill the next soda jar and Aron to go on through the machines of Zone D, their first jobs. Then at Baldrik's workbench seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, which of their artifacts make a plant like Prometheus greater, one at a time and how many of each, first one single Perturbing Stone. Then tell Baldrik aloud what the Cube shows of each and put the Cube back in your pack."
+     "turno": "2027-01-01_22",
+     "breve": "Reads the tuning signs of the regulators, then the alien panel aloud during the fifth measurement",
+     "testo": "First of all by telephone tell Kacia Binva to weave on and Arzazi to fill the next jar of soda. Then on the Central Promenade, Prometheus, Baldrik's alien power plant, still shut and off, read with your Lexicon the tuning signs on its three motor regulators and guide his hands until each is set to its fullest. From behind the blast shield read the glowing monitor panel aloud at every step of the great load test, in plain words and numbers, and every sign you had never seen glow."
     }
    ]
   },
@@ -28,9 +28,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Melts native iron into steel and rolls more plates for the Ribcage",
-     "testo": "On the upper forge terrace, your respirator mask on, melt the native iron that Gromm hauls up with retort carbon at a free hearth of the electric arc forges into steel, charge after charge, skim the slag and pour it into thick billets. Roll them hot at the motorized rolling mill into broad plates like the four that Durin rolled, for the floor and walls of Ribcage, our great ore cart, and stack them beside Varrik's frame. Then tell Varrik aloud how many plates lie ready in all."
+     "turno": "2027-01-01_22",
+     "breve": "Builds the tipping bed of the Ribcage",
+     "testo": "On the upper forge terrace tell Fabbro to finish his four wheels, his first job, and roll them to Varrik's frame, and Lollino to fire his lidded jars. Then build beside the frame the tipping bed of Ribcage, our great ore cart, an open steel box 2.5 meters long, 1.2 wide and 75 centimeters deep, the long flat bars bent hot into strong ribs, the broad plates riveted inside them with a rounded floor. Rivet two stout lugs to its rear for the hinge eyes and tell Nymeris aloud how it looks."
     }
    ]
   },
@@ -39,9 +39,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Makes the wheelwright's tools for Fabbro and two solid axles",
-     "testo": "At the lathe and the electric arc forges on the upper forge terrace make for Fabbro the wheelwright's tools that he lacks, heavy mandrels to drift the hubs, swages for the rims and heavy jawed tongs. Then turn from solid steel bar two straight axles as thick as a dwarf's forearm for our great ore cart Ribcage. Hand Fabbro the tools, tell him to forge, his first job, four steel wheels two full hands broad to fit those axles, and tell Varrik aloud how the axles turned out."
+     "turno": "2027-01-01_22",
+     "breve": "Opens both pumps and cools the plant's tank with one Frozen Ember",
+     "testo": "On the Central Promenade, aboard the Brak II, its alien power plant shut and off, turn both your hand valves open, so that the electric pump and Durin's thermal pump drive the water together. Lower with steel tongs one single Frozen Ember, that freezes the very air around it, into the copper pocket in the plant's great water tank. Then from behind the blast shield watch the water all through the great load test, tell Baldrik aloud how cold it runs and put the Frozen Ember back in your pack."
     }
    ]
   },
@@ -50,9 +50,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Wires the cooling fan to Prometheus itself and runs it with the pump",
-     "testo": "At Baldrik's workbench on the upper forge terrace look over the cooling fan behind the radiator of his alien power plant on the Brak II, shut and off, and your eleventh electric motor that turns it. Wire the motor with a toggle switch and a tin fuse to the plant's own regulated bus, that drives the small pump too, so that it needs no current from the cavern. Run fan and pump together until a strong wind blows through the radiator and tell Baldrik aloud how both run."
+     "turno": "2027-01-01_22",
+     "breve": "Lowers the graphite plates twice as deep, into stronger soda, for the fifth measurement",
+     "testo": "On the Central Promenade, in a lye protective set, stir one jar of strong caustic soda lye from the laboratory into your steel tank. Then from behind the blast shield lower your twenty four graphite plates by the hand wheel a whole hand's breadth at a time, calling every step aloud, down to five or six, as deep as your first plates went. If the plant still carries them, lift them, let Varrik open his switch, stir in two more jars, lower them again and tell Baldrik how deep they went."
     }
    ]
   },
@@ -61,9 +61,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Puts two thick, water cooled copper bars in place of the cables that ran hot",
-     "testo": "At Baldrik's workbench on the upper forge terrace unbolt from the alien power plant on the Brak II, shut and off, the uncooled output cables that ran hot. At the electric arc forges forge in their place from copper ingots two short, very thick copper bars, one for each pole, with Iris's hollow lugs brazed to both ends. Solder a copper water pipe along each, join pipes and lugs by flexible hoses to the plant's own closed loop, bolt both bars on, every contact bright, and tell Baldrik aloud."
+     "turno": "2027-01-01_22",
+     "breve": "Joins the switch to the new output bars and watches them under load",
+     "testo": "On the Central Promenade bolt Iris's knife switch straight onto the two new output bars of Baldrik's alien power plant, shut and off, and onto Julia's long copper bars. Lead cold cistern water by hoses through its hollow blades and the pipes along her bars, apart from the plant's own closed loop. Then from behind the blast shield swing it shut when Aeryth wakes the plant and watch with your dwarven eye bars and blades, telling Baldrik aloud how they bear it, until all plates are down."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Rebuilds the great ammeter, to read up to 200,000 amperes",
-     "testo": "On the upper forge terrace tell Lollino to shape lidded jars, his first job, and at your workbench rebuild your great bar ammeter from the alien power plant on the Brak II, shut and off, with a thick copper bar as its shunt and a water pipe soldered along it. Mark its scale again beside your ammeter of 600 amperes at the main switchboard, until its dial reads 200000 amperes. Then bolt it back into the output bar, its pipe in the plant's loop, and tell Baldrik aloud that it stands ready."
+     "turno": "2027-01-01_22",
+     "breve": "Wakes Prometheus and chalks volts and amperes at every step",
+     "testo": "On the Central Promenade lower with steel tongs one single Frozen Ember, that freezes the very air around it, into the copper pocket of Durin's thermal pump aboard the Brak II. Then from behind the blast shield wake Baldrik's alien power plant with your remote control, read volts and amperes aloud at every step of Julia's plates and chalk each pair on the shield, until all are down. Stop it, tell Baldrik every pair and how each bus bar feels and put the Frozen Ember back in your pack."
     }
    ]
   },
@@ -83,9 +83,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Carries the smooth road on, three meters wide from now",
-     "testo": "In the deep secondary tubes, goggles and mask on, carry your smooth road on from the last cross that you struck out, from now on three meters wide. At each narrow place cut the step, hump or wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick and pack the rubble hard with your rammer. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left and how high the lowest roof stands."
+     "turno": "2027-01-01_22",
+     "breve": "Clears the last fourteen crosses of the road",
+     "testo": "In the deep secondary tubes, goggles and mask on, carry your smooth road, three meters wide, on through the last fourteen chalk crosses to the old ore workings. At each narrow place cut the step, hump or wall away with your one charged alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick and pack the rubble hard with your rammer. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left."
     }
    ]
   },
@@ -94,9 +94,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Finishes the second lifting screw, then cuts the first gears of Skullhauler",
-     "testo": "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our swift, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
+     "turno": "2027-01-01_22",
+     "breve": "Makes the turntable that lets the front axle of the Ribcage steer",
+     "testo": "On the upper forge terrace ask Aron which machines of Zone D he serviced and send him, his first job, to the lathe bed boring machine. Then at the motorized lathe and milling machine turn from thick steel billet two broad flat rings that glide on each other as a turntable for the front axle of Ribcage, our great ore cart, and one stout king pin that holds them. Grease them with tallow, swing them until they glide smoothly and tell Nyx aloud how they turn and how many wheels stand ready."
     }
    ]
   },
@@ -105,9 +105,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Brings up the native iron, then a load of copper ore",
-     "testo": "With the Brak, your hovering cart, and the motorized capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
+     "turno": "2027-01-01_22",
+     "breve": "Brings Prometheus down and up again with the motor winch, and keeps the tank full",
+     "testo": "First of all with the motorized capstan winch lower Baldrik's alien power plant on the Brak II, shut and off, down the skid way from the upper forge terrace to the blast shield on the Central Promenade. Then open wide every water hose from the Zone D cistern into Julia's long steel tank and from behind the shield keep it full to the brim all through the great load test. At the end haul the plant back up with the same motorized winch to Baldrik's workbench and tell him aloud how it rode."
     }
    ]
   },
@@ -116,9 +116,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Lays alien mesh on the new output bars and fills the water loop",
-     "testo": "At your workbench on the upper forge terrace, as soon as Varrik has bolted two new output bars to Prometheus, your alien power plant on the Brak II, shut and off, lay long strips of your micro YBCO conductive mesh along both, clamp them down and tuck sheets of mica over every bare spot. Fill the closed water loop again to the brim and turn both of Iris's hand valves open. Run your small electric pump until cold water comes home from every pipe and tell Varrik aloud how the loop answers."
+     "turno": "2027-01-01_22",
+     "breve": "Leads the fifth measurement of Prometheus and says how much more is in it",
+     "testo": "On the Central Promenade lead from behind the blast shield the fifth load test of Prometheus, your alien power plant on the Brak II, fan and both pumps running, one active and one auxiliary cell in. As Aeryth wakes it and Julia lowers her plates deep into stronger lye, watch your alien monitor panel and feel with your structural intuition how cores, bars and water answer, until all are down. Then say in your own words how much power Prometheus gave and how much more is in it."
     }
    ]
   },
@@ -127,9 +127,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Leads the steam of the thermal pump back into the plant's tank",
-     "testo": "At Baldrik's workbench on the upper forge terrace bend a wide copper pipe from the mouth of the spring safety valve of your thermal pump, aboard the Brak II, its alien power plant shut and off, into the cold water of the plant's own tank, so that its steam turns back into water there. Let it end wide open just under the surface, far from all copper bars and from the copper pocket, where ice forms. Press the pump by hand until the valve lifts and shuts, then tell Baldrik aloud what you see."
+     "turno": "2027-01-01_22",
+     "breve": "Runs the thermal pump and watches its steam go back into the tank",
+     "testo": "On the Central Promenade, your shield Ironcrown's Aegis before you, wake your thermal pump aboard the Brak II before the great load test. Set with long tongs one single Boiling Stone, that bursts water into steam, into its steel cage as Aeryth lowers one Frozen Ember into its copper pocket. All through the test watch its valves and the steam pipe that goes down into the plant's tank and tell Baldrik aloud what you see, then put the Boiling Stone, wrapped dry, back in your pack."
     }
    ]
   }
@@ -139,7 +139,7 @@
    "nome": "Kacia",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
+     "turno": "2027-01-01_22",
      "breve": "Weaves on at the loom"
     }
    ]
@@ -148,8 +148,8 @@
    "nome": "Lollino",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Shapes new lidded jars"
+     "turno": "2027-01-01_22",
+     "breve": "Fires the lidded jars"
     }
    ]
   },
@@ -157,8 +157,8 @@
    "nome": "Fabbro",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Forges the four wheels of the Ribcage"
+     "turno": "2027-01-01_22",
+     "breve": "Finishes the four wheels of the Ribcage"
     }
    ]
   },
@@ -166,7 +166,7 @@
    "nome": "Arzazi",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
+     "turno": "2027-01-01_22",
      "breve": "Fills the next jar of soda"
     }
    ]
@@ -175,119 +175,13 @@
    "nome": "Aron",
    "ordini": [
     {
-     "turno": "2027-01-01_18",
-     "breve": "Service of the machines of Zone D"
+     "turno": "2027-01-01_22",
+     "breve": "Lathe bed boring machine"
     }
    ]
   }
  ],
  "turni": [
-  {
-   "id": "2026-12-31_22",
-   "nome": "Midnight",
-   "arriva": false,
-   "esiti": [
-    {
-     "chi": "Vera",
-     "segno": "ok",
-     "chiesto": "More lithium, and a question for Baldrik",
-     "richiesta": "Asks Baldrik how the plant could feed the aluminum cell, then makes more lithium in the small cell",
-     "numeri": "not weighed",
-     "racconto": "Skims the bath until no more silver drops rise, sealed under tallow; Baldrik tells how to feed the aluminum cell",
-     "nota": ""
-    },
-    {
-     "chi": "Nyx",
-     "segno": "ok",
-     "chiesto": "New acid from the lead chamber",
-     "richiesta": "Makes new sulfuric acid in the lead chamber",
-     "numeri": "6 jars",
-     "racconto": "Finds and closes a leaking seam by smell; the thin acid fills all the empty jars",
-     "nota": ""
-    },
-    {
-     "chi": "Iris",
-     "segno": "ok",
-     "chiesto": "Two hand valves for the plant",
-     "richiesta": "Makes two hand valves, to choose which pump cools the alien plant",
-     "numeri": "2 valves",
-     "racconto": "Mounted where the two pumps meet; the water runs and not a drop leaks",
-     "nota": ""
-    },
-    {
-     "chi": "Julia",
-     "segno": "ok",
-     "chiesto": "Lid on the hot lye, then a new motor",
-     "richiesta": "Covers the tank of hot lye with a bolted lid, then starts a new electric motor",
-     "numeri": "1 lid",
-     "racconto": "Sheet steel cover bolted tight on the tank; coils wound for the rest of the shift",
-     "nota": ""
-    },
-    {
-     "chi": "Varrik",
-     "segno": "ok",
-     "chiesto": "New copper bars bolted on the plant",
-     "richiesta": "Bolts Durin's two new copper bars on the alien plant, source off",
-     "numeri": "2 bars",
-     "racconto": "One to each pole, contacts bright, water pipes joined to the closed loop",
-     "nota": ""
-    },
-    {
-     "chi": "Aeryth",
-     "segno": "ok",
-     "chiesto": "Volts of the house switchboard",
-     "richiesta": "Reads the volts of the house switchboard, with the forges off and on",
-     "numeri": "numbers not told",
-     "racconto": "Read with forges off and on and chalked on the wall; the needle dips with the forge burning",
-     "nota": ""
-    },
-    {
-     "chi": "Drogath",
-     "segno": "ok",
-     "chiesto": "Copper ore from the old workings",
-     "richiesta": "Digs copper ore at the old workings",
-     "numeri": "2 loads",
-     "racconto": "Two loads of rich green ore, heaped by the big arc furnace",
-     "nota": ""
-    },
-    {
-     "chi": "Nymeris",
-     "segno": "ok",
-     "chiesto": "Seals for the zinc retort, four heater cores",
-     "richiesta": "New seals for the zinc retort and four more heater cores; Aron goes on to five more machines",
-     "numeri": "4 cores",
-     "racconto": "New clay and graphite seals, a lead one on the trough; four cores notched and wrapped in mica",
-     "nota": ""
-    },
-    {
-     "chi": "Gromm",
-     "segno": "ok",
-     "chiesto": "Hauling the ore with the Brak",
-     "richiesta": "Hauls the copper ore home with the Brak and up to the big arc furnace",
-     "numeri": "2 loads",
-     "racconto": "Two trips, then up the skid way with the motorized winch",
-     "nota": ""
-    },
-    {
-     "chi": "Baldrik",
-     "segno": "ok",
-     "chiesto": "Mesh on the bars, water loop filled again",
-     "richiesta": "Wraps the new copper bars in alien mesh and fills the water loop again, source off",
-     "numeri": "2 bars",
-     "racconto": "Both bars clad from end to end, loop drained and filled, water home from every pipe",
-     "nota": ""
-    },
-    {
-     "chi": "Durin",
-     "segno": "ok",
-     "chiesto": "Thermal pump aboard",
-     "richiesta": "Mounts the thermal pump aboard the Brak II and joins it to the plant's water",
-     "numeri": "1 pump",
-     "racconto": "Bolted to the Brak II and piped into the plant's loop, safety valve turned away from the copper",
-     "nota": ""
-    }
-   ]
-  },
   {
    "id": "2027-01-01_02",
    "nome": "Pre-dawn",
@@ -715,6 +609,112 @@
   {
    "id": "2027-01-01_18",
    "nome": "Evening",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "chiesto": "Useful artifacts from the Cube",
+     "richiesta": "Asks the Cube which alien artifacts can make Prometheus greater, one at a time",
+     "numeri": "9 kinds of artifact",
+     "racconto": "One by one; for Prometheus only the Frozen Embers and the Boiling Stones help",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "chiesto": "Steel plates for the Ribcage",
+     "richiesta": "Melts native iron into steel and rolls more plates for the Ribcage",
+     "numeri": "6 new plates, 10 in all",
+     "racconto": "Hauls the iron up, melts it and rolls plates",
+     "nota": ""
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "chiesto": "Wheelwright's tools and axles",
+     "richiesta": "Makes the wheelwright's tools for Fabbro and two solid axles",
+     "numeri": "2 axles",
+     "racconto": "Tools handed to Fabbro, both axles straight and true; the wheels are not in the story yet",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "chiesto": "Fan on the current of Prometheus",
+     "richiesta": "Wires the cooling fan to Prometheus itself and runs it with the pump",
+     "numeri": "12 volts",
+     "racconto": "Fan and pump run together on the plant's own bus",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "chiesto": "New output bars with water",
+     "richiesta": "Puts two thick, water cooled copper bars in place of the cables that ran hot",
+     "numeri": "2 bars",
+     "racconto": "Two short, thick bars in place of the cables that ran hot, with Iris's lugs",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "chiesto": "Ammeter rebuilt",
+     "richiesta": "Rebuilds the great ammeter, to read up to 200,000 amperes",
+     "numeri": "200,000 amperes",
+     "racconto": "Thick bar with water, scale marked and bolted back in the output",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "chiesto": "Road three meters wide",
+     "richiesta": "Carries the smooth road on, three meters wide from now",
+     "numeri": "14 crosses left",
+     "racconto": "Twelve more crosses gone; one Ray Gun is drained",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "chiesto": "Second screw and first gears",
+     "richiesta": "Finishes the second lifting screw, then cuts the first gears of Skullhauler",
+     "numeri": "2 of 2 screws, 1 pair of gears",
+     "racconto": "The screw runs smoothly in its nut, the gears mesh freely",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "chiesto": "Iron up, then copper ore",
+     "richiesta": "Brings up the native iron, then a load of copper ore",
+     "numeri": "2 loads of iron, 1 of copper",
+     "racconto": "The motor winch hauls the iron; the Brak swings through the wide bend",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "chiesto": "Mesh on the bars, loop filled",
+     "richiesta": "Lays alien mesh on the new output bars and fills the water loop",
+     "numeri": "",
+     "racconto": "Cold water comes home from every pipe, not a drop lost",
+     "nota": ""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "chiesto": "Steam back into the tank",
+     "richiesta": "Leads the steam of the thermal pump back into the plant's tank",
+     "numeri": "",
+     "racconto": "The valve lifts, the steam turns to water under the surface, the valve shuts",
+     "nota": ""
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01_22",
+   "nome": "Midnight",
    "arriva": true,
    "esiti": []
   }
@@ -724,41 +724,11 @@
    "titolo": "Prometheus, the alien power plant",
    "chi": "Baldrik's team, his workshop on the upper forge terrace; load basin on the promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
-   "turno": "2027-01-01_18",
+   "turno": "2027-01-01_22",
    "prossimo": true,
-   "corto": "New output bars with mesh and water, ammeter up to 200,000 amperes, fan, steam pipe",
-   "ora": "New output bars with mesh and water, ammeter up to 200,000 amperes, fan, steam pipe. At the 18:35 round: is the new output mounted and the loop dry; if so the fifth measurement at the Midnight of Jan 1, if not on Jan 2. Three jars of strong soda are kept for it. No limits in the orders, two cells",
-   "finora": "Hollow lugs ready."
-  },
-  {
-   "titolo": "Useful artifacts, from the Cube",
-   "chi": "Vera",
-   "origine": "Davide, Dec 31, 23:36",
-   "turno": "2027-01-01_18",
-   "prossimo": true,
-   "corto": "Vera searches the Cube for which artifacts make Prometheus greater, one at a time, always with the number",
-   "ora": "Vera searches the Cube for which artifacts make Prometheus greater, one at a time, always with the number; first the Perturbing Stone. At the 18:35 round: what the Cube says of each one, to Davide, and which ones go on the plant",
-   "finora": ""
-  },
-  {
-   "titolo": "Training Doghdba and Zippy to hunt",
-   "chi": "On hold, nobody for now",
-   "origine": "Davide, Dec 31, 03:37 and 03:39: important, we are not using those animals",
-   "turno": "2027-01-01_18",
-   "prossimo": true,
-   "corto": "Brought back to Davide, who decides when it starts",
-   "ora": "Brought back to Davide, who decides when it starts; until then no order, only the look at them at every Pre-dawn",
-   "finora": ""
-  },
-  {
-   "titolo": "Hauling system Mark I",
-   "chi": "Gromm and Drogath, deep secondary tubes",
-   "origine": "Davide, Dec 31, 19:42 and 19:54",
-   "turno": "2027-01-01_18",
-   "prossimo": true,
-   "corto": "Wheelwright's tools, axles, wheels, second screw, steel, first gears of Skullhauler",
-   "ora": "Wheelwright's tools, axles, wheels, second screw, steel, first gears of Skullhauler. At the 18:35 round, to the technology thread: how thick the axles and how broad the wheels are, crosses left, plates ready. Drogath's ore wagon with flanged wheels, last seen on Dec 26, is still to be found",
-   "finora": "Frame of the Ribcage done, sixteen of forty two crosses gone, the bend wide enough."
+   "corto": "Fifth measurement",
+   "ora": "Fifth measurement. At the 22:35 round: volts and amperes at every step, how deep the plates went, jars of soda used, what the tuning signs say, what Baldrik says is still in it; to Davide and to the technology and materials threads. No limits in the orders, two cells",
+   "finora": "Everything is aboard and dry."
   },
   {
    "titolo": "Aluminum-lithium alloy",
@@ -769,6 +739,16 @@
    "corto": "Lithium sealed, crucible, cradle and mold ready since the Noon of Jan 1",
    "ora": "Lithium sealed, crucible, cradle and mold ready since the Noon of Jan 1. The aluminum cell stays off until the alien plant reaches its maximum power (Davide, Dec 30, 14:43). Still open: the cell gets its few volts through heavy transformers or a regulator stage; which way, Davide decides. At the 22:35 round of Jan 1: is the plant at its maximum; if so, the two ways go to Davide",
    "finora": ""
+  },
+  {
+   "titolo": "Hauling system Mark I",
+   "chi": "Gromm and Drogath, deep secondary tubes",
+   "origine": "Davide, Dec 31, 19:42 and 19:54",
+   "turno": "2027-01-01_22",
+   "prossimo": true,
+   "corto": "Fabbro finishes the wheels, Nyx the tipping bed, Nymeris the turntable, Drogath the last crosses",
+   "ora": "Fabbro finishes the wheels, Nyx the tipping bed, Nymeris the turntable, Drogath the last crosses. At the 22:35 round: are the four wheels ready; if so the Ribcage is put together in the Morning of Jan 2. One of Drogath's two Ray Guns is drained: at the Pre-dawn of Jan 2 it goes to the charging station. His ore wagon with flanged wheels, last seen on Dec 26, is still to be found",
+   "finora": "Ten plates, two screws and two axles ready, fourteen crosses left."
   },
   {
    "titolo": "Recharging station",
@@ -798,6 +778,16 @@
    "prossimo": false,
    "corto": "Morning of Jan 1: he filled one jar by himself",
    "ora": "Morning of Jan 1: he filled one jar by himself; Noon of Jan 1: one more from Nyx. He goes on alone. At the 02:35 round of Jan 2: his count at the Pre-dawn; if it grew, this row closes, if not the boiling goes back to one of ours",
+   "finora": ""
+  },
+  {
+   "titolo": "Training Doghdba and Zippy to hunt",
+   "chi": "On hold, nobody for now",
+   "origine": "Davide, Dec 31, 03:37 and 03:39: important, we are not using those animals",
+   "turno": "2027-01-02_02",
+   "prossimo": false,
+   "corto": "Evening of Jan 1, at 20:00: the question goes back to Davide, who decides when it starts",
+   "ora": "Evening of Jan 1, at 20:00: the question goes back to Davide, who decides when it starts; until then no order, only the look at them at every Pre-dawn",
    "finora": ""
   },
   {
@@ -842,6 +832,13 @@
      "turno": "2027-01-01_14",
      "corto": "An enclosed reaction core makes heat and electricity at the same time",
      "testo": "Afternoon of Jan 1: an enclosed reaction core makes heat and electricity at the same time; stabilizer and routing modules steady the current, the alien mesh carries it to the copper bars, and water takes the heat away all the time. Which reaction it is, the Cube does not say"
+    },
+    {
+     "nome": "Useful artifacts, from the Cube",
+     "segno": "fatto",
+     "turno": "2027-01-01_18",
+     "corto": "Only two help Prometheus, and both are already on it",
+     "testo": "Evening of Jan 1: only two help Prometheus, and both are already on it: Frozen Embers take the heat out of bars, lugs and pockets, so it can give more current; Boiling Stones drive the thermal pump. A Perturbing Stone near the strong current is dangerous. Repelling Twins hold things apart without touching. The others give no power"
     },
     {
      "nome": "Cooling pump",
@@ -951,16 +948,16 @@
     {
      "nome": "Measured power",
      "segno": "adesso",
-     "turno": "2027-01-01_18",
-     "corto": "Aeryth rebuilds the ammeter for 200,000 amperes",
-     "testo": "Afternoon of Dec 30 ✓: **about 1 megawatt**, 400 volts and 2,600 amperes, steady on every strip: two Great Dynamos, and it is a minimum, because the load ended before the plant did. Evening of Dec 30 ✓: gauge up to 60,000 amperes, graphite plates and thick bars of the new load. Midnight of Dec 30 ✓: gauge mounted, load frame built next to the basin, Pre-dawn of Dec 31: the Ray Gun made the basin deep but cracked the rock, and the water leaks away. Morning of Dec 31 ✓: Julia and Fabbro built a watertight steel tank for the load, long enough for the bars. Noon of Dec 31 ✓: **1.67 megawatts**, 380 volts and 4,400 amperes, steady, cores calm. Still a minimum: the plates reached the bottom while the current was growing. Afternoon of Dec 31 ✓: frame ready for twelve plates, six more cut, the panel explained. Evening of Dec 31 ✓: **5.6 to 6.0 megawatts**, steady, cores calm, everything cool to mildly warm. Still a minimum: the plates reached the bottom before the plant gave way. Morning of Jan 1 ✓: the new plates are cut and the frame has a place for each. Noon of Jan 1 ✓: **nearly 15 megawatts**, 374 volts and 39,800 amperes, steady, the core never falters. Baldrik: there is much more in it, once cooling and outer conductors can carry the heat away. Evening of Jan 1: Aeryth rebuilds the ammeter for 200,000 amperes. Midnight of Jan 1: fifth measurement, if everything is aboard and dry"
+     "turno": "2027-01-01_22",
+     "corto": "Fifth measurement, the plates twice as deep and in stronger soda",
+     "testo": "Afternoon of Dec 30 ✓: **about 1 megawatt**, 400 volts and 2,600 amperes, steady on every strip: two Great Dynamos, and it is a minimum, because the load ended before the plant did. Evening of Dec 30 ✓: gauge up to 60,000 amperes, graphite plates and thick bars of the new load. Midnight of Dec 30 ✓: gauge mounted, load frame built next to the basin, Pre-dawn of Dec 31: the Ray Gun made the basin deep but cracked the rock, and the water leaks away. Morning of Dec 31 ✓: Julia and Fabbro built a watertight steel tank for the load, long enough for the bars. Noon of Dec 31 ✓: **1.67 megawatts**, 380 volts and 4,400 amperes, steady, cores calm. Still a minimum: the plates reached the bottom while the current was growing. Afternoon of Dec 31 ✓: frame ready for twelve plates, six more cut, the panel explained. Evening of Dec 31 ✓: **5.6 to 6.0 megawatts**, steady, cores calm, everything cool to mildly warm. Still a minimum: the plates reached the bottom before the plant gave way. Morning of Jan 1 ✓: the new plates are cut and the frame has a place for each. Noon of Jan 1 ✓: **nearly 15 megawatts**, 374 volts and 39,800 amperes, steady, the core never falters. Baldrik: there is much more in it, once cooling and outer conductors can carry the heat away. Evening of Jan 1 ✓: the ammeter reads up to 200,000 amperes. Midnight of Jan 1: fifth measurement, the plates twice as deep and in stronger soda"
     },
     {
      "nome": "Cooling for more than one megawatt",
      "segno": "adesso",
-     "turno": "2027-01-01_18",
-     "corto": "Two thick bars with water and alien mesh instead of the cables, the fan driven by the plant, the steam of the pump back into the…",
-     "testo": "Midnight of Dec 30 ✓: the whole water loop is aboard the cart, pipes on every busbar and cable, knife switch cooled by water; one single Ember in the tank cooled every busbar evenly, source off. The thermal pump, from Baldrik's verdict in the artifact study, is half built. Morning of Dec 31 ✓: Durin closed its ring, dry under pressure, and Iris made the three valves. Noon of Dec 31 ✓: under 4,400 amperes everything with water on it stays cool, with one Ember; only the two long bars of the load grow hot. The pump has its valves and stands ready. Afternoon of Dec 31 ✓: water on those two bars too; the pump runs by itself with one Boiling Stone and one Frozen Ember. Evening of Dec 31 ✓: Durin's two thick copper bars are drilled, piped and dry. Midnight of Dec 31 ✓, source off: bars clad in YBCO mesh and bolted on, thermal pump aboard, two hand valves to choose the pump, every joint dry. Morning of Jan 1 ✓: the thermal pump drives the whole loop aboard by itself, source off, every joint dry. Noon of Jan 1 ✓: it runs to the end under nearly 15 megawatts, the bars with water hold; only the output lugs and cables without water grow hot. Afternoon of Jan 1 ✓: Iris made the hollow lugs, all dry under pressure. Evening of Jan 1, source off: two thick bars with water and alien mesh instead of the cables, the fan driven by the plant, the steam of the pump back into the tank. Larger radiator and fan only if this is not enough"
+     "turno": "2027-01-01_22",
+     "corto": "Both pumps together and a second Frozen Ember, in the tank",
+     "testo": "Midnight of Dec 30 ✓: the whole water loop is aboard the cart, pipes on every busbar and cable, knife switch cooled by water; one single Ember in the tank cooled every busbar evenly, source off. The thermal pump, from Baldrik's verdict in the artifact study, is half built. Morning of Dec 31 ✓: Durin closed its ring, dry under pressure, and Iris made the three valves. Noon of Dec 31 ✓: under 4,400 amperes everything with water on it stays cool, with one Ember; only the two long bars of the load grow hot. The pump has its valves and stands ready. Afternoon of Dec 31 ✓: water on those two bars too; the pump runs by itself with one Boiling Stone and one Frozen Ember. Evening of Dec 31 ✓: Durin's two thick copper bars are drilled, piped and dry. Midnight of Dec 31 ✓, source off: bars clad in YBCO mesh and bolted on, thermal pump aboard, two hand valves to choose the pump, every joint dry. Morning of Jan 1 ✓: the thermal pump drives the whole loop aboard by itself, source off, every joint dry. Noon of Jan 1 ✓: it runs to the end under nearly 15 megawatts, the bars with water hold; only the output lugs and cables without water grow hot. Afternoon of Jan 1 ✓: Iris made the hollow lugs, all dry under pressure. Evening of Jan 1 ✓, source off: two thick bars with water and alien mesh in place of the cables, the fan driven by the plant, the steam of the pump back into the tank, not a drop lost. Midnight of Jan 1: both pumps together and a second Frozen Ember, in the tank. Larger radiator and fan only if this is not enough"
     },
     {
      "nome": "Alien parts on the source",
@@ -1378,9 +1375,9 @@
     {
      "nome": "Hauling system Mark I",
      "segno": "adesso",
-     "turno": "2027-01-01_18",
-     "corto": "Tools for Fabbro, axles, wheels, the second screw, more steel",
-     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1: tools for Fabbro, axles, wheels, the second screw, more steel. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, an alien motor for each track, one cell in use and one in reserve. First a base that rides, then the shield, the skull and the rest. Trips to the vein alternate copper and iron until Prometheus is finished, then only iron (Davide, Jan 1). Baldrik named its parts; its first gears come in the Evening of Jan 1"
+     "turno": "2027-01-01_22",
+     "corto": "Wheels, tipping bed, turntable for the steering, last obstacles",
+     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1 ✓: both screws, both axles and ten plates lie ready, Fabbro has his tools, fourteen obstacles are left. Midnight of Jan 1: wheels, tipping bed, turntable for the steering, last obstacles. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, an alien motor for each track, one cell in use and one in reserve. First a base that rides, then the shield, the skull and the rest. Trips to the vein alternate copper and iron until Prometheus is finished, then only iron (Davide, Jan 1). Baldrik named its parts; its first pair of gears is ready"
     },
     {
      "nome": "Digging machine",
@@ -1527,25 +1524,25 @@
      },
      {
       "voce": "Native iron",
-      "quanto": "2 loads",
-      "dettagli": "At the loading bay of Zone D; on the terrace only a few scraps are left",
-      "fonte": "Durin to Varrik, Afternoon of Jan 1",
+      "quanto": "not counted",
+      "dettagli": "Two loads hauled up to the electric arc forges on the terrace, melted by Nyx into plates; how much is left is not told",
+      "fonte": "Nyx and Gromm, Evening of Jan 1",
       "per": "Steel",
       "nuova": true
      },
      {
       "voce": "Raw copper",
-      "quanto": "2 loads",
-      "dettagli": "Rich green ore at the loading bay of Zone D, from the Morning and the Afternoon of Jan 1; what is left of the heap by the big arc furnace is not told",
-      "fonte": "Gromm to Drogath, Afternoon of Jan 1",
+      "quanto": "3 loads",
+      "dettagli": "Rich green ore at the loading bay of Zone D, the last one still in the Brak; what is left of the heap by the big arc furnace is not told",
+      "fonte": "Gromm, Evening of Jan 1",
       "per": "Thick busbars, brass",
       "nuova": true
      },
      {
       "voce": "Copper ingots",
       "quanto": "18 new, rest not counted",
-      "dettagli": "Next to the big arc furnace on the terrace: 18 poured by Nyx, besides what was left of the older ones after the twelve straps and the four hollow lugs",
-      "fonte": "Nyx to Iris, Afternoon of Jan 1",
+      "dettagli": "Next to the big arc furnace on the terrace: 18 poured by Nyx and what was left of the older ones, less the two thick output bars of Prometheus and the bar of the ammeter",
+      "fonte": "Varrik, Evening of Jan 1",
       "per": "Cell busbars, wire, brass",
       "nuova": true
      },
@@ -1868,7 +1865,7 @@
       "dettagli": "All finished: the fourteenth is at Julia's workbench in Zone D, free; the twelfth is on the ball mill; the thirteenth drives the hood fan; the eleventh drives the fan of Prometheus",
       "fonte": "Julia, Afternoon of Jan 1",
       "per": "Machines, testing the source",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Insulated copper wire",
@@ -2370,6 +2367,11 @@
       "fonte": "Afternoon of Jan 1"
      },
      {
+      "lavoro": "Steel from native iron, Nyx at the arc forges and the rolling mill",
+      "resa": "6 broad plates in one turn, hauling up two loads of iron with Gromm",
+      "fonte": "Evening of Jan 1"
+     },
+     {
       "lavoro": "Copper bars, Drogath at the rolling mill",
       "resa": "2 bars of 3 meters from 10 ingots in one turn",
       "fonte": "Evening of Dec 30"
@@ -2769,7 +2771,7 @@
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Afternoon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {
@@ -2793,7 +2795,7 @@
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Afternoon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {
@@ -2833,7 +2835,7 @@
     "gruppo": "Workshop",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Noon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {
@@ -2841,7 +2843,7 @@
     "gruppo": "Workshop",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Afternoon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {
@@ -2849,7 +2851,7 @@
     "gruppo": "Workshop",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Afternoon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {
@@ -2881,7 +2883,7 @@
     "gruppo": "Workshop",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Afternoon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {
@@ -2945,7 +2947,7 @@
     "gruppo": "Mill & Kilns",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Noon of Jan 1",
+    "vista": "Evening of Jan 1",
     "ratiba": ""
    },
    {

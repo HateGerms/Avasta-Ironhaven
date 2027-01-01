@@ -23,9 +23,9 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Jan 1 | Tools, selectors |
-| Native iron | 2 loads | At the loading bay of Zone D; on the terrace only a few scraps are left | Durin to Varrik, Afternoon of Jan 1 | Steel |
-| Raw copper | 2 loads | Rich green ore at the loading bay of Zone D, from the Morning and the Afternoon of Jan 1; what is left of the heap by the big arc furnace is not told | Gromm to Drogath, Afternoon of Jan 1 | Thick busbars, brass |
-| Copper ingots | 18 new, rest not counted | Next to the big arc furnace on the terrace: 18 poured by Nyx, besides what was left of the older ones after the twelve straps and the four hollow lugs | Nyx to Iris, Afternoon of Jan 1 | Cell busbars, wire, brass |
+| Native iron | not counted | Two loads hauled up to the electric arc forges on the terrace, melted by Nyx into plates; how much is left is not told | Nyx and Gromm, Evening of Jan 1 | Steel |
+| Raw copper | 3 loads | Rich green ore at the loading bay of Zone D, the last one still in the Brak; what is left of the heap by the big arc furnace is not told | Gromm, Evening of Jan 1 | Thick busbars, brass |
+| Copper ingots | 18 new, rest not counted | Next to the big arc furnace on the terrace: 18 poured by Nyx and what was left of the older ones, less the two thick output bars of Prometheus and the bar of the ammeter | Varrik, Evening of Jan 1 | Cell busbars, wire, brass |
 | Nickel-chromium wire | 0 | All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes | Nymeris to Fabbro, Noon of Jan 1 | Electric heaters |
 | Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
@@ -135,6 +135,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Copper from malachite, Nymeris at the electric arc forges | 18 ingots in one turn | Evening of Dec 30 |
 | Copper from malachite, Nyx at the big arc furnace | 18 ingots from 4 charges in one turn; the charge with ground graphite is cleaner but slower | Afternoon of Jan 1 |
 | Steel from native iron, Durin at the arc forges and the rolling mill | 4 broad plates and 6 long flat bars in one turn | Afternoon of Jan 1 |
+| Steel from native iron, Nyx at the arc forges and the rolling mill | 6 broad plates in one turn, hauling up two loads of iron with Gromm | Evening of Jan 1 |
 | Copper bars, Drogath at the rolling mill | 2 bars of 3 meters from 10 ingots in one turn | Evening of Dec 30 |
 | Lithium in the electric kiln, Julia | one batch of 15 jars roasted and a second one started in one turn | Evening of Dec 29 |
 | Lithium ore at the ball mill, Drogath | a heap 📜 "massive" of powder in one turn, together with opening the pressure vessel; weight not told | Afternoon of Dec 29 |
