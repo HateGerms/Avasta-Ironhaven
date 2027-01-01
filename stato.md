@@ -18,7 +18,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 | Julia | Wires the cooling fan to Prometheus itself and runs it with the pump |
 | Varrik | Puts two thick, water cooled copper bars in place of the cables that ran hot |
 | Aeryth | Rebuilds the great ammeter, to read up to 200,000 amperes |
-| Drogath | Carries the smooth road on, twenty six crosses left |
+| Drogath | Carries the smooth road on, three meters wide from now |
 | Nymeris | Finishes the second lifting screw, then cuts the first gears of Skullhauler |
 | Gromm | Brings up the native iron, then a load of copper ore |
 | Baldrik | Lays alien mesh on the new output bars and fills the water loop |

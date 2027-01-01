@@ -84,8 +84,8 @@
    "ordini": [
     {
      "turno": "2027-01-01_18",
-     "breve": "Carries the smooth road on, twenty six crosses left",
-     "testo": "In the deep secondary tubes, goggles and mask on, carry your smooth road two meters wide on from the last cross that you struck out, from one white cross of Gromm's to the next. At each cut the step, hump or narrow wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick, pack the rubble hard with your rammer and strike the cross out. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left."
+     "breve": "Carries the smooth road on, three meters wide from now",
+     "testo": "In the deep secondary tubes, goggles and mask on, carry your smooth road on from the last cross that you struck out, from now on three meters wide. At each narrow place cut the step, hump or wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick and pack the rubble hard with your rammer. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left and how high the lowest roof stands."
     }
    ]
   },
@@ -96,7 +96,7 @@
     {
      "turno": "2027-01-01_18",
      "breve": "Finishes the second lifting screw, then cuts the first gears of Skullhauler",
-     "testo": "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our slow, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
+     "testo": "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our swift, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
     }
    ]
   },
@@ -1373,7 +1373,7 @@
      "segno": "adesso",
      "turno": "2027-01-01_18",
      "corto": "Tools for Fabbro, axles, wheels, the second screw, more steel",
-     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. Evening of Jan 1: tools for Fabbro, axles, wheels, the second screw, more steel. Tractor, named **Skullhauler**: on tracks, a skull for a nose, one alien motor with one cell, a second one only if needed. Baldrik named its parts; its first gears come in the Evening of Jan 1"
+     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1: tools for Fabbro, axles, wheels, the second screw, more steel. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, one alien motor with one cell, a second one only if needed. Baldrik named its parts; its first gears come in the Evening of Jan 1"
     },
     {
      "nome": "Digging machine",

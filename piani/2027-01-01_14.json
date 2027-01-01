@@ -23,10 +23,10 @@
    "On the upper forge terrace tell Lollino to shape lidded jars, his first job, and at your workbench rebuild your great bar ammeter from the alien power plant on the Brak II, shut and off, with a thick copper bar as its shunt and a water pipe soldered along it. Mark its scale again beside your ammeter of 600 amperes at the main switchboard, until its dial reads 200000 amperes. Then bolt it back into the output bar, its pipe in the plant's loop, and tell Baldrik aloud that it stands ready."
   ],
   "Drogath": [
-   "In the deep secondary tubes, goggles and mask on, carry your smooth road two meters wide on from the last cross that you struck out, from one white cross of Gromm's to the next. At each cut the step, hump or narrow wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick, pack the rubble hard with your rammer and strike the cross out. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left."
+   "In the deep secondary tubes, goggles and mask on, carry your smooth road on from the last cross that you struck out, from now on three meters wide. At each narrow place cut the step, hump or wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick and pack the rubble hard with your rammer. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left and how high the lowest roof stands."
   ],
   "Nymeris": [
-   "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our slow, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
+   "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our swift, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
   ],
   "Gromm": [
    "With the Brak, your hovering cart, and the motorized capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
@@ -119,16 +119,16 @@
   },
   "Drogath": {
    "1": [
-    2185364322,
-    494,
-    2574026663
+    435002029,
+    484,
+    432120608
    ]
   },
   "Nymeris": {
    "1": [
-    1157002825,
-    479,
-    3698667320
+    3961899671,
+    480,
+    91303832
    ]
   },
   "Gromm": {
@@ -173,7 +173,7 @@
    "Rebuilds the great ammeter, to read up to 200,000 amperes"
   ],
   "Drogath": [
-   "Carries the smooth road on, twenty six crosses left"
+   "Carries the smooth road on, three meters wide from now"
   ],
   "Nymeris": [
    "Finishes the second lifting screw, then cuts the first gears of Skullhauler"
@@ -248,16 +248,16 @@
   ],
   "Drogath": [
    [
-    2185364322,
-    494,
-    2574026663
+    435002029,
+    484,
+    432120608
    ]
   ],
   "Nymeris": [
    [
-    1157002825,
-    479,
-    3698667320
+    3961899671,
+    480,
+    91303832
    ]
   ],
   "Gromm": [
@@ -363,6 +363,26 @@
    "perche": "l'argano si chiama motorizzato, se no i troll lo girano a mano",
    "prima": {
     "Gromm": "With the Brak, your hovering cart, and the capstan winch haul the two loads of native iron from the loading bay up the skid way to the electric arc forges on the upper forge terrace and stack them there. Then go down the deep secondary tubes to the old ore workings, goggles and mask on, and bring home to the loading bay one full load of copper ore. Then tell Nyx aloud how much iron lies at the forges and how the long square bend rides now."
+   }
+  },
+  {
+   "ora": "2027-01-01T16:12+00:00",
+   "chi": [
+    "Drogath"
+   ],
+   "perche": "la strada passa a tre metri, per Skullhauler",
+   "prima": {
+    "Drogath": "In the deep secondary tubes, goggles and mask on, carry your smooth road two meters wide on from the last cross that you struck out, from one white cross of Gromm's to the next. At each cut the step, hump or narrow wall away with your one alien Ray Gun, that melts clean through anything, far from any weak roof, break it flat with your troll pick, pack the rubble hard with your rammer and strike the cross out. Put the Ray Gun back in your pack and tell Gromm aloud how many crosses are left."
+   }
+  },
+  {
+   "ora": "2027-01-01T16:12+00:00",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "Skullhauler deve essere veloce, mai slow (Davide, 16:02)",
+   "prima": {
+    "Nymeris": "At the motorized lathe on the upper forge terrace finish the second lifting screw of our great ore cart Ribcage, cut its deep steel nut and try it from end to end beside its twin. Then at the milling machine cut from steel billet the first pair of gears, a small one that drives a great one, for Skullhauler, our slow, mighty tractor, and turn them together until they mesh smoothly. Grease all with tallow, lay them beside Varrik's frame and tell Varrik aloud what stands ready."
    }
   }
  ]
