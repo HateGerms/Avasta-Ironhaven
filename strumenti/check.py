@@ -321,6 +321,9 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
             probs.append("REGOLA: nome intero dell'artefatto, mai 'the lens' o 'the stone' (02d 24)")
         if re.search(r"\bRay Guns?\b", t) and re.search(r"\b(fire|fires|firing|shoot|shoots|shooting|shot|shots)\b", t, re.I) and not re.search(r"\bbare\b", t, re.I):
             probs.append("REGOLA: Ray Gun che spara senza 'in your bare hand' (direttiva; 13b, 8 dic)")
+        # 1 gen, 15:43 (Davide, sui troll che giravano l'argano a mano: «Se c é uno strumento, va usato.»)
+        if any(re.search(r"\bcapstan winch\b", x) and not re.search(r"\bmotorized (geared )?capstan winch\b|\bservic", x, re.I) for x in fr):
+            probs.append("REGOLA: argano senza 'motorized': i troll lo girano a mano. 'the motorized capstan winch' (Davide, 1 gen)")
         for x in fr:
             if (re.search(RITORNO, x) or re.search(r"\bRay Guns?\b|\bLight Glass\b|\balien\b", x)) and re.search(r"\b(measur\w*|weigh\w*|galvanometer)\b", x, re.I):
                 probs.append("REGOLA: niente misure degli artefatti: farne descrivere natura e funzionamento (02d 26)")
@@ -515,7 +518,8 @@ def _controlla_testi(P, turno="", sonno=None, dove=None, assenti=None, gear=None
             probs.append("REGOLA: frase vecchia del Ray Gun. Dal 15 dicembre e' 'that melts clean through anything', o 'that melts anything a valley away' per uno sparo lungo (Davide, 15 dic 13:55) (13b)")
         # 30 dic, 21:59 (Davide, sulla vasca di Gromm scavata col piccone: «Perché non ha usato il raggio laser?»)
         if (not re.search(r"\bRay Guns?\b", t) and re.search(r"\b(pick|dig|digs|hew|hews|quarry|mine|carve|tunnel)\b", t, re.I)
-                and re.search(r"\b(basalt|bedrock|rock|stone|vein|seam|floor)\b", t, re.I)):
+                and re.search(r"\b(basalt|bedrock|rock|stone|vein|seam|floor)\b", t, re.I)
+                and not re.search(r"\b(copper|malachite)\b", t, re.I)):      # rame senza Ray Gun (Davide, 1 gen, 15:46)
             nota += " | NOTA: SCAVO: roccia da scavare senza Ray Gun: prima uno solo, 'your one alien Ray Gun, that melts clean through anything', poi il piccone (04, 16 dic; Davide, 30 dic)"
         if re.search(r"\bRay Guns?\b", t) and not re.search(r"that melts|crater|punches", t, re.I) and len(t) <= 465:
             nota += " | NOTA: c'e' spazio per l'effetto del Ray Gun: 'that melts clean through anything', o 'that melts anything a valley away' se lo sparo e' lungo (13b, 15 dic)"
@@ -648,6 +652,7 @@ def autotest():
         ({"Iris": "Chill the quench trough at the electric arc forges with one of your Frozen Embers, then wrap the Frozen Embers back in your pack and turn lathe tool blanks, as many as you can."}, dict(turno="Noon", gear={"Iris": "alien Ray Gun, Light Glass plate"}), "non e' sulla scheda"),
         ({"Aeryth": _DA_AERYTH, "Iris": "Turn lathe tool blanks from chromium steel on the new metal lathe, as many as you can."}, dict(turno="Midnight"), "Aeryth da' a Iris"),
         ({"Iris": _A_IRIS, "Aeryth": "Wire the second hotplate on the upper forge terrace, as many as you can."}, dict(turno="Midnight"), "Iris riceve da Aeryth"),
+        ({"Gromm": "With your great troll strength and the capstan winch haul the ore up the skid way to the upper forge terrace."}, dict(turno="Noon"), "argano senza 'motorized'"),
         ({"Gromm": "Before you sleep, ask Arzazi for twenty meters of thick rigging cordage. Then go to your own sleeping place and sleep until dawn."}, dict(turno="Pre-dawn"), "dorme in questo turno"),
     ]
     # note: non bloccano il batch, ma devono comparire
