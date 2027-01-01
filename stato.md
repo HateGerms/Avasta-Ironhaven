@@ -70,7 +70,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 Pezzi, chi li fa e stato nella [tabella](allineamenti/progetti.md).
 
-- **Brak II primary source** · si lavora a: Pump driven by the source, Measured power, Cooling for more than one megawatt; da fare 1, fatti 18
+- **Brak II primary source** · si lavora a: Pump driven by the source, Measured power, Cooling for more than one megawatt; da fare 2, fatti 18
 - **Aluminum-lithium alloy** · si lavora a: Caustic soda cell, Big aluminum cell, Small lithium cell; da fare 0, fatti 11
 - **Armor piercing ammunition** · fermo: On hold (Davide, Dec 28, 03:46)
 - **Barrel shop** · finito
