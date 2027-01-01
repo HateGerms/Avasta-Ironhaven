@@ -848,6 +848,8 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 - **Motore del trattore** (Davide, 22:57): «Ok. Ma facciamolo bello. Cosa suggerisci?», alla proposta di un motore alieno con una cella, e un secondo motore solo se non basta. È un'eccezione per il trattore: per le altre macchine i motori alieni [restano a Baldrik](tecnologia.md). Muso a teschio (Davide, 22:58): «Teschio. Alla mad max». **Si chiama Skullhauler** (1 gennaio 2027, 👍 di Davide alla proposta delle 11:01, riferito dal coordinatore). Negli ordini, la prima volta: 📝 "Skullhauler, our slow, mighty tractor".
 - **Il Brak III si chiama Ribcage** (Davide, 23:00): «Ribcage. Ribaltabile». Capiente, e col cassone che si ribalta per scaricare.
 - **Il Ribcage va su ruote, senza Repel Stones** (Davide, 1 gennaio 2027, 15:17): «Certo. Ruote. Le Stones le teniamo per qualcosa altro.» Quattro ruote, l'asse davanti che sterza con la barra di traino, un freno dietro.
+- **A che serve tutto il sistema** (Davide, 1 gennaio 2027, 15:27): «L unica cosa è che questo sistema di trasporto deve amplificare esponenzialmente la raccolta di materiali.» È il metro con cui si giudicano carro, trattore e strada.
+- **Skullhauler va sui cingoli**: è il disegno che Davide ha visto, e alla domanda se restavano ha risposto che è tutto a posto (1 gennaio, 15:27, letto dal thread della tecnologia).
 - **Alluminio-litio già in casa**: nel Brak III vanno le barre, il pezzo col gancio di Iris, i supporti da fucile di Varrik, i sabot fuori misura e l'elmo di Nymeris, che si smonta solo dopo avergliene fatto uno d'acciaio. I sabot buoni non si toccano.
 
 ## La centrale si chiama Prometheus
