@@ -43,7 +43,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |
-| Strong caustic soda | about 5 jars | On the soda shelf at the laboratory: 5 full ones told by Arzazi, one more filled by Nyx, one used in the fourth measurement of Prometheus | Arzazi to Nyx, Noon of Jan 1 | Alumina from bauxite |
+| Strong caustic soda | about 2 jars | On the soda shelf at the laboratory: about 5 before the fifth measurement of Prometheus, which used 3. What Arzazi's cells made since the Noon of Jan 1 is not told | Julia, Midnight of Jan 1 | Alumina from bauxite |
 | Alumina | under 75 jars | In a lidded steel tub on the terrace: about 45 from before, minus one part in the aluminum cell and one tray in the cryolite, plus the 30 of the third charge | Nymeris to Lollino, Morning of Dec 31 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |

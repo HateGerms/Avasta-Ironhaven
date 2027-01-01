@@ -305,6 +305,11 @@ def al_predawn(turno, piena):
     p = carica_piano(piu(turno, -4))
     altro = "You, Iris, proof the third barrel with the plug gauge this morning. Then tell Durin aloud the count."
     piano.correggi(p, "Iris", 2, altro, "prova", "2026-12-29T02:41Z")
+    for n in piano.RESIDENTI:  # se l'ordine vero di Iris portava la delega di un abitante, la prova aggiorna anche la sua riga
+        righe, di = (p.get("in_breve") or {}).get(n) or [], (p.get("breve_di") or {}).get(n) or []
+        frasi = piano.incarico(p, n, 2)
+        if len(righe) > 1 and righe[1] and not piano.stessa(di[1], piano.impronta(frasi)):
+            righe[1], di[1] = (righe[1], piano.impronta(frasi)) if frasi else ("", None)
     f_piano.write_text(json.dumps(p, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     caselle["Iris"][0] = altro
     rc, o = rilette()

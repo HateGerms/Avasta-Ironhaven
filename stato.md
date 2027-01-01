@@ -2,39 +2,39 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2027-01-01_18 · Evening del 1 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-01_18.md))
+**Ultimo turno verificato** · 2027-01-01_22 · Midnight del 1 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-01_22.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Midnight del 1 gennaio alle 22:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-01_18.json)).
+**Prossimi turni** · Pre-dawn del 2 gennaio alle 02:00 e Morning del 2 gennaio alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-01_22.json)).
 
 ## Ordini che girano
 
-| Chi | Midnight del 1 gennaio |
-|---|---|
-| Vera | Tells the house of Thiggak and Maggi, then reads the alien panel and the tuning signs aloud while Prometheus runs |
-| Nyx | Builds the tipping bed of the Ribcage |
-| Iris | Opens both pumps and cools the plant's tank with one Frozen Ember |
-| Julia | Lowers the graphite plates twice as deep, into stronger soda, for the fifth measurement |
-| Varrik | Joins the switch to the new output bars and watches them under load |
-| Aeryth | Wakes Prometheus and chalks volts and amperes at every step |
-| Drogath | Clears the last fourteen crosses of the road |
-| Nymeris | Makes the turntable that lets the front axle of the Ribcage steer |
-| Gromm | Brings Prometheus down and up again with the motor winch, and keeps the tank full |
-| Baldrik | Leads the fifth measurement of Prometheus and says how much more is in it |
-| Durin | Runs the thermal pump and watches its steam go back into the tank |
+| Chi | Pre-dawn del 2 gennaio | Morning del 2 gennaio |
+|---|---|---|
+| Vera | Offers Drone163 a choice between two bowls, with Varrik on guard | Asks the Cube how the aliens carried the heat away from such a power plant |
+| Nyx | Hears Arzazi's count, then boils two more jars of strong soda | Sets Arzazi to fill one more jar of soda, then sleeps until noon |
+| Iris | Hears Lollino's count of the terrace, then sleeps | Makes the brake of the Ribcage |
+| Julia | Shows the two trolls the four safe places, then sleeps | Makes cables, switches, fuses and headlamps for Skullhauler |
+| Varrik | Guards Vera at the visit, then sleeps | Puts the Ribcage on her four wheels |
+| Aeryth | Food, water and a kind word for Doghdba and Zippy, then sleeps | Sews a harness for Doghdba and gives her the first lesson, to come when called |
+| Drogath | Sits with Gromm in the chalk outline of Skullhauler and says what he wants in her, then sleeps | Puts a Ray Gun on the charging station, then hauls the copper ore up with the motor winch |
+| Nymeris | Hears Kacia's count, asks for a bed for Maggi, then sleeps | Forges quarry wedges and a maul for the copper vein |
+| Gromm | Chalks the outline of Skullhauler, tries it with Drogath and says what he wants in her, then sleeps | Brings home native iron for Skullhauler |
+| Baldrik | Reads out the plant's numbers, charges a spare cell, then sleeps | Builds the rock drill for the copper vein |
+| Durin | Chalks the numbers of Prometheus on the wall, then sleeps | Mounts the lifting screws, the legs and the tailgate of the Ribcage |
 
 ## Com'è andato l'ultimo turno
 
-Evening del 1 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-01_18.md).
+Midnight del 1 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-01_22.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo l'Evening ([lettura](letture/2027-01-01_18.json)).
+Dalle schede lette dopo la Midnight ([lettura](letture/2027-01-01_22.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
 | Nyx | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
@@ -54,15 +54,15 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Prometheus, the alien power plant** · entro la Midnight del 1 gennaio · Fifth measurement
-- **Aluminum-lithium alloy** · entro la Midnight del 1 gennaio · Lithium sealed, crucible, cradle and mold ready since the Noon of Jan 1
-- **Guests, Thiggak and Maggi** · entro la Midnight del 1 gennaio · Gate open and a hot meal
-- **Hauling system Mark I** · entro la Midnight del 1 gennaio · Fabbro finishes the wheels, Nyx the tipping bed, Nymeris the turntable, Drogath the last crosses
-- **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
 - **Home safety** · entro il Pre-dawn del 2 gennaio · One of ours walks the two trolls to the four places in Zone D
 - **Arzazi at the soda cells** · entro il Pre-dawn del 2 gennaio · Morning of Jan 1: he filled one jar by himself
+- **Guests, Thiggak and Maggi** · entro il Pre-dawn del 2 gennaio · A bed for Maggi in Room 3
 - **Skullhauler, what the trolls want** · entro il Pre-dawn del 2 gennaio · They chalk its shape on the floor, sit in it and say aloud what they want
+- **Prometheus, the alien power plant** · entro il Morning del 2 gennaio · Vera asks the Cube how the aliens carried the heat away
+- **Recharging station** · entro il Morning del 2 gennaio · Baldrik charges the next spare cell, one every two days, with the big arc furnace cold
 - **Training Doghdba and Zippy to hunt** · entro il Morning del 2 gennaio · First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth
+- **Hauling system Mark I** · entro il Morning del 2 gennaio · Varrik mounts wheels and steering, Iris the brake, Durin screws, legs and tailgate
+- **Aluminum-lithium alloy** · entro il Noon del 2 gennaio · Noon of Jan 2; if not, the cell waits
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
@@ -88,13 +88,14 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate all'Evening del 1: Native iron, Raw copper, Copper ingots.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 54 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate alla Midnight del 1: Strong caustic soda.
 - Shortages, Pre-dawn of Jan 1: copper ingots, heavy cured hides, seasoned firewood, bast cloth, sinew and raw combed fiber.
 
 ## Macchine
 
-Il narratore ne ricorda 35 su 35 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
-- Scadono domani: Mark II Cavern Dynamo.
+Il narratore ne ricorda 34 su 35 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
+- Scadute in casa: Mark II Cavern Dynamo.
+- Scadono domani: Great power plant, Magma power plant, Second turbine, Iron charcoal retort, Great Magma Furnace, Stamp mill, Eastern brick kiln.
 
 ## Ratiba
 
