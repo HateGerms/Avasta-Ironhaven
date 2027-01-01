@@ -12,7 +12,7 @@ Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che ten
 
 | Chi | Midnight del 1 gennaio |
 |---|---|
-| Vera | Reads the tuning signs of the regulators, then the alien panel aloud during the fifth measurement |
+| Vera | Tells the house of Thiggak and Maggi, then reads the alien panel and the tuning signs aloud while Prometheus runs |
 | Nyx | Builds the tipping bed of the Ribcage |
 | Iris | Opens both pumps and cools the plant's tank with one Frozen Ember |
 | Julia | Lowers the graphite plates twice as deep, into stronger soda, for the fifth measurement |
@@ -56,12 +56,13 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 
 - **Prometheus, the alien power plant** · entro la Midnight del 1 gennaio · Fifth measurement
 - **Aluminum-lithium alloy** · entro la Midnight del 1 gennaio · Lithium sealed, crucible, cradle and mold ready since the Noon of Jan 1
+- **Guests, Thiggak and Maggi** · entro la Midnight del 1 gennaio · Gate open and a hot meal
 - **Hauling system Mark I** · entro la Midnight del 1 gennaio · Fabbro finishes the wheels, Nyx the tipping bed, Nymeris the turntable, Drogath the last crosses
 - **Recharging station** · entro il Pre-dawn del 2 gennaio · Next spare cell, one every two days, with the big arc furnace cold
 - **Home safety** · entro il Pre-dawn del 2 gennaio · One of ours walks the two trolls to the four places in Zone D
 - **Arzazi at the soda cells** · entro il Pre-dawn del 2 gennaio · Morning of Jan 1: he filled one jar by himself
-- **Training Doghdba and Zippy to hunt** · entro il Pre-dawn del 2 gennaio · Evening of Jan 1, at 20:00: the question goes back to Davide, who decides when it starts
 - **Skullhauler, what the trolls want** · entro il Pre-dawn del 2 gennaio · They chalk its shape on the floor, sit in it and say aloud what they want
+- **Training Doghdba and Zippy to hunt** · entro il Morning del 2 gennaio · First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 

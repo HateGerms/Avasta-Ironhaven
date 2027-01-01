@@ -6,7 +6,7 @@ Procedura di una pagina (Davide, 27 dicembre 2026). Se entra una riga, ne esce u
 
 **Quando.** Il giro si fa alle :35 dopo ogni turno (02, 06, 10, 14, 18, 22, ora di Dublino) e prende il nome della fase appena risolta. Prima `git pull`; se in [gestore](gestore.md) il gestore attivo non è chi fa il giro, non si scrive niente e si avvisa Davide. I giri partono dal task ripetuto «Avasta, giro di Ironhaven» ([gestore](gestore.md)); non si creano promemoria singoli. Per avviarne uno a mano, il testo è qui sotto, in «Avvio da un'altra chat».
 
-**Sul sito.** Browser integrato sul PC di Davide, il cloud di riserva. Mai crediti, Store, Account, Chat, Discord, «Create image», creazione di personaggi; mai password. Ciò che spetta a Davide non va sul sito senza il suo sì.
+**Sul sito.** Browser integrato sul PC di Davide, il cloud di riserva. Se il sito ci ha disconnessi si rientra da soli, senza chiamare Davide: «Sign in with Google» e l'account che c'è già (Davide, 1 gennaio). Solo se Google chiede una password o un codice ci si ferma e lo si dice a lui. Mai crediti, Store, Account, Chat, Discord, «Create image», creazione di personaggi; mai password. Ciò che spetta a Davide non va sul sito senza il suo sì.
 
 ## Passi
 

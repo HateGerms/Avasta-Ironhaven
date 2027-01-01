@@ -18,8 +18,8 @@
    "ordini": [
     {
      "turno": "2027-01-01_22",
-     "breve": "Reads the tuning signs of the regulators, then the alien panel aloud during the fifth measurement",
-     "testo": "First of all by telephone tell Kacia Binva to weave on and Arzazi to fill the next jar of soda. Then on the Central Promenade, Prometheus, Baldrik's alien power plant, still shut and off, read with your Lexicon the tuning signs on its three motor regulators and guide his hands until each is set to its fullest. From behind the blast shield read the glowing monitor panel aloud at every step of the great load test, in plain words and numbers, and every sign you had never seen glow."
+     "breve": "Tells the house of Thiggak and Maggi, then reads the alien panel and the tuning signs aloud while Prometheus runs",
+     "testo": "First of all by telephone tell Arzazi to open the gate to our friends Thiggak and Maggi, and Kacia Binva to welcome them with a hot meal. Then on the Central Promenade, behind the blast shield with all who watch, as soon as Aeryth wakes Prometheus, Baldrik's alien power plant, read with your Lexicon the glowing monitor panel aloud at every step of Julia's plates, in words and numbers. Read aloud to Baldrik every glowing sign that tells how to tune it higher, until the test is over."
     }
    ]
   },
@@ -140,7 +140,7 @@
    "ordini": [
     {
      "turno": "2027-01-01_22",
-     "breve": "Weaves on at the loom"
+     "breve": "Welcomes Thiggak and Maggi with a hot meal"
     }
    ]
   },
@@ -167,7 +167,7 @@
    "ordini": [
     {
      "turno": "2027-01-01_22",
-     "breve": "Fills the next jar of soda"
+     "breve": "Opens the gate to Thiggak and Maggi"
     }
    ]
   },
@@ -741,6 +741,16 @@
    "finora": ""
   },
   {
+   "titolo": "Guests, Thiggak and Maggi",
+   "chi": "Arzazi at the gate, Kacia",
+   "origine": "Davide, Jan 1, 20:42 and 20:44: they come, and they go where they want",
+   "turno": "2027-01-01_22",
+   "prossimo": true,
+   "corto": "Gate open and a hot meal",
+   "ora": "Gate open and a hot meal. At the 22:35 round: have they arrived; if so a room for the night at the Pre-dawn of Jan 2. When they come is not told. Friends, like Gundren: same player",
+   "finora": ""
+  },
+  {
    "titolo": "Hauling system Mark I",
    "chi": "Gromm and Drogath, deep secondary tubes",
    "origine": "Davide, Dec 31, 19:42 and 19:54",
@@ -781,16 +791,6 @@
    "finora": ""
   },
   {
-   "titolo": "Training Doghdba and Zippy to hunt",
-   "chi": "On hold, nobody for now",
-   "origine": "Davide, Dec 31, 03:37 and 03:39: important, we are not using those animals",
-   "turno": "2027-01-02_02",
-   "prossimo": false,
-   "corto": "Evening of Jan 1, at 20:00: the question goes back to Davide, who decides when it starts",
-   "ora": "Evening of Jan 1, at 20:00: the question goes back to Davide, who decides when it starts; until then no order, only the look at them at every Pre-dawn",
-   "finora": ""
-  },
-  {
    "titolo": "Skullhauler, what the trolls want",
    "chi": "Gromm and Drogath, loading bay of Zone D",
    "origine": "Davide, Jan 1, 18:59: ask the trolls, they will use it most",
@@ -798,6 +798,16 @@
    "prossimo": false,
    "corto": "They chalk its shape on the floor, sit in it and say aloud what they want",
    "ora": "They chalk its shape on the floor, sit in it and say aloud what they want. Texts from the technology thread, both trolls in the same turn. The answers go back to that thread before the frame is ordered",
+   "finora": ""
+  },
+  {
+   "titolo": "Training Doghdba and Zippy to hunt",
+   "chi": "Aeryth, in the house",
+   "origine": "Davide, Jan 1, 20:42: yes to starting",
+   "turno": "2027-01-02_06",
+   "prossimo": false,
+   "corto": "First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth",
+   "ora": "First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth; then a trail, then to fetch. Zippy later. Hunting outside stays with Davide",
    "finora": ""
   },
   {
