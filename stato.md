@@ -61,6 +61,7 @@ Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogn
 - **Home safety** · entro il Pre-dawn del 2 gennaio · One of ours walks the two trolls to the four places in Zone D
 - **Arzazi at the soda cells** · entro il Pre-dawn del 2 gennaio · Morning of Jan 1: he filled one jar by himself
 - **Training Doghdba and Zippy to hunt** · entro il Pre-dawn del 2 gennaio · Evening of Jan 1, at 20:00: the question goes back to Davide, who decides when it starts
+- **Skullhauler, what the trolls want** · entro il Pre-dawn del 2 gennaio · They chalk its shape on the floor, sit in it and say aloud what they want
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 
