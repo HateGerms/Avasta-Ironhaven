@@ -536,7 +536,8 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 **Davide, 29 dicembre 2026, 08:59-09:01 di Dublino**: «Sta arrivando Calla. […] può dormire in una delle stanze, sai che abbiamo le stanze comuni». E poi: «la terrazza non è chiusa a [Calla], può fare quello che vuole. Lo stesso per Gundren.»
 
 - Calla e Gundren vanno dove vogliono, upper forge terrace compresa. Sostituisce il divieto del 22 dicembre per Calla («mai sulla upper forge terrace»).
-- Davide ha nominato solo loro due: per gli altri ospiti il riserbo resta com'era. Degli scambi non ha parlato: la regola non cambia.
+- **Anche Thiggak e Maggi** (Davide, 1 gennaio 2027, 20:44): «Possono andare dove vogliono ad Ironhaven.» Maggi è un NPC; i due e Gundren sono dello stesso giocatore.
+- Per gli altri ospiti il riserbo resta com'era. Degli scambi non ha parlato: la regola non cambia.
 - Calla dorme in una stanza comune.
 
 [Il resto del capitolo, concluso o superato, è in archivio](../storico/decisioni-archiviate.md#calla-e-gundren-liberi-anche-in-terrazza).
@@ -794,7 +795,7 @@ Consegnati per intero alla Midnight del 27 ([registro](../registri/2026-12-27_22
 **Davide, 31 dicembre 2026, 03:37 di Dublino**: «mi piace che si dia un'occhiata agli animali prima di andare a dormire [...] è una bellissima cosa, anche perché questi animali potrebbero essere istruiti per cacciare».
 
 - Ogni Pre-dawn, dal 1 gennaio, Aeryth passa da Doghdba e Zippy (scelta di Claude: lo fa già da tre notti): è fra i [lavori fissi](progetti.md#lavori-fissi-di-ogni-giorno).
-- **L'addestramento si farà, ma non adesso** (Davide, 03:39): «è bellissimo e va [...] fatto [...] Mettiamolo nelle cose in sospeso [...] tra un giorno o due di tirarlo fuori di nuovo, perché è una cosa importante, non li stiamo usando quegli animali». Se ne riparla la sera del 1 gennaio; fino ad allora nessun ordine. Le cacce fuori casa restano sue.
+- **L'addestramento si farà, ma non adesso** (Davide, 03:39): «è bellissimo e va [...] fatto [...] Mettiamolo nelle cose in sospeso [...] tra un giorno o due di tirarlo fuori di nuovo, perché è una cosa importante, non li stiamo usando quegli animali». **Si parte** («Fai pure tu», 1 gennaio, 20:42): dal Morning del 2 gennaio Aeryth con Doghdba in casa, un turno al giorno se non serve a Prometheus: richiamo, traccia, riporto. Zippy dopo. Le cacce fuori casa restano sue.
 
 ## Scorte, un custode per posto
 

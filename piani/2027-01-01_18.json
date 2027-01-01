@@ -5,7 +5,7 @@
  ],
  "testi": {
   "Vera": [
-   "First of all by telephone tell Kacia Binva to weave on and Arzazi to fill the next jar of soda. Then on the Central Promenade, Prometheus, Baldrik's alien power plant, still shut and off, read with your Lexicon the tuning signs on its three motor regulators and guide his hands until each is set to its fullest. From behind the blast shield read the glowing monitor panel aloud at every step of the great load test, in plain words and numbers, and every sign you had never seen glow."
+   "First of all by telephone tell Arzazi to open the gate to our friends Thiggak and Maggi, and Kacia Binva to welcome them with a hot meal. Then on the Central Promenade, behind the blast shield with all who watch, as soon as Aeryth wakes Prometheus, Baldrik's alien power plant, read with your Lexicon the glowing monitor panel aloud at every step of Julia's plates, in words and numbers. Read aloud to Baldrik every glowing sign that tells how to tune it higher, until the test is over."
   ],
   "Nyx": [
    "On the upper forge terrace tell Fabbro to finish his four wheels, his first job, and roll them to Varrik's frame, and Lollino to fire his lidded jars. Then build beside the frame the tipping bed of Ribcage, our great ore cart, an open steel box 2.5 meters long, 1.2 wide and 75 centimeters deep, the long flat bars bent hot into strong ribs, the broad plates riveted inside them with a rounded floor. Rivet two stout lugs to its rear for the hinge eyes and tell Nymeris aloud how it looks."
@@ -40,9 +40,7 @@
  },
  "note": "",
  "riletti": {
-  "Vera": [
-   1
-  ],
+  "Vera": [],
   "Nyx": [
    1
   ],
@@ -61,9 +59,7 @@
   "Drogath": [
    1
   ],
-  "Nymeris": [
-   1
-  ],
+  "Nymeris": [],
   "Gromm": [
    1
   ],
@@ -75,13 +71,7 @@
   ]
  },
  "verificati": {
-  "Vera": {
-   "1": [
-    1782875322,
-    483,
-    2049048737
-   ]
-  },
+  "Vera": {},
   "Nyx": {
    "1": [
     1072387783,
@@ -124,13 +114,7 @@
     3214941751
    ]
   },
-  "Nymeris": {
-   "1": [
-    1936046545,
-    491,
-    93062102
-   ]
-  },
+  "Nymeris": {},
   "Gromm": {
    "1": [
     476320699,
@@ -155,7 +139,7 @@
  },
  "in_breve": {
   "Vera": [
-   "Reads the tuning signs of the regulators, then the alien panel aloud during the fifth measurement"
+   "Tells the house of Thiggak and Maggi, then reads the alien panel and the tuning signs aloud while Prometheus runs"
   ],
   "Nyx": [
    "Builds the tipping bed of the Ribcage"
@@ -188,13 +172,13 @@
    "Runs the thermal pump and watches its steam go back into the tank"
   ],
   "Kacia": [
-   "Weaves on at the loom"
+   "Welcomes Thiggak and Maggi with a hot meal"
   ],
   "Lollino": [
    "Fires the lidded jars"
   ],
   "Arzazi": [
-   "Fills the next jar of soda"
+   "Opens the gate to Thiggak and Maggi"
   ],
   "Aron": [
    "Lathe bed boring machine"
@@ -206,9 +190,9 @@
  "breve_di": {
   "Vera": [
    [
-    1782875322,
-    483,
-    2049048737
+    2158145456,
+    486,
+    1423337365
    ]
   ],
   "Nyx": [
@@ -283,9 +267,9 @@
   ],
   "Kacia": [
    [
-    3593588816,
-    95,
-    1667955287
+    1208644875,
+    137,
+    154324354
    ]
   ],
   "Lollino": [
@@ -297,9 +281,9 @@
   ],
   "Arzazi": [
    [
-    3593588816,
-    95,
-    1667955287
+    1208644875,
+    137,
+    154324354
    ]
   ],
   "Aron": [
@@ -319,9 +303,7 @@
  },
  "in_piu": {},
  "riletti_al": {
-  "Vera": {
-   "1": "2027-01-01_18"
-  },
+  "Vera": {},
   "Nyx": {
    "1": "2027-01-01_18"
   },
@@ -340,9 +322,7 @@
   "Drogath": {
    "1": "2027-01-01_18"
   },
-  "Nymeris": {
-   "1": "2027-01-01_18"
-  },
+  "Nymeris": {},
   "Gromm": {
    "1": "2027-01-01_18"
   },
@@ -353,5 +333,47 @@
    "1": "2027-01-01_18"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2027-01-01T20:43+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 20:43: leggere i segni a fonte spenta non serve; e ospiti in arrivo",
+   "prima": {
+    "Vera": "First of all by telephone tell Kacia Binva to weave on and Arzazi to fill the next jar of soda. Then on the Central Promenade, Prometheus, Baldrik's alien power plant, still shut and off, read with your Lexicon the tuning signs on its three motor regulators and guide his hands until each is set to its fullest. From behind the blast shield read the glowing monitor panel aloud at every step of the great load test, in plain words and numbers, and every sign you had never seen glow."
+   }
+  },
+  {
+   "ora": "2027-01-01T20:43+00:00",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "Ospiti in arrivo: Thiggak e Maggi (Davide, 20:42)",
+   "prima": {
+    "Nymeris": "On the upper forge terrace ask Aron which machines of Zone D he serviced and send him, his first job, to the lathe bed boring machine. Then at the motorized lathe and milling machine turn from thick steel billet two broad flat rings that glide on each other as a turntable for the front axle of Ribcage, our great ore cart, and one stout king pin that holds them. Grease them with tallow, swing them until they glide smoothly and tell Nyx aloud how they turn and how many wheels stand ready."
+   }
+  },
+  {
+   "ora": "2027-01-01T20:45+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Davide, 20:43 e 20:44: segni da leggere a centrale accesa; Thiggak e Maggi vanno dove vogliono",
+   "prima": {
+    "Vera": "First of all by telephone tell Kacia Binva to cook a hot meal for guests and Arzazi to watch the gate and call Nymeris as soon as Thiggak comes. Then on the Central Promenade, behind the blast shield, as soon as Aeryth wakes Prometheus, Baldrik's alien power plant, read with your Lexicon the glowing monitor panel aloud at every step of Julia's plates, in plain words and numbers. Then read aloud to Baldrik every glowing sign that tells how to tune it higher, until the test is over."
+   }
+  },
+  {
+   "ora": "2027-01-01T20:45+00:00",
+   "chi": [
+    "Nymeris"
+   ],
+   "perche": "Gli ospiti vanno dove vogliono (Davide, 20:44): non serve chi li tenga a tavola",
+   "prima": {
+    "Nymeris": "On the upper forge terrace send Aron to the lathe bed boring machine, and at the motorized lathe turn from steel billet two broad flat rings that glide on each other, the turntable of our great ore cart Ribcage, and its king pin. As soon as Arzazi calls, welcome our guests Thiggak and Maggi at the gate and lead them to Kacia's table in Zone D for a meal. Stay with them there, trading nothing, for the Central Promenade is full of steam tonight and no guest goes there or up to the terrace."
+   }
+  }
+ ]
 }
