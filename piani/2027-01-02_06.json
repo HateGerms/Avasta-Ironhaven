@@ -1,0 +1,232 @@
+{
+ "turno": "2027-01-02_06",
+ "destinazioni": [
+  "2027-01-02_10"
+ ],
+ "testi": {
+  "Vera": [
+   "By telephone tell Arzazi to fill one more jar of strong soda and Kacia Binva to weave on, their first jobs. At Baldrik's workbench tell him all that your Thirty Six Sided Cube, which holds the aliens' knowledge, showed you, a superconducting mesh that carries the heat off, liquid cooled heat exchangers at the hot places, closed loops and dense fins in the hull. Seek in it how the aliens joined the snapped ends of such mesh, tell him aloud what it shows and put the Cube back in your pack."
+  ],
+  "Nyx": [
+   "On the upper forge terrace, your respirator mask on, melt native iron with retort carbon at a free hearth of the electric arc forges into steel, charge after charge, skim the slag and pour it into thick billets. Roll them hot at the motorized rolling mill into long angle iron and long flat bars, the frame of Skullhauler, our swift, mighty tractor, and stack them beside Varrik's trestles. Then tell Varrik aloud how many bars lie ready and how much native iron is left."
+  ],
+  "Iris": [
+   "At the motorized lathe on the upper forge terrace turn from solid steel bar twelve short stub axles with their greased bushings for Skullhauler, our swift, mighty tractor. Tell Fabbro to finish with his wheelwright's tools her ten broad road wheels and two idler wheels, his first job, and at the electric arc forges forge and temper ten leaf springs of spring steel, one for each road wheel. Then tell Varrik aloud what lies ready beside his trestles."
+  ],
+  "Julia": [
+   "At your great steel load tank on the Central Promenade, lift the plate frame clear by its spoked hand wheel and look over every graphite plate, both copper hanger bars, every tank seam and the cistern hoses after the last run. Then tell Baldrik aloud every part your load needs so that it carries several times the current of the last run while the bath stays inside the tank, and what each part is made of."
+  ],
+  "Varrik": [
+   "On the upper forge terrace ask Aron aloud which machines he serviced this morning and send him to service all the machines of the eastern slope, his first job. Then at the motorized milling machine cut for Skullhauler, our swift, mighty tractor, the second pair of gears, a twin of Nymeris's first pair, and four broad toothed steel sprockets for her tracks, and turn two strong driving axles to carry them. Mesh gears and sprockets on their axles and tell Baldrik aloud how they turn."
+  ],
+  "Aeryth": [
+   "On the upper forge terrace make for Skullhauler, our swift, mighty tractor, from Julia's new copper ingots what Baldrik named, heavy copper feeder cables insulated with varnished bast cloth, two reversing and cutoff switches on Lollino's ready ceramic bases, heavy copper safety fuses in his ceramic holders and copper cooling plates for two motors. Lay all in order beside Varrik's trestles and tell Baldrik aloud what lies ready."
+  ],
+  "Drogath": [
+   "With Gromm take the tow bar of Ribcage, our great ore cart, and lower her down the skid way with the motorized capstan winch, then pull her down the smooth road to the vein of rich green copper ore. With Baldrik's rock drill bore line after line of holes, goggles and mask on, set Nymeris's quarry wedges in them and with your great troll strength split whole blocks loose with the heavy steel maul. Then tell Gromm aloud how many loads broke free and pull Ribcage home with him."
+  ],
+  "Nymeris": [
+   "On the upper forge terrace tell Lollino to dry and fire his big foundry crucibles in the electric ceramic kiln, his first job. Then at the electric arc forges, goggles and mask on, smelt the rich green copper ore that Drogath heaped there with retort carbon, charge after charge all shift, skim the slag with care and pour the bright copper into the ingot molds, as many as you can, for the new output of Prometheus. Tell Baldrik aloud how many new copper ingots stand ready."
+  ],
+  "Gromm": [
+   "With Drogath take Ribcage, our great ore cart, down the smooth road to the vein of rich green copper ore, and while he drills and splits the rock load her block after block with your great troll strength, goggles and mask on. Then pull her home together by her tow bar with one great heap of ore, the steel prop trailing behind her, set her brake at the loading bay of Zone D and tip her bed with the two lifting screws. Tell Varrik aloud how many loads she carried and how she rides."
+  ],
+  "Baldrik": [
+   "With Prometheus shut down and dark on cart BRAK II at your workbench on the upper forge terrace, and with the Cube's answer that Vera tells you in mind, study her copper output bars, her cooling loop and her switch, the three parts that reached their limit. Tell aloud every part you need to rebuild her output and her cooling the way the aliens built them, so that all the power of her core reaches the load, and what each part is made of. Count aloud all the alien mesh cable in your pack."
+  ],
+  "Durin": [
+   "In the big arc furnace on the upper forge terrace melt native iron with retort carbon into tough steel and pour it with the gantry crane into damp bauxite clay sand molds in the casting pit, rammed round one hardwood pattern. Cast track links for Skullhauler, our swift, mighty tractor, each a broad shoe with a deep grip bar and hinge eyes at both ends, as many as you can, and forge their pins at the electric arc forges. Then tell Varrik aloud how many sound links lie on the cooling beds."
+  ]
+ },
+ "note": "",
+ "riletti": {
+  "Vera": [],
+  "Nyx": [],
+  "Iris": [],
+  "Julia": [],
+  "Varrik": [],
+  "Aeryth": [],
+  "Drogath": [],
+  "Nymeris": [],
+  "Gromm": [],
+  "Baldrik": [],
+  "Durin": []
+ },
+ "verificati": {
+  "Vera": {},
+  "Nyx": {},
+  "Iris": {},
+  "Julia": {},
+  "Varrik": {},
+  "Aeryth": {},
+  "Drogath": {},
+  "Nymeris": {},
+  "Gromm": {},
+  "Baldrik": {},
+  "Durin": {}
+ },
+ "in_breve": {
+  "Vera": [
+   "Tells Baldrik the Cube's answer and asks it how the aliens joined their snapped cables"
+  ],
+  "Nyx": [
+   "Turns native iron into bars for the frame of Skullhauler"
+  ],
+  "Iris": [
+   "Turns twelve axles and forges the leaf springs of Skullhauler"
+  ],
+  "Julia": [
+   "Looks over the test load and says what it needs to take far more current"
+  ],
+  "Varrik": [
+   "Cuts the second pair of gears, the sprockets and the driving axles of Skullhauler"
+  ],
+  "Aeryth": [
+   "Makes the cables, switches and fuses of Skullhauler"
+  ],
+  "Drogath": [
+   "Breaks copper ore loose with the rock drill, the wedges and the maul"
+  ],
+  "Nymeris": [
+   "Smelts copper ingots for the new output of Prometheus"
+  ],
+  "Gromm": [
+   "Brings home the first load of the Ribcage and tips it"
+  ],
+  "Baldrik": [
+   "Names every part of the new output of Prometheus"
+  ],
+  "Durin": [
+   "Casts track links for Skullhauler"
+  ],
+  "Kacia": [
+   "Weaves on at the loom"
+  ],
+  "Lollino": [
+   "Fires his big crucibles"
+  ],
+  "Arzazi": [
+   "Runs both soda cells for one more full jar"
+  ],
+  "Aron": [
+   "The machines of the eastern slope"
+  ],
+  "Fabbro": [
+   "Finishes the road wheels of Skullhauler"
+  ]
+ },
+ "breve_di": {
+  "Vera": [
+   [
+    2339003051,
+    492,
+    1109659616
+   ]
+  ],
+  "Nyx": [
+   [
+    3542434044,
+    471,
+    2214294679
+   ]
+  ],
+  "Iris": [
+   [
+    2270625487,
+    452,
+    4095780518
+   ]
+  ],
+  "Julia": [
+   [
+    1240548459,
+    407,
+    2528176010
+   ]
+  ],
+  "Varrik": [
+   [
+    1473095079,
+    485,
+    3063403750
+   ]
+  ],
+  "Aeryth": [
+   [
+    2465144094,
+    431,
+    273234619
+   ]
+  ],
+  "Drogath": [
+   [
+    1888643446,
+    479,
+    2580066663
+   ]
+  ],
+  "Nymeris": [
+   [
+    799768303,
+    475,
+    2674562546
+   ]
+  ],
+  "Gromm": [
+   [
+    278404180,
+    484,
+    4088971567
+   ]
+  ],
+  "Baldrik": [
+   [
+    3652714978,
+    491,
+    3416188663
+   ]
+  ],
+  "Durin": [
+   [
+    681683270,
+    492,
+    2078369693
+   ]
+  ],
+  "Kacia": [
+   [
+    947672054,
+    107,
+    459337881
+   ]
+  ],
+  "Lollino": [
+   [
+    3814521953,
+    126,
+    3937809786
+   ]
+  ],
+  "Arzazi": [
+   [
+    947672054,
+    107,
+    459337881
+   ]
+  ],
+  "Aron": [
+   [
+    2142533779,
+    159,
+    3173364458
+   ]
+  ],
+  "Fabbro": [
+   [
+    712725436,
+    220,
+    3517786901
+   ]
+  ]
+ }
+}
