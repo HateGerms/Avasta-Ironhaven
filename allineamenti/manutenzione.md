@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [02/01/27 · 02](../registri/2027-01-02_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [02/01/27 · 06](../registri/2027-01-02_06.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **17 postazioni** · 37 macchinari registrati. 29 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **31**.
 
@@ -8,9 +8,9 @@
 
 ## Confermate dal narratore
 
-Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi 5 giorni, da chiunque venga. **34 su 35 confermate.** Fuori conto i progetti sospesi.
+Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narratore che le macchine esistono. Se le nomina, è come se le avessimo controllate. Vale una menzione negli ultimi 5 giorni, da chiunque venga. **35 su 35 confermate.** Fuori conto i progetti sospesi.
 
-- **Energia** · 3 su 4 · da far nominare: Mark II Cavern Dynamo
+- **Energia** · 4 su 4
 - **Fonderia** · 6 su 6
 - **Pendio est** · 4 su 4
 - **Upper forge terrace** · 18 su 18
@@ -22,11 +22,11 @@ Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narrat
 
 Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 02/01/27. La data è il giorno della scadenza.
 
-- **Scadute, da far nominare** · Mark II Cavern Dynamo · 02/01
-- **Scadono domani, 03/01** · Eastern brick kiln (fuori casa); Stamp mill (fuori casa); Great Magma Furnace (fuori casa); Magma power plant (fuori casa); Iron charcoal retort (fuori casa); Second turbine
-- **Poi** · Bench shear · 05/01; Motorized grinding stand · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Screw press · 05/01; Horizontal boring machine · 06/01; Big arc furnace · 06/01; Geared capstan winch 8 to 1 · 06/01; Lathe bed boring machine · 06/01; Telephone selector switchboard · 06/01; Steel pressure digester · 06/01; Motorized spinning wheel · 06/01; Milling machine · 06/01; Gantry crane · 06/01; Older DC motor driven automated rolling mill · 06/01; Cooling beds · 06/01; Motorized trip hammer · 06/01; Ball mill · 06/01; Deep hole barrel boring rig · 06/01; Lead screw lathe · 06/01; Wire drawing bench · 06/01; Pillar drill press · 06/01; Two diaphragm brine cells · 07/01; Great power plant (fuori casa) · 07/01; Electric ceramic kiln · 07/01; Charging and motor testing station · 07/01
+- **Scadute, da far nominare** · nessuna
+- **Scadono domani, 03/01** · Eastern brick kiln (fuori casa); Stamp mill (fuori casa); Great Magma Furnace (fuori casa); Magma power plant (fuori casa); Iron charcoal retort (fuori casa)
+- **Poi** · Bench shear · 05/01; Motorized grinding stand · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Screw press · 05/01; Horizontal boring machine · 06/01; Lathe bed boring machine · 06/01; Telephone selector switchboard · 06/01; Steel pressure digester · 06/01; Motorized spinning wheel · 06/01; Milling machine · 06/01; Older DC motor driven automated rolling mill · 06/01; Cooling beds · 06/01; Motorized trip hammer · 06/01; Ball mill · 06/01; Deep hole barrel boring rig · 06/01; Lead screw lathe · 06/01; Wire drawing bench · 06/01; Pillar drill press · 06/01; Big arc furnace · 07/01; Geared capstan winch 8 to 1 · 07/01; Two diaphragm brine cells · 07/01; Great power plant (fuori casa) · 07/01; Electric ceramic kiln · 07/01; Gantry crane · 07/01; Mark II Cavern Dynamo · 07/01; Charging and motor testing station · 07/01; Second turbine · 07/01
 
-**Proposta per Aron** · Resto della casa, tutta la zona, 4 macchine. Scadute o in scadenza domani · Mark II Cavern Dynamo, Second turbine. Service della zona intera, con la parola «service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti.
+**Proposta per Aron** · Fuori casa, tutta la zona, 6 macchine. Scadute o in scadenza domani · Eastern brick kiln, Stamp mill, Great Magma Furnace, Magma power plant e altre 1. Service della zona intera, con la parola «service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti. Sono fuori casa: Aron ci va da solo, senza scorta.
 
 ## Dimenticate fuori casa
 
@@ -104,8 +104,8 @@ Energia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Mark II Cavern Dynamo](../fonti/05.md#L94) ★ · mark2 | [28/12/26 · 22](../registri/2026-12-28_22.md) | — | 02/01/27 | Verifica | Rimessa da Ratiba il 28 dicembre (Davide, 20:42) |
-| [Second turbine](../fonti/05.md#L94) · turbina2 | [29/12/26 · 18](../registri/2026-12-29_18.md) | [29/12/26 · 18](../registri/2026-12-29_18.md) | 03/01/27 | Verifica | nominata la seconda turbina a vapore |
+| [Mark II Cavern Dynamo](../fonti/05.md#L94) ★ · mark2 | [02/01/27 · 06](../registri/2027-01-02_06.md) | — | 07/01/27 | Verifica | Morning del 2 gennaio: Aron parte coi ferri per il service |
+| [Second turbine](../fonti/05.md#L94) · turbina2 | [02/01/27 · 06](../registri/2027-01-02_06.md) | [29/12/26 · 18](../registri/2026-12-29_18.md) | 07/01/27 | Verifica | Morning del 2 gennaio: Aron parte coi ferri per il service |
 
 ### Forni elettrici
 
@@ -113,7 +113,7 @@ Fonderia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [01/01/27 · 18](../registri/2027-01-01_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nyx ci fonde quattro cariche di malachite |
+| [Big arc furnace](../fonti/05.md#L62) ★ · arco | [02/01/27 · 06](../registri/2027-01-02_06.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 07/01/27 | Affiancato | Afternoon del 1 gennaio: Nyx ci fonde quattro cariche di malachite |
 | [Cooling beds](../fonti/05.md#L62) · letti | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | Midnight del 31: Nymeris mette le guarnizioni nuove al coperchio e alla vasca |
 | [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [02/01/27 · 02](../registri/2027-01-02_02.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 07/01/27 | Affiancato | Midnight del 1 gennaio: Lollino ci cuoce i vasi col coperchio |
@@ -124,8 +124,8 @@ Fonderia, Upper forge terrace
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Gantry crane](../fonti/05.md#L62) ★ · gru | [01/01/27 · 14](../registri/2027-01-01_14.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 06/01/27 | Affiancato | service fatto, lo riferisce a Nymeris |
-| [Geared capstan winch 8 to 1](../fonti/05.md#L75) ★ · argano | [01/01/27 · 22](../registri/2027-01-01_22.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 06/01/27 | Affiancato | Midnight del 1 gennaio: Gromm ci porta giù e su Prometheus |
+| [Gantry crane](../fonti/05.md#L62) ★ · gru | [02/01/27 · 06](../registri/2027-01-02_06.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 07/01/27 | Affiancato | Morning del 2 gennaio: alza il Ribcage per le ruote |
+| [Geared capstan winch 8 to 1](../fonti/05.md#L75) ★ · argano | [02/01/27 · 06](../registri/2027-01-02_06.md) | [31/12/26 · 10](../registri/2026-12-31_10.md) | 07/01/27 | Affiancato | Morning del 2 gennaio: tira su minerale di rame e ferro nativo |
 
 ### Formatura dei metalli
 
@@ -186,7 +186,7 @@ Banchi della terrazza
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Charging and motor testing station](../fonti/05.md#L79) ★ · stazione | [02/01/27 · 02](../registri/2027-01-02_02.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 07/01/27 | Specialista | Pre-dawn del 2 gennaio: Baldrik ci ricarica una cella ausiliaria |
+| [Charging and motor testing station](../fonti/05.md#L79) ★ · stazione | [02/01/27 · 06](../registri/2027-01-02_06.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 07/01/27 | Specialista | Morning del 2 gennaio: Drogath ci ricarica un Ray Gun |
 
 ### Robotica
 
@@ -227,7 +227,7 @@ Laboratorio
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [02/01/27 · 02](../registri/2027-01-02_02.md) | — | 07/01/27 | Aron | Pre-dawn del 2 gennaio: girano, Nyx ne bolle due vasi |
+| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [02/01/27 · 06](../registri/2027-01-02_06.md) | — | 07/01/27 | Aron | Pre-dawn del 2 gennaio: girano, Nyx ne bolle due vasi |
 
 ### Fucina elettrica
 

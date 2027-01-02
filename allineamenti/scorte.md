@@ -23,9 +23,9 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, on the terrace; none in Zone D | Kacia to Nymeris, Pre-dawn of Jan 2 | Tools, selectors |
-| Native iron | a few hundred pounds | Jagged chunks by the electric arc forges on the terrace | Lollino to Iris, Pre-dawn of Jan 2 | Steel |
-| Raw copper | 3 loads | Rich green ore at the loading bay of Zone D, the last one still in the Brak; what is left of the heap by the big arc furnace is not told | Gromm, Evening of Jan 1 | Thick busbars, brass |
-| Copper ingots | 0 | All used up; the next ones come from the rich green ore | Lollino to Iris, Pre-dawn of Jan 2 | Cell busbars, wire, brass |
+| Native iron | over 2,000 pounds | Clean chunks by the electric arc forges on the terrace, before the work of the Noon of Jan 2 | Gromm to Varrik, Morning of Jan 2 | Steel |
+| Raw copper | 5 loads | Rich green ore, dry, by the big arc furnace on the terrace | Drogath to Nymeris, Morning of Jan 2 | Thick busbars, brass |
+| Copper ingots | 32 | On the terrace, against the basalt wall | Julia to Baldrik, Morning of Jan 2 | Cell busbars, wire, brass |
 | Nickel-chromium wire | 0 | All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes | Nymeris to Fabbro, Noon of Jan 1 | Electric heaters |
 | Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
@@ -73,7 +73,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Food supplies | about 20 days | Sealed packs and dried cakes, plus the salted meat in the cold cell | Kacia to Nymeris, Pre-dawn of Jan 2 | Everyone |
 | Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
 | Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
-| Finished hides | 4, 4 in process | 4 supple hides at the leather workshop; 2 goat hides on frames and 2 thick giant boar hides in the tannin since the last count | Kacia to Nymeris, Pre-dawn of Jan 2 | Leather, protective gear |
+| Finished hides | 3, 4 in process | 3 supple hides at the leather workshop, one went into Doghdba's harness; 2 goat hides on frames and 2 thick giant boar hides in the tannin since the last count | Aeryth, Morning of Jan 2 | Leather, protective gear |
 | Sinew thread and cord | 4 coils | Sinew, with Kacia in Zone D | Kacia to Nymeris, Pre-dawn of Jan 2 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
 | Hibiscus bundles | 0 | All the fiber is spun into thread | Kacia to Vera, Midnight of Dec 30 | Bast fiber, thread, cloth |
@@ -117,6 +117,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Troll digging alone | about 3200 lb | November benchmarks |
 | Troll shuttling with a cart | 4800-5600 lb | November benchmarks, King's cart |
 | Native iron, Drogath digs and Gromm hauls with the Brak | 2 Brak loads per turn, two kilometers away | Morning of Dec 27 |
+| Native iron, Gromm alone with the Brak | over 2,000 pounds in one turn, up to the terrace | Morning of Jan 2 |
 | Copper, Drogath digs and Gromm hauls with the Brak | 3 loads dug; 2 brought to the loading bay after moving the shield | Morning of Dec 28 |
 | Copper, Drogath digs and Gromm hauls with the Brak | 2 loads per turn, all the way up to the terrace | Afternoon of Dec 31 |
 | Graphite, Drogath alone | 4 loads in one turn | Noon of Dec 28 |
@@ -135,6 +136,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Copper from malachite, Varrik at the big arc furnace | 32 ingots and 12 switches forged in one turn, from 1 load | Noon of Dec 30 |
 | Copper from malachite, Nymeris at the electric arc forges | 18 ingots in one turn | Evening of Dec 30 |
 | Copper from malachite, Nyx at the big arc furnace | 18 ingots from 4 charges in one turn; the charge with ground graphite is cleaner but slower | Afternoon of Jan 1 |
+| Copper from malachite, Julia at the electric arc forges | 32 ingots in one turn | Morning of Jan 2 |
 | Steel from native iron, Durin at the arc forges and the rolling mill | 4 broad plates and 6 long flat bars in one turn | Afternoon of Jan 1 |
 | Steel from native iron, Nyx at the arc forges and the rolling mill | 6 broad plates in one turn, hauling up two loads of iron with Gromm | Evening of Jan 1 |
 | Copper bars, Drogath at the rolling mill | 2 bars of 3 meters from 10 ingots in one turn | Evening of Dec 30 |

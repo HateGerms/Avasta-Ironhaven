@@ -2,49 +2,49 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2027-01-02_02 · Pre-dawn del 2 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-02_02.md))
+**Ultimo turno verificato** · 2027-01-02_06 · Morning del 2 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-02_06.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Morning del 2 gennaio alle 06:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-01_22.json)).
+**Prossimi turni** · Noon del 2 gennaio alle 10:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-02_06.json)).
 
 ## Ordini che girano
 
-| Chi | Morning del 2 gennaio |
+| Chi | Noon del 2 gennaio |
 |---|---|
-| Vera | Asks the Cube how the aliens carried the heat away from such a power plant |
-| Nyx | Sets Arzazi to fill one more jar of soda, then sleeps until noon |
-| Iris | Makes the brake of the Ribcage |
-| Julia | Smelts copper ingots, which ran out |
-| Varrik | Puts the Ribcage on her four wheels |
-| Aeryth | Sews a harness for Doghdba and gives her the first lesson, to come when called |
-| Drogath | Puts a Ray Gun on the charging station, then hauls the copper ore up with the motor winch |
-| Nymeris | Forges quarry wedges and a maul for the copper vein |
-| Gromm | Brings home native iron for Skullhauler |
-| Baldrik | Builds the rock drill for the copper vein |
-| Durin | Mounts the lifting screws, the legs and the tailgate of the Ribcage |
+| Vera | Tells Baldrik the Cube's answer and asks it how the aliens joined their snapped cables |
+| Nyx | Turns native iron into bars for the frame of Skullhauler |
+| Iris | Turns twelve axles and forges the leaf springs of Skullhauler |
+| Julia | Looks over the test load and says what it needs to take far more current |
+| Varrik | Cuts the second pair of gears, the sprockets and the driving axles of Skullhauler |
+| Aeryth | Makes the cables, switches and fuses of Skullhauler |
+| Drogath | Breaks copper ore loose with the rock drill, the wedges and the maul |
+| Nymeris | Smelts copper ingots for the new output of Prometheus |
+| Gromm | Brings home the first load of the Ribcage and tips it |
+| Baldrik | Names every part of the new output of Prometheus |
+| Durin | Casts track links for Skullhauler |
 
 ## Com'è andato l'ultimo turno
 
-Pre-dawn del 2 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-02_02.md).
+Morning del 2 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-02_06.md).
 
 ## Posizioni e salute
 
-Dalle schede lette dopo il Pre-dawn ([lettura](letture/2027-01-02_02.json)).
+Dalle schede lette dopo il Morning ([lettura](letture/2027-01-02_06.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
-| Nyx | Ironhaven, Chemistry Laboratory (Zone 3) | Volcanic Mouth | Healthy |
-| Iris | Ironhaven, Zone B, Room 1 | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
-| Varrik | Ironhaven, Zone B, Room 2 | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, Zone B, Room 1 | Volcanic Mouth | Healthy |
-| Drogath | Ironhaven, Zone C | Volcanic Mouth | Healthy |
-| Nymeris | Ironhaven, Zone B, Room 1 | Volcanic Mouth | Healthy |
-| Gromm | Ironhaven, Zone C | Volcanic Mouth | Healthy |
-| Baldrik | Ironhaven, Zone B, Room 2 | Volcanic Mouth | Healthy |
-| Durin | Ironhaven, Zone A Ironcrown Sanctum | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Nyx | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
+| Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, gatehouse apron / Inner Siege Gate #2 | Volcanic Mouth | Healthy |
+| Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Baldrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Durin | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 
 ## In attesa di Davide
 
@@ -54,12 +54,12 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Prometheus, the alien power plant** · entro il Morning del 2 gennaio · Vera asks the Cube how the aliens carried the heat away
-- **Recharging station** · entro il Morning del 2 gennaio · Drogath puts one of his two Ray Guns there first thing, with the big arc furnace cold
-- **Training Doghdba and Zippy to hunt** · entro il Morning del 2 gennaio · First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth
-- **Hauling system Mark I** · entro il Morning del 2 gennaio · Varrik mounts wheels and steering, Iris the brake, Durin screws, legs and tailgate
+- **Prometheus, the alien power plant** · entro il Noon del 2 gennaio · Baldrik names the parts of the new output and cooling, Julia those of a larger load
+- **Hauling system Mark I** · entro il Noon del 2 gennaio · First trip, both trolls pull her to the copper vein with rock drill, wedges and maul
 - **Guests, Thiggak and Maggi** · entro la Midnight del 2 gennaio · Has he answered, are they still here
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
+- **Training Doghdba and Zippy to hunt** · entro il Morning del 3 gennaio · Second lesson, to follow a trail in the house, if Prometheus does not need Aeryth
+- **Recharging station** · entro il Pre-dawn del 4 gennaio · The next spare cell, one every two days, with the big arc furnace cold
 - **L.U.N.A. console** · entro il Pre-dawn del 4 gennaio · Another mention inside a real job, so the narrator remembers it
 - **Aluminum-lithium alloy** · entro la Midnight del 4 gennaio · Is the new output measured
 
@@ -85,14 +85,13 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 55 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Pre-dawn del 2: Tool steel, Native iron, Strong caustic soda, Sulfur, Potash, Food supplies, Finished hides, Sinew thread and cord, Bast thread, Bast cloth, Jars with lids, Switch bases and fuse holders, Copper ingots.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 55 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Morning del 2: Native iron, Raw copper, Copper ingots, Finished hides.
 - Shortages, Pre-dawn of Jan 2: copper ingots, heavy cured hides, seasoned firewood and raw combed fiber.
 
 ## Macchine
 
-Il narratore ne ricorda 34 su 35 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
-- Scadute in casa: Mark II Cavern Dynamo.
-- Scadono domani: Magma power plant, Second turbine, Iron charcoal retort, Great Magma Furnace, Stamp mill, Eastern brick kiln.
+Il narratore ne ricorda 35 su 35 ([conto, scadenze e proposta per Aron](allineamenti/manutenzione.md)).
+- Scadono domani: Magma power plant, Iron charcoal retort, Great Magma Furnace, Stamp mill, Eastern brick kiln.
 
 ## Ratiba
 
