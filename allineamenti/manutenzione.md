@@ -1,6 +1,6 @@
 # Ironhaven · Manutenzione di Aron
 
-**Aggiornato al [01/01/27 · 22](../registri/2027-01-01_22.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
+**Aggiornato al [02/01/27 · 02](../registri/2027-01-02_02.md)** · [Inventario e mappa](inventario.md) · [Diario](aron.jsonl) · [Criteri](../strumenti/manutenzione.md)
 
 **17 postazioni** · 37 macchinari registrati. 29 in rotazione, 8 con vincoli. Macchinari verificati da Aron con riscontro documentato · **31**.
 
@@ -23,8 +23,8 @@ Davide, 28 dicembre 2026: lo scopo della manutenzione è far ammettere al narrat
 Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'ha nominata. Giorno di riferimento 02/01/27. La data è il giorno della scadenza.
 
 - **Scadute, da far nominare** · Mark II Cavern Dynamo · 02/01
-- **Scadono domani, 03/01** · Eastern brick kiln (fuori casa); Great power plant (fuori casa); Stamp mill (fuori casa); Great Magma Furnace (fuori casa); Magma power plant (fuori casa); Iron charcoal retort (fuori casa); Second turbine
-- **Poi** · Bench shear · 05/01; Motorized grinding stand · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Screw press · 05/01; Horizontal boring machine · 06/01; Big arc furnace · 06/01; Geared capstan winch 8 to 1 · 06/01; Lathe bed boring machine · 06/01; Two diaphragm brine cells · 06/01; Telephone selector switchboard · 06/01; Electric ceramic kiln · 06/01; Steel pressure digester · 06/01; Motorized spinning wheel · 06/01; Milling machine · 06/01; Gantry crane · 06/01; Older DC motor driven automated rolling mill · 06/01; Cooling beds · 06/01; Motorized trip hammer · 06/01; Ball mill · 06/01; Deep hole barrel boring rig · 06/01; Charging and motor testing station · 06/01; Lead screw lathe · 06/01; Wire drawing bench · 06/01; Pillar drill press · 06/01
+- **Scadono domani, 03/01** · Eastern brick kiln (fuori casa); Stamp mill (fuori casa); Great Magma Furnace (fuori casa); Magma power plant (fuori casa); Iron charcoal retort (fuori casa); Second turbine
+- **Poi** · Bench shear · 05/01; Motorized grinding stand · 05/01; Motorized crank press · 05/01; Zinc retort · 05/01; Mechanical rifling bench · 05/01; Carbon-arc welding station · 05/01; Screw press · 05/01; Horizontal boring machine · 06/01; Big arc furnace · 06/01; Geared capstan winch 8 to 1 · 06/01; Lathe bed boring machine · 06/01; Telephone selector switchboard · 06/01; Steel pressure digester · 06/01; Motorized spinning wheel · 06/01; Milling machine · 06/01; Gantry crane · 06/01; Older DC motor driven automated rolling mill · 06/01; Cooling beds · 06/01; Motorized trip hammer · 06/01; Ball mill · 06/01; Deep hole barrel boring rig · 06/01; Lead screw lathe · 06/01; Wire drawing bench · 06/01; Pillar drill press · 06/01; Two diaphragm brine cells · 07/01; Great power plant (fuori casa) · 07/01; Electric ceramic kiln · 07/01; Charging and motor testing station · 07/01
 
 **Proposta per Aron** · Resto della casa, tutta la zona, 4 macchine. Scadute o in scadenza domani · Mark II Cavern Dynamo, Second turbine. Service della zona intera, con la parola «service», e torna a dire quali ha fatto; al turno dopo gli si chiede quali e lo si manda alle restanti.
 
@@ -33,11 +33,11 @@ Una macchina resta confermata per 5 giorni dall'ultima volta che il narratore l'
 Aron ci va da solo, senza scorta e senza aspettare un sì di Davide (Davide, 28 dicembre 2026). Prima le meno citate.
 
 - Eastern brick kiln · Tolte cenere e roccia sfaldata, lo dice a Julia · ultima menzione 29/12/26 · 06
-- Great power plant · nominati Great Turbine, Great Dynamo e reostato ad acqua salata · ultima menzione 29/12/26 · 18
 - Stamp mill · Spazzolato e oliato, lo dice a Julia · ultima menzione 29/12/26 · 06
 - Great Magma Furnace · Midnight del 29: scaricata la seconda cottura di mattoni, 80 buoni su 84 · ultima menzione 29/12/26 · 22
 - Magma power plant · nominato pezzo per pezzo, cenere spazzata e oliato · ultima menzione 29/12/26 · 18
 - Iron charcoal retort · Service fatto, lo dice a Julia · ultima menzione 29/12/26 · 10
+- Great power plant · nominati Great Turbine, Great Dynamo e reostato ad acqua salata · ultima menzione 02/01/27 · 02
 
 ## Macchinari segnalati come assenti
 
@@ -87,7 +87,7 @@ Energia
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Great power plant](../fonti/05.md#L59) ★ · centrale | [29/12/26 · 18](../registri/2026-12-29_18.md) | [29/12/26 · 18](../registri/2026-12-29_18.md) | 03/01/27 | Scorta | nominati Great Turbine, Great Dynamo e reostato ad acqua salata |
+| [Great power plant](../fonti/05.md#L59) ★ · centrale | [02/01/27 · 02](../registri/2027-01-02_02.md) | [29/12/26 · 18](../registri/2026-12-29_18.md) | 07/01/27 | Scorta | nominati Great Turbine, Great Dynamo e reostato ad acqua salata |
 
 ### Centrale del magma adit
 
@@ -116,7 +116,7 @@ Fonderia
 | [Big arc furnace](../fonti/05.md#L62) ★ · arco | [01/01/27 · 18](../registri/2027-01-01_18.md) | [25/12/26 · 10](../registri/2026-12-25_10.md) | 06/01/27 | Affiancato | Afternoon del 1 gennaio: Nyx ci fonde quattro cariche di malachite |
 | [Cooling beds](../fonti/05.md#L62) · letti | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | service fatto al Noon |
 | [Zinc retort](../fonti/05.md#L73) · ret_zinco | [31/12/26 · 22](../registri/2026-12-31_22.md) | [31/12/26 · 22](../registri/2026-12-31_22.md) | 05/01/27 | Affiancato | Midnight del 31: Nymeris mette le guarnizioni nuove al coperchio e alla vasca |
-| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [01/01/27 · 22](../registri/2027-01-01_22.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Affiancato | Midnight del 1 gennaio: Lollino ci cuoce i vasi col coperchio |
+| [Electric ceramic kiln](../fonti/05.md#L87) ★ · ceramica | [02/01/27 · 02](../registri/2027-01-02_02.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 07/01/27 | Affiancato | Midnight del 1 gennaio: Lollino ci cuoce i vasi col coperchio |
 
 ### Sollevamento sulla terrazza
 
@@ -186,7 +186,7 @@ Banchi della terrazza
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Charging and motor testing station](../fonti/05.md#L79) ★ · stazione | [01/01/27 · 10](../registri/2027-01-01_10.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 06/01/27 | Specialista | service fatto al Noon |
+| [Charging and motor testing station](../fonti/05.md#L79) ★ · stazione | [02/01/27 · 02](../registri/2027-01-02_02.md) | [01/01/27 · 10](../registri/2027-01-01_10.md) | 07/01/27 | Specialista | Pre-dawn del 2 gennaio: Baldrik ci ricarica una cella ausiliaria |
 
 ### Robotica
 
@@ -227,7 +227,7 @@ Laboratorio
 
 | Macchinario | Menzione | Controllo di Aron | Scadenza | Accesso | Stato noto |
 |---|---|---|---|---|---|
-| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [01/01/27 · 14](../registri/2027-01-01_14.md) | — | 06/01/27 | Aron | Afternoon del 1 gennaio: le fa andare Arzazi |
+| [Two diaphragm brine cells](../registri/2026-12-30_22.md) ★ · celle_soda | [02/01/27 · 02](../registri/2027-01-02_02.md) | — | 07/01/27 | Aron | Pre-dawn del 2 gennaio: girano, Nyx ne bolle due vasi |
 
 ### Fucina elettrica
 

@@ -7,7 +7,7 @@
  "testi": {
   "Vera": [
    "With Varrik alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed, and set two bowls before him, one of rock salt and one of white saltpeter. In the alien tongue you speak fluently tell him that he may choose, and that the one he points to is his to keep, then wait in silence and tell Varrik aloud what he does. Then take back your Ray Gun, go to your own sleeping place and sleep until dawn.",
-   "In Zone D tell Kacia Binva to weave on and Lollino to shape two heavy ceramic switch bases and big fuse holders for Julia, their first jobs. Then seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, how the aliens carried the great heat of such a power plant away from its core and its current bars aboard their ships. Follow it step by step until you understand it, tell Kacia aloud in plain words all that it has shown you and put the Cube back in your pack."
+   "In Zone D tell Kacia Binva to weave on and Lollino to shape big clay and graphite crucibles for the foundry, their first jobs. Then seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, how the aliens carried the great heat of such a power plant away from its core and its current bars aboard their ships. Follow it step by step until you understand it, tell Kacia aloud in plain words all that it has shown you and put the Cube back in your pack."
   ],
   "Nyx": [
    "In the chemistry laboratory ask Arzazi to tell you aloud how many jars of strong caustic soda stand on the soda shelf and how much sulfur, rock salt, potash and refined saltpeter he holds, his last job before the night. Then, in a lye protective set, your custom respirator mask on and your eyes covered, boil the lye from both his cells on the wired hotplate, pan after pan, down to strong caustic soda, until two more lidded jars stand full on the soda shelf.",
@@ -19,7 +19,7 @@
   ],
   "Julia": [
    "Before you sleep, in Zone D, when Drogath and Gromm have sat in their chalk frame, walk both trolls once to the ash bin, the first aid kits, the switch that cuts the current and the safest spot under strong rock, until each one can show you all four without help. Then go to your own sleeping place and sleep until dawn.",
-   "At your workbench in Zone D make for Skullhauler, our swift, mighty tractor, what Baldrik named, heavy insulated copper feeder cables, two ceramic mounted reversing and cutoff switches, heavy copper safety fuses and copper cooling plates for two motors. Then build two electric headlamps in steel housings with their switch, the eyes of her skull. Carry all to the loading bay of Zone D and tell Baldrik aloud what lies ready."
+   "With the motorized capstan winch haul one load of rich green copper ore from the loading bay of Zone D up the skid way to the upper forge terrace. Then at the electric arc forges, goggles and mask on, smelt it in Varrik's big crucibles with retort carbon, charge after charge all shift, skim the slag with care and pour the bright copper into the ingot molds, as many as you can, for Skullhauler and the great copper work on Prometheus. Tell Baldrik aloud how many copper ingots stand ready."
   ],
   "Varrik": [
    "Go with Vera Corvino to the strong room by Gate 2, unbolt its door for her and stand alert in the doorway with your dwarven endurance, holding her Ray Gun for her, your eyes on Drone163, ready to say Home and lead her out. When she comes out give her back her Ray Gun and bolt the door from outside. Then go to your own sleeping place and sleep until dawn.",
@@ -105,9 +105,9 @@
     3477310929
    ],
    "2": [
-    1068208259,
-    478,
-    2478641528
+    2514340494,
+    464,
+    3668423841
    ]
   },
   "Nyx": {
@@ -141,9 +141,9 @@
     3769290961
    ],
    "2": [
-    2638860679,
-    426,
-    863238882
+    416598551,
+    491,
+    914203624
    ]
   },
   "Varrik": {
@@ -246,7 +246,7 @@
   ],
   "Julia": [
    "Shows the two trolls the four safe places, then sleeps",
-   "Makes cables, switches, fuses and headlamps for Skullhauler"
+   "Smelts copper ingots, which ran out"
   ],
   "Varrik": [
    "Guards Vera at the visit, then sleeps",
@@ -282,7 +282,7 @@
   ],
   "Lollino": [
    "Tells Iris what the terrace holds, then sleeps",
-   "Shapes switch bases and fuse holders for Skullhauler"
+   "Shapes big crucibles for the copper"
   ],
   "Arzazi": [
    "Tells Nyx what the laboratory holds, then sleeps",
@@ -305,9 +305,9 @@
     3477310929
    ],
    [
-    1068208259,
-    478,
-    2478641528
+    2514340494,
+    464,
+    3668423841
    ]
   ],
   "Nyx": [
@@ -341,9 +341,9 @@
     3769290961
    ],
    [
-    2638860679,
-    426,
-    863238882
+    416598551,
+    491,
+    914203624
    ]
   ],
   "Varrik": [
@@ -437,9 +437,9 @@
     2291657975
    ],
    [
-    3519202761,
-    140,
-    3899458552
+    4257625236,
+    126,
+    3968527373
    ]
   ],
   "Lollino": [
@@ -449,9 +449,9 @@
     3366273319
    ],
    [
-    3519202761,
-    140,
-    3899458552
+    4257625236,
+    126,
+    3968527373
    ]
   ],
   "Arzazi": [
@@ -487,48 +487,70 @@
  "riletti_al": {
   "Vera": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Nyx": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Iris": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Julia": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Varrik": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Aeryth": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Drogath": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Nymeris": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Gromm": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Baldrik": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   },
   "Durin": {
    "1": "2027-01-01_22",
-   "2": "2027-01-01_22"
+   "2": "2027-01-02_02"
   }
  },
- "aperti": []
+ "aperti": [],
+ "correzioni": [
+  {
+   "ora": "2027-01-02T02:37+00:00",
+   "chi": [
+    "Julia"
+   ],
+   "perche": "Lollino a Iris, Pre-dawn of Jan 2: lingotti di rame finiti; i cavi di Skullhauler vengono dopo",
+   "prima": {
+    "Julia": "At your workbench in Zone D make for Skullhauler, our swift, mighty tractor, what Baldrik named, heavy insulated copper feeder cables, two ceramic mounted reversing and cutoff switches, heavy copper safety fuses and copper cooling plates for two motors. Then build two electric headlamps in steel housings with their switch, the eyes of her skull. Carry all to the loading bay of Zone D and tell Baldrik aloud what lies ready."
+   }
+  },
+  {
+   "ora": "2027-01-02T02:37+00:00",
+   "chi": [
+    "Vera"
+   ],
+   "perche": "Basi e portafusibili ci sono già, quattro e quattro: Lollino fa crogioli per il rame",
+   "prima": {
+    "Vera": "In Zone D tell Kacia Binva to weave on and Lollino to shape two heavy ceramic switch bases and big fuse holders for Julia, their first jobs. Then seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, how the aliens carried the great heat of such a power plant away from its core and its current bars aboard their ships. Follow it step by step until you understand it, tell Kacia aloud in plain words all that it has shown you and put the Cube back in your pack."
+   }
+  }
+ ]
 }

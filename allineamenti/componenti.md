@@ -8,9 +8,9 @@
 
 **Fermi, mai proposti** · disassembled VOLT portable alien power plant parts (riveted steel pack frame, sealed alien power-cell block, toggle switch, fuse holder, terminals, and filament lamp packed in pack).
 
-**Prossimo Pre-dawn** · Baldrik: «unpowered cylindrical actuator-motor housing»; «sound layered control-unit housing»; «compact layered control-unit housing»
+**Prossimo Pre-dawn** · Baldrik: «unpowered cylindrical actuator-motor housing»; «layered control-unit housing»; «unpowered cylindrical relay unit»
 
-**Nei blocchi** · Baldrik: unpowered cylindrical actuator motor housing; sound layered control unit housing; compact layered control unit housing
+**Nei blocchi** · Baldrik: unpowered cylindrical actuator motor housing; layered control unit housing; unpowered cylindrical relay unit
 
 | Componente nel Gear | Chi | Gruppo | Ultima volta | Che cosa si è visto |
 |---|---|---|---|---|
@@ -20,8 +20,6 @@
 | cylindrical valve-actuator assembly | Baldrik | Cooling | mai | — |
 | intact alien control unit housing | Baldrik | Controls | mai | — |
 | rectangular control-unit module | Baldrik | Controls | mai | — |
-| sound layered control-unit housing | Baldrik | Controls | mai | — |
-| compact layered control-unit housing | Baldrik | Controls | mai | — |
 | layered environmental-control unit housing | Baldrik | Controls | mai | — |
 | layered control-unit housing | Baldrik | Controls | mai | — |
 | dense cylindrical relay assembly | Baldrik | Controls | mai | — |
@@ -60,5 +58,7 @@
 | intact cylindrical motor unit | Baldrik | Motors | 2027-01-01_02 | lucidato e controllato, pulito e integro |
 | small cylindrical actuator motor | Baldrik | Motors | 2027-01-01_02 | lucidato e controllato, pulito e integro |
 | cylindrical air-circulation motor unit | Baldrik | Motors | 2027-01-01_02 | lucidato e controllato, pulito e integro |
+| sound layered control-unit housing | Baldrik | Controls | 2027-01-02_02 | lucidato, pulito e integro |
+| compact layered control-unit housing | Baldrik | Controls | 2027-01-02_02 | lucidato, pulito e integro |
 | one unpowered rectangular auxiliary power-cell block (shared with Drogath and Gromm) | Gundren | Energy | mai | — |
 | one recharged rectangular, sealed power-cell block | Gundren | Energy | 2026-12-27_02 | lucidata coi terminali, fredda al tatto da scollegata, riposta nello zaino |

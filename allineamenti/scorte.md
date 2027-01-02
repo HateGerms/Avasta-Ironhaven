@@ -16,16 +16,16 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 
 ## Scorte
 
-**Shortages, Pre-dawn of Jan 1** · copper ingots, heavy cured hides, seasoned firewood, bast cloth, sinew and raw combed fiber.
+**Shortages, Pre-dawn of Jan 2** · copper ingots, heavy cured hides, seasoned firewood and raw combed fiber.
 
 ### Metals & Ores
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Tool steel | 23 bars | Bars and lathe blanks, sorted | Kacia to Nymeris, Pre-dawn of Jan 1 | Tools, selectors |
-| Native iron | not counted | Two loads hauled up to the electric arc forges on the terrace, melted by Nyx into plates; how much is left is not told | Nyx and Gromm, Evening of Jan 1 | Steel |
+| Tool steel | 23 bars | Bars and lathe blanks, on the terrace; none in Zone D | Kacia to Nymeris, Pre-dawn of Jan 2 | Tools, selectors |
+| Native iron | a few hundred pounds | Jagged chunks by the electric arc forges on the terrace | Lollino to Iris, Pre-dawn of Jan 2 | Steel |
 | Raw copper | 3 loads | Rich green ore at the loading bay of Zone D, the last one still in the Brak; what is left of the heap by the big arc furnace is not told | Gromm, Evening of Jan 1 | Thick busbars, brass |
-| Copper ingots | 18 new, rest not counted | Next to the big arc furnace on the terrace: 18 poured by Nyx and what was left of the older ones, less the two thick output bars of Prometheus and the bar of the ammeter | Varrik, Evening of Jan 1 | Cell busbars, wire, brass |
+| Copper ingots | 0 | All used up; the next ones come from the rich green ore | Lollino to Iris, Pre-dawn of Jan 2 | Cell busbars, wire, brass |
 | Nickel-chromium wire | 0 | All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes | Nymeris to Fabbro, Noon of Jan 1 | Electric heaters |
 | Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
@@ -43,12 +43,12 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Nitric acid | 1 small batch | At the laboratory, according to Kacia. None of our orders asked for it: it probably comes from Gundren, who works on his own chemistry projects (Davide, Dec 29, 02:44) | Kacia to Nymeris, Pre-dawn of Dec 29 | Probably Gundren's; we can use it (Davide, Dec 29) |
 | Hydrofluoric acid | 0 | All used in the second cryolite | Durin, Afternoon of Dec 30 | Cryolite |
 | Cryolite | 1 pan in process | The second pan, drying on sheet lead at the laboratory; the first is in the aluminum cell | Durin to Nyx, Afternoon of Dec 30 | Aluminum cell |
-| Strong caustic soda | about 2 jars | On the soda shelf at the laboratory: about 5 before the fifth measurement of Prometheus, which used 3. What Arzazi's cells made since the Noon of Jan 1 is not told | Julia, Midnight of Jan 1 | Alumina from bauxite |
+| Strong caustic soda | 9 jars | On the soda shelf at the laboratory: 7 told by Arzazi, 2 more boiled by Nyx | Nyx, Pre-dawn of Jan 2 | Alumina from bauxite |
 | Alumina | under 75 jars | In a lidded steel tub on the terrace: about 45 from before, minus one part in the aluminum cell and one tray in the cryolite, plus the 30 of the third charge | Nymeris to Lollino, Morning of Dec 31 | Aluminum cell |
 | Refined saltpeter | under 56 lb | About 26 lb according to Kacia in the Pre-dawn of Dec 28, plus 22 refined that Morning and 8 at Noon; minus Arzazi's powder batches | Kacia and Nymeris, Dec 28 | Powder |
 | Raw saltpeter crust | 0 | The last sack was worked at the Noon of Dec 28 | Nymeris, Noon of Dec 28 | Saltpeter |
-| Sulfur | not counted | Arzazi has some at the laboratory, amount not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24) | Arzazi to Nyx, Pre-dawn of Jan 1 | Powder, primers |
-| Potash | not counted | Potash and pearlash at the laboratory, amount not told | Arzazi to Nyx, Pre-dawn of Jan 1 | Lithium salt, primers |
+| Sulfur | not counted | Ground, in clay jars at the laboratory; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24) | Arzazi to Nyx, Pre-dawn of Jan 2 | Powder, primers |
+| Potash | not counted | Potash lye at the laboratory, amount not told | Arzazi to Nyx, Pre-dawn of Jan 2 | Lithium salt, primers |
 | Hypochlorite | 1 flask, 3 small jars | Nymeris carries them full; the rest is in a covered vessel | Nymeris, Midnight of Dec 26 | Antiseptic, primers |
 
 ### Ammunition
@@ -70,15 +70,15 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
-| Food supplies | 12-14 days | Twenty sealed packs of dried meat and three loose portions, pemmican, stew, tubers, fish, crabs, salted goat and boar in the cold cell | Kacia to Nymeris, Pre-dawn of Jan 1 | Everyone |
+| Food supplies | about 20 days | Sealed packs and dried cakes, plus the salted meat in the cold cell | Kacia to Nymeris, Pre-dawn of Jan 2 | Everyone |
 | Giant boar | not weighed | Butchered: salted meat in the Frozen Ember cell; fat in the tallow cauldron; hide fleshed and in the tannin bath since the Evening of Dec 28. Weights not told | Vera, Afternoon of Dec 28; Nyx, Evening of Dec 28 | Food, pemmican, leather, sinew |
 | Pemmican | not counted | New cakes from the boar fat, pressed and in the pantry; number not told | Kacia to Vera, Midnight of Dec 28 | Food |
-| Finished hides | 4, 4 in process | 4 supple goat and fox hides at the leather workshop, 2 goat hides drying on frames, 2 thick giant boar hides still in the tannin | Kacia to Nymeris, Pre-dawn of Jan 1 | Leather, protective gear |
-| Sinew thread and cord | 7 rolls | 4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf | Nyx to Kacia, Morning of Dec 29 | Sewing leather, lashings |
+| Finished hides | 4, 4 in process | 4 supple hides at the leather workshop; 2 goat hides on frames and 2 thick giant boar hides in the tannin since the last count | Kacia to Nymeris, Pre-dawn of Jan 2 | Leather, protective gear |
+| Sinew thread and cord | 4 coils | Sinew, with Kacia in Zone D | Kacia to Nymeris, Pre-dawn of Jan 2 | Sewing leather, lashings |
 | Hot soda work suits | 2 | Long apron with straps and elbow-length gauntlets, greased with tallow, hanging next to the pressure vessel on the terrace | Nyx, Pre-dawn of Dec 29 | Pressure vessel |
 | Hibiscus bundles | 0 | All the fiber is spun into thread | Kacia to Vera, Midnight of Dec 30 | Bast fiber, thread, cloth |
-| Bast thread | partly used | Bobbins and skeins left from the 9.5 lb spun, Zone D; Kacia is weaving it | Kacia to Nymeris, Pre-dawn of Jan 1 | Cloth for clothes |
-| Bast cloth | running low | Some plain cloth is woven, more is on the loom; amount not told, still among the shortages | Kacia to Nymeris, Pre-dawn of Jan 1 | Clothes and cloths, never bandages |
+| Bast thread | a few skeins | Hibiscus thread, Zone D; Kacia is weaving it | Kacia to Nymeris, Pre-dawn of Jan 2 | Cloth for clothes |
+| Bast cloth | a few yards | Plain cloth, woven on the loom | Kacia to Nymeris, Pre-dawn of Jan 2 | Clothes and cloths, never bandages |
 | Clean bandages | 66 | Rolled | Kacia to Nymeris, Pre-dawn of Dec 30 | Infirmary |
 
 ### Building & Fuel
@@ -86,7 +86,8 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
 | Firebricks | 0 | 178 laid in the cell, walls complete | Iris, Morning of Dec 30 | Aluminum cell, which needs 152 (Durin) |
-| Jars with lids | 30 just fired | All sound, cooling in the kiln on the terrace; the ones from before are not in this count | Lollino to Iris, Pre-dawn of Jan 1 | Soda, acid, roasting the alumina |
+| Jars with lids | 30 | Fired, on the shelf by the kiln on the terrace; the two filled by Nyx came from the laboratory | Lollino to Iris, Pre-dawn of Jan 2 | Soda, acid, roasting the alumina |
+| Switch bases and fuse holders | 4 and 4 | Ceramic, on the terrace, ready for Skullhauler | Lollino to Iris, Pre-dawn of Jan 2 | Switches and fuses |
 | Matching steel crates | 8 | Empty, in Kacia's stores in Zone D | Gromm, Midnight of Dec 29 | Swapping full for empty with Kacia |
 | Dry firewood | 1 cart | A full Brak cart, next to the pantry and the hearth | Gromm to Kacia, Noon of Dec 28 | Hearth, kitchen |
 | Charcoal | unknown | The reserves are running out | Kacia to Nymeris, Pre-dawn of Dec 28 | Powder |
@@ -172,6 +173,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Strong caustic soda, Arzazi while Vera teaches him | 1 jar in one turn | Morning of Dec 31 |
 | Strong caustic soda, Arzazi alone with two cells | 1 jar in one turn | Morning of Jan 1 |
 | Strong caustic soda, Nyx boiling the lye of Arzazi's cells | 1 jar in one turn | Noon of Jan 1 |
+| Strong caustic soda, Nyx boiling the lye of Arzazi's cells at night | 2 jars in one turn | Pre-dawn of Jan 2 |
 | Thin sulfuric acid, Nyx with Arzazi at the lead chamber | 3 jars in one turn | Noon of Dec 30 |
 | Thin sulfuric acid, Nyx alone at the lead chamber | 6 jars in one turn | Midnight of Dec 31 |
 | Strong sulfuric acid, Nyx on the hot plate | 4 jars from 6 of thin acid in one turn | Pre-dawn of Jan 1 |

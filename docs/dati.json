@@ -2,14 +2,14 @@
  "forma": 3,
  "pagina": "b4bd1f3dad6d",
  "turno": {
-  "id": "2027-01-01_22",
-  "nome": "Midnight"
+  "id": "2027-01-02_02",
+  "nome": "Pre-dawn"
  },
  "prossimo": {
-  "id": "2027-01-02_02",
-  "nome": "Pre-dawn",
-  "quando": "2027-01-02T02:00:00+00:00",
-  "giro": "2027-01-02T02:35:00+00:00"
+  "id": "2027-01-02_06",
+  "nome": "Morning",
+  "quando": "2027-01-02T06:00:00+00:00",
+  "giro": "2027-01-02T06:35:00+00:00"
  },
  "persone": [
   {
@@ -17,14 +17,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Offers Drone163 a choice between two bowls, with Varrik on guard",
-     "testo": "With Varrik alert in the doorway holding your Ray Gun, enter the strong room by Gate 2 where Drone163 rests unbound and healed, and set two bowls before him, one of rock salt and one of white saltpeter. In the alien tongue you speak fluently tell him that he may choose, and that the one he points to is his to keep, then wait in silence and tell Varrik aloud what he does. Then take back your Ray Gun, go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Asks the Cube how the aliens carried the heat away from such a power plant",
-     "testo": "In Zone D tell Kacia Binva to weave on and Lollino to shape two heavy ceramic switch bases and big fuse holders for Julia, their first jobs. Then seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, how the aliens carried the great heat of such a power plant away from its core and its current bars aboard their ships. Follow it step by step until you understand it, tell Kacia aloud in plain words all that it has shown you and put the Cube back in your pack."
+     "testo": "In Zone D tell Kacia Binva to weave on and Lollino to shape big clay and graphite crucibles for the foundry, their first jobs. Then seek in your Thirty Six Sided Cube, which holds the aliens' knowledge, how the aliens carried the great heat of such a power plant away from its core and its current bars aboard their ships. Follow it step by step until you understand it, tell Kacia aloud in plain words all that it has shown you and put the Cube back in your pack."
     }
    ]
   },
@@ -32,11 +27,6 @@
    "nome": "Nyx",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Hears Arzazi's count, then boils two more jars of strong soda",
-     "testo": "In the chemistry laboratory ask Arzazi to tell you aloud how many jars of strong caustic soda stand on the soda shelf and how much sulfur, rock salt, potash and refined saltpeter he holds, his last job before the night. Then, in a lye protective set, your custom respirator mask on and your eyes covered, boil the lye from both his cells on the wired hotplate, pan after pan, down to strong caustic soda, until two more lidded jars stand full on the soda shelf."
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Sets Arzazi to fill one more jar of soda, then sleeps until noon",
@@ -49,11 +39,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Hears Lollino's count of the terrace, then sleeps",
-     "testo": "Before you sleep, on the upper forge terrace ask Lollino to tell you aloud how many copper ingots, lidded jars, switch bases and fuse holders the terrace holds and how much native iron lies by the electric arc forges, and send him to bed. Then wipe the blades of your great knife switch bright and dry. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Makes the brake of the Ribcage",
      "testo": "On the upper forge terrace tell Fabbro to forge, his first job, broad steel road wheels for Skullhauler, our swift, mighty tractor. Then at the electric arc forges make the brake of our great ore cart Ribcage, two curved steel shoes lined with seasoned hardwood, that one long lever with a screw presses hard on both rear wheels, and a steel prop on a hinge behind, that digs into the road if she rolls back. Fit all to Varrik's frame, work the lever until it grips and tell Varrik how it holds."
@@ -65,14 +50,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Shows the two trolls the four safe places, then sleeps",
-     "testo": "Before you sleep, in Zone D, when Drogath and Gromm have sat in their chalk frame, walk both trolls once to the ash bin, the first aid kits, the switch that cuts the current and the safest spot under strong rock, until each one can show you all four without help. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-02_06",
-     "breve": "Makes cables, switches, fuses and headlamps for Skullhauler",
-     "testo": "At your workbench in Zone D make for Skullhauler, our swift, mighty tractor, what Baldrik named, heavy insulated copper feeder cables, two ceramic mounted reversing and cutoff switches, heavy copper safety fuses and copper cooling plates for two motors. Then build two electric headlamps in steel housings with their switch, the eyes of her skull. Carry all to the loading bay of Zone D and tell Baldrik aloud what lies ready."
+     "breve": "Smelts copper ingots, which ran out",
+     "testo": "With the motorized capstan winch haul one load of rich green copper ore from the loading bay of Zone D up the skid way to the upper forge terrace. Then at the electric arc forges, goggles and mask on, smelt it in Varrik's big crucibles with retort carbon, charge after charge all shift, skim the slag with care and pour the bright copper into the ingot molds, as many as you can, for Skullhauler and the great copper work on Prometheus. Tell Baldrik aloud how many copper ingots stand ready."
     }
    ]
   },
@@ -80,11 +60,6 @@
    "nome": "Varrik",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Guards Vera at the visit, then sleeps",
-     "testo": "Go with Vera Corvino to the strong room by Gate 2, unbolt its door for her and stand alert in the doorway with your dwarven endurance, holding her Ray Gun for her, your eyes on Drone163, ready to say Home and lead her out. When she comes out give her back her Ray Gun and bolt the door from outside. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Puts the Ribcage on her four wheels",
@@ -97,11 +72,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Food, water and a kind word for Doghdba and Zippy, then sleeps",
-     "testo": "Before you sleep, with your elven night vision go to the gatehouse and bring Doghdba and Zippy fresh water and meat. Say Doghdba's name softly each time you give her a piece from your open hand, and look over her paws and coat. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Sews a harness for Doghdba and gives her the first lesson, to come when called",
      "testo": "At the gatehouse cut and sew from finished leather a soft chest harness with a steel ring for Doghdba, our dire wolf, and put it on her. Then give her her first lesson inside the closed gates, to come when she is called, her name and the one word Come, from two paces away, then from ten, then from the far end of the passage, with a strip of meat each time. Go on until she comes at the first call, then tell Arzazi aloud by telephone how she learns."
@@ -112,11 +82,6 @@
    "nome": "Drogath",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Sits with Gromm in the chalk outline of Skullhauler and says what he wants in her, then sleeps",
-     "testo": "Before you sleep, at the loading bay in Zone D sit down with Gromm in the frame that he chalks on the floor for Skullhauler, our swift, mighty tractor, you behind him, as you will ride her under the lowest roof of the road. Stand up with your Gatling gun as if it stood on its post, try where the post and your tools, water and food should be, and tell Gromm aloud all that you want in her. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Puts a Ray Gun on the charging station, then hauls the copper ore up with the motor winch",
@@ -129,11 +94,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Hears Kacia's count, asks for a bed for Maggi, then sleeps",
-     "testo": "In Zone D ask Kacia Binva to tell you aloud how many hides are finished into leather, how much bast cloth she wove, how many skeins of thread, tool steel bars, loads of retort carbon and days of food she holds, and what is running short. Then ask her to give our guest Maggi a warm bed in Room 3, and send her to bed. Then go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Forges quarry wedges and a maul for the copper vein",
      "testo": "At the electric arc forges on the upper forge terrace forge from high carbon steel bar two dozen quarry wedges, each with its pair of half round steel feathers, that slide into a bored hole and split solid rock clean apart under the hammer, and for Drogath one heavy steel maul with its haft of seasoned hardwood. Harden and temper them all. Bore a line of holes in a basalt block, drive the first wedges in until it splits in two, and tell Drogath aloud how to set them."
@@ -144,11 +104,6 @@
    "nome": "Gromm",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Chalks the outline of Skullhauler, tries it with Drogath and says what he wants in her, then sleeps",
-     "testo": "Before you sleep, at the loading bay in Zone D mark on the floor with your steel rod and chalk the frame of Skullhauler, our swift, mighty tractor, five meters long and two wide, and sit down in it with Drogath, you in front, as you will ride her under the lowest roof of the road. Try where your hands want her two levers, how you climb in and out and how you would lie down in her, and tell Drogath aloud all that you want in her. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Brings home native iron for Skullhauler",
@@ -161,11 +116,6 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Reads out the plant's numbers, charges a spare cell, then sleeps",
-     "testo": "Before you sleep, look over Prometheus, your alien power plant, its source left shut and off, and read aloud to Durin what it gave at its last run, over 40 megawatts. Charge one single auxiliary power cell, whose energy is beyond any dynamo, at the charging station, admiring aloud the alien stabilizer and regulator box that feeds it, and put it back in your pack. Polish your sound layered and compact layered control unit housings, go to your own sleeping place and sleep until dawn."
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Builds the rock drill for the copper vein",
      "testo": "At your workbench on the upper forge terrace build a miner's rock drill on three steel legs that a troll can carry. One single alien motor and one single auxiliary alien power cell, whose energy is far beyond any dynamo, stay fixed in place in its frame, ruled by your compact layered control unit housing. With a long tungsten steel bit and a steady drip of water bore hole after hole through a block of basalt until it runs true and tell Varrik aloud how fast it bites."
@@ -176,11 +126,6 @@
    "nome": "Durin",
    "salute": "Healthy",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Chalks the numbers of Prometheus on the wall, then sleeps",
-     "testo": "Before you sleep, at Baldrik's workbench on the upper forge terrace hear the numbers he reads to you from the panel of his alien power plant, shut and off, and chalk them large on the wall beside the main switchboard. Then wipe your thermal pump dry and oil its valves. Then go to your own sleeping place and sleep until dawn."
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Mounts the lifting screws, the legs and the tailgate of the Ribcage",
@@ -194,10 +139,6 @@
    "nome": "Kacia",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Tells Nymeris what is in the stores, then sleeps"
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Weaves on at the loom"
     }
@@ -207,22 +148,14 @@
    "nome": "Lollino",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Tells Iris what the terrace holds, then sleeps"
-    },
-    {
      "turno": "2027-01-02_06",
-     "breve": "Shapes switch bases and fuse holders for Skullhauler"
+     "breve": "Shapes big crucibles for the copper"
     }
    ]
   },
   {
    "nome": "Fabbro",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Asleep"
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Forges road wheels for Skullhauler"
@@ -233,10 +166,6 @@
    "nome": "Arzazi",
    "ordini": [
     {
-     "turno": "2027-01-02_02",
-     "breve": "Tells Nyx what the laboratory holds, then sleeps"
-    },
-    {
      "turno": "2027-01-02_06",
      "breve": "Runs both soda cells until one more jar stands full"
     }
@@ -245,10 +174,6 @@
   {
    "nome": "Aron",
    "ordini": [
-    {
-     "turno": "2027-01-02_02",
-     "breve": "Asleep"
-    },
     {
      "turno": "2027-01-02_06",
      "breve": "Mark II Cavern Dynamo and the second turbine"
@@ -684,8 +609,108 @@
   {
    "id": "2027-01-02_02",
    "nome": "Pre-dawn",
-   "arriva": true,
-   "esiti": []
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "chiesto": "Drone163, a choice between two bowls",
+     "richiesta": "Offers Drone163 a choice between two bowls, with Varrik on guard",
+     "numeri": "2 bowls",
+     "racconto": "Lets him choose in the alien tongue; he looks at her and does not point to either",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "ok",
+     "chiesto": "Arzazi's count, then strong soda",
+     "richiesta": "Hears Arzazi's count, then boils two more jars of strong soda",
+     "numeri": "9 jars in all",
+     "racconto": "Two new jars boiled down and set on the shelf",
+     "nota": ""
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "chiesto": "Lollino's count, then sleep",
+     "richiesta": "Hears Lollino's count of the terrace, then sleeps",
+     "numeri": "0 copper ingots",
+     "racconto": "Count heard, blades of the big switch dry and bright",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "chiesto": "Safety places with the two trolls",
+     "richiesta": "Shows the two trolls the four safe places, then sleeps",
+     "numeri": "4 places",
+     "racconto": "Both show all four places unaided at the first try",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "chiesto": "Guard for Vera, then sleep",
+     "richiesta": "Guards Vera at the visit, then sleeps",
+     "numeri": "",
+     "racconto": "In the doorway with her Ray Gun, door bolted at the end",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "chiesto": "Food and water for Doghdba and Zippy",
+     "richiesta": "Food, water and a kind word for Doghdba and Zippy, then sleeps",
+     "numeri": "",
+     "racconto": "Calls Doghdba by name at every bite; coat thick, paws healthy",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "chiesto": "Skullhauler, tried in chalk",
+     "richiesta": "Sits with Gromm in the chalk outline of Skullhauler and says what he wants in her, then sleeps",
+     "numeri": "1 opinion",
+     "racconto": "Wants the gun post in the middle, tools and water on the left, ammunition on the right",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "chiesto": "Kacia's report, a bed for Maggi",
+     "richiesta": "Hears Kacia's count, asks for a bed for Maggi, then sleeps",
+     "numeri": "20 days of food",
+     "racconto": "Full report; Maggi sleeps in Room 3",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "chiesto": "Skullhauler, chalked and tried",
+     "richiesta": "Chalks the outline of Skullhauler, tries it with Drogath and says what he wants in her, then sleeps",
+     "numeri": "5 by 2 meters",
+     "racconto": "Wants two levers at the waist, a low step on the side, a clear floor in front",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "chiesto": "Numbers of Prometheus, a spare cell",
+     "richiesta": "Reads out the plant's numbers, charges a spare cell, then sleeps",
+     "numeri": "1 cell",
+     "racconto": "Cell full and back in his pack, both housings polished",
+     "nota": ""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "chiesto": "Numbers on the wall, pump cared for",
+     "richiesta": "Chalks the numbers of Prometheus on the wall, then sleeps",
+     "numeri": "",
+     "racconto": "Chalked large beside the main switchboard, pump dry and oiled",
+     "nota": ""
+    }
+   ]
   },
   {
    "id": "2027-01-02_06",
@@ -696,54 +721,14 @@
  ],
  "attese": [
   {
-   "titolo": "Home safety",
-   "chi": "Everyone, laboratory first",
-   "origine": "Davide, Dec 31, 01:32 and 01:41: earthquake and fire",
-   "turno": "2027-01-02_02",
-   "prossimo": true,
-   "corto": "One of ours walks the two trolls to the four places in Zone D",
-   "ora": "One of ours walks the two trolls to the four places in Zone D. Then the project is finished",
-   "finora": "Afternoon of Jan 1: everybody in the house passed the drill, only Drogath and Gromm were in the deep tubes."
-  },
-  {
-   "titolo": "Arzazi at the soda cells",
-   "chi": "Arzazi with Vera, chemistry laboratory",
-   "origine": "Davide, Dec 31, 02:03",
-   "turno": "2027-01-02_02",
-   "prossimo": false,
-   "corto": "Morning of Jan 1: he filled one jar by himself",
-   "ora": "Morning of Jan 1: he filled one jar by himself; Noon of Jan 1: one more from Nyx. He goes on alone. At the 02:35 round of Jan 2: his count at the Pre-dawn; if it grew, this row closes, if not the boiling goes back to one of ours",
-   "finora": ""
-  },
-  {
-   "titolo": "Guests, Thiggak and Maggi",
-   "chi": "Arzazi at the gate, Kacia",
-   "origine": "Davide, Jan 1, 20:42 and 20:44: they come, and they go where they want",
-   "turno": "2027-01-02_02",
-   "prossimo": true,
-   "corto": "A bed for Maggi in Room 3",
-   "ora": "A bed for Maggi in Room 3. In the same scene Durin hands Thiggak a Boiling Stone, a Frozen Ember and a Ray Gun, which no order of ours asked, and nothing is missing on his sheet: Davide says what it is. At the 02:35 round: look again at the sheets of Durin, Iris and Aeryth. Friends, like Gundren: same player",
-   "finora": "Maggi is in the house since the Midnight of Jan 1; of Thiggak only the meeting outside is told."
-  },
-  {
-   "titolo": "Skullhauler, what the trolls want",
-   "chi": "Gromm and Drogath, loading bay of Zone D",
-   "origine": "Davide, Jan 1, 18:59: ask the trolls, they will use it most",
-   "turno": "2027-01-02_02",
-   "prossimo": true,
-   "corto": "They chalk its shape on the floor, sit in it and say aloud what they want",
-   "ora": "They chalk its shape on the floor, sit in it and say aloud what they want. Texts from the technology thread, both trolls in the same turn. The answers go back to that thread before the frame is ordered",
-   "finora": ""
-  },
-  {
    "titolo": "Prometheus, the alien power plant",
    "chi": "Baldrik's team, his workshop on the upper forge terrace; load basin on the promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
    "turno": "2027-01-02_06",
-   "prossimo": false,
+   "prossimo": true,
    "corto": "Vera asks the Cube how the aliens carried the heat away",
    "ora": "Vera asks the Cube how the aliens carried the heat away. At the 06:35 round the answer goes to the technology thread; then Baldrik is asked which parts he needs, the output is rebuilt, and only then one measurement. No limits in the orders, two cells",
-   "finora": ""
+   "finora": "Over 40 megawatts at the Midnight of Jan 1, and now beyond: Davide, Jan 1."
   },
   {
    "titolo": "Recharging station",
@@ -751,8 +736,8 @@
    "origine": "Davide, Dec 26, 18:49",
    "turno": "2027-01-02_06",
    "prossimo": true,
-   "corto": "Baldrik charges the next spare cell, one every two days, with the big arc furnace cold",
-   "ora": "Baldrik charges the next spare cell, one every two days, with the big arc furnace cold; the one after at the Pre-dawn of Jan 4. Morning of Jan 2: Drogath puts one of his two Ray Guns there first thing. Everybody has two Ray Guns. A drained one goes there in the first possible turn",
+   "corto": "Drogath puts one of his two Ray Guns there first thing, with the big arc furnace cold",
+   "ora": "Drogath puts one of his two Ray Guns there first thing, with the big arc furnace cold. The last spare cell was charged at the Pre-dawn of Jan 2, the next one is due at the Pre-dawn of Jan 4. Everybody has two Ray Guns. A drained one goes there in the first possible turn",
    "finora": ""
   },
   {
@@ -760,7 +745,7 @@
    "chi": "Aeryth, in the house",
    "origine": "Davide, Jan 1, 20:42: yes to starting",
    "turno": "2027-01-02_06",
-   "prossimo": false,
+   "prossimo": true,
    "corto": "First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth",
    "ora": "First lesson with Doghdba, to come when called, one turn a day if Prometheus does not need Aeryth; then a trail, then to fetch. Zippy later. Hunting outside stays with Davide",
    "finora": ""
@@ -770,9 +755,19 @@
    "chi": "Gromm and Drogath, deep secondary tubes",
    "origine": "Davide, Dec 31, 19:42 and 19:54",
    "turno": "2027-01-02_06",
-   "prossimo": false,
+   "prossimo": true,
    "corto": "Varrik mounts wheels and steering, Iris the brake, Durin screws, legs and tailgate",
    "ora": "Varrik mounts wheels and steering, Iris the brake, Durin screws, legs and tailgate. At the 10:35 round: does she roll, steer, brake and tip; if so her first load of copper ore at the Noon of Jan 2. Copper tools: wedges, maul and rock drill. Drogath's ore wagon with flanged wheels, last seen on Dec 26, is still to be found",
+   "finora": "Road finished, wheels, bed and turntable ready."
+  },
+  {
+   "titolo": "Guests, Thiggak and Maggi",
+   "chi": "Arzazi at the gate, Kacia",
+   "origine": "Davide, Jan 1, 20:42 and 20:44: they come, and they go where they want",
+   "turno": "2027-01-02_22",
+   "prossimo": false,
+   "corto": "Has he answered, are they still here",
+   "ora": "Has he answered, are they still here. Friends, like Gundren: same player",
    "finora": ""
   },
   {
@@ -1340,10 +1335,10 @@
     },
     {
      "nome": "One drill with everyone",
-     "segno": "adesso",
+     "segno": "fatto",
      "turno": "2027-01-02_02",
-     "corto": "The trolls too",
-     "testo": "Afternoon of Jan 1 ✓: everybody in the house can do it unaided, except the two trolls, who were in the deep tubes. Pre-dawn of Jan 2: the trolls too. What it shows: where to go, who shuts what, where buckets and kits are"
+     "corto": "Everybody in the house can do it unaided, the two trolls too",
+     "testo": "Pre-dawn of Jan 2: everybody in the house can do it unaided, the two trolls too. What it shows: where to go, who shuts what, where buckets and kits are"
     }
    ]
   },
@@ -1372,7 +1367,7 @@
      "segno": "adesso",
      "turno": "2027-01-02_06",
      "corto": "The Ribcage is put together, with brake, legs and tailgate",
-     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1 ✓: both screws, both axles and ten plates lie ready, Fabbro has his tools, fourteen obstacles are left. Midnight of Jan 1 ✓: four wheels, tipping bed and turntable ready, and **the road is finished** to the copper and native iron workings. Morning of Jan 2: the Ribcage is put together, with brake, legs and tailgate; cables, switches and road wheels for Skullhauler. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, an alien motor for each track, one cell in use and one in reserve. First a base that rides, then the shield, the skull and the rest. Trips to the vein alternate copper and iron until Prometheus is finished, then only iron (Davide, Jan 1). Baldrik named its parts; its first pair of gears is ready"
+     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1 ✓: both screws, both axles and ten plates lie ready, Fabbro has his tools, fourteen obstacles are left. Midnight of Jan 1 ✓: four wheels, tipping bed and turntable ready, and **the road is finished** to the copper and native iron workings. Morning of Jan 2: the Ribcage is put together, with brake, legs and tailgate; road wheels for Skullhauler. Its cables wait for copper, which is being smelted. Pre-dawn of Jan 2 ✓: the trolls tried her in chalk. Gromm wants two levers at the waist, a low step on the side and a clear floor in front; Drogath the gun post right behind the seat, tools and water on the left, ammunition on the right. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, an alien motor for each track, one cell in use and one in reserve. First a base that rides, then the shield, the skull and the rest. Trips to the vein alternate copper and iron until Prometheus is finished, then only iron (Davide, Jan 1). Baldrik named its parts; its first pair of gears is ready"
     },
     {
      "nome": "Digging machine",
@@ -1512,18 +1507,18 @@
      {
       "voce": "Tool steel",
       "quanto": "23 bars",
-      "dettagli": "Bars and lathe blanks, sorted",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
+      "dettagli": "Bars and lathe blanks, on the terrace; none in Zone D",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 2",
       "per": "Tools, selectors",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Native iron",
-      "quanto": "not counted",
-      "dettagli": "Two loads hauled up to the electric arc forges on the terrace, melted by Nyx into plates; how much is left is not told",
-      "fonte": "Nyx and Gromm, Evening of Jan 1",
+      "quanto": "a few hundred pounds",
+      "dettagli": "Jagged chunks by the electric arc forges on the terrace",
+      "fonte": "Lollino to Iris, Pre-dawn of Jan 2",
       "per": "Steel",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Raw copper",
@@ -1531,14 +1526,6 @@
       "dettagli": "Rich green ore at the loading bay of Zone D, the last one still in the Brak; what is left of the heap by the big arc furnace is not told",
       "fonte": "Gromm, Evening of Jan 1",
       "per": "Thick busbars, brass",
-      "nuova": false
-     },
-     {
-      "voce": "Copper ingots",
-      "quanto": "18 new, rest not counted",
-      "dettagli": "Next to the big arc furnace on the terrace: 18 poured by Nyx and what was left of the older ones, less the two thick output bars of Prometheus and the bar of the ammeter",
-      "fonte": "Varrik, Evening of Jan 1",
-      "per": "Cell busbars, wire, brass",
       "nuova": false
      },
      {
@@ -1612,9 +1599,9 @@
      },
      {
       "voce": "Strong caustic soda",
-      "quanto": "about 2 jars",
-      "dettagli": "On the soda shelf at the laboratory: about 5 before the fifth measurement of Prometheus, which used 3. What Arzazi's cells made since the Noon of Jan 1 is not told",
-      "fonte": "Julia, Midnight of Jan 1",
+      "quanto": "9 jars",
+      "dettagli": "On the soda shelf at the laboratory: 7 told by Arzazi, 2 more boiled by Nyx",
+      "fonte": "Nyx, Pre-dawn of Jan 2",
       "per": "Alumina from bauxite",
       "nuova": true
      },
@@ -1637,18 +1624,18 @@
      {
       "voce": "Sulfur",
       "quanto": "not counted",
-      "dettagli": "Arzazi has some at the laboratory, amount not told; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24)",
-      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 1",
+      "dettagli": "Ground, in clay jars at the laboratory; raw crusts and cakes in Zone D, weight not told (195 lb of clean sulfur on Dec 24)",
+      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 2",
       "per": "Powder, primers",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Potash",
       "quanto": "not counted",
-      "dettagli": "Potash and pearlash at the laboratory, amount not told",
-      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 1",
+      "dettagli": "Potash lye at the laboratory, amount not told",
+      "fonte": "Arzazi to Nyx, Pre-dawn of Jan 2",
       "per": "Lithium salt, primers",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Hypochlorite",
@@ -1742,11 +1729,11 @@
     "voci": [
      {
       "voce": "Food supplies",
-      "quanto": "12-14 days",
-      "dettagli": "Twenty sealed packs of dried meat and three loose portions, pemmican, stew, tubers, fish, crabs, salted goat and boar in the cold cell",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
+      "quanto": "about 20 days",
+      "dettagli": "Sealed packs and dried cakes, plus the salted meat in the cold cell",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 2",
       "per": "Everyone",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Giant boar",
@@ -1767,18 +1754,18 @@
      {
       "voce": "Finished hides",
       "quanto": "4, 4 in process",
-      "dettagli": "4 supple goat and fox hides at the leather workshop, 2 goat hides drying on frames, 2 thick giant boar hides still in the tannin",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
+      "dettagli": "4 supple hides at the leather workshop; 2 goat hides on frames and 2 thick giant boar hides in the tannin since the last count",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 2",
       "per": "Leather, protective gear",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Sinew thread and cord",
-      "quanto": "7 rolls",
-      "dettagli": "4 rolls of sewing thread and 3 of multi-strand cord, on the dry shelf",
-      "fonte": "Nyx to Kacia, Morning of Dec 29",
+      "quanto": "4 coils",
+      "dettagli": "Sinew, with Kacia in Zone D",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 2",
       "per": "Sewing leather, lashings",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Hot soda work suits",
@@ -1790,19 +1777,19 @@
      },
      {
       "voce": "Bast thread",
-      "quanto": "partly used",
-      "dettagli": "Bobbins and skeins left from the 9.5 lb spun, Zone D; Kacia is weaving it",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
+      "quanto": "a few skeins",
+      "dettagli": "Hibiscus thread, Zone D; Kacia is weaving it",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 2",
       "per": "Cloth for clothes",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Bast cloth",
-      "quanto": "running low",
-      "dettagli": "Some plain cloth is woven, more is on the loom; amount not told, still among the shortages",
-      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 1",
+      "quanto": "a few yards",
+      "dettagli": "Plain cloth, woven on the loom",
+      "fonte": "Kacia to Nymeris, Pre-dawn of Jan 2",
       "per": "Clothes and cloths, never bandages",
-      "nuova": false
+      "nuova": true
      },
      {
       "voce": "Clean bandages",
@@ -1819,11 +1806,19 @@
     "voci": [
      {
       "voce": "Jars with lids",
-      "quanto": "30 just fired",
-      "dettagli": "All sound, cooling in the kiln on the terrace; the ones from before are not in this count",
-      "fonte": "Lollino to Iris, Pre-dawn of Jan 1",
+      "quanto": "30",
+      "dettagli": "Fired, on the shelf by the kiln on the terrace; the two filled by Nyx came from the laboratory",
+      "fonte": "Lollino to Iris, Pre-dawn of Jan 2",
       "per": "Soda, acid, roasting the alumina",
-      "nuova": false
+      "nuova": true
+     },
+     {
+      "voce": "Switch bases and fuse holders",
+      "quanto": "4 and 4",
+      "dettagli": "Ceramic, on the terrace, ready for Skullhauler",
+      "fonte": "Lollino to Iris, Pre-dawn of Jan 2",
+      "per": "Switches and fuses",
+      "nuova": true
      },
      {
       "voce": "Matching steel crates",
@@ -2020,12 +2015,12 @@
        {
         "nome": "Sound layered control-unit housing",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Jan 2"
        },
        {
         "nome": "Compact layered control-unit housing",
         "chi": "",
-        "visto": ""
+        "visto": "Pre-dawn of Jan 2"
        },
        {
         "nome": "Layered environmental-control unit housing",
@@ -2199,6 +2194,14 @@
   ],
   "finite": [
    {
+    "voce": "Copper ingots",
+    "quanto": "0",
+    "dettagli": "All used up; the next ones come from the rich green ore",
+    "fonte": "Lollino to Iris, Pre-dawn of Jan 2",
+    "per": "Cell busbars, wire, brass",
+    "nuova": true
+   },
+   {
     "voce": "Nickel-chromium wire",
     "quanto": "0",
     "dettagli": "All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes",
@@ -2264,8 +2267,8 @@
    }
   ],
   "carenze": {
-   "titolo": "Shortages, Pre-dawn of Jan 1",
-   "testo": "copper ingots, heavy cured hides, seasoned firewood, bast cloth, sinew and raw combed fiber."
+   "titolo": "Shortages, Pre-dawn of Jan 2",
+   "testo": "copper ingots, heavy cured hides, seasoned firewood and raw combed fiber."
   },
   "rese": [
    {
@@ -2527,6 +2530,11 @@
       "fonte": "Noon of Jan 1"
      },
      {
+      "lavoro": "Strong caustic soda, Nyx boiling the lye of Arzazi's cells at night",
+      "resa": "2 jars in one turn",
+      "fonte": "Pre-dawn of Jan 2"
+     },
+     {
       "lavoro": "Thin sulfuric acid, Nyx with Arzazi at the lead chamber",
       "resa": "3 jars in one turn",
       "fonte": "Noon of Dec 30"
@@ -2732,9 +2740,9 @@
    {
     "nome": "Great power plant",
     "gruppo": "Power",
-    "stato": "domani",
-    "dettaglio": "expires tomorrow",
-    "vista": "Evening of Dec 29",
+    "stato": "viva",
+    "dettaglio": "5 days left",
+    "vista": "Pre-dawn of Jan 2",
     "ratiba": ""
    },
    {
@@ -2941,8 +2949,8 @@
     "nome": "Electric ceramic kiln",
     "gruppo": "Mill & Kilns",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Midnight of Jan 1",
+    "dettaglio": "5 days left",
+    "vista": "Pre-dawn of Jan 2",
     "ratiba": ""
    },
    {
@@ -2981,8 +2989,8 @@
     "nome": "Charging and motor testing station",
     "gruppo": "Other",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Noon of Jan 1",
+    "dettaglio": "5 days left",
+    "vista": "Pre-dawn of Jan 2",
     "ratiba": ""
    },
    {
@@ -3005,8 +3013,8 @@
     "nome": "Two diaphragm brine cells",
     "gruppo": "Other",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Afternoon of Jan 1",
+    "dettaglio": "5 days left",
+    "vista": "Pre-dawn of Jan 2",
     "ratiba": ""
    }
   ]
