@@ -23,9 +23,9 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Voce | Quanto | Dettagli | Fonte | Per cosa |
 |---|---|---|---|---|
 | Tool steel | 23 bars | Bars and lathe blanks, on the terrace; none in Zone D | Kacia to Nymeris, Pre-dawn of Jan 2 | Tools, selectors |
-| Native iron | over 2,000 pounds | Clean chunks by the electric arc forges on the terrace, before the work of the Noon of Jan 2 | Gromm to Varrik, Morning of Jan 2 | Steel |
-| Raw copper | 5 loads | Rich green ore, dry, by the big arc furnace on the terrace | Drogath to Nymeris, Morning of Jan 2 | Thick busbars, brass |
-| Copper ingots | 32 | On the terrace, against the basalt wall | Julia to Baldrik, Morning of Jan 2 | Cell busbars, wire, brass |
+| Native iron | under 2,000 pounds | Clean chunks by the electric arc forges on the terrace, less what Durin cast into track links | Durin, Noon of Jan 2 | Steel |
+| Raw copper | 1 full Ribcage, plus | Rich green ore: a full cart at the loading bay of Zone D, and what is left of 5 loads by the big arc furnace on the terrace | Gromm to Varrik, Noon of Jan 2 | Thick busbars, brass |
+| Copper ingots | dozens | On the terrace: dozens poured by Nymeris, plus what Aeryth left of Julia's 32 | Nymeris to Baldrik, Noon of Jan 2 | Cell busbars, wire, brass |
 | Nickel-chromium wire | 0 | All used on the first four heaters. New wire needs nickel ore and chromite from the deep secondary tubes | Nymeris to Fabbro, Noon of Jan 1 | Electric heaters |
 | Graphite | under 4 cartloads | Kacia counts 4 cartloads between the loading bay and the terrace; twenty four broad plates were cut from it for the test load | Kacia to Nymeris, Pre-dawn of Jan 1 | Aluminum and lithium cells |
 | Galena | over 1 load | On the terrace next to the electric forges: 1 load just hauled up plus what is left of the first 2. None left at the old workings | Gromm, Noon of Dec 29 | Lead for the cryolite vessel |
@@ -120,6 +120,7 @@ Le scorte si aggiornano ogni giorno dal rapporto dei tre [custodi](decisioni.md#
 | Native iron, Gromm alone with the Brak | over 2,000 pounds in one turn, up to the terrace | Morning of Jan 2 |
 | Copper, Drogath digs and Gromm hauls with the Brak | 3 loads dug; 2 brought to the loading bay after moving the shield | Morning of Dec 28 |
 | Copper, Drogath digs and Gromm hauls with the Brak | 2 loads per turn, all the way up to the terrace | Afternoon of Dec 31 |
+| Copper, both trolls with the Ribcage, rock drill and wedges | 1 full cart in one turn, loads not told | Noon of Jan 2 |
 | Graphite, Drogath alone | 4 loads in one turn | Noon of Dec 28 |
 | Galena, Drogath alone | 3 loads in one turn | Afternoon of Dec 28 |
 | Galena, Drogath loads and Gromm hauls with the Brak | 2 loads per turn, two kilometers away, with Drogath's return trip | Evening of Dec 28 |

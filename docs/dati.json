@@ -2,14 +2,14 @@
  "forma": 3,
  "pagina": "b4bd1f3dad6d",
  "turno": {
-  "id": "2027-01-02_06",
-  "nome": "Morning"
+  "id": "2027-01-02_10",
+  "nome": "Noon"
  },
  "prossimo": {
-  "id": "2027-01-02_10",
-  "nome": "Noon",
-  "quando": "2027-01-02T10:00:00+00:00",
-  "giro": "2027-01-02T10:35:00+00:00"
+  "id": "2027-01-02_14",
+  "nome": "Afternoon",
+  "quando": "2027-01-02T14:00:00+00:00",
+  "giro": "2027-01-02T14:35:00+00:00"
  },
  "persone": [
   {
@@ -17,9 +17,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Tells Baldrik the Cube's answer and asks it how the aliens joined their snapped cables",
-     "testo": "By telephone tell Arzazi to fill one more jar of strong soda and Kacia Binva to weave on, their first jobs. At Baldrik's workbench tell him all that your Thirty Six Sided Cube, which holds the aliens' knowledge, showed you, a superconducting mesh that carries the heat off, liquid cooled heat exchangers at the hot places, closed loops and dense fins in the hull. Seek in it how the aliens joined the snapped ends of such mesh, tell him aloud what it shows and put the Cube back in your pack."
+     "turno": "2027-01-02_14",
+     "breve": "Asks the Cube how the alloy of the clamps is made, and Durin where bismuth ore lies",
+     "testo": "By telephone tell Arzazi to fill one more jar of strong soda and Kacia Binva to give our friend Calla a warm bed in Room 3 and a hot meal, their first jobs. Then ask your Thirty Six Sided Cube, which holds the aliens' knowledge, how they made the tungsten bismuth alloy of their mesh clamps, in what shares, and how it is pressed on, tell Baldrik aloud and put the Cube back in your pack. Then ask Durin aloud where in Volcanic Mouth he has seen ore that holds bismuth."
     }
    ]
   },
@@ -28,9 +28,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Turns native iron into bars for the frame of Skullhauler",
-     "testo": "On the upper forge terrace, your respirator mask on, melt native iron with retort carbon at a free hearth of the electric arc forges into steel, charge after charge, skim the slag and pour it into thick billets. Roll them hot at the motorized rolling mill into long angle iron and long flat bars, the frame of Skullhauler, our swift, mighty tractor, and stack them beside Varrik's trestles. Then tell Varrik aloud how many bars lie ready and how much native iron is left."
+     "turno": "2027-01-02_14",
+     "breve": "Smelts copper ingots for the output and the test load",
+     "testo": "Wake up rested and go to work on the upper forge terrace. At the electric arc forges, goggles and mask on, smelt the rich green copper ore heaped by the big arc furnace with retort carbon, charge after charge all shift, skim the slag with care and pour the bright copper into the ingot molds, as many as you can, for the new output of Prometheus and the great load tank. Then tell Julia aloud how many copper ingots stand ready on the terrace."
     }
    ]
   },
@@ -39,9 +39,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Turns twelve axles and forges the leaf springs of Skullhauler",
-     "testo": "At the motorized lathe on the upper forge terrace turn from solid steel bar twelve short stub axles with their greased bushings for Skullhauler, our swift, mighty tractor. Tell Fabbro to finish with his wheelwright's tools her ten broad road wheels and two idler wheels, his first job, and at the electric arc forges forge and temper ten leaf springs of spring steel, one for each road wheel. Then tell Varrik aloud what lies ready beside his trestles."
+     "turno": "2027-01-02_14",
+     "breve": "Casts four copper heat exchangers for the new output of Prometheus",
+     "testo": "On the upper forge terrace ask Aron aloud which machines of the eastern slope he serviced and send him to service the others, his first job. Then at the electric arc forges melt pure copper ingots and cast four heat exchangers for Prometheus, each a thick copper block with water channels through it, a flat clamping face for her mesh and a closed pocket on top. Fit two hose ports in each, force water through to seal every seam and tell Baldrik aloud how many are sound."
     }
    ]
   },
@@ -50,9 +50,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Looks over the test load and says what it needs to take far more current",
-     "testo": "At your great steel load tank on the Central Promenade, lift the plate frame clear by its spoked hand wheel and look over every graphite plate, both copper hanger bars, every tank seam and the cistern hoses after the last run. Then tell Baldrik aloud every part your load needs so that it carries several times the current of the last run while the bath stays inside the tank, and what each part is made of."
+     "turno": "2027-01-02_14",
+     "breve": "Casts two massive hanger bars with water inside for the test load",
+     "testo": "At the electric arc forges on the upper forge terrace melt copper ingots and cast in long damp clay sand molds two massive continuous copper hanger bars for your great load tank, as long as the tank, each with a wide copper water pipe cast inside from end to end. Drill them for the plate hangers, run water through both until it flows free and no seam weeps, and carry them to the Central Promenade. Then tell Baldrik aloud their length and their thickness."
     }
    ]
   },
@@ -61,9 +61,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Cuts the second pair of gears, the sprockets and the driving axles of Skullhauler",
-     "testo": "On the upper forge terrace ask Aron aloud which machines he serviced this morning and send him to service all the machines of the eastern slope, his first job. Then at the motorized milling machine cut for Skullhauler, our swift, mighty tractor, the second pair of gears, a twin of Nymeris's first pair, and four broad toothed steel sprockets for her tracks, and turn two strong driving axles to carry them. Mesh gears and sprockets on their axles and tell Baldrik aloud how they turn."
+     "turno": "2027-01-02_14",
+     "breve": "Makes the frame steel of Skullhauler and lays the frame out",
+     "testo": "On the upper forge terrace, your mask on, melt native iron with retort carbon at a free hearth of the electric arc forges into steel, pour it into thick billets and roll them hot at the motorized rolling mill into long angle iron and long flat bars for the frame of Skullhauler, our swift, mighty tractor, five meters long and two wide. Cut them to length, lay the whole frame out on your trestles and clamp it together. Then tell Gromm aloud how she lies and how much iron is left."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Makes the cables, switches and fuses of Skullhauler",
-     "testo": "On the upper forge terrace make for Skullhauler, our swift, mighty tractor, from Julia's new copper ingots what Baldrik named, heavy copper feeder cables insulated with varnished bast cloth, two reversing and cutoff switches on Lollino's ready ceramic bases, heavy copper safety fuses in his ceramic holders and copper cooling plates for two motors. Lay all in order beside Varrik's trestles and tell Baldrik aloud what lies ready."
+     "turno": "2027-01-02_14",
+     "breve": "Builds the headlamps and the cell switch of Skullhauler",
+     "testo": "On the upper forge terrace build two electric headlamps in steel housings with clear mica windows and polished copper reflectors, the eyes of Skullhauler, our swift, mighty tractor, with their switch and cables. Then build a strong two way knife switch with a long lever, that turns her from her normal cell to her auxiliary one in one stroke, each side marked with its own plate. Lay all beside Varrik's trestles and tell Baldrik aloud how the lever moves."
     }
    ]
   },
@@ -83,9 +83,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Breaks copper ore loose with the rock drill, the wedges and the maul",
-     "testo": "With Gromm take the tow bar of Ribcage, our great ore cart, and lower her down the skid way with the motorized capstan winch, then pull her down the smooth road to the vein of rich green copper ore. With Baldrik's rock drill bore line after line of holes, goggles and mask on, set Nymeris's quarry wedges in them and with your great troll strength split whole blocks loose with the heavy steel maul. Then tell Gromm aloud how many loads broke free and pull Ribcage home with him."
+     "turno": "2027-01-02_14",
+     "breve": "Breaks native iron loose with the rock drill, the wedges and the maul",
+     "testo": "With Gromm take the tow bar of Ribcage, our great ore cart, and pull her down the smooth road to the vein of native iron. With Baldrik's rock drill bore line after line of holes, goggles and mask on, set Nymeris's quarry wedges in them and with your great troll strength split whole blocks of iron rock loose with the heavy steel maul, until the cart is heaped full. Then pull her home with Gromm and tell Kacia Binva aloud how many pounds of iron you two brought."
     }
    ]
   },
@@ -94,9 +94,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Smelts copper ingots for the new output of Prometheus",
-     "testo": "On the upper forge terrace tell Lollino to dry and fire his big foundry crucibles in the electric ceramic kiln, his first job. Then at the electric arc forges, goggles and mask on, smelt the rich green copper ore that Drogath heaped there with retort carbon, charge after charge all shift, skim the slag with care and pour the bright copper into the ingot molds, as many as you can, for the new output of Prometheus. Tell Baldrik aloud how many new copper ingots stand ready."
+     "turno": "2027-01-02_14",
+     "breve": "Makes four curved panels of steel radiator fins for Prometheus",
+     "testo": "On the upper forge terrace tell Lollino to shape thick ceramic insulator blocks for the output of Prometheus, his first job. Then at the electric arc forges, mask on, melt native iron with retort carbon into steel, roll it at the motorized rolling mill into thin sheet, cut dense radiator fins and braze them on bent copper pipe into four curved panels, one for each quarter of her hull. Fill each with water to find every leak and tell Baldrik aloud how many panels are sound."
     }
    ]
   },
@@ -105,9 +105,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Brings home the first load of the Ribcage and tips it",
-     "testo": "With Drogath take Ribcage, our great ore cart, down the smooth road to the vein of rich green copper ore, and while he drills and splits the rock load her block after block with your great troll strength, goggles and mask on. Then pull her home together by her tow bar with one great heap of ore, the steel prop trailing behind her, set her brake at the loading bay of Zone D and tip her bed with the two lifting screws. Tell Varrik aloud how many loads she carried and how she rides."
+     "turno": "2027-01-02_14",
+     "breve": "Brings home a full Ribcage of native iron",
+     "testo": "With Drogath pull Ribcage, our great ore cart, down the smooth road to the vein of native iron, and while he drills and splits the rock load her block after block with your great troll strength, goggles and mask on, until she is heaped full. Pull her home together by her tow bar, the steel prop trailing behind her, set her brake at the loading bay of Zone D and tip her bed with the two lifting screws. Then tell Varrik aloud how many pounds of iron lie there."
     }
    ]
   },
@@ -116,9 +116,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Names every part of the new output of Prometheus",
-     "testo": "With Prometheus shut down and dark on cart BRAK II at your workbench on the upper forge terrace, and with the Cube's answer that Vera tells you in mind, study her copper output bars, her cooling loop and her switch, the three parts that reached their limit. Tell aloud every part you need to rebuild her output and her cooling the way the aliens built them, so that all the power of her core reaches the load, and what each part is made of. Count aloud all the alien mesh cable in your pack."
+     "turno": "2027-01-02_14",
+     "breve": "Lays out the alien cables, counts clamps and splices and makes a model clamp",
+     "testo": "At your workbench on the upper forge terrace lay out your snapped alien mesh trunk lines along cart BRAK II, Prometheus shut down and dark, from her core to her two output terminals, and look closely at every end for clamps that the aliens left on them. Count aloud the clamps and the splices that make each line whole, then forge from tungsten steel one exact model of such a clamp. Put the mesh back in your pack and tell Julia aloud how many clamps you need."
     }
    ]
   },
@@ -127,9 +127,9 @@
    "salute": "Healthy",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Casts track links for Skullhauler",
-     "testo": "In the big arc furnace on the upper forge terrace melt native iron with retort carbon into tough steel and pour it with the gantry crane into damp bauxite clay sand molds in the casting pit, rammed round one hardwood pattern. Cast track links for Skullhauler, our swift, mighty tractor, each a broad shoe with a deep grip bar and hinge eyes at both ends, as many as you can, and forge their pins at the electric arc forges. Then tell Varrik aloud how many sound links lie on the cooling beds."
+     "turno": "2027-01-02_14",
+     "breve": "Casts more track links and counts them",
+     "testo": "On the upper forge terrace tell Fabbro to finish the road wheels and idler wheels of Skullhauler, our swift, mighty tractor, his first job. Then in the big arc furnace melt native iron with retort carbon into tough steel, pour it with the gantry crane into damp clay sand molds in the casting pit and cast more track links for her, as many as you can, and forge their pins. Shake out and clean all the links of today and tell Iris aloud how many sound links and pins lie on the cooling beds."
     }
    ]
   }
@@ -139,8 +139,8 @@
    "nome": "Kacia",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Weaves on at the loom"
+     "turno": "2027-01-02_14",
+     "breve": "A warm bed and a hot meal for our guest Calla"
     }
    ]
   },
@@ -148,8 +148,8 @@
    "nome": "Lollino",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Fires his big crucibles"
+     "turno": "2027-01-02_14",
+     "breve": "Shapes ceramic insulators for the output of Prometheus"
     }
    ]
   },
@@ -157,7 +157,7 @@
    "nome": "Fabbro",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
+     "turno": "2027-01-02_14",
      "breve": "Finishes the road wheels of Skullhauler"
     }
    ]
@@ -166,8 +166,8 @@
    "nome": "Arzazi",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "Runs both soda cells for one more full jar"
+     "turno": "2027-01-02_14",
+     "breve": "Fills one more jar of strong soda"
     }
    ]
   },
@@ -175,119 +175,13 @@
    "nome": "Aron",
    "ordini": [
     {
-     "turno": "2027-01-02_10",
-     "breve": "The machines of the eastern slope"
+     "turno": "2027-01-02_14",
+     "breve": "Tells Iris what he did, then the other machines of the eastern slope"
     }
    ]
   }
  ],
  "turni": [
-  {
-   "id": "2027-01-01_14",
-   "nome": "Afternoon",
-   "arriva": false,
-   "esiti": [
-    {
-     "chi": "Vera",
-     "segno": "ok",
-     "chiesto": "The Cube on how Prometheus makes its energy",
-     "richiesta": "Asks the Cube how Prometheus makes its energy and tells Baldrik",
-     "numeri": "",
-     "racconto": "An enclosed reaction core that gives heat and electricity at the same time; she tells Baldrik",
-     "nota": ""
-    },
-    {
-     "chi": "Nyx",
-     "segno": "ok",
-     "chiesto": "Copper smelted, last charge with ground graphite",
-     "richiesta": "Smelts the copper ore, the last charge with graphite instead of charcoal",
-     "numeri": "18 ingots, 4 charges",
-     "racconto": "Graphite gives a cleaner melt with hardly any slag, but it runs slower",
-     "nota": ""
-    },
-    {
-     "chi": "Iris",
-     "segno": "ok",
-     "chiesto": "Hollow lugs for the output cables",
-     "richiesta": "Makes hollow, water cooled lugs for the output cables of Prometheus",
-     "numeri": "4 lugs",
-     "racconto": "One leaks a drop, is brazed again and holds; all tried under pressure",
-     "nota": ""
-    },
-    {
-     "chi": "Julia",
-     "segno": "ok",
-     "chiesto": "New electric motor put together",
-     "richiesta": "Puts together the new electric motor and hears which machines Aron serviced",
-     "numeri": "1 motor",
-     "racconto": "Hums true on the house current; the orders to Lollino and Aron are not in the story",
-     "nota": ""
-    },
-    {
-     "chi": "Varrik",
-     "segno": "ok",
-     "chiesto": "Frame of the Ribcage",
-     "richiesta": "Builds the frame of the Ribcage, the great ore cart",
-     "numeri": "2.5 meters long",
-     "racconto": "Riveted on trestles, with side pockets, tow bar and hinge eyes; he hears what Fabbro lacks",
-     "nota": ""
-    },
-    {
-     "chi": "Aeryth",
-     "segno": "ok",
-     "chiesto": "Safety drill, place by place",
-     "richiesta": "Leads the safety drill through the whole house",
-     "numeri": "14 people",
-     "racconto": "Everybody on the terrace, in the laboratory and in Zone D finds the four places unaided; the trolls were in the tubes",
-     "nota": ""
-    },
-    {
-     "chi": "Drogath",
-     "segno": "ok",
-     "chiesto": "Road from cross to cross",
-     "richiesta": "Carries the smooth road on from cross to cross",
-     "numeri": "16 crosses",
-     "racconto": "Steps melted, smashed and rammed flat",
-     "nota": ""
-    },
-    {
-     "chi": "Nymeris",
-     "segno": "parte",
-     "chiesto": "Two lifting screws for the tipping bed",
-     "richiesta": "Turns the two lifting screws of the tipping bed",
-     "numeri": "1 of 2 screws",
-     "racconto": "The first runs smoothly in its nut, the second is on the lathe",
-     "nota": "The first runs smoothly in its nut, the second is on the lathe"
-    },
-    {
-     "chi": "Gromm",
-     "segno": "ok",
-     "chiesto": "Square bend widened, then copper ore",
-     "richiesta": "Widens the square bend of the road, then brings a load of copper ore",
-     "numeri": "about 3.4 meters, 1 load",
-     "racconto": "A long cart can turn now; he comes home with a full Brak",
-     "nota": ""
-    },
-    {
-     "chi": "Baldrik",
-     "segno": "ok",
-     "chiesto": "Parts of the tractor",
-     "richiesta": "Hears how Prometheus works, then names the parts of the tractor",
-     "numeri": "6 groups of parts",
-     "racconto": "Says Vera's words back as a smith, then lists every part to Varrik",
-     "nota": ""
-    },
-    {
-     "chi": "Durin",
-     "segno": "ok",
-     "chiesto": "Steel for the tipping bed",
-     "richiesta": "Melts iron into steel and rolls the plates of the tipping bed",
-     "numeri": "4 plates, 6 bars",
-     "racconto": "Plates and bars rolled; the iron of the terrace is nearly gone",
-     "nota": ""
-    }
-   ]
-  },
   {
    "id": "2027-01-01_18",
    "nome": "Evening",
@@ -715,6 +609,112 @@
   {
    "id": "2027-01-02_10",
    "nome": "Noon",
+   "arriva": false,
+   "esiti": [
+    {
+     "chi": "Vera",
+     "segno": "ok",
+     "chiesto": "The Cube's answer to Baldrik, then snapped cables",
+     "richiesta": "Tells Baldrik the Cube's answer and asks it how the aliens joined their snapped cables",
+     "numeri": "",
+     "racconto": "The aliens joined them by pressure, with tungsten bismuth clamps, no heat",
+     "nota": ""
+    },
+    {
+     "chi": "Nyx",
+     "segno": "no",
+     "chiesto": "Frame steel for Skullhauler",
+     "richiesta": "Turns native iron into bars for the frame of Skullhauler",
+     "numeri": "0 bars",
+     "racconto": "Slept through the whole shift; no steel made",
+     "nota": "No steel made"
+    },
+    {
+     "chi": "Iris",
+     "segno": "ok",
+     "chiesto": "Axles and leaf springs of Skullhauler",
+     "richiesta": "Turns twelve axles and forges the leaf springs of Skullhauler",
+     "numeri": "12 axles, 10 springs",
+     "racconto": "Axles with brass bushings, springs hardened and tempered",
+     "nota": ""
+    },
+    {
+     "chi": "Julia",
+     "segno": "ok",
+     "chiesto": "The test load after the last run",
+     "richiesta": "Looks over the test load and says what it needs to take far more current",
+     "numeri": "3 parts",
+     "racconto": "Wants thicker graphite plates, continuous water cooled copper bars and a strong heat exchanger for the bath",
+     "nota": ""
+    },
+    {
+     "chi": "Varrik",
+     "segno": "ok",
+     "chiesto": "Gears, sprockets and driving axles",
+     "richiesta": "Cuts the second pair of gears, the sprockets and the driving axles of Skullhauler",
+     "numeri": "4 sprockets, 2 axles",
+     "racconto": "Second pair of gears, all sprockets and both axles cut",
+     "nota": ""
+    },
+    {
+     "chi": "Aeryth",
+     "segno": "ok",
+     "chiesto": "Cables and switches of Skullhauler",
+     "richiesta": "Makes the cables, switches and fuses of Skullhauler",
+     "numeri": "2 switches",
+     "racconto": "Opens the gates to Calla first; then cables, two switches, fuses and cooling plates, all ready",
+     "nota": ""
+    },
+    {
+     "chi": "Drogath",
+     "segno": "ok",
+     "chiesto": "Copper ore with the rock drill and the wedges",
+     "richiesta": "Breaks copper ore loose with the rock drill, the wedges and the maul",
+     "numeri": "loads not told",
+     "racconto": "The drill tears through the rock, whole blocks split loose",
+     "nota": ""
+    },
+    {
+     "chi": "Nymeris",
+     "segno": "ok",
+     "chiesto": "Copper ingots for Prometheus",
+     "richiesta": "Smelts copper ingots for the new output of Prometheus",
+     "numeri": "dozens of ingots",
+     "racconto": "Charge after charge, all stacked by the workshops",
+     "nota": ""
+    },
+    {
+     "chi": "Gromm",
+     "segno": "ok",
+     "chiesto": "First full trip of the Ribcage",
+     "richiesta": "Brings home the first load of the Ribcage and tips it",
+     "numeri": "1 full cart",
+     "racconto": "Hauled by the two trolls, rides smoothly, tips her load in one crash",
+     "nota": ""
+    },
+    {
+     "chi": "Baldrik",
+     "segno": "ok",
+     "chiesto": "Parts of the new output of Prometheus",
+     "richiesta": "Names every part of the new output of Prometheus",
+     "numeri": "3 parts",
+     "racconto": "Copper heat exchangers, steel radiator fins, tungsten bismuth clamps for the mesh",
+     "nota": ""
+    },
+    {
+     "chi": "Durin",
+     "segno": "ok",
+     "chiesto": "Track links for Skullhauler",
+     "richiesta": "Casts track links for Skullhauler",
+     "numeri": "not counted",
+     "racconto": "Links cast in the pit, pins forged straight and true",
+     "nota": ""
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02_14",
+   "nome": "Afternoon",
    "arriva": true,
    "esiti": []
   }
@@ -724,31 +724,31 @@
    "titolo": "Prometheus, the alien power plant",
    "chi": "Baldrik's team, his workshop on the upper forge terrace; load basin on the promenade",
    "origine": "Davide, Dec 29, 21:14; Dec 30, 09:39 and 09:40",
-   "turno": "2027-01-02_10",
-   "prossimo": true,
-   "corto": "Baldrik names the parts of the new output and cooling, Julia those of a larger load",
-   "ora": "Baldrik names the parts of the new output and cooling, Julia those of a larger load. At the 10:35 round both lists go to the technology thread, and what is at home is built; only then one measurement. No limits in the orders, two cells",
-   "finora": "Beyond 40 megawatts: Davide, Jan 1. The Cube has answered."
+   "turno": "2027-01-02_14",
+   "prossimo": false,
+   "corto": "Beyond 40 megawatts",
+   "ora": "Beyond 40 megawatts: Davide, Jan 1. At the 14:35 round: did Baldrik find clamps on the alien cables, how many are needed, does Durin know bismuth ore. If none: search the old magnesium bismuth block in Zone B, then Durin in the pegmatite. One measurement, only when all is mounted. No limits in the orders, two cells",
+   "finora": ""
   },
   {
    "titolo": "Hauling system Mark I",
    "chi": "Gromm and Drogath, deep secondary tubes",
    "origine": "Davide, Dec 31, 19:42 and 19:54",
-   "turno": "2027-01-02_10",
+   "turno": "2027-01-02_14",
    "prossimo": true,
-   "corto": "First trip, both trolls pull her to the copper vein with rock drill, wedges and maul",
-   "ora": "First trip, both trolls pull her to the copper vein with rock drill, wedges and maul. At the 10:35 round: how many loads she carried, how she rides and tips full; what lies ready for Skullhauler, and if the bars are there the frame starts at the Afternoon of Jan 2. Drogath's ore wagon with flanged wheels, last seen on Dec 26, is still to be found",
-   "finora": "The Ribcage is finished and works empty."
+   "corto": "A second trip, to the native iron",
+   "ora": "A second trip, to the native iron; Varrik lays out the frame of Skullhauler, Durin casts links. At the 14:35 round: pounds of iron brought home, how many sound links out of about 130, is the frame ready to be riveted. The flanged ore wagons are back in use on the skid way",
+   "finora": "The Ribcage came home full of copper ore at the Noon of Jan 2."
   },
   {
-   "titolo": "Guests, Thiggak and Maggi",
+   "titolo": "Guests, Thiggak, Maggi and Calla",
    "chi": "Arzazi at the gate, Kacia",
    "origine": "Davide, Jan 1, 20:42 and 20:44: they come, and they go where they want",
    "turno": "2027-01-02_22",
-   "prossimo": false,
-   "corto": "Has he answered, are they still here",
-   "ora": "Has he answered, are they still here. Friends, like Gundren: same player",
-   "finora": ""
+   "prossimo": true,
+   "corto": "A bed in Room 3",
+   "ora": "A bed in Room 3. Maggi sleeps there since the Pre-dawn of Jan 2. At the Midnight of Jan 1 Durin hands Thiggak a Boiling Stone, a Frozen Ember and a Ray Gun, which no order of ours asked; on the sheets nothing is missing. Davide says what it is. Midnight of Jan 2: has he answered, who is still here",
+   "finora": "Calla came back at the Noon of Jan 2 with a young giant boar, muzzled;"
   },
   {
    "titolo": "Hides in the tannin",
@@ -945,9 +945,9 @@
     {
      "nome": "Cooling for more than one megawatt",
      "segno": "adesso",
-     "turno": "2027-01-02_10",
-     "corto": "Baldrik names every part of a new output and cooling made that way",
-     "testo": "Midnight of Dec 30 ✓: the whole water loop is aboard the cart, pipes on every busbar and cable, knife switch cooled by water; one single Ember in the tank cooled every busbar evenly, source off. The thermal pump, from Baldrik's verdict in the artifact study, is half built. Morning of Dec 31 ✓: Durin closed its ring, dry under pressure, and Iris made the three valves. Noon of Dec 31 ✓: under 4,400 amperes everything with water on it stays cool, with one Ember; only the two long bars of the load grow hot. The pump has its valves and stands ready. Afternoon of Dec 31 ✓: water on those two bars too; the pump runs by itself with one Boiling Stone and one Frozen Ember. Evening of Dec 31 ✓: Durin's two thick copper bars are drilled, piped and dry. Midnight of Dec 31 ✓, source off: bars clad in YBCO mesh and bolted on, thermal pump aboard, two hand valves to choose the pump, every joint dry. Morning of Jan 1 ✓: the thermal pump drives the whole loop aboard by itself, source off, every joint dry. Noon of Jan 1 ✓: it runs to the end under nearly 15 megawatts, the bars with water hold; only the output lugs and cables without water grow hot. Afternoon of Jan 1 ✓: Iris made the hollow lugs, all dry under pressure. Evening of Jan 1 ✓, source off: two thick bars with water and alien mesh in place of the cables, the fan driven by the plant, the steam of the pump back into the tank, not a drop lost. Midnight of Jan 1 ✓: both pumps together and a second Frozen Ember hold to the end of over 40 megawatts, but the water turns hot and the bars glow with heat. To go higher it takes thicker bars, more cooling and a stronger switch. Morning of Jan 2 ✓, from the Cube: a superconducting mesh carries the heat to liquid cooled exchangers at the hot places, and closed loops take it to dense fins in the hull. Noon of Jan 2: Baldrik names every part of a new output and cooling made that way"
+     "turno": "2027-01-02_14",
+     "corto": "Exchangers and radiators are made, the mesh is laid out and its splices counted",
+     "testo": "Midnight of Dec 30 ✓: the whole water loop is aboard the cart, pipes on every busbar and cable, knife switch cooled by water; one single Ember in the tank cooled every busbar evenly, source off. The thermal pump, from Baldrik's verdict in the artifact study, is half built. Morning of Dec 31 ✓: Durin closed its ring, dry under pressure, and Iris made the three valves. Noon of Dec 31 ✓: under 4,400 amperes everything with water on it stays cool, with one Ember; only the two long bars of the load grow hot. The pump has its valves and stands ready. Afternoon of Dec 31 ✓: water on those two bars too; the pump runs by itself with one Boiling Stone and one Frozen Ember. Evening of Dec 31 ✓: Durin's two thick copper bars are drilled, piped and dry. Midnight of Dec 31 ✓, source off: bars clad in YBCO mesh and bolted on, thermal pump aboard, two hand valves to choose the pump, every joint dry. Morning of Jan 1 ✓: the thermal pump drives the whole loop aboard by itself, source off, every joint dry. Noon of Jan 1 ✓: it runs to the end under nearly 15 megawatts, the bars with water hold; only the output lugs and cables without water grow hot. Afternoon of Jan 1 ✓: Iris made the hollow lugs, all dry under pressure. Evening of Jan 1 ✓, source off: two thick bars with water and alien mesh in place of the cables, the fan driven by the plant, the steam of the pump back into the tank, not a drop lost. Midnight of Jan 1 ✓: both pumps together and a second Frozen Ember hold to the end of over 40 megawatts, but the water turns hot and the bars glow with heat. To go higher it takes thicker bars, more cooling and a stronger switch. Morning of Jan 2 ✓, from the Cube: a superconducting mesh carries the heat to liquid cooled exchangers at the hot places, and closed loops take it to dense fins in the hull. Noon of Jan 2 ✓, from Baldrik: copper heat exchangers, steel radiator fins, and tungsten bismuth clamps that join the alien mesh by pressure, so that it runs unbroken from the core to the terminals. Afternoon of Jan 2: exchangers and radiators are made, the mesh is laid out and its splices counted; the alloy of the clamps is still to be found"
     },
     {
      "nome": "Alien parts on the source",
@@ -1365,16 +1365,16 @@
     {
      "nome": "Hauling system Mark I",
      "segno": "adesso",
-     "turno": "2027-01-02_10",
-     "corto": "Her first trip, pulled by the two trolls, to the copper vein",
-     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1 ✓: both screws, both axles and ten plates lie ready, Fabbro has his tools, fourteen obstacles are left. Midnight of Jan 1 ✓: four wheels, tipping bed and turntable ready, and **the road is finished** to the copper and native iron workings. Morning of Jan 2 ✓: **the Ribcage is finished**, empty she rolls, steers, brakes and tips. Noon of Jan 2: her first trip, pulled by the two trolls, to the copper vein; for Skullhauler frame steel, track links, axles, springs, sprockets and cables. Pre-dawn of Jan 2 ✓: the trolls tried her in chalk. Gromm wants two levers at the waist, a low step on the side and a clear floor in front; Drogath the gun post right behind the seat, tools and water on the left, ammunition on the right. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, an alien motor for each track, one cell in use and one in reserve. First a base that rides, then the shield, the skull and the rest. Trips to the vein alternate copper and iron until Prometheus is finished, then only iron (Davide, Jan 1). Baldrik named its parts; its first pair of gears is ready"
+     "turno": "2027-01-02_14",
+     "corto": "Her frame, more links, headlamps and the cell lever",
+     "testo": "Pre-dawn of Jan 1 ✓: rammers, goggles, measuring rod and chalk are ready. Morning of Jan 1 ✓: Gromm measured the whole road, forty two obstacles marked with chalk and one bend at a right angle; Drogath leveled the first stretch, two meters wide. Afternoon of Jan 1 ✓: frame of the **Ribcage**, the Brak III with a tipping bed, riveted on its trestles; the first screw and the first plates are ready; the bend is wide enough for a long cart and sixteen obstacles are gone. Its purpose: to multiply the materials we gather. It rolls on four wheels, the front axle steers, and the Repel Stones are kept for something else. The road grows to three meters for it. Evening of Jan 1 ✓: both screws, both axles and ten plates lie ready, Fabbro has his tools, fourteen obstacles are left. Midnight of Jan 1 ✓: four wheels, tipping bed and turntable ready, and **the road is finished** to the copper and native iron workings. Morning of Jan 2 ✓: **the Ribcage is finished**, empty she rolls, steers, brakes and tips. Noon of Jan 2 ✓: **her first full trip**, pulled by the two trolls from the copper vein, smooth under the weight and tipped in one go. For Skullhauler lie ready stub axles, leaf springs, gears, sprockets, driving axles, cables, switches and fuses, and the first track links. Afternoon of Jan 2: her frame, more links, headlamps and the cell lever. Pre-dawn of Jan 2 ✓: the trolls tried her in chalk. Gromm wants two levers at the waist, a low step on the side and a clear floor in front; Drogath the gun post right behind the seat, tools and water on the left, ammunition on the right. Tractor, named **Skullhauler**: on tracks, large and swift, two seats that fold into beds, room for a medical kit, a skull for a nose, an alien motor for each track, one cell in use and one in reserve. First a base that rides, then the shield, the skull and the rest. Trips to the vein alternate copper and iron until Prometheus is finished, then only iron (Davide, Jan 1). Baldrik named its parts"
     },
     {
      "nome": "Digging machine",
      "segno": "manca",
-     "turno": "2027-01-02_10",
-     "corto": "First used at the copper vein at the Noon of Jan 2",
-     "testo": "After Skullhauler. Morning of Jan 2 ✓: meanwhile a rock drill on three legs, with quarry wedges and a maul; it bites basalt fast. First used at the copper vein at the Noon of Jan 2"
+     "turno": "",
+     "corto": "After Skullhauler",
+     "testo": "After Skullhauler. Morning of Jan 2 ✓: meanwhile a rock drill on three legs, with quarry wedges and a maul; it bites basalt fast. Noon of Jan 2 ✓: at the copper vein drill, wedges and maul split whole blocks loose"
     }
    ]
   },
@@ -1514,25 +1514,25 @@
      },
      {
       "voce": "Native iron",
-      "quanto": "over 2,000 pounds",
-      "dettagli": "Clean chunks by the electric arc forges on the terrace, before the work of the Noon of Jan 2",
-      "fonte": "Gromm to Varrik, Morning of Jan 2",
+      "quanto": "under 2,000 pounds",
+      "dettagli": "Clean chunks by the electric arc forges on the terrace, less what Durin cast into track links",
+      "fonte": "Durin, Noon of Jan 2",
       "per": "Steel",
       "nuova": true
      },
      {
       "voce": "Raw copper",
-      "quanto": "5 loads",
-      "dettagli": "Rich green ore, dry, by the big arc furnace on the terrace",
-      "fonte": "Drogath to Nymeris, Morning of Jan 2",
+      "quanto": "1 full Ribcage, plus",
+      "dettagli": "Rich green ore: a full cart at the loading bay of Zone D, and what is left of 5 loads by the big arc furnace on the terrace",
+      "fonte": "Gromm to Varrik, Noon of Jan 2",
       "per": "Thick busbars, brass",
       "nuova": true
      },
      {
       "voce": "Copper ingots",
-      "quanto": "32",
-      "dettagli": "On the terrace, against the basalt wall",
-      "fonte": "Julia to Baldrik, Morning of Jan 2",
+      "quanto": "dozens",
+      "dettagli": "On the terrace: dozens poured by Nymeris, plus what Aeryth left of Julia's 32",
+      "fonte": "Nymeris to Baldrik, Noon of Jan 2",
       "per": "Cell busbars, wire, brass",
       "nuova": true
      },
@@ -1765,7 +1765,7 @@
       "dettagli": "3 supple hides at the leather workshop, one went into Doghdba's harness; 2 goat hides on frames and 2 thick giant boar hides in the tannin since the last count",
       "fonte": "Aeryth, Morning of Jan 2",
       "per": "Leather, protective gear",
-      "nuova": true
+      "nuova": false
      },
      {
       "voce": "Sinew thread and cord",
@@ -2305,6 +2305,11 @@
       "fonte": "Afternoon of Dec 31"
      },
      {
+      "lavoro": "Copper, both trolls with the Ribcage, rock drill and wedges",
+      "resa": "1 full cart in one turn, loads not told",
+      "fonte": "Noon of Jan 2"
+     },
+     {
       "lavoro": "Graphite, Drogath alone",
       "resa": "4 loads in one turn",
       "fonte": "Noon of Dec 28"
@@ -2784,7 +2789,7 @@
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Jan 2",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {
@@ -2792,7 +2797,7 @@
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Jan 2",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {
@@ -2807,8 +2812,8 @@
     "nome": "Motorized trip hammer",
     "gruppo": "Furnaces & Foundry",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Midnight of Jan 1",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {
@@ -2848,23 +2853,23 @@
     "gruppo": "Workshop",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Morning of Jan 2",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {
     "nome": "Lead screw lathe",
     "gruppo": "Workshop",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Midnight of Jan 1",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {
     "nome": "Milling machine",
     "gruppo": "Workshop",
     "stato": "viva",
-    "dettaglio": "4 days left",
-    "vista": "Evening of Jan 1",
+    "dettaglio": "5 days left",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {
@@ -2960,7 +2965,7 @@
     "gruppo": "Mill & Kilns",
     "stato": "viva",
     "dettaglio": "5 days left",
-    "vista": "Pre-dawn of Jan 2",
+    "vista": "Noon of Jan 2",
     "ratiba": ""
    },
    {

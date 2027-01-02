@@ -2,44 +2,45 @@
 
 Pagina scritta da `strumenti/pagina.py` alla fine di ogni giro, dai file che tengono i fatti. **Non si corregge a mano**: al giro dopo tornerebbe com'era. Per cambiare una riga si cambia la pagina da cui viene ([dove sta che cosa](operativa/dove.md)).
 
-**Ultimo turno verificato** · 2027-01-02_06 · Morning del 2 gennaio 2027 · Atlas · 11 riusciti su 11 ([registro](registri/2027-01-02_06.md))
+**Ultimo turno verificato** · 2027-01-02_10 · Noon del 2 gennaio 2027 · Atlas · 10 riusciti su 11, 1 no ([registro](registri/2027-01-02_10.md))
 
 **Gestore** · Claude, dal 26 dicembre 2026 alle 21:30 di Dublino, per decisione di Davide. Specialisti in carica: nessuno ([gestore](operativa/gestore.md)).
 
-**Prossimi turni** · Noon del 2 gennaio alle 10:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-02_06.json)).
+**Prossimi turni** · Afternoon del 2 gennaio alle 14:00 di Dublino. Ordini sul sito, riletti dal server ([piano](piani/2027-01-02_10.json)).
 
 ## Ordini che girano
 
-| Chi | Noon del 2 gennaio |
+| Chi | Afternoon del 2 gennaio |
 |---|---|
-| Vera | Tells Baldrik the Cube's answer and asks it how the aliens joined their snapped cables |
-| Nyx | Turns native iron into bars for the frame of Skullhauler |
-| Iris | Turns twelve axles and forges the leaf springs of Skullhauler |
-| Julia | Looks over the test load and says what it needs to take far more current |
-| Varrik | Cuts the second pair of gears, the sprockets and the driving axles of Skullhauler |
-| Aeryth | Makes the cables, switches and fuses of Skullhauler |
-| Drogath | Breaks copper ore loose with the rock drill, the wedges and the maul |
-| Nymeris | Smelts copper ingots for the new output of Prometheus |
-| Gromm | Brings home the first load of the Ribcage and tips it |
-| Baldrik | Names every part of the new output of Prometheus |
-| Durin | Casts track links for Skullhauler |
+| Vera | Asks the Cube how the alloy of the clamps is made, and Durin where bismuth ore lies |
+| Nyx | Smelts copper ingots for the output and the test load |
+| Iris | Casts four copper heat exchangers for the new output of Prometheus |
+| Julia | Casts two massive hanger bars with water inside for the test load |
+| Varrik | Makes the frame steel of Skullhauler and lays the frame out |
+| Aeryth | Builds the headlamps and the cell switch of Skullhauler |
+| Drogath | Breaks native iron loose with the rock drill, the wedges and the maul |
+| Nymeris | Makes four curved panels of steel radiator fins for Prometheus |
+| Gromm | Brings home a full Ribcage of native iron |
+| Baldrik | Lays out the alien cables, counts clamps and splices and makes a model clamp |
+| Durin | Casts more track links and counts them |
 
 ## Com'è andato l'ultimo turno
 
-Morning del 2 gennaio: 11 riusciti su 11. Ordini, racconto e numeri nel [registro](registri/2027-01-02_06.md).
+Noon del 2 gennaio: 10 riusciti su 11, 1 no. Ordini, racconto e numeri nel [registro](registri/2027-01-02_10.md).
+- **Nyx** · non riuscito · No steel made
 
 ## Posizioni e salute
 
-Dalle schede lette dopo il Morning ([lettura](letture/2027-01-02_06.json)).
+Dalle schede lette dopo il Noon ([lettura](letture/2027-01-02_10.json)).
 
 | Chi | Dove | Zona | Salute |
 |---|---|---|---|
-| Vera | Ironhaven, Zone D | Volcanic Mouth | Healthy |
+| Vera | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Nyx | Ironhaven, Zone B, Room 3 | Volcanic Mouth | Healthy |
 | Iris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Julia | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
+| Julia | Ironhaven, Central Promenade | Volcanic Mouth | Healthy |
 | Varrik | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
-| Aeryth | Ironhaven, gatehouse apron / Inner Siege Gate #2 | Volcanic Mouth | Healthy |
+| Aeryth | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Drogath | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Nymeris | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
 | Gromm | Ironhaven, upper forge terrace | Volcanic Mouth | Healthy |
@@ -54,9 +55,9 @@ Niente ([attese](attese.md#in-attesa-di-davide)).
 
 Che cosa si guarda e che cosa si fa è in [attese](attese.md), con quelle di ogni giro e quelle a condizione.
 
-- **Prometheus, the alien power plant** · entro il Noon del 2 gennaio · Baldrik names the parts of the new output and cooling, Julia those of a larger load
-- **Hauling system Mark I** · entro il Noon del 2 gennaio · First trip, both trolls pull her to the copper vein with rock drill, wedges and maul
-- **Guests, Thiggak and Maggi** · entro la Midnight del 2 gennaio · Has he answered, are they still here
+- **Prometheus, the alien power plant** · entro l'Afternoon del 2 gennaio · Beyond 40 megawatts
+- **Hauling system Mark I** · entro l'Afternoon del 2 gennaio · A second trip, to the native iron
+- **Guests, Thiggak, Maggi and Calla** · entro la Midnight del 2 gennaio · A bed in Room 3
 - **Hides in the tannin** · entro il Pre-dawn del 3 gennaio · At the Pre-dawn of Jan 1 the 2 boar hides were still in the tannin and the 2 goat hides on the frames
 - **Training Doghdba and Zippy to hunt** · entro il Morning del 3 gennaio · Second lesson, to follow a trail in the house, if Prometheus does not need Aeryth
 - **Recharging station** · entro il Pre-dawn del 4 gennaio · The next spare cell, one every two days, with the big arc furnace cold
@@ -85,7 +86,7 @@ In pausa: Pneumatic mail, Zinc tank, Mech suit, Glass in the crucible with the R
 
 ## Scorte
 
-Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 55 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Morning del 2: Native iron, Raw copper, Copper ingots, Finished hides.
+Quanto c'è di ogni cosa sta solo nella [tabella delle scorte](allineamenti/scorte.md), 55 voci, e quanto rende un turno nelle [rese](allineamenti/scorte.md#rese-per-turno): qui e nei progetti i numeri non si ripetono. Aggiornate al Noon del 2: Native iron, Raw copper, Copper ingots.
 - Shortages, Pre-dawn of Jan 2: copper ingots, heavy cured hides, seasoned firewood and raw combed fiber.
 
 ## Macchine
